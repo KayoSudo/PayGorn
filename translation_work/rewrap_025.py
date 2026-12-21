@@ -18,6 +18,21 @@ def wrap(text):
     if cur: lines.append(cur)
     pages=[lines[i:i+3] for i in range(0,len(lines),3)]
     return ['\n'.join(p) for p in pages]
+def wrap_voice(text):
+    lines=[];cur=''
+    for w in text.replace('\n',' ').split(' '):
+        if not w: continue
+        cand=(cur+' '+w) if cur else w
+        lim=700 if len(lines)==2 else 900
+        if font.getlength(cand)<=lim: cur=cand
+        else:
+            assert cur,w
+            lines.append(cur);cur=w
+    lines.append(cur)
+    assert len(lines)<=3,('voice too long',lines)
+    for i,l in enumerate(lines):
+        assert font.getlength(l)<=(700 if i==2 else 900),l
+    return '\n'.join(lines)
 def fixed(stem):
     p=Path('translation_work')/(stem+'_ru_025.json')
     T=json.loads(p.read_text())
@@ -25,7 +40,12 @@ def fixed(stem):
     changed=0
     for bi,pages in enumerate(T,1):
         voiced='.mp3' in blocks[bi-1].splitlines()[0]
-        if voiced: continue
+        if voiced:
+            flat=[l for pg in pages for l in pg.splitlines()]
+            if len(pages)==1 and len(flat)<=3 and all(font.getlength(l)<=(700 if i==2 else 900) for i,l in enumerate(flat)): continue
+            T[bi-1]=[wrap_voice(' '.join(pages))]
+            changed+=1
+            continue
         if all(ok(l) for pg in pages for l in pg.splitlines()) and all(len(pg.splitlines())<=3 for pg in pages): continue
         T[bi-1]=wrap(' '.join(pages))
         changed+=1
