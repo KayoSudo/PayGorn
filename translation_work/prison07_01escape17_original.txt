@@ -1,0 +1,401 @@
+//シーンID[ prison07_01escape17 ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+//;SE:遠めの警報サイレン？　
+//;SE:演出　男たちの悲鳴、ざわめきなど　緊迫
+//;背景:刑務所/食堂（夜、消灯、煙）
+//;SE:食堂の机をガタガタ　バリケードを積む
+//;～　ゴンザレス一味、マズい状況に気づいて恐慌状態＆キレかけ
+@@image{"file":"BG01_03_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"tsumu1","volume":1,"file":"SE_A5_07220_a.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「……おい、急げ！　早くしろぉ！！
+	　もっとテーブルと椅子を持ってくるんだ！
+	　もっと……積み上げろ！」
+
+@@soundfade{"time":500,"volume":0,"target":"tsumu1"}
+@@message{"faceFile":"","label":"囚人43","voiceFile":"","target":"message"}
+	「は、はいいっ！　く、くそ、く……！
+	　クソッタレ、どうなってんだよぉ」
+
+@@se{"playCount":0,"ambient":false,"id":"MachineGun1","volume":0.05,"file":"SE_Weapon_0002.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"囚人40","voiceFile":"","target":"message"}
+	「ひ、ひッ……！
+	　鉄砲が、マシンガンの音が！　ず、ずっと！
+	　やべえ、こっちくる……」
+
+@@message{"target":"message"}
+	食堂に立てこもった男たち――
+
+@@soundfade{"time":1500,"volume":0,"target":"MachineGun1"}
+	数時間前までは、悪の巣窟と化したこの穴蔵の中で勝
+	利と、甘美な未来をその手に掴みかけていたギャング
+	たちは……。
+
+//;SE:バリケード　ガタガタ
+@@se{"playCount":0,"ambient":false,"id":"gata1","volume":1,"file":"SE_445.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"gata1"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「バッカやろお！　そこは塞ぐんじゃねえ！
+	　捜査局のやつが来ても通れねえだろうがボケ！」
+
+@@soundfade{"time":250,"volume":0,"target":"gata1"}
+@@message{"faceFile":"","label":"囚人43","voiceFile":"","target":"message"}
+	「す、すんません……！
+	　で……でも、アニキっ……。
+	　本当に、こんな有様なのに連中は……？」
+
+//;SE:殴る
+@@se{"playCount":0,"ambient":false,"id":"Punch1","volume":0.95,"file":"SE_Action_0009.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「うるせえ！　てめえが心配するこっちゃねえ！
+	　いいか、てめえら！？
+	　この騒ぎは……間違いねえ！」
+
+@@soundfade{"time":250,"volume":0,"target":"Punch1"}
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「ボスのタマを狙ってる連中のしわざだ！
+	　だから――いいな！？
+	　死んでもここを、ボスを守れ！！」
+
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「ボスに万が一、もしものことがあったら――
+	　……クッ、クソ。
+	　俺たちゃシャバでもムショでも糞溜めいきだぞ！」
+
+@@message{"faceFile":"","label":"囚人40","voiceFile":"","target":"message"}
+	「は……はいぃい！　お、おい、急げ……！」
+
+//;SE:バリケード積み上げ
+
+@@se{"playCount":0,"ambient":false,"id":"tsumu2","volume":1,"file":"SE_ld1_00072.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG01_03_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	ゴンザレス、そしてその手下たちは――
+	この食堂で、取引の成功、その手はず通りに迎えの
+	護送を待つ……はずだった。
+
+@@soundfade{"time":500,"volume":0,"target":"tsumu2"}
+	だが――
+	今の彼らに向けてやってきている“もの”は。
+	あきらかに、勝利や甘美な未来では……ない。
+
+@@message{"target":"message"}
+	それは、
+
+@@message{"faceFile":"26_fa_gonz_0_3_0_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0112.mp3","target":"message"}
+	「……く、クソ、ファック！　くそが！
+	　まだ、ノーマンの野郎は……。
+	　捜査局の連中は、まだ来ねえのかクソ！？」
+
+@@message{"faceFile":"","label":"囚人41","voiceFile":"","target":"message"}
+	「ま……まだ、なんも……連絡も、なんも」
+
+@@message{"target":"message"}
+	ほんの数時間前まで、この刑務所の王座に君臨して
+	いたゴンザレス一党の頭上に、虫を踏み潰す靴底の
+	ように重苦しく迫ってきて、いた。
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"26_fa_gonz_0_3_1_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0113.mp3","target":"message"}
+	「クソがああ！！　……お、おい！
+	　てめえ、このクソ看守、どうなってんだよお！？」
+
+//;↓この看守、シモン爺殺害の時に来た片割れ
+@@message{"faceFile":"","label":"看守Ｂ","voiceFile":"","target":"message"}
+	「お、俺に言われたって……俺もわかんねえよ！
+	　厨房にあった電話も、つながらねえんだ……。
+	　たぶん、火事かなんかで――」
+
+@@screeneffect{"y":10,"type":"shake","time":250,"x":10}
+@@message{"faceFile":"26_fa_gonz_0_3_1_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0114.mp3","target":"message"}
+	「く……ッ、クッソがアアア！」
+
+//;SE:金属の椅子を蹴飛ばす
+
+@@se{"playCount":0,"ambient":false,"id":"Gonz_Kick01","volume":1,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	ゴンザレスと手下が、噛み付いて食い殺さんばかりの
+	怒りと焦燥で、運悪く連絡係としてこの場に残されて
+	しまった看守に食ってかかっていた。
+
+@@soundfade{"time":500,"volume":0,"target":"Gonz_Kick01"}
+@@message{"faceFile":"26_fa_gonz_0_3_0_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0115.mp3","target":"message"}
+	「ファック、ジーザスの腐れ野郎が……！
+	　……いったい、ナニモンだクソ！？
+	　コイツを仕掛けやがったのは、よぉ」
+
+@@message{"faceFile":"","label":"囚人41","voiceFile":"","target":"message"}
+	「や、やっぱ……マフィア野郎どもが……」
+
+//;マリコン:ホモのスペイン語罵倒
+@@message{"faceFile":"26_fa_gonz_0_3_1_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0116.mp3","target":"message"}
+	「なめやがってえ、え！　クソがクソが！
+	　マリコン野郎どもが！　……く、まさか――」
+
+@@message{"target":"message"}
+	罵倒をまき散らし、逃げ場のない鉄檻の中でさまよう
+	ケモノのような有様だったゴンザレスが……。
+	その顔が、何かの連想にギクッと固まる。
+
+@@message{"faceFile":"26_fa_gonz_0_1_1_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0117.mp3","target":"message"}
+	「まさか……。あの――
+	　クソハゲ、イーサンのジジイの差し金か……」
+
+@@message{"label":"囚人41","target":"message"}
+	「ま……まさか、ボス。
+	　このムショん中に、あの男の……おいぼれ、
+	　イーサンの指図で動くような奴なんて、もう」
+
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"26_fa_gonz_0_3_0_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0118.mp3","target":"message"}
+	「わかってンだ、んなこたあ……！！　クソ！！
+	　――おい、看守、てめえ行って迎え呼んでこいよ！」
+
+@@message{"faceFile":"","label":"看守Ｂ","voiceFile":"","target":"message"}
+	「え、っ……。し、しかし――暴動が……」
+
+@@message{"faceFile":"26_fa_gonz_0_3_1_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0119.mp3","target":"message"}
+	「だったらここで死ぬかあ、てめえ……！」
+
+@@message{"faceFile":"","label":"看守Ｂ","voiceFile":"","target":"message"}
+	「ま、まってくれ……！　落ち着けよ、たのむよ」
+
+@@message{"faceFile":"26_fa_gonz_0_3_0_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0120.mp3","target":"message"}
+	「クソッ、くそ……！
+	　あの、ノーマンのマリコン、ミミズ野郎！
+	　なにしてやがんだ、くそ、ファック！」
+
+@@message{"target":"message"}
+	たった数時間前までは、悪徳の玉座にどっかり座って
+	自分の手の中に転がり込んでくる幸運と栄光に酔って
+	いた、この男は……元、ギャングのゴンザレスは――
+
+@@message{"target":"message"}
+	今はただ、ビクビク怯える手下たちと彼らが築いた
+	テーブルのちゃちなバリケードの後ろで……。
+	せわしなく行き来し、罵倒を吐き散らすだけだった。
+
+@@message{"target":"message"}
+	そのゴンザレスに――
+	バリケードのスキマに、チラと視線を投げた一人の
+	手下、腹心の男が近寄り、声を潜めて言った。
+
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「……ボス、いいスか？」
+
+@@message{"faceFile":"26_fa_gonz_0_1_0_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0121.mp3","target":"message"}
+	「ファック、く……！　――なんだ？」
+
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「――捜査局の役人ども……。
+	　ひよりやがったかも、しれませんねこれは。
+	　看守どもも暴動を抑えきれるかどうか……」
+
+@@message{"faceFile":"26_fa_gonz_0_2_0_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0122.mp3","target":"message"}
+	「だから、なんだ……！？」
+
+//;↓ほかの手下に聞かれないように
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「ここで待ってるのはヤバイかもですぜ、ボス。
+	　――例の……トンネル。
+	　この騒ぎなら、あれを使えるんじゃないかと」
+
+@@message{"faceFile":"26_fa_gonz_0_2_1_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0123.mp3","target":"message"}
+	「……！　そうか、シャバに――出ちまうか」
+
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「……ええ。
+	　取引なら、外でまた仕切り直しを。
+	　ボスだったら、買い手なんぞはいくらでも」
+
+@@message{"faceFile":"26_fa_gonz_0_0_1_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0124.mp3","target":"message"}
+	「……フン。クソッタレ、それも手か。
+	　よし、おいお前。
+	　お前は俺と来い、あとの奴らは……」
+
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0125.mp3","target":"message"}
+	「こんなにぞろぞろ外に連れだしたらカネがかかって
+	　仕方ねえし、足がついちまう――
+	　あいつらはここに捨ててくか、ハハッ」
+
+@@message{"label":"囚人44","target":"message"}
+	「――フッ、わかりました。
+	　連中には、こっちから捜査局のいるところまで、
+	　シャバに出る車まで突破する、と……」
+
+@@message{"label":"囚人44","target":"message"}
+	「シャバ、って聞けばあいつらヤク打ったみたいに
+	　なりますからね。勝手に外に向かって……。
+	　暴動の連中とハチ合わせすりゃ、もう。フフ」
+
+//;↓前途が開けてきてまた悪党モード
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0126.mp3","target":"message"}
+	「……。フン、よぉし。まかせるぞ。
+	　あのクズどもにハッパ、かけてこい」
+
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「わかりました、おまかせを。
+	　――おい、てめえら！　いいか、ちょっと聞け！」
+
+@@message{"faceFile":"26_fa_gonz_0_1_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0127.mp3","target":"message"}
+	「クソッ、これで――この臭い穴とはおさらばだぜ」
+
+@@message{"target":"message"}
+	ゴンザレスは、ベッとヤニで茶色くなったツバを
+	吐き低い声で吐き捨てる。
+	その声に、会話を聞かないふりをしていた看守が、
+
+@@message{"faceFile":"","label":"看守Ｂ","voiceFile":"","target":"message"}
+	「……な、なんだ？　なにか、する気なのか？」
+
+@@message{"faceFile":"26_fa_gonz_0_2_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0128.mp3","target":"message"}
+	「ケッ、てめえにゃ関係ねえよ。黙ってろボケ」
+
+@@message{"target":"message"}
+	看守がギクッと首筋をこわばらせ、顔を背ける。
+	ゴンザレスはまたツバを吐き――
+	手を、そうっと胸のあたりに這わせて、
+
+@@se{"playCount":0,"ambient":false,"id":"Gonz_GosoGoso","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0129.mp3","target":"message"}
+	「……ヘヘ、こいつさえありゃあ――」
+
+@@soundfade{"time":500,"volume":0,"target":"Gonz_GosoGoso"}
+//;背景:刑務所/中央通路（夜、煙）
+//;SE:鉄パイプのバリケードを積む
+//;↓何か、動くものが見え……？
+@@message{"faceFile":"","label":"囚人43","voiceFile":"","target":"message"}
+	「……ン？　なん、だあ……」
+
+@@message{"faceFile":"","label":"囚人40","voiceFile":"","target":"message"}
+	「あ……あれ、あれ……。
+	　――あ、あの、アニキぃ」
+
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「なんだ、うるせえな。
+	　――てめえはどうするんだ？　ブルってんのか」
+
+@@message{"faceFile":"","label":"囚人40","voiceFile":"","target":"message"}
+	「い、いや、っ、あの！
+	　なんか、こっちに……来ま、来てますぜ」
+
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「……！？　なっ？」
+
+@@message{"target":"message"}
+	手下たちを煽っていた男は、ギクッと顔をこわばらせ、
+	ゴクッとツバを飲み込むと――
+	バリケードに作っていたスキマから、通路をうかがう。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@se{"playCount":0,"ambient":true,"id":"BaxyTeam_Step1","volume":0,"file":"SE_Footstep_0058.mp3"}
+@@soundfade{"time":1500,"volume":0.35,"target":"BaxyTeam_Step1"}
+@@image{"file":"BG01_08_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"gradation_01_rev.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	そこは、照明が落ち、うっすらと火災の煙が天井から
+	垂れ下がって立ち込める、暗闇――だった。
+	だが、そこに……。
+
+//;SE:ザッザッザ　急がないバクシーたちの足音
+@@message{"faceFile":"","label":"囚人40","voiceFile":"","target":"message"}
+	「ホ、ほら、なんか来てます」
+
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「な、なにもん――だ……？　ッ！？
+	　まさか、捜査局の連中、いまごろ、やっと？」
+
+@@soundfade{"time":1000,"volume":0,"target":"BaxyTeam_Step1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_03_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@message{"faceFile":"26_fa_gonz_0_1_0_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0130.mp3","target":"message"}
+	「んっ？　おい、なんだ、どうしたあ？」
+
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「いえ、それが……。
+	　ボス、なんかこっちに来る奴らが。
+	　もしかしたら――」
+
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「ああ、いえ。大丈夫です。
+	　相手が捜査局でも、ゴロツキどもでも――
+	　このバリケードで止めます、待っててください」
+
+@@message{"faceFile":"26_fa_gonz_0_1_0_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0131.mp3","target":"message"}
+	「お、おう。
+	　そいつら……な、なんか、言ってねえのか」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@se{"playCount":0,"ambient":true,"id":"BaxyTeam_Step2","volume":0,"file":"SE_Footstep_0058.mp3"}
+@@soundfade{"time":1500,"volume":0.55,"target":"BaxyTeam_Step2"}
+@@image{"file":"BG01_08_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"gradation_01_rev.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	忠実な飼い犬に選ばれたゴンザレスの手下の一人は、
+	暗闇の中から、迫る足音に――
+	決して急いでない、その不穏な靴音に、
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「おい、何モンだテメエら！？
+	　――捜査局か、おい……！」
+
+//;SE:足音続く　＋　鉄パイプ散弾を装填
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「……く、おい、止まれ！
+	　テメエらいったい……」
+
+//;SE:足音　止まる
+@@soundfade{"time":500,"volume":0,"target":"BaxyTeam_Step2"}
+	そして――
+	近づいてきていた幾つもの足音が、止まった。
+	闇の中に浮かんでいる、その黒い影の群れは、
+
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「な……まさか……！？　おま……！」
+
+@@message{"target":"message"}
+	その黒い影に貼り付いている、薄ら笑い。
+	その顔を見た、相手が誰かを見てしまった男が――
+	一瞬、驚愕に息を呑み、そして叫ぼうとしたとき。
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"Baxy_Shotgun1","volume":1,"file":"SE_Weapon_0045.mp3"}
+@@soundfade{"volume":0,"time":500}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@se{"playCount":0,"ambient":false,"id":"Break_Barrier","volume":1,"file":"SE_A1_08143_a.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Baxy_Shotgun1"}
+@@soundfade{"time":1000,"volume":0,"target":"Break_Barrier"}
+//;SE:バクシーのショットガン
+//;SE:木っ端微塵にされるバリケードと人体
+// →[prison07_01escape18:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@sestop{}
+// END

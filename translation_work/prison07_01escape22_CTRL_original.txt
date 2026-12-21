@@ -1,0 +1,17 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"prison07_01escape22"},"global":false}
+// ▼▼[prison07_01escape22]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__prison07_01escape22"}
+// ▼条件分岐
+
+//ON
+@@if{"query":[{"value":1,"name":"Flag_P_Baxy_01","exp":"=="}],"type":"or"}
+@@call{"id":"__prison07_01escape23_CTRL","clearAfter":true}
+//OFF
+@@else
+@@call{"id":"__prison07_01escape22_CTRL_SUB","clearAfter":true}
+@@endif
+// ▽分岐
+// selectlabel{"label":"＜P_Baxy_01 == OFF:P_Baxy_02 == ON:50％true＞","call":"__prison07_01escape23_CTRL"}
+// selectlabel{"label":"＜P_Baxy_01 == OFF:P_Baxy_02 == OFF＞","call":"__prison07_01escape99_badend_hit_CTRL"}

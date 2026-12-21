@@ -1,0 +1,226 @@
+//シーンID[ prison07_01escape03 ]
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":750}
+@@se{"playCount":0,"ambient":true,"id":"fire1","volume":0,"file":"SE_Ambient_0025.mp3"}
+@@soundfade{"time":1500,"volume":0.8,"target":"fire1"}
+@@wait{"force":false,"time":750}
+//;画面切り替え・
+//;背景:刑務所/１階通路（夜、火災）
+//;SE:警報（火災　
+//;SE:火事、まだ毛布が燃えている程度
+//;～背景画面の上の方に、くすぶる煙や火の粉など？
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"frame.png"}
+	何の前触れもなく、１階の倉庫から出火した。
+	詰所の看守たちがそれに気づいた時には、すでに
+	その火は、倉庫の可燃物を食い荒らして――
+
+//;↓ここの看守は、他に行っていない連中の混成で
+//;SE:消火器　弱め
+//;SE:炎逆巻く
+@@se{"playCount":0,"ambient":false,"id":"Extinguisher01","volume":1,"file":"SE_A1_08153.mp3"}
+@@sound{"volume":1,"file":"BGM_bad08.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"butubutu.png"}
+@@image{"file":"BG01_08_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":1000,"volume":0,"target":"Extinguisher01"}
+@@soundfade{"time":1500,"volume":0.5,"target":"fire1"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"看守Ｄ","voiceFile":"","target":"message"}
+	「う、うわっ！　くそ！
+	　もう、消火器じゃあどうにもならん！」
+
+@@message{"faceFile":"","label":"看守Ｅ","voiceFile":"","target":"message"}
+	「消火栓……！　ホースだ、ホース引っ張ってこい！
+	　ファック、なんで……」
+
+@@message{"faceFile":"","label":"看守Ｆ","voiceFile":"","target":"message"}
+	「なんでこんなところから火が出るんだクソ！
+	　……やばいぞ、天井伝って燃えひろがる！」
+
+@@message{"faceFile":"","label":"看守Ｅ","voiceFile":"","target":"message"}
+	「しょ、所長に報告を！
+	　街から消防と、応援呼んでこないとやばい！」
+
+@@message{"target":"message"}
+	看守たちが駆けつけた時には、倉庫にしまってあった
+	独房用の寝具や衣服、それら可燃物に熱い煙と火の粉
+	が飛び散って、延焼してしまっていた。
+
+@@message{"target":"message"}
+	ちっぽけな消火器ではどうにもならない――
+	倉庫の中を焼く炎は、火の粉が混じった黒煙を爆発の
+	ように溢れさせ、その熱と煙は通廊に……。
+
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_gayagaya.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW01"}
+@@soundfade{"time":1500,"volume":0.2,"target":"fire1"}
+@@image{"file":"BG01_09_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//;SE:ざわめき　囚人たち騒ぐ
+@@message{"faceFile":"","label":"囚人69","voiceFile":"","target":"message"}
+	「お、おい……！？　看守、看守さんよおお！
+	　こりゃ火事……おいおい、冗談じゃねえ！」
+
+//;SE:鉄格子ガタガタ
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"囚人70","voiceFile":"","target":"message"}
+	「やべえ、やべえよ……！　だして……。
+	　出してくれよお、なあ！　焼け死んじまうよお！」
+
+@@se{"playCount":0,"ambient":true,"id":"Riot_Voice01","volume":0,"file":"SE_Ambient_0087.mp3"}
+@@soundfade{"time":1000,"volume":0.5,"target":"Riot_Voice01"}
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW01"}
+//;SE:騒ぎ大きくなる
+
+@@message{"target":"message"}
+	その煙、火の臭いが容赦なく通廊まで溢れ出し……。
+	この深夜でも一斉に目を覚ました囚人たちが、檻の中
+	の獣そのままに血走った目で喚き立てる。
+
+@@message{"faceFile":"","label":"看守Ｄ","voiceFile":"","target":"message"}
+	「……く！　やめろ、騒ぐな！　黙れ、静かにしろ！
+	　火事はすぐに消す、そっちまで火はいかない！
+	　静かに、しずかに！」
+
+@@message{"faceFile":"","label":"看守Ｅ","voiceFile":"","target":"message"}
+	「鉄格子から離れろ、このクズども！！
+	　これ以上騒ぐと、懲罰食らわすぞ！」
+
+@@message{"faceFile":"","label":"囚人70","voiceFile":"","target":"message"}
+	「そんなもん、焼け死んじまったらどうにもならねえ！
+	　頼むよぉ！　出せ、出してくれえ！」
+
+@@message{"target":"message"}
+	その頃には――
+	火が出た倉庫、ちょうどその通廊の地下にある懲罰房
+	にもその騒ぎは伝染してしまっていた。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+@@image{"file":"BG01_16_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+//;↓懲罰房の暗闇から
+@@message{"faceFile":"","label":"囚人45","voiceFile":"","target":"message"}
+	「くそっ、どうなってんだ！
+	　早くここから出せ！　外に出せよぉ！！
+	　このまま……俺らを殺す気かよお！？」
+
+@@message{"faceFile":"","label":"看守Ｆ","voiceFile":"","target":"message"}
+	「……く、くそ、懲罰房の連中が――」
+
+@@message{"faceFile":"","label":"囚人46","voiceFile":"","target":"message"}
+	「こんな穴蔵、火が回ったらおしまいだああ！」
+
+@@message{"label":"囚人11","target":"message"}
+	「くそ！　かまわねえ！
+	　扉も鎖も、ぶち壊しちめえ！　やっちまえ！
+	　このままじゃ……焼け死ぬぞぉ！」
+
+//;SE:暴動レベルの騒ぎ
+
+@@message{"target":"message"}
+	先に、懲罰房に閉じ込められていた囚人たちが一斉に
+	騒ぎ立て、暴れ始めた。獣のような咆哮が溢れてきた、
+	地下に続く暗闇の中で……
+
+//;SE:鉄格子を揺さぶる
+
+@@message{"target":"message"}
+	虐げられていた男たちが、恐怖と怒りをたぎらせなが
+	ら鉄格子や、鎖をつないだボルトにしがみついて力の
+	かぎりに揺すっていた。
+
+@@message{"target":"message"}
+	独房の鉄格子は、あくまでも囚人１名を閉じ込める
+	ためのもの、だった。
+	何人もの囚人が、力任せに暴れたら――
+
+@@image{"file":"BG01_09_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+@@message{"faceFile":"","label":"看守Ｅ","voiceFile":"","target":"message"}
+	「……ま、まずいぞ、おい……！」
+
+@@message{"target":"message"}
+	だが、その恐ろしげな咆哮と、鉄格子をバラバラに
+	するような騒音が響く闇の中に降りて行って、囚人
+	の制圧を試みる、勇気ある看守は、いない。
+
+//;↓通廊の囚人
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"囚人69","voiceFile":"","target":"message"}
+	「かまわねえ、こっちも……やっちまえ！
+	　外に出ないと、このまま牢屋の中で黒焦げだ！」
+
+//;SE:暴動
+@@message{"target":"message"}
+	懲罰房の騒ぎは、通廊の独房にも伝染してゆく。
+	怪物のように膨れ上がってゆく火と、黒煙と……。
+	そして、悪魔のような囚人たちの叫びに挟まれ、
+
+@@message{"faceFile":"","label":"看守Ｄ","voiceFile":"","target":"message"}
+	「ま……まずい、まずいぞ……！」
+
+@@message{"faceFile":"","label":"看守Ｅ","voiceFile":"","target":"message"}
+	「お、おい、火はもう無理だ！
+	　囚人たちを……運動場にでも出さないと――」
+
+@@message{"label":"看守Ｆ","target":"message"}
+	「ば、ばっかやろう、あんな有様の連中を出せる
+	　わけないだろ……！
+	　お、オレ、詰所から銃を持ってくる！」
+
+@@message{"faceFile":"","label":"看守Ｅ","voiceFile":"","target":"message"}
+	「ま、まてよ……！　消火栓……」
+
+@@se{"playCount":0,"ambient":false,"id":"kansyuStep1","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	そこにいた数人の看守たちは、もう火災にも、暴動の
+	手前までいっている囚人たちの騒ぎ、そのどちらにも
+	対処できないまま……。
+
+@@soundfade{"time":500,"volume":0,"target":"kansyuStep1"}
+	逃げるようにしてその場から走り去ってしまう。
+	そして――
+	煙で息苦しくなってきた通廊の何処かで、
+
+//;SE:鉄格子壊れる　騒ぎ
+@@se{"playCount":0,"ambient":false,"id":"hakai","volume":1,"file":"SE_A1_08143_a.mp3"}
+@@message{"target":"message"}
+	鉄格子が力任せに引き倒される音が響き渡る。
+	男たちの、人間のそれとは思えない叫び声や咆哮が
+	それに重なって、更に大きくなっていった――
+
+@@soundfade{"time":1000,"volume":0,"target":"Riot_Voice01"}
+@@soundfade{"time":500,"volume":0,"target":"hakai"}
+@@layervisible{"visible":false,"id":"message"}
+@@sestop{"id":"hakai"}
+@@soundfade{"time":1000,"volume":0,"target":"fire1"}
+@@soundfade{"time":1000,"volume":0,"target":"Riot_Voice01"}
+@@soundfade{"volume":0,"time":1000}
+//;※　火災のパターン　ここまで
+// →[prison07_01escape04:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

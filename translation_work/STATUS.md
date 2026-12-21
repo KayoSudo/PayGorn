@@ -1,3 +1,13 @@
+# Day 7 IN PROGRESS (after build 024)
+
+Day 7 (__prison07_*, escape route) — 69 sections, 1243 source blocks, ~688 voiced lines. Extracted with extract_batch_025.py (prison07_*_original/_blocks/_cmds.txt).
+Translated so far (translation_work/prison07_01escape01_ru_025.json): 26/26 blocks of __prison07_01escape01; check_layout_025.py: 0 issues.
+Remaining: escape02–escape30, MemPart sections, escape99_badend_hit, escape22 subs; then build (make_build_025.py from build_patch_024.py), verify, journals/menus, ZIP. Not built yet; build_patch_025 does not exist.
+Pending label: 看守Ｃ (guard C) needs label_map → «Надзиратель C» in the 025 generator (not yet added). Check 看守Ｄ etc. when they appear.
+Terms used: メヒコ野郎 → «мексикашка»; ジャンカルロ/ジャン → Джан/Джанкарло (approved); ジョシュア → Джошуа; ロイド → Ллойд.
+
+---
+
 # Current checkpoint — cumulative 024 COMPLETED / final verification passed
 
 024 built+verified programmatically (verify_patch_024.py: All final regression checks passed); NOT run in game (runtime_tested_024 false). Runtime020 still pending user feedback; 021–024 untested in game; only 004 wide profile explicitly approved.
