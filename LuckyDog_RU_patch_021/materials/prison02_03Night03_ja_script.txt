@@ -1,0 +1,549 @@
+//シーンID[ prison02_03Night03 ]
+// 雨のSEは前シーンからひきつづき
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;■夜間の囚人移送
+//;刑務所内のゴンザレスを始末するために、囚人を装って潜入を試みるバクシー一味。
+//;ついでに買収した看守を使ってＣＲ５の連絡員を騙し、指令書を奪う。
+//;背景:森の道路（夜、雨）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":false,"id":"Night03TruckIN01","volume":1,"file":"SE_Vehicle_0037.mp3"}
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	暗闇と雨、排気ガスの霧にかすむ中――
+	囚人を護送するトラックの車列は、マジソン刑務所に
+	向けてゆっくり、何度も止まりながらも進む。
+
+@@message{"target":"message"}
+	そのヘッドライトの閃光が連なる道路の傍らには、エ
+	ンジンが故障したり、ぬかるみにタイヤを取られ路肩
+	の茂みに突っ込んでしまったトラックが数台――
+
+@@se{"playCount":3,"ambient":false,"id":"Whistle_x3","volume":1,"file":"SE_B3_17586.mp3"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@message{"faceFile":"","label":"看守６","voiceFile":"","target":"message"}
+	「……こっちだ！　先頭車両、とまれ、よし……！
+	　青のランタンについていってくれ……！」
+
+@@message{"faceFile":"","label":"州兵１","voiceFile":"","target":"message"}
+	「あとで空荷のトラックを何台かよこしてくれよ！
+	　エンコしたポンコツどもはそいつらに引っぱり出さ
+	　せろ、俺たちの車じゃ無理だ」
+
+//;大事＝おおごと
+@@message{"faceFile":"","label":"看守６","voiceFile":"","target":"message"}
+	「わかってる！　それより……！
+	　脱落した車の見張りをしっかりやってくれ！
+	　クズどもに逃げられたりしたら大事だからな」
+
+@@soundfade{"time":500,"volume":0,"target":"Whistle_x3"}
+	誘導の看守、そして警備の州兵たちが投げるランタン
+	や懐中電灯の弱々しい閃光が揺れ、動いてゆく。
+	動けるトラックは、それについて進み……。
+
+@@message{"target":"message"}
+	故障や脱輪で動けなくなったトラックは路肩に置き去
+	りにされ、それを、まばらな数の州兵たちの影が遠巻
+	きに――いちおう、護衛をしていた。
+
+@@message{"target":"message"}
+	だが、数が少ない上に士気の低い州兵たちは囚人の護
+	送よりも、自分たちのポンチョの隙間から漏れてくる
+	忌々しい雨の方に気を取られていた。
+
+@@message{"target":"message"}
+	打ち捨てられたトラックの荷台、固く閉じられた幌の
+	内側では、冷たい湿気と暗闇にさらされたままの囚人
+	たちが気味の悪い咳をし、低くうめき――
+
+@@message{"target":"message"}
+	泥道で滑って、路肩を踏み越えて森の灌木の中まで
+	突っ込んでしまっていた――
+	そんな一台の擱座したトラック。
+
+@@message{"target":"message"}
+	運転手は他のトラックに乗って行ってしまい、遠巻き
+	に見張る州兵と、そしてマジソン刑務所から派遣され
+	てきた看守だけが警備するその車に――
+
+@@soundfade{"time":1000,"volume":0,"target":"Night03TruckIN01"}
+//;SE:雨　泥道を進む男たち
+
+@@se{"playCount":0,"ambient":false,"id":"CR5SPY_Step01","volume":1,"file":"SE_Footstep_0048.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	森の方から、低く抑えた幾つもの足音が近づく。
+	トラックの影で、おびえた獣のように身を縮こまらせ
+	ていた看守は――
+
+@@se{"playCount":0,"ambient":false,"id":"Guard7_GunSet","volume":0.75,"file":"SE_Weapon_0042.mp3"}
+@@soundfade{"time":250,"volume":0,"target":"CR5SPY_Step01"}
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「……。っ……、だ、誰……だ――」
+
+@@soundfade{"time":250,"volume":0,"target":"Guard7_GunSet"}
+	本物の怯えた動物のようにビクッとし、拳銃を握った
+	手と震える声を闇の中に向けた。
+	だが――警報のホイッスルを吹かない、その看守に、
+
+@@message{"faceFile":"","label":"連絡員１","voiceFile":"","target":"message"}
+	「……あんたが、そうか？　こっちは“先手”だ」
+
+@@message{"target":"message"}
+	闇の中から抑えた男の声が飛び、それにぎょっとした
+	看守も少し迷ってから、何かを答える。
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「……！　そ、そう、か。俺は……“後手”だ――」
+
+@@message{"target":"message"}
+	その符号に……一瞬、遅れて男たちが動く。
+
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+//;↓ＣＲ：５の連絡員。警戒しているものの、はめられているとは思わず、少し余裕。
+@@message{"faceFile":"","label":"連絡員１","voiceFile":"","target":"message"}
+	「あんたがそうか、遅れてすまんな。
+	　……ここは、あんただけか？」
+
+//;↓マフィアを裏切ってるんで内心ビクビク
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「あ、ああ、ああ。……その、俺だけ、だ。
+	　州兵どもは雨が嫌で車ン中に――
+	　……大丈夫、ハナシは聞いてる……」
+
+@@message{"faceFile":"","label":"連絡員２","voiceFile":"","target":"message"}
+	「手早くすまそうぜ。
+	　このトラックもすぐ動かすんだろ？
+	　――後ろを開けてくれ、お仲間がいるんだ」
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「わ、わかった。まってくれ――」
+
+//;SE:足音　鎖と鍵がガチャガチャ
+@@se{"playCount":0,"ambient":false,"id":"Guard7_Chain01","volume":1,"file":"SE_Misc_0018.mp3"}
+@@message{"target":"message"}
+	ずぶ濡れの看守は、雨が滴って小さな滝のように
+	なっているトラックの後部、幌を固く閉じている
+	鎖と鍵に、苦労して鍵を差し込み、開き――
+
+@@soundfade{"time":250,"volume":0,"target":"Guard7_Chain01"}
+@@se{"playCount":0,"ambient":false,"id":"Guard7_Unlock01","volume":1,"file":"SE_Misc_0021.mp3"}
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「あ、開けたぜ……」
+
+@@soundfade{"time":250,"volume":0,"target":"Guard7_Unlock01"}
+@@se{"playCount":0,"ambient":false,"id":"Truck_DoorOpen","volume":1,"file":"SE_Facilities_0015.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical03_hrz.png"}
+@@soundfade{"time":1500,"volume":0,"target":"Truck_DoorOpen"}
+@@soundfade{"time":1000,"volume":0.5,"target":"Rain01"}
+@@soundfade{"time":1000,"volume":0.5,"target":"Rain02"}
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.4,"y":-14,"flipX":false,"file":"gradation_01_rev.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"連絡員１","voiceFile":"","target":"message"}
+	「よし、また後で頼む。
+	　――大丈夫……俺たちだ、兄弟」
+
+@@message{"target":"message"}
+	森の闇から現れたトレンチコート姿の男たちは、縛め
+	を解かれたトラックの幌の奥に向かって、仲間である
+	ことを強調するかのようにイタリア語で低く、言う。
+
+@@message{"target":"message"}
+	その声に、
+
+//;↓ＣＲ：５連絡員を騙すため、緊張した感じで
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「……おう、待ってたぜ――」
+
+@@message{"target":"message"}
+	だらり垂れ下がった幌の奥、亀裂のような暗闇の中
+	から緊張した男のイタリア語が漏れた。
+	外にいた男たちは顔を見合わせ、頷き合う。
+
+@@message{"faceFile":"","label":"連絡員１","voiceFile":"","target":"message"}
+	「……よし」
+
+//;連絡員２:……。合言葉を頭のなかで再確認。
+@@message{"faceFile":"","label":"連絡員２","voiceFile":"","target":"message"}
+	「……。――フェラーラの大公はお元気か？」
+
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「チェルト、もちろん。
+	　だが、お世継ぎのことでお悩みだ」
+
+@@message{"faceFile":"","label":"連絡員１","voiceFile":"","target":"message"}
+	「……よし」
+
+@@se{"playCount":0,"ambient":false,"id":"SPY1_BagOpen","volume":1,"file":"SE_Action_0014.mp3"}
+@@message{"target":"message"}
+	トレンチコートの男たちは暗号を確かめ、頷き合うと
+	片方の男が持っていた革のバッグを開く。
+	そこから、薄いゴムで被覆された“包み”をとり出し――
+
+@@soundfade{"time":250,"volume":0,"target":"SPY1_BagOpen"}
+@@se{"playCount":0,"ambient":false,"id":"SPY1_Handover","volume":1,"file":"SE_Apparel_0002.mp3"}
+@@message{"faceFile":"","label":"連絡員１","voiceFile":"","target":"message"}
+	「これがそうだ。……頼むぞ。
+	　ムショの中とはハナシが付いている、所持品検査の
+	　前に、向こうで待機している散髪係がこれを――」
+
+@@soundfade{"time":250,"volume":0,"target":"SPY1_Handover"}
+@@message{"faceFile":"","label":"連絡員２","voiceFile":"","target":"message"}
+	「間違いなく、渡してくれ。
+	　オルトラーニ隊長に一刻も早くこの指令を届けない
+	　とまずい。俺たちだけじゃもう……」
+
+@@message{"target":"message"}
+	トレンチコートの男たち――
+	ＣＲ：５から派遣された、コーサ・ノストラの男、
+	二人。
+
+@@message{"target":"message"}
+	彼らは護送車の中の仲間に、任務を終えた安堵からか
+	少し饒舌な口調で、言葉を継ぎ……。
+
+@@message{"target":"message"}
+	“包み”を刑務所の中に向かう仲間に託したことで
+	安心していた二人は、全く、気づいていなかった――。
+
+//;SE:雨の音　ジャブと足音
+@@soundfade{"time":1000,"volume":0.7,"target":"Rain01"}
+@@soundfade{"time":1000,"volume":0.7,"target":"Rain02"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"Baxy_Step01","volume":0.4,"file":"SE_A5_01006.mp3"}
+@@wait{"force":false,"time":250}
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「……っ……、う…………」
+
+@@soundfade{"time":500,"volume":0,"target":"Baxy_Step01"}
+@@message{"target":"message"}
+	その二人の男の背後で――雨の中、看守がこっそりと、
+	懐中電灯のスイッチを切り、小さな灯りが消えたこと
+	に――。
+
+//;トラックの中の囚人に向かって
+@@message{"faceFile":"","label":"連絡員１","voiceFile":"","target":"message"}
+	「よし、あとは頼んだぞ」
+
+@@message{"faceFile":"","label":"連絡員２","voiceFile":"","target":"message"}
+	「行こう、州兵やポリどもが戻っ……　グ、ぇ……！」
+
+//;SE:水がはね散る　首の閉まる音
+
+@@se{"playCount":0,"ambient":false,"id":"SPY2_Spalash01","volume":1,"file":"SE_A5_13404.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"SPY2_Hangup","volume":1,"file":"SE_RBSE_0244.mp3"}
+@@message{"target":"message"}
+	――突然、トレンチコートの男の一人が、その影が
+	雨と闇の中、宙に浮いた。
+	バタバタッとその手足がもがくが、即座に、
+
+@@soundfade{"time":1000,"volume":0,"target":"SPY2_Spalash01"}
+@@soundfade{"time":500,"volume":0,"target":"SPY2_Hangup"}
+//;SE:首の骨折れる
+@@se{"playCount":0,"ambient":false,"id":"SPY2_BoneCrush","volume":1,"file":"SE_ld1_00258.mp3"}
+@@image{"file":"damage_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"SPY2_BoneCrush"}
+@@message{"faceFile":"","label":"連絡員２","voiceFile":"","target":"message"}
+	「……ぐ、げ――」
+
+@@message{"target":"message"}
+	気味の悪い音が闇の中に響き、宙吊りになった男は
+	ぐにゃりと手足を垂らす。
+	その仲間の有様に、もう一人の男は――
+
+@@message{"faceFile":"","label":"連絡員１","voiceFile":"","target":"message"}
+	「な……！　な、なん……！？」
+
+@@se{"playCount":0,"ambient":false,"id":"SPY1_Step03","volume":1,"file":"SE_A5_01006.mp3"}
+@@message{"target":"message"}
+	仲間が、一瞬のうちに死体にされて宙吊りになって
+	いるその有様に――男はうろたえ、後ずさりし……。
+
+@@soundfade{"time":500,"volume":0,"target":"SPY1_Step03"}
+@@message{"target":"message"}
+	そしてその目に、仲間の死体を、そのへし折られた首を
+	片手だけで掴んでぶら下げている怪物の姿を見てしまう。
+	その、樹のように背の高い怪物は……。
+
+//;このシーンのバクシーはゲーム中では？？？と表記
+//;キャラクターを隠すため、セリフは息などメインで
+//;静かに腕とか腹に力を込めて、ふんッ
+//; バクシーの名前開示まで？？？等
+
+//baxy_0001.mp3：音がアレなのでカット
+//message{"label":"？？？","voiceFile":"","target":"message"}
+//「――……」
+
+@@message{"faceFile":"","label":"連絡員１","voiceFile":"","target":"message"}
+	「ぐ……！？　こ、このぉ……！　――ぶ……！」
+
+@@se{"playCount":0,"ambient":false,"id":"SPY1_Hangup","volume":1,"file":"SE_LF_0015.mp3"}
+	マフィアが銃を抜くよりも速く――
+	そのひどく背の高い怪物は、立ち上がった蛇といった
+	雰囲気のその男は、残っていた男もつかみ上げ、
+
+@@soundfade{"time":250,"volume":0,"target":"SPY1_Hangup"}
+//;SE:ガッシと首を捕まれ　ぼきりん
+
+@@se{"playCount":0,"ambient":false,"id":"BoneCrush","volume":1,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"damage_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	――二人の屈強な男を、手腕と握力だけで絞首刑にした
+	その怪物じみた男は……。
+	両手の死体を、つまらなさそうに茂みの中に放り捨てた。
+
+@@soundfade{"time":250,"volume":0,"target":"BoneCrush"}
+@@se{"playCount":0,"ambient":false,"id":"SPY1_Down","volume":1,"file":"SE_Action_0008.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「……！　ひ、っ……ひ、ひいい……」
+
+@@soundfade{"time":1000,"volume":0,"target":"SPY1_Down"}
+	だが……その怪物は、泥沼の中にうずくまっている
+	看守などどうでも良さげに――
+	ベッと、雨を舐めてしまったツバを吐き捨てる。
+
+@@se{"playCount":0,"ambient":false,"id":"GDMamber_TouchDown","volume":1,"file":"SE_Footstep_0033b.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"GDMamber_TouchDown_Splash","volume":1,"file":"SE_A5_13404.mp3"}
+	その怪物じみた男の前に、トラックの幌をかき分けた
+	囚人服の男たちが荷台から飛び降りる。
+	凶悪、そして屈強な顔と体つきの囚人たちは、
+
+@@soundfade{"time":1000,"volume":0,"target":"GDMamber_TouchDown"}
+@@soundfade{"time":1000,"volume":0,"target":"GDMamber_TouchDown_Splash"}
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_01_black_filter.png"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「ハッ、あっさり引っかかりやがって。
+	　マヌケなイタ公どもが！」
+
+@@message{"faceFile":"","label":"囚人Ｃ","voiceFile":"","target":"message"}
+	「……ハハッ、兄貴ぃ、待ってましたぜ」
+
+@@message{"target":"message"}
+	囚人たちは、彼らの前の、ひどく背の高い屈強な男に
+	頭を下げ、にやり凶悪な笑みを見せる。
+	その囚人たちのひとりが――
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「た……たす、けてくれ……」
+
+@@message{"faceFile":"","label":"囚人Ｃ","voiceFile":"","target":"message"}
+	「殺しゃあしねえよ。
+	　このあとも打ち合わせ通りにキッチリやれば、な」
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「……う、ぅ……ぐ、わ……わかって、る」
+
+@@message{"target":"message"}
+	ギャングたちの内通者――つまらないカネと脅迫で
+	言いなりにされていた看守ががくり俯くと、
+
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「――兄貴、おつかれさまです……！」
+
+@@message{"faceFile":"","label":"囚人Ｃ","voiceFile":"","target":"message"}
+	「まってましたぜ、兄貴――」
+
+@@message{"target":"message"}
+	開きかけていたトラックの幌から、まだ数人の囚人
+	たちが灌木の中に飛び降りる。
+
+@@message{"target":"message"}
+	そして、先程打ち捨てられたマフィアたちが残して
+	いった“包み”を――
+
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「兄貴、こいつが例の……」
+
+@@message{"target":"message"}
+	囚人服姿のギャングたち、ＧＤ――グレイブ・ディガー
+	の恐ろしい風貌の男たちは、マフィア・ＣＲ：５から
+	奪った包みを、背の高い怪物じみた男に渡す。
+
+//message{"label":"？？？","voiceFile":"baxy_0002.mp3","target":"message"}
+//「……ン？」
+
+@@se{"playCount":0,"ambient":false,"id":"Tear_Mail1","volume":0.6,"file":"SE_Apparel_0011.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Tear_Mail1"}
+	その怪物じみた男は――ゴム引きの包みに、暗闇の中で、
+	そこだけぽっかり別の穴が開いたような両の目を向け……。
+	大きな手で、その包みをあっさり引き裂く。
+
+@@message{"target":"message"}
+	ゴム引きの中から、ビロードの包み布が、そして……。
+	闇の中で輝くような、目が覚めるような真紅の紙の束が
+	姿を現し――
+
+@@message{"target":"message"}
+	そのひとつが、怪物の歯にさらわれる。
+
+//;SE:紙がバリバリ
+@@se{"playCount":0,"ambient":false,"id":"Tear_Mail2","volume":0.7,"file":"SE_B9_07097.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Tear_Mail2"}
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「……あ。……あ、あの、それ――
+	　例のタレコミがあった、マフィアどもの指令です、
+	　そいつを急い……。あ……」
+
+@@message{"target":"message"}
+	ギャングの一人が、慌てたように声を漏らすが……。
+	怪物じみた男は全く意にせず、ひとつの紙束を歯で
+	引き裂いて、雨の滝の中で破るように広げる。
+
+//;↓なんだ？　をかすれた声の雰囲気で
+@@message{"label":"？？？","voiceFile":"baxy_0003.mp3","target":"message"}
+	「……ん、だ？　こりゃ」
+
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「あ、あの、それ……兄貴……。
+	　オヤジんところに、そのまま持ってけって――
+	　……中、見ちゃうとまずいんじゃ？」
+
+@@message{"faceFile":"","label":"囚人Ｃ","voiceFile":"","target":"message"}
+	「……あの、兄貴……イタリア語分かるんですか？」
+
+//;↓バクシーのここのセリフは、低くうなってる雰囲気で
+//;このシーンではキャラクターを？？のままぼかします
+@@message{"label":"？？？","voiceFile":"baxy_0004.mp3","target":"message"}
+	「……ダツ、ゴク　……ボス――だと？」
+
+@@message{"faceFile":"","label":"囚人Ｃ","voiceFile":"","target":"message"}
+	「――その、それ、いったい何が……書いて？」
+
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「ば、ばか……！　知らねぇほうがイイ――」
+
+@@message{"target":"message"}
+	ギャングたちがハッとし、目の前で首を傾げている
+	怪物とはこれ以上関わらないよう、顔をうつむかせ
+	る。
+
+//;↓バクシーのここのセリフは、低くうなってる雰囲気で
+//;このシーンではキャラクターを？？のままぼかします
+@@message{"label":"？？？","voiceFile":"baxy_0005.mp3","target":"message"}
+	「……？　ボス……？　譲る……？
+	　……！！　ハ！　そうか――」
+
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「……え、兄貴……？」
+
+@@message{"target":"message"}
+	……ひとり、何かを悟ったようなその巨体の男は、
+	手にしていたぐしょ濡れの赤い手紙を――
+	もう興味を失った紙クズのように囚人たちに渡す。
+
+@@message{"label":"？？？","voiceFile":"baxy_0006.mp3","target":"message"}
+	「……行け」
+
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「は、はい……！　――おう、行け！」
+
+@@se{"playCount":0,"ambient":false,"id":"Baxy_Ware","volume":1,"file":"SE_LF_0013.mp3"}
+	トラックの外に出て控えていた兵隊が、他よりも大柄
+	なその男が――彼より背の高いその怪物にガバっと頭
+	を下げ、自分の着ていた囚人服の上着を脱いで手渡す。
+
+@@soundfade{"time":250,"volume":0,"target":"Baxy_Ware"}
+@@se{"playCount":0,"ambient":false,"id":"GDGang_Step1","volume":0.6,"file":"SE_S182-51.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"GDGang_Step1"}
+	そして――囚人服の代わりに、破られた包みを持った
+	そのギャングはもう後ろも振り返らずに雨と夜闇の中
+	を走り去っていった。
+
+@@sestop{"id":"GDGang_Step1"}
+@@message{"label":"？？？","voiceFile":"baxy_0007.mp3","target":"message"}
+	「……おい」
+
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「はい、ハイッ！　兄貴――」
+
+@@se{"playCount":0,"ambient":false,"id":"Baxy_Jump","volume":1,"file":"SE_LF_0015.mp3"}
+	手下の囚人服を着たその怪物じみた男は……。
+	雨でびしょ濡れの巨体を、意外なほどの身軽さでひる
+	がえすと、一瞬でトラックの荷台に飛び乗り消える。
+
+@@soundfade{"time":250,"volume":0,"target":"Baxy_Jump"}
+//;わかってんな？:確認ではなく脅しの意味合い
+@@message{"faceFile":"","label":"囚人Ｃ","voiceFile":"","target":"message"}
+	「よし……。――おい、お前。
+	　あとは手筈通りにやれ。わかってんな？」
+
+@@message{"label":"看守７","target":"message"}
+	「あ……あ、ああ。わかってる……。
+	　そ、それより……本当に、カネは大丈夫なんだろうな。
+	　借金は、ほんとうに――」
+
+@@message{"label":"囚人Ｃ","target":"message"}
+	「テメェがきっちり、言うとおりにしてたらな。
+	　――てめえの女房やガキなんぞ売り飛ばしたって
+	　鼻紙にもならねえんだ、しっかりやれよ」
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「う、う……。わ、わかって、る……」
+
+@@se{"playCount":0,"ambient":false,"id":"Truck_DoorClose","volume":1,"file":"SE_Facilities_0044.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf04_cylindrical04_hrz.png"}
+@@soundfade{"time":1000,"volume":0,"target":"Truck_DoorClose"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":750,"volume":0.9,"target":"Rain01"}
+@@soundfade{"time":750,"volume":0.9,"target":"Rain02"}
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_01_black_filter.png"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	――買収されていた看守は、囚人たちがトラックの
+	荷台に“人数通り”収まったことを確かめ……。
+	幌を閉じ、震える手で鎖と錠を固く閉じる。
+
+@@soundfade{"time":1000,"volume":0,"target":"Truck_DoorClose"}
+@@se{"playCount":0,"ambient":false,"id":"Night03TruckIN_Last","volume":1,"file":"SE_Vehicle_0037.mp3"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	その擱座したトラックに、牽引に来た別のトラックの
+	ヘッドライトの閃光がチラチラと差し、どす黒い森の
+	中にその影を浮かび上がらせていた。
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「……う、う……！　――おーい、こっちだ！」
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":1500,"volume":0,"target":"Night03TruckIN_Last"}
+// →[prison03_01AM01:]
+@@soundfade{"time":1500,"volume":0,"target":"Rain01"}
+@@soundfade{"time":1500,"volume":0,"target":"Rain02"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@sestop{}
+@@wait{"force":false,"time":1500}
+// END
+//■□■□■□■□■□■□■□■□■
+//　ここまで体験版
+//■□■□■□■□■□■□■□■□■

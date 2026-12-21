@@ -1,0 +1,22 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"prison04_02PM05_canteen_ep02"},"global":false}
+// ☆フラグ操作
+@@params{"randomFlg":false,"parameter":{"Flag_P_Gonzalez_02":"=1"},"global":false}
+// ▼▼[prison04_02PM05_canteen_ep02]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__prison04_02PM05_canteen_ep02"}
+// ▼ラッキー値変動
+@@params{"randomFlg":false,"parameter":{"LuckyPoint":"-10"},"global":false}
+@@call{"clearAfter":false,"id":"__LuckyProcess"}
+// ▼条件分岐
+
+//ボブと知り合い？ON
+@@if{"query":[{"value":1,"name":"Flag_P_Gonzalez_01","exp":"=="}],"type":"or"}
+@@call{"id":"__prison04_02PM05_canteen_ep02_01on_01_CTRL","clearAfter":true}
+//ボブと知り合い？OFF
+@@else
+@@call{"id":"__prison04_02PM05_canteen_ep02_02off_CTRL","clearAfter":true}
+@@endif
+// ▽分岐
+// selectlabel{"label":"＜P_Gonzalez_01 == ON＞","call":"__prison04_02PM05_canteen_ep02_01on_01_CTRL"}
+// selectlabel{"label":"＜P_Gonzalez_01 == OFF＞","call":"__prison04_02PM05_canteen_ep02_02off_CTRL"}

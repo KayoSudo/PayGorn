@@ -1,0 +1,142 @@
+//シーンID[ prison04_02PM05_canteen_ep02_01on_01 ]
+//;画面・演出は共通ルートから引き続き
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@message{"faceFile":"26_fa_gonz_0_1_0_1_0.png","label":"Гонсалес","voiceFile":"gonz_0041.mp3","target":"message"}
+	«Ну и кто тебе о нас рассказал?»
+
+@@message{"faceFile":"01_fa_gian_2_0_1_3_4_2_0.png","label":"Джан","voiceFile":"gian_0446.mp3","target":"message"}
+	«А-а… Брат… по имени Боб».
+
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"","label":"Заключённый 42","voiceFile":"","target":"message"}
+	«Боб?!
+	Пф-ф, ха-ха-ха!»
+
+@@message{"faceFile":"","label":"Заключённый 43","voiceFile":"","target":"message"}
+	«Ха! Лысый тоже теперь
+	в старшие братья выбился!
+	С мафиозной шпаной
+
+@@message{"faceFile":"","label":"Заключённый 43","voiceFile":"","target":"message"}
+	отличная парочка будет!»
+
+//;SE:笑い声
+@@message{"target":"message"}
+	Бандиты отсмеялись.
+	Гонсалес махнул рукой,
+	словно моё представление
+
+@@message{"target":"message"}
+	ему уже наскучило.
+	И сказал…
+
+@@message{"faceFile":"26_fa_gonz_0_0_0_0_0.png","label":"Гонсалес","voiceFile":"gonz_0042.mp3","target":"message"}
+	«Повезло тебе, щенок. Джан, да?
+	Ты здесь на самом дне. Ниже собаки, сопляк.
+	Это ты понимаешь?»
+
+@@message{"faceFile":"26_fa_gonz_0_2_0_1_0.png","label":"Гонсалес","voiceFile":"gonz_0043.mp3","target":"message"}
+	«Будешь работать под началом вон того лысого тормоза.
+	Справишься — оставлю в живых.
+	Понял? А теперь вали. Мешаешь».
+
+@@message{"faceFile":"01_fa_gian_2_0_4_4_4_2_0.png","label":"Джан","voiceFile":"gian_0459.mp3","target":"message"}
+	«Д-да! Спасибо, босс! Спасибо!..»
+
+@@se{"playCount":0,"ambient":false,"id":"ugoku1","volume":1,"file":"SE_LF_0009.mp3"}
+@@message{"faceFile":"26_fa_gonz_0_1_0_0_0.png","label":"Гонсалес","voiceFile":"gonz_0044.mp3","target":"message"}
+	«А, ещё одно».
+
+@@soundfade{"time":250,"volume":0,"target":"ugoku1"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	Сначала прогнал,
+	а теперь ещё разговор?
+	Изображаю искренний испуг
+
+@@message{"target":"message"}
+	и слушаю.
+
+@@message{"faceFile":"26_fa_gonz_0_1_0_0_0.png","label":"Гонсалес","voiceFile":"gonz_0045.mp3","target":"message"}
+	«Знаешь, зачем я держу вонючего лысого Боба?
+	Этого бесполезного тормоза?»
+
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_0.png","label":"Гонсалес","voiceFile":"gonz_0046.mp3","target":"message"}
+	«Такого придурка хоть сейчас прикончи — не жалко.
+	Потери никакой.
+	Зато другим будет наука».
+
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_0.png","label":"Гонсалес","voiceFile":"gonz_0047.mp3","target":"message"}
+	«Старайся, чтобы с тобой так не вышло.
+	Понял, макаронник?»
+
+@@se{"playCount":0,"ambient":false,"id":"dogeza1","volume":1,"file":"SE_Action_0008.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"gradation_01_rev.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@soundfade{"time":1000,"volume":0,"target":"dogeza1"}
+@@message{"faceFile":"01_fa_gian_2_0_1_1_6_2_0.png","label":"Джан","voiceFile":"gian_0447.mp3","target":"message"}
+	«И-и-и!.. П-поня… понял…»
+
+@@message{"target":"message"}
+	Съёживаюсь от страха.
+	А в глубине живота
+	такое облегчение…
+
+@@message{"target":"message"}
+	Есть!
+	Сработало!..
+
+@@message{"target":"message"}
+	Поганая лысая горилла.
+	Всё-таки пролез
+	на самое дно её шайки.
+
+@@message{"target":"message"}
+	Да я сейчас
+	даже лысого Боба
+	расцеловать готов.
+
+@@message{"faceFile":"","label":"Заключённый 44","voiceFile":"","target":"message"}
+	«Вали, помидорник.
+	Пойдёшь… ну, хоть
+	вход покарауль».
+
+@@se{"playCount":0,"ambient":false,"id":"ugoku2","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+@@soundfade{"time":250,"volume":0,"target":"ugoku2"}
+	Кланяюсь,
+	для виду бросаю
+	тоскливый взгляд на объедки.
+
+@@message{"target":"message"}
+	И выхожу
+	из столовой.
+
+@@soundfade{"volume":0,"time":1500}
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Вроде получилось?..
+
+@@params{"randomFlg":false,"parameter":{"Memo_Prison_Flag_P_Gonzalez_02_prison04_02PM05_canteen_ep02_01on_01":"‐${DayPrison}${ActionPrison}食堂：ゴンザレス一味に潜入"},"global":false}
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+	Теперь бы поскорее
+	улучить момент
+	и добраться до той камеры…
+
+@@message{"target":"message"}
+	Узнать, жив ли ещё
+	мой козырь…
+
+// →[prison04_02PM05_canteen_ep02_01on_02:]
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

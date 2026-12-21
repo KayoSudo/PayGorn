@@ -1,0 +1,98 @@
+//シーンID[ prison04_01AM02_canteen_ep01_03 ]
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+	Лысая лампочка
+	ещё хвасталась,
+	когда…
+
+@@message{"faceFile":"","label":"Заключённый 43","voiceFile":"","target":"message"}
+	«Босс скоро вернётся.
+	Пора к встрече готовиться».
+
+@@message{"faceFile":"","label":"Заключённый 42","voiceFile":"","target":"message"}
+	«Ага. Надеюсь,
+	всё прошло как надо».
+
+@@message{"target":"message"}
+	В глубине столовой
+	зашевелились бандиты.
+	Перекликаются ленивыми,
+
+@@message{"target":"message"}
+	недовольными голосами.
+	Боб вдруг стал похож
+	на высохшего червяка.
+
+@@message{"target":"message"}
+	Пора.
+	Задержусь —
+	добром не кончится.
+
+@@message{"faceFile":"01_fa_gian_3_0_3_0_0_0_0.png","label":"Джан","voiceFile":"gian_0418.mp3","target":"message"}
+	«Ой… Брат, я пойду!
+	Ещё загляну поздороваться!»
+
+@@message{"faceFile":"29_fa_bob_0_2_0_0_1.png","label":"Боб","voiceFile":"bob_0036.mp3","target":"message"}
+	«Д-да! Иди… Скорей иди!»
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_Footstep_0011.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+	Боб прогоняет меня,
+	точно бродячего пса.
+	Сам встаёт перед баррикадой
+
+@@message{"target":"message"}
+	будто в шеренгу,
+	один-одинёшенек.
+	Трясётся перед бандитами.
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Ну и что за карта
+	мне выпала? Счастливая,
+	с которой я выиграю?
+
+@@message{"target":"message"}
+	Или дрянь, которая
+	всю удачу вытянет?
+	А может…
+
+@@message{"target":"message"}
+	Так или иначе,
+	один кон я пережил.
+	Теперь есть выход
+
+@@message{"target":"message"}
+	на шайку Гонсалеса.
+	Через этого дурака
+	можно узнать ещё больше…
+
+@@params{"randomFlg":false,"parameter":{"Memo_Prison_Flag_P_prison04_02PM02_on_01":"‐${DayPrison}${ActionPrison}食堂：ゴンザレス一味に接触"},"global":false}
+@@message{"target":"message"}
+	Отлично.
+	Быстро шагаю по коридору.
+	Будто надзиратель позвал
+
+@@message{"target":"message"}
+	и я спешу
+	к месту работы…
+
+// →[prison04_02PM01_intro01:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

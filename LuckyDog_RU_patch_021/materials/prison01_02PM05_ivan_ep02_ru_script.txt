@@ -1,0 +1,353 @@
+//シーンID[ prison01_02PM05_ivan_ep02 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+//;SE:大きな缶がこすれる
+
+@@message{"target":"message"}
+	Здравствуйте, я Джанкарло,
+	новенький холлман.
+	Холлманы могут сравнительно свободно
+
+@@message{"target":"message"}
+	передвигаться по тюрьме.
+
+@@message{"target":"message"}
+	Ну, это на словах.
+	В идеале.
+	А на деле…
+
+@@message{"target":"message"}
+	Нас, четверых мелких холлманов,
+	погнали носить воду зэкам
+	на наружную рабочую площадку.
+
+@@message{"target":"message"}
+	Кто-то там вроде
+	падает от обезвоживания.
+
+@@message{"target":"message"}
+	Наверняка кого-то тоже
+	по ошибке отправили
+	на работы без еды.
+
+@@message{"target":"message"}
+	Хотя эта жалкая капля воды
+	вряд ли поможет…
+
+//;場所移動
+//;背景:刑務所/スクラップ置場（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+	Мы тащим бидоны
+	к горе автомобильного лома.
+
+@@message{"target":"message"}
+	Его привёз тот ночной поезд
+	вместе с прочими грузами
+	и заключёнными.
+
+@@message{"target":"message"}
+	Осень, а солнце палит
+	вовсю. Под ним зэки,
+	как поджаренные букашки,
+
+@@message{"target":"message"}
+	еле шевелятся,
+	ковыряясь в грудах железа
+	на принудительных работах.
+
+@@message{"target":"message"}
+	Игрушечными инструментами
+	и голыми руками
+	их заставляют обдирать машины:
+
+@@message{"target":"message"}
+	снимать шины, сиденья —
+	всё неметаллическое.
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Надзиратель 6","voiceFile":"","target":"message"}
+	«Заключённые! Перерыв по группам.
+	Получите воду.
+	Стройся по порядку!»
+
+@@message{"target":"message"}
+	Услышав зверский окрик,
+	зэки, шатаясь,
+	отходят от железного лома…
+
+@@message{"target":"message"}
+	Ради крохотной кружки воды
+	смирно становятся в очередь,
+	как овцы.
+
+@@message{"target":"message"}
+	На всех-то не хватит…
+
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«Холлман! Потом придёшь
+	за этими бидонами».
+
+@@message{"faceFile":"01_fa_gian_2_0_4_3_3_0_0.png","label":"Джан","voiceFile":"gian_0152.mp3","target":"message"}
+	«Понятно, начальник!»
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	Кланяюсь и отхожу.
+	А мне всё ещё везёт!
+	Немного свободного времени есть.
+
+@@message{"target":"message"}
+	И ещё…
+
+@@message{"target":"message"}
+	Вот он!
+	Здесь как раз работает
+	группа с этажа Ивана.
+
+@@message{"target":"message"}
+	Я слоняюсь вокруг,
+	высматривая его…
+
+//;イヴァン登場　囚人服
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_1_0_0_0_1_0.png","label":"Иван","voiceFile":"ivan_0046.mp3","target":"message"}
+	«А? Смотрю — кто это? Опять ты, чёрт».
+
+@@message{"target":"message"}
+	Он тоже замечает меня.
+	Стоит над разобранной машиной
+	с ржавым разводным ключом.
+
+@@message{"faceFile":"01_fa_gian_2_0_12_0_6_0_0.png","label":"Джан","voiceFile":"gian_0153.mp3","target":"message"}
+	«Там воду раздают. Не пойдёшь?»
+
+@@message{"faceFile":"06_fa_ivan_4_0_0_3_3_0_0.png","label":"Иван","voiceFile":"ivan_0047.mp3","target":"message"}
+	«Не пори чушь. Здешнюю сырую воду пить опасно.
+	Я тут подыхать не собираюсь, чёрт возьми».
+
+@@message{"faceFile":"01_fa_gian_1_0_0_1_3_0_0.png","label":"Джан","voiceFile":"gian_0154.mp3","target":"message"}
+	«О-о. А ты привереда, оказывается».
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@message{"target":"message"}
+	Оглядываюсь.
+	Застукают за болтовнёй
+	вместо работы — плохо будет…
+
+@@message{"target":"message"}
+	Но с места, где раздают воду,
+	нас не видно.
+	Очень удобно.
+
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@message{"faceFile":"06_fa_ivan_1_0_0_0_0_0.png","label":"Иван","voiceFile":"ivan_0048.mp3","target":"message"}
+	«Лучше скажи, чего припёрся?»
+
+@@message{"faceFile":"01_fa_gian_1_0_0_5_3_0_0.png","label":"Джан","voiceFile":"gian_0155.mp3","target":"message"}
+	«Да так. Думал,
+	может, ты чего-нибудь новенького узнал».
+
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_3_0_6_1_1_0_0.png","label":"Иван","voiceFile":"ivan_0049.mp3","target":"message"}
+	«Дурак? Новости так быстро не появляются!
+	И вообще… Ты же рядовой солдат!»
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":true,"id":"GDStep1","volume":0,"file":"SE_Footstep_0033.mp3"}
+@@soundfade{"time":500,"volume":1,"target":"GDStep1"}
+@@wait{"force":false,"time":500}
+//;↓ラスタマン風のファンキーなＧＤギャングさん
+@@message{"faceFile":"","label":"Заключённый 12","voiceFile":"","target":"message"}
+	«Эй, братан».
+
+@@soundfade{"time":500,"volume":0,"target":"GDStep1"}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_4_0_0_4_4_0_0.png","label":"Иван","voiceFile":"ivan_0050.mp3","target":"message"}
+	«А?»
+
+@@message{"faceFile":"","label":"Заключённый 12","voiceFile":"","target":"message"}
+	«Вон в том разбитом “Форде”,
+	под сиденьем, журналы с воли нашёл.
+	Давай к нам, почитаем».
+
+@@image{"file":"06_st_ivan_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_1_0_1_0_1_0.png","label":"Иван","voiceFile":"ivan_0051.mp3","target":"message"}
+	«Тьфу, как малолетки, дорвавшиеся до порнухи…
+	Ладно, потом подойду. Спасибо».
+
+@@message{"faceFile":"","label":"Заключённый 12","voiceFile":"","target":"message"}
+	«Эй, ты, белая лягушка».
+
+@@message{"faceFile":"01_fa_gian_2_0_10_4_3_2_0.png","label":"Джан","voiceFile":"gian_0156.mp3","target":"message"}
+	«А?.. Чего?»
+
+@@message{"faceFile":"","label":"Заключённый 12","voiceFile":"","target":"message"}
+	«Ты у Ивана в подручных?
+	Тогда и ты заходи почитать.
+	Там такие сисястые красотки!»
+
+@@soundfade{"volume":0,"time":1000}
+	Бормочу что-то в ответ…
+	Ох!..
+	Этот чернокожий,
+
+@@message{"target":"message"}
+	кажется, с Карибов…
+	А на его устрашающем кулаке
+	красуется татуировка GD!
+
+@@se{"playCount":0,"ambient":true,"id":"GDStep2","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"GDStep2"}
+	Он из GD?!
+	Пока я глазею на внезапно
+	возникшего представителя врага,
+
+@@message{"target":"message"}
+	тот уходит,
+	покачивая головой.
+
+@@layervisible{"visible":false,"id":"message"}
+@@sestop{"id":"GDStep2"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"01_fa_gian_2_0_1_2_7_2_0.png","label":"Джан","voiceFile":"gian_0157.mp3","target":"message"}
+	«Эй, Иван! Тот тип… Он же бандит!
+	Из тех, с кем у нас в Дайване война!»
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_3_0_6_1_0_0_0.png","label":"Иван","voiceFile":"ivan_0052.mp3","target":"message"}
+	«А? Этот? Мелкая сошка из GD.
+	И что с того?»
+
+@@message{"faceFile":"01_fa_gian_2_0_1_0_6_2_0.png","label":"Джан","voiceFile":"gian_0158.mp3","target":"message"}
+	«Но это же… опасно, нет?
+	Дружить с ним, называть “братом”…
+	Ты ведь капо CR:5, как-никак».
+
+@@sound{"volume":1,"file":"BGM_02.mp3"}
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"06_fa_ivan_2_0_3_2_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0053.mp3","target":"message"}
+	«Не “ты”, а “дядюшка”, придурок!
+	И что с того, что я вожусь с GD?»
+
+@@message{"faceFile":"01_fa_gian_2_0_1_4_5_2_0.png","label":"Джан","voiceFile":"gian_0159.mp3","target":"message"}
+	«Да нельзя же. При нынешних делах…
+	Твоё положение…»
+
+@@message{"target":"message"}
+	Я не настолько храбр…
+	вернее, глуп, чтобы ляпнуть
+	ему в лицо слово «предательство».
+
+@@message{"target":"message"}
+	Но что он творит?..
+
+@@message{"target":"message"}
+	Панибратствовать
+	с бандитами врага…
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_2_0_3_3_1_0_0_0.png","label":"Иван","voiceFile":"ivan_0054.mp3","target":"message"}
+	«Слушай, будешь бросаться, как дворняга,
+	на каждого, кто из другой банды, —
+	вся тюрьма тебе врагом станет!»
+
+@@message{"faceFile":"06_fa_ivan_4_0_0_3_1_0_0.png","label":"Иван","voiceFile":"ivan_0055.mp3","target":"message"}
+	«Пусть GD, но здесь-то мы друг друга не режем.
+	А знакомство — это и сведения, и всякая польза.
+	Или я не прав, болван?»
+
+@@message{"faceFile":"06_fa_ivan_4_0_4_4_1_0_0.png","label":"Иван","voiceFile":"ivan_0056.mp3","target":"message"}
+	«Сам же просил новости разузнать!
+	Или что? У тебя свои связи среди зэков из GD?
+	А?»
+
+@@message{"target":"message"}
+	…
+
+@@message{"target":"message"}
+	Совершенно справедливо-с.
+
+@@message{"target":"message"}
+	До сих пор я ради спокойной жизни
+	нарочно не связывался
+	с заключёнными из GD.
+
+@@message{"target":"message"}
+	И это вышло боком…
+	Как обидно: Иван читает мне нотации
+	и ведь прав!
+
+@@image{"file":"06_st_ivan_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_4_0_2_1_4_0_0.png","label":"Иван","voiceFile":"ivan_0057.mp3","target":"message"}
+	«Ладно. Перетру с его компанией.
+	Может, со стороны GD что-нибудь выяснится
+	про весь этот переполох».
+
+@@message{"faceFile":"01_fa_gian_3_0_4_0_7_1_0.png","label":"Джан","voiceFile":"gian_0160.mp3","target":"message"}
+	«Ты только не увлекайся. Я-то ладно…
+	А увидит такое Бернардо — плохо тебе будет».
+
+@@message{"faceFile":"06_fa_ivan_3_0_2_1_5_0_0.png","label":"Иван","voiceFile":"ivan_0058.mp3","target":"message"}
+	«Плевать мне. Или ты что?
+	Сам накапать собрался?»
+
+@@message{"faceFile":"01_fa_gian_1_0_4_1_3_0_0.png","label":"Джан","voiceFile":"gian_0161.mp3","target":"message"}
+	«…Дурак».
+
+@@image{"file":"06_st_ivan_prison_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"06_fa_ivan_3_0_1_0_3_1_0.png","label":"Иван","voiceFile":"ivan_0059.mp3","target":"message"}
+	«Что ты вякнул?!»
+
+@@se{"playCount":0,"ambient":true,"id":"END_GianStep1","volume":1,"file":"SE_Footstep_0031.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@soundfade{"time":2500,"volume":0,"target":"END_GianStep1"}
+	Мой шёпот он отлично расслышал.
+	Оставляю его злиться
+	и торопливо удираю.
+
+@@message{"target":"message"}
+	Сведения от GD, конечно,
+	очень пригодятся. Но…
+
+@@message{"target":"message"}
+	Что он творит-то?..
+
+//;ここまで
+// →[prison01_03Night:]
+@@soundfade{"time":1000,"volume":0,"target":"END_GianStep1"}
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

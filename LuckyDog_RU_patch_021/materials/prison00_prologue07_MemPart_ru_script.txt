@@ -1,0 +1,293 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@image{"file":"BG01_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//
+@@message{"target":"message"}
+	А вот и ещё один господин начальник.
+	Так сказать, дядюшка пожаловал.
+
+//;ルキーノ囚人服　登場
+//;EV▽▽▽
+//;bad_ev017
+@@sound{"volume":1,"file":"BGM_04.mp3"}
+@@image{"file":"bad_ev017_prison00_prologue07.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"up_down.png"}
+@@message{"label":"Лукино","voiceFile":"luchino_0001.mp3","target":"message"}
+	«Эх… Ну и кислая у тебя физиономия, Бернардо.
+	Иван, подвинься».
+
+@@message{"label":"Иван","voiceFile":"ivan_0014.mp3","target":"message"}
+	«Что, ты тоже… здесь жрать собрался?»
+
+@@message{"target":"message"}
+	На нём, конечно, тоже тюремная роба.
+	Но сам он ещё крупнее Бернардо.
+	Широченная грудь, прямая спина…
+
+@@message{"target":"message"}
+	И главное, что бросается в глаза, —
+	рыжие волосы и большой рот.
+
+@@message{"target":"message"}
+	В общем, красавчик.
+	Самый что ни на есть мафиози.
+
+@@message{"target":"message"}
+	Кажется, этот капо заправляет
+	в Дайване кварталами красных фонарей
+	и торговлей спиртным.
+
+@@message{"target":"message"}
+	Э-э…
+	Как же его зовут-то?
+
+@@message{"label":"Лукино","voiceFile":"luchino_0002.mp3","target":"message"}
+	«Два капо сидят, сдвинув головы. Вот я и подумал:
+	может, до вас какие-нибудь дельные новости дошли».
+
+//;EVここまで▲▲▲
+//;SE:座る
+@@image{"file":"BG01_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@wait{"force":false,"time":250}
+@@image{"file":"eraser.png","flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+@@se{"playCount":0,"ambient":false,"id":"LuchinoSTDWN","volume":1,"file":"SE_Action_0008.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"ChairSCRM","volume":1,"file":"SE_Fantasy_0029.mp3"}
+	Здоровяк усаживается,
+	и стул скрипит так, будто молит о пощаде.
+	Но всё-таки выдерживает.
+
+@@message{"target":"message"}
+	Красавчик откусывает рыхлый хлеб
+	своим здоровенным ртом.
+
+@@soundfade{"time":500,"volume":0,"target":"LuchinoSTDWN"}
+@@soundfade{"time":500,"volume":0,"target":"ChairSCRM"}
+@@message{"faceFile":"04_fa_luchino_4_0_0_0_2_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0003.mp3","target":"message"}
+	«Ну, что-нибудь есть?»
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_3_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0007.mp3","target":"message"}
+	«Пока ничего особенного…
+	Сегодня после обеда у меня встреча с адвокатом.
+	Тогда и…»
+
+@@message{"target":"message"}
+	На этих словах Бернардо прерывается…
+
+//;↓背後の名もない部下に。
+@@message{"faceFile":"03_fa_bernardo_3_0_1_0_3_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0008.mp3","target":"message"}
+	«Прошу тебя».
+
+@@message{"target":"message"}
+	Это он тихо приказал зэку из CR:5,
+	который стоял у него за спиной.
+	Тот сразу же приходит в движение.
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_2_1_0_0.png","label":"Иван","voiceFile":"ivan_0015.mp3","target":"message"}
+	«Эй, гляди в ту сторону».
+
+@@message{"target":"message"}
+	Иван тоже бросает короткий приказ
+	молодому бандюгану у себя за спиной.
+
+//;SE:足音、急ぎ
+
+@@message{"target":"message"}
+	Зэки, до этого как бы невзначай
+	сидевшие и стоявшие вокруг,
+	начинают двигаться.
+
+@@message{"target":"message"}
+	Незаметно для надзирателей,
+	но вполне отчётливо
+	выстраиваются живой стеной.
+
+@@message{"target":"message"}
+	Наш стол тут же оказывается
+	отрезан от остальных заключённых.
+	Можно тихонько посекретничать.
+
+@@message{"target":"message"}
+	Вообще-то мне по рангу
+	тоже положено стоять в этой стенке…
+
+@@message{"target":"message"}
+	Спасибо, Бернардо.
+	Да здравствуют связи
+	и высокие покровители!
+
+@@message{"target":"message"}
+	Я так и остаюсь за столом с капо
+	и неспешно запихиваю в рот
+	оставшийся хлеб.
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0009.mp3","target":"message"}
+	«Адвокат должен принести хоть какие-то новости.
+	Связь с волей прерывается чаще, чем мы ожидали.
+	Возможно, и в Дайване дела идут неважно…»
+
+@@message{"faceFile":"04_fa_luchino_2_0_5_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0004.mp3","target":"message"}
+	«Неважно? Да там наверняка хуже некуда.
+	Нас, капо, всех до единого повязали, чёрт возьми!
+	Всех вместе за решётку отправили!»
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_2_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0010.mp3","target":"message"}
+	«Хорошо хоть господин Кавалли избежал ареста.
+	Пока наш старший капо и совет старейшин ещё держатся,
+	нам нужно найти выход из положения».
+
+@@message{"faceFile":"04_fa_luchino_2_0_4_2_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0005.mp3","target":"message"}
+	«Выход, значит… Хм…»
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_3_7_0_0.png","label":"Иван","voiceFile":"ivan_0016.mp3","target":"message"}
+	«Ха. И когда ж он найдётся?»
+
+@@message{"target":"message"}
+	Рыжий здоровяк будто хочет
+	что-то сказать, но умолкает.
+	Иван тоже недовольно цыкает.
+
+@@message{"target":"message"}
+	Словно услышал что-то неприятное.
+	А я, рядовой…
+	Ох, как-то не по себе мне тут.
+
+@@message{"faceFile":"01_fa_gian_2_0_0_0_4_0_0.png","label":"Джан","voiceFile":"gian_0021.mp3","target":"message"}
+	«Ага. Точно, деда Кавалли ведь не повязали.
+	Вот же живучий старикан, что ни говори».
+
+//;↓目上を笑う若造にピク、としつつも、見覚えがある……
+@@message{"faceFile":"04_fa_luchino_1_0_1_0_0.png","label":"Лукино","voiceFile":"luchino_0006.mp3","target":"message"}
+	«М-м? Этот…»
+
+@@message{"target":"message"}
+	Упс. Что-то я, простая мелкая сошка,
+	слишком уж по-свойски заговорил
+	о старике Кавалли, одном из капо…
+
+@@message{"target":"message"}
+	Рыжий начальник напротив
+	впивается в меня взглядом.
+
+@@message{"faceFile":"04_fa_luchino_4_0_0_0_1_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0007.mp3","target":"message"}
+	«Я-то думаю: что здесь рядовой делает?
+	Так это тот самый твой младший брат, Бернардо?»
+
+@@message{"faceFile":"03_fa_bernardo_1_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0011.mp3","target":"message"}
+	«Да. Он тоже своего рода знаменитость…
+	Но тебе, Лукино, я его всё же представлю.
+	Иван, ты-то уже с ним знаком?»
+
+@@message{"faceFile":"06_fa_ivan_4_0_0_3_0_0_0.png","label":"Иван","voiceFile":"ivan_0017.mp3","target":"message"}
+	«Ха. Знаю только, что этот придурок
+	из тюрьмы не вылезает».
+
+//;↓最後のカッツォは、どうでもよさげにお願いいたします
+@@message{"faceFile":"04_fa_luchino_4_0_1_0_1_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0008.mp3","target":"message"}
+	«Ясно. Maestro тюремной жизни.
+	Ты, похоже, меня тоже не знаешь. Cazzo».
+
+@@message{"faceFile":"03_fa_bernardo_3_0_3_0_2_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0012.mp3","target":"message"}
+	«Джан, это Лукино Грегоретти, третий по старшинству капо.
+	Мужчина видный — уж в лицо-то ты его должен помнить?»
+
+@@message{"faceFile":"01_fa_gian_2_0_12_3_3_0_0.png","label":"Джан","voiceFile":"gian_0022.mp3","target":"message"}
+	«А, тот самый красавчик. Наслышан, наслышан.
+	Прошу прощения… Джанкарло дель Монте,
+	из людей старшего брата Ортолани».
+
+@@message{"target":"message"}
+	Представляюсь так, чтоб не возиться
+	и поскорее с этим покончить.
+
+@@message{"target":"message"}
+	А Бернардо рядом чуть смущён:
+	приятно ему, похоже,
+	это «старший брат».
+
+@@message{"faceFile":"04_fa_luchino_2_0_5_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0009.mp3","target":"message"}
+	«Хм, вот как… Кстати, кажется,
+	я тебя и у господина Кавалли встречал».
+
+@@message{"target":"message"}
+	Так точно-с, хе-хе,
+	прошу любить и жаловать!
+
+@@message{"target":"message"}
+	Хотел уж поёрничать:
+	поизображать с поклонами
+	мелкую шпану из бедного квартала.
+
+@@message{"target":"message"}
+	Но передумал.
+	Похоже, шуток этот тип
+	не слишком понимает.
+
+@@message{"faceFile":"01_fa_gian_2_0_4_3_6_0_0.png","label":"Джан","voiceFile":"gian_0023.mp3","target":"message"}
+	«Да. Босс и старики ко мне хорошо относятся.
+	Уф, как же хорошо, что дядюшка Кавалли цел!»
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_1_0_0_0.png","label":"Иван","voiceFile":"ivan_0018.mp3","target":"message"}
+	«Ха. Подхалим хренов».
+
+@@message{"target":"message"}
+	Вот сволочь.
+	Ни слова не пропустит.
+
+@@message{"faceFile":"04_fa_luchino_3_0_2_1_4_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0010.mp3","target":"message"}
+	«А… А, точно! Вспомнил, cavolo. Это ты! Ха-ха-ха…
+	Часы, скупщик краденого… Ну да, ну да».
+
+@@message{"target":"message"}
+	Здоровяк по имени Лукино
+	что-то вспомнил и впервые
+	весело рассмеялся, тряся плечами.
+
+@@message{"faceFile":"04_fa_luchino_4_0_3_0_2_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0011.mp3","target":"message"}
+	«Вспомнил, это ты мне часы всучил.
+	И во все мои залы с автоматами и подпольные букмекерские
+	тебе вход закрыт, мелкий шулер».
+
+@@message{"target":"message"}
+	А-а-а…
+	Я тоже вспомнил.
+
+@@message{"target":"message"}
+	Тот рыжий красавчик,
+	с которым меня когда-то познакомили
+	у деда Кавалли, — это он.
+
+@@message{"target":"message"}
+	Мне показалось, дед к нему благоволит.
+	Похоже, будущий капо.
+
+@@message{"target":"message"}
+	Вот я и уступил ему за гроши
+	свою драгоценную заначку —
+	настоящие Cartier, что ли…
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

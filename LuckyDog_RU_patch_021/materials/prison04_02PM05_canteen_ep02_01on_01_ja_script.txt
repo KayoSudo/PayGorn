@@ -1,0 +1,113 @@
+//シーンID[ prison04_02PM05_canteen_ep02_01on_01 ]
+//;画面・演出は共通ルートから引き続き
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@message{"faceFile":"26_fa_gonz_0_1_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0041.mp3","target":"message"}
+	「んで、てめえ、誰にここのことを聞いた？」
+
+@@message{"faceFile":"01_fa_gian_2_0_1_3_4_2_0.png","label":"ジャン","voiceFile":"gian_0446.mp3","target":"message"}
+	「……あ、あ。その――ボブ、っていう兄貴に」
+
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"","label":"囚人42","voiceFile":"","target":"message"}
+	「ボブ、だあ？　……ブッ、だはは！」
+
+@@message{"faceFile":"","label":"囚人43","voiceFile":"","target":"message"}
+	「ハハ！　あの禿げも、ついに兄貴分か！
+	　マカロニ野郎のチンピラとお似合いじゃねえか！」
+
+//;SE:笑い声
+@@message{"target":"message"}
+	ギャングどもはひとしきり笑うと――
+	ゴンザレスが、もう俺の見せたショウに飽きた、とで
+	も言うように手を払って、そして言った。
+
+@@message{"faceFile":"26_fa_gonz_0_0_0_0_0.png","label":"ゴンザレス","voiceFile":"gonz_0042.mp3","target":"message"}
+	「運の良い小僧だ。……ジャン、だったか？
+	　てめえは一番下、犬以下のクソガキだ。
+	　――そのへんはわかってるな？」
+
+@@message{"faceFile":"26_fa_gonz_0_2_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0043.mp3","target":"message"}
+	「あのノロマハゲの下で、ここの仕事をしてろ。
+	　――きっちり勤めてたら生かしておいてやる。
+	　わかったら……もう、いっちまえ。邪魔だ」
+
+@@message{"faceFile":"01_fa_gian_2_0_4_4_4_2_0.png","label":"ジャン","voiceFile":"gian_0459.mp3","target":"message"}
+	「は、はい……！
+	　親分さん、ありがとうございます、アリガト……！」
+
+@@se{"playCount":0,"ambient":false,"id":"ugoku1","volume":1,"file":"SE_LF_0009.mp3"}
+@@message{"faceFile":"26_fa_gonz_0_1_0_0_0.png","label":"ゴンザレス","voiceFile":"gonz_0044.mp3","target":"message"}
+	「――ああ。ひとつだけ」
+
+@@soundfade{"time":250,"volume":0,"target":"ugoku1"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	邪魔だから消えろと言っておいて、追加のハナシか。
+	俺は、心底ギクッとしたふりをして……聞く。
+
+@@message{"faceFile":"26_fa_gonz_0_1_0_0_0.png","label":"ゴンザレス","voiceFile":"gonz_0045.mp3","target":"message"}
+	「俺がな、あの臭いハゲの、ボブの野郎をなんで下に
+	　おいているか、わかるか？
+	　あの使えねえノロマをよ」
+
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0046.mp3","target":"message"}
+	「あんなノロマ、いつぶっ殺したって痛くも痒くもねえ。
+	　惜しくもなんともねえ。
+	　……ただ――見せしめくらいにはなるからな」
+
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0047.mp3","target":"message"}
+	「てめえも、そうならねえよう頑張るんだな。
+	　わかったか、マカロニ野郎」
+
+@@se{"playCount":0,"ambient":false,"id":"dogeza1","volume":1,"file":"SE_Action_0008.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"gradation_01_rev.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@soundfade{"time":1000,"volume":0,"target":"dogeza1"}
+@@message{"faceFile":"01_fa_gian_2_0_1_1_6_2_0.png","label":"ジャン","voiceFile":"gian_0447.mp3","target":"message"}
+	「ひっ、ひいい……。わ、わかり……まし……」
+
+@@message{"target":"message"}
+	俺は、恐怖でうずくまって……。
+	――そして、腹の奥底で死ぬほど、ホッとする。
+	やった、うまくいった……！！
+
+@@message{"target":"message"}
+	クソッタレのハゲゴリラ。
+	ゴンザレス一味の下っ端に、なんとか潜り込んだ。
+	今の俺なら、あのボブのハゲにもキスが出来そう。
+
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「さっさと出て行け、トマト野郎。
+	　お前は……そうだな、入り口で見張りでもしてろ」
+
+@@se{"playCount":0,"ambient":false,"id":"ugoku2","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+@@soundfade{"time":250,"volume":0,"target":"ugoku2"}
+	俺はペコペコと頭を下げ、そして……。
+	残飯の方へ、名残惜しそうな目を向ける演技をしてか
+	ら、食堂を出てゆく。
+
+@@soundfade{"volume":0,"time":1500}
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	……うまいこといった、かな――
+
+@@params{"randomFlg":false,"parameter":{"Memo_Prison_Flag_P_Gonzalez_02_prison04_02PM05_canteen_ep02_01on_01":"‐${DayPrison}${ActionPrison}食堂：ゴンザレス一味に潜入"},"global":false}
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+	あとは、なるべく早いうちに……。
+	チャンスを見つけて、例の監房へ――
+	俺の切り札がまだ生きているかどうかを……。
+
+// →[prison04_02PM05_canteen_ep02_01on_02:]
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

@@ -1,0 +1,17 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"prison04_02PM01_intro"},"global":false}
+// ▼▼[prison04_02PM01_intro]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__prison04_02PM01_intro"}
+// ▼条件分岐
+
+//ゴンザレス01フラグON
+@@if{"query":[{"value":1,"name":"Flag_P_Gonzalez_01","exp":"=="}],"type":"or"}
+@@call{"id":"__prison04_02PM02_on_01_CTRL","clearAfter":true}
+//ゴンザレス01フラグOFF
+@@else
+@@call{"id":"__prison04_02PM03_off_CTRL","clearAfter":true}
+@@endif
+// 分岐
+//selectlabel{"label":"＜P_Gonzalez_01 == ON＞","call":"__prison04_02PM02_on_01_CTRL"}
+//selectlabel{"label":"＜P_Gonzalez_01 == OFF＞","call":"__prison04_02PM03_off_CTRL"}

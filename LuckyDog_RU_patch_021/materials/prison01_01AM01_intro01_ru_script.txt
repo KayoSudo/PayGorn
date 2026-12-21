@@ -1,0 +1,167 @@
+//シーンID[ prison01_01AM01_intro01 ]
+
+@@params{"randomFlg":false,"parameter":{"DayPrison":"１日目／"},"global":false}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"MorningSIREN_1","volume":0,"file":"SE_A6_19546.mp3"}
+@@soundfade{"time":3000,"volume":0.8,"target":"MorningSIREN_1"}
+//;背景:刑務所/独房（朝）
+
+
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":3000}
+	После худшего,
+	совершенно бессмысленного дня
+	наступает следующее утро.
+
+@@message{"target":"message"}
+	Целые сутки в одиночках,
+	без еды и даже воды.
+
+@@message{"target":"message"}
+	Утро мы встречаем в страхе:
+	вдруг нас и сегодня
+	никуда не выпустят?..
+
+@@message{"target":"message"}
+	Я так проголодался,
+	что уже перестал чувствовать голод.
+	А вот без воды совсем невмоготу.
+
+@@message{"target":"message"}
+	Во рту пересохло.
+	Язык болит,
+	даже когда просто дышу.
+
+@@message{"target":"message"}
+	Без воды унитаз не смоешь.
+	И вонь того тухлого яйца
+	преследовала меня целые сутки.
+
+@@message{"target":"message"}
+	Пришлось извести драгоценную бумагу,
+	чтобы спихнуть его в унитаз.
+
+@@message{"target":"message"}
+	Но оно и оттуда, будто князь тьмы,
+	источало смрад до рези в глазах.
+	Ну и достало же…
+
+@@soundfade{"time":1500,"volume":0,"target":"MorningSIREN_1"}
+	И вот…
+
+//;SE:ざわめき安堵系　鉄格子を開ける　鍵の音
+@@se{"playCount":0,"ambient":false,"id":"Guard_Unlock01","volume":0.5,"file":"SE_Misc_0014.mp3"}
+	Надзиратели утром открыли дверь
+	в коридор и пришли на перекличку,
+	отпирать камеры.
+
+@@message{"target":"message"}
+	Одного этого хватило,
+	чтоб зэки застонали от облегчения —
+	будто их вытащили из ада.
+
+@@soundfade{"time":250,"volume":0,"target":"Guard_Unlock01"}
+@@se{"playCount":0,"ambient":false,"id":"DoorOpen01","volume":1,"file":"SE_Facilities_0043.mp3"}
+@@sestop{"id":"MorningSIREN_1"}
+@@message{"target":"message"}
+	Наши номера выкрикивают
+	незнакомые голоса.
+	Надзирателей тоже прибавилось?..
+
+@@soundfade{"time":250,"volume":0,"target":"DoorOpen01"}
+	Чёрт, будь тут Джошуа или Ллойд,
+	может, удалось бы
+	тихонько что-нибудь разузнать.
+
+@@message{"target":"message"}
+	Как всегда, стою смирно у решётки
+	и слежу глазами
+	за приближающимися надзирателями.
+
+@@message{"target":"message"}
+	Опять трое.
+	Охрана строже обычного.
+
+//;↓増員された看守はアルファベットナンバーで
+@@message{"faceFile":"","label":"Надзиратель 6","voiceFile":"","target":"message"}
+	«Ты! Заключённый номер 02856!
+	Выходи».
+
+@@message{"faceFile":"01_fa_gian_1_0_4_2_1_0_0.png","label":"Джан","voiceFile":"gian_0061.mp3","target":"message"}
+	«Ага-а».
+
+@@message{"target":"message"}
+	Даже имени не назвал.
+	Прочёл номер на табличке —
+	вот и вся перекличка.
+
+@@message{"target":"message"}
+	Другой надзиратель
+	отпирает мою камеру.
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"Guard_Unlock02","volume":1,"file":"SE_Misc_0014.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«М-м? Ты чего так воняешь?
+	Обделался, что ли?»
+
+@@soundfade{"time":250,"volume":0,"target":"Guard_Unlock02"}
+@@message{"faceFile":"01_fa_gian_2_0_0_3_4_0_0.png","label":"Джан","voiceFile":"gian_0062.mp3","target":"message"}
+	«Извиня-яйте».
+
+@@message{"target":"message"}
+	Ничего лишнего не говорю.
+	Ещё прознают про яйцо.
+
+@@message{"target":"message"}
+	Отвечаю голосом полного придурка
+	и стою себе вытянувшись.
+
+@@message{"faceFile":"","label":"Надзиратель 6","voiceFile":"","target":"message"}
+	«Так, следующий.
+	Заключённый номер…»
+
+@@message{"target":"message"}
+	Новый надзиратель
+	больше мной не интересуется.
+	Сразу идёт к следующей камере.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+@@sound{"volume":0,"file":"BGM_06.mp3"}
+@@soundfade{"volume":1,"time":3000}
+@@image{"file":"BG01_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical03_hrz.png"}
+@@message{"target":"message"}
+	С облегчением выхожу в коридор…
+
+@@message{"target":"message"}
+	Там приходится ждать,
+	пока выйдут все на нашем этаже.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf08_rotate01_clock.png"}
+//;SE:鉄の扉の音
+
+@@message{"target":"message"}
+	Надзиратели, похоже,
+	не слишком расторопные.
+	По ощущениям, ждали с полчаса.
+
+@@message{"target":"message"}
+	И наконец-то нас вывели…
+
+@@image{"file":"BG01_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf05_circle01.png"}
+	Как стадо бестолковых букашек,
+	мы поплелись по коридору.
+
+//;SE:複数の足音
+// →[prison01_01AM01_intro02:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

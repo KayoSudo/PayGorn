@@ -1,0 +1,12 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"prison02_02PM02_simon_ep01"},"global":false}
+// ☆フラグ操作
+@@params{"randomFlg":false,"parameter":{"Flag_P_Simon_01":"=1"},"global":false}
+// ▼▼[prison02_02PM02_simon_ep01]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__prison02_02PM02_simon_ep01"}
+// ▼ラッキー値変動
+@@params{"randomFlg":false,"parameter":{"LuckyPoint":"+10"},"global":false}
+@@call{"clearAfter":false,"id":"__LuckyProcess"}
+// ▽次のシーン
+@@call{"clearAfter":true,"id":"__prison02_03Night01_CTRL"}

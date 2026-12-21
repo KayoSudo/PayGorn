@@ -1,0 +1,549 @@
+"""Cumulative patch 014; run from /home/user. Requires UnityPy and Pillow.
+Only original repo packages are input. Voiced messages may not be split.
+"""
+from pathlib import Path
+import re,json,csv,hashlib,collections,zipfile,shutil
+import UnityPy
+from PIL import ImageFont
+SRC=Path('repo');OUT=Path('LuckyDog_RU_patch_014');MAT=OUT/'materials'
+MAT.mkdir(parents=True,exist_ok=True);(OUT/'package').mkdir(exist_ok=True)
+SCENES={
+ '__prison00_prologue01':Path('translation_work/prologue01_ru_005.json'),
+ '__prison00_prologue02':Path('translation_work/prologue02_ru_005.json'),
+ '__prison00_prologue03':Path('translation_work/prologue03_ru_005.json'),
+ '__prison00_prologue04':Path('translation_work/prologue04_ru_007.json'),
+ '__prison00_prologue05_MemPart':Path('translation_work/prologue05_MemPart_ru_005.json'),
+ '__prison00_prologue06':Path('translation_work/prologue06_ru_005.json'),
+ '__prison00_prologue06_MemPart':Path('translation_work/prologue06_MemPart_ru_005.json'),
+ '__prison00_prologue07':Path('translation_work/prologue07_ru_006.json'),
+ '__prison00_prologue07_MemPart':Path('translation_work/prologue07_MemPart_ru_006.json'),
+ '__prison00_prologue08':Path('translation_work/prologue08_ru_006.json'),
+ '__prison00_prologue09':Path('translation_work/prologue09_ru_006.json'),
+ '__prison00_prologue10':Path('translation_work/prologue10_ru_007.json'),
+ '__prison00_prologue11':Path('translation_work/prologue11_ru_007.json'),
+ '__prison00_prologue12':Path('translation_work/prologue12_ru_007.json'),
+ '__prison00_prologue13':Path('translation_work/prologue13_ru_008.json'),
+ '__prison00_prologue14':Path('translation_work/prologue14_ru_008.json'),
+ '__prison00_prologue14_MemPart':Path('translation_work/prologue14_MemPart_ru_008.json'),
+ '__prison00_prologue15':Path('translation_work/prologue15_ru_008.json'),
+ '__prison00_prologue15_MemPart':Path('translation_work/prologue15_MemPart_ru_008.json'),
+ '__prison00_prologue16':Path('translation_work/prologue16_ru_009.json'),
+ '__prison00_prologue16_MemPart':Path('translation_work/prologue16_MemPart_ru_009.json'),
+ '__prison00_prologue17':Path('translation_work/prologue17_ru_009.json'),
+ '__prison00_prologue17_MemPart':Path('translation_work/prologue17_MemPart_ru_009.json'),
+ '__prison00_prologue18':Path('translation_work/prologue18_ru_009.json'),
+ '__prison00_prologue19_MemPart':Path('translation_work/prologue19_MemPart_ru_010.json'),
+ '__prison00_prologue20':Path('translation_work/prologue20_ru_010.json'),
+ '__prison00_prologue20_MemPart':Path('translation_work/prologue20_MemPart_ru_010.json'),
+ '__prison01_01AM01_intro01':Path('translation_work/prison01_01AM01_intro01_ru_010.json'),
+ '__prison01_01AM01_intro02':Path('translation_work/prison01_01AM01_intro02_ru_010.json'),
+ '__prison01_01AM01_intro03':Path('translation_work/prison01_01AM01_intro03_ru_010.json'),
+ '__prison01_01AM02_bernardo_ep01':Path('translation_work/prison01_01AM02_bernardo_ep01_ru_010.json'),
+ '__prison01_01AM03_luchino_ep01':Path('translation_work/prison01_01AM03_luchino_ep01_ru_010.json'),
+ '__prison01_01AM04_giulio_ep01':Path('translation_work/prison01_01AM04_giulio_ep01_ru_011.json'),
+ '__prison01_01AM05_ivan_ep01':Path('translation_work/prison01_01AM05_ivan_ep01_ru_011.json'),
+ '__prison01_01AM06_guard_ep01':Path('translation_work/prison01_01AM06_guard_ep01_ru_011.json'),
+ '__prison01_02PM01_intro':Path('translation_work/prison01_02PM01_intro_ru_011.json'),
+ '__prison01_02PM02_bernardo_ep02':Path('translation_work/prison01_02PM02_bernardo_ep02_ru_011.json'),
+ '__prison01_02PM03_luchino_ep02':Path('translation_work/prison01_02PM03_luchino_ep02_ru_011.json'),
+ '__prison01_02PM04_giulio_ep02':Path('translation_work/prison01_02PM04_giulio_ep02_ru_012.json'),
+ '__prison01_02PM04_giulio_ep02_subcommonpart':Path('translation_work/prison01_02PM04_giulio_ep02_subcommonpart_ru_012.json'),
+ '__prison01_02PM05_ivan_ep02':Path('translation_work/prison01_02PM05_ivan_ep02_ru_012.json'),
+ '__prison01_02PM06_guard_ep02':Path('translation_work/prison01_02PM06_guard_ep02_ru_012.json'),
+ '__prison01_03Night':Path('translation_work/prison01_03Night_ru_012.json'),
+ '__prison02_01AM01_intro':Path('translation_work/prison02_01AM01_intro_ru_012.json'),
+ '__prison02_01AM02_bernardo_ep03':Path('translation_work/prison02_01AM02_bernardo_ep03_ru_012.json'),
+ '__prison02_01AM03_luchino_ep03':Path('translation_work/prison02_01AM03_luchino_ep03_ru_013.json'),
+ '__prison02_01AM04_giulio_ep03':Path('translation_work/prison02_01AM04_giulio_ep03_ru_013.json'),
+ '__prison02_01AM04_giulio_epxx':Path('translation_work/prison02_01AM04_giulio_epxx_ru_013.json'),
+ '__prison02_01AM05_ivan_ep03':Path('translation_work/prison02_01AM05_ivan_ep03_ru_013.json'),
+ '__prison02_01AM06_guard_ep03':Path('translation_work/prison02_01AM06_guard_ep03_ru_013.json'),
+ '__prison02_01AM06_guard_ep03_MemPart':Path('translation_work/prison02_01AM06_guard_ep03_MemPart_ru_013.json'),
+ '__prison02_02PM01_intro':Path('translation_work/prison02_02PM01_intro_ru_014.json'),
+ '__prison02_02PM02_simon_ep01':Path('translation_work/prison02_02PM02_simon_ep01_ru_014.json'),
+ '__prison02_02PM03_prisoner_ep01':Path('translation_work/prison02_02PM03_prisoner_ep01_ru_014.json'),
+ '__prison02_02PM04_cr5_ep01':Path('translation_work/prison02_02PM04_cr5_ep01_ru_014.json'),
+ '__prison02_02PM05_guard_ep04':Path('translation_work/prison02_02PM05_guard_ep04_ru_014.json'),
+ '__prison02_02PM05_guard_ep04_Giulio_OFF':Path('translation_work/prison02_02PM05_guard_ep04_Giulio_OFF_ru_014.json'),
+ '__prison02_02PM05_guard_ep04_Giulio_ON':Path('translation_work/prison02_02PM05_guard_ep04_Giulio_ON_ru_014.json')}
+
+font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf',24)
+pattern=re.compile(r'(?m)^\t[^\n]*(?:\n\t[^\n]*)*')
+def load_text(path):
+ env=UnityPy.load(str(path));obj=next(o for o in env.objects if o.type.name=='TextAsset');return obj.read().m_Script
+orig=load_text(SRC/'scriptdatas').encode('utf8');points=json.loads(load_text(SRC/'scriptpoints'))
+approved=json.loads(Path('translation_work/names_approved.json').read_text())
+approval={r['id']:r for r in approved['entries']}
+assert approval['N001']['ru'].split('; ')[-1]=='Джан'
+assert approval['N015']['ru'].startswith('Ллойд ')
+assert approval['N004']['ru']=='Лукино Грегоретти'
+assert approval['N019']['ru']=='Кавалли'
+assert approval['N005']['ru'].endswith('; Джулио')
+assert approval['N020']['ru']=='Джошуа Хэмилтон'
+assert approval['V016']['ru'].startswith('Бешеный пёс;')
+label_map={'ジャン':'Джан','ロイド':'Ллойд','シモン':'Саймон','イヴァン':'Иван','ベルナルド':'Бернардо','囚人１':'Заключённый 1','ルキーノ':'Лукино','ジョシュア':'Джошуа','囚人２':'Заключённый 2'}
+label_map.update({'囚人'+chr(0xff10+i):f'Заключённый {i}' for i in range(3,10)})
+label_map.update({'看守'+chr(0xff10+i):f'Надзиратель {i}' for i in range(1,10)})
+label_map.update({'囚人10':'Заключённый 10','囚人11':'Заключённый 11','ジュリオ':'Джулио'})
+label_map.update({'看守'+str(i):f'Надзиратель {i}' for i in range(10,13)})
+label_map['顧問弁護士']='Адвокат'
+label_map.update({'囚人12':'Заключённый 12','囚人13':'Заключённый 13','看守13':'Надзиратель 13'})
+assert approval['N012']['ru']=='Норман Эйнсуорт'
+assert approval['N041']['ru']=='Брукс'
+assert approval['M034']['ru']=='Энди'
+label_map.update({'ブルックス':'Брукс','ノーマン':'Норман','囚人14':'Заключённый 14','囚人15':'Заключённый 15'})
+assert approval['N022']['ru']=='Саймон'
+assert approval['N016']['ru']=='Алессандро Дель Сальто'
+assert approval['N055']['ru']=='Эдгар Гувер; Гувер'
+label_map.update({'囚人'+str(i):f'Заключённый {i}' for i in range(16,23)})
+label_map['看守14']='Надзиратель 14'
+assert len(set(label_map.values()))==len(label_map)
+named_continuations=[]
+def block_meta(text,block):
+ prev=text[:block.start()].splitlines()[-1] if block.start() else ''
+ return json.loads(prev[prev.index('{'):]) if prev.startswith('@@message{') else {}
+def continuation_meta(meta,translate_label=False):
+ # Repeat the same nameplate/portrait state on unvoiced dialogue continuations.
+ # NEVER split a voiced block. Narration retains the historical blank-message command.
+ d=meta.copy() if meta.get('label') and not meta.get('voiceFile') else {'target':'message'}
+ assert not d.get('voiceFile')
+ if translate_label and d.get('label') in label_map:d['label']=label_map[d['label']]
+ return d
+def page_separator(meta,translate_label=False):
+ return '\n\n@@message'+json.dumps(continuation_meta(meta,translate_label),ensure_ascii=False,separators=(',',':'))+'\n'
+translations={};audit=[];table=[];scene_stats=[];new_scenes={};reading=[];page_reading=[]
+def get_commands(text):
+ result=[]
+ for line in text.splitlines():
+  if not line.startswith('@@'):continue
+  if '{' not in line:
+   result.append((line[2:],{}));continue
+  idx=line.index('{');result.append((line[2:idx],json.loads(line[idx:])))
+ return result
+def get_voices(text):
+ return [(d.get('voiceFile'),d.get('faceFile'),d.get('target')) for k,d in get_commands(text) if k=='message' and d.get('voiceFile')]
+for key,path in SCENES.items():
+ a,z=points[key];old=orig[a:z].decode('utf8');blocks=list(pattern.finditer(old));trans=json.loads(path.read_text());assert len(blocks)==len(trans)
+ translations[key]=trans;voiced_count=0;extra=0;named_extra=0;voice_blocks=[];extra_label_commands=[]
+ reading.extend([f'## Сцена {key.removeprefix("__")}',''])
+ page_reading.extend([f'## Сцена {key.removeprefix("__")}',''])
+ for bi,(m,pages) in enumerate(zip(blocks,trans),1):
+  # The engine only attaches a message command to immediately following tabbed lines.
+  prev=old[:m.start()].splitlines()[-1] if m.start() else ''
+  meta=json.loads(prev[prev.index('{'):]) if prev.startswith('@@message{') else {}
+  voice=meta.get('voiceFile','');label=label_map.get(meta.get('label',''),meta.get('label',''))
+  if voice:
+   assert len(pages)==1,(key,bi,'Splitting voiced messages is disabled')
+   voiced_count+=1;voice_blocks.append(bi)
+  extra+=len(pages)-1
+  if label and not voice and len(pages)>1:
+   named_extra+=len(pages)-1
+   d=continuation_meta(meta,True)
+   extra_label_commands.extend([('message',d)]*(len(pages)-1))
+   named_continuations.append({'scene':key,'source_block':bi,'speaker':label,'screens':len(pages),'continuation_command':d})
+  if label:reading.append('**'+label+'**')
+  reading.extend([' '.join(p.replace('\n',' ') for p in pages),''])
+  for pi,page in enumerate(pages,1):
+   lines=page.splitlines();assert 1<=len(lines)<=3
+   for li,line in enumerate(lines,1):
+    assert line and not line.startswith(('@@','__','\t'))
+    width=font.getlength(line)
+    limit=(700 if li==3 else 900) if voice else 570
+    assert width<=limit,(key,bi,pi,line,width,limit)
+    if not voice:assert len(line)<=41,(key,bi,pi,line,len(line))
+    audit.append([key,bi,pi,li,label,line,len(line),round(width,2),voice,'wide_voice' if voice else ('narrow_unvoiced_dialogue' if label else 'narrow_narration'),limit])
+   page_reading.extend([f'### Блок {bi}, экран {pi}'+(f' — {label}' if label else ''),'',page.replace('\n','  \n'),''])
+  table.append([key,bi,label,voice,'\n'.join(l[1:] for l in m[0].splitlines()),'\n\n[НОВЫЙ ЭКРАН]\n\n'.join(pages)])
+ # Replace text spans, leaving all surrounding source bytes/commands untouched.
+ it=iter(trans)
+ new=pattern.sub(lambda m:page_separator(block_meta(old,m)).join('\n'.join('\t'+l for l in page.splitlines()) for page in next(it)),old)
+ # Nameplates use approved short forms. Only these fields may change in original commands.
+ def rename(m):
+  d=json.loads(m[1]);name=d.get('label')
+  if name not in label_map:return m[0]
+  d['label']=label_map[name]
+  return '@@message'+json.dumps(d,ensure_ascii=False,separators=(',',':'))
+ new=re.sub(r'(?m)^@@message(\{[^\n]*\})',rename,new)
+ oldcmd=get_commands(old);newcmd=get_commands(new)
+ expected=[]
+ for k,d in oldcmd:
+  d=d.copy()
+  if k=='message' and d.get('label') in label_map:d['label']=label_map[d['label']]
+  expected.append((k,d))
+ assert [x for x in newcmd if x[0]!='message']==[x for x in expected if x[0]!='message']
+ special=lambda seq:collections.Counter(json.dumps(x,ensure_ascii=False,sort_keys=True) for x in seq if x[0]=='message' and x[1]!={'target':'message'})
+ assert special(newcmd)==special(expected+extra_label_commands)
+ assert len(newcmd)==len(expected)+extra
+ assert get_voices(new)==get_voices(old)
+ # Independently reverse every text replacement/page insertion and nameplate.
+ # Exact source reconstruction also verifies placement of ALL commands, not only order.
+ output_blocks=list(pattern.finditer(new));cursor=0;restore_spans=[]
+ assert len(output_blocks)==sum(map(len,trans))
+ for original_block,pages in zip(blocks,trans):
+  group=output_blocks[cursor:cursor+len(pages)];cursor+=len(pages)
+  expected_span=page_separator(block_meta(old,original_block),True).join('\n'.join('\t'+l for l in page.splitlines()) for page in pages)
+  assert new[group[0].start():group[-1].end()]==expected_span
+  restore_spans.append((group[0].start(),group[-1].end(),original_block[0]))
+ restored=new
+ for aa,zz,text in reversed(restore_spans):restored=restored[:aa]+text+restored[zz:]
+ reverse_labels={v:k for k,v in label_map.items()}
+ def restore_label(m):
+  d=json.loads(m[1]);name=d.get('label')
+  if name not in reverse_labels:return m[0]
+  d['label']=reverse_labels[name]
+  return '@@message'+json.dumps(d,ensure_ascii=False,separators=(',',':'))
+ restored=re.sub(r'(?m)^@@message(\{[^\n]*\})',restore_label,restored)
+ assert restored==old, 'Source structure not exactly reconstructed'
+ assert [l for l in new.splitlines() if l.startswith('//')]==[l for l in old.splitlines() if l.startswith('//')]
+ previous_keys={x['scene'] for x in json.loads(Path('LuckyDog_RU_patch_013/validation.json').read_text())['scene_statistics']}
+ if key in previous_keys:
+  previous=Path('LuckyDog_RU_patch_013/materials')/(key[2:]+'_ru_script.txt')
+  assert previous.is_file(), 'Missing previous baseline script'
+  assert new==previous.read_text(), 'All previous text sections must remain exactly013'
+ assert 'Дейбан' not in new
+ new_scenes[key]=new
+ (MAT/(key[2:]+'_ru_script.txt')).write_text(new,encoding='utf8',newline='')
+ (MAT/(key[2:]+'_ja_script.txt')).write_text(old,encoding='utf8',newline='')
+ scene_stats.append({'scene':key,'source_blocks':len(blocks),'translated_screens':sum(map(len,trans)),'added_narration_pages':extra-named_extra,'added_unvoiced_dialogue_pages':named_extra,'added_unvoiced_pages':extra,'voiced_blocks':voiced_count,'voiced_block_indices':voice_blocks,'voiced_blocks_split':0})
+# Only visible choice labels may change in these four independent control sections.
+UI_KEYS=['__prison01_01AM01_intro03_CTRL','__prison01_02PM01_intro_CTRL','__prison02_01AM01_intro_CTRL','__prison02_02PM01_intro_CTRL']
+CHOICE_MAP={'ベルナルド':'Бернардо','ルキーノ':'Лукино','イヴァン':'Иван','囚人':'Заключённый','看守':'Надзиратель','ジュリオ':'Джулио','シモン爺':'Старик Саймон','ＣＲ：５囚人':'Заключённые CR:5'}
+def localize_choices(text,mapping):
+ def sub(m):
+  d=json.loads(m[1]);assert d['label'] in mapping
+  d['label']=mapping[d['label']]
+  return '@@selectlabel'+json.dumps(d,ensure_ascii=False,separators=(',',':'))
+ return re.sub(r'(?m)^@@selectlabel(\{[^\n]*\})',sub,text)
+ui_choices=[]
+for UI_KEY in UI_KEYS:
+ a,z=points[UI_KEY];old_ui=orig[a:z].decode('utf8')
+ assert not pattern.search(old_ui),'Do not overwrite a text section with UI-only processing'
+ new_ui=localize_choices(old_ui,CHOICE_MAP)
+ assert localize_choices(new_ui,{v:k for k,v in CHOICE_MAP.items()})==old_ui
+ oc=get_commands(old_ui);nc=get_commands(new_ui);assert len(oc)==len(nc)
+ local_choices=[]
+ for (ok,od),(nk,nd) in zip(oc,nc):
+  assert ok==nk
+  if ok=='selectlabel':
+   assert nd['label']==CHOICE_MAP[od['label']]
+   assert {k:v for k,v in od.items() if k!='label'}=={k:v for k,v in nd.items() if k!='label'}
+   local_choices.append({'section':UI_KEY,'ja':od['label'],'ru':nd['label'],'call':nd['call'],'branch_translated_014':nd['call'].removesuffix('_CTRL') in new_scenes})
+  else:assert od==nd
+ assert [x['ru'] for x in local_choices]==(['Старик Саймон','Заключённый','Заключённые CR:5','Надзиратель'] if UI_KEY==UI_KEYS[3] else ['Бернардо','Лукино','Джулио','Иван','Заключённый','Надзиратель'] if UI_KEY==UI_KEYS[2] else ['Бернардо','Лукино','Иван','Заключённый','Надзиратель'])
+ ui_choices.extend(local_choices);new_scenes[UI_KEY]=new_ui
+ (MAT/(UI_KEY[2:]+'_ru_script.txt')).write_text(new_ui,encoding='utf8',newline='')
+ (MAT/(UI_KEY[2:]+'_ja_script.txt')).write_text(old_ui,encoding='utf8',newline='')
+# Compare original/translated second-menu eligibility for all eight flag combinations.
+FLAGS=['TextControl_Bernardo_EP01','TextControl_Luchino_EP01','TextControl_Ivan_EP01']
+def evaluate(condition,state):
+ assert condition['type'] in ('or','and')
+ values=[]
+ for q in condition['query']:
+  assert q['exp']=='==' and q['name'] in FLAGS+['Flag_P_Giulio_01','TextControl_Bernardo_EP03','StandardPlay']
+  values.append(str(state[q['name']])==str(q['value']))
+ return (any if condition['type']=='or' else all)(values)
+def visible_choices(text,state):
+ stack=[];result=[]
+ for cmd,d in get_commands(text):
+  if cmd=='if':stack.append(evaluate(d,state))
+  elif cmd=='else':stack[-1]=not stack[-1]
+  elif cmd=='endif':stack.pop()
+  elif cmd=='selectlabel' and all(stack):result.append((d['label'],d['call']))
+ assert not stack
+ return result
+from itertools import product
+pm_ui=UI_KEYS[1];a,z=points[pm_ui];pm_source=orig[a:z].decode('utf8')
+for values in product((0,1),repeat=3):
+ state=dict(zip(FLAGS,values))
+ expected=[(CHOICE_MAP[label],call) for label,call in visible_choices(pm_source,state)]
+ assert visible_choices(new_scenes[pm_ui],state)==expected
+menu_availability=[]
+for label in ['Бернардо','Лукино','Иван','Заключённый','Надзиратель']:
+ state={k:int(label==v) for k,v in zip(FLAGS,['Бернардо','Лукино','Иван'])}
+ menu_availability.append({'first_choice':label,'flags':state,'second_choices':[x[0] for x in visible_choices(new_scenes[pm_ui],state)]})
+assert [x['second_choices'] for x in menu_availability]==[['Лукино','Заключённый','Надзиратель'],['Бернардо','Заключённый','Надзиратель'],['Бернардо','Лукино','Иван','Заключённый','Надзиратель'],['Бернардо','Лукино','Заключённый','Надзиратель'],['Бернардо','Лукино','Заключённый','Надзиратель']]
+(MAT/'menu_availability.json').write_text(json.dumps(menu_availability,ensure_ascii=False,indent=2))
+# Day2: different destinations, not cosmetic aliases, for known/unknown Giulio.
+day2_key=UI_KEYS[2];a,z=points[day2_key];day2_source=orig[a:z].decode()
+day2_availability=[]
+for met in (0,1):
+ state={'Flag_P_Giulio_01':met}
+ actual=visible_choices(new_scenes[day2_key],state)
+ assert actual==[(CHOICE_MAP[label],call) for label,call in visible_choices(day2_source,state)]
+ assert [x[0] for x in actual]==(['Бернардо','Лукино','Иван','Заключённый','Надзиратель'] if not met else ['Бернардо','Лукино','Джулио','Иван','Надзиратель'])
+ expected='__prison02_01AM04_giulio_ep03_CTRL' if met else '__prison02_01AM04_giulio_epxx_CTRL'
+ assert next(call for label,call in actual if label in ('Джулио','Заключённый'))==expected
+ day2_availability.append({'Flag_P_Giulio_01':met,'choices':[{'label':label,'call':call} for label,call in actual]})
+(MAT/'day2_menu_availability.json').write_text(json.dumps(day2_availability,ensure_ascii=False,indent=2))
+# Shared dialogue is followed by the original +10 LuckyPoint logic. No global walker.
+giulio_ctrl='__prison01_02PM04_giulio_ep02_CTRL';a,z=points[giulio_ctrl]
+giulio_commands=get_commands(orig[a:z].decode())
+assert [d['id'] for k,d in giulio_commands if k=='call']==['__prison01_02PM04_giulio_ep02','__prison01_02PM04_giulio_ep02_subcommonpart_CTRL','__LuckyProcess','__prison01_03Night_CTRL']
+assert any(k=='params' and d.get('parameter',{}).get('LuckyPoint')=='+10' for k,d in giulio_commands)
+assert any(k=='params' and d.get('parameter',{}).get('Flag_P_Giulio_01')=='=1' for k,d in giulio_commands)
+assert giulio_ctrl not in new_scenes
+
+# Record exact source conditions for the new alternative prose, not a flattened path.
+conditional_blocks={}
+for key in ['__prison01_02PM01_intro','__prison01_02PM02_bernardo_ep02','__prison01_02PM03_luchino_ep02','__prison02_01AM06_guard_ep03']:
+ a,z=points[key];text=orig[a:z].decode();events=[];stack=[];byblock={}
+ for bi,m in enumerate(pattern.finditer(text),1):events.append((m.start(),'block',bi))
+ for m in re.finditer(r'(?m)^@@(if|else|endif)(\{[^\n]*\})?$',text):events.append((m.start(),m[1],json.loads(m[2]) if m[2] else {}))
+ for _,cmd,d in sorted(events):
+  if cmd=='if':stack.append((d,True))
+  elif cmd=='else':cond,branch=stack.pop();assert branch;stack.append((cond,False))
+  elif cmd=='endif':stack.pop()
+  elif stack:byblock[d]=[{'condition':cond,'then_branch':branch} for cond,branch in stack]
+ assert not stack
+ conditional_blocks[key]=byblock
+assert [list(x) for x in conditional_blocks.values()]==[[5,6,7,8],[4,5],[5,6],[26,27,28,29]]
+(MAT/'conditional_blocks.json').write_text(json.dumps(conditional_blocks,ensure_ascii=False,indent=2))
+# PM day2: one conditional call at source block96, not two sequential inserts.
+pm_guard='__prison02_02PM05_guard_ep04';aa,zz=points[pm_guard];pgsrc=orig[aa:zz].decode()
+pgevents=[]
+for m in re.finditer(r'(?m)^@@(if|else|endif|call)(\{[^\n]*\})?$',pgsrc):
+ pgevents.append({'after_source_block':len(list(pattern.finditer(pgsrc[:m.start()]))),'command':m[1],'data':json.loads(m[2]) if m[2] else {}})
+expected_condition={'query':[{'value':1,'name':'Flag_P_Giulio_01','exp':'=='}],'type':'or'}
+assert [x['command'] for x in pgevents]==['if','call','else','call','endif']
+assert all(x['after_source_block']==96 for x in pgevents)
+assert pgevents[0]['data']==expected_condition
+assert pgevents[1]['data']=={'id':pm_guard+'_Giulio_ON','clearAfter':False}
+assert pgevents[3]['data']=={'id':pm_guard+'_Giulio_OFF','clearAfter':False}
+conditional_calls=[{'section':pm_guard,'after_source_block':96,'condition':expected_condition,'then_call':pm_guard+'_Giulio_ON','else_call':pm_guard+'_Giulio_OFF','resume_block':97}]
+(MAT/'conditional_calls.json').write_text(json.dumps(conditional_calls,ensure_ascii=False,indent=2))
+key=UI_KEYS[3];aa,zz=points[key];src=orig[aa:zz].decode()
+assert visible_choices(new_scenes[key],{})==[(CHOICE_MAP[label],call) for label,call in visible_choices(src,{})]
+assert all('disabled' not in d for cmd,d in get_commands(new_scenes[key]) if cmd=='selectlabel')
+assert ('select',{'leading':8}) in get_commands(new_scenes[key])
+(MAT/'day2_pm_menu_availability.json').write_text(json.dumps([{'label':label,'call':call} for label,call in visible_choices(new_scenes[key],{})],ensure_ascii=False,indent=2))
+# All four branch controllers return to Night01; Simon additionally updates luck.
+for k in ['simon','prisoner','cr5','guard']:
+ key={'simon':'__prison02_02PM02_simon_ep01_CTRL','prisoner':'__prison02_02PM03_prisoner_ep01_CTRL','cr5':'__prison02_02PM04_cr5_ep01_CTRL','guard':'__prison02_02PM05_guard_ep04_CTRL'}[k]
+ aa,zz=points[key];commands=get_commands(orig[aa:zz].decode());calls=[d['id'] for c,d in commands if c=='call']
+ assert key not in new_scenes
+ assert calls==[key.removesuffix('_CTRL')]+(['__LuckyProcess'] if k=='simon' else [])+['__prison02_03Night01_CTRL']
+ if k=='simon':
+  assert any(c=='params' and d.get('parameter',{}).get('LuckyPoint')=='+10' for c,d in commands)
+  assert any(c=='params' and d.get('parameter',{}).get('Flag_P_Simon_01')=='=1' for c,d in commands)
+# Preserve all previously modified sections, including any UI-only sections.
+previous_files=list(Path('LuckyDog_RU_patch_013/materials').glob('*_ru_script.txt'))
+assert len(previous_files)==54
+for p in previous_files:
+ key='__'+p.name.removesuffix('_ru_script.txt')
+ assert new_scenes[key].encode('utf8')==p.read_bytes(),('Changed previous section',key)
+
+# Replace in descending byte order so original offsets remain valid during edits.
+blob=orig
+for key in sorted(new_scenes,key=lambda k:points[k][0],reverse=True):
+ a,z=points[key];blob=blob[:a]+new_scenes[key].encode('utf8')+blob[z:]
+newpoints={}
+for m in re.finditer(rb'^(__[^\r\n]+)\n',blob,re.M):
+ key=m[1].decode();assert key not in newpoints
+ end=blob.find(b'\n__\n',m.end());assert end>=0
+ newpoints[key]=[m.end(),end]
+assert set(newpoints)==set(points)
+for key,(a,z) in newpoints.items():
+ payload=blob[a:z];payload.decode('utf8')
+ if key in new_scenes:assert payload==new_scenes[key].encode('utf8')
+ else:
+  oa,oz=points[key];assert payload==orig[oa:oz],key
+newpoints={k:newpoints[k] for k in points}
+for name,text in [('scriptdatas',blob.decode('utf8')),('scriptpoints',json.dumps(newpoints,ensure_ascii=False,separators=(',',':')))]:
+ env=UnityPy.load(str(SRC/name));paths=list(env.container)
+ before={o.path_id:(o.type.name,o.get_raw_data()) for o in env.objects}
+ obj=next(o for o in env.objects if o.type.name=='TextAsset');data=obj.read();data.m_Script=text;data.save()
+ out=OUT/'package'/name;out.write_bytes(env.file.save(packer='lz4'))
+ check=UnityPy.load(str(out));assert list(check.container)==paths
+ assert {o.path_id:o.type.name for o in check.objects}=={k:v[0] for k,v in before.items()}
+ assert load_text(out)==text
+ for o in check.objects:
+  if o.type.name!='TextAsset':assert o.get_raw_data()==before[o.path_id][1]
+for filename,head,data in [
+ ('layout_audit.tsv',['scene','source_block','page','line','speaker','text','characters','width_surrogate_px','voice','layout_profile','width_limit_surrogate_px'],audit),
+ ('translation_ja_ru.tsv',['scene','source_block','speaker','voice','japanese','russian'],table)]:
+ with (MAT/filename).open('w',encoding='utf-8-sig',newline='') as f:
+  w=csv.writer(f,delimiter='\t');w.writerow(head);w.writerows(data)
+report={'patch':'014','cumulative':True,'scene_statistics':scene_stats,'total_source_blocks':sum(s['source_blocks'] for s in scene_stats),'new_source_blocks':314,'new_voiced_blocks':72,'revision_of':'013','total_screens':sum(s['translated_screens'] for s in scene_stats),'all_scene_ranges_verified':len(points),'untouched_sections_verified':len(points)-len(new_scenes),'all_previous_sections_match_013_exactly':True,'reading_order_derived_from_source_calls':True,'original_voice_sequence_preserved':True,'original_non_message_commands_preserved_except_choice_labels':True,'control_flow_and_nontext_fields_preserved':True,'localized_ui_sections':UI_KEYS,'second_menu_all_8_flag_combinations_verified':True,'day2_menu_both_giulio_states_verified':True,'shared_scene_call_order_and_luck_commands_preserved':True,'day2_guard_both_text_states_preserved':True,'day2_giulio_shared_reuse_not_counted_twice':True,'day2_pm_conditional_calls':conditional_calls,'conditional_text_blocks':conditional_blocks,'localized_choices':ui_choices,'ui_source_exactly_reconstructed':True,'modified_sections':len(new_scenes),'source_structure_exactly_reconstructed':True,'unvoiced_dialogue_continuations_preserve_metadata':True,'named_dialogue_continuations':named_continuations,'luchino_italian_retained':['Maestro','Cazzo','cavolo','Fanculo'],'voiced_blocks_split':0,'max_lines_per_screen':3,'layout_surrogate_font':'DejaVu Serif 24px; game font not independently identified','max_line_width_surrogate_px':max(r[7] for r in audit),'max_line_characters':max(r[6] for r in audit),'runtime_tested_014':False,'narration_limit_surrogate_px':570,'voice_limits_surrogate_px':[900,900,700],'voice_line_character_cap':None,'max_voiced_width_surrogate_px':max(r[7] for r in audit if r[8]),'max_narration_width_surrogate_px':max(r[7] for r in audit if not r[8]),'roundtrip_bundles_verified':True,'city_spelling':'Дайван','total_voiced_blocks':sum(s['voiced_blocks'] for s in scene_stats),'sha256':{}}
+for name in ['scriptdatas','scriptpoints']:
+ report['sha256'][name]={'original':hashlib.sha256((SRC/name).read_bytes()).hexdigest(),'patch014':hashlib.sha256((OUT/'package'/name).read_bytes()).hexdigest()}
+(OUT/'validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+# Narrative order follows calls, not physical bundle order. Scene 06 calls
+# its MemPart after block 1, then resumes with blocks 2–4.
+reading=[];page_reading=[]
+lookup={(r[0],r[1]):r for r in table}
+order=[]
+def walk_section(key,stack=()):
+ assert key not in stack, ('Recursive narrative call',key)
+ aa,zz=points[key];source=orig[aa:zz].decode('utf8');events=[]
+ for bi,m in enumerate(pattern.finditer(source),1):events.append((m.start(),'block',bi))
+ for m in re.finditer(r'(?m)^@@call(\{[^\n]*\})',source):events.append((m.start(),'call',json.loads(m[1])['id']))
+ for _,kind,value in sorted(events):
+  if kind=='block':
+   assert key in translations, ('Missing narrative section',key)
+   yield (key,value)
+  else:
+   yield from walk_section(value,stack+(key,))
+for number in range(1,21):
+ order.append(('heading',f'{number:02}'))
+ order.extend(walk_section(f'__prison00_prologue{number:02}'))
+for number in range(1,4):
+ order.append(('chapter',f'День 1 — вступление, часть {number}'))
+ order.extend(walk_section(f'__prison01_01AM01_intro{number:02}'))
+order.append(('chapter','Первый выбор'))
+order.append(('note','Бернардо · Лукино · Иван · Заключённый · Надзиратель. Ниже — пять АЛЬТЕРНАТИВНЫХ веток одного выбора, а не последовательные встречи. Все пять переведены.'))
+for key,title in [('__prison01_01AM02_bernardo_ep01','Бернардо'),('__prison01_01AM03_luchino_ep01','Лукино'),('__prison01_01AM05_ivan_ep01','Иван'),('__prison01_01AM04_giulio_ep01','Заключённый'),('__prison01_01AM06_guard_ep01','Надзиратель')]:
+ order.append(('chapter','Ветка первого выбора: '+title))
+ order.append(('note','Альтернатива в меню после общего вступления. После неё игра переходит к дневному вступлению, а не к следующей ветке этого файла.'))
+ order.extend(walk_section(key))
+def walk_conditional_section(key):
+ previous=None
+ for section,bi in walk_section(key):
+  if section!=key:
+   assert key=='__prison02_01AM06_guard_ep03' and section==key+'_MemPart'
+   yield (section,bi);continue
+  current=conditional_blocks[key].get(bi,[])
+  if current!=previous and (current or previous):
+   if not current:note='Далее — общий текст этой сцены.'
+   else:
+    assert len(current)==1
+    cond=current[0];q=cond['condition']['query'];assert cond['condition']['type']=='or'
+    titles=[]
+    for clause in q:
+     assert clause['exp']=='==' and str(clause['value'])=='1'
+     titles.append((dict(zip(FLAGS,['Бернардо','Лукино','Иван']))|{'TextControl_Bernardo_EP03':'Бернардо (флаг разговора о коррупции)'})[clause['name']])
+    names=' или '.join(titles)
+    note=('Условный вариант: ранее выбран '+names+'.') if cond['then_branch'] else ('Альтернативный вариант: ранее НЕ выбран ни один из вариантов — '+names+'.')
+   if key=='__prison02_01AM06_guard_ep03' and current:
+    note=('Условный вариант: флаг разговора с Бернардо о коррупции TextControl_Bernardo_EP03 = 1.' if current[0]['then_branch'] else 'Альтернативный вариант: флаг разговора с Бернардо о коррупции TextControl_Bernardo_EP03 не равен 1.')
+   yield ('note',note)
+  yield (section,bi);previous=current
+order.append(('chapter','День 1 — перед вторым выбором'))
+order.append(('note','Эта сцена содержит условные вставки. Они зависят от первого выбора; в одном прохождении показываются не все приведённые ниже абзацы.'))
+order.extend(walk_conditional_section('__prison01_02PM01_intro'))
+order.append(('chapter','Второй выбор'))
+order.append(('note','Бернардо и Лукино доступны, только если их не выбирали в первый раз. Иван доступен, только если его уже выбирали. Заключённый и надзиратель доступны независимо от первого выбора. В этом меню теперь переведены все пять возможных веток.'))
+for key,title in [('__prison01_02PM02_bernardo_ep02','Бернардо'),('__prison01_02PM03_luchino_ep02','Лукино'),('__prison01_02PM05_ivan_ep02','Иван'),('__prison01_02PM04_giulio_ep02','Заключённый'),('__prison01_02PM06_guard_ep02','Надзиратель')]:
+ order.append(('chapter','Ветка второго выбора: '+title))
+ order.append(('note','Альтернатива второго меню. После встречи игра переходит к общей ночной сцене, а не к следующей ветке в этом файле. Условные варианты текста, где они есть, отмечены отдельно.'))
+ order.extend(walk_conditional_section(key) if key in conditional_blocks else walk_section(key))
+ if key=='__prison01_02PM04_giulio_ep02':
+  order.append(('note','Продолжение той же встречи — общая часть сценария.'))
+  order.extend(walk_section('__prison01_02PM04_giulio_ep02_subcommonpart'))
+order.append(('chapter','День 1 — ночь'))
+order.append(('note','Общее продолжение после любой ветки второго выбора.'))
+order.extend(walk_section('__prison01_03Night'))
+order.append(('chapter','День 2 — утреннее вступление'))
+order.extend(walk_section('__prison02_01AM01_intro'))
+order.append(('chapter','День 2 — первый выбор'))
+order.append(('note','Бернардо · Лукино · Иван · Надзиратель, а также Джулио ИЛИ Заключённый. Если Джан уже познакомился с Джулио, доступна именная ветка; иначе — отдельная ветка неизвестного заключённого. Порядок пунктов следует исходнику. Теперь переведены все варианты этого меню, включая обе разные встречи с Джулио. Ниже — альтернативы, а не последовательные встречи.'))
+order.append(('chapter','День 2 — ветка Бернардо'))
+order.append(('note','После встречи — переведённое дневное вступление второго дня, ниже в этом файле.'))
+order.extend(walk_section('__prison02_01AM02_bernardo_ep03'))
+# The epXX route REUSES day1's common part; do not double-count/retranslate it.
+for key,title in [('__prison02_01AM03_luchino_ep03','Лукино'),('__prison02_01AM04_giulio_ep03','Джулио — уже знакомы'),('__prison02_01AM05_ivan_ep03','Иван'),('__prison02_01AM04_giulio_epxx','Заключённый — первое знакомство'),('__prison02_01AM06_guard_ep03','Надзиратель')]:
+ order.append(('chapter','День 2 — ветка '+title))
+ order.append(('note','Альтернатива утреннего меню второго дня. После завершения всей встречи — переведённое дневное вступление ниже в этом файле.'))
+ if key=='__prison02_01AM06_guard_ep03':
+  order.append(('note','Блоки 26 и 27–29 — варианты IF/ELSE, не последовательные мысли. После блока 31 игра показывает отдельную сцену Брукса и Нормана; это не подслушанный Джаном разговор.'))
+ order.extend(walk_conditional_section(key) if key in conditional_blocks else walk_section(key))
+ if key=='__prison02_01AM04_giulio_epxx':
+  order.append(('note','Далее игра вызывает уже переведённую [общую часть знакомства с Джулио](#ветка-второго-выбора-заключённый): в разделе «Ветка второго выбора: Заключённый» читайте 63 блока после пометки «Продолжение той же встречи — общая часть сценария». Это продолжение ТОГО ЖЕ знакомства, а не повторная встреча. Здесь текст не дублируется; он побайтно сохранён из 012. После общей части идут исходный расчёт удачи и дневное вступление дня 2, а не ночь дня 1.'))
+reading_references=[{'after_scene':'__prison02_01AM04_giulio_epxx','after_block':21,'reuse_scene':'__prison01_02PM04_giulio_ep02_subcommonpart','source_blocks':63,'rendering':'explicit_reference_to_existing_text','next_control':'__prison02_02PM01_intro_CTRL'}]
+(MAT/'reading_references.json').write_text(json.dumps(reading_references,ensure_ascii=False,indent=2))
+# Verify the bounded controller and its helper rather than walking into untranslated PM.
+key='__prison02_01AM04_giulio_epxx_CTRL';aa,zz=points[key];cmds=get_commands(orig[aa:zz].decode())
+assert key not in new_scenes
+assert [d['id'] for c,d in cmds if c=='call']==['__prison02_01AM04_giulio_epxx','__prison01_02PM04_giulio_ep02_subcommonpart_CTRL','__LuckyProcess','__prison02_02PM01_intro_CTRL']
+assert any(c=='params' and d.get('parameter',{}).get('LuckyPoint')=='+10' for c,d in cmds)
+assert any(c=='params' and d.get('parameter',{}).get('Flag_P_Giulio_01')=='=1' for c,d in cmds)
+key='__prison01_02PM04_giulio_ep02_subcommonpart_CTRL';aa,zz=points[key]
+assert [d['id'] for c,d in get_commands(orig[aa:zz].decode()) if c=='call']==['__prison01_02PM04_giulio_ep02_subcommonpart']
+order.append(('chapter','День 2 — перед вторым выбором'))
+order.extend(walk_section('__prison02_02PM01_intro'))
+order.append(('chapter','День 2 — второй выбор'))
+order.append(('note','Старик Саймон · Заключённый · Заключённые CR:5 · Надзиратель. Четыре альтернативные ветки; все переведены. После любой из них игра переходит к пока японской ночной сцене второго дня, а не к следующей встрече в этом файле.'))
+def walk_pm_guard():
+ key=pm_guard;aa,zz=points[key];src=orig[aa:zz].decode();events=[];stack=[]
+ for bi,m in enumerate(pattern.finditer(src),1):events.append((m.start(),'block',bi))
+ for m in re.finditer(r'(?m)^@@(if|else|endif|call)(\{[^\n]*\})?$',src):events.append((m.start(),m[1],json.loads(m[2]) if m[2] else {}))
+ for _,cmd,d in sorted(events):
+  if cmd=='block':
+   assert not stack
+   yield (key,d)
+  elif cmd=='if':
+   assert d==expected_condition and not stack;stack.append(True)
+  elif cmd=='else':assert stack==[True];stack[-1]=False
+  elif cmd=='endif':
+   assert stack==[False];stack.pop()
+   yield ('note','Далее — общий текст встречи, после одного из двух вариантов (основной блок 97).')
+  elif cmd=='call':
+   assert len(stack)==1
+   expected=pm_guard+('_Giulio_ON' if stack[0] else '_Giulio_OFF')
+   assert d['id']==expected
+   yield ('note','Условная вставка после основного блока 96: Джан уже знаком с Джулио (Flag_P_Giulio_01 = 1).' if stack[0] else 'Альтернативная вставка в том же месте: Джан ещё не знаком с Джулио (Flag_P_Giulio_01 не равен 1). В игре показывается только одна вставка, не обе подряд.')
+   yield from walk_section(expected)
+ assert not stack
+for key,title in [('__prison02_02PM02_simon_ep01','Старик Саймон'),('__prison02_02PM03_prisoner_ep01','Заключённый'),('__prison02_02PM04_cr5_ep01','Заключённые CR:5'),(pm_guard,'Надзиратель')]:
+ order.append(('chapter','День 2 — дневная ветка: '+title))
+ order.append(('note','Альтернатива второго меню дня 2. После неё — общая ночная сцена, пока не переведённая.'))
+ order.extend(walk_pm_guard() if key==pm_guard else walk_section(key))
+flat=[x for x in order if x[0] not in ('heading','chapter','note')]
+assert len(flat)==len(table)==2113
+assert len(set(flat))==len(table)
+assert sum(s['voiced_blocks'] for s in scene_stats)==639
+# Check source-derived boundaries explicitly, including prior06/07.
+for before,after in [
+ (('__prison00_prologue06',1),('__prison00_prologue06_MemPart',1)),
+ (('__prison00_prologue06_MemPart',24),('__prison00_prologue06',2)),
+ (('__prison00_prologue07_MemPart',45),('__prison00_prologue07',1)),
+ (('__prison00_prologue14',1),('__prison00_prologue14_MemPart',1)),
+ (('__prison00_prologue14_MemPart',22),('__prison00_prologue14',2)),
+ (('__prison00_prologue15_MemPart',19),('__prison00_prologue15',1)),
+ (('__prison00_prologue16',16),('__prison00_prologue16_MemPart',1)),
+ (('__prison00_prologue16_MemPart',12),('__prison00_prologue17',1)),
+ (('__prison00_prologue17',21),('__prison00_prologue17_MemPart',1)),
+ (('__prison00_prologue17_MemPart',23),('__prison00_prologue18',1)),
+ (('__prison00_prologue18',49),('__prison00_prologue19_MemPart',1)),
+ (('__prison00_prologue19_MemPart',18),('__prison00_prologue20',1)),
+ (('__prison00_prologue20',14),('__prison00_prologue20_MemPart',1)),
+ (('__prison00_prologue20_MemPart',11),('__prison01_01AM01_intro01',1)),
+ (('__prison01_01AM01_intro01',22),('__prison01_01AM01_intro02',1)),
+ (('__prison01_01AM01_intro02',62),('__prison01_01AM01_intro03',1)),
+ (('__prison01_02PM04_giulio_ep02',31),('__prison01_02PM04_giulio_ep02_subcommonpart',1)),
+ (('__prison01_03Night',25),('__prison02_01AM01_intro',1)),
+ (('__prison02_01AM06_guard_ep03',31),('__prison02_01AM06_guard_ep03_MemPart',1)),
+ ((pm_guard,96),(pm_guard+'_Giulio_ON',1)),
+ ((pm_guard+'_Giulio_ON',4),(pm_guard+'_Giulio_OFF',1)),
+ ((pm_guard+'_Giulio_OFF',4),(pm_guard,97))]:
+ assert flat.index(after)==flat.index(before)+1
+assert 'Maestro' in new_scenes['__prison00_prologue07_MemPart']
+assert 'Cazzo' in new_scenes['__prison00_prologue07_MemPart']
+assert 'cavolo' in new_scenes['__prison00_prologue07_MemPart']
+assert 'Fanculo' in new_scenes['__prison00_prologue08']
+assert 'Fanculo' in new_scenes['__prison01_01AM03_luchino_ep01']
+assert 'Signore' in new_scenes['__prison01_01AM02_bernardo_ep01']
+assert 'Cavolo' in new_scenes['__prison01_02PM03_luchino_ep02']
+assert 'Comandante' in new_scenes['__prison01_02PM03_luchino_ep02']
+assert 'Ciao' in new_scenes['__prison01_02PM02_bernardo_ep02']
+for key,bi in order:
+ if key in ('chapter','note'):
+  text=('## ' if key=='chapter' else '> ')+bi
+  reading.extend([text,'']);page_reading.extend([text,'']);continue
+ if key=='heading':
+  reading.extend([f'## Сцена {bi}','']);page_reading.extend([f'## Сцена {bi}','']);continue
+ row=lookup[(key,bi)];label=row[2];pages=translations[key][bi-1]
+ if label:reading.append('**'+label+'**')
+ reading.extend([' '.join(p.replace('\n',' ') for p in pages),''])
+ for pi,page in enumerate(pages,1):
+  page_reading.extend([f'### {key} · блок {bi}, экран {pi}'+(f' — {label}' if label else ''),'',page.replace('\n','  \n'),''])
+header='# Lucky Dog + bad egg — перевод до ночи второго дня\n\nРусский перевод, сборка 014. Утверждённые имена; город Дайван. Полный сценарный текст пролога и первого дня, утренняя и дневная части второго дня со всеми альтернативными ветками. Ночь второго дня и далее пока не переведены. Альтернативы и условные абзацы отмечены отдельно. Видеоролик OP и служебные записи интерфейса не менялись.\n\n'
+Path('LuckyDog_RU_014_reading.md').write_text(header+'\n'.join(reading))
+(MAT/'translation_reading.md').write_text(header+'\n'.join(reading))
+(MAT/'translation_screens.md').write_text(header+'\n'.join(page_reading))
+shutil.copy('LuckyDog_RU_patch_013/materials/italian_notes.md',MAT/'italian_notes.md')
+with (MAT/'choice_labels.tsv').open('w',encoding='utf-8-sig',newline='') as f:
+ w=csv.writer(f,delimiter='\t');w.writerow(['section','japanese','russian','call','branch_translated_014','width_surrogate_px','runtime_layout_tested'])
+ for choice in ui_choices:w.writerow([choice['section'],choice['ja'],choice['ru'],choice['call'],choice['branch_translated_014'],round(font.getlength(choice['ru']),2),False])
+shutil.copy('translation_work/names_approved.tsv',MAT/'names_approved.tsv')
+shutil.copy('translation_work/translation_style.md',MAT/'translation_style.md')
+print(json.dumps(report,ensure_ascii=False,indent=2))

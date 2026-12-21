@@ -1,0 +1,125 @@
+"""Independent final regression checks + release ZIP. Run after build_patch_010.py from /home/user."""
+from pathlib import Path
+import json,csv,re,hashlib,zipfile,unicodedata
+import UnityPy
+from PIL import ImageFont
+root=Path('LuckyDog_RU_patch_010');mat=root/'materials'
+r=json.loads((root/'validation.json').read_text())
+assert (r['total_source_blocks'],r['new_source_blocks'],r['total_screens'],r['total_voiced_blocks'],r['new_voiced_blocks'])==(940,290,1337,255,59)
+assert r['modified_sections']==33 and r['untouched_sections_verified']==1834
+assert len(r['scene_statistics'])==32 and r['voiced_blocks_split']==0
+assert r['ui_source_exactly_reconstructed'] and r['source_structure_exactly_reconstructed']
+assert not r['runtime_tested_010']
+def load_asset(path):
+ env=UnityPy.load(str(path));return next(o for o in env.objects if o.type.name=='TextAsset').read().m_Script
+source=Path('lucky_dog_extracted/scriptdatas_original.txt').read_bytes()
+assert source==load_asset(Path('repo/scriptdatas')).encode('utf8')
+op=json.loads(Path('lucky_dog_extracted/scriptpoints_original.json').read_text())
+patched=load_asset(root/'package/scriptdatas').encode('utf8')
+pp=json.loads(load_asset(root/'package/scriptpoints'))
+assert set(op)==set(pp) and len(pp)==1867
+actual={}
+for m in re.finditer(rb'^(__[^\r\n]+)\n',patched,re.M):
+ end=patched.find(b'\n__\n',m.end());assert end>=0
+ actual[m[1].decode()]=[m.end(),end]
+assert actual==pp
+changed={k for k,(a,z) in op.items() if source[a:z]!=patched[pp[k][0]:pp[k][1]]}
+expected={x['scene'] for x in r['scene_statistics']}|{r['localized_ui_section']}
+assert changed==expected
+for key in changed:
+ assert patched[pp[key][0]:pp[key][1]]==(mat/(key[2:]+'_ru_script.txt')).read_bytes()
+ assert source[op[key][0]:op[key][1]]==(mat/(key[2:]+'_ja_script.txt')).read_bytes()
+prior=list(Path('LuckyDog_RU_patch_009/materials').glob('*_ru_script.txt'))
+assert len(prior)==24
+for p in prior:assert p.read_bytes()==(mat/p.name).read_bytes()
+for name,sha in [('scriptdatas','47d98e9ab79a96f83d2d06e2b8018b97d1b36682da6f888090b88136a8afcf59'),('scriptpoints','533635dc0926c2f2e4fcf8abeea5561836d210959fd49624cba6a2b88fc6fc4c')]:
+ assert hashlib.sha256((Path('repo')/name).read_bytes()).hexdigest()==sha==r['sha256'][name]['original']
+ assert hashlib.sha256((root/'package'/name).read_bytes()).hexdigest()==r['sha256'][name]['patch010']
+rows=list(csv.DictReader((mat/'translation_ja_ru.tsv').open(encoding='utf-8-sig'),delimiter='\t'))
+assert len(rows)==940 and sum(bool(x['voice']) for x in rows)==255
+assert not any(re.search(r'[\u3040-\u30ff\u3400-\u9fff]',x['russian']+x['speaker']) for x in rows)
+lookup={(x['scene'],int(x['source_block'])):x for x in rows};assert len(lookup)==940
+names={'ジャン':'Джан','ロイド':'Ллойд','シモン':'Саймон','イヴァン':'Иван','ベルナルド':'Бернардо','ルキーノ':'Лукино','ジョシュア':'Джошуа','ジュリオ':'Джулио'}
+def ru_name(name):
+ if not name:return ''
+ if name in names:return names[name]
+ for prefix,ru in [('囚人','Заключённый'),('看守','Надзиратель')]:
+  if name.startswith(prefix):return ru+' '+str(int(unicodedata.normalize('NFKC',name[len(prefix):])))
+ raise AssertionError(name)
+pat=re.compile(r'(?m)^\t[^\n]*(?:\n\t[^\n]*)*')
+def meta_before(s,m):
+ prev=s[:m.start()].splitlines()[-1] if m.start() else ''
+ return json.loads(prev[9:]) if prev.startswith('@@message{') else {}
+continuations=[];newblocks=0;newvoices=0
+prior_keys={'__'+p.name.removesuffix('_ru_script.txt') for p in prior}
+for st in r['scene_statistics']:
+ key=st['scene'];src=source[op[key][0]:op[key][1]].decode();dst=patched[pp[key][0]:pp[key][1]].decode()
+ sm=list(pat.finditer(src));dm=list(pat.finditer(dst));cursor=0
+ assert len(sm)==st['source_blocks'] and len(dm)==st['translated_screens']
+ for bi,m in enumerate(sm,1):
+  row=lookup[key,bi];parts=row['russian'].split('\n\n[НОВЫЙ ЭКРАН]\n\n');meta=meta_before(src,m)
+  assert row['japanese']=='\n'.join(l[1:] for l in m[0].splitlines())
+  assert row['speaker']==ru_name(meta.get('label','')) and row['voice']==meta.get('voiceFile','')
+  assert row['russian'].count('«')==row['russian'].count('»'),(key,bi,'Unbalanced quotes')
+  if meta.get('voiceFile'):assert len(parts)==1
+  if key not in prior_keys:newblocks+=1;newvoices+=bool(meta.get('voiceFile'))
+  for pi,part in enumerate(parts):
+   hit=dm[cursor+pi]
+   assert hit[0]=='\n'.join('\t'+l for l in part.splitlines())
+   if meta.get('label'):
+    wanted=meta.copy();wanted['label']=row['speaker']
+    assert meta_before(dst,hit)==wanted,(key,bi,pi)
+    if pi:
+     assert not wanted.get('voiceFile');continuations.append((key,bi,row['speaker']))
+   elif pi:assert meta_before(dst,hit)=={'target':'message'}
+  cursor+=len(parts)
+ assert cursor==len(dm)
+assert (newblocks,newvoices)==(290,59)
+assert continuations==[(x['scene'],x['source_block'],x['speaker']) for x in r['named_dialogue_continuations']]
+assert len(continuations)==7
+# Prologue text coverage is complete, including called MemParts; movie untouched.
+assert sum(len(pat.findall(source[a:z].decode())) for k,(a,z) in op.items() if k.startswith('__prison00_prologue'))==693
+assert sum(1 for x in rows if x['scene'].startswith('__prison00_prologue'))==693
+movie='__prison00_prologue20_movie_MemPart';assert movie not in changed
+ui=r['localized_ui_section'];old=source[op[ui][0]:op[ui][1]].decode();new=patched[pp[ui][0]:pp[ui][1]].decode()
+oldlines=old.splitlines(keepends=True);newlines=new.splitlines(keepends=True);assert len(oldlines)==len(newlines)
+choices=[]
+for ol,nl in zip(oldlines,newlines):
+ if ol.startswith('@@selectlabel'):
+  od=json.loads(ol[13:]);nd=json.loads(nl[13:]);assert od.pop('label') in ['ベルナルド','ルキーノ','イヴァン','囚人','看守']
+  choices.append(nd.pop('label'));assert od==nd and nd['call'] in pp
+ else:assert ol==nl
+assert choices==['Бернардо','Лукино','Иван','Заключённый','Надзиратель']
+for name in ['bernardo','luchino']:
+ key='__prison01_01AM0'+('2_bernardo' if name=='bernardo' else '3_luchino')+'_ep01_CTRL'
+ assert key not in changed and '__prison01_02PM01_intro_CTRL' in source[op[key][0]:op[key][1]].decode()
+reading=Path('LuckyDog_Prologue_and_Day1_RU_010.md').read_text()
+previous=Path('LuckyDog_Prologue_01-18_RU_009.md').read_text()
+assert reading[reading.index('## Сцена 01'):reading.index('## Сцена 19')].strip()==previous[previous.index('## Сцена 01'):].strip()
+assert re.findall(r'^## Сцена (\d+)$',reading,re.M)==[f'{i:02}' for i in range(1,21)]
+assert reading.count('## Ветка первого выбора:')==2 and 'АЛЬТЕРНАТИВНЫЕ' in reading
+assert not re.search('Дейбан|холлмен',reading,re.I)
+for token in ['Maestro','Cazzo','cavolo','Fanculo','Signore']:assert token in reading
+assert 'Fanculo' in lookup['__prison01_01AM03_luchino_ep01',23]['russian']
+assert lookup['__prison01_01AM03_luchino_ep01',23]['voice']=='luchino_0022.mp3'
+assert 'Signore' in lookup['__prison01_01AM02_bernardo_ep01',22]['russian']
+assert lookup['__prison01_01AM02_bernardo_ep01',22]['voice']=='gian_0073.mp3'
+font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf',24)
+for x in csv.DictReader((mat/'layout_audit.tsv').open(encoding='utf-8-sig'),delimiter='\t'):
+ assert int(x['line'])<=3
+ limit=(700 if int(x['line'])==3 else 900) if x['voice'] else 570
+ assert font.getlength(x['text'])<=limit
+ if not x['voice']:assert len(x['text'])<=41
+# Re-read every archive entry, not just its CRC.
+archive=Path('LuckyDog_RU_patch_010.zip')
+with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+ for p in sorted(root.rglob('*')):
+  if p.is_file():z.write(p,p.relative_to(root))
+with zipfile.ZipFile(archive) as z:
+ assert z.testzip() is None
+ for p in root.rglob('*'):
+  if p.is_file():assert z.read(str(p.relative_to(root)))==p.read_bytes()
+print('All final regression checks passed.')
+print('ZIP bytes:',archive.stat().st_size)
+print('ZIP SHA256:',hashlib.sha256(archive.read_bytes()).hexdigest())
+print('Packages:',json.dumps(r['sha256'],indent=2))

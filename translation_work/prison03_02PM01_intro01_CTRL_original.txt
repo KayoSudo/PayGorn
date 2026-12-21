@@ -1,0 +1,17 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"prison03_02PM01_intro01"},"global":false}
+// ▼▼[prison03_02PM01_intro01]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__prison03_02PM01_intro01"}
+// ▼条件分岐
+//ジュリオに会ったことがある
+@@if{"query":[{"value":1,"name":"Flag_P_Giulio_01","exp":"=="}],"type":"or"}
+@@call{"id":"__prison03_02PM01_intro02_01_giulio_CTRL","clearAfter":true}
+@@else
+//初対面
+@@call{"id":"__prison03_02PM01_intro02_02_nogiulio_CTRL","clearAfter":true}
+@@endif
+//
+// 分岐
+//selectlabel{"label":"＜P_Giulio_01 == ON＞","call":"__prison03_02PM01_intro02_01_giulio_CTRL"}
+//selectlabel{"label":"＜P_Giulio_01 == OFF＞","call":"__prison03_02PM01_intro02_02_nogiulio_CTRL"}

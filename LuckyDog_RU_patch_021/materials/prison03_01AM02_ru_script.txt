@@ -1,0 +1,274 @@
+//シーンID[ prison03_01AM02 ]
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW01"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"Morning_Unlock01","volume":0.35,"file":"SE_A5_07205.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+//;SE:遠くで鉄の扉開く　ロック開放
+
+@@message{"target":"message"}
+	Тот звук раздался…
+
+@@message{"target":"message"}
+	Свет и тени от окна
+	уже далеко уползли.
+
+@@message{"target":"message"}
+	Судя по голодному желудку,
+	было почти обеденное время.
+
+@@soundfade{"time":250,"volume":0,"target":"Morning_Unlock01"}
+//;SE:囚人ざわめき
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	Слезаю с койки.
+	На всякий случай
+	встаю у решётки,
+
+@@message{"target":"message"}
+	как образцовый заключённый.
+
+//;背景:刑務所/独房（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf05_circle01.png"}
+	Отсюда видно…
+
+@@message{"faceFile":"","label":"Заключённый 8","voiceFile":"","target":"message"}
+	«Эй, господин надзиратель!
+	Что это за дела?..»
+
+//;SE:囚人ざわめき　ブーイング風味
+
+@@message{"target":"message"}
+	Многие забыли о наказании,
+	вцепились в прутья
+	и жалобно кричат.
+
+@@message{"target":"message"}
+	Откуда-то из-за них…
+
+//;SE:看守たち複数の足音
+//;SE:ホイッスル警告　鉄格子を殴る
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"","label":"Надзиратель 8","voiceFile":"","target":"message"}
+	«Тихо, мрази!
+	Заткнулись!
+	Заткнулись, я сказал!»
+
+//;SE:鉄格子を殴る
+@@message{"faceFile":"","label":"Надзиратель 15","voiceFile":"","target":"message"}
+	«От решётки отошли!
+	Ты, вон там!
+	Хочешь, руки раздроблю?!
+
+@@message{"faceFile":"","label":"Надзиратель 15","voiceFile":"","target":"message"}
+	Смирно!
+	Тихо сидеть!»
+
+@@message{"target":"message"}
+	В коридор вваливается
+	разъярённая толпа надзирателей,
+	сыплющих руганью.
+
+@@message{"target":"message"}
+	Стою смирно.
+	Только глазами вожу.
+
+//;SE:独房の鍵開け　扉開け
+@@se{"playCount":0,"ambient":false,"id":"Morning_RoomUnlock01","volume":0.45,"file":"SE_Facilities_0034.mp3"}
+@@message{"faceFile":"","label":"Надзиратель 8","voiceFile":"","target":"message"}
+	«Так, выходи!
+	Вышли — построились!
+	Только попробуйте что-нибудь…
+
+@@message{"faceFile":"","label":"Надзиратель 8","voiceFile":"","target":"message"}
+	Ясно?!»
+
+@@soundfade{"time":250,"volume":0,"target":"Morning_RoomUnlock01"}
+//;SE:ショットガンのポンプ
+//;↓威圧してますが……。
+//;多勢に無勢なんで、内心はビビリな雰囲気でお願いいたします
+@@se{"playCount":0,"ambient":false,"id":"Guard8_ReadyShotgun","volume":0.7,"file":"SE_Weapon_0043.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Guard8_ReadyShotgun"}
+@@message{"faceFile":"","label":"Надзиратель 8","voiceFile":"","target":"message"}
+	«Стрелять нам уже разрешили!
+	Необученную вшивую мразь
+	из этой штуки
+
+@@message{"faceFile":"","label":"Надзиратель 8","voiceFile":"","target":"message"}
+	всю разнесём!
+	И это не угрозы!»
+
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW01"}
+	Они отпирают камеры
+	и по одному вытаскивают зэков.
+	Увидев перед собой дула,
+
+@@message{"target":"message"}
+	те в страхе замолкают.
+
+@@message{"target":"message"}
+	Потом…
+
+//;SE:鍵開け　少し大きめ（ジャンの独房
+@@se{"playCount":0,"ambient":false,"id":"Morning_RoomUnlock02","volume":1,"file":"SE_Facilities_0034.mp3"}
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@sestop{"id":"AMB_ZAW01"}
+@@message{"faceFile":"","label":"Надзиратель 15","voiceFile":"","target":"message"}
+	«Следующий!
+	Ты! Выходи!»
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":250,"volume":0,"target":"Morning_RoomUnlock02"}
+@@wait{"force":false,"time":500}
+//;背景:刑務所/上階通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":750}
+@@message{"target":"message"}
+	Думал, будет перекличка.
+	Но меня выпустили
+	и тут же пошли дальше:
+
+@@message{"target":"message"}
+	к камере напротив,
+	к соседней…
+
+@@message{"target":"message"}
+	Что это?..
+	Совсем как-то неправильно.
+	Они… торопятся, что ли?
+
+//;SE:鉄格子の開けられる音
+@@se{"playCount":0,"ambient":false,"id":"Morning_RoomUnlock03","volume":0.35,"file":"SE_Facilities_0034.mp3"}
+	Ни переклички, ни наказаний.
+	Нас просто выгоняют
+	и выстраивают в коридоре,
+
+@@message{"target":"message"}
+	будто непутёвых детей.
+
+@@soundfade{"time":250,"volume":0,"target":"Morning_RoomUnlock03"}
+@@message{"faceFile":"","label":"Надзиратель 12","voiceFile":"","target":"message"}
+	«Так, всех вывели?
+	Заключённые!
+	Слушать внимательно!
+
+@@message{"faceFile":"","label":"Надзиратель 12","voiceFile":"","target":"message"}
+	Рты не открывать!
+	Кто заговорит — в карцер!»
+
+@@message{"target":"message"}
+	У ворот в конце коридора
+	кричит другой надзиратель.
+	Будто…
+
+@@message{"target":"message"}
+	Словно одно и то же
+	повторяет уже столько раз,
+	что устал и озлобился.
+
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"","label":"Надзиратель 12","voiceFile":"","target":"message"}
+	«Сейчас вам выдадут еду!
+	Стоять смирно!
+	Молча идти за мной!
+
+@@message{"faceFile":"","label":"Надзиратель 12","voiceFile":"","target":"message"}
+	Понятно?! Не разговаривать!
+	Из строя не выходить!»
+
+@@message{"faceFile":"","label":"Надзиратель 8","voiceFile":"","target":"message"}
+	«Так, строй не ломать!
+	Вперёд! Пошли!»
+
+@@se{"playCount":0,"ambient":true,"id":"All_Step1","volume":0,"file":"SE_Footstep_0013.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"All_Step2","volume":0,"file":"SE_Footstep_0058.mp3"}
+@@soundfade{"time":1500,"volume":0.4,"target":"All_Step1"}
+@@soundfade{"time":1500,"volume":0.4,"target":"All_Step2"}
+	Под дулами дробовиков
+	и угрозами дубинок
+	зэки молча бредут
+
+@@message{"target":"message"}
+	по коридору,
+	как тупой скот.
+
+@@message{"target":"message"}
+	Я тоже одна
+	из этих скотин. Иду…
+	Прямо в столовую?
+
+@@message{"target":"message"}
+	Хотя тогда…
+
+@@message{"target":"message"}
+	Мне же вроде
+	холлманскую работу поручали.
+	Почему мне ничего не велят?
+
+@@message{"target":"message"}
+	Но сейчас
+	лучше не подавать голоса.
+
+@@message{"target":"message"}
+	Я…
+	Толпа, которая меня поглотила,
+	продолжает идти…
+
+//;SE:足音　力ない行列
+//;背景:刑務所/階段（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"BG01_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+@@message{"target":"message"}
+	Через коридор,
+	вниз по лестнице…
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+@@image{"file":"BG01_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+@@soundfade{"time":1000,"volume":0,"target":"All_Step1"}
+@@soundfade{"time":1000,"volume":0,"target":"All_Step2"}
+@@message{"target":"message"}
+	И тут…
+
+//;↓他の看守から報告を受けながら
+@@message{"faceFile":"","label":"Надзиратель 15","voiceFile":"","target":"message"}
+	«Что? Нижние ещё не прошли?!
+	Суки! Да какого хрена
+	они копаются?!
+
+@@message{"faceFile":"","label":"Надзиратель 15","voiceFile":"","target":"message"}
+	Ладно, чёрт с ним.
+	Понял…»
+
+//;囚人に向かって
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"Надзиратель 15","voiceFile":"","target":"message"}
+	«Эй, эта колонна!
+	Стой! Стоять!
+	С места не двигаться!
+
+@@message{"faceFile":"","label":"Надзиратель 15","voiceFile":"","target":"message"}
+	И молчать мне!»
+
+@@message{"target":"message"}
+	Нас внезапно остановили.
+	На лестнице и площадке
+	вытянулся неровный строй.
+
+// →[prison03_01AM03:]
+@@sestop{}
+// END

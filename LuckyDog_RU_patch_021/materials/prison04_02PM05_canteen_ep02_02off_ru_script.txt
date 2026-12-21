@@ -1,0 +1,74 @@
+//シーンID[ prison04_02PM05_canteen_ep02_02off ]
+//;画面・演出は共通ルートから引き続き
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_0.png","label":"Гонсалес","voiceFile":"gonz_0048.mp3","target":"message"}
+	«Повезло тебе, щенок. Джан, да?
+	Ты здесь на самом дне. Ниже собаки, сопляк.
+	Это ты понимаешь?»
+
+@@message{"faceFile":"01_fa_gian_3_0_3_3_3_1_0.png","label":"Джан","voiceFile":"gian_0458.mp3","target":"message"}
+	«Д-да! Да, конечно…»
+
+@@message{"faceFile":"26_fa_gonz_0_2_0_1_0.png","label":"Гонсалес","voiceFile":"gonz_0049.mp3","target":"message"}
+	«Будешь на побегушках у вон того лысого тормоза.
+	Справишься — оставлю в живых.
+	Понял? А теперь вали. Мешаешь».
+
+@@message{"faceFile":"01_fa_gian_2_0_4_4_4_2_0.png","label":"Джан","voiceFile":"gian_0459.mp3","target":"message"}
+	«Д-да! Спасибо, босс! Спасибо!..»
+
+@@message{"target":"message"}
+	Есть!
+	Сработало!..
+
+@@message{"target":"message"}
+	Поганая лысая горилла.
+	Всё-таки пролез
+	на самое дно её шайки.
+
+@@message{"faceFile":"","label":"Заключённый 44","voiceFile":"","target":"message"}
+	«Вали, помидорник.
+	Пойдёшь… ну, хоть
+	вход покарауль».
+
+@@message{"target":"message"}
+	Кланяюсь,
+	для виду бросаю
+	тоскливый взгляд на объедки.
+
+@@message{"target":"message"}
+	И выхожу
+	из столовой.
+
+@@soundfade{"volume":0,"time":1500}
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Вроде получилось?..
+
+@@params{"randomFlg":false,"parameter":{"Memo_Prison_Flag_P_Gonzalez_02_prison04_02PM05_canteen_ep02_02off":"‐${DayPrison}${ActionPrison}食堂：ゴンザレス一味に潜入"},"global":false}
+@@message{"target":"message"}
+	Теперь бы поскорее
+	улучить момент
+	и добраться до той камеры…
+
+@@message{"target":"message"}
+	Узнать, жив ли ещё
+	мой козырь…
+
+@@soundfade{"time":750,"volume":0,"target":"GianStep1"}
+// →[prison04_03Night:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

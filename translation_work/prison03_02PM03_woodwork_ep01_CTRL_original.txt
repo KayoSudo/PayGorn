@@ -1,0 +1,23 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"prison03_02PM03_woodwork_ep01"},"global":false}
+// ☆フラグ操作
+//params{"global":false,"randomFlg":false,"parameter":{"Flag_P_Lynch_01":"=1"}}
+//▼▼メモ機能の都合上、wasシーン内にランダムフラグ記入
+//▼ランダムで分岐
+//"Xaicologic"という入れ物には0から7までの"8"つの数字のいずれかが代入される
+//params{"global":false,"randomFlg":true,"parameter":{"Xaicologic":"=8"}}
+//条件分岐
+//if{"query":[{"value":"3","exp":"<=","name":"Xaicologic"}],"type":"and"}
+//○条件に一致した場合：3に等しい、もしくは未満（0,1,2,3）のとき
+//params{"parameter":{"Flag_P_Lynch_01":"=1"},"global":false}
+// ▼ラッキー値変動
+//params{"global":false,"randomFlg":false,"parameter":{"LuckyPoint":"+10"}}
+//call{"id":"__LuckyProcess","clearAfter":false}
+//endif
+//▲▲
+
+// ▼▼[prison03_02PM03_woodwork_ep01]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__prison03_02PM03_woodwork_ep01"}
+// ▽次のシーン
+@@call{"clearAfter":true,"id":"__prison03_03Night01_CTRL"}

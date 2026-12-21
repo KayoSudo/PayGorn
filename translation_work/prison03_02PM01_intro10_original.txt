@@ -1,0 +1,325 @@
+//シーンID[ prison03_02PM01_intro10 ]
+@@sound{"volume":1,"file":"BGM_gt04.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;囚人:PZ-1
+//;ＧＤ囚人:GD-1
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":true,"id":"daisya1","volume":0.7,"file":"SE_Vehicle_0038.mp3"}
+//;背景:刑務所/中央通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+	台車を押して、そのまま建物の中へ。
+	俺は台車の陰に顔を隠すようにしながら押し……
+	通路の三叉路を食堂に向かって曲がる。
+
+@@message{"target":"message"}
+	――……ん？
+
+@@soundfade{"time":500,"volume":0,"target":"daisya1"}
+	突如奇妙な光景を見つけて、そこでピタと一瞬止まる。
+
+@@se{"playCount":0,"ambient":true,"id":"syujinStep1","volume":0.4,"file":"SE_Footstep_0013.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"syujinStep2","volume":0.5,"file":"SE_Footstep_0058.mp3"}
+@@message{"target":"message"}
+	……ぞろぞろと、行列を作らずまばらに歩く男たち。
+	……だが、その男たちの向かう場所は同じ。
+	……囚人どもは、愚鈍な足取りで――食堂に、向かう。
+
+@@message{"target":"message"}
+	独房棟の建物、そのひとつの階の通廊にいる囚人たち
+	くらいの数の白黒の野郎どもが、ぞろぞろと食堂の方
+	に向かって、いた。
+
+@@se{"playCount":0,"ambient":true,"id":"daisya2","volume":0.5,"file":"SE_Vehicle_0038.mp3"}
+	……どうなってるんだ？
+	あいつら、食堂へ、なにをしに？？
+
+@@soundfade{"volume":0,"time":1500}
+	俺は――
+	そのとぼとぼ歩きの群れに半分混ざってしまってから、
+	ようやくそれに気づいて、自分のウカツさにうつむく。
+
+@@soundfade{"time":500,"volume":0,"target":"syujinStep1"}
+@@soundfade{"time":500,"volume":0,"target":"syujinStep2"}
+	この囚人ども、その大半は――
+
+//;↓全員ギャングですが、疑心暗鬼でボソボソ話す雰囲気で
+@@message{"faceFile":"","label":"囚人31","voiceFile":"","target":"message"}
+	「……めしだってよ、ホントかよ」
+
+//;↓この囚人さん、ゴンザレスの手下で誘導のサクラです
+@@message{"faceFile":"","label":"囚人32","voiceFile":"","target":"message"}
+	「ゴンザレス親分がなんか食わせるらしいぜ。
+	　試しにちょいと、顔出してみねえか？」
+
+@@message{"faceFile":"","label":"囚人33","voiceFile":"","target":"message"}
+	「大丈夫かよ、看守どもがいるじゃねえか」
+
+@@message{"target":"message"}
+	――しょぼくれたやつ、疲労と絶望で背中を丸めたやつ
+	も多い上に、その大半は新入りで囚人服が違うせいで。
+	……間近に来るまで気づかなかった。
+
+@@message{"target":"message"}
+	……こいつら、ほとんどが……
+	いや、まさか全員――？　ＧＤのギャング……？！
+
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"dokidoki1","volume":0.6,"file":"SE_Medical_0001.mp3"}
+	……やべえ。ここでバレたら、かなりやばい。
+	看守の制止が入る前に、袋叩きを食らうのは確実。
+	……周りから汚いなまりの英語しか聞こえてこねえ。
+
+@@message{"target":"message"}
+	びびりながら、しだいに人数の増えてくるギャング系
+	の群れに混じって歩く。
+	……こいつら、一体何だ、なんなんだ……？
+
+@@message{"target":"message"}
+	……ＧＤ野郎どもは、労役の作業場や別の棟から、何
+	かに惹かれるようにしてふらふら集まってきていた。
+
+@@message{"target":"message"}
+	なんで、看守はこれを止めないんだ？？
+	なんで、ホイッスルと罵声がこいつらを追いかけない？
+	こんなの、下手すりゃサイレン鳴らして厳戒体制だぜ？
+
+@@message{"target":"message"}
+	看守ども、このムショ。
+	いったいどうしちまったんだ？？
+
+@@message{"target":"message"}
+	……いったい、何が起きているのか――
+	俺は、胃袋の底のほうをチリチリさせたまま進み、
+
+//;SE:大人数の足音　ざわめき
+@@message{"target":"message"}
+	その行進が、食堂の入り口の前あたりで止まったのが
+	わかる。ざわついているギャングどもの向こうから、
+	シカゴ訛りのざらついた声が飛んできた。
+
+@@message{"faceFile":"","label":"囚人34","voiceFile":"","target":"message"}
+	「よう、ブラザー。ハハ、こりゃまた満員御礼だ。
+	　中に入ってくれ、ゴンザレスの兄貴たちが待って
+	　るぜえ」
+
+@@message{"faceFile":"","label":"囚人35","voiceFile":"","target":"message"}
+	「おう、すまねえな！　世話ンなるぜ」
+
+@@message{"target":"message"}
+	……ＧＤ野郎どもが、何か言葉をかわし――
+	俺が混じったこの囚人どもの雑多な群れは、食堂の中
+	にゾロゾロと進んでゆく。
+
+@@message{"target":"message"}
+	なんじゃこりゃ……？
+
+@@message{"target":"message"}
+	俺が知らないうちに、このマジソン刑務所は囚人の
+	反乱で乗っ取られて、愉快な無法地帯に……？
+	……そんなワケはないけど、それに近い状況だコレ。
+
+@@message{"target":"message"}
+	俺は、襟首の下にあるＣＲ：５のタトゥーが間違って
+	も外に見えないよう、首をすくめうつむいて歩き――
+
+	ゾロゾロ集団に混ざって、台車を押し食堂の入り口を
+	くぐる。
+
+@@message{"target":"message"}
+	入り口には、棍棒や鉄パイプを持った見覚えのある
+	ＧＤ野郎どもが門番よろしく突っ立っていたが……。
+
+@@message{"faceFile":"","label":"囚人34","voiceFile":"","target":"message"}
+	「おい、そこ。立ち止まってねえで中入ってくれ。
+	　あとがつかえてんだからよ」
+
+@@message{"target":"message"}
+	……セーフ、セーフ。
+	助かった、俺に因縁つけてきたＧＤ野郎はいないな。
+	ここで騒ぎになったら、絶対殺される……。
+
+@@message{"target":"message"}
+	そして……
+
+@@soundfade{"time":500,"volume":0,"target":"daisya2"}
+@@soundfade{"time":500,"volume":0,"target":"dokidoki1"}
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+//;SE:演出　大勢のざわめき
+
+@@message{"target":"message"}
+	ＧＤ囚人どもの群れに混じったまま、開け放たれて
+	いる食堂の入り口をくぐった、そのあたりで……。
+	ゾロゾロ進んでいた俺たちの足が止まる。
+
+@@message{"target":"message"}
+	食堂の入り口には、人だかりができていた。
+	どれくらい、集められてるだろう？
+	１００、２００？　おそらく……。
+
+@@message{"target":"message"}
+	平常運転の食堂に集められる囚人たちと同じくらいの
+	数の野郎どもが、食堂に入ったあたりで足止めされ、
+	そこで――囲いの中の羊みたいになっていた。
+
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"frame.png"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"frame.png"}
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1500,"volume":0.35,"target":"AMB_ZAW01"}
+	……ン？
+	なんだこの臭い。これ……ん？
+
+@@message{"target":"message"}
+	何かだいぶ前に嗅いだ事のある……腹が刺激される
+	匂い。
+
+@@message{"target":"message"}
+	コンソメ……！？
+
+@@message{"target":"message"}
+	の匂いが……したとき、だった。
+	周囲の囚人どもの雑踏が、不穏に、ざわざわ揺れだす。
+
+@@message{"faceFile":"","label":"囚人31","voiceFile":"","target":"message"}
+	「おい、なんかうまそうなニオイ……してねえか？」
+
+@@message{"faceFile":"","label":"囚人35","voiceFile":"","target":"message"}
+	「おいおい、なんか肉みてえな……おい！？」
+
+@@message{"target":"message"}
+	ああ、もう間違えようがない。
+	詰め込まれた囚人ども、洗濯と風呂がご無沙汰な汚い
+	野郎どもの垢と汗、小便の悪臭を貫通してくる――
+
+@@message{"target":"message"}
+	……ああ、間違いない、この……料理の匂い！
+	その、ムショの中では夢物語のニオイに、集まった
+	野郎どもは急に殺気立って、ゾワゾワしだす。
+
+@@screeneffect{"y":8,"type":"star","time":250,"x":8}
+@@message{"faceFile":"","label":"囚人31","voiceFile":"","target":"message"}
+	「おい、おい！？　まさか、これ食わせてくれるのか」
+
+@@message{"faceFile":"","label":"囚人36","voiceFile":"","target":"message"}
+	「はやく……はやくしてくれよ！」
+
+@@message{"target":"message"}
+	そこに――この、暴動寸前の熱気を待っていたかの
+	ような声、鍋を叩く音が響いた。
+
+@@se{"playCount":3,"ambient":false,"id":"kan1","volume":1,"file":"SE_A5_04118.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"囚人37","voiceFile":"","target":"message"}
+	「ほうら！　前の方のやつからこいよ！
+	　行儀よく並べえ、さもねえと――
+	　手足ぶち折って、外に放り出してやるからな！」
+
+@@soundfade{"time":500,"volume":0,"target":"kan1"}
+@@message{"faceFile":"","label":"囚人38","voiceFile":"","target":"message"}
+	「そら、兄弟。またせたな！
+	　ゴンザレス親分に感謝しろよぅ！」
+
+//;SE:ざわめき　歓声入り
+@@soundfade{"time":1500,"volume":0.6,"target":"AMB_ZAW01"}
+@@message{"target":"message"}
+	ここからは見えない、前の方でギャング野郎どもの
+	罵声が響き――
+	それに一瞬遅れて野郎どもの歓喜の声が膨れ上がる。
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"囚人31","voiceFile":"","target":"message"}
+	「うほ、おおお！
+	　ほんものだ、本物のめしだ！　ありがてえ！」
+
+//;↓配られた途端にがっついてる雰囲気で
+@@message{"faceFile":"","label":"囚人35","voiceFile":"","target":"message"}
+	「ふは、は……ハフ！　う、うめええ！　はふ」
+
+@@message{"label":"囚人38","target":"message"}
+	「おらおら、ここで食ってんじゃねえよ。
+	　あとが支えてんだ、向こうのテーブルに進んでくれ」
+
+@@message{"target":"message"}
+	さっきから残酷に鼻を刺す、肉入りの濃厚なスープ、
+	そしてこれもムショには似つかわしくない、焼きたて
+	の甘いパンの匂い……そこに――
+
+@@message{"target":"message"}
+	ここからは見えない場所で、そのたまらない匂いの
+	メシを手にした男たちの声が響き……。
+	ここに集まった囚人たちの間からどよめきが起きる。
+
+@@message{"faceFile":"","label":"囚人34","voiceFile":"","target":"message"}
+	「おっと、おとなしく並べよ？
+	　騒いだりしやがったら……わかってんな？
+	　うちの兄貴は、いうこときけねえ馬鹿は大嫌いだ」
+
+@@message{"faceFile":"","label":"囚人37","voiceFile":"","target":"message"}
+	「そんなにがっつかなくても大丈夫だぜ？
+	　せっこいムショのメシとは違うんだ！
+	　あんたら全員分、たっぷりあるからな」
+
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW01"}
+//;SE:どよめき　歓声入り　おおきめ
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……どうなってんだ、こりゃあ……？
+	ＧＤのやつら、が――
+
+@@message{"target":"message"}
+	仲間の囚人達を集めて……メシを出す、だと？
+	というか……どうやって？
+	なんで、ＧＤ野郎が看守の、ムショの仕事してんだ？
+
+@@message{"target":"message"}
+	台車を手にしたまま、この異常な状況に半ば呆然とし
+	ながら、ふと目についた――
+	いや、いやがおうにも目に飛び込んできたソレは――
+
+@@message{"target":"message"}
+	――食堂の一角に、あった。
+
+@@message{"target":"message"}
+	いつもより隙間が少なく、ギュウギュウに並べられた
+	俺たち囚人用のテーブル。
+	その向こう……。
+
+@@message{"target":"message"}
+	配膳室と、窓側の壁につながる周囲に、普段は無い空
+	間が――ヤクザが地上げした造成地みたいな、何もな
+	い床がぐるり、広がり……。
+
+// 食堂差分候補
+@@message{"target":"message"}
+	そこには……。
+	囚人のテーブルをみっしりならべ、それをバリケード
+	にしたような空隙、その向こうに――
+
+@@message{"target":"message"}
+	見覚えのある、鉄パイプ製の３段ベッドが、いくつも
+	いくつも並べられ……その奥には、看守が夜勤の休憩
+	につかう簡易ベッド、そしてカウチまで置かれていた。
+
+@@message{"target":"message"}
+	普段は分解されて、厳重に保管されてるはず……。
+	それに、保管場所は別の棟に――
+
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	考えこんでいたら、ふとそれに気づいていた。
+	それ、は――
+	俺たちが入ってきた、食堂の入り口の方から……。
+
+// →[prison03_02PM01_intro11:]
+@@sestop{}
+// END
