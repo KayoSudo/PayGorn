@@ -1,0 +1,288 @@
+//シーンID[ prison06_03Night02_morgue04 ]
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;SE:遠く、扉の向こう　硬い靴音　２人
+@@se{"playCount":0,"ambient":true,"id":"Guard_Step01","volume":0,"file":"SE_Footstep_0025.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"Guard_Step01"}
+@@wait{"force":false,"time":1500}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"target":"EFF2","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_01_black_filter.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+	――……！
+
+@@message{"target":"message"}
+	――やばかった。
+	俺は、ポケットの中に入れてしまっていた手を、抜く。
+	そして……耳の穴から、煙草の耳栓をほじり出す。
+
+//;SE:遠く、扉の向こう　硬い靴音
+@@message{"target":"message"}
+	――来た。
+	スチールの扉の向こう、腐臭が染み付いたコンクリの
+	壁の向こうから……。
+
+@@message{"target":"message"}
+	ずっと耳に染み付いていた、ハエどもの羽音とは全く
+	違う音が、人間の立てるそれが、近づいてきていた。
+	看守の革靴の足音……。２人、か――
+
+@@message{"target":"message"}
+	……来るのは……。ここか、それとも？
+
+@@soundfade{"time":500,"volume":0,"target":"Guard_Step01"}
+//;↓ジャンをモルグにぶちこんだやつ
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「……おい、本当にやるのかよ」
+
+//;↓ゴロツキ度数の一番高い新入り看守
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「……なンだよぉ、ブルってやがんのか？
+	　嫌ならいいぜ、俺ひとりで丸儲けだあ。
+	　さっさと詰所戻って、せんずりでもこいてろや」
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「う、うるせえな、くそったれ……。
+	　俺は、さっきの約束通り外で見張ってるからな。
+	　……ちゃんと後で、半分よこせよクソ」
+
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「ああ、ああ。
+	　やるやる、やるからよ。ちゃんと見張ってろ」
+
+@@message{"target":"message"}
+	……足音と、声が近づいてきていた。
+	何かを話しているが――少なくとも、これから通廊の
+	見回りをするような雰囲気では、無い。
+
+@@soundfade{"time":250,"volume":0,"target":"Guard_Step01"}
+@@se{"playCount":0,"ambient":false,"id":"Gian_Move01","volume":0.7,"file":"SE_RBSE_0262.mp3"}
+	……来やがったか――
+
+@@message{"target":"message"}
+	俺は、壁から背を離し、暗闇の中……周囲を、探る。
+	さっき、灯りをつけた時に見た扉の位置。
+	俺は、その扉から少し離れた場所に動き……。
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Move01"}
+	髪の毛と、鼻と口を覆っていた布切れを、とる。
+	そして顔を擦って煙草のカスを落とし――
+	その場所に、丸くうずくまる。
+
+@@message{"target":"message"}
+	さっきと同じ姿勢。
+	だが今度は――これは、俺の勝負札の一枚だ。
+	あいつらは、きっとここに……来る。
+
+@@message{"target":"message"}
+	そして俺の耳に、
+
+//;SE:金属扉　頑丈な鍵開け　ガチャガチャ
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「あんまり時間はねえからな、手早くやれよ」
+
+@@se{"playCount":0,"ambient":false,"id":"Guard7_UseKey01","volume":1,"file":"SE_Misc_0007.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"Guard7_UseKey01"}
+	すぐ近くで、スチール扉がガタつき、そして鍵穴に鍵
+	が挿し込まれ回される音が、とんでもなく大きな音の
+	ように聞こえてきていた。
+
+@@sestop{"id":"Guard7_UseKey01"}
+	……来た。……来い、来い……。
+
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「わかってらあ。
+	　俺はいつもやってんだ、ハハッ。なんなら。
+	　さきに、おめえの口の中見てやろうか」
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「う、うるせえ、冗談じゃねえ……！
+	　――っと、待て、忘れてた」
+
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「なんだあ？　さっさと開けろよ」
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「いや、な。この中に――
+	　モルグの中に、さっき囚人を一匹、押し込んだまま
+	　にしておいたんだ。あとで使おうと思ってな……」
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「……声がしねえ。……おかしいな」
+
+@@se{"playCount":0,"ambient":false,"id":"Guard7_UseKey03","volume":1,"file":"SE_Misc_0014.mp3"}
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「死体のガスでも吸って伸びてるか、ビビって気でも
+	　ふれたかどっちかだろ。
+	　死体が１個増えたところで、かまやしねぇよ」
+
+@@soundfade{"time":500,"volume":0,"target":"Guard7_UseKey03"}
+//;SE:スチールの扉、開く
+@@se{"playCount":0,"ambient":false,"id":"Door_Open01","volume":1,"file":"SE_A5_07205.mp3"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant02_rt.png"}
+@@message{"target":"message"}
+	そして扉が、開いた。
+	扉の向こう、廊下から――薄暗い照明の光が、だが
+	さっきの懐中電灯より眩しい光が流れ込んでくる。
+
+@@soundfade{"time":500,"volume":0,"target":"Door_Open01"}
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「うひゃあ、くせえくせえ」
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「さっきの野郎は……」
+
+@@message{"target":"message"}
+	――扉が、さらに開く。
+	俺はうずくまった足の間に頭を突っ込んだまま、光に
+	目をやられないように固く目を閉じる。
+
+@@se{"playCount":0,"ambient":true,"id":"Guard_StepInRoom01","volume":1,"file":"SE_Footstep_0058.mp3"}
+	その俺に、２つの足音が近づく。
+	その足音に、安いシェービングクリームと汗で
+	腐った服の臭いが混じって、俺の鼻を刺した。
+
+@@message{"target":"message"}
+	そして、乾いた火……灯油の燃える匂いも。
+
+@@soundfade{"time":500,"volume":0,"target":"Guard_StepInRoom01"}
+	俺は――カードに手を伸ばした。
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Move02","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+//;↓おびえきった哀れな囚人モードで　一本釣り
+@@message{"faceFile":"01_fa_gian_2_0_1_1_6_2_0.png","label":"ジャン","voiceFile":"gian_0604.mp3","target":"message"}
+	「……ひっ、う、ぅう……。ひ、いいい……」
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Move02"}
+	俺はうずくまったまま、哀れな声を漏らしてやる。
+	その俺の声と身動ぎに、
+
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「う、うわっ！？　な……こいつ、なん……？」
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「わっ、てめえ。こんなトコロに……くそが」
+
+@@message{"target":"message"}
+	看守二人は、やっとうずくまった俺に気づいた。
+	どっちも明らかに、ギクッとしてうろたえていた。
+	その声には――後ろめたさと、恐怖が臭っていた。
+
+@@message{"target":"message"}
+	俺は怯えきって、アタマがおかしくなりかけた囚人の
+	フリをして――哀れな声を出し、よろめき立つ。
+	そんな演技をしながら――
+
+@@message{"target":"message"}
+	……ふと、なぜか――
+	あのイカレ野郎、バクシーのことを思い出していた。
+	あいつみたいに見えたら、大成功か……。
+
+@@message{"faceFile":"01_fa_gian_2_0_2_1_6_2_0.png","label":"ジャン","voiceFile":"gian_0605.mp3","target":"message"}
+	「あ、ああ……やっと、やっときてくれた、ぁあ。
+	　うう、こええ、怖ええよお……。
+	　おね、おねがい、出して、出してくださ、ええ……」
+
+@@message{"target":"message"}
+	俺は鼻水と涙を漏らすような声で、看守の方へ。
+	その俺の姿に、石油のランタンと、そして何かの棒を
+	持っていた二人の看守は……。
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「う、うわ、てめえ、この、来るな……くせえ」
+
+@@message{"target":"message"}
+	幽霊でも見たような顔をして、そしてやっとこの
+	死体置場の悪臭をもろに吸い込んで――
+	袖で口と鼻を覆って、だが数歩、進んできた。
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「てめえ、そこ、動くな……！
+	　ふらふらしやがったらブチのめすぞ」
+
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「ああ、ビビらせやがって、このクソ坊主が。
+	　……しっかし、クセエな。
+	　死体が腐ってるじゃねえか、めんどうくせえなあ」
+
+@@message{"target":"message"}
+	その看守どもは……。
+	片方の、ランタンを持っているやつは、さっき俺をこ
+	の穴蔵に閉じ込め、置き去りにしたクソ野郎。
+
+@@message{"target":"message"}
+	そして、もう一人の片割れは……。
+	なぜか、手に薄汚れたサビだらけのバールを持った、
+	だらしなく太った汗臭いデブのクソ野郎だった。
+
+@@message{"target":"message"}
+	……。なんだ、こいつら――
+	……なんだか、様子が変だった。
+
+@@message{"target":"message"}
+	少なくとも、書類仕事をしに来たようには――
+	業者と、保安官助手相手にこの死体の山を引き渡す業
+	務をしに来たような雰囲気じゃ、ない。
+
+@@message{"target":"message"}
+	俺は、演技のつもりがこの悪臭のおかげで本物の涙と
+	鼻水をこぼしながら、コンクリの床に跪くようにして
+	その看守どもを見上げていた。
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「……くそ、こいつどうする……」
+
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「面倒クセえな。まあ、いいか。
+	　ぎゃあぎゃあ騒ぎやがったら――オイ、こら！」
+
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「てめえ、いいか。
+	　俺らは今から、ここで仕事をする。わかったか？
+	　騒いだりしやがったら――」
+
+@@se{"playCount":2,"ambient":false,"id":"Guard_SetLever","volume":0.3,"file":"SE_Action_0038.mp3"}
+	その臭い看守は、手にしたサビだらけのバールで手の
+	平をパシパシ叩きながら、俺に凄みをきかせている……
+	つもりだろうか、脅し文句を並べる。
+
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「ジャマしやがったら、ぶん殴ってそこの死体袋にま
+	　ぜてくれてやるぞ？！」
+
+@@soundfade{"time":1000,"volume":0,"target":"Guard_SetLever"}
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「いいな、おとなしくしてろ！
+	　――おう、それじゃあ、アンタ、しっかり見張れよ」
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「あ、ああ。……あんまり時間はないぞ」
+
+//;看守Bは廊下へ
+@@se{"playCount":0,"ambient":false,"id":"Guard7_StepOut","volume":1,"file":"SE_Footstep_0027.mp3"}
+@@soundfade{"time":3000,"volume":0,"target":"Guard7_StepOut"}
+@@message{"target":"message"}
+	そう言って、ランタンをもった看守は――
+	腕時計にしかめっ面を向け、廊下に出てゆく。
+
+@@message{"target":"message"}
+	……腕時計！　……時間は、今……！？
+	俺は、飛び跳ねてそちらを見たい欲求と闘いながら
+	その場でじっと、耐える。
+
+@@sestop{"id":"Guard7_StepOut"}
+@@layervisible{"visible":false,"id":"message"}
+@@sestop{}
+// →[prison06_03Night02_morgue05:]
+// END

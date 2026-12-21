@@ -1,0 +1,395 @@
+//シーンID[ prison03_03Night01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;画面・演出は共通ルートから引き続き
+//;背景:刑務所/１階通路（夜）
+//;SE:ざわめき静か　遠めの時報ベル
+@@image{"file":"BG01_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"DoorClose","volume":1,"file":"SE_Facilities_0044.mp3"}
+	結局その日は――
+	夕刻前に、俺たち囚人は全員、独房に戻されちまった。
+
+@@message{"target":"message"}
+	……いや、実際には全員じゃなかった。
+	独房に戻されるとき、この通廊の独房にいたＧＤ野郎
+	どもが何人も、姿が見えないままだったが。
+
+@@soundfade{"time":250,"volume":0,"target":"DoorClose"}
+//;SE:コンクリ棚に空の金属食器
+
+@@se{"playCount":0,"ambient":false,"id":"kacya1","volume":1,"file":"SE_Kitchen_0020.mp3"}
+	俺は、食い終わった食器を鉄格子の隙間から通廊へと
+	押し出しながら……ぼそり、独り言。
+	この夕飯自体も、ひどいドタバタだった。
+
+@@soundfade{"time":500,"volume":0,"target":"kacya1"}
+@@image{"file":"BG01_09_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	食堂があの有様だ――
+	さっき俺たちは、何の説明もないまま独房に戻された。
+	全員が、夕飯は抜きかとざわめき、怯えて……。
+
+@@message{"target":"message"}
+	現れたのは、このマジソン刑務所では初めてお目に
+	かかる連中、民間の業務請負業者のやつらだった。
+	（シンシン刑務所とかではお馴染みだった）
+
+@@message{"target":"message"}
+	工事車両みたいなどでかい台車に、どでかいトレイや
+	鍋を積み込んで、エレベーターを使って各階の独房を
+	まわり、ひとりづつ食事を配給する民間業者。
+
+@@message{"target":"message"}
+	おれたち作業に志願した囚人たちは、その配膳の手伝
+	いをさせられ……そして残って冷えきったパンとスー
+	プを与えられて――ついさっき、この独房に逆戻り。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"file":"BG01_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	そのうち、あの業者どもの別の台車が独房の前に出さ
+	れた食器を回収に来て――
+
+@@se{"playCount":0,"ambient":false,"id":"DayLast_LightDown","volume":1,"file":"SE_Action_0031.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"DayLast_LightDown"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@message{"target":"message"}
+	いきなり、照明は落とされた。
+	……いまだに、これは慣れない。
+
+@@message{"target":"message"}
+	本来は、看守たちが独房をひとつづつチェックして
+	回り、それが終わってからの施錠、消灯だった。
+
+@@message{"target":"message"}
+	看守の見回りがないと……なんだか俺たちは、狭い檻
+	に閉じ込められたままのネズミかなんかのような気分
+	になってくる……。
+
+@@message{"target":"message"}
+	このまま――釈放もされないまま、気まぐれにエサだ
+	け与えられて、あとは死ぬまでこの檻の中……。
+	そんな、むごい飼い殺しにされているかのような不安。
+
+@@message{"target":"message"}
+	こいつは、果たして俺の計画にはプラスなのか、
+	それともマイナスなのか……？
+	俺は、まだ目が慣れてこない暗闇の中で考える。
+
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@sound{"volume":0,"file":"BGM_bad14.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	――今のここは、マジソン刑務所は…………。
+
+@@message{"target":"message"}
+	まだ原因はわからないが、おそらく何かの異常事態に
+	支配されて、ありえないくらいの治外法権、だっけ。
+	法律も人権も、ムショの規則もない有様になってる。
+
+@@message{"target":"message"}
+	おそらく……その原因のひとつは、いまいましい
+	ことに俺たちの敵、ギャング、ＧＤ野郎どもだ。
+	だがなぜ、ギャング風情にそんなことができる？
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//;画面演出　目が慣れてきて～
+//;背景:刑務所/独房（夜、消灯）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	暗闇に目が慣れてきて、インク瓶の中みたいだった
+	独房の中が目に映るようになる。
+	高い鉄格子の窓から差し込む外の明かり――
+
+//;SE:鉄工的な作業の遠い音　汽車の停車場
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	月明かり、そして例の機関車の荷降ろし場と鉄のゲート
+	のあたりを照らしている急造のサーチライトの明かり。
+	それが小さな窓から差し込んでこの房を照らしていた。
+
+@@se{"playCount":0,"ambient":false,"id":"BedAction","volume":0.4,"file":"SE_LF_0010.mp3"}
+	俺は、向かい側の独房の囚人たちの気配、視線がない
+	かを探りながら――ボロボロの毛布をかぶったまま、
+	（こうすると目立つ人間型のシルエットをごまかせる）
+
+@@soundfade{"time":500,"volume":0,"target":"BedAction"}
+	ゆっくり、ベッドからコンクリの床に滑り降りる。
+
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	そして、警戒したままあと呼吸１０回、待つ――
+	……看守が見回っている気配も、向かいや隣の房の
+	囚人がこちらを覗いてる感じもなかった。
+
+//;SE:遠く　鉄格子ガンガン　うめき声
+@@message{"target":"message"}
+	通廊の何処かで、そろそろ精神に限界が来たらしい
+	感じの囚人どもが何人か、無駄なうめき声を上げた
+	り鉄格子を揺らしたりしていたが……。
+
+@@message{"target":"message"}
+	普段ならすっとんでくる看守や手伝いの気配もない。
+	暴れている連中も、すぐに疲れ果てて静かになる――
+	……生半可な狂気は、暴力の恐怖の前では紙切れだ。
+
+@@message{"target":"message"}
+	窓から差し込んでいる四角い光のワクを、みる。
+	……これだけ、マジソン刑務所は大荒れなのに――
+
+@@message{"target":"message"}
+	囚人が夜、独房で少々騒いだくらいでは看守どもは
+	この通廊まで上がってこない。
+	昨夜も、その前も、そうだった。
+
+@@message{"target":"message"}
+	……普段なら、通常営業のマジソン刑務所なら……。
+	囚人が騒いだりすることは絶対に許さない。
+	それは、彼らの商売、シノギに傷が付くからだ。
+
+@@message{"target":"message"}
+	だが、今は違う。……なぜか？
+	俺たち囚人のことよりも、もっと大切な何か――
+	そう。もっとでかいシノギが、ここにあるから？
+
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	――あのハゲゴリラ、か……
+
+@@message{"target":"message"}
+	おそらく……九割方、あのＧＤ野郎がソレだ。
+	食堂を占拠して、看守さえ見ないふりをする
+	あのゴンザレスとか言うギャング野郎。
+
+@@message{"target":"message"}
+	このムショが、あいつを特別扱いする理由――
+	それがこのマジソン刑務所をこんな有様にしている
+	元凶なのは間違いない。
+
+@@message{"target":"message"}
+	問題は……。
+	あのハゲゴリラとマジソン刑務所が、どんな取引を
+	しているのか――
+
+@@message{"target":"message"}
+	連中の仲良し握手が、俺たちの脱獄計画にどんな
+	影響を与えるか、が問題だ。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG01_09_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	……おそらく――
+
+@@message{"target":"message"}
+	１ヶ月前に俺がアタマの中に寝かせていた脱獄計画は、
+	そのままでは使い物にならなくなっている。
+
+@@message{"target":"message"}
+	看守の行動パターン。予想外の厳重な警備。
+	そして看守よりはるかに危険な敵側の囚人たち。
+	……計画は、あのギャング野郎の影響をもろにうける。
+
+@@message{"target":"message"}
+	もうちっと、鼻とアシ突っ込まねえと無理か……？
+
+@@message{"target":"message"}
+	俺は口の中で吐き捨てる。
+	――あのギャングの王様を完全にシカトして、
+	脱獄計画を進められるだろうか……？
+
+@@message{"target":"message"}
+	あるいは……？
+	――あのゴンザレスとか言う野郎の存在を、
+	うまいこと利用できたりしないだろうか……？
+
+@@message{"target":"message"}
+	――時間はあまりない。
+	どっちにしろ、もう勝負する手札を決めないと……。
+
+@@message{"target":"message"}
+	俺は脱獄計画に必要なモノを――
+	足りないものだらけのリストをアタマの中で再確認。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	まず情報。
+	こいつは、このムショのドブの中を這いまわることに
+	なっても自分で引っかき集める必要がある。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	仲間の幹部たちにも頼んではあるが……。
+	……これは連中の前では言えないが、脱獄どころか
+	ムショ慣れしてない彼ら、幹部たち――
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	連中が手にした情報は、多分そのまま使うには危険が
+	ある精度として扱わないと、やばい。
+	結局は自分でひっかき集めるのが確実だ。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+	あと、足りないもの……。絶対必要な、もの。
+	――そう。
+	脱獄の前に、抜け出す必要がある、場所。
+
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	この独房を抜け出すための鍵が、要る。
+	脱獄とか鍵開けとか、ソッチのシノギなら業界イチの
+	この俺でも、手ぶらじゃどうしようもない。
+
+@@message{"target":"message"}
+	鍵開けの道具が、いる。
+	今、俺の手元には……しっかり隠してある、耳かき用の
+	古ぼけたヘアピンが１本あるだけだ。これじゃ足りない。
+
+@@message{"target":"message"}
+	丈夫な針金か、スチールのピンが……５、６本は欲しい。
+	逆にそれだけの道具が俺の手の中にあれば、それで充分。
+	１分かからずに、この独房から外に出られる。
+
+@@message{"target":"message"}
+	それは――幹部たちの独房も同じ。
+	どの錠前だって、５ドル札見せた立ちんぼのネーチャン
+	よりも話がわかる相手になってくれる、はずだ。
+
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	ピンや針金を、自分で集めるという手もあるが……。
+	針金の有効性は刑務所側もわかってるから、入手が
+	難しい。
+
+@@message{"target":"message"}
+	オマケに常習犯の俺はムショ側から目をつけられて
+	るし……ほかの囚人から漏れてチクられたら一発で
+	アウトだ。
+
+@@message{"target":"message"}
+	……どうすっかな。
+	幹部の誰か、頼めそうなやつは……。
+
+@@message{"target":"message"}
+	…………。
+
+@@message{"target":"message"}
+	ま、とにかく情報だ。
+	こいつは息をするよりも大事。
+	明日も、駆けずり回ることになる……。
+
+@@message{"target":"message"}
+	気づくと、床に落ちたいびつな四角の月明かりが最初
+	の位置から床のシミ１個分、動いてしまっていた。
+	……寝ないとまずい、明日もハードだ……。
+
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:鉄パイプベッド　きしみ　軽め
+@@se{"playCount":0,"ambient":false,"id":"bed1","volume":0.3,"file":"SE_Apparel_0006.mp3"}
+@@message{"target":"message"}
+	俺は、毛布をかぶったままベッドに戻り……。
+
+@@message{"target":"message"}
+	考え過ぎで風邪ひいたみたいに痛く重くなったアタマ
+	を抱えるようにして、目を閉じた…………。
+
+@@soundfade{"time":250,"volume":0,"target":"bed1"}
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1500,"pattern":"amf04_cylindrical02_vrt.png"}
+@@wait{"force":false,"time":1000}
+//;暗転
+// →[prison03_03Night02:]
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+// END

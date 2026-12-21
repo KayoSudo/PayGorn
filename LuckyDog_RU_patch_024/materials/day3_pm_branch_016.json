@@ -1,0 +1,22 @@
+{
+  "section": "__prison03_02PM01_intro01_CTRL",
+  "after_scene": "__prison03_02PM01_intro01",
+  "condition": {
+    "query": [
+      {
+        "value": 1,
+        "name": "Flag_P_Giulio_01",
+        "exp": "=="
+      }
+    ],
+    "type": "or"
+  },
+  "then_control": "__prison03_02PM01_intro02_01_giulio_CTRL",
+  "else_control": "__prison03_02PM01_intro02_02_nogiulio_CTRL",
+  "else_luck_parameter": "-10",
+  "else_luck_helper": "__LuckyProcess",
+  "luck_before_scene": "__prison03_02PM01_intro02_02_nogiulio",
+  "common_next_control": "__prison03_02PM01_intro03_CTRL",
+  "stop_before_control": "__prison03_02PM01_intro05_CTRL",
+  "controls_and_helper_unchanged": true
+}

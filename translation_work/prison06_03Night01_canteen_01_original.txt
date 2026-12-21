@@ -1,0 +1,120 @@
+//シーンID[ prison06_03Night01_canteen_01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;画面切り替え演出　別カメラ演出シーンへ
+//;背景:刑務所/運動場（夕）
+//;SE:遠くのホイッスル連　ざわめき囚人
+
+@@se{"playCount":0,"ambient":false,"id":"EndBELL_1","volume":0.6,"file":"SE_A6_19546.mp3"}
+@@image{"file":"BG50_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"GuardWhistle1","volume":1,"file":"SE_B3_17587.mp3"}
+@@message{"target":"message"}
+	広場でこき使われていた囚人たちに、労役と、この
+	くそったれた一日の終わりを告げるベルが鳴り響き、
+	看守たちの罵声とホイッスルがそれに続く。
+
+@@soundfade{"time":500,"volume":0,"target":"EndBELL_1"}
+@@soundfade{"time":250,"volume":0,"target":"GuardWhistle1"}
+@@message{"target":"message"}
+	労役と日差しにやられてぐったりした囚人たちの
+	群れが列を作らされている中――
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@sound{"volume":0,"file":"BGM_03.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG01_12_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+	俺は、いつもの何かを命令された模範囚のふりをして
+	その締まりのない列から離れ、独房棟の建物の方へ。
+	――時間、だ。
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	食堂に、あのゴンザレス一味の巣穴に急がないと。
+	……あの場所で、最後の仕上げだ。
+	……あの食堂で、シモン爺と落ち合って取り引き。
+
+@@message{"target":"message"}
+	――それで、脱獄のためのカードは……そろう。
+
+@@message{"target":"message"}
+	……俺は歩きながら、そうっと手を動かす。
+	その手で、囚人服の下の隠しをそうっと探って、
+	今回の計画の“カード”をたしかめてゆく。
+
+@@message{"target":"message"}
+	万が一、独房に戻れなくなるような事態、あるいは
+	独房の入れ替え、消毒などでの移動が起きてもいい
+	ように、俺はブツを全部、持ち運んでいた。
+
+@@message{"target":"message"}
+	……生命線である、鍵開けのピッキングツール。
+	……そして実弾、ここで手に入れたドル札の束。
+	……あとは――アタマの中の、様々の数字。
+
+@@message{"target":"message"}
+	……よし。
+	……あとは、ここに――
+
+@@message{"target":"message"}
+	例の８番房のトンネル、あの穴をくぐるための道具、
+	幹部たち四人を無事に連れ出すための道具があれば
+	勝負のカードはそろうことになる。
+
+@@message{"target":"message"}
+	そのカードを切ってくれるのは……。
+	まさか、あの爺さんに運命まるごと預けることになる
+	とは思わなかった――食堂で待つ、シモン爺だ。
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_12_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	俺は、独房に入れられるまでの時間を夕暮れ近い陽だ
+	まりの中でダベっている模範囚たちに混ざり、そこか
+	ら……今度は、別の一団に接近。
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_12_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+//;SE:ざわめき　ギャングたち　笑い
+//;↓ここは、ギャング系の囚人たちの集まりです
+@@message{"faceFile":"","label":"囚人60","voiceFile":"","target":"message"}
+	「あー、くそ。今日は暑くってまいったぜ。
+	　さっさとメシ、たかりにいこうぜ」
+
+@@message{"faceFile":"","label":"囚人61","voiceFile":"","target":"message"}
+	「そうだな、早く行かねえと残飯あさりになっちまう
+	　からよお。ンなのはイタ公とかクロンボにやらせと
+	　け、ってなあ」
+
+//;SE:ガハハ笑い
+@@message{"target":"message"}
+	ＧＤの下っぱと、そいつらに取り入ったチンピラ囚人
+	たちに混ざって、食堂に向かう。
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+//;SE:多数の足音
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	顔をはっきり見られないよう俯いた俺の目にも、
+	建物の入り口で警備をしている看守たちが、この
+	一団を半ば見ないふりをして通しているのが映る。
+
+@@message{"target":"message"}
+	……うまくいった。
+	俺はこのズタボロの規則の破れ目をくぐって、野獣
+	どもの巣穴に――食堂へと、すすんでゆく。
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical03_hrz.png"}
+// →[prison06_03Night01_canteen_02:]
+@@sestop{}
+// END

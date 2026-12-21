@@ -1,0 +1,275 @@
+//シーンID[ prison03_02PM02_cellblock_hallman_ep01_01 ]
+
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;画面・演出は共通ルートから引き続き
+//;背景:刑務所/運動場（昼）
+// ▼BG：画像コマンド
+@@message{"target":"message"}
+	Проверю-ка,
+	что сейчас творится
+	в моём тюремном доме.
+
+@@message{"target":"message"}
+	В камерном корпусе.
+
+@@se{"playCount":0,"ambient":true,"id":"syujinStep1","volume":0.85,"file":"SE_Footstep_0013.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"syujinStep2","volume":0.7,"file":"SE_Footstep_0023.mp3"}
+	Иду вместе с колонной зэков,
+	которых гонят обратно.
+	Вид смиренный:
+
+@@message{"target":"message"}
+	всё осознал,
+	раскаиваюсь…
+
+@@message{"target":"message"}
+	Но стараюсь при этом
+	не выглядеть испуганным.
+	Подхожу к охране у входа…
+
+@@soundfade{"time":500,"volume":0,"target":"syujinStep1"}
+@@soundfade{"time":500,"volume":0,"target":"syujinStep2"}
+@@message{"faceFile":"01_fa_gian_2_0_0_3_4_0_0.png","label":"Джан","voiceFile":"gian_0357.mp3","target":"message"}
+	«Разрешите?
+	Меня ваши коллеги послали тут поработать,
+	коридоры прибрать».
+
+@@message{"target":"message"}
+	Кланяюсь и вру.
+	К счастью, у охраны
+	со связью друг с другом
+
+@@message{"target":"message"}
+	полный швах.
+	Переглядываются…
+
+@@message{"faceFile":"","label":"Надзиратель 10","voiceFile":"","target":"message"}
+	«Тогда на первый этаж,
+	к лестнице в глубине.
+	Там раздача еды и уборка. Иди».
+
+@@se{"playCount":0,"ambient":true,"id":"Gian_StepRun01","volume":0.8,"file":"SE_Footstep_0011.mp3"}
+@@message{"target":"message"}
+	Кланяюсь ещё раз…
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@message{"target":"message"}
+	Обгоняю колонну
+	и захожу внутрь.
+	Уборка-то понятно…
+
+@@message{"target":"message"}
+	Но раздача еды?..
+
+@@message{"target":"message"}
+	Кто-то ещё не ел?
+	Стараюсь не выдать
+	удивления на лице
+
+@@message{"target":"message"}
+	и спешу по коридору.
+
+//;背景:刑務所/１階通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":500,"volume":0,"target":"Gian_StepRun01"}
+	Под уборку я удачно
+	подстроился, конечно…
+	Но стоило увидеть пол,
+
+@@message{"target":"message"}
+	как сразу пожалел.
+	Сплошная грязь…
+
+@@message{"target":"message"}
+	Может, зря я сюда?..
+
+@@message{"target":"message"}
+	Ну да, после двора-болота
+	сюда прошли целые
+	колонны зэков.
+
+@@message{"target":"message"}
+	Пол весь вонючей грязью
+	и следами забит.
+
+@@message{"target":"message"}
+	Теперь понятно,
+	почему раньше в Мэдисоне
+	не выпускали зэков наружу,
+
+@@message{"target":"message"}
+	если после дождя двор
+	или рабочие площадки
+	превращались в месиво…
+
+@@message{"target":"message"}
+	Кажется, надзиратель велел
+	идти к дальней лестнице…
+
+//▽独房の様子を
+@@if{"query":[{"value":1,"name":"TextControl_CellBlockReview","exp":"=="}],"type":"or"}
+//すでに見ていたら
+@@message{"target":"message"}
+	Спешу туда, куда сказали,
+	пока меня не заставили
+	мыть эту грязевую дорогу.
+@@else
+//初見
+@@message{"target":"message"}
+	Спешу туда, куда сказали,
+	пока меня не заставили
+	мыть эту грязевую дорогу.
+@@message{"target":"message"}
+	По пути тоже сплошная грязь.
+	И ещё…
+@@message{"target":"message"}
+	Справа и слева решётки.
+	Здесь общие камеры.
+	Даже краем глаза видно:
+
+@@message{"target":"message"}
+	смотреть прямо
+	на такое не хочется.
+@@message{"target":"message"}
+	Камера на четверых,
+	четыре железные койки.
+	А народу, даже мельком видно,
+
+@@message{"target":"message"}
+	вдвое больше.
+	Чуть ли не десять человек
+	натолкали…
+@@endif
+//△
+
+
+//;SE:囚人たちのうめき声
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Жуть. Смрад немытых,
+	запревших тел,
+	мочи и дерьма.
+
+@@message{"target":"message"}
+	Наверное, воду для смыва
+	уже всю спустили…
+	Вонь невыносимая.
+
+@@se{"playCount":0,"ambient":true,"id":"Gian_StepRun02","volume":0.7,"file":"SE_Footstep_0011.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	Спешу по коридору.
+	Вслед моей крохотной свободе
+	с обеих сторон смотрят
+
+@@message{"target":"message"}
+	глаза, мутные от усталости,
+	отчаяния, страха
+	и ярости.
+
+//▽独房の様子を
+@@if{"query":[{"value":1,"name":"TextControl_CellBlockReview","exp":"=="}],"type":"or"}
+//すでに見ていたら
+@@else
+//初見
+@@message{"target":"message"}
+	Похоже, сюда напихали
+	недавно привезённых новичков.
+	Видно по другим робам
+
+@@message{"target":"message"}
+	и беспокойному виду.
+@@message{"target":"message"}
+	…Ну и зверство.
+//▽初見ならここでフラグ立てる
+@@params{"randomFlg":false,"global":false,"parameter":{"TextControl_CellBlockReview":"=1"}}
+//△
+@@endif
+//△
+
+@@message{"target":"message"}
+	Иду дальше.
+	Уже в который раз хочется
+	врезать по жирной роже
+
+@@message{"target":"message"}
+	начальнику тюрьмы…
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":500,"volume":0,"target":"Gian_StepRun02"}
+	В конце коридора вижу
+	надзирателя и работяг-зэков.
+	Вяло вытягиваюсь смирно.
+
+@@message{"faceFile":"01_fa_gian_2_0_1_0_0_0_0.png","label":"Джан","voiceFile":"gian_0358.mp3","target":"message"}
+	«Э-э… Прибыл по приказу,
+	на раздачу еды и уборку».
+
+//;↓だるい仕事をさせられてて、だりー＆不機嫌
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«М? А, ещё один.
+	Тогда сначала покорми
+	свиней в подвале.
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	Потом вымоешь
+	этот коридор».
+
+@@soundfade{"volume":0,"time":1000}
+	В подвале?..
+	Только теперь понимаю,
+	где нахожусь.
+
+@@message{"target":"message"}
+	И вздрагиваю.
+
+@@message{"target":"message"}
+	Это же лестница вниз.
+	Вход в карцер!
+	Чёрт, только сейчас дошло.
+
+@@message{"target":"message"}
+	Но уже поздно.
+
+@@message{"target":"message"}
+	Дубинкой меня
+	и ещё троих зэков
+	гонят к лестнице.
+
+@@message{"target":"message"}
+	Здесь снятые с тележки
+	котёл и подносы с едой.
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«Раздайте это
+	подвальным отбросам».
+
+@@message{"target":"message"}
+	Лениво бросив приказ,
+	надзиратель кивает
+	на старые швабры и вёдра
+
+@@message{"target":"message"}
+	у стены.
+	Так мне карцерных
+	обслуживать?..
+
+// →[prison03_02PM02_cellblock_hallman_ep01_02:]
+@@sestop{}
+// END

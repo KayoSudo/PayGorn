@@ -1,0 +1,363 @@
+//シーンID[ prison04_01AM01_intro01 ]
+
+@@params{"randomFlg":false,"parameter":{"DayPrison":"День 4 / "},"global":false}
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+//;最初は黒画面から
+//;SE:遠くで鉄の扉　解錠　開く
+
+@@se{"playCount":0,"ambient":false,"id":"Morning_GateUnlock01","volume":0.5,"file":"SE_A5_07205.mp3"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_00_white_filter.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	В темноте, где-то вдали,
+	лязгает и скрежещет сталь.
+
+@@message{"target":"message"}
+	Знакомый звук:
+	открывают железные ворота,
+	перегораживающие коридор.
+
+@@soundfade{"time":250,"volume":0,"target":"Morning_GateUnlock01"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical01_vrt.png"}
+@@se{"playCount":0,"ambient":false,"id":"Gian_WakeUp01","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@message{"target":"message"}
+	Сажусь на кровати,
+	разминаю затёкшее тело,
+	тру глаза.
+
+@@message{"target":"message"}
+	Привыкаю к солнечному свету
+	из окна и коридора.
+	Вот она, проклятая камера.
+
+@@message{"target":"message"}
+	И весь проклятый мир.
+
+@@soundfade{"time":1000,"volume":0,"target":"Gian_WakeUp01"}
+	Ах да. Работы холлмана
+	у меня больше нет.
+	Так и прикрыли без объяснений.
+
+@@message{"target":"message"}
+	Вставать спозаранку
+	и торчать у решётки
+	теперь незачем. Но…
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Bed01","volume":0.65,"file":"SE_Fantasy_0029.mp3"}
+@@message{"target":"message"}
+	Слезаю с кровати
+	и подхожу к двери.
+	Наверное, всё будет как вчера…
+
+@@soundfade{"time":250,"volume":0,"target":"Gian_Bed01"}
+//;SE:起床のベル
+@@se{"playCount":0,"ambient":false,"id":"MorningSIREN_1","volume":0.75,"file":"SE_A6_19546.mp3"}
+	Пока стою, меня опять
+	начинает клонить в сон.
+	Голова клюёт…
+
+@@message{"target":"message"}
+	И тут по коридору,
+	по всей тюрьме
+	разносится звонок подъёма.
+
+@@message{"target":"message"}
+	Стоны проснувшихся зэков
+	расползаются, точно вонь.
+
+@@message{"target":"message"}
+	А вот и то, чего я ждал.
+	Надзиратели.
+
+//;SE:通廊を歩く看守たち　複数
+@@image{"file":"BG01_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@soundfade{"time":500,"volume":0,"target":"MorningSIREN_1"}
+@@message{"faceFile":"","label":"Надзиратель 13","voiceFile":"","target":"message"}
+	«Так, зэки этого коридора!
+	Кто хочет помогать
+	с раздачей еды?
+
+@@message{"faceFile":"","label":"Надзиратель 13","voiceFile":"","target":"message"}
+	Добровольцы, высуньте руку
+	между прутьями!»
+
+@@message{"faceFile":"","label":"Надзиратель 14","voiceFile":"","target":"message"}
+	«Нужно четверо!
+	Не будет желающих —
+	назначу сам!
+
+@@message{"faceFile":"","label":"Надзиратель 14","voiceFile":"","target":"message"}
+	Хотите жрать — живо руки вверх,
+	как детдомовские сопляки!
+	Ну, отбросы!»
+
+@@sestop{"id":"MorningSIREN_1"}
+@@sound{"volume":1,"file":"BGM_gt04.mp3"}
+	Дождался.
+	На миг затаиваюсь,
+	оглядываю остальных…
+
+@@message{"target":"message"}
+	Ни одной поднятой руки.
+	Ни одного желающего.
+
+@@message{"target":"message"}
+	Ещё бы. Вчера работяг
+	просто нагрузили лишним делом.
+	А сидел бы себе тихо —
+
+@@message{"target":"message"}
+	еду и так принесли бы.
+
+@@message{"target":"message"}
+	Зэки это знают,
+	вот и отмалчиваются.
+
+@@message{"target":"message"}
+	Кое-кто за решёткой
+	явно ждёт, пока
+	кто-нибудь вызовется.
+
+//;SE:鉄格子ガタゴト
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_2_0_4_4_3_0_0.png","label":"Джан","voiceFile":"gian_0405.mp3","target":"message"}
+	«Я-а! Я, я, я!
+	Джанкарло дель Монте, добровольцем!»
+
+@@message{"target":"message"}
+	Кричу и высовываю руку
+	между прутьями…
+
+@@message{"faceFile":"","label":"Надзиратель 13","voiceFile":"","target":"message"}
+	«Тьфу. Ладно,
+	куда деваться».
+
+@@message{"target":"message"}
+	Надзиратель, которому
+	моя рожа и мои побеги знакомы,
+	недовольно цыкает…
+
+//;SE:鉄格子の鍵開け
+@@message{"faceFile":"","label":"Надзиратель 14","voiceFile":"","target":"message"}
+	«Открываю. Отойди от двери.
+	Ещё желающие?»
+
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"Заключённый 23","voiceFile":"","target":"message"}
+	«А… Д-да! Я… хочу».
+
+@@layervisible{"visible":false,"id":"message"}
+//;SE:鍵開け　鉄格子開く
+@@se{"playCount":0,"ambient":false,"id":"Morning_RoomUnlock01","volume":1,"file":"SE_Facilities_0043.mp3"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG01_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	Ещё двоих в итоге
+	просто выдёргивают
+	из ближайших камер.
+
+@@message{"target":"message"}
+	Рявкнули — и обычные зэки
+	покорно вышли. Нас четверых
+	выстраивают в коридоре.
+
+@@soundfade{"time":250,"volume":0,"target":"Morning_RoomUnlock01"}
+@@message{"faceFile":"","label":"Надзиратель 13","voiceFile":"","target":"message"}
+	«Придёт тележка подрядчиков —
+	поможете разносить еду
+	по камерам. Я за вами слежу!
+
+@@message{"faceFile":"","label":"Надзиратель 13","voiceFile":"","target":"message"}
+	Выкинешь что-нибудь —
+	руки-ноги переломаю
+	и в карцер отправлю!»
+
+@@message{"faceFile":"","label":"Надзиратель 14","voiceFile":"","target":"message"}
+	«Закончите раздачу…»
+
+@@message{"target":"message"}
+	Проорав приказы,
+	надзиратели заглядывают
+	в бумаги на планшете
+
+@@message{"target":"message"}
+	и начинают
+	о чём-то шушукаться.
+
+@@message{"faceFile":"","label":"Надзиратель 14","voiceFile":"","target":"message"}
+	«Что это ещё за уборка?
+	Где убирать-то? Не написали,
+	мать их».
+
+@@message{"faceFile":"","label":"Надзиратель 13","voiceFile":"","target":"message"}
+	«Сраные новички,
+	вечно у них так…
+	Да ну их.
+
+@@message{"faceFile":"","label":"Надзиратель 13","voiceFile":"","target":"message"}
+	Спихнём этих на первый этаж.
+	Там придумают,
+	чем их занять».
+
+@@message{"target":"message"}
+	Ага, всё я расслышал,
+	хоть и шепчетесь.
+	Да они и не боятся,
+
+@@message{"target":"message"}
+	что зэки услышат.
+	Просто всё им в тягость.
+
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"","label":"Надзиратель 13","voiceFile":"","target":"message"}
+	«Раздадите еду в коридоре —
+	снесёте посуду
+	в приёмное окно столовой!
+
+@@message{"faceFile":"","label":"Надзиратель 13","voiceFile":"","target":"message"}
+	Потом будете выполнять
+	указания тамошней охраны!»
+
+@@message{"target":"message"}
+	Вытянувшись в струнку,
+	смотрю куда-то в потолок
+	и отвечаю этим страдальцам.
+
+@@message{"target":"message"}
+	Понятно…
+
+@@message{"target":"message"}
+	Вся эта каша в Мэдисоне
+	осточертела не только нам.
+	Старые надзиратели
+
+@@message{"target":"message"}
+	тоже скисли.
+	Товарищи по несчастью.
+
+@@message{"target":"message"}
+	Ещё бы. Зарплата-то та же,
+	а зэков больше чем вдвое.
+	За всеми присмотри,
+
+@@message{"target":"message"}
+	да ещё обслужи бандитов,
+	которые ведут себя
+	как хозяева жизни…
+
+@@message{"target":"message"}
+	Тут и правда
+	всё опостылеет.
+	А ведь это… хороший знак?
+
+@@message{"target":"message"}
+	Поглядываю на грязный потолок
+	и делаю пометку в голове.
+
+@@message{"target":"message"}
+	Надзиратели, причём старожилы,
+	которые знают Мэдисон
+	вдоль и поперёк,
+
+@@message{"target":"message"}
+	скисли от таких условий.
+	В охране, может,
+	появится брешь…
+
+//;SE:ガラガラ　大きな台車が転がる音
+@@se{"playCount":0,"ambient":true,"id":"Cart01","volume":0,"file":"SE_Vehicle_0038.mp3"}
+@@soundfade{"time":1000,"volume":0.5,"target":"Cart01"}
+@@image{"file":"BG01_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"","label":"Надзиратель 13","voiceFile":"","target":"message"}
+	«Подрядчики приехали!
+	За работу!»
+
+@@message{"target":"message"}
+	Отзываюсь: «Ага-а!» —
+	подгоняю остальных зэков
+	и берусь за дело.
+
+@@soundfade{"time":500,"volume":0,"target":"Cart01"}
+//;SE:ガラガラ　大きな台車が転がる音
+//;SE:軽い金属の食器　カチャカチャ
+
+@@message{"target":"message"}
+	Люди из частной фирмы,
+	в белых халатах,
+	толкают огромные тележки.
+
+@@message{"target":"message"}
+	А мы помогаем.
+	Часа два нас
+	гоняют вовсю…
+
+@@se{"playCount":0,"ambient":false,"id":"Tableware01","volume":0.65,"file":"SE_Kitchen_0019.mp3"}
+	Хотя всего-то и работы:
+	раздать посуду, потом собрать.
+	Куда легче,
+
+@@message{"target":"message"}
+	чем снаружи ворочать
+	лес или металлолом.
+
+@@soundfade{"time":1000,"volume":0,"target":"Tableware01"}
+@@message{"target":"message"}
+	Работаем рядом с подрядчиками.
+	Лица закрыты масками,
+	с нами — ни словечка.
+
+@@message{"target":"message"}
+	Несём по камерам
+	привычные хлеб и суп…
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+//;演出　時間経過
+//;SE:食器を重ねる　大量　ガシャン
+
+@@se{"playCount":0,"ambient":true,"id":"Cart02","volume":0,"file":"SE_Vehicle_0038.mp3"}
+@@soundfade{"time":1000,"volume":0.5,"target":"Cart02"}
+@@image{"file":"BG01_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Люди с тележками молчат.
+	Будто такие уж существа —
+	умеют двигаться, и только.
+
+@@message{"target":"message"}
+	Катят полегчавшие тележки
+	к лифту.
+
+@@soundfade{"time":500,"volume":0,"target":"Cart02"}
+	А нам велят сложить
+	грязную посуду и подносы
+	в ёмкости — и тащить.
+
+@@message{"target":"message"}
+	На руках, по лестнице,
+	на первый этаж,
+	к выходу из столовой.
+
+@@message{"target":"message"}
+	Вот тебе и каторга.
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant02_rt.png"}
+// →[prison04_01AM01_intro02:]
+@@sestop{}
+// END

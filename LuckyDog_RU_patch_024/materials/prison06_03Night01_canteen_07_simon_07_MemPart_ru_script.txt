@@ -1,0 +1,253 @@
+//回想パート
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@sound{"volume":0,"file":"BGM_bad21.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@endif
+//△△△△△
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	Надзиратели двинулись,
+	и круг гудящих
+	заключённых тоже
+
+@@message{"target":"message"}
+	движется, как трава
+	по ветру, как мусор.
+	Другие надзиратели
+
+@@message{"target":"message"}
+	собираются
+
+@@se{"playCount":0,"ambient":false,"id":"Guard_Whistle","volume":1,"file":"SE_B3_17586.mp3"}
+@@message{"faceFile":"","label":"Надзиратель 6","voiceFile":"","target":"message"}
+	«— Время, вы,
+	сволочи!! Долго ещё
+	попрошайничать,
+
+@@message{"faceFile":"","label":"Надзиратель 6","voiceFile":"","target":"message"}
+	тараканы? Быстро
+	в строй! По коридорам
+	строиться!»
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«Если копаться будете!
+	Переломаю кости
+	и в карцер, чёрт.
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	В коридор, строиться,
+	живо!»
+
+@@soundfade{"time":250,"volume":0,"target":"Guard_Whistle"}
+@@message{"target":"message"}
+	Надзиратели гонят
+	дубинками попрошаек,
+	что собрались
+
+@@message{"target":"message"}
+	в столовой, охотников
+	за объедками.
+	Они смотрят на труп
+
+@@message{"target":"message"}
+	на полу, как на плевок,
+
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«А-а, трое, четверо —
+	остаться! Труп старика
+	в морг нести.
+
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	…А-а, как раз сегодня
+	в конце недели вывоз»
+
+//;SE:ざわざわ
+@@message{"target":"message"}
+	Заключённых из столовой
+	выгоняют в коридор,
+	строят, орут, бьют
+
+@@message{"target":"message"}
+	и ведут в камеры.
+
+@@se{"playCount":0,"ambient":false,"id":"Simon_InPouch01","volume":1,"file":"SE_Apparel_0002.mp3"}
+	Один надзиратель
+	приносит мешок для трупа
+	и швыряет его
+
+@@message{"target":"message"}
+	на тело Саймона.
+	…Я рассеянно
+	смотрю вниз —
+
+@@soundfade{"time":500,"volume":0,"target":"Simon_InPouch01"}
+	Краем глаза вижу,
+	как Гонсалес с парой
+	подручных выходит
+
+@@message{"target":"message"}
+	из столовой… и вижу,
+	как в эту толпу
+	затесался тот ублюдок.
+
+@@message{"target":"message"}
+	…Но я не двигаюсь,
+	не могу — почти всех
+	заключённых выгнали
+
+@@message{"target":"message"}
+	в коридор, в столовой
+	остались только
+	люди Гонсалеса,
+
+@@message{"target":"message"}
+	кому велено ждать.
+
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«Ты, живо…!
+	А-а, ты труп нести?
+	Эй, ты!?»
+
+@@message{"target":"message"}
+	Только когда дубинку
+	ткнут мне в лицо, я…
+	мотнув головой,
+
+@@message{"target":"message"}
+	отвечаю «да».
+	…Угроза смерти ушла.
+
+@@message{"target":"message"}
+	…Я —
+
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«Живо двигайся!
+	Ты и вон ты! Идите.
+	Старика в мешок
+
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	и несите —»
+
+@@message{"target":"message"}
+	Я отвечаю чем-то
+	нечленораздельным.
+	И……
+
+@@message{"target":"message"}
+	беру сырое тряпичное
+	тело Саймона
+	и двигаю его.
+
+@@image{"file":"gradation_01_rev.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+//;SE:ズルズル引きずる　袋の布
+@@se{"playCount":0,"ambient":false,"id":"Simon_InPouch02","volume":1,"file":"SE_LF_0009.mp3"}
+	Вместе с другим
+	штатским заключённым
+	я поднимаю тело
+
+@@message{"target":"message"}
+	Саймона, кладу
+	в мешок……
+	Труп, в котором
+
+@@message{"target":"message"}
+	торчит осколок —
+
+@@soundfade{"time":500,"volume":0,"target":"Simon_InPouch02"}
+	Не в силах вынуть
+	этот осколок,
+	даже не подумав о нём……
+
+@@message{"target":"message"}
+	убираю тело знакомого,
+	труп убитого человека.
+
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«Чёрт… В морг его.
+	Несите»
+
+@@message{"target":"message"}
+	Вместе с другим
+	заключённым я беру
+	замёшканное тело
+
+@@message{"target":"message"}
+	Саймона… обмякшее,
+	что теперь сочится
+	кровью в мешок,
+
+@@message{"target":"message"}
+	и, делать нечего —
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;EV▽▽▽
+//;bad_ev007
+@@image{"file":"bad_ev007_prison06_03Night01_canteen_07_simon_07.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:コンクリの上を引きずる
+@@se{"playCount":0,"ambient":false,"id":"Trail_Pouch01","volume":0.7,"file":"SE_LF_0010.mp3"}
+	мы вдвоём волочём
+	мешок. …По сырому
+	бетону столовой……
+
+@@soundfade{"time":500,"volume":0,"target":"Trail_Pouch01"}
+	С головой, что перестала
+	думать, — иду
+	за недовольным
+
+@@message{"target":"message"}
+	надзирателем, волоча
+	мешок с полутяжёлым
+	трупом, шагая
+
+@@message{"target":"message"}
+	как мертвец.
+
+@@message{"target":"message"}
+	Мимо — заключённых,
+	что строят в колонны
+	и ведут в коридор
+
+@@message{"target":"message"}
+	камер……
+
+//;SE:ひきずる
+
+@@se{"playCount":0,"ambient":false,"id":"Trail_Pouch02","volume":0.7,"file":"SE_B3_03119.mp3"}
+	А мы с другим
+	заключённым волочём
+	мешок с Саймоном
+
+@@message{"target":"message"}
+	и идём вперёд.
+	Надзиратель впереди
+	вздыхает, что вытянул
+
+@@message{"target":"message"}
+	несчастливый билет.
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

@@ -1,0 +1,20 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"prison02_01AM01_intro"},"global":false}
+// ▼▼[prison02_01AM01_intro]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__prison02_01AM01_intro"}
+// ▽選択肢
+@@select{"leading":8}
+@@selectlabel{"disabled":false,"label":"Бернардо","call":"__prison02_01AM02_bernardo_ep03_CTRL"}
+@@selectlabel{"disabled":false,"label":"Лукино","call":"__prison02_01AM03_luchino_ep03_CTRL"}
+//ジュリオON
+@@if{"query":[{"value":1,"exp":"==","name":"Flag_P_Giulio_01"}],"type":"or"}
+@@selectlabel{"disabled":false,"label":"Джулио","call":"__prison02_01AM04_giulio_ep03_CTRL"}
+@@endif
+@@selectlabel{"disabled":false,"label":"Иван","call":"__prison02_01AM05_ivan_ep03_CTRL"}
+//ジュリオOFF
+@@if{"query":[{"value":0,"exp":"==","name":"Flag_P_Giulio_01"}],"type":"or"}
+@@selectlabel{"disabled":false,"label":"Заключённый","call":"__prison02_01AM04_giulio_epxx_CTRL"}
+@@endif
+@@selectlabel{"disabled":false,"label":"Надзиратель","call":"__prison02_01AM06_guard_ep03_CTRL"}
+@@endselect

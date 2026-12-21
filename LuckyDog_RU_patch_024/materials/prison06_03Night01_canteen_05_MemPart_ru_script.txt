@@ -1,0 +1,161 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"kaiten.png"}
+@@else
+//アルバムモード時の動作
+@@sound{"volume":0,"file":"BGM_20.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@endif
+//△△△△△
+//;EV▽▽▽
+//;bad_ev006
+
+@@image{"file":"bad_ev006_prison06_03Night01_canteen_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	……Кх…! Ч-чёрт…
+
+@@message{"target":"message"}
+	…Это было худшее —
+	Из-за того, кто убил
+	надзирателя-бандита…
+
+@@message{"target":"message"}
+	…весь мой план
+	рушится здесь
+	и сейчас.
+
+@@message{"target":"message"}
+	…Нет…
+
+@@message{"target":"message"}
+	…Если при проверке
+	найдут спрятанный
+	фонарик,
+
+@@message{"target":"message"}
+	…то у этих
+	разъярённых зверей —
+	…никакие оправдания
+
+@@message{"target":"message"}
+	не сработают…
+	убьют…
+
+@@message{"faceFile":"","label":"Заключённый 43","voiceFile":"","target":"message"}
+	«А ну! Вы, не дёргаться!
+	Стоять смирно,
+	побежишь — убью!»
+
+//;SE:殴る　悲鳴とざわめき
+
+@@se{"playCount":0,"ambient":false,"id":"Pri43_Punch01","volume":1,"file":"SE_Action_0009.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@se{"playCount":0,"ambient":false,"id":"Pri43_Punch02","volume":0.8,"file":"SE_LF_0013.mp3"}
+	Люди Гонсалеса взялись
+	сначала за жалких
+	попрошаек, что
+
+@@message{"target":"message"}
+	жмутся и дрожат
+	у входа.
+	Многих сбили с ног
+
+@@message{"target":"message"}
+	и обыскивают, сняв
+	робу.
+
+@@soundfade{"time":500,"volume":0,"target":"Pri43_Punch01"}
+@@soundfade{"time":500,"volume":0,"target":"Pri43_Punch02"}
+	Другие заключённые,
+	видя это, встают
+	на колени, умоляя
+
+@@message{"target":"message"}
+	о жизни, и сами
+	снимают робу,
+	расстёгивают её,
+
+@@message{"target":"message"}
+	доказывая
+	невиновность.
+
+@@message{"label":"Гонсалес","voiceFile":"gonz_0062.mp3","target":"message"}
+	«Ну что, нашли!? Не селёдку же прятать — бутылка! Живо
+	раскопайте!»
+
+@@message{"faceFile":"","label":"Заключённый 39","voiceFile":"","target":"message"}
+	«Д-да…!
+	Следующий — ты!!»
+
+//;SE:殴る蹴る
+
+@@se{"playCount":0,"ambient":false,"id":"Pri39_Kick01","volume":0.75,"file":"SE_A5_04108.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Pri39_Punch01","volume":1,"file":"SE_Action_0009.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+	Попрошаек будто
+	бросили в мясорубку:
+	срывают одежду,
+
+@@message{"target":"message"}
+	сбивают с ног,
+	ощупывают тело —
+	и снова бросают.
+
+@@soundfade{"time":500,"volume":0,"target":"Pri39_Kick01"}
+@@soundfade{"time":500,"volume":0,"target":"Pri39_Punch01"}
+@@message{"target":"message"}
+	Этот грубый досмотр…
+	постепенно ползёт
+	от входа сюда,
+
+@@message{"target":"message"}
+	к прихвостням…
+
+@@message{"target":"message"}
+	…Бежать… бесполезно.
+	…Если двинусь, привлеку
+	внимание, и до поимки
+
+@@message{"target":"message"}
+	останется меньше
+	времени…
+
+//;↓もう手下に命令とか、恐怖ですっ飛びました
+@@message{"label":"Боб","voiceFile":"bob_0064.mp3","target":"message"}
+	«Хи, хи-и-и…! П-по-мо… помогите…»
+
+@@message{"target":"message"}
+	…В голове, как
+	разорванный журнал
+	по ветру, летят
+
+@@message{"target":"message"}
+	обрывки картин,
+	обрывки памяти,
+	обрывки разных лиц —
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+//;EVここまで▲▲▲
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

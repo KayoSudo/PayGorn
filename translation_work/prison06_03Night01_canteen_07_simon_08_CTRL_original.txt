@@ -1,0 +1,17 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"prison06_03Night01_canteen_07_simon_08"},"global":false}
+// ▼▼[prison06_03Night01_canteen_07_simon_08]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__prison06_03Night01_canteen_07_simon_08"}
+//▼条件分岐：複合条件
+@@if{"query":[{"value":"0","name":"Flag_P_Gonzalez_01","exp":"=="},{"value":"0","name":"Flag_P_Gonzalez_02","exp":"=="}],"type":"and"}
+//○複数の条件の全てに適合したとき
+@@call{"clearAfter":true,"id":"__prison06_03Night02_morgue01_CTRL"}
+@@else
+//×複数の条件のどれにも適合しないとき
+@@call{"clearAfter":true,"id":"__prison06_03Night01_canteen_07_simon_08_CTRL_SUB"}
+@@endif
+// ▽分岐
+// selectlabel{"label":"＜リンチ:P_Gonzalez_01 == ON or P_Gonzalez_02 == ON:P_Lynch_01 == OFF＞","call":"__prison06_03Night99_badend_cr5rinchi_CTRL"}
+// selectlabel{"label":"＜死体置場へ:P_Gonzalez_01 == ON or P_Gonzalez_02 == ON:P_Lynch_01 == ON＞","call":"__prison06_03Night02_morgue01_CTRL"}
+// selectlabel{"label":"＜死体置場へ:P_Gonzalez_01 == OFF and P_Gonzalez_02 == OFF＞","call":"__prison06_03Night02_morgue01_CTRL"}

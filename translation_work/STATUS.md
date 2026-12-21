@@ -1,3 +1,16 @@
+# Current checkpoint — cumulative 024 COMPLETED / final verification passed
+
+024 built+verified programmatically (verify_patch_024.py: All final regression checks passed); NOT run in game (runtime_tested_024 false). Runtime020 still pending user feedback; 021–024 untested in game; only 004 wide profile explicitly approved.
+Completed day 6 (all 40 text sections): 1550 new source blocks / 2451 screens / 359 voiced slots (morning 178, night 181). Cumulative 6485 blocks / 9423 screens / 1951 voices. Day 6 bad ends: __prison06_01AM99_badend_timeover, __prison06_03Night01_canteen_badend_bob, __prison06_03Night99_badend_cr5rinchi. Next control: __prison07_01escape01_CTRL (still Japanese).
+Checkpoint menu __prison06_01AM03_checkpoint_CTRL_SUB: «Столярная мастерская» (Flag_P_Tool_01 or Flag_P_Baxy_01) and «Свалка металлолома» (Flag_P_Baxy_01); both end in the afternoon checkpoint. Menu hidden unless tool or Baxy known.
+Day-6 journal Memo_Prison_Flag_P_Tool_02_prison06_01AM04_woodwork_ep04_pickingtool → «Столярная мастерская: проволока добыта». memo_display_024: 27 parameters / 35 occurrences.
+Speaker label 看守Ｂ (6 rows in prison06_03Night01_canteen_07_simon_06) → «Надзиратель B», by analogy with 看守Ａ; 囚人Ｅ → «Заключённый E». Both added to make_build_024.py / make_verify_024.py.
+Verifier fixes (generator-level, no hand edits): continuation count = 182 blocks / 184 screens (2 blocks span 3 screens: scrapyard_ep04 176, canteen_04 73); voice slots 359; localized choices 38 / UI sections 10; night voiced 181 (not 247).
+Builder: make_build_024.py → build_patch_024.py → build_024_report.json; verifier: make_verify_024.py → verify_patch_024.py (writes LuckyDog_RU_patch_024.zip). Scripts: build_patch_024.py / verify_patch_024.py / make_*_024.py / check_layout_024.py (0 issues).
+Deliverables: LuckyDog_RU_patch_024/ (package, materials, README_RU.md, validation.json), LuckyDog_RU_024_reading.md, LuckyDog_RU_patch_024.zip (sha256 811612fd…4bd, 5 881 363 bytes; not tracked in git, like 023).
+
+---
+
 # Current checkpoint — cumulative 023 COMPLETED / final verification passed
 
 023 built+verified programmatically; NOT run in game. Runtime020 STILL PENDING user feedback; 021/022/023 UNTESTED; only 004 wide profile explicitly approved. Continuation is not approval. Completed 541 new source blocks / 790 screens / 197 voiced slots. Cumulative 4935 blocks / 6972 screens / 1592 voices (13.63% of 36201). Prologue693+day1all736+day2all878+day3all1268+day4all819+day5all541. DAY5 NOW COMPLETE (утро295+день240+ночь6, 15 text sections, day5_complete true). 143 changed sections (132 scene/stat + 9 menus + 2 display-only), 1724 untouched, 1867 UTF-8 byte offsets verified. Original repo/DLL/font/geometry untouched; both packages replaced together in badegg_Data\StreamingAssets\package\.

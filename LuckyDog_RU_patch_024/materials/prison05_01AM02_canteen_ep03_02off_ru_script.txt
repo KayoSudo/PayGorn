@@ -1,0 +1,465 @@
+//シーンID[ prison05_01AM02_canteen_ep03_02off ]
+
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant02_rt.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@wait{"force":false,"time":500}
+//;背景:刑務所/中央通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:ざわめき　哄笑ギャングたち
+
+@@message{"target":"message"}
+	Вход в столовую —
+	то самое дерьмовое
+	зрелище.
+
+@@message{"target":"message"}
+	Гангстеры на воротах,
+	как хозяева.
+
+@@message{"target":"message"}
+	…Среди них… Так,
+	порядок.
+	Тех, кто меня запомнил
+
+@@message{"target":"message"}
+	и цеплялся, тут нет.
+	Проскочу.
+
+@@message{"target":"message"}
+	Я делаю рожу и голос
+	подхалима…
+
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@message{"faceFile":"01_fa_gian_2_0_0_4_4_0_0.png","label":"Джан","voiceFile":"gian_0491.mp3","target":"message"}
+	«Извиняйте… братцы…
+	Осталось у вас,
+	это, объедков?..»
+
+@@message{"target":"message"}
+	Один из гангстеров
+	заметил, как я озираюсь,
+	и вытаращился —
+
+@@message{"label":"Заключённый 54","target":"message"}
+	«А? А-а… Объедки
+	пришёл пошарить,
+	дерьмо…!»
+
+@@message{"label":"Заключённый 54","target":"message"}
+	«Ничего нет!
+	Проваливай,
+	макаронник!»
+
+@@message{"faceFile":"01_fa_gian_2_0_12_3_4_2_0.png","label":"Джан","voiceFile":"gian_0492.mp3","target":"message"}
+	«Т-так-то оно так,
+	виноват, извиняйте…!
+	Ну, я пошёл…»
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	Я киваю с лицом «ничего
+	не видел» и поспешно
+	убираюсь из столовой —
+
+@@message{"target":"message"}
+	…из логова горилл.
+	Побег.
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@message{"target":"message"}
+	За те секунды, что
+	я «отливал», нашлась
+	нежданная находка.
+
+@@message{"target":"message"}
+	О-о… знатный
+	попался зрелищ…
+	Но чуть иначе — и всё,
+
+@@message{"target":"message"}
+	пожалуй, было бы
+	плохо…
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	То, что было там…
+	и раньше, и в этой
+	тюрьме —
+
+@@message{"target":"message"}
+	――зрелище странное.
+
+@@message{"target":"message"}
+	Если такое заметят
+	надзиратели — беда.
+	Даже на том пире
+
+@@message{"target":"message"}
+	гангстеров позавчера
+	такого не было.
+
+@@message{"target":"message"}
+	Я глянул туда, где тот
+	неловко поднялся:
+	сосед его тут же
+
+@@message{"target":"message"}
+	спрятал ―― вот это.
+
+@@message{"target":"message"}
+	…Выпивка.
+	――И притом…
+	хорошая.
+
+@@message{"target":"message"}
+	Про оружие и говорить
+	нечего: спиртное
+	в тюрьме тоже запрещено.
+
+@@message{"target":"message"}
+	Старик Саймон гонит
+	самогон… но так,
+	на виду, — это
+
+@@message{"target":"message"}
+	самоубийство.
+	Он такого не делает.
+
+@@message{"target":"message"}
+	А оно… там есть.
+	И если пьют даже
+	не капо —
+
+@@message{"target":"message"}
+	значит, выпивки
+	там больше.
+
+@@soundfade{"volume":0,"time":1500}
+@@message{"target":"message"}
+	Гангстеры у столовой
+	рядом с восьмой камерой…
+	Редкое хорошее вино…
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_gt18.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf05_circle01.png"}
+	А-а… предчувствие
+	у меня нехорошее…
+
+@@message{"target":"message"}
+	…Восьмая камера —
+	тоннель, без которого
+	побег невозможен.
+
+@@message{"target":"message"}
+	Один из главных
+	ключей плана.
+
+@@message{"target":"message"}
+	Дерьмовую работёнку
+	тоже не обойти.
+
+@@message{"target":"message"}
+	…Туалет есть и в проходе
+	у восьмой камеры.
+	Оглядевшись,
+
+@@message{"target":"message"}
+	я проверяю: никто
+	не смотрит на меня
+	подозрительно, — и иду.
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep2","volume":0.75,"file":"SE_Footstep_0013.mp3"}
+//;背景:刑務所/１階通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	У туалета стояли
+	надзиратели, злые
+	от скучной работы…
+
+@@message{"target":"message"}
+	Но никто из них
+	не окликнул меня
+	и не придрался.
+
+@@message{"target":"message"}
+	Я иду по коридору
+	с самым невинным видом.
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical03_hrz.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical03_hrz.png"}
+	Со стороны восьмой
+	камеры
+	шли несколько заключённых.
+
+@@message{"target":"message"}
+	Молча мимо меня,
+	с напряжёнными лицами,
+	в столовую. Все, похоже,
+
+@@message{"target":"message"}
+	люди Гонсалеса.
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	――…А?
+
+@@message{"target":"message"}
+	Почему у них были
+	такие каменные лица?..
+	И так зыркнули, что
+
+@@message{"target":"message"}
+	я даже струхнул:
+	вот-вот докопаются.
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep2"}
+	…Так.
+
+@@message{"target":"message"}
+	――Та дыра, тоннель
+	из восьмой камеры.
+	Годен ли он —
+
+@@message{"target":"message"}
+	главный вопрос плана,
+	то самое «узкое место».
+
+@@message{"target":"message"}
+	…Я на углу коридора
+	у восьмой камеры достаю
+	сигарету
+
+@@message{"target":"message"}
+	и делаю вид, что
+	перекуриваю, — смотрю
+	вдаль по коридору.
+
+@@soundfade{"volume":0,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Gian_HeartBeat01","volume":1,"file":"SE_Medical_0003.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	――!?
+
+@@soundfade{"time":250,"volume":0,"target":"Gian_HeartBeat01"}
+	Стража… здесь!?
+	И притом… это же
+	гэдэшники!!
+
+@@message{"faceFile":"","label":"Заключённый 56","voiceFile":"","target":"message"}
+	«…А долю босса
+	куда дели?»
+
+@@message{"faceFile":"","label":"Заключённый 57","voiceFile":"","target":"message"}
+	«А, её те ребята унесли.
+	На сегодня всё, что было —
+
+@@message{"faceFile":"","label":"Заключённый 57","voiceFile":"","target":"message"}
+	давай смену, поедим».
+
+@@sound{"volume":0,"file":"BGM_bad14.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Да как же так…!!
+	Мой козырь —
+	уже облюбовали гангстеры…!!
+
+@@message{"target":"message"}
+	…Ветка Гонсалеса
+	держала его намертво…!?
+
+@@message{"target":"message"}
+	Того разговора
+	достаточно. Вино,
+	что пил тот дурак, —
+
+@@message{"target":"message"}
+	провезли через тоннель
+	из восьмой камеры,
+
+@@message{"target":"message"}
+	который я собирался
+	использовать…!!
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	…От отчаяния, злости
+	и спешки темнеет
+	в глазах.
+
+@@message{"target":"message"}
+	…Хочется всё бросить.
+	…Нельзя, спокойно —
+	ещё…! Ещё рано…
+
+@@message{"target":"message"}
+	…Думаю, пока
+	в голове крутится.
+
+@@message{"target":"message"}
+	Те, кто прошёл мимо,
+	несли добычу
+	в столовую —
+
+@@message{"target":"message"}
+	они носильщики.
+
+@@message{"target":"message"}
+	…Чёрт…
+
+@@message{"target":"message"}
+	…Мой козырь
+	перехватили гангстеры.
+	…Тоннель не годится.
+
+@@message{"target":"message"}
+	…Нет — сейчас
+	не годится.
+
+@@message{"target":"message"}
+	…Нет, погоди —
+
+@@message{"target":"message"}
+	…Если наоборот —
+	тоннель ведь жив…!?
+	…Гангстеры гоняют
+
+@@message{"target":"message"}
+	по нему контрабанду??
+	…А значит —
+
+@@message{"target":"message"}
+	――Он годен…………
+
+@@message{"target":"message"}
+	Козырь ушёл в чужую
+	колоду. Но — если
+	как-нибудь заставить
+
+@@message{"target":"message"}
+	их его отдать…!
+
+@@message{"target":"message"}
+	Сомнений нет:
+	тоннель из восьмой камеры
+	жив и связан с волей.
+
+@@message{"target":"message"}
+	Гангстеры знают
+	и пользуются им.
+
+@@message{"target":"message"}
+	…То, что тоннель занят,
+	не по плану.
+	…Но — теперь я знаю,
+
+@@message{"target":"message"}
+	что дыра ещё как
+	работает.
+
+@@params{"randomFlg":false,"parameter":{"Memo_Prison_Flag_P_Tunnel_prison05_01AM02_canteen_ep03_02off":"‐${DayPrison}${ActionPrison}Столовая: тоннель из восьмой камеры проверен"},"global":false}
+@@message{"target":"message"}
+	…Чуть поправить план —
+	и беду обернуть
+	в шанс —
+
+@@message{"target":"message"}
+	…стражи у тоннеля
+	немного —
+
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	Готовый сбиться
+	на гипервентиляцию,
+	вдыхаю вместе
+
+@@message{"target":"message"}
+	с сигаретой —
+	―и выдыхаю.
+
+@@message{"target":"message"}
+	Мой промысел, план побега.
+	В нужный час я выведу
+	всех четырёх капо
+
+@@message{"target":"message"}
+	и проведу их здесь.
+
+@@message{"target":"message"}
+	А потом — через тоннель
+	за стену.
+	――Выбравшись на волю,
+
+@@message{"target":"message"}
+	я на этом закончу
+	своё дело.
+
+@@message{"target":"message"}
+	Дальше — люди Бернардо,
+	которых он готовит.
+	За ту же неделю мы уже
+
+@@message{"target":"message"}
+	будем пить в «Дайване»…
+	наверное.
+
+@@message{"target":"message"}
+	Простой, понятный даже
+	дураку план рисую
+	в голове…
+
+@@message{"target":"message"}
+	…Если убрать все детали,
+	побег прост.
+	Всё решает удача.
+
+@@message{"target":"message"}
+	Я гашу сигарету
+	рукой — и ухожу,
+
+@@message{"target":"message"}
+	пока стража не засекла.
+
+// →[prison05_02PM01_intro:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

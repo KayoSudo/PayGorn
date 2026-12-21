@@ -1,0 +1,17 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"prison06_01AM05_scrapyard_ep05"},"global":false}
+// ▼▼[prison06_01AM05_scrapyard_ep05]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__prison06_01AM05_scrapyard_ep05"}
+// ▼条件分岐
+
+//ピッキングフラグON
+@@if{"query":[{"value":1,"name":"Flag_P_Tool_01","exp":"=="}],"type":"or"}
+@@call{"id":"__prison06_01AM05_scrapyard_ep05_CTRL_SUB","clearAfter":true}
+//ピッキングフラグOFF
+@@else
+@@call{"id":"__prison06_02_checkpoint_CTRL","clearAfter":true}
+@@endif
+// ▽分岐
+// selectlabel{"label":"＜P_Tool_01 == ON and 50%＞","call":"__prison06_01AM04_woodwork_ep04_pickingtool_CTRL"}
+// selectlabel{"label":"＜P_Tool_01 == OFF＞","call":"__prison06_02_checkpoint_CTRL"}

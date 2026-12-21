@@ -1,0 +1,597 @@
+//シーンID[ prison06_03Night03_baksi ]
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+@@se{"playCount":0,"ambient":true,"id":"AMB_Nature","volume":0,"file":"SE_A3_06057.mp3"}
+@@soundfade{"time":1000,"volume":0.8,"target":"AMB_Nature"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":250}
+//;※※　バクシー覚醒　バクシー一味のミッション開始
+//;※　～刑務所の外部演出から
+//;背景:刑務所/１階通路（夜、消灯）
+// ▼BG：画像コマンド
+@@soundfade{"time":1000,"volume":0.5,"target":"AMB_Nature"}
+@@image{"file":"BG01_09_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+//;画面演出　※＠　画面に、時刻表示？
+//;～　時間的には、０時の５分前など？
+@@message{"target":"message"}
+	Первый этаж корпуса
+	одиночек —
+
+@@message{"target":"message"}
+	Большие камеры в глубине
+	центрального прохода
+	использовались как общие.
+
+@@message{"target":"message"}
+	До этих пор.
+	До прошлого месяца……
+
+@@message{"target":"message"}
+	Не мафия, не банды,
+	не опасные преступники —
+	упавшие горожане
+
+@@message{"target":"message"}
+	и мелкие жулики.
+	Общие камеры для
+	коротких сроков
+
+@@message{"target":"message"}
+	до полугода.
+	Их больше двадцати.
+
+@@message{"target":"message"}
+	Но в нынешнем Мэдисоне……
+
+@@soundfade{"time":1000,"volume":0.25,"target":"AMB_Nature"}
+//;SE:監獄の音　ガショーン（鉄格子
+//;うめき声　小さく遠い悲鳴　いびきなど
+@@image{"file":"BG01_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG01_02_01.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@effect{"wait":true,"patterns":[{"pattern":"colorMatrix","easeType":"easeInOut","time":50,"params":{"matrix":[1,0,0,0,-64,0,1,0,0,-64,0,0,1,0,-64,0,0,0,1,0]},"ease":"Circular"}],"id":"UC_Darkness","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+//;暗め　監獄SE　継続
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	Когда в общие камеры
+	набили вдвое больше нормы,
+	туда без разбора сунули
+
+@@message{"target":"message"}
+	и опасных, и обычных,
+	и надзор толком
+	не ведётся — дыра
+
+@@message{"target":"message"}
+	стала жалкой.
+
+@@message{"target":"message"}
+	А в первую очередь
+	в эти камеры впихнули
+	заключённых GD,
+
+@@message{"target":"message"}
+	чьё место в иерархии
+	втоптала банда
+	Гонсалеса.
+
+@@message{"target":"message"}
+	Храп измученных работами
+	заключённых, что спят
+	как проваливаются,
+
+@@message{"target":"message"}
+	сливается в бесконечный
+	стон и звучит в темноте.
+
+@@message{"target":"message"}
+	Надзиратели и в ряд этих
+	камер ночью не ходят.
+	В темноте ясно,
+
+@@message{"target":"message"}
+	что кого-то избивают
+	и линчуют —
+
+@@message{"target":"message"}
+	и ясно, что с этим
+	не справятся……
+	С неделю назад
+
+@@message{"target":"message"}
+	этот коридор и камеры
+	по ночам тонули
+	в полной тьме
+
+@@message{"target":"message"}
+	и беззаконии.
+
+//;※　動き出すバクシー一味
+//;SE:ベッドから起き上がる
+//;SE:鉄パイプ
+
+@@se{"playCount":0,"ambient":false,"id":"Pri_Noise01","volume":0.65,"file":"SE_Fantasy_0029.mp3"}
+	В общей камере
+	на четверых с двумя
+	двухъярусными кроватями
+
+@@message{"target":"message"}
+	заключённых было куда
+	больше нормы, и в темноте
+	они тонули тихо
+
+@@message{"target":"message"}
+	и мрачно.
+
+@@soundfade{"time":500,"volume":0,"target":"Pri_Noise01"}
+	Одна из этих камер —
+
+//;※　動き出すバクシー一味
+
+@@se{"playCount":0,"ambient":false,"id":"Pri_Move01","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	Камера, куда впихнули
+	заключённых GD,
+	что не под Гонсалесом —
+
+@@message{"target":"message"}
+	проигравших в борьбе
+	за власть…… На кровати
+	двигаются чёрные тени
+
+@@message{"target":"message"}
+	мужчин.
+
+@@soundfade{"time":500,"volume":0,"target":"Pri_Move01"}
+@@message{"target":"message"}
+	В этой камере было
+	около десяти заключённых.
+	Среди них и те, кто лежит
+
+@@message{"target":"message"}
+	на полу……
+
+//;SE:起き上がる　ゴソゴソ
+//;↓この房の中は、全員、バクシーの部下です
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«……. Эй…….
+	Пора……»
+
+@@message{"target":"message"}
+	Тихий голос, что вот-вот
+	заглушат храп из других
+	камер и даже далёкие
+
+@@message{"target":"message"}
+	крики птиц и насекомых.
+	Он переходит между
+	тенями мужчин.
+
+@@se{"playCount":0,"ambient":false,"id":"Pri_Noise02","volume":0.35,"file":"SE_Fantasy_0029.mp3"}
+//;SE:鉄パイプのきしみ　ベッドから降りる
+//;～５～６の人数がコンクリの床で動く
+//;～　↓　これから任務開始、緊張の呼吸な雰囲気で
+@@message{"faceFile":"","label":"Заключённый C","voiceFile":"","target":"message"}
+	«…………»
+
+@@soundfade{"time":500,"volume":0,"target":"Pri_Noise02"}
+@@message{"faceFile":"","label":"Заключённый D","voiceFile":"","target":"message"}
+	«——…………»
+
+@@message{"faceFile":"","label":"Заключённый E","voiceFile":"","target":"message"}
+	«……начинаем……»
+
+@@se{"playCount":0,"ambient":false,"id":"Pri_Move02","volume":1,"file":"SE_RBSE_0257.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Тени чёрных мужчин
+	двигаются — в камере,
+	сползая с кроватей,
+
+@@message{"target":"message"}
+	на бетонный пол,
+	один, второй……
+	собираются.
+
+@@soundfade{"time":500,"volume":0,"target":"Pri_Move02"}
+//;↓ジャンに心配されていた、胃の悪い囚人です
+@@message{"faceFile":"","label":"Заключённый 53","voiceFile":"","target":"message"}
+	«……у, у……. кх……»
+
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«……эй, время —»
+
+@@message{"target":"message"}
+	Когда один тихо, коротко
+	и остро отдаёт приказ,
+	один заключённый —
+
+@@message{"target":"message"}
+	засовывает пальцы в рот,
+
+@@se{"playCount":0,"ambient":false,"id":"PriD_Finger01","volume":1,"file":"SE_Eros_0026.mp3"}
+@@message{"faceFile":"","label":"Заключённый D","voiceFile":"","target":"message"}
+	«……кх, ть……, н,
+	гх……»
+
+@@soundfade{"time":500,"volume":0,"target":"PriD_Finger01"}
+	и, сломав и вынув
+	вставную челюсть
+	в глубине нёба, —
+
+@@message{"target":"message"}
+	выковыривает оттуда
+	ещё глубже что-то вроде
+	маленького фруктового
+
+@@message{"target":"message"}
+	семечка, слизывает
+	языком кровь……
+
+//;SE:マッチ点火
+@@se{"playCount":0,"ambient":false,"id":"Fire","volume":0.6,"file":"SE_A5_09267.mp3"}
+@@effect{"wait":true,"patterns":[{"pattern":"colorMatrix","easeType":"easeInOut","time":250,"params":{"matrix":[3.2,0,0,0,0,0,2.8,0,0,0,0,0,2.5,0,0,0,0,0,1,0]},"ease":"Circular"}],"id":"UC_CandleService","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+//;少し明るくなる雑居房　男たち
+@@image{"file":"BG01_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@soundfade{"time":1000,"volume":0,"target":"Fire"}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+	Другой мужчина,
+	прикрывая телом, чиркает
+	спичкой и зажигает
+
+@@message{"target":"message"}
+	сигарету. В свете
+	этого маленького
+	огонька —
+
+@@se{"playCount":0,"ambient":false,"id":"PriD_BreakSuck01","volume":0.35,"file":"SE_A5_13418.mp3"}
+@@message{"target":"message"}
+	тот первый вынимает
+	изо рта маленькую вещь……
+	свёрток, многослойно
+
+@@message{"target":"message"}
+	обёрнутый презервативом,
+	прокусывает и осторожно,
+	чтобы не намочить,
+
+@@message{"target":"message"}
+	вынимает содержимое.
+
+@@soundfade{"time":250,"volume":0,"target":"PriD_BreakSuck01"}
+@@sestop{"id":"Fire"}
+//;SE:時計の秒針
+@@message{"target":"message"}
+	Это — маленькие часы
+	без ремешка. Драгоценные,
+	дамские дорогие часы.
+
+@@message{"target":"message"}
+	В свете маленького огня
+	блестит стеклянный
+	циферблат,
+
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«……. Хорошо……»
+
+@@message{"target":"message"}
+	Часы остаются
+	спрятанными во рту,
+	за вставной челюстью, —
+
+@@message{"target":"message"}
+	и ещё исправно идут.
+
+@@message{"target":"message"}
+	Мужчины смотрят
+	на стрелки за стеклом,
+	похожие на шипы или
+
+@@message{"target":"message"}
+	усики насекомого,
+	кивают — и кривят
+	щетинистые рты
+
+@@message{"target":"message"}
+	в улыбке.
+
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«……Начинайте.
+	Пока не шумите громко»
+
+@@message{"faceFile":"","label":"Заключённый C","voiceFile":"","target":"message"}
+	«……Понял.
+	Эй, ещё сигарету»
+
+@@message{"faceFile":"","label":"Заключённый D","voiceFile":"","target":"message"}
+	«……хе-хе, наконец,
+	чёрт —»
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"BG01_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Мужчины шепчутся……
+	К этому времени все
+	лежавшие на кроватях
+
+@@message{"target":"message"}
+	спустились на пол
+	и, скрывая что-то
+	в темноте, двигаются
+
+@@message{"target":"message"}
+	в кругу.
+
+@@message{"target":"message"}
+	Те, кто спал на полу,
+	тоже встают и тихо
+	становятся ещё более
+
+@@message{"target":"message"}
+	чёрными тенями
+	в темноте. — Почти все
+	в этой камере……
+
+//;SE:鉄パイプ　小さめ　ゴソゴソ
+@@se{"playCount":0,"ambient":false,"id":"Pri_Move03","volume":1,"file":"SE_LF_0009.mp3"}
+	Без команды и приказа
+	все начали действовать
+	с какой-то целью.
+
+@@message{"target":"message"}
+	Все — бандиты GD —
+	и не двигается
+	в этой камере……
+
+@@soundfade{"time":500,"volume":0,"target":"Pri_Move03"}
+//;↓任務はこれで終わる、自分も死ぬ　楽になれるが怖い……
+@@message{"faceFile":"","label":"Заключённый 53","voiceFile":"","target":"message"}
+	«……у, у-у,
+	н-начинаем……»
+
+@@message{"faceFile":"","label":"Заключённый E","voiceFile":"","target":"message"}
+	«—— да. Но твой выход
+	чуть позже.
+	Сиди там»
+
+@@message{"faceFile":"","label":"Заключённый 53","voiceFile":"","target":"message"}
+	«П-понял…… кх……
+	бо-больно……»
+
+@@message{"target":"message"}
+	Мужчина, что сидел,
+	привалившись к стене
+	и свернувшись, —
+
+@@message{"target":"message"}
+	не из GD, обычный
+	заключённый —
+
+@@message{"target":"message"}
+	на его исхудавшем
+	от болезни желудка лице
+	пот, и он смотрит
+
+@@message{"target":"message"}
+	на движущихся мужчин
+	налитыми кровью
+	глазами…… На лице —
+
+@@message{"target":"message"}
+	страх и напряжение —
+
+@@message{"target":"message"}
+	И………….
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf04_cylindrical03_hrz.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//;バクシー登場　～まだ痴呆のイカレモードで
+//;↓うつむいて、半分眠っている雰囲気で　凶暴さ覚醒中……
+//;↓フェイスで、覚醒前のうつむきバージョンなど？
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_5_0_0_0.png","label":"Бакши","voiceFile":"baxy_0087.mp3","target":"message"}
+	«——…………»
+
+@@message{"target":"message"}
+	В глубине тьмы камеры
+	есть ещё один —
+	мужчина, что не двигается.
+
+@@message{"target":"message"}
+	Тот, что свернул
+	большое тело, как зверь……
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_5_0_0_0.png","label":"Бакши","voiceFile":"baxy_0088.mp3","target":"message"}
+	«…………»
+
+@@message{"target":"message"}
+	Он только издаёт
+	из горла и лёгких не то
+	стон, не то дыхание
+
+@@message{"target":"message"}
+	спящего, и в темноте
+	склоняет голову —
+	грязные спутанные
+
+@@message{"target":"message"}
+	волосы липнут к лицу.
+
+@@message{"target":"message"}
+	Но мужчины GD,
+	что начали двигаться, —
+	этим двоим, что
+
+@@message{"target":"message"}
+	не шевелятся в камере,
+	больше ничего не говорят
+	и молча……
+
+//;SE:鉄パイプを外す
+@@se{"playCount":0,"ambient":false,"id":"Pipe_Break01","volume":0.45,"file":"SE_School_0009.mp3"}
+	В темноте маленький
+	огонёк сигареты, и —
+	движениями явно
+
+@@message{"target":"message"}
+	продуманными,
+	отрепетированными,
+	без колебаний
+
+@@message{"target":"message"}
+	продолжают готовить
+	что-то.
+
+@@soundfade{"time":500,"volume":0,"target":"Pipe_Break01"}
+//;SE:鉄パイプ　カチャカチャ（銃
+
+@@se{"playCount":0,"ambient":false,"id":"Pipe_Build01","volume":0.6,"file":"SE_Weapon_0019.mp3"}
+@@message{"target":"message"}
+	Один мужчина берёт
+	снятую с кровати
+	железную трубу —
+
+@@message{"target":"message"}
+	явно непохожую
+	по текстуре на прочие
+	детали стальную трубу, —
+
+@@message{"target":"message"}
+	и приставляет к спрятанному
+	в ней другой металл.
+
+@@soundfade{"time":500,"volume":0,"target":"Pipe_Build01"}
+//;SE:金属ねじをはめ込む　キュキュ
+
+@@se{"playCount":0,"ambient":false,"id":"Pipe_Build02","volume":0.35,"file":"SE_Weapon_0021.mp3"}
+	Металл цепляет металл,
+	создавая форму.
+	Маленький огонь сигареты
+
+@@message{"target":"message"}
+	разгорается несколько раз,
+	и на один край трубы
+	ставится что-то
+
+@@message{"target":"message"}
+	L-образное —
+
+@@soundfade{"time":500,"volume":0,"target":"Pipe_Build02"}
+//;SE:ジャキン（ショットガンを折る
+
+@@se{"playCount":0,"ambient":false,"id":"Pipe_Build03","volume":0.4,"file":"SE_Misc_0021.mp3"}
+@@message{"target":"message"}
+	стальное устройство
+	схватывается в руках
+	мужчины и при разъединении
+
+@@message{"target":"message"}
+	издаёт неживой звук.
+
+@@soundfade{"time":500,"volume":0,"target":"Pipe_Build03"}
+@@se{"playCount":0,"ambient":false,"id":"Pipe_Build04","volume":0.4,"file":"SE_Misc_0020.mp3"}
+@@message{"faceFile":"","label":"Заключённый C","voiceFile":"","target":"message"}
+	«……хе-хе. ……хорошо,
+	а у тебя —»
+
+@@soundfade{"time":500,"volume":0,"target":"Pipe_Build04"}
+@@message{"faceFile":"","label":"Заключённый D","voiceFile":"","target":"message"}
+	«тут тоже огня……»
+
+@@se{"playCount":0,"ambient":false,"id":"Break_Glass01","volume":0.55,"file":"SE_A6_21570.mp3"}
+	Другой заключённый
+	снимает с кровати
+	деревянный брус —
+
+@@message{"target":"message"}
+	и кладёт два рядом.
+	Ещё один достаёт
+	из кармана стеклянные
+
+@@message{"target":"message"}
+	осколки,
+
+@@soundfade{"time":500,"volume":0,"target":"Break_Glass01"}
+//;SE:パリ、パリン（ガラスを押し割る
+@@se{"playCount":0,"ambient":false,"id":"Break_Glass02","volume":0.8,"file":"SE_A6_04130.mp3"}
+@@soundfade{"time":250,"volume":0,"target":"Break_Glass02"}
+	давит их на бетоне,
+	делая острые, —
+	и выкладывает рядком
+
+@@message{"target":"message"}
+	в паз резины дворника,
+	потом эту резину
+	зажимает между двумя
+
+@@message{"target":"message"}
+	брусьями,
+
+@@sestop{"id":"Break_Glass02"}
+//;SE:きつく縛る
+
+@@se{"playCount":0,"ambient":false,"id":"Make_Makana01","volume":1,"file":"SE_A1_07139.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Make_Makana01"}
+	а брусья крепко обвязывает
+	резиной — получается
+	большая ацтекская дубина
+
+@@message{"target":"message"}
+	с рядом злых осколков
+	по обе стороны,
+	рукоять обматывают
+
+@@message{"target":"message"}
+	тряпкой.
+
+@@sestop{"id":"Make_Makana01"}
+	Другие мужчины
+	с брусьями и трубами
+	в руках принимают вид
+
+@@message{"target":"message"}
+	заключённых, что сейчас
+	устроят драку или бунт,
+	 — и тихо сидят
+
+@@message{"target":"message"}
+	в темноте.
+
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«……время?»
+
+@@message{"faceFile":"","label":"Заключённый C","voiceFile":"","target":"message"}
+	«Скоро полночь —»
+
+//;兄貴を、起こせ:いよいよ計画実行。緊張のこもったようす
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«……Окей.
+	 — Будите братана»
+
+@@layervisible{"visible":false,"id":"message"}
+// →[prison07_01escape01:]
+@@soundfade{"time":1000,"volume":0,"target":"AMB_Nature"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@sestop{}
+// END

@@ -1,0 +1,19 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"prison06_01AM03_checkpoint"},"global":false}
+// [prison06_01AM03_checkpoint]のシーン呼び出しは
+//__prison06_01AM03_checkpoint_CTRL_SUB　へ移動
+//▼条件分岐：複合条件
+@@if{"query":[{"value":"1","name":"Flag_P_Tool_01","exp":"=="},{"value":"1","name":"Flag_P_Baxy_01","exp":"=="}],"type":"or"}
+//○複数の条件のどれかに適合したとき
+@@call{"id":"__prison06_01AM03_checkpoint_CTRL_SUB","clearAfter":true}
+@@else
+//×複数の条件のどれにも適合しないとき
+@@call{"clearAfter":true,"id":"__prison06_01AM06_guard_timeover_CTRL"}
+@@endif
+// ▽分岐
+//selectlabel{"label":"＜P_Tool_01 == OFF and P_Baxy_01 == OFF＞","call":"__prison06_01AM06_guard_timeover_CTRL"}
+//selectlabel{"label":"＜木工作業場:P_Tool_01 == ON or P_Baxy_01 == ON:P_Tool_01 == ON＞","call":"__prison06_01AM04_woodwork_ep04_pickingtool_CTRL"}
+//selectlabel{"label":"＜木工作業場:P_Tool_01 == ON or P_Baxy_01 == ON:P_Tool_01 == OFF＞","call":"__prison06_01AM04_woodwork_ep05_CTRL"}
+//selectlabel{"label":"＜スクラップ置場:P_Tool_01 == ON or P_Baxy_01 == ON:P_Baxy_01 == ON＞","call":"__prison06_01AM05_scrapyard_ep04_CTRL"}
+//selectlabel{"label":"＜スクラップ置場:P_Tool_01 == ON or P_Baxy_01 == ON:P_Baxy_01 == OFF＞","call":"__prison06_01AM05_scrapyard_ep05_CTRL"}

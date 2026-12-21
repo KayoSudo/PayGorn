@@ -1,0 +1,11 @@
+▼ランダムで分岐
+//"Xaicologic"という入れ物には0から7までの"8"つの数字のいずれかが代入される
+@@params{"randomFlg":true,"parameter":{"Xaicologic":"=8"},"global":false}
+//条件分岐
+@@if{"query":[{"value":"3","name":"Xaicologic","exp":"<="}],"type":"and"}
+//○条件に一致した場合：3に等しい、もしくは未満（0,1,2,3）のとき
+@@call{"id":"__prison06_01AM04_woodwork_ep04_pickingtool_CTRL","clearAfter":true}
+@@else
+@@call{"id":"__prison06_02_checkpoint_CTRL","clearAfter":true}
+@@endif
+//

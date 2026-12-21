@@ -1,0 +1,17 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"prison06_01AM01_intro"},"global":false}
+// ▼▼[prison06_01AM01_intro]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__prison06_01AM01_intro"}
+// ▼条件分岐
+
+//シモンフラグ02ON
+@@if{"query":[{"value":1,"name":"Flag_P_Simon_02","exp":"=="}],"type":"or"}
+@@call{"id":"__prison06_01AM02_simon_ep03_01_CTRL","clearAfter":true}
+//シモンフラグ02OFF
+@@else
+@@call{"id":"__prison06_01AM03_checkpoint_CTRL","clearAfter":true}
+@@endif
+// ▽分岐
+// selectlabel{"label":"＜P_Simon_02 == ON＞","call":"__prison06_01AM02_simon_ep03_01_CTRL"}
+// selectlabel{"label":"＜P_Simon_02 == OFF＞","call":"__prison06_01AM03_checkpoint_CTRL"}

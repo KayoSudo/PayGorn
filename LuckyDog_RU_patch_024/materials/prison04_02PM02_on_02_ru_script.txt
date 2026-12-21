@@ -1,0 +1,450 @@
+//シーンID[ prison04_02PM02_on_02 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+//;ウェイト　黒画面へ
+//;画面切り替え演出　別カメラ演出シーンへ
+//;背景:刑務所/運動場（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+	Ряды камерных корпусов.
+	Унылые рабочие площадки.
+	Крепкие ворота,
+
+@@message{"target":"message"}
+	преграждающие путь на волю.
+	Всё это обходят
+	гвардейские патрули.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;背景:刑務所/面会室（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;悪役チーム　ゴンザレス、ノーマン一味登場
+
+@@message{"target":"message"}
+	В проходе к комнате свиданий
+	и снаружи, под окнами,
+	дежурят группы надзирателей
+
+@@message{"target":"message"}
+	с ружьями.
+	В комнате горит свет…
+
+@@message{"target":"message"}
+	Охрана словно
+	одновременно бережёт то,
+	что находится внутри,
+
+@@message{"target":"message"}
+	и следит,
+	чтобы оно ни за что
+	не сбежало.
+
+@@message{"target":"message"}
+	А в комнате свиданий…
+
+//;SE:きしむスチール机、パイプ椅子
+
+@@se{"playCount":0,"ambient":false,"id":"Creak01","volume":1,"file":"SE_Fantasy_0029.mp3"}
+	Внутри ни одного
+	надзирателя. Вообще никого
+	из тюремного начальства.
+
+@@message{"target":"message"}
+	В изолированном помещении,
+	за полной звукоизоляцией,
+	находились…
+
+@@soundfade{"time":250,"volume":0,"target":"Creak01"}
+//;SE:ライターの音　煙草
+@@se{"playCount":0,"ambient":false,"id":"Gonz_lighter01","volume":1,"file":"SE_Misc_0005.mp3"}
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@colorflush{"color":3405774847,"time":100,"postTime":150,"preTime":50}
+@@sound{"volume":0,"file":"BGM_22.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@message{"faceFile":"26_fa_gonz_0_1_0_0_0.png","label":"Гонсалес","voiceFile":"gonz_0012.mp3","target":"message"}
+	«Ф-фух. Ну что,
+	с чем пожаловали сегодня, господин федерал?»
+
+@@soundfade{"time":250,"volume":0,"target":"Gonz_lighter01"}
+@@message{"faceFile":"23_fa_harvey_0_1_0_0_0.png","label":"Харви","voiceFile":"harvey_0011.mp3","target":"message"}
+	«Ха! Нашёл время дурака валять.
+	Завтра тебя с этого стула на электрический пересадят,
+	а ты ещё пасть разеваешь…»
+
+//;↓うぜー、という感じで薄ら笑い。一歩間違えれば電気椅子
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_0.png","label":"Гонсалес","voiceFile":"gonz_0013.mp3","target":"message"}
+	«Ха-ха! Хм…»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0039.mp3","target":"message"}
+	«Ты помолчи.
+	Мистер Гонсалес, мы оба люди занятые.
+	Давайте потратим время с пользой».
+
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_0.png","label":"Гонсалес","voiceFile":"gonz_0014.mp3","target":"message"}
+	«С пользой? Хорошо сказано.
+	Тогда покажите, насколько серьёзны ваши намерения.
+	Насчёт той сделки…»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0040.mp3","target":"message"}
+	«Хм. Эй».
+
+@@se{"playCount":0,"ambient":false,"id":"Harvey_Bag01","volume":1,"file":"SE_Action_0014.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Harvey_Bag01"}
+	По короткому, резкому
+	приказу начальника
+	агент Форест открыл
+
+@@message{"target":"message"}
+	стоявший на полу кейс
+	и подвинул по столу
+	конверт с документами.
+
+@@se{"playCount":0,"ambient":false,"id":"Harvey_Hand01","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Harvey_Hand01"}
+@@message{"target":"message"}
+	Гибкие пальцы Нормана
+	вынули из конверта
+	яркую книжицу.
+
+@@message{"target":"message"}
+	Красная обложка.
+	Золотые буквы…
+
+@@message{"target":"message"}
+	Настоящий паспорт США.
+	При виде красной обложки
+	лицо и глаза Гонсалеса
+
+@@message{"target":"message"}
+	дрогнули: до этого
+	он лишь оценивающе
+	разглядывал агентов.
+
+@@message{"faceFile":"26_fa_gonz_0_0_0_0_0.png","label":"Гонсалес","voiceFile":"gonz_0015.mp3","target":"message"}
+	«О. Решили принять мои условия?»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_2_0_0_0_0.png","label":"Норман","voiceFile":"norman_0041.mp3","target":"message"}
+	«Это зависит от вас. От вашего решения».
+
+@@se{"playCount":0,"ambient":false,"id":"Norman_Hand01","volume":1,"file":"SE_Apparel_0006.mp3"}
+	Норман убрал паспорт
+	обратно в конверт.
+	Гонсалес подался вперёд
+
+@@message{"target":"message"}
+	и раздражённо спросил…
+
+@@soundfade{"time":500,"volume":0,"target":"Norman_Hand01"}
+@@message{"faceFile":"26_fa_gonz_0_2_0_1_0.png","label":"Гонсалес","voiceFile":"gonz_0016.mp3","target":"message"}
+	«Это как понимать?»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_1_0_0_0_0.png","label":"Норман","voiceFile":"norman_0042.mp3","target":"message"}
+	«На следующей неделе федеральный суд рассмотрит дело
+	детройтского босса мафии Де Мартино.
+	Обвинение в уклонении от налогов».
+
+@@message{"faceFile":"26_fa_gonz_0_0_0_0_0.png","label":"Гонсалес","voiceFile":"gonz_0017.mp3","target":"message"}
+	«О, и детройтского деревенщину взяли?
+	Ну и что?»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0043.mp3","target":"message"}
+	«Хватит притворяться. Вы выступите на этом процессе
+	свидетелем. Дадите показания о чёрной бухгалтерии
+	Де Мартино».
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_2_0_0_0_0.png","label":"Норман","voiceFile":"norman_0044.mp3","target":"message"}
+	«Там будут затронуты организации Чикаго и Бостона,
+	тесно связанные с Де Мартино.
+	А также GD из Роквелла».
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0045.mp3","target":"message"}
+	«Его связи с их боссами — уклонение от налогов,
+	подстрекательство к убийствам — тоже будут расследованы.
+	И вы, раскаявшись, расскажете всё, что знаете».
+
+@@message{"faceFile":"23_fa_harvey_0_4_1_0_0.png","label":"Харви","voiceFile":"harvey_0012.mp3","target":"message"}
+	«Тогда все громкие имена Восточного побережья
+	и Севера разом отправятся за решётку.
+	А ты — на свободу. Хорошая сделка, а?»
+
+@@message{"faceFile":"26_fa_gonz_0_2_0_1_0.png","label":"Гонсалес","voiceFile":"gonz_0018.mp3","target":"message"}
+	«Хм. Выложить там сразу все мои карты?
+	Не держите меня за дурака, господа чиновники».
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_1_0_0_0.png","label":"Норман","voiceFile":"norman_0046.mp3","target":"message"}
+	«Что вы сказали?»
+
+@@message{"faceFile":"26_fa_gonz_0_2_0_1_0.png","label":"Гонсалес","voiceFile":"gonz_0019.mp3","target":"message"}
+	«Я все козыри выложу —
+	а кто поручится, что вы сдержите обещание?»
+
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_0.png","label":"Гонсалес","voiceFile":"gonz_0020.mp3","target":"message"}
+	«Думаете, я от страха к вам прибежал?
+	Ошибаетесь.
+	Я и без вас обойтись могу…»
+
+//;↓最後の　ねえんだ　は、ね・え・ん・だ　風味で
+@@message{"faceFile":"26_fa_gonz_0_2_0_1_0.png","label":"Гонсалес","voiceFile":"gonz_0021.mp3","target":"message"}
+	«Могу, например, Казначейству головы бандитов продать.
+	Не только ваше Бюро у меня в покупателях».
+
+@@message{"faceFile":"23_fa_harvey_0_2_1_1_1.png","label":"Харви","voiceFile":"harvey_0013.mp3","target":"message"}
+	«Ах ты…»
+
+//;↓キレかけですが、表面上は紳士で
+@@message{"faceFile":"22_fa_norman_bad1_0_2_2_0_0_0_0.png","label":"Норман","voiceFile":"norman_0047.mp3","target":"message"}
+	«Понимаю. Вы правы: это деловая сделка.
+	Нам следовало сперва предоставить гарантии».
+
+@@message{"target":"message"}
+	Норман сплёл пальцы,
+	откинулся на спинку стула
+	и сквозь очки уставился
+
+@@message{"target":"message"}
+	на могучее тело Гонсалеса.
+	Кивком велел подчинённому
+	достать другую бумагу.
+
+//;SE:書類バサリ
+@@se{"playCount":0,"ambient":false,"id":"Norman_Paper01","volume":1,"file":"SE_Action_0015.mp3"}
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Norman_Paper01"}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0048.mp3","target":"message"}
+	«На указанный вами счёт мы внесли задаток —
+	двадцать тысяч долларов.
+	Теперь доверяете?»
+
+@@message{"faceFile":"26_fa_gonz_0_1_0_0_0.png","label":"Гонсалес","voiceFile":"gonz_0022.mp3","target":"message"}
+	«Вот как…»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_4_0_0_0.png","label":"Норман","voiceFile":"norman_0049.mp3","target":"message"}
+	«Понимаете? Мы всерьёз готовы вести с вами дела.
+	Обидно, что вы сравниваете нас с посыльными
+	из Казначейства, у которых одни слова».
+
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_0.png","label":"Гонсалес","voiceFile":"gonz_0023.mp3","target":"message"}
+	«Да, это мой счёт.
+	А что ещё вы можете гарантировать?»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0050.mp3","target":"message"}
+	«Если вы согласитесь дать показания, остаток денег
+	выплатим, как вы указали. Одновременно вас выпустят
+	под залог — вы свободны».
+
+@@message{"faceFile":"22_fa_norman_bad1_0_0_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0051.mp3","target":"message"}
+	«И, как обещали, подготовим паспорта вам и вашим людям,
+	а также кубинские визы. На всех».
+
+@@message{"faceFile":"26_fa_gonz_0_1_0_1_0.png","label":"Гонсалес","voiceFile":"gonz_0024.mp3","target":"message"}
+	«А преследование за убийство?»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_1_0_0_0_0.png","label":"Норман","voiceFile":"norman_0052.mp3","target":"message"}
+	«Ха-ха! Вы ведь преступник, не так ли?
+	По другому делу обвинение предъявят
+	не раньше декабря. Дальше понимаете сами».
+
+@@message{"faceFile":"26_fa_gonz_0_0_1_1_0.png","label":"Гонсалес","voiceFile":"gonz_0025.mp3","target":"message"}
+	«Ха-ха-ха! Вот это разговор.
+	Пожалуй, правильно я к вам пошёл,
+	а не в Казначейство!»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0053.mp3","target":"message"}
+	«Значит… дадите показания?»
+
+//;↓報酬のつり上げをのらりくらりと狙う
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_0.png","label":"Гонсалес","voiceFile":"gonz_0026.mp3","target":"message"}
+	«Ну-у, как сказать…
+	Я ведь продаю свою организацию. Своего босса,
+	который мне дороже родных родителей».
+
+@@message{"faceFile":"23_fa_harvey_0_1_0_1_0.png","label":"Харви","voiceFile":"harvey_0014.mp3","target":"message"}
+	«Ха. Заливает».
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0054.mp3","target":"message"}
+	«Как только вы, один из главарей GD, пойдёте на сделку,
+	этому бешеному псу, Итану, конец.
+	Его арестуют, организация рухнет…»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_2_0_0_0_0.png","label":"Норман","voiceFile":"norman_0055.mp3","target":"message"}
+	«А если он после этого и останется жив,
+	другие организации уничтожат его как предателя».
+
+//;↓ボスのイーサンが大嫌い　思わず地が出た
+@@message{"faceFile":"26_fa_gonz_0_3_1_1_0.png","label":"Гонсалес","voiceFile":"gonz_0027.mp3","target":"message"}
+	«Ха-ха! Это… хорошо. Ха-ха-ха!
+	Блядь! Сука поганая!
+	Если этого гада до смерти замучают…»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0056.mp3","target":"message"}
+	«Вы согласны?»
+
+@@message{"faceFile":"26_fa_gonz_0_1_0_1_0.png","label":"Гонсалес","voiceFile":"gonz_0028.mp3","target":"message"}
+	«Ладно.
+	Но надо ещё поговорить с моими людьми, которые здесь.
+	Дайте день. До завтра».
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_5_0_0_0_0.png","label":"Норман","voiceFile":"norman_0057.mp3","target":"message"}
+	«Хорошо».
+
+//;SE:椅子から立つ　パイプ椅子
+
+@@se{"playCount":0,"ambient":false,"id":"Norman_StdUp01","volume":1,"file":"SE_A6_06171.mp3"}
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"22_st_norman_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Norman_StdUp01"}
+	Норман подумал несколько
+	секунд, кивнул и встал.
+	Агент Форест тоже поднялся
+
+@@message{"target":"message"}
+	и убрал все разложенные
+	документы в кейс.
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0058.mp3","target":"message"}
+	«Завтра в это же время.
+	Мы пока займёмся деньгами и документами».
+
+//;↓ゴンザレスを見下しつつ、おとなしめ。
+//;――では。でノーマンに“話は終わりましたね？”の確認
+@@message{"faceFile":"23_fa_harvey_0_1_0_1_0.png","label":"Харви","voiceFile":"harvey_0015.mp3","target":"message"}
+	«Не жадничай, гнида.
+	Ну, бывай».
+
+//;↓看守にはものすごく高圧的にお願いいたします
+@@message{"faceFile":"23_fa_harvey_0_3_2_1_0.png","label":"Харви","voiceFile":"harvey_0016.mp3","target":"message"}
+	«Эй, охрана! Входите, мы закончили!»
+
+//;SE:鋼鉄の扉　ロック解除　開く
+
+@@se{"playCount":0,"ambient":false,"id":"DoorOpen01","volume":1,"file":"SE_A5_07205.mp3"}
+@@message{"target":"message"}
+	По сигналу агента
+	вошли надзиратели,
+	ощетинившись ружьями
+
+@@message{"target":"message"}
+	и дубинками, словно ежи.
+	Надели на Гонсалеса наручники
+	и вывели его —
+
+@@message{"target":"message"}
+	осторожно,
+	будто имели дело
+	со взрывчаткой.
+
+@@soundfade{"time":500,"volume":0,"target":"DoorOpen01"}
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_0.png","label":"Гонсалес","voiceFile":"gonz_0029.mp3","target":"message"}
+	«Ха! Скоро всё равно снимать,
+	а вы возитесь. Пока, господин федерал!
+	Завтра жду с нетерпением!»
+
+@@se{"playCount":0,"ambient":false,"id":"DoorClose01","volume":1,"file":"SE_A5_07206.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:連行されてゆく
+//;SE:鋼鉄の扉が閉まる
+//;↓床にマジ唾吐いてから話す感じで
+@@message{"faceFile":"23_fa_harvey_0_2_0_1_0.png","label":"Харви","voiceFile":"harvey_0017.mp3","target":"message"}
+	«Тьфу! Совсем охренел, таракан!»
+
+@@soundfade{"time":500,"volume":0,"target":"DoorClose01"}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_1_0_0_0_0.png","label":"Норман","voiceFile":"norman_0059.mp3","target":"message"}
+	«Это насекомое в человеческом обличье, которое умеет
+	говорить по-английски. Злиться смешно. Закончили с ним —
+	и выбросим на кубинский островок».
+
+//;↓司法取引の枠を超えた取り引き、すこし腰引けてます
+@@message{"faceFile":"23_fa_harvey_0_1_1_0_1.png","label":"Харви","voiceFile":"harvey_0018.mp3","target":"message"}
+	«Ха-ха, верно. Но, начальник…
+	Мы ведь немалую сумму, того…
+	из бюджета… Можно так?»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_0_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0060.mp3","target":"message"}
+	«Деньги этой твари идут из секретного фонда. В отчётность
+	не попадут, огласке не подлежат. Комиссии по правам человека
+	тоже дали. Шумихи не будет».
+
+//;↓捜査局のボス　フーヴァー長官
+//;ノーマン＆ハーヴェイは、反フーヴァー勢力
+@@message{"faceFile":"23_fa_harvey_0_1_0_0_1.png","label":"Харви","voiceFile":"harvey_0019.mp3","target":"message"}
+	«Да, но… Директору…
+	То есть этому Гуверу мы докладывать не будем?
+	Об этом деле…»
+
+//;↓フーヴァー長官のこと大嫌い
+@@message{"faceFile":"22_fa_norman_bad1_0_2_2_1_0_0_0.png","label":"Норман","voiceFile":"norman_0061.mp3","target":"message"}
+	«Что ты несёшь? С чего бы мне говорить этому ублюдку?
+	Это наше… моё расследование».
+
+@@message{"faceFile":"23_fa_harvey_0_1_0_2_1.png","label":"Харви","voiceFile":"harvey_0020.mp3","target":"message"}
+	«А он потом не придерётся?
+	Ему на хвост наступить — хлопот не оберёшься».
+
+//;↓地金が出て、だんだん乱暴な喋り方に
+@@message{"faceFile":"22_fa_norman_bad1_0_2_2_1_0_0_0.png","label":"Норман","voiceFile":"norman_0062.mp3","target":"message"}
+	«Стоит хоть слово сказать этому молокососу —
+	он присвоит себе всё самое выгодное. Все заслуги!
+	К тому же…»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_2_4_0_0_0.png","label":"Норман","voiceFile":"norman_0063.mp3","target":"message"}
+	«Недолго ему ещё изображать директора.
+	Мы-то с тобой…»
+
+@@screeneffect{"y":15,"type":"shake","time":250,"x":15}
+//;↓テンション上って、凶暴さがにじみ出る
+@@message{"faceFile":"22_fa_norman_bad1_0_5_3_1_0_0_0.png","label":"Норман","voiceFile":"norman_0064.mp3","target":"message"}
+	«Чикаго, Детройт, Бостон! Мы выметем грязную мафию
+	из самого сердца Америки! На этом фоне
+	работа Несса — соплячья дрочка!»
+
+@@message{"faceFile":"23_fa_harvey_0_1_0_2_1.png","label":"Харви","voiceFile":"harvey_0021.mp3","target":"message"}
+	«Д-да. Я понимаю…»
+
+//;↓ちょっと自分を取り戻す
+@@message{"faceFile":"22_fa_norman_bad1_0_3_2_4_0_0_0.png","label":"Норман","voiceFile":"norman_0065.mp3","target":"message"}
+	«Хе-хе-хе. До триумфа века рукой подать.
+	В историю войдёт не этот молокосос
+	и не Бюро. Я».
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_1_0_0_0.png","label":"Норман","voiceFile":"norman_0066.mp3","target":"message"}
+	«Ради этого я поднял все связи.
+	Харви, ты ведь тоже не хочешь
+	до конца жизни бегать рядовым агентом? Ясно?»
+
+@@message{"faceFile":"23_fa_harvey_0_4_1_1_1.png","label":"Харви","voiceFile":"harvey_0022.mp3","target":"message"}
+	«К-конечно! Всё понял, положитесь на меня!
+	Здесь, в тюрьме, до самого конца никто не пикнет».
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_2_0_0_0_0.png","label":"Норман","voiceFile":"norman_0067.mp3","target":"message"}
+	«Вот и хорошо. Вели подать машину.
+	Задержимся здесь — от вони лёгкие сгниют».
+
+//;ここまで
+// →[prison04_02PM04_intro02:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+@@sound{"volume":0,"file":"BGM_03.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+// END
