@@ -1,0 +1,179 @@
+//シーンID[ prison00_prologue01 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+@@sound{"volume":0,"file":"BGM_bad15.mp3"}
+@@soundfade{"volume":1,"time":3000}
+//;◆プロローグ
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	１９３２年　アメリカ合衆国。
+@@message{"target":"message"}
+	欧州大戦の後に続く繁栄と平和、そして熱狂の時代。
+	アメリカ本土からはすでに開拓地が消え失せ、都市は
+	限りなく膨張し、カネと人間を飲み込んでいた時代。
+
+@@image{"file":"BG03_03_01.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	合衆国東海岸、ニュージャージー州。
+	ラリタン湾をのぞむ古い港町、デイバン・シティ。
+	植民地時代からの由緒ある、古き良き悪徳の都。
+@@message{"target":"message"}
+	大恐慌の荒波の中でも、まだ活気を失っていないここ
+	デイバンには、巨大なビル街と港湾が経済活動を続け、
+	人々とカネが流れ込み続けていた。
+
+@@image{"file":"eraser.png","flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG03_45_01.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	そのデイバンを、陰から支配する犯罪組織があった。
+@@message{"target":"message"}
+	マフィア――
+	自らをコーサ・ノストラと称するイタリア系犯罪組織。
+@@message{"target":"message"}
+	ＣＲ：５――
+	デイバンを支配するマフィアは、そう呼ばれていた。
+
+@@message{"target":"message"}
+	かつてはトスカニーニ一家と呼ばれた、旧くからの組織。
+	いつからかその組織は名前を変え、巨大化していた。
+@@message{"target":"message"}
+	組織の全貌、そしてその名の由来などはすべてが黒い
+	暴力と謎の闇の中に隠されていた。
+
+@@image{"file":"eraser.png","flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG03_30_02.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	ＣＲ：５も他の犯罪組織の例に漏れず、酒の密売、暗殺、
+	売春、密輸、そして労働争議への介入、流通の支配。
+	さらには麻薬で莫大な利益を得ていた。
+@@message{"target":"message"}
+	その組織の全貌は闇に覆われ、秘密は血の掟によって
+	固く、守られていた。
+	オメルタ――彼らの血の掟は、そう呼ばれていた。
+@@message{"target":"message"}
+	組織に加わったものには、オメルタの誓いとともに、
+	その身にＣＲ：５の刺青をされる。その刻印を受けた
+	男たちは、マフィアとして生き、そして――死ぬ。
+@@message{"target":"message"}
+	ＣＲ：５は、首領にデル・サルトを戴き、彼を支える
+	若き幹部達と、さらに数百名にも及ぶ構成員によって
+	組織されていた。
+
+@@message{"target":"message"}
+	掟は絶対であり、反抗した者、裏切った者には死より
+	も恐ろしい処罰が加えられる。そのオメルタのもと――
+	ＣＲ：５はデイバンを牛耳って悪の繁栄を謳歌していた。
+
+@@soundfade{"volume":0,"time":1500}
+	だが――――
+
+@@image{"file":"eraser.png","flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//;演出切り替え、逮捕の流れ
+//;逮捕の新聞どーん？
+@@message{"target":"message"}
+	――その年の初夏、東海岸に激震が走った。
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@image{"file":"badegg_intro_newspaper.png","y":0,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"circle.png"}
+@@message{"target":"message"}
+	『号外！！　マフィア　ＣＲ：５壊滅！？か』
+	『ＣＲ：５の幹部　全員逮捕！　組織に捜査のメス！』
+	『デイバンの暗部に正義の鉄槌下る――』
+
+@@layervisible{"visible":false,"id":"message"}
+//;本編の演出よりスピーディに？
+//;ベルナルド以下、幹部４人逮捕の演出で
+// ▼▼▼▼次の人
+@@image{"target":"image1","alpha":0,"y":-14,"flipX":false,"file":"03_st_bernardo_suit_002.png"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@effect{"wait":true,"patterns":[{"pattern":"move","easeType":"easeOut","time":1000,"ease":"Cubic","params":{"$y":0,"alpha":1,"$x":320}}],"id":"UC_InBernardo","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@message{"target":"message"}
+	『ＣＲ：５幹部、ベルナルド・オルトラーニ逮捕。
+	　容疑は複数の経済事犯――
+	　懲役４年３ヶ月』
+
+@@layervisible{"visible":false,"id":"message"}
+@@effect{"wait":true,"patterns":[{"pattern":"move","easeType":"easeIn","time":1000,"ease":"Cubic","params":{"$y":0,"alpha":0,"$x":320}}],"id":"UC_OutBernardo","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+// ▼▼▼▼次の人
+@@image{"target":"image1","alpha":0,"y":-14,"flipX":false,"file":"eraser.png"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"target":"image1","alpha":0,"y":-14,"flipX":false,"file":"04_st_luchino_suit_002.png"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@effect{"wait":true,"patterns":[{"pattern":"move","easeType":"easeOut","time":1000,"ease":"Cubic","params":{"$y":0,"alpha":1,"$x":320}}],"id":"UC_InLuchino","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@message{"target":"message"}
+	『ＣＲ：５幹部、ルキーノ・グレゴレッティ逮捕。
+	　容疑は不法入国の幇助、及び麻薬の密売――
+	　懲役１１年』
+
+@@layervisible{"visible":false,"id":"message"}
+@@effect{"wait":true,"patterns":[{"pattern":"move","easeType":"easeIn","time":1000,"ease":"Cubic","params":{"$y":0,"alpha":0,"$x":320}}],"id":"UC_OutLuchino","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+// ▼▼▼▼次の人
+@@image{"target":"image1","alpha":0,"y":-14,"flipX":false,"file":"eraser.png"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"target":"image1","alpha":0,"y":-14,"flipX":false,"file":"05_st_giulio_suit_001.png"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@effect{"wait":true,"patterns":[{"pattern":"move","easeType":"easeOut","time":1000,"ease":"Cubic","params":{"$y":0,"alpha":1,"$x":320}}],"id":"UC_InGiulio","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@message{"target":"message"}
+	『ＣＲ：５幹部、ジュリオ・ディ・ボンドーネ逮捕。
+	　容疑は傷害致死――懲役８年８ヶ月。
+	　余罪多数、現在、捜査中……』
+
+@@layervisible{"visible":false,"id":"message"}
+@@effect{"wait":true,"patterns":[{"pattern":"move","easeType":"easeIn","time":1000,"ease":"Cubic","params":{"$y":0,"alpha":0,"$x":320}}],"id":"UC_OutGiulio","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+// ▼▼▼▼次の人
+@@image{"target":"image1","alpha":0,"y":-14,"flipX":false,"file":"eraser.png"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"target":"image1","alpha":0,"y":-14,"flipX":false,"file":"06_st_ivan_suit_001.png"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@effect{"wait":true,"patterns":[{"pattern":"move","easeType":"easeOut","time":1000,"ease":"Cubic","params":{"$y":0,"alpha":1,"$x":320}}],"id":"UC_InIvan","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@message{"target":"message"}
+	『ＣＲ：５幹部、イヴァン・フィオーレ逮捕。
+	　容疑は傷害罪、および売春強要――
+	　懲役８ヶ月』
+
+@@layervisible{"visible":false,"id":"message"}
+@@effect{"wait":true,"patterns":[{"pattern":"move","easeType":"easeIn","time":1000,"ease":"Cubic","params":{"$y":0,"alpha":0,"$x":320}}],"id":"UC_OutIvan","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+// ▼▼▼▼レイヤ掃除
+@@image{"file":"badegg_intro_newspaper.png","y":0,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"target":"message"}
+	ＣＲ：５の中核を担う若手幹部の４人がほぼ同時に
+	逮捕されたというこのニュースは、デイバンだけで
+	はなく東海岸全体に広がり話題を呼んでいた。
+
+@@message{"target":"message"}
+	デイバン市警察と検察局はこれを機に幹部たちの余罪
+	を厳しく追求、さらにはボスであるデル・サルトの逮
+	捕までも視野に入れていると噂されていた。
+@@message{"target":"message"}
+	そうなればニューヨークにほど近い港湾都市デイバン
+	は浄化されると同時に――暗黒街の空白地帯となって
+	他のマフィアやギャングたちの狙うところとなる。
+
+@@message{"target":"message"}
+	この逮捕劇には、市警の違法捜査、陪審員と検察の
+	癒着など黒いウワサもつきまとっていたが――
+	今は、東海岸全体がこの騒動に注目していた……。
+
+@@soundfade{"volume":0,"time":1500}
+@@sestop{}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1500}
+// →[prison00_prologue02:]
+// END

@@ -1,0 +1,240 @@
+//シーンID[ prison04_01AM01_intro01 ]
+
+@@params{"randomFlg":false,"parameter":{"DayPrison":"４日目／"},"global":false}
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+//;最初は黒画面から
+//;SE:遠くで鉄の扉　解錠　開く
+
+@@se{"playCount":0,"ambient":false,"id":"Morning_GateUnlock01","volume":0.5,"file":"SE_A5_07205.mp3"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_00_white_filter.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	闇の中、遠くで鋼鉄が噛み合い、こすれる音が響い
+	ていた。
+	おなじみ、通廊を閉鎖する鉄のゲートが開かれる音。
+
+@@soundfade{"time":250,"volume":0,"target":"Morning_GateUnlock01"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical01_vrt.png"}
+@@se{"playCount":0,"ambient":false,"id":"Gian_WakeUp01","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@message{"target":"message"}
+	俺はベッドの上でこわばった体を起こし、目をこする。
+	窓や通廊から差し込む陽の光が、慣れてきた目に入り
+	込んでこのクソッタレた独房と世界を照らす。
+
+@@soundfade{"time":1000,"volume":0,"target":"Gian_WakeUp01"}
+	――そうだった、うやむやのままホールマンの仕事は
+	無くなっている。
+
+@@message{"target":"message"}
+	早起きして、鉄格子の前で立ちんぼする必要はない。
+	だが……。
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Bed01","volume":0.65,"file":"SE_Fantasy_0029.mp3"}
+@@message{"target":"message"}
+	俺はベッドから降りて鉄格子の扉の前へ――
+	……おそらく、昨日と同じシステムが動き出すはず……。
+
+@@soundfade{"time":250,"volume":0,"target":"Gian_Bed01"}
+//;SE:起床のベル
+@@se{"playCount":0,"ambient":false,"id":"MorningSIREN_1","volume":0.75,"file":"SE_A6_19546.mp3"}
+	立っている俺が二度寝の睡魔に首を揺らす頃。
+	――通廊に、刑務所全体に起床のベルが鳴り響いた。
+
+@@message{"target":"message"}
+	目を覚ました囚人たちのうめき声が悪臭のように広が
+	る中。
+	……待っていたものが、来る。看守連中だ。
+
+//;SE:通廊を歩く看守たち　複数
+@@image{"file":"BG01_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@soundfade{"time":500,"volume":0,"target":"MorningSIREN_1"}
+@@message{"faceFile":"","label":"看守13","voiceFile":"","target":"message"}
+	「……よし、この通廊の囚人！
+	　配膳の作業員に志願するものはいないか？
+	　いたら鉄格子の間から挙手しろ」
+
+@@message{"faceFile":"","label":"看守14","voiceFile":"","target":"message"}
+	「４人だ、志願がない場合は指名するぞ！
+	　さっさとメシが食いたきゃ、キンダーハイムのガキ
+	　みたいにさっさと手を挙げろクズども！」
+
+@@sestop{"id":"MorningSIREN_1"}
+@@sound{"volume":1,"file":"BGM_gt04.mp3"}
+	待ってました。
+	俺は、一呼吸だけ周囲をうかがい……。
+	だーれも、手を挙げ志願してないのを見てとる。
+
+@@message{"target":"message"}
+	……そりゃそうだ。
+	昨日の作業員は、はっきり言って余計な仕事をさせら
+	れただけ、黙ってうずくまってりゃメシは勝手に来る、
+
+@@message{"target":"message"}
+	それを囚人たちは知っているから、だんまりを決めこ
+	むか、あるいは、誰かが手を挙げるのを待ってる気配
+	のやつが、鉄格子の向こうにちらほら見える。
+
+//;SE:鉄格子ガタゴト
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_2_0_4_4_3_0_0.png","label":"ジャン","voiceFile":"gian_0405.mp3","target":"message"}
+	「はーい！　はいはい、はーい。
+	　ジャンカルロ・デルモンテ、っす、志願しまーす」
+
+@@message{"target":"message"}
+	俺が志願の声を上げ、鉄格子の間から手を突き出すと、
+
+@@message{"faceFile":"","label":"看守13","voiceFile":"","target":"message"}
+	「……チッ、仕方ないな」
+
+@@message{"target":"message"}
+	……俺の顔を、脱獄やらの問題行動をご存知の看守が
+	面倒くさそうに舌打ちしたが――
+
+//;SE:鉄格子の鍵開け
+@@message{"faceFile":"","label":"看守14","voiceFile":"","target":"message"}
+	「よし、鍵をあける。……下がってろ。
+	　他に志願するものは？」
+
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"囚人23","voiceFile":"","target":"message"}
+	「……あ、は、はい！　志願、します」
+
+@@layervisible{"visible":false,"id":"message"}
+//;SE:鍵開け　鉄格子開く
+@@se{"playCount":0,"ambient":false,"id":"Morning_RoomUnlock01","volume":1,"file":"SE_Facilities_0043.mp3"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG01_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	――結局、あと２人は看守が手近な房にいたカタギの
+	囚人を怒鳴りつけ、強制的に引っ張り出して……。
+	この通廊の作業員、４名が並ばされる。
+
+@@soundfade{"time":250,"volume":0,"target":"Morning_RoomUnlock01"}
+@@message{"faceFile":"","label":"看守13","voiceFile":"","target":"message"}
+	「業者のカートが来たら、独房への配膳を手伝え。
+	　見張っているからな！
+	　おかしなマネをしたら手足へし折って懲罰房だぞ」
+
+@@message{"faceFile":"","label":"看守14","voiceFile":"","target":"message"}
+	「配膳の仕事が終わったら……」
+
+@@message{"target":"message"}
+	そこまで命令し、怒鳴ってから……。
+	看守どもは、持っていた書類のパネルを覗きこみなが
+	らなにかボソボソと相談を始める。
+
+@@message{"faceFile":"","label":"看守14","voiceFile":"","target":"message"}
+	「……なんだ、この清掃ってのは？
+	　場所が書いてないぞ、クソッタレ」
+
+@@message{"faceFile":"","label":"看守13","voiceFile":"","target":"message"}
+	「クソが、新入りどもはこれだから――
+	　面倒だ。１階の連中のところに押し付けようぜ、
+	　向こうで何かさせるだろ」
+
+@@message{"target":"message"}
+	……ボソボソ声でも、しっかり聞こえましたハイ。
+	というか、俺たち囚人になにか聞かれるのをまったく
+	警戒していない――ただ、ひたすら面倒そう。
+
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"","label":"看守13","voiceFile":"","target":"message"}
+	「この通廊の配膳が終わったら、食器を持って食堂の
+	　回収口に持っていけ！
+	　それが終わったら、そこの看守の指示に従え！」
+
+@@message{"target":"message"}
+	俺は直立不動のまま、天井のあたりを見上げながら
+	面倒そうな看守たちにお返事。
+	……なるほど――
+
+@@message{"target":"message"}
+	……このゴタゴタ、グダグダしたマジソン刑務所の有
+	様にうんざりして、クサッてるのは俺たち囚人だけじゃ
+	ない――元からいた看守も、お仲間だった。
+
+@@message{"target":"message"}
+	……そりゃそうか。
+	給料おんなじだろうに、倍以上の囚人を監視させられ、
+	しかも我が物顔なギャングどもの世話までさせられる――
+
+@@message{"target":"message"}
+	そりゃー、やる気なくなって面倒にもなりますヨ。
+	……こいつは――いい傾向かもしれない。
+	俺は、薄汚れた天井を見上げながらアタマにメモ。
+
+@@message{"target":"message"}
+	……看守どもが、しかもこのマジソンをよく知ってる
+	古株の看守たちが、あまりのブラックさにクサッてる。
+	もしかしたら――警備に穴ができるかもしれない。
+
+//;SE:ガラガラ　大きな台車が転がる音
+@@se{"playCount":0,"ambient":true,"id":"Cart01","volume":0,"file":"SE_Vehicle_0038.mp3"}
+@@soundfade{"time":1000,"volume":0.5,"target":"Cart01"}
+@@image{"file":"BG01_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"","label":"看守13","voiceFile":"","target":"message"}
+	「業者が来たぞ、作業を始めろ！」
+
+@@message{"target":"message"}
+	ういーす、と俺は返事をし、他の囚人たちをせっつい
+	て作業にとりかかる。
+
+@@soundfade{"time":500,"volume":0,"target":"Cart01"}
+//;SE:ガラガラ　大きな台車が転がる音
+//;SE:軽い金属の食器　カチャカチャ
+
+@@message{"target":"message"}
+	外部から来ている、ドでかい台車を押す白衣の民間業
+	者たち。そいつらの手伝いで、俺たち作業員はたっぷ
+	り２時間ほど、コキ使われる――
+
+@@se{"playCount":0,"ambient":false,"id":"Tableware01","volume":0.65,"file":"SE_Kitchen_0019.mp3"}
+	といっても、食器を配ったりそれを回収するだけ。
+	オモテで材木やスクラップ相手に労役させられるより
+	はぜんぜん楽だ。
+
+@@soundfade{"time":1000,"volume":0,"target":"Tableware01"}
+@@message{"target":"message"}
+	顔をマスクで覆い、間違っても俺たちと口をきかない
+	ようにしている業者の連中たちと働いて……。
+	独房に、おなじみのパンとスープを配って進み……。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+//;演出　時間経過
+//;SE:食器を重ねる　大量　ガシャン
+
+@@se{"playCount":0,"ambient":true,"id":"Cart02","volume":0,"file":"SE_Vehicle_0038.mp3"}
+@@soundfade{"time":1000,"volume":0.5,"target":"Cart02"}
+@@image{"file":"BG01_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	台車を押す業者たちは、やっぱり無言で動くそういう
+	生き物みたいに押し黙ったまま――
+	軽くなった台車を押して、エレベーターの方へ。
+
+@@soundfade{"time":500,"volume":0,"target":"Cart02"}
+	俺たち囚人は、汚れ物の食器とトレイを容器に入れ、
+	そいつを人力で、階段を使って１階の食堂まで――
+	搬出口のところまで運ぶ苦役をさせられる。
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant02_rt.png"}
+// →[prison04_01AM01_intro02:]
+@@sestop{}
+// END

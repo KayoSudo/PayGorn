@@ -1,0 +1,216 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"target":"image1","flipX":false,"x":160}
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"target":"image2","flipX":false,"x":480}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image3","flipX":false,"x":1100}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"target":"image4","flipX":false,"x":800}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"target":"image1","flipX":false,"x":160}
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"target":"image2","flipX":false,"x":480}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image3","flipX":false,"x":1100}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"target":"image4","flipX":false,"x":800}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+@@sound{"volume":1,"file":"BGM_04.mp3"}
+@@message{"faceFile":"01_fa_gian_1_0_1_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0317.mp3","target":"message"}
+	「じゃあ、イケるな。よっし、イケるいける」
+
+@@message{"target":"message"}
+	などと、俺は全員の前で気軽に頷いてみせる。
+	まあ、実際には……。
+	自分の中で、無理くりナットクしたとしても。
+
+@@message{"target":"message"}
+	孤立無援……バクチとしてはかなり、きわどいが。
+
+@@message{"target":"message"}
+	そんな俺にルキーノが、
+
+@@message{"faceFile":"04_fa_luchino_4_0_0_0_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0085.mp3","target":"message"}
+	「……待てよ。お前、何が言いたい？」
+
+@@message{"faceFile":"01_fa_gian_1_0_1_5_0_0_0.png","label":"ジャン","voiceFile":"gian_0318.mp3","target":"message"}
+	「――俺は、ここを抜けるぜ」
+
+@@image{"file":"04_st_luchino_prison_004.png","y":-14,"target":"image1","flipX":false,"x":160}
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"target":"image2","flipX":false,"x":480}
+@@image{"file":"06_st_ivan_prison_004.png","y":-14,"target":"image3","flipX":false,"x":1100}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"target":"image4","flipX":false,"x":800}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	その俺の言葉に、目の前の男たちが、幹部四人が。
+
+@@message{"target":"message"}
+	ギクリと、固い空気の固まりを飲み込むのがはっきり
+	と目に見えた。
+
+@@message{"target":"message"}
+	俺は、その彼らの前でさらに追い打ち。
+
+@@message{"faceFile":"06_fa_ivan_3_0_0_1_5_0_0.png","label":"イヴァン","voiceFile":"ivan_0108.mp3","target":"message"}
+	「抜ける、って……本気かよ、この犬っころが？
+	　フカしてんじゃねえぞ、クソ……」
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_3_0_0_0.png","label":"ジャン","voiceFile":"gian_0319.mp3","target":"message"}
+	「ちょい前までのマジソンだったら、さ。
+	　俺も命令も来てねーのにヤバイ橋は渡らなかった
+	　だろうけどね。でも、ねえ……」
+
+@@message{"target":"message"}
+	俺は、見張りの兵隊たちが居るほうを――
+	だいぶ騒ぎが収まってきた、というか警棒と暴力で
+	すり潰された囚人どもの群れのほうを手で撫でる。
+
+@@message{"faceFile":"01_fa_gian_2_0_12_0_6_0_0.png","label":"ジャン","voiceFile":"gian_0320.mp3","target":"message"}
+	「このムショは敵さん、ＧＤのギャングだらけになっ
+	　ちまった。こン中じゃあ、半年間のオツトメだって、
+	　けっこうご苦労さんだぜ、こりゃ」
+
+@@message{"target":"message"}
+	“半年”というリアルな時間の言葉を、自らの刑期に
+	あてはめたのか、ベルナルドが歯の間から低いうめき
+	声を漏らした。
+
+@@message{"target":"message"}
+	そこに、俺はひと押し。
+
+@@message{"faceFile":"01_fa_gian_1_0_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_0321.mp3","target":"message"}
+	「あんたらはどうする？」
+
+@@message{"faceFile":"04_fa_luchino_4_0_0_0_4_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0086.mp3","target":"message"}
+	「……！　何が言いたい」
+
+@@message{"faceFile":"01_fa_gian_2_0_12_0_6_0_0.png","label":"ジャン","voiceFile":"gian_0322.mp3","target":"message"}
+	「１０年だっけ？
+	　オツトメのあいだ、ここでうつむいて怯えながら
+	　刑期が過ぎるのをひたすら待つ、か……」
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_3_0_0_0.png","label":"ジャン","voiceFile":"gian_0323.mp3","target":"message"}
+	「それとも、食堂でなんとかスプーンちょろまかして、
+	　そいつでシコシコ脱出用のトンネルでも掘って
+	　モンテ・クリストを気取ってみるか……」
+
+@@message{"faceFile":"01_fa_gian_3_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0324.mp3","target":"message"}
+	「それとも――俺といっしょに、抜ける？」
+
+@@message{"faceFile":"03_fa_bernardo_3_0_1_0_5_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0122.mp3","target":"message"}
+	「ジャン、おまえ――」
+
+@@message{"faceFile":"04_fa_luchino_1_0_1_0_1.png","label":"ルキーノ","voiceFile":"luchino_0087.mp3","target":"message"}
+	「……この坊主」
+
+@@message{"faceFile":"01_fa_gian_1_0_0_5_0_0_0.png","label":"ジャン","voiceFile":"gian_0325.mp3","target":"message"}
+	「どうよ？　俺に賭けてみる気は、ない？」
+
+@@message{"faceFile":"06_fa_ivan_3_0_6_1_3_1_0.png","label":"イヴァン","voiceFile":"ivan_0109.mp3","target":"message"}
+	「ちょっと……まてよ、この野郎。
+	　てめえと脱獄、ってよ……くそ。
+	　てめえがいつもする脱獄とはわけが違うんだぜ？」
+
+@@message{"faceFile":"01_fa_gian_2_0_10_0_2_0_0.png","label":"ジャン","voiceFile":"gian_0326.mp3","target":"message"}
+	「もちろんわかってるさ。
+	　実際俺も、自分以外の誰かを連れて脱獄するなんて
+	　のはほとんどやったことがねえ――」
+
+@@message{"faceFile":"01_fa_gian_2_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0327.mp3","target":"message"}
+	「だけど……俺は抜ける、やってやるぜ？
+	　あんたらがついてきてくれるんなら――
+	　五人そろって、この……」
+
+//;SE:コンクリの壁を手で殴る
+@@se{"playCount":0,"ambient":false,"id":"naguru1","volume":0.75,"file":"SE_Action_0005.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"target":"message"}
+	俺は、泥と、降り続いた雨でも流せなかった囚人ども
+	のションベンの臭いで黒く湿った刑務所のコンクリ壁
+	を、平手で叩きつける。
+
+@@message{"faceFile":"01_fa_gian_3_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0328.mp3","target":"message"}
+	「あんたらを。
+	　……このクッソ汚え塀の外に出してやんよ――」
+
+@@soundfade{"time":500,"volume":0,"target":"naguru1"}
+@@image{"file":"BG50_01_02.png","flipX":false,"target":"back","y":-14}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	幹部たち全員が張り詰めた沈黙で……。
+	お互いの顔を見、そそり立つ高い壁を見上げる中――
+
+//;EV▽▽▽
+//;bad_ev020
+@@image{"file":"BG00_00_white.png","flipX":false,"target":"back","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"bad_ev020_prison03_02PM01_intro06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	俺は、空を指差す――
+
+@@message{"label":"ルキーノ","voiceFile":"luchino_0088.mp3","target":"message"}
+	「……本気か、おまえ？
+	　本当に――俺たちを、ここから出せるのか」
+
+@@message{"label":"イヴァン","voiceFile":"ivan_0110.mp3","target":"message"}
+	「勝ち目があって言ってんだろうな、クソ。
+	　適当フカしてやがると――」
+
+@@message{"label":"ジャン","voiceFile":"gian_0329.mp3","target":"message"}
+	「ああ。勝ちの目がなきゃ、幹部様たち相手にこんな
+	　ハッパはかけねえよ――」
+
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0123.mp3","target":"message"}
+	「しかし……ジャン、リスクが高すぎる。
+	　お前一人なら――」
+
+@@message{"label":"ジャン","voiceFile":"gian_0330.mp3","target":"message"}
+	「何言ってんだ、ベルナルド。
+	　兄貴分のあんたをこんなクソ溜まりに置いていか
+	　ねえよ、それこそオトコがすたる……」
+
+@@message{"label":"ジャン","voiceFile":"gian_0331.mp3","target":"message"}
+	「……ってやつ？　ハハッ」
+
+@@message{"target":"message"}
+	俺は、まぶしすぎる太陽の光に目を細めながらゆっく
+	り口を開き――
+
+@@message{"label":"ジャン","voiceFile":"gian_0332.mp3","target":"message"}
+	「さあさあ。張ったはった！　俺に賭けてくれよ。
+	　このままじゃあこのくそったれた塀の中に１０年、
+	　なんだろ？　そんなのってねえよ、クソッタレだ」
+
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0124.mp3","target":"message"}
+	「……！　ジャン……俺は――」
+
+@@message{"target":"message"}
+	……もう少しで、１０年もしたらデイバンもＣＲ：５
+	もなくなっちまってるぜ？　と言いそうだった。
+	さすがにそれは控えて……。
+
+@@message{"target":"message"}
+	俺は、この眼の前の野郎どもが俺のバクチに……。
+	俺が胴元のカードのテーブルでどうするか、待つ。
+	……カードを切るか、あるいは席を立つか――
+
+//;EVここまで▲▲▲
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

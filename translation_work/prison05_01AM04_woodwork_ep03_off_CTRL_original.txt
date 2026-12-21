@@ -1,0 +1,12 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"prison05_01AM04_woodwork_ep03_off"},"global":false}
+// ☆フラグ操作
+@@params{"randomFlg":false,"parameter":{"Flag_P_Simon_02":"=1"},"global":false}
+// ▼▼[prison05_01AM04_woodwork_ep03_off]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__prison05_01AM04_woodwork_ep03_off"}
+// ▼ラッキー値変動
+@@params{"randomFlg":false,"parameter":{"LuckyPoint":"+10"},"global":false}
+@@call{"clearAfter":false,"id":"__LuckyProcess"}
+// ▽次のシーン
+@@call{"clearAfter":true,"id":"__prison05_02PM01_intro_CTRL"}

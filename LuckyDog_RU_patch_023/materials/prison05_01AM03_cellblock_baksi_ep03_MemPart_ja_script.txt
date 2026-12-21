@@ -1,0 +1,251 @@
+//回想パート
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@endif
+//△△△△△
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//;バクシー登場
+//;EV▽▽▽
+//;bad_ev023
+@@sound{"volume":1,"file":"BGM_bad11.mp3"}
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"label":"バクシー","voiceFile":"baxy_0027.mp3","target":"message"}
+	「へ、へ……。だぁ……れ？
+	　なに、やってん、のぉ……？」
+
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@message{"label":"ジャン","voiceFile":"gian_0493.mp3","target":"message"}
+	「わ、っ……。お、おま、ちょ、声でけえ……ちょ、
+	　そっち出るな……！」
+
+@@message{"label":"バクシー","voiceFile":"baxy_0028.mp3","target":"message"}
+	「ふええ？　なに、なにい？」
+
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	あのキチガイ……イカレ野郎、バクシーだった。
+	……こいつ、いつのまに……？
+	ほんと、いつの間にか俺の後ろにいたこいつは、
+
+@@message{"label":"バクシー","voiceFile":"baxy_0029.mp3","target":"message"}
+	「なーにー、し、てる～の～……？」
+
+@@message{"target":"message"}
+	ぬーっと、背伸びした猫みたいにやたらに長く見える
+	背中と首を伸ばしてあのトンネルのある通廊の方へ顔
+	を……。
+
+@@message{"target":"message"}
+	俺は、あわててバクシーの服を引っ張って座らせる。
+	バクシーは、でかい図体のくせにストンと俺の横にこ
+	じんまり座ると……。また、
+
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"label":"バクシー","voiceFile":"baxy_0030.mp3","target":"message"}
+	「あっち、なあに……？　なあ～……」
+
+@@message{"target":"message"}
+	なんかカメというか蛇というか、虫の触手というか。
+	にゅるりという感じで首を伸ばし、８番房の方をのぞ
+	き込もうとする。
+
+@@message{"label":"ジャン","voiceFile":"gian_0494.mp3","target":"message"}
+	「バッカ……！　じろじろみるんじゃ、ねえ。
+	　……みつかったら、ぶん殴られるじゃすまねえぞ、
+	　あー、もう。仕方ねえ……ほれ、こいつやる――」
+
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;SE:マッチ　煙草
+@@se{"playCount":0,"ambient":false,"id":"hi","volume":1,"file":"SE_A5_09267.mp3"}
+@@colorflush{"color":3221225471,"time":100,"postTime":250,"preTime":50}
+@@soundfade{"time":1000,"volume":0,"target":"hi"}
+	俺は、ごまかす……いまさら、誤魔化せるか……？
+
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"label":"バクシー","voiceFile":"baxy_0031.mp3","target":"message"}
+	「ひゃ、ひゃ。ひゃあ。タバコ、ひゃは」
+
+@@message{"target":"message"}
+	とにかく、あの８番房の見張りどもの眼をこれ以上ひ
+	かないよう、雑務の休憩に仲間の囚人とだべってるだ
+	けですヨー、という風に煙草を分けあって、吸う。
+
+@@message{"target":"message"}
+	……向こうで、こっちに突き刺すような視線を向けて
+	いた見張りの野郎。そいつの目が……ツバするような
+	それになって、つまらなさそうにそむけられる。
+
+//;↓２段目は、ぷかぷかふかしながら風味で
+@@message{"label":"バクシー","voiceFile":"baxy_0032.mp3","target":"message"}
+	「ひ、ひ……。うひ、まっさらの、タバコぉ。
+	　う……ふーぅ……。う、ふふ、んまい。
+	　あ、あり……がと～。……ん～……」
+
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	俺の顔を見ながら首をかしげ、俺を指差す……
+
+@@message{"label":"ジャン","voiceFile":"gian_0495.mp3","target":"message"}
+	「あ、ああ……えー……ジャンだ」
+
+@@message{"label":"バクシー","voiceFile":"baxy_0033.mp3","target":"message"}
+	「じゃ……ぁ、ん？」
+
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	俺は、煙に隠れながらもう一度、８番房をチラ見。
+	……見張りの奴らは、こっちを気にしてない。
+	……気がする。大丈夫かな……。
+
+@@message{"target":"message"}
+	かと言って、いきなり動くのも――
+
+//;EVここまで▲▲▲
+//;SE:足音　囚人複数　肩で風切って進む
+
+@@se{"playCount":0,"ambient":false,"id":"syujinStep1","volume":0.7,"file":"SE_Footstep_0058.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+	……っと、やべえやべえ。
+
+@@message{"faceFile":"","label":"囚人56","voiceFile":"","target":"message"}
+	「んん？　やっと交代かよ、遅えよクソ」
+
+@@message{"target":"message"}
+	やばかった。俺たちの背後、食堂の方から別のギャング
+	どもがちょうど、ぞろぞろ気だるそうに歩いてきている
+	ところだった。……動いてたらハチ合わせだ。
+
+@@message{"faceFile":"","label":"囚人57","voiceFile":"","target":"message"}
+	「あっちもまいったぜ、兄貴が機嫌悪くてよォ。
+	　おまえらも目え付けられねえようにな」
+
+@@message{"faceFile":"","label":"囚人56","voiceFile":"","target":"message"}
+	「うへっ、ゾッとしねえな。
+	　――ああ、わかった。気ぃつける。サンキュー」
+
+@@message{"target":"message"}
+	……見張りの囚人たちは、世間話モード。
+	俺はホッとして……。
+	便所がえりにイップク、くつろぐ囚人のフリで、
+
+@@soundfade{"time":500,"volume":0,"target":"syujinStep1"}
+//;↓ひとりごと、考えモード
+//;EV▽▽▽
+//;bad_ev023
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"ジャン","voiceFile":"gian_0496.mp3","target":"message"}
+	「ふぃー……。びびったー……。
+	　あー、くそ。ションベンちょっと出たじゃねえか。
+	　この……」
+
+@@message{"target":"message"}
+	俺のくれてやった、短くなった煙草に全部の指と両目
+	をギュッと集めて吸っていたようなバクシーは、俺の
+	話など全く聞いていないようで……。
+
+@@message{"label":"バクシー","voiceFile":"baxy_0034.mp3","target":"message"}
+	「へ、へへ……。うん、めえ……。
+	　じゃあん、タバコ、うめ、うめ、へへ……」
+
+@@message{"target":"message"}
+	短くなったタバコで指をヤケドして、その指を大きな
+	口でベロベロしゃぶりながら……。
+	バクシーは、ガキみたいにニヤニヤと笑っていた。
+
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_08.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	俺は、なんというか怒る気もなくなって。
+
+@@message{"label":"ジャン","voiceFile":"gian_0497.mp3","target":"message"}
+	「シケモク、なくすなよ、集めとけよ？
+	　５本溜まったら、いいか、５本だぞ。
+	　シケモク５本で、新品とまた交換してやるからな」
+
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"label":"バクシー","voiceFile":"baxy_0035.mp3","target":"message"}
+	「あ、うー。ご……ご……。
+	　ひ、ふう、み……うー」
+
+@@message{"target":"message"}
+	背中を丸め、首を傾げながら自分の指をじっと見つめ
+	て数をかぞえている、でかい図体のみじめな男。
+	俺はため息をついて、そしてまた８番房をチラ見。
+
+//;↓埋まったりしてない　バッチリ聞きました
+@@message{"label":"バクシー","voiceFile":"baxy_0036.mp3","target":"message"}
+	「うま……。うま……？　かゆ……？
+	　……ふ、フフー、へへ。
+	　なんか、あっちにあんのか、じゃぁん？」
+
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_09.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"label":"ジャン","voiceFile":"gian_0498.mp3","target":"message"}
+	「……。ばーか、お前には関係ねえ、よ。
+	　あっちの、ギャングどもの溜まり場には近づくな」
+
+@@message{"label":"ジャン","voiceFile":"gian_0499.mp3","target":"message"}
+	「あいつら、あそこにオタカラ隠してんだ。
+	　だから、絶対近づくな。
+	　いいな、この通路には、もう来ちゃだめだからな」
+
+@@message{"label":"バクシー","voiceFile":"baxy_0037.mp3","target":"message"}
+	「う、うう。わか、った……。
+	　じゃぁんも、もう、ここ、こないのか……。
+	　だったら、おれも……もう、こねえ」
+
+//;↓でっかいフラグ立ててしまいました
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"label":"ジャン","voiceFile":"gian_0500.mp3","target":"message"}
+	「……ハハ、そうだな――
+	　もう、俺ももうこねえよ。だから、な」
+
+@@message{"label":"バクシー","voiceFile":"baxy_0038.mp3","target":"message"}
+	「わ、わかった。……この、みち……。
+	　あな、うま……とんねる。……こわい。
+	　だから、おれももう、こねえ」
+
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_10.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	俺は、周囲を細くした目でチラ見しながら……。
+	立ち上がって、この場を立ち去るタイミングを図る。
+	……今、トイレに３人入っていった――
+
+@@message{"target":"message"}
+	あいつらが出るタイミングに合わせよう。
+	俺はもう１本タバコに、吸いかけタバコの火を移して
+	……。
+
+@@message{"target":"message"}
+	身代わりに、こいつを――
+	この可哀想なイカレ野郎を身代わりに残していくため
+	のアメ玉がわりに、その煙草をバクシーに差し出す。
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+//;EVここまで▲▲▲
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
