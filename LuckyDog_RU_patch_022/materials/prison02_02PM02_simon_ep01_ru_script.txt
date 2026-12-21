@@ -1,0 +1,435 @@
+//シーンID[ prison02_02PM02_simon_ep01 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	За последние дни
+	всё пошло наперекосяк
+	во всех мыслимых смыслах.
+
+@@message{"target":"message"}
+	Вольготная жизнь
+	в Мэдисонской тюрьме
+	осталась в прошлом…
+
+@@message{"target":"message"}
+	Сначала арестовали всех капо
+	и засадили сюда, в Мэдисон.
+	Теперь — массовый перевод зэков.
+
+@@message{"target":"message"}
+	Администрация явно
+	не справляется…
+
+@@message{"target":"message"}
+	А у меня в ушах и перед глазами
+	всё стоит та ночь.
+	Крики заключённых,
+
+@@message{"target":"message"}
+	выстрелы без малейшей заминки,
+	чёрные силуэты мёртвых тел.
+	Никак не отделаться.
+
+@@message{"target":"message"}
+	Нужны сведения.
+	Пусть самые паршивые,
+	пусть такие, что и слушать не хочу.
+
+@@message{"target":"message"}
+	Неохота по неведению
+	угодить в сточную канаву.
+
+@@message{"target":"message"}
+	Если знать заранее…
+	может, удастся ухватиться
+	за какую-нибудь доску…
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0011.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":2500,"volume":0,"target":"GianStep1"}
+@@message{"target":"message"}
+	Прощаюсь с холлманами,
+	которые бездельничают
+	после работы,
+
+@@message{"target":"message"}
+	и тороплюсь в коридор.
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{"id":"GianStep1"}
+@@wait{"force":false,"time":500}
+//;背景:刑務所/上階通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	Иду туда, где сидят
+	мелкие преступники
+	с короткими сроками —
+
+@@message{"target":"message"}
+	на воле напортачили и попались.
+	Там же и здешние завсегдатаи:
+	обычные зэки на долгих сроках.
+
+@@message{"target":"message"}
+	Как и рассчитывал.
+	Одних выгнали на работы,
+	а до других руки не дошли —
+
+@@message{"target":"message"}
+	так и оставили в камерах.
+
+@@message{"target":"message"}
+	В этом коридоре
+	камеры набиты
+	такими бедолагами.
+
+@@message{"target":"message"}
+	Слышать-то слышал…
+	Но чтоб настолько плохо!
+	В крохотные одиночки,
+
+@@message{"target":"message"}
+	такие же, как моя,
+	здесь напихали
+	по четыре человека.
+
+@@message{"target":"message"}
+	Оттого, видно,
+	воздух мутный от дыхания
+	и человеческой вони.
+
+@@message{"target":"message"}
+	Понятно…
+
+@@message{"target":"message"}
+	Нас, мафиози и опасных зэков,
+	так поселишь —
+	точно скандал будет.
+
+@@message{"target":"message"}
+	А то и бунт.
+	Эти не из блатных —
+	вот над ними и издеваются.
+
+//▽独房の様子：以降、同じような描写を非表示にするためのもの
+@@params{"randomFlg":false,"parameter":{"TextControl_CellBlockReview":"=1"},"global":false}
+//△
+
+
+@@message{"faceFile":"01_fa_gian_2_0_8_0_0_0_0.png","label":"Джан","voiceFile":"gian_0235.mp3","target":"message"}
+	«Фух… Эй, брат!
+	Как оно? Перекурить не хочешь?»
+
+@@message{"target":"message"}
+	Иду по коридору,
+	помахивая своим тлеющим огоньком…
+	Нахожу того, кого искал.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0028.mp3","target":"message"}
+	«О… У тебя, видать, всё ладится».
+
+@@message{"target":"message"}
+	Старик будто ссохся,
+	стал меньше обычного.
+	В его-то годы и эта теснота,
+
+@@message{"target":"message"}
+	и принудительные работы
+	наверняка даются тяжело…
+
+@@message{"target":"message"}
+	С ним в камере —
+	ещё трое обычных зэков.
+	Измотанные,
+
+@@message{"target":"message"}
+	но злость на всё происходящее
+	в них так и кипит.
+
+@@message{"target":"message"}
+	Четверо на одну кровать.
+	Одеяла, кажется, выдали…
+	А троим спать на полу?
+
+@@message{"target":"message"}
+	Сейчас ещё ничего,
+	но зимой-то что?..
+	С чего бы соседям
+
+@@message{"target":"message"}
+	быть такими добряками,
+	чтобы уступать кровать
+	старыгану Саймону?..
+
+@@params{"randomFlg":false,"parameter":{"Memo_Prison_Flag_P_Simon_01_prison02_02PM02_simon_ep01":"‐${DayPrison}${ActionPrison}シモン爺：シモン爺の窮状"},"global":false}
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0029.mp3","target":"message"}
+	«Уж лучше бы снаружи до седьмого пота гоняли,
+	чем здесь держать взаперти…
+	Ну-ка, дай огоньку».
+
+@@message{"target":"message"}
+	Устало вздохнув,
+	старик всё же протягивает руку:
+	сигарета себе
+
+@@message{"target":"message"}
+	и ещё одна —
+	мне за огонь.
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_GiveCiger01","volume":0.75,"file":"SE_LF_0009.mp3"}
+	А я… всовываю ему
+	пять-шесть своих сигарет.
+
+@@soundfade{"time":250,"volume":0,"target":"Gian_GiveCiger01"}
+@@message{"faceFile":"58_fa_simon_0_1_0_1_0.png","label":"Саймон","voiceFile":"simon_0030.mp3","target":"message"}
+	«М-м? Что на этот раз?
+	Я же говорил: дела пока…
+	Если жалеешь меня — это ты зря».
+
+@@message{"faceFile":"58_fa_simon_0_1_0_0_0.png","label":"Саймон","voiceFile":"simon_0031.mp3","target":"message"}
+	«Лучше не обо мне, а о себе позаботься…»
+
+@@message{"target":"message"}
+	Старик устало мотает головой.
+	Я понижаю голос…
+
+@@message{"faceFile":"01_fa_gian_3_0_4_0_0_0_0.png","label":"Джан","voiceFile":"gian_0236.mp3","target":"message"}
+	«Мы с тобой деловые люди.
+	Я за просто так не угощаю.
+	Хочу с теми, в глубине, поговорить. Устроишь?»
+
+@@message{"target":"message"}
+	В мутных глазах старика
+	мелькает хитрый огонёк.
+
+@@message{"faceFile":"58_fa_simon_0_2_2_0_0.png","label":"Саймон","voiceFile":"simon_0032.mp3","target":"message"}
+	«Ох, спасибо, господин холлман!
+	Эй, братцы!
+	Не покурите со стариком за компанию?»
+
+@@message{"target":"message"}
+	В другое время я бы расхохотался:
+	таким добродушным дедушкой
+	прикинулся Саймон,
+
+@@message{"target":"message"}
+	подзывая мужчин,
+	которые киснут
+	в глубине камеры.
+
+@@message{"faceFile":"","label":"Заключённый 16","voiceFile":"","target":"message"}
+	«Чего?.. Табак-то…»
+
+@@message{"faceFile":"","label":"Заключённый 17","voiceFile":"","target":"message"}
+	«Да у нас…»
+
+@@message{"target":"message"}
+	Отлично. В точку.
+	Двое из троих, похоже,
+	новенькие…
+
+@@message{"target":"message"}
+	Все пожитки отобрали.
+	Даже казённого табака
+	ещё, похоже, не выдали.
+
+@@message{"target":"message"}
+	Вот и сидят кислые.
+
+@@message{"faceFile":"58_fa_simon_0_2_2_0_0.png","label":"Саймон","voiceFile":"simon_0033.mp3","target":"message"}
+	«Хо-хо, я угощаю. Ну, берите!»
+
+@@message{"target":"message"}
+	Саймон манит их к себе.
+	Соседи медленно подходят
+	к решётке,
+
+@@message{"target":"message"}
+	как насторожённые звери.
+
+@@message{"faceFile":"01_fa_gian_2_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0237.mp3","target":"message"}
+	«Уже оплачено. Давайте, прикуривайте».
+
+@@message{"target":"message"}
+	Даю огонь Саймону,
+	затем его сокамерникам.
+	Вскоре меж прутьев
+
+@@message{"target":"message"}
+	струится дым
+	дешёвого табака…
+
+@@message{"faceFile":"","label":"Заключённый 16","voiceFile":"","target":"message"}
+	«Ф-фу-ух…»
+
+@@message{"faceFile":"","label":"Заключённый 17","voiceFile":"","target":"message"}
+	«Фух… Спасибо, старик».
+
+@@message{"target":"message"}
+	Похоже, обычные мужики,
+	которые на чём-то погорели.
+	Курят, блаженно выдыхая дым:
+
+@@message{"target":"message"}
+	будто опьянели
+	от долгожданной сигареты.
+	Подбираю момент…
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0238.mp3","target":"message"}
+	«Что-то я вас, братцы, раньше не видел.
+	Новенькие?»
+
+@@message{"faceFile":"","label":"Заключённый 16","voiceFile":"","target":"message"}
+	«Ага… Ну да…»
+
+@@message{"faceFile":"","label":"Заключённый 17","voiceFile":"","target":"message"}
+	«Позавчера, кажется…
+	Ночным поездом привезли.
+	До того в Иллинойсе сидел».
+
+@@message{"target":"message"}
+	О, поплавок дёргается.
+	Узнать бы,
+	откуда новеньких привезли…
+
+@@message{"faceFile":"","label":"Заключённый 16","voiceFile":"","target":"message"}
+	«Я тоже из Иллинойса.
+	Из тюрьмы округа Кук.
+	Там было паршиво,
+
+@@message{"faceFile":"","label":"Заключённый 16","voiceFile":"","target":"message"}
+	но тут — хуже некуда».
+
+@@message{"target":"message"}
+	Один заговорил —
+	остальных словно прорвало.
+	Саймон стоит в сторонке
+
+@@message{"target":"message"}
+	с видом человека,
+	который своё дело сделал.
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Заключённый 17","voiceFile":"","target":"message"}
+	«По нашей колонне
+	вдруг стрелять начали!..
+	Суки! Освобожусь —
+
+@@message{"faceFile":"","label":"Заключённый 17","voiceFile":"","target":"message"}
+	обязательно в суд подам!..»
+
+@@message{"target":"message"}
+	Сигареты уже короткие:
+	вот-вот пальцы обожгут.
+	Показываю жестом,
+
+@@message{"target":"message"}
+	что это тоже бесплатно,
+	и раздаю им ещё по одной.
+
+@@message{"faceFile":"01_fa_gian_2_0_12_0_4_0_0.png","label":"Джан","voiceFile":"gian_0239.mp3","target":"message"}
+	«Да уж. Значит, из других тюрем перевели.
+	Что, там тоже народу битком набилось?»
+
+@@message{"faceFile":"","label":"Заключённый 17","voiceFile":"","target":"message"}
+	«Нет… У нас, в Чикаго,
+	в тюрьме пожар был.
+	Сильно выгорело всё,
+
+@@message{"faceFile":"","label":"Заключённый 17","voiceFile":"","target":"message"}
+	многие погибли…»
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_0240.mp3","target":"message"}
+	«Пожар? А-а, там сидеть больше негде,
+	вот и отправили сюда.
+	Ну, живы — и на том спасибо».
+
+@@message{"label":"Заключённый 16","target":"message"}
+	«Что, у вас тоже?
+	У нас в округе Кук
+	тоже пожар и бунт были.
+
+@@message{"label":"Заключённый 16","target":"message"}
+	Тюрьму закрыли,
+	вот нас сюда и…»
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	По шее пробегает
+	холодок — аж жутко.
+	Что это значит?..
+
+@@message{"target":"message"}
+	В одном штате
+	сразу две тюрьмы сгорели?..
+
+@@message{"target":"message"}
+	Что происходит?..
+	Неужели?..
+	Эта цепочка бед…
+
+@@message{"target":"message"}
+	Не только
+	в Мэдисонской тюрьме?..
+
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"58_fa_simon_0_1_0_0_0.png","label":"Саймон","voiceFile":"simon_0034.mp3","target":"message"}
+	«Джан, иди уже. Засиделся ты тут».
+
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"Gian_StdUp01","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Gian_StdUp01"}
+	Чёрт! Совсем забылся.
+	За решётками вдоль коридора
+	уже полно лиц:
+
+@@message{"target":"message"}
+	зэки ждут огня.
+
+@@message{"faceFile":"01_fa_gian_1_0_1_5_3_0_0.png","label":"Джан","voiceFile":"gian_0241.mp3","target":"message"}
+	«Дерьмо везде случается.
+	Ладно, в следующий раз уже за плату».
+
+@@message{"target":"message"}
+	Взглядом благодарю Саймона.
+	Машу парням,
+	которые снабдили меня
+
+@@message{"target":"message"}
+	новостями такими хреновыми,
+	что тошно становится.
+
+@@message{"target":"message"}
+	И иду к другим камерам —
+	дальше изображать Прометея.
+
+@@soundfade{"volume":0,"time":1000}
+//;ここまで
+// →[prison02_03Night01:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

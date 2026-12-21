@@ -1,0 +1,159 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":3000,"volume":0.25,"target":"AMB_ZAW01"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+
+@@message{"target":"message"}
+	Смотрю вверх, на бетонную стену
+	напротив решётчатой двери.
+	Она отделяет меня от вольного мира.
+
+@@message{"target":"message"}
+	Высоко в ней — окно с решёткой.
+	Тянусь во весь рост,
+	но до него чуть-чуть не достать.
+
+@@message{"target":"message"}
+	За решёткой стоит толстое стекло.
+	Поэтому окно я сразу исключил
+	из возможных путей побега.
+
+@@message{"target":"message"}
+	Но сейчас только через него
+	можно увидеть, что происходит снаружи.
+
+@@layervisible{"visible":false,"id":"message"}
+//;SE:投げる、鉄パイプが当たる
+@@se{"playCount":0,"ambient":false,"id":"Throw_Pipe01","volume":1,"file":"SE_Action_0020.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Throw_Pipe01"}
+@@se{"playCount":0,"ambient":false,"id":"Pipe_Lock01","volume":0.55,"file":"SE_B3_01040.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	Целюсь в решётку,
+	словно гарпунщик с Нантакета,
+	и бросаю трубку с простынёй.
+
+@@message{"target":"message"}
+	Везёт: с первого раза
+	попадаю между прутьями.
+
+@@soundfade{"time":250,"volume":0,"target":"Pipe_Lock01"}
+@@se{"playCount":0,"ambient":false,"id":"Gian_Climb01","volume":1,"file":"SE_RBSE_0252.mp3"}
+@@message{"target":"message"}
+	Трубка с простынёй зацепляются
+	за решётку в форме буквы Т.
+
+@@message{"target":"message"}
+	Карабкаюсь по простыне,
+	хватаюсь за бетонный край окна
+	и подтягиваюсь.
+
+@@soundfade{"time":250,"volume":0,"target":"Gian_Climb01"}
+@@message{"target":"message"}
+	Ух… Руки-то совсем ослабли.
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Climb02","volume":1,"file":"SE_LF_0010.mp3"}
+@@message{"faceFile":"01_fa_gian_3_0_2_0_0_1_0.png","label":"Джан","voiceFile":"gian_0052.mp3","target":"message"}
+	«Кх… Ещё…
+	Ч-что-то… видно…»
+
+@@soundfade{"time":250,"volume":0,"target":"Gian_Climb02"}
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW01"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+@@message{"target":"message"}
+	Снаружи, за окном,
+	до сих пор казалось ещё темнее,
+	чем в моей камере.
+
+@@message{"target":"message"}
+	Руки и спина дрожат от напряжения.
+	Вглядываюсь в тот мир…
+	А там…
+
+@@se{"playCount":0,"ambient":false,"id":"MshoTrain_IN","volume":0,"file":"SE_trainStop.mp3"}
+@@soundfade{"time":1500,"volume":1,"target":"MshoTrain_IN"}
+@@soundfade{"volume":0,"time":500}
+//;EV▽▽▽
+//;bad_ev013
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+@@image{"file":"bad_ev013_prison00_prologue16.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@sound{"volume":1,"file":"BGM_gt18.mp3"}
+@@message{"faceFile":"01_fa_gian_2_0_1_1_2_2_0.png","label":"Джан","voiceFile":"gian_0053.mp3","target":"message"}
+	«Что?.. Ч-что это… А?»
+
+//;演出　画面切り替え
+//;演出　闇の中、開く鋼鉄のゲート　進む機関車
+//;背景:刑務所/独房（夜、消灯）
+// ▼BG：画像コマンド
+@@message{"faceFile":"01_fa_gian_2_0_1_1_1_2_0.png","label":"Джан","voiceFile":"gian_0054.mp3","target":"message"}
+	«Па… Паровоз?!
+	Откуда, чёрт возьми?..»
+
+@@message{"target":"message"}
+	На улице светлее, чем в камере.
+	Горят лампы на наружной стене тюрьмы,
+	которые обычно никогда не включают.
+
+@@message{"target":"message"}
+	И даже прожекторы
+	на сторожевых вышках
+	бьют ярким светом.
+
+@@message{"target":"message"}
+	Такое бывает,
+	только когда я сбегаю.
+	Или вроде того.
+
+@@message{"target":"message"}
+	Сперва я решил,
+	что кто-то сбежал.
+	Но нет. На территорию тюрьмы…
+
+//;SE:機関車、鋼鉄のゲート
+@@message{"target":"message"}
+	Разрезая ночь светом фары,
+	вползает чёрный паровоз,
+	похожий на чудовище.
+
+@@message{"target":"message"}
+	За ним — крытые товарные вагоны.
+	Поезд медленно, словно ползком,
+	движется по тюремному двору.
+
+@@soundfade{"time":1500,"volume":0,"target":"MshoTrain_IN"}
+//;EVここまで▲▲▲
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@sestop{}
+@@endif
+//△△△△△
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+// →[prison00_prologue17:]

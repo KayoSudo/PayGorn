@@ -1,0 +1,156 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+//;車内のノーマンと車外のブルックス所長
+//;背景:刑務所/駐車場（昼）
+// ▼BG：画像コマンド
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+//;EV▽▽▽
+//;bad_ev019
+//;↓ブルックスは虚勢をはりつつ
+@@sound{"volume":1,"file":"BGM_bad11.mp3"}
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_0.png","label":"ブルックス","voiceFile":"brooks_0001.mp3","target":"message"}
+	「と……オホン。ところで――
+	　さっきの話なんだが……明日の搬入で、本当に追加
+	　の囚人は最後なんだろうな？」
+
+@@image{"file":"bad_ev019_prison02_01AM06_guard_ep03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+//;↓ノーマンは涼しい顔で小役人を翻弄
+@@message{"label":"ノーマン","voiceFile":"norman_0001.mp3","target":"message"}
+	「もちろん。
+	　それはもう書類で確認済みでしょう」
+
+@@message{"label":"ブルックス","voiceFile":"brooks_0002.mp3","target":"message"}
+	「これ以上は……ここには入らん。
+	　今でももう、手一杯なんだ。
+	　下手をしたら騒動や暴動が起きてしまうぞ……」
+
+@@message{"label":"ノーマン","voiceFile":"norman_0002.mp3","target":"message"}
+	「ご心配なく。ミスター・ブルックス。
+	　明日、ここに運ばれてくる男が入所すれば――
+	　マジソンの規律はかえって引き締められますよ」
+
+@@message{"label":"ブルックス","voiceFile":"brooks_0003.mp3","target":"message"}
+	「しかし……そいつは、ギャング、なんだろう？
+	　所内にはマフィア系の囚人や、連中の大物もいる。
+	　あいつらが大人しくしているとは……」
+
+//;↓ゆるやかに脅し風味混入
+@@message{"label":"ノーマン","voiceFile":"norman_0003.mp3","target":"message"}
+	「そのために、われわれ――連邦政府は」
+
+@@message{"label":"ブルックス","voiceFile":"brooks_0004.mp3","target":"message"}
+	「ぐ……」
+
+@@message{"label":"ノーマン","voiceFile":"norman_0004.mp3","target":"message"}
+	「この刑務所の治安維持と警備のため、州軍の兵士と
+	　武器まで提供しているのですよ。それでもまだ、あ
+	　なたは自分の職務に不安があると？」
+
+@@message{"label":"ブルックス","voiceFile":"brooks_0005.mp3","target":"message"}
+	「い、いや、そういうわけじゃ」
+
+//;ウォーデン・ブルックス:所長のフルネーム
+@@message{"label":"ノーマン","voiceFile":"norman_0005.mp3","target":"message"}
+	「もちろん、そうでしょう。
+	　あなたには期待していますよ、ミスター……。
+	　いや、ウォーデン・ブルックス」
+
+//;EVここまで▲▲▲
+@@image{"file":"BG01_17_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_0.png","label":"ブルックス","voiceFile":"brooks_0006.mp3","target":"message"}
+	「……う、うむ……」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0006.mp3","target":"message"}
+	「あなたと、あなたの管理するこの施設が我々、連邦
+	　捜査局に協力し――
+	　こちらの捜査が問題なく終われば、そう」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_0_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0007.mp3","target":"message"}
+	「この刑務所を連邦所属に格上げする――
+	　そのための協力を、私は、いや我々は惜しみません。
+	　あなたも……」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0008.mp3","target":"message"}
+	「こんな地方の小役人で終わりたくない、そうでしょう？
+	　いや――あなたにはもっと大きなポストを担うだけ
+	　の力量がある。そうでしょう」
+
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_0.png","label":"ブルックス","voiceFile":"brooks_0007.mp3","target":"message"}
+	「わ、わかっている。ワシも、いずれ……」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_5_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0009.mp3","target":"message"}
+	「連邦刑務所になったマジソンの所長は、そのまま連
+	　邦政府の人間になるわけだ。
+	　その点は、確約しましょう」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_2_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0010.mp3","target":"message"}
+	「そうすれば――年収も年金も跳ね上がる。
+	　細かな不正隠しや横領などで小銭を稼ぐ必要もない。
+	　おわかりですな、ミスター？」
+
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_1.png","label":"ブルックス","voiceFile":"brooks_0008.mp3","target":"message"}
+	「ぐ…………」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_1_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0011.mp3","target":"message"}
+	「ちっぽけな地方の刑務所では貯蓄も難しい。
+	　だが、連邦政府の要職ともなれば――」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0012.mp3","target":"message"}
+	「そこから、官僚に進むのも夢ではない。
+	　そうでしょう？
+	　あなたと、この施設には期待していますよ」
+
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_0.png","label":"ブルックス","voiceFile":"brooks_0009.mp3","target":"message"}
+	「わ、わかっておる……！　では、明日の――
+	　“そいつ”の処遇は、さっきの話のとおりにすれば
+	　いいのだな？　期限は……」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0013.mp3","target":"message"}
+	「１週間もあれば終わるでしょう。
+	　そうすればすべては元通り」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_0_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0014.mp3","target":"message"}
+	「――いや。
+	　あなたの栄達以外は、ね。フフフ」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_5_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0015.mp3","target":"message"}
+	「それでは、失礼――」
+
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":1,"file":"SE_Vehicle_0022.mp3"}
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_1.png","label":"ブルックス","voiceFile":"brooks_0010.mp3","target":"message"}
+	「……ま、まってくれ、本当なんだろうな、そ――」
+
+@@soundfade{"time":500,"volume":0,"target":"door2"}
+@@se{"playCount":0,"ambient":false,"id":"engine1","volume":1,"file":"SE_Vehicle_0002.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":1000}
+//;SE:高級車のドアが閉じられる　エンジン始動
+//;ここまで
+// →[prison02_02PM01_intro:]
+@@soundfade{"volume":0,"time":1000}
+@@soundfade{"time":1000,"volume":0,"target":"engine1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

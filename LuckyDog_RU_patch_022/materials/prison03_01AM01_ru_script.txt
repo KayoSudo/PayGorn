@@ -1,0 +1,286 @@
+//シーンID[ prison03_01AM01 ]
+
+@@params{"randomFlg":false,"parameter":{"DayPrison":"３日目／"},"global":false}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;SE:遠めで響く　鉄格子のきしみ
+//;背景:刑務所/独房（朝）
+@@se{"playCount":0,"ambient":false,"id":"MainGateOpen","volume":0.5,"file":"SE_Facilities_0004.mp3"}
+	Во тьме раздался звук,
+	словно очень далеко.
+	Я проснулся.
+
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.7,"y":-14,"flipX":false,"file":"gradation_01_rev.png"}
+@@image{"target":"EFF2","alpha":0.7,"y":-14,"flipX":false,"file":"gradation_01.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	Проснулся,
+	но глаз не открываю.
+	Свернулся под грязной простынёй,
+
+@@message{"target":"message"}
+	натянутой на голову,
+	и лежу в темноте.
+
+@@soundfade{"time":250,"volume":0,"target":"MainGateOpen"}
+	Это открыли замок
+	стальной двери —
+	единственного выхода с этажа.
+
+@@message{"target":"message"}
+	Наш, холлманский,
+	будильник.
+
+@@message{"target":"message"}
+	Скоро зазвонит
+	сигнал подъёма…
+
+@@message{"target":"message"}
+	Мы, холлманы, обязаны
+	встать до звонка
+	и ждать у решёток.
+
+@@message{"target":"message"}
+	Иначе лишимся
+	своей должности.
+
+@@message{"target":"message"}
+	Знаю. Но вчера —
+	вернее, до самого утра —
+	снаружи не стихали
+
+@@message{"target":"message"}
+	шум и суета.
+	Я почти не спал.
+
+@@message{"target":"message"}
+	Да будь что будет…
+	Хочется так и остаться
+	в этой холодной, вонючей тьме,
+
+@@message{"target":"message"}
+	скорчившись
+	и спрятавшись от всего…
+
+@@message{"target":"message"}
+	И ведь всерьёз думаю.
+	Чуть не остаюсь лежать.
+	Но…
+
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical01_vrt.png"}
+//;SE:ベッドのきしみ　布バタバタ　起きだす
+
+@@se{"playCount":0,"ambient":false,"id":"Sheet01","volume":1,"file":"SE_LF_0009.mp3"}
+	С отвращением
+	спускаюсь с койки.
+
+@@soundfade{"time":250,"volume":0,"target":"Sheet01"}
+	До звонка подхожу к решётке.
+	Встаю смирно, руки по швам.
+	Сейчас, ещё до подъёма,
+
+@@message{"target":"message"}
+	придут надзиратели
+	и холлманы…
+
+@@message{"target":"message"}
+	Нас выпустят.
+	За лёгкую, нудную работу
+	мы опять получим
+
+@@message{"target":"message"}
+	немножко свободы
+	и жалкие привилегии…
+
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"image1","alpha":0.15,"y":-14,"flipX":false,"file":"BG01_01_01.png"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	…М-м?..
+
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"image1","alpha":0.5,"y":-14,"flipX":false,"file":"BG01_01_01.png"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Что?..
+	Погодите…
+
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@layervisible{"visible":false,"id":"message"}
+//;SE:起床のベル
+@@se{"playCount":0,"ambient":false,"id":"MorningSIREN_1","volume":0.5,"file":"SE_A6_19546.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"","label":"Заключённый 14","voiceFile":"","target":"message"}
+	«Э… что за дела?..»
+
+@@message{"target":"message"}
+	Ничего не понимаю.
+	Надзиратели ещё не выпустили
+	нас, холлманов,
+
+@@message{"target":"message"}
+	а звонок уже гремит
+	на всём этаже,
+	во всём корпусе.
+
+@@message{"target":"message"}
+	В других камерах
+	мои коллеги-холлманы
+	тоже недоумевают.
+
+@@message{"target":"message"}
+	Значит, мне не показалось.
+	Что такое?..
+
+//;SE:ざわめき　ひかえめ
+
+@@message{"target":"message"}
+	Проснулись остальные зэки,
+	слышны голоса.
+	Но никто не идёт выпускать нас.
+
+@@message{"target":"message"}
+	Ни надзирателей, ни холлманов.
+	Даже шагов не слышно.
+
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW01"}
+@@message{"faceFile":"","label":"Заключённый 8","voiceFile":"","target":"message"}
+	«Эй… чего это?
+	Господа надзиратели где?..»
+
+@@message{"faceFile":"","label":"Заключённый 7","voiceFile":"","target":"message"}
+	«Почему нас не выпускают?
+	Неужели…»
+
+@@message{"faceFile":"","label":"Заключённый 8","voiceFile":"","target":"message"}
+	«Да ну нахрен…»
+
+@@message{"target":"message"}
+	По рядам камер
+	идёт тревожный гул.
+	Но так и не раздаются шаги,
+
+@@message{"target":"message"}
+	которые его прервут…
+
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW01"}
+@@soundfade{"time":1500,"volume":0,"target":"MorningSIREN_1"}
+//;時間経過
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Ничего не происходит.
+	Время безжалостно идёт…
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@sestop{"id":"MorningSIREN_1"}
+//;時間経過
+
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW02","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW02"}
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Что за чертовщина?
+	Да что творится?..
+
+@@message{"target":"message"}
+	Потихоньку перестаю
+	тянуться по стойке смирно.
+
+//;SE:囚人ざわめき　不穏
+
+@@message{"target":"message"}
+	Эй, господа надзиратели…
+	Это уже не просто опоздание.
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Что-то не так.
+
+@@message{"target":"message"}
+	Сколько прошло после звонка?
+	Даже без часов понятно:
+	добрых полчаса уже минуло.
+
+@@message{"target":"message"}
+	Немыслимо, чтобы они
+	так долго не приходили.
+	А всё-таки…
+
+@@message{"target":"message"}
+	Не приходят.
+	Мы, зэки,
+	сидим по камерам.
+
+@@message{"faceFile":"","label":"Заключённый 8","voiceFile":"","target":"message"}
+	«Эй… вы чего…
+	Пощадите уже…»
+
+@@soundfade{"time":1500,"volume":0.75,"target":"AMB_ZAW02"}
+//;SE:囚人ざわめき　鉄格子揺れる
+
+@@message{"target":"message"}
+	Гул становится громче.
+	У кого нервы не выдержали —
+	трясёт решётку.
+
+@@message{"target":"message"}
+	За болтовню и хватание
+	за решётку надзиратели
+	по головке не погладят.
+
+@@message{"target":"message"}
+	Но мужиков
+	всё сильнее
+	разбирает страх.
+
+@@message{"target":"message"}
+	Плохо дело…
+	Опять нас сушить будут?..
+
+@@message{"target":"message"}
+	В животе медленно
+	оживают недавние
+	страх и боль…
+
+@@message{"target":"message"}
+	Чёрт…
+	Да что же это
+	за хрень такая…
+
+@@message{"target":"message"}
+	Бормочу, глядя на высокое
+	зарешечённое окно
+	и бетонный потолок.
+
+@@message{"target":"message"}
+	Сейчас остаётся
+	только ждать.
+
+@@message{"target":"message"}
+	Нет, не ждать.
+	Терпеть.
+	Выдерживать…
+
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW02"}
+//;時間経過
+// →[prison03_01AM02:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@sestop{}
+// END

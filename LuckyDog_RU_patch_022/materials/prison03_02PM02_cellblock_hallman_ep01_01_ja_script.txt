@@ -1,0 +1,191 @@
+//シーンID[ prison03_02PM02_cellblock_hallman_ep01_01 ]
+
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;画面・演出は共通ルートから引き続き
+//;背景:刑務所/運動場（昼）
+// ▼BG：画像コマンド
+@@message{"target":"message"}
+	……ちょっくらムショでの我が家、独房棟の中が今、
+	どうなっているか確かめておくか。
+
+@@se{"playCount":0,"ambient":true,"id":"syujinStep1","volume":0.85,"file":"SE_Footstep_0013.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"syujinStep2","volume":0.7,"file":"SE_Footstep_0023.mp3"}
+	俺は、ぞろぞろ行列させられて独房棟の中に連行され
+	ている囚人たちの列と一緒に……。
+	神妙に、反省してまーす、な雰囲気を出しつつ……。
+
+@@message{"target":"message"}
+	なおかつ、ビクビクしたりしないように気をつけて進
+	む。
+	そして、入り口で警備をしている看守たちに、
+
+@@soundfade{"time":500,"volume":0,"target":"syujinStep1"}
+@@soundfade{"time":500,"volume":0,"target":"syujinStep2"}
+@@message{"faceFile":"01_fa_gian_2_0_0_3_4_0_0.png","label":"ジャン","voiceFile":"gian_0357.mp3","target":"message"}
+	「失礼しまっす。
+	　あのー、別のセンセイ方から、この中の通路の
+	　掃除と作業をしろって、言われたんスけど」
+
+@@message{"target":"message"}
+	ペコペコしながらウソをつく俺。
+	うまいぐあいに、相互連絡、というものがまったく
+	なっていない看守たちは顔を見合わせ……。
+
+@@message{"faceFile":"","label":"看守10","voiceFile":"","target":"message"}
+	「だったら――１階の、奥の階段のところだ。
+	　そこで配膳と清掃の作業がある。行け」
+
+@@se{"playCount":0,"ambient":true,"id":"Gian_StepRun01","volume":0.8,"file":"SE_Footstep_0011.mp3"}
+@@message{"target":"message"}
+	俺はペコペコしながら――
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@message{"target":"message"}
+	列を作っている囚人たちを追い越して建物の中へ。
+	……掃除はともかく……配膳、って。
+
+@@message{"target":"message"}
+	……もしや、まだメシを食ってない連中がいる？
+	俺は疑問を顔に浮かべないようにしながら、通路
+	を急ぎ足で進む。
+
+//;背景:刑務所/１階通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":500,"volume":0,"target":"Gian_StepRun01"}
+	掃除の労役にまぎれてここまで来たが……。
+	俺は通廊の有様を見て、即座に後悔してしまう。
+	……床が、ひどい泥まみれ……。
+
+@@message{"target":"message"}
+	……うお、やめときゃよかったかも。
+
+@@message{"target":"message"}
+	外の広場、あの泥沼の中で立たされていた囚人が列を
+	なしてゾロゾロとここを通るんだから当然だけど。
+	……通廊の床には、臭い泥と足跡がみっしり。
+
+@@message{"target":"message"}
+	……以前のマジソン刑務所だと、雨が降ったりして広
+	場や作業場がぬかるんでる時は、囚人は外出禁止だっ
+	たのがうなずける…………。
+
+@@message{"target":"message"}
+	たしか、さっきの看守は、奥の階段のトコロに
+	行けって言ってたな……。
+
+//▽独房の様子を
+@@if{"query":[{"value":1,"name":"TextControl_CellBlockReview","exp":"=="}],"type":"or"}
+//すでに見ていたら
+@@message{"target":"message"}
+	俺は、この泥の道の掃除を命令される前に言われた、
+	そちらの方へ向かう。
+@@else
+//初見
+@@message{"target":"message"}
+	俺は、この泥の道の掃除を命令される前に言われた、
+	そちらの方へ向かう。
+@@message{"target":"message"}
+	その道中も泥まみれで、その上……。
+@@message{"target":"message"}
+	通廊の左右に並ぶ鉄格子、ここは雑居房だが……。
+	直視するのも嫌になるぐらいのひどい有様なのが横目
+	でも、はっきりわかる。
+@@message{"target":"message"}
+	定員が４人の、鉄パイプのベッドが４つしか無いその
+	牢獄の中に……チラ見でも倍以上、１０人近くの囚人
+	が詰め込まれているのが見えた。
+@@endif
+//△
+
+
+//;SE:囚人たちのうめき声
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	……こりゃひでえ。
+	男たちの腐った体臭、そして便所の水が流されすぎて
+	枯れているのか、ションベンと糞の臭いが……ひどい。
+
+@@se{"playCount":0,"ambient":true,"id":"Gian_StepRun02","volume":0.7,"file":"SE_Footstep_0011.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	……俺は急ぎ足でその通廊を進む。
+	そんな、ささやかな自由の中にいる俺に、左右から
+	疲労と絶望、恐怖と憤怒に濁った目が追ってくる。
+
+//▽独房の様子を
+@@if{"query":[{"value":1,"name":"TextControl_CellBlockReview","exp":"=="}],"type":"or"}
+//すでに見ていたら
+@@else
+//初見
+@@message{"target":"message"}
+	……雰囲気的に、先日運び込まれた新人たちがこの
+	雑居房に詰め込まれている感じだった。
+	模様の違う囚人服や、落ち着かないその様子で判る。
+@@message{"target":"message"}
+	……えげつねえなあ、おい。
+//▽初見ならここでフラグ立てる
+@@params{"randomFlg":false,"global":false,"parameter":{"TextControl_CellBlockReview":"=1"}}
+//△
+@@endif
+//△
+
+@@message{"target":"message"}
+	ここに来て何度目かの、あのデブ所長の顔面にパンチ
+	をお見舞いしたい気分で俺は進み……。
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":500,"volume":0,"target":"Gian_StepRun02"}
+	そして、通廊の行き止まりに看守と、作業の囚人たち
+	を見つけて俺はやる気のない、気をつけ！をする。
+
+@@message{"faceFile":"01_fa_gian_2_0_1_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0358.mp3","target":"message"}
+	「えー。配膳と、清掃の作業を命令されました、ッス」
+
+//;↓だるい仕事をさせられてて、だりー＆不機嫌
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「ん？　ああ、貴様もか。
+	　じゃあそうだな、先に、地下の豚どもにエサやっとけ。
+	　そのあと、この通廊の掃除だ」
+
+@@soundfade{"volume":0,"time":1000}
+	え？　地下の、って……。
+	そうして――やっと俺は、ここが今どこなのかに気づ
+	いてぎくりとした。
+
+@@message{"target":"message"}
+	ここ、地下への階段……懲罰房の入り口じゃねーか。
+	……やっばい、今頃気づいた。が。
+	時はすでに遅かった。
+
+@@message{"target":"message"}
+	俺は、他にいた３人の囚人と一緒に、警棒で階段の前
+	に追いやられる。
+	そこには、台車から降ろされたメシのトレイと鍋。
+
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「そいつを地下のクズどもに配るんだ」
+
+@@message{"target":"message"}
+	その看守は気だるそうにそれだけ命じ、壁に立てかけ
+	られたボロボロのモップとバケツにあごをしゃくる。
+	……懲罰房の連中の世話かよ。
+
+// →[prison03_02PM02_cellblock_hallman_ep01_02:]
+@@sestop{}
+// END

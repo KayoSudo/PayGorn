@@ -1,0 +1,399 @@
+//シーンID[ prison04_02PM02_on_02 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+//;ウェイト　黒画面へ
+//;画面切り替え演出　別カメラ演出シーンへ
+//;背景:刑務所/運動場（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+	建ち並ぶ独房棟。殺風景な労役の作業場、そして脱獄
+	を妨げる堅固なゲートを州兵たちが巡回している。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;背景:刑務所/面会室（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;悪役チーム　ゴンザレス、ノーマン一味登場
+
+@@message{"target":"message"}
+	そして面会室に続く通路、さらには窓の外には銃で武
+	装した看守たちが何組も警備についていた。
+	彼ら看守は、照明のついたその面会室を――
+
+@@message{"target":"message"}
+	その中にいる“もの”を警護するのと同時に、それが
+	絶対に逃げ出したりしないように厳しく監視をしてい
+	るようだった。
+
+@@message{"target":"message"}
+	その面会室には――
+
+//;SE:きしむスチール机、パイプ椅子
+
+@@se{"playCount":0,"ambient":false,"id":"Creak01","volume":1,"file":"SE_Fantasy_0029.mp3"}
+	だが、面会室の中には看守の姿は、刑務所側の人間の
+	姿は一切なかった。
+	完全防音の、遮蔽されたその室内にいたのは、
+
+@@soundfade{"time":250,"volume":0,"target":"Creak01"}
+//;SE:ライターの音　煙草
+@@se{"playCount":0,"ambient":false,"id":"Gonz_lighter01","volume":1,"file":"SE_Misc_0005.mp3"}
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@colorflush{"color":3405774847,"time":100,"postTime":150,"preTime":50}
+@@sound{"volume":0,"file":"BGM_22.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@message{"faceFile":"26_fa_gonz_0_1_0_0_0.png","label":"ゴンザレス","voiceFile":"gonz_0012.mp3","target":"message"}
+	「……ふうーッ。
+	　それで――今日はなんの用だい、Ｇメンの旦那」
+
+@@soundfade{"time":250,"volume":0,"target":"Gonz_lighter01"}
+@@message{"faceFile":"23_fa_harvey_0_1_0_0_0.png","label":"ハーヴェイ","voiceFile":"harvey_0011.mp3","target":"message"}
+	「ハッ、しらばっくれてる場合か？
+	　そのパイプ椅子が明日には電気椅子になるかも
+	　しれんギャングが、聞いたような口を……」
+
+//;↓うぜー、という感じで薄ら笑い。一歩間違えれば電気椅子
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0013.mp3","target":"message"}
+	「ハハッ、フン――」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0039.mp3","target":"message"}
+	「お前は黙っておけ。
+	　――ミスター・ゴンザレス。お互い忙しい身の上だ。
+	　時間は有意義に使おうじゃないか」
+
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0014.mp3","target":"message"}
+	「有意義、か。いいねえ。
+	　それじゃあ早速、そちらの誠意ってやつを見せて
+	　もらおうじゃないか。先日の、商談のな――」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0040.mp3","target":"message"}
+	「……ふん。――おい」
+
+@@se{"playCount":0,"ambient":false,"id":"Harvey_Bag01","volume":1,"file":"SE_Action_0014.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Harvey_Bag01"}
+	上司の短く鋭い声に、フォレスト捜査員は床に置いて
+	いたアタッシュケースを開き……。
+	その中から書類の入った封筒を机に滑らせる。
+
+@@se{"playCount":0,"ambient":false,"id":"Harvey_Hand01","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Harvey_Hand01"}
+@@message{"target":"message"}
+	ノーマンのしなやかな手指が、その封筒の中から
+	鮮やかな色合いの手帳のようなものを出し――
+	その、赤地に金文字が印刷された“もの”に、
+
+@@message{"target":"message"}
+	アメリカ合衆国のパスポート、その現物の赤色に、
+	捜査員たちを値踏みしてたようなゴンザレスの顔
+	そして目がビクリと動いていた。
+
+@@message{"faceFile":"26_fa_gonz_0_0_0_0_0.png","label":"ゴンザレス","voiceFile":"gonz_0015.mp3","target":"message"}
+	「ほう。こっちの条件を飲む気になったかい」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_2_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0041.mp3","target":"message"}
+	「それは、そちらの――君の出方次第だ」
+
+@@se{"playCount":0,"ambient":false,"id":"Norman_Hand01","volume":1,"file":"SE_Apparel_0006.mp3"}
+	そう言って、ノーマンはパスポートを封筒に戻す。
+	そのノーマンに――
+	苛立った声のゴンザレスが身を乗り出し、
+
+@@soundfade{"time":500,"volume":0,"target":"Norman_Hand01"}
+@@message{"faceFile":"26_fa_gonz_0_2_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0016.mp3","target":"message"}
+	「そいつはどういう意味だ？」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_1_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0042.mp3","target":"message"}
+	「――来週、連邦裁判所でデトロイトのマフィアの
+	　ボス、デマルティーノの公判が開かれる。
+	　脱税容疑だ」
+
+@@message{"faceFile":"26_fa_gonz_0_0_0_0_0.png","label":"ゴンザレス","voiceFile":"gonz_0017.mp3","target":"message"}
+	「……ほう、あのデトロイトのカッペもアゲられたか。
+	　それで？」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0043.mp3","target":"message"}
+	「とぼけるのも大概にしてもらいたい――
+	　その公判に、君には証人として出廷してもらう。
+	　デマルティーノの裏帳簿についての、証言をな」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_2_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0044.mp3","target":"message"}
+	「そのとき、デマルティーノと関係の深かったシカゴ
+	　とボストンの各組織。
+	　そして――ロックウェルのＧＤ」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0045.mp3","target":"message"}
+	「それらの組織のボスとの関係――脱税及び殺人教唆
+	　についても――追求が行われ、“改心”した君は知っ
+	　ていることをすべて話す」
+
+@@message{"faceFile":"23_fa_harvey_0_4_1_0_0.png","label":"ハーヴェイ","voiceFile":"harvey_0012.mp3","target":"message"}
+	「そうすりゃ、東海岸と北部の名だたる連中は
+	　そろってムショ行きだ。
+	　きさまは、晴れて自由の身。いい商売だろ？」
+
+@@message{"faceFile":"26_fa_gonz_0_2_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0018.mp3","target":"message"}
+	「ふん……。
+	　こっちの手札を、全部そこでぶちまけろってか？
+	　――舐めるのも大概にしろよ、お役人さんよ」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_1_0_0_0.png","label":"ノーマン","voiceFile":"norman_0046.mp3","target":"message"}
+	「なんだと？」
+
+@@message{"faceFile":"26_fa_gonz_0_2_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0019.mp3","target":"message"}
+	「俺が切り札全部ぶちまけちまったあと、あんたらが
+	　約束を守るって保証はねえ」
+
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0020.mp3","target":"message"}
+	「こっちがただビビって、あんたらに話持ちかけてる
+	　と思ってんならお門違いだぜ？
+	　オレぁ別に、あんたらじゃなくてもいい――」
+
+//;↓最後の　ねえんだ　は、ね・え・ん・だ　風味で
+@@message{"faceFile":"26_fa_gonz_0_2_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0021.mp3","target":"message"}
+	「それこそ、財務局にギャングどもの首をくれて
+	　やってもいいんだぜ？
+	　客はあんたら捜査局だけじゃ、ねえんだ」
+
+@@message{"faceFile":"23_fa_harvey_0_2_1_1_1.png","label":"ハーヴェイ","voiceFile":"harvey_0013.mp3","target":"message"}
+	「てめえ……！」
+
+//;↓キレかけですが、表面上は紳士で
+@@message{"faceFile":"22_fa_norman_bad1_0_2_2_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0047.mp3","target":"message"}
+	「なるほど、たしかに。
+	　これはビジネスだからな。
+	　こちらから最初に保証を出すべきだったな」
+
+@@message{"target":"message"}
+	ノーマンは手指を組み、椅子に深く沈みながら眼鏡
+	越しに屈強なゴンザレスの身体を見据え――
+	そして部下にあごで合図をし、別の書類を出させる。
+
+//;SE:書類バサリ
+@@se{"playCount":0,"ambient":false,"id":"Norman_Paper01","volume":1,"file":"SE_Action_0015.mp3"}
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Norman_Paper01"}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0048.mp3","target":"message"}
+	「――君の指定した口座に手付金として２万ドルを
+	　入金した。
+	　信用してもらえるかね？」
+
+@@message{"faceFile":"26_fa_gonz_0_1_0_0_0.png","label":"ゴンザレス","voiceFile":"gonz_0022.mp3","target":"message"}
+	「ほう……」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_4_0_0_0.png","label":"ノーマン","voiceFile":"norman_0049.mp3","target":"message"}
+	「わかるな？　こちらは本気で、君との商談を進める用意
+	　がある。
+	　口だけの、財務局の使い走りと一緒にされては心外だ」
+
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0023.mp3","target":"message"}
+	「たしかに……俺の口座だ。
+	　それで？　他にはどんな保証を見せてくれるんだ？」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0050.mp3","target":"message"}
+	「君が、証言台に立ってくれるというのであれば、
+	　残りの金は君の指定通りに支払う。
+	　同時に、君は保釈されて自由の身だ――」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_0_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0051.mp3","target":"message"}
+	「もちろん約束通り、君とお仲間のパスポートと、
+	　キューバへのビザも人数分、用意させてもらおう」
+
+@@message{"faceFile":"26_fa_gonz_0_1_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0024.mp3","target":"message"}
+	「……殺人事件での訴追は？」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_1_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0052.mp3","target":"message"}
+	「ハハハ、君は悪党なのだろう？
+	　――別件での起訴が行われるのは、少なくとも
+	　１２月に入ってからになるだろう。あとは分かるな」
+
+@@message{"faceFile":"26_fa_gonz_0_0_1_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0025.mp3","target":"message"}
+	「……。……ハハハ、そうこなくっちゃなあ。
+	　財務局じゃなくて、あんたらにしておいて
+	　正解だったかもしれねえな……！」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0053.mp3","target":"message"}
+	「では……証言するのだな？」
+
+//;↓報酬のつり上げをのらりくらりと狙う
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0026.mp3","target":"message"}
+	「そうだなあ。どうするか――
+	　こっちは、あれだ。俺の組織を……。
+	　実の親より大事な、組のボスを売るわけだからな」
+
+@@message{"faceFile":"23_fa_harvey_0_1_0_1_0.png","label":"ハーヴェイ","voiceFile":"harvey_0014.mp3","target":"message"}
+	「ふん……こきゃあがる」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0054.mp3","target":"message"}
+	「どのみち、ＧＤ幹部の君が司法取引に乗った時点で、
+	　あのイーサンとか言う狂犬は終わりだ。
+	　逮捕されて組織は崩壊――」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_2_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0055.mp3","target":"message"}
+	「そのあと生きていたとしても、だ。
+	　裏切り者として、ほかの組織に抹殺される――」
+
+//;↓ボスのイーサンが大嫌い　思わず地が出た
+@@message{"faceFile":"26_fa_gonz_0_3_1_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0027.mp3","target":"message"}
+	「……ハハッ、そりゃあ。――いいな。ハハハ！
+	　……ファック！　あのクソッタレ、クソが！
+	　あいつがみじめになぶり殺されンなら――」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0056.mp3","target":"message"}
+	「やってくれるか？」
+
+@@message{"faceFile":"26_fa_gonz_0_1_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0028.mp3","target":"message"}
+	「……っ――わかったよ。
+	　だが……ここに来てる手下とも話さなきゃならねえ。
+	　そうだな。あと１日、明日まで待ってくれ」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_5_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0057.mp3","target":"message"}
+	「――いいだろう」
+
+//;SE:椅子から立つ　パイプ椅子
+
+@@se{"playCount":0,"ambient":false,"id":"Norman_StdUp01","volume":1,"file":"SE_A6_06171.mp3"}
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"22_st_norman_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Norman_StdUp01"}
+	ノーマンは数秒考えてから――うなずき、そして席を
+	立つ。フォレスト捜査官もそれに続き、広げられてい
+	た書類を全てケースにしまいこんだ。
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0058.mp3","target":"message"}
+	「では明日、またこの時間に。
+	　こちらも、カネと書類の用意を進めておこう」
+
+//;↓ゴンザレスを見下しつつ、おとなしめ。
+//;――では。でノーマンに“話は終わりましたね？”の確認
+@@message{"faceFile":"23_fa_harvey_0_1_0_1_0.png","label":"ハーヴェイ","voiceFile":"harvey_0015.mp3","target":"message"}
+	「あんまり欲かかねえほうがいいぜ、このクズが。
+	　――では」
+
+//;↓看守にはものすごく高圧的にお願いいたします
+@@message{"faceFile":"23_fa_harvey_0_3_2_1_0.png","label":"ハーヴェイ","voiceFile":"harvey_0016.mp3","target":"message"}
+	「おい、看守ども！　入れ、コッチは終わりだ！」
+
+//;SE:鋼鉄の扉　ロック解除　開く
+
+@@se{"playCount":0,"ambient":false,"id":"DoorOpen01","volume":1,"file":"SE_A5_07205.mp3"}
+@@message{"target":"message"}
+	捜査官の合図で、銃と警棒でハリネズミのようになった
+	看守たちの一団が面会室に入り、ゴンザレスに手錠をか
+	け――爆発物に触れるように警戒しながら出てゆく。
+
+@@soundfade{"time":500,"volume":0,"target":"DoorOpen01"}
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0029.mp3","target":"message"}
+	「ハハッ、どうせすぐに外すのに、面倒なこった。
+	　じゃあな、Ｇメンの旦那！
+	　明日、たのしみにしてるぜえ」
+
+@@se{"playCount":0,"ambient":false,"id":"DoorClose01","volume":1,"file":"SE_A5_07206.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:連行されてゆく
+//;SE:鋼鉄の扉が閉まる
+//;↓床にマジ唾吐いてから話す感じで
+@@message{"faceFile":"23_fa_harvey_0_2_0_1_0.png","label":"ハーヴェイ","voiceFile":"harvey_0017.mp3","target":"message"}
+	「べっ……調子に乗りやがって、あのゴキブリが！」
+
+@@soundfade{"time":500,"volume":0,"target":"DoorClose01"}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_1_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0059.mp3","target":"message"}
+	「あれは人間の形をして英語をしゃべるだけの虫ケラ
+	　だぞ。腹をたてるのもバカバカしい――
+	　用がすんだらキューバの小島に放り出すだけだ」
+
+//;↓司法取引の枠を超えた取り引き、すこし腰引けてます
+@@message{"faceFile":"23_fa_harvey_0_1_1_0_1.png","label":"ハーヴェイ","voiceFile":"harvey_0018.mp3","target":"message"}
+	「ハハ、それもそうですね。
+	　しかし課長、その。いいんですかい？
+	　けっこうな金額を、その、予算から……」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_0_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0060.mp3","target":"message"}
+	「あの虫けらにくれてやるカネは、帳簿には残らない、
+	　公開もされない機密費から出している。
+	　人権委員会にも回してるんだ、騒ぎにはならんさ」
+
+//;↓捜査局のボス　フーヴァー長官
+//;ノーマン＆ハーヴェイは、反フーヴァー勢力
+@@message{"faceFile":"23_fa_harvey_0_1_0_0_1.png","label":"ハーヴェイ","voiceFile":"harvey_0019.mp3","target":"message"}
+	「そうですが、その……。
+	　長官…いえ、フーヴァーの野郎には報告しなくて
+	　――いいんですかい、この一件……」
+
+//;↓フーヴァー長官のこと大嫌い
+@@message{"faceFile":"22_fa_norman_bad1_0_2_2_1_0_0_0.png","label":"ノーマン","voiceFile":"norman_0061.mp3","target":"message"}
+	「何を言ってるんだお前は。
+	　なぜ、あのクソッタレに話す理由がある？
+	　これは我々の――俺の捜査だ」
+
+@@message{"faceFile":"23_fa_harvey_0_1_0_2_1.png","label":"ハーヴェイ","voiceFile":"harvey_0020.mp3","target":"message"}
+	「そうですが……あとで、文句を言われませんかね。
+	　あいつがへそを曲げると厄介ですぜ」
+
+//;↓地金が出て、だんだん乱暴な喋り方に
+@@message{"faceFile":"22_fa_norman_bad1_0_2_2_1_0_0_0.png","label":"ノーマン","voiceFile":"norman_0062.mp3","target":"message"}
+	「あの若造に少しでもこの件を報告したりしてみろ、
+	　美味いところだけ――手柄をかっさらわれるだろうが。
+	　それに……」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_2_4_0_0_0.png","label":"ノーマン","voiceFile":"norman_0063.mp3","target":"message"}
+	「あいつが長官ヅラしていられるのも――今だけだ。
+	　俺たちは、なあ」
+
+@@screeneffect{"y":15,"type":"shake","time":250,"x":15}
+//;↓テンション上って、凶暴さがにじみ出る
+@@message{"faceFile":"22_fa_norman_bad1_0_5_3_1_0_0_0.png","label":"ノーマン","voiceFile":"norman_0064.mp3","target":"message"}
+	「シカゴ、デトロイト、それにボストン！
+	　アメリカ中心部に巣食う薄汚いマフィアどもを一掃
+	　するんだぞ？　ネスの仕事なんぞ、ガキのマスカキだ！」
+
+@@message{"faceFile":"23_fa_harvey_0_1_0_2_1.png","label":"ハーヴェイ","voiceFile":"harvey_0021.mp3","target":"message"}
+	「え、ええ。わかってます……」
+
+//;↓ちょっと自分を取り戻す
+@@message{"faceFile":"22_fa_norman_bad1_0_3_2_4_0_0_0.png","label":"ノーマン","voiceFile":"norman_0065.mp3","target":"message"}
+	「……ふ、ふ、フフ。世紀の快挙まで、もうすぐだ。
+	　歴史に名を残すのは――
+	　あの若造でも、捜査局でもない。この私だ」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_1_0_0_0.png","label":"ノーマン","voiceFile":"norman_0066.mp3","target":"message"}
+	「そのためにコネクションをすべて使ったんだ。
+	　――ハーヴェイ、貴様も……。
+	　ヒラの現場組で終わりたくはないだろう？　いいな」
+
+@@message{"faceFile":"23_fa_harvey_0_4_1_1_1.png","label":"ハーヴェイ","voiceFile":"harvey_0022.mp3","target":"message"}
+	「も、もちろんです……！
+	　わかってまさあ、任せてください――
+	　このムショの連中は最後まで黙らせてみせますよ」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_2_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0067.mp3","target":"message"}
+	「ああ、それでいい。――車を回させろ。
+	　こんな所に長くいたら、悪臭でこっちの肺が腐る」
+
+//;ここまで
+// →[prison04_02PM04_intro02:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+@@sound{"volume":0,"file":"BGM_03.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+// END

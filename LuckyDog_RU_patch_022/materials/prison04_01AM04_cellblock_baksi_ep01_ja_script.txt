@@ -1,0 +1,246 @@
+//シーンID[ prison04_01AM04_cellblock_baksi_ep01 ]
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	くそ、ネタも道具もかき集めねえと……。
+	まだまだ全然足りねえ……。
+
+@@message{"target":"message"}
+	――状況は最悪の方に傾きつつある。
+	――しかも……時間は、どんどん過ぎ去ってゆく。
+	情報もそうだが、時間がない。
+
+@@message{"target":"message"}
+	ああ、クソ……！
+	神サマでも悪魔でも何でもいいからサ。
+	……ちょっとくらいラッキー分けてくれよ……
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	…………。
+
+@@message{"target":"message"}
+	……。
+
+@@message{"target":"message"}
+	反応なし。
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@message{"target":"message"}
+	俺は、適当においてあった掃除道具を片づけに行く
+	フリをして、独房棟に向かう。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+
+
+//▽独房の様子を
+@@if{"query":[{"value":1,"name":"TextControl_CellBlockReview","exp":"=="}],"type":"or"}
+//すでに見ていたら
+@@message{"target":"message"}
+	いまだに定員オーバーで詰め放題な、独房の列。
+	知った顔でも居ないか、房の中をチラ見しながら
+	そこを通過し――
+
+@@else
+//初見
+@@message{"target":"message"}
+	こっちは、カタギや浮浪者など、暴れたり結託したり
+	する危険が少ない連中が、まとめて押し込まれている
+	監獄だ。
+
+@@message{"target":"message"}
+	さらに、そこの下には――例の、懲罰房。
+	ああ、クソッタレ。ここに入っただけで……。
+	……独房棟より、嫌な感じの悪臭が漂う。
+
+@@message{"target":"message"}
+	……鉄格子の向こうから、陰鬱な、動物のそれみたい
+	な視線が通廊を行く俺に向かってへばりつく。
+	独房より少し広いだけの雑居房に４人とか入ってた。
+
+@@message{"target":"message"}
+	……しかも、入りきらない囚人は通廊の壁に置かれた
+	錆だらけの３段ベッドに押し込められている。
+	これじゃ昔の奴隷船と変わらねえ……。
+//▽独房の様子
+@@params{"randomFlg":false,"global":false,"parameter":{"TextControl_CellBlockReview":"=1"}}
+//△
+@@endif
+//△
+
+@@message{"target":"message"}
+	貧乏くじを引いた、やる気無さそうな看守に敬礼して
+	掃除道具を返した俺は――
+	ふと、うごめいている何かの影に、気づく……。
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	錆だらけのロッカーが並ぶそこに、もぞりと……。
+
+//;※↓　ここではフェイスのみ、あるいはナシで
+@@message{"faceFile":"02_fa_baxy_bad1_0_0_1_0_0_0.png","label":"バクシー","voiceFile":"baxy_0019.mp3","target":"message"}
+	「……へ……ひ、ひへへ…………」
+
+@@message{"target":"message"}
+	最初……。
+	ゴソゴソ這いまわってる、野良犬かなんかに見えた。
+	薄汚れた囚人服の、みすぼらしい男だった。
+
+@@se{"playCount":0,"ambient":false,"id":"Baxy_Crawl01","volume":0.7,"file":"SE_LF_0010.mp3"}
+	ベコベコの空き缶を大事そうに持って、そいつは湿っ
+	た床にしゃがみこんで……雑巾のように、はいずって
+	いた。
+
+@@soundfade{"time":250,"volume":0,"target":"Baxy_Crawl01"}
+@@message{"faceFile":"02_fa_baxy_bad1_0_0_1_0_0_0.png","label":"バクシー","voiceFile":"baxy_0020.mp3","target":"message"}
+	「……ひ、ひへ……へへ……」
+
+@@message{"target":"message"}
+	……回れ右をして戻りたくなったが……。
+	あの野郎の脇を通って、通路を突っきったほうが
+	俺の房に戻るには、早い。
+
+@@message{"target":"message"}
+	まわりの床とそいつから、小便の腐ったすえた臭い
+	が立ちのぼっていた。
+	俺が足を早めて、その場を離れようとしたとき……。
+
+@@layervisible{"visible":false,"id":"message"}
+//;バクシー立ち絵
+@@se{"playCount":0,"ambient":false,"id":"Baxy_StdUp01","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"02_st_baxy_prison1_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":250,"volume":0,"target":"Baxy_StdUp01"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_0021.mp3","target":"message"}
+	「う……。う、うえ……？　だ、だーれぇ……」
+
+@@message{"target":"message"}
+	……！？
+
+@@message{"target":"message"}
+	そいつが、いきなり立ち上がった。
+
+@@message{"target":"message"}
+	……マジで、ギョッとした。
+	コイツはあの時食堂にいた――
+
+@@image{"file":"02_st_baxy_prison1_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad1_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0022.mp3","target":"message"}
+	「へ、へへ……いっぱい、とれた、じぇえ」
+
+@@message{"target":"message"}
+	俺が唖然としていると――
+	そいつは、手につまんでいたものを俺に、見せた。
+
+@@message{"target":"message"}
+	……汚穢と湿気で、でっぷり太った……虫。
+	例の虫……。赤黒い、ゴキブリだった。
+
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"02_st_baxy_prison1_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"01_fa_gian_2_0_1_1_1_2_0.png","label":"ジャン","voiceFile":"gian_0422.mp3","target":"message"}
+	「う、うわ！？
+	　ばっかやろ！　来んな、見せんなそんなの！」
+
+@@image{"file":"02_st_baxy_prison1_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_4_0_0_1.png","label":"バクシー","voiceFile":"baxy_0023.mp3","target":"message"}
+	「ひっ、いいい……ひ、ひへ……」
+
+@@se{"playCount":0,"ambient":false,"id":"Baxy_Down01","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+	焦った俺が声を荒げると――
+	そのデカブツは、こっちがびっくりするぐらい怯えて
+	後ずさり……猫背をさらに丸くしてうずくまった。
+
+@@soundfade{"time":250,"volume":0,"target":"Baxy_Down01"}
+@@message{"faceFile":"01_fa_gian_2_0_1_0_1_2_0.png","label":"ジャン","voiceFile":"gian_0423.mp3","target":"message"}
+	「べ、べつに殴りゃしねえって。……ったく――」
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_2_2_0_0_1.png","label":"バクシー","voiceFile":"baxy_0024.mp3","target":"message"}
+	「う、うひ……しい、ましぇん、うえ……」
+
+@@message{"faceFile":"01_fa_gian_4_0_4_0_4_1_0_0.png","label":"ジャン","voiceFile":"gian_0424.mp3","target":"message"}
+	「――……！　……ッ、もういいよ……！」
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep2","volume":1,"file":"SE_Footstep_0011.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+	……俺は、足早にそこを離れた。
+
+@@message{"target":"message"}
+	まさか、あの時のイカレ野郎かよ…………
+
+@@message{"target":"message"}
+	さっき、たしかに――ＧとＤのようなものが……。
+	刺青らしきものが、首筋に見えた。
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep2"}
+	俺が、交差する通路で足を止め、つい後ろを――
+	振り返って見てしまった。
+	あの野郎は、まだあの場所にいて、
+
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;SE:殴る蹴る　少し遠く
+@@se{"playCount":0,"ambient":false,"id":"Guard_Kick01","volume":1,"file":"SE_Action_0011.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Guard_Punch01","volume":0.8,"file":"SE_Action_0009.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"看守11","voiceFile":"","target":"message"}
+	「この蛆虫野郎！　さっさと持ち場に戻れ！！」
+
+@@soundfade{"volume":0,"target":"Guard_Kick01"}
+@@soundfade{"time":500,"volume":0,"target":"Guard_Punch01"}
+@@message{"faceFile":"02_fa_baxy_bad1_0_5_4_0_0_2.png","label":"バクシー","voiceFile":"baxy_0025.mp3","target":"message"}
+	「ひ、ひぃ、いい……！」
+
+//;SE:殴る蹴る
+@@se{"playCount":0,"ambient":false,"id":"PriB_Kick01","volume":1,"file":"SE_Action_0011.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「ボサッとしてんな！　この玉なしがよぉ！」
+
+@@soundfade{"time":250,"volume":0,"target":"PriB_Kick01"}
+@@se{"playCount":0,"ambient":false,"id":"PriB_Punch01","volume":0.8,"file":"SE_Action_0009.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"02_fa_baxy_bad1_0_5_4_0_0_2.png","label":"バクシー","voiceFile":"baxy_0026.mp3","target":"message"}
+	「ひげっ！　ぐ、ぐひいい……」
+
+@@soundfade{"time":250,"volume":0,"target":"PriB_Punch01"}
+@@message{"target":"message"}
+	……看守と俺の知らない囚人に、あの男はボロ布
+	みたいに踏みつけられ、蹴飛ばされていた。
+
+//くそ……！
+//嫌なものを見た……。
+//あいつの姿と、あの目が、人間というよりは動物の
+//それみたいな悲鳴が、しばらく頭から離れなかった……。
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

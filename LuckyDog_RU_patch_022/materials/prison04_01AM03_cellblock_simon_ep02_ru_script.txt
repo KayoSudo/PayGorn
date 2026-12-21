@@ -1,0 +1,198 @@
+//シーンID[ prison04_01AM03_cellblock_simon_ep02 ]
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+//;背景:刑務所/一階通路（昼）
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+	Иду туда, где сидят
+	мелкие преступники
+	с короткими сроками —
+
+@@message{"target":"message"}
+	на воле напортачили и попались.
+	Там же и здешние завсегдатаи:
+	обычные зэки на долгих сроках.
+
+@@message{"target":"message"}
+	Как и рассчитывал.
+	Одних выгнали на работы,
+	а до других руки не дошли —
+
+@@message{"target":"message"}
+	так и оставили в камерах.
+
+@@message{"target":"message"}
+	В этом коридоре
+	камеры набиты
+	такими бедолагами.
+
+//▽独房の様子を
+@@if{"query":[{"value":1,"name":"TextControl_CellBlockReview","exp":"=="}],"type":"or"}
+//すでに見ていたら
+@@else
+//初見
+@@message{"target":"message"}
+	Слышать-то слышал…
+	Но чтоб настолько плохо!
+	В крохотные одиночки,
+
+@@message{"target":"message"}
+	такие же, как моя,
+	здесь напихали
+	по четыре человека.
+@@message{"target":"message"}
+	Оттого, видно,
+	воздух мутный от дыхания
+	и человеческой вони.
+
+@@message{"target":"message"}
+	Понятно…
+@@message{"target":"message"}
+	Посади так нас, мафиози,
+	или отъявленных головорезов —
+	будет скандал. А то и бунт.
+
+@@message{"target":"message"}
+	А с обычными людьми
+	можно и такое
+	творить…
+//▽初見ならここでフラグ立てる
+@@params{"randomFlg":false,"global":false,"parameter":{"TextControl_CellBlockReview":"=1"}}
+//△
+@@endif
+//△
+
+
+@@message{"faceFile":"01_fa_gian_1_0_7_1_1_0_0.png","label":"Джан","voiceFile":"gian_0419.mp3","target":"message"}
+	«Фух… Эй, брат!
+	Как оно? Перекурить не хочешь?»
+
+@@message{"target":"message"}
+	Иду по коридору,
+	покачивая тлеющим огоньком.
+	И нахожу того, кого искал.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0035.mp3","target":"message"}
+	«О, Джанкарло.
+	А ты, гляжу, неплохо устроился».
+
+@@message{"target":"message"}
+	Старик будто ссохся,
+	стал меньше обычного.
+	В его-то годы и эта теснота,
+
+@@message{"target":"message"}
+	и принудительные работы
+	наверняка даются тяжело…
+
+@@message{"target":"message"}
+	С ним в камере —
+	ещё трое обычных зэков.
+	Измотанные,
+
+@@message{"target":"message"}
+	но злость на всё происходящее
+	в них так и кипит.
+
+@@message{"target":"message"}
+	Четверо. Одна кровать.
+	Одеяла вроде выдали,
+	но троим спать на полу…
+
+@@message{"target":"message"}
+	Сейчас ещё ладно.
+	А зимой как?..
+	Вряд ли сокамерники
+
+@@message{"target":"message"}
+	настолько добры,
+	чтобы уступить кровать
+	старику Саймону.
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_0420.mp3","target":"message"}
+	«Тяжко тебе, старик…»
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0036.mp3","target":"message"}
+	«Уж лучше бы снаружи до седьмого пота гоняли,
+	чем здесь держать взаперти…
+	Ну-ка, дай огоньку».
+
+@@message{"target":"message"}
+	Старик устало вздыхает,
+	но всё-таки протягивает руку.
+	Своя сигарета
+
+@@message{"target":"message"}
+	и ещё одна —
+	плата за огонь.
+
+@@se{"playCount":0,"ambient":false,"id":"tabako1","volume":1,"file":"SE_Apparel_0006.mp3"}
+	А я… всовываю ему
+	пять-шесть своих сигарет.
+
+@@soundfade{"time":250,"volume":0,"target":"tabako1"}
+@@message{"faceFile":"01_fa_gian_1_0_1_5_1_0_0.png","label":"Джан","voiceFile":"gian_0421.mp3","target":"message"}
+	«Это бесплатно. Бери».
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0037.mp3","target":"message"}
+	«О! Вот спасибо.
+	Во время того погрома я ведь всё потерял:
+	и деньги, и добро, что годами копил».
+
+@@message{"faceFile":"58_fa_simon_0_2_0_1_0.png","label":"Саймон","voiceFile":"simon_0038.mp3","target":"message"}
+	«Сраные надзиратели всё по карманам распихали.
+	Теперь я просто нищий старикашка».
+
+@@message{"target":"message"}
+	Улыбается,
+	морщинистое лицо
+	морщится ещё сильнее…
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0039.mp3","target":"message"}
+	«Ну ничего. Времени у меня… маловато.
+	Но буду снова копить».
+
+@@params{"randomFlg":false,"parameter":{"Memo_Prison_Flag_P_Simon_01_prison04_01AM03_cellblock_simon_ep02":"‐${DayPrison}${ActionPrison}独房棟：シモン爺の窮状"},"global":false}
+@@message{"target":"message"}
+	На эти слова Саймона
+	я сразу и ответить
+	ничего не смог…
+
+@@message{"faceFile":"58_fa_simon_0_1_0_0_0.png","label":"Саймон","voiceFile":"simon_0040.mp3","target":"message"}
+	«Задержался ты. Иди».
+
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"target":"message"}
+	Опасно. Чуть не попался.
+	Надзиратель уже
+	подозрительно смотрит сюда.
+
+@@message{"target":"message"}
+	Сейчас подойдёт…
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":0.6,"file":"SE_Footstep_0011.mp3"}
+@@message{"target":"message"}
+	Кланяюсь
+	господину надзирателю
+	и поскорее ухожу.
+
+@@soundfade{"time":1000,"volume":0,"target":"GianStep1"}
+// →[prison04_02PM01_intro01:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END
