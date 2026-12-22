@@ -1,0 +1,355 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_08_04_blur_in_right.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni01_center.png"}
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"Gian_RUN","volume":0,"file":"SE_Footstep_0024.mp3"}
+@@soundfade{"time":1000,"volume":0.9,"target":"Gian_RUN"}
+@@image{"file":"BG01_08_04_blur_in_right.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1500,"pattern":"amf06_uni01_center.png"}
+@@endif
+//△△△△△
+
+//;EV▽▽▽
+//;bad_ev022
+//;演出　～ジャンの背後から、バクシーが散弾発砲、派手に
+//;SE:～バクシーのショットガン　ショック演出？
+//;画面とSE　～OOB弾、壁とライトに着弾粉砕
+//;↓突然の衝撃、ガラスの破片
+@@se{"playCount":0,"ambient":false,"id":"Shotgun1","volume":1,"file":"SE_Weapon_0045.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Gian_RUN"}
+@@soundfade{"volume":0,"time":250}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@se{"playCount":0,"ambient":false,"id":"Shotgun1B","volume":1,"file":"SE_DSSE0008.mp3"}
+@@wait{"force":false,"time":250}
+@@image{"file":"bad_ev022_prison07_01escape23_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"MIMINARI","volume":0.05,"file":"SE_DSSE0046_a.mp3"}
+	……Что —
+
+@@message{"target":"message"}
+	Взрыв...?
+
+@@soundfade{"time":1000,"volume":0,"target":"Shotgun1"}
+@@soundfade{"time":1000,"volume":0,"target":"Shotgun1B"}
+@@message{"target":"message"}
+	Что-то
+	взорвалось...
+
+@@message{"target":"message"}
+	У
+	самой
+	головы
+
+@@message{"target":"message"}
+	что-то
+	взорвалось,
+	и
+
+@@message{"target":"message"}
+	этот
+	удар
+	и
+
+@@message{"target":"message"}
+	осколки,
+	как
+	ножи,
+
+@@message{"target":"message"}
+	ошибли
+	меня.
+
+@@soundfade{"time":250,"volume":0,"target":"MIMINARI"}
+@@se{"playCount":0,"ambient":false,"id":"BUllet_Pass01","volume":1,"file":"SE_DSSE0010.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"BUllet_Pass02","volume":1,"file":"SE_DSSE0011.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"BUllet_Pass03","volume":1,"file":"SE_DSSE0012.mp3"}
+@@image{"file":"bad_ev022_prison07_01escape23_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"BUllet_Pass04","volume":1,"file":"SE_A5_13413.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@message{"label":"Джан","voiceFile":"gian_dmg_0007.mp3","target":"message"}
+	«Бфх...!!»
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Down","volume":1,"file":"SE_B3_13453_a.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+	Я...
+	Чёрт,
+	умер?!..
+
+@@message{"target":"message"}
+	Нет...
+	Гх...
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Down"}
+//;EVここまで▲▲▲
+@@soundfade{"time":500,"volume":0,"target":"Barrel_Down"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF4"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@image{"file":"BG01_08_04_deadend_eff1.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_red_filter02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical01_vrt.png"}
+	Прихожу
+	в
+	себя:
+
+@@message{"target":"message"}
+	качаюсь
+	на
+	полу,
+
+@@message{"target":"message"}
+	ползу...
+	И
+
+@@message{"target":"message"}
+	отчаянно,
+	словно
+	укусом,
+
+@@message{"target":"message"}
+	удерживаю
+	сознание,
+	чтобы
+
+@@message{"target":"message"}
+	не
+	упасть
+	во
+
+@@message{"target":"message"}
+	тьму —
+
+@@message{"target":"message"}
+	Но
+	мог
+	лишь
+
+@@message{"target":"message"}
+	корчиться
+	на
+	полу,
+
+@@message{"target":"message"}
+	как
+	червь...
+	Тело...
+
+@@message{"target":"message"}
+	чёрт,
+	голова
+	не
+
+@@message{"target":"message"}
+	движется...
+
+//;SE:血がベシャリ　小さめ
+@@se{"playCount":0,"ambient":false,"id":"Gian_Blood01","volume":1,"file":"SE_Eros_0025.mp3"}
+@@message{"target":"message"}
+	…!?
+	В
+	глазах —
+
+@@message{"target":"message"}
+	грязное
+	пятно,
+	чёрное
+
+@@message{"target":"message"}
+	на
+	грязном
+	полу.
+
+@@message{"target":"message"}
+	Оно,
+	кап-кап, —
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Blood02"}
+	…Н-неужели
+	это
+	моя
+
+@@message{"target":"message"}
+	кровь —
+	меня
+	ранили...?
+
+@@message{"target":"message"}
+	Чувствую,
+	как
+	я,
+
+@@message{"target":"message"}
+	сознание,
+	падаю
+	в
+
+@@message{"target":"message"}
+	дыру
+	безмятежия:
+
+@@message{"target":"message"}
+	тьма
+	и
+	жутко
+
+@@message{"target":"message"}
+	тепло...
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Action","volume":1,"file":"SE_RBSE_0264.mp3"}
+@@image{"file":"BG01_08_04_dead.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"damage_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	Когда
+	я
+	уже
+
+@@message{"target":"message"}
+	катился
+	в
+	сладкий
+
+@@message{"target":"message"}
+	обморок,
+	меня
+	с
+
+@@message{"target":"message"}
+	отчаянием
+	вытащили
+	и
+
+@@message{"target":"message"}
+	пытались
+	шевельнуть —
+
+@@message{"target":"message"}
+	вот
+	этот
+	миг.
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Action"}
+@@message{"label":"Бакши","voiceFile":"baxy_0153.mp3","target":"message"}
+	«Ну и что это. Труба
+	погнулась. Как сбило, а?
+	В глаз целился ведь!»
+
+//;SE:鉄パイプ銃身、床に落ちる
+@@se{"playCount":0,"ambient":false,"id":"Barrel_Down","volume":0.35,"file":"SE_B3_01039.mp3"}
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«И-извините...!»
+
+@@soundfade{"time":500,"volume":0,"target":"Barrel_Down"}
+	……Что.
+	……Что
+
+@@message{"target":"message"}
+	это...
+
+//;↓ここのバクシーの笑い声、エフェクト加工など？
+@@message{"label":"Бакши","voiceFile":"baxy_0154.mp3","target":"message"}
+	«Нху? Ха, ха-а-а, ха! Ха!»
+
+@@message{"target":"message"}
+	……——!!
+
+@@message{"target":"message"}
+	Ядовитый
+	дым
+	пожара,
+
+@@message{"target":"message"}
+	горячий
+	воздух
+	с
+
+@@message{"target":"message"}
+	вонью —
+	он
+	вибрирует,
+
+@@message{"target":"message"}
+	трещит —
+	словно
+	воздух
+
+@@message{"target":"message"}
+	взрывает
+	какой-то
+	звук...
+
+@@message{"label":"Бакши","voiceFile":"baxy_0155.mp3","target":"message"}
+	«Ха, а-а-ха!!
+	Я мышь подумал,
+	ра!»
+
+@@message{"target":"message"}
+	Пронзающий
+	звук,
+	как
+
+@@message{"target":"message"}
+	рев
+	чудовища.
+	Что
+
+@@message{"target":"message"}
+	это
+	безумный
+	хохот...
+
+@@message{"target":"message"}
+	Когда
+	я
+	понял —
+
+@@message{"target":"message"}
+	уже
+	поздно.
+
+@@message{"target":"message"}
+	Он —
+
+@@message{"target":"message"}
+	Нет,
+	они…………
+
+//;SE:バクシー一味前進
+@@message{"target":"message"}
+	…Передо мной,
+	корчащимся
+
+@@message{"target":"message"}
+	как
+	червь,
+	он стоял —
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

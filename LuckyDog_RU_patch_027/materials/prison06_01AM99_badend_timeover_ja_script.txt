@@ -1,0 +1,254 @@
+//シーンID[ prison06_01AM99_badend_timeover ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;▽　※監獄編　トンネルの存在がバレるバッドエンド本編
+//;/ゴンザレス一味に接触を試みるジャン
+//;だが、頼みの綱のトンネルが看守に発見されてしまう
+//;画面・演出は共通ルートから引き続き
+//;背景:刑務所/１階通路（昼）
+// ▼BG：画像コマンド
+@@sound{"volume":0,"file":"BGM_03.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:ざわめき静か　遠めの時報ベル
+@@message{"target":"message"}
+	俺は、一日ぶんの疲れをため息にしてまとめて
+	吐き出し……。
+	１階の通路を、人目につかないよう……。
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@wait{"force":false,"time":500}
+//;足音　ジャン　少し早め
+//;背景:刑務所/中央通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	俺は、薄暗い電灯の光の下を急いで、進み。
+	そして――
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@message{"target":"message"}
+	入り口にテーブルでバリケードが築かれ、そこに鉄
+	パイプを持ったギャングどもがここの主人ヅラして
+	集まっている、そのクソッタレの場所に来る。
+
+@@message{"target":"message"}
+	その入り口には、ギャングどものおこぼれに与りに
+	来た、しみったれた様子の囚人たちが群れをなして
+	いた。
+
+//;SE:刑務所　警報のベル　大きめ　びっくり
+
+@@se{"playCount":0,"ambient":false,"id":"EmBell","volume":1,"file":"SE_A6_19546.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@soundfade{"volume":0,"time":250}
+@@message{"target":"message"}
+	突然――
+	今まで、存在すら忘れていた。ムショの通路の壁、
+	そして曲がり角に設置されていた警報ベルが……。
+
+@@message{"target":"message"}
+	気が狂ったようにけたたましく、鳴り響きだした。
+	……誤報や何かのテストではない――
+	そのベルは鳴り止まず、そしてそこに……。
+
+//;看守たちが走る革靴　たくさん
+//;看守たちの警笛ホイッスル
+@@se{"playCount":0,"ambient":true,"id":"Guard_Step1","volume":0.7,"file":"SE_Footstep_0005.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@message{"faceFile":"","label":"囚人43","voiceFile":"","target":"message"}
+	「う、うわあ？　なんだ、なんだよお」
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@message{"faceFile":"","label":"囚人42","voiceFile":"","target":"message"}
+	「クソ、ファック！　なんだってんだ！」
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	いつもは、この食堂の有様を見ないふりしてコソコソ
+	通りすぎている看守たち、連中は――だが。
+	この時は、違った。
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@screeneffect{"y":15,"type":"shake","time":250,"x":15}
+@@soundfade{"time":500,"volume":0,"target":"EmBell"}
+@@soundfade{"time":500,"volume":0,"target":"Guard_Step1"}
+@@message{"faceFile":"","label":"看守11","voiceFile":"","target":"message"}
+	「全員、動くな！　床に伏せろ！　動くなあ！！」
+
+@@message{"faceFile":"","label":"看守14","voiceFile":"","target":"message"}
+	「抵抗するやつには容赦せんぞ、ゴキブリども！」
+
+@@message{"target":"message"}
+	看守たちの集団は、食堂の前まで来ると――
+
+//;SE:看守たちの進軍
+
+@@se{"playCount":0,"ambient":true,"id":"Guard_Step2","volume":1,"file":"SE_S181-48.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Guard_Step3","volume":1,"file":"SE_S181-36.mp3"}
+	そこにいた、運の悪い囚人を殴ったり、警告の意味が
+	理解できないでいたマヌケを棍棒でぶちのめしたりし
+	ながら……。
+
+@@message{"faceFile":"29_fa_bob_0_2_2_2_1.png","label":"ボブ","voiceFile":"bob_0059.mp3","target":"message"}
+	「な、なんだあ！？
+	　お、おい、ここは親分のなわば――
+	　グギャ、ギ！」
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":500,"volume":0.3,"target":"Guard_Step2"}
+@@soundfade{"time":500,"volume":0.3,"target":"Guard_Step3"}
+//;SE:警棒でボッコボコ
+
+@@se{"playCount":0,"ambient":false,"id":"Guard_Attack01","volume":1,"file":"SE_Weapon_0051.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"Guard_Attack02","volume":1,"file":"SE_A4_11169.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1000,"volume":1,"target":"Guard_Step2"}
+@@soundfade{"time":1000,"volume":1,"target":"Guard_Step3"}
+@@message{"target":"message"}
+	看守たちは、警棒を振るい、持っていたショットガン
+	の遊底を動かし――血の凍る鉄と薬莢の響きで囚人た
+	ちを怯えさせながら、進む。
+
+@@soundfade{"time":500,"volume":0,"target":"Guard_Attack01"}
+@@soundfade{"time":500,"volume":0,"target":"Guard_Attack02"}
+@@soundfade{"time":1500,"volume":0,"target":"Guard_Step2"}
+@@soundfade{"time":1500,"volume":0,"target":"Guard_Step3"}
+	床に伏せて、その成り行きを見ていた俺は……。
+	俺の目は――
+
+@@se{"playCount":0,"ambient":true,"id":"Gian_HeartBeat","volume":1,"file":"SE_Medical_0003_b.mp3"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	……な……？
+	――っ！？　まさか……
+
+@@message{"target":"message"}
+	その、まさかだった。最悪の、現実。
+	看守たちは食堂に雪崩れ込むのではなく……
+	通路の角を曲がって、独居房のあるほうへ――
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……そっちにあるのは……俺の切り札……。
+
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"看守10","voiceFile":"","target":"message"}
+	「囚人ども！　自分たちの房にもどれ！
+	　はやくしろ、いつまでもウロウロしていたら！
+	　こいつをお見舞いして懲罰房におしこむぞ！」
+
+@@message{"target":"message"}
+	看守たちは続々と到着し……。
+	――そして、不可侵の聖地のはずだった食堂の前
+	にもショットガンを持った看守たちが居並ぶ。
+
+@@message{"faceFile":"","label":"囚人43","voiceFile":"","target":"message"}
+	「お、おい、どうなってんだああ、クソが！？
+	　親分とナシついてんじゃねえのか、おい！」
+
+//;SE:銃把で殴られる　ボコボコ
+
+@@se{"playCount":0,"ambient":false,"id":"Guard_Attack03","volume":1,"file":"SE_Weapon_0051.mp3"}
+@@screeneffect{"y":15,"type":"star","time":200,"x":15}
+@@se{"playCount":0,"ambient":false,"id":"Guard_Attack04","volume":1,"file":"SE_A4_11169.mp3"}
+@@colorflush{"color":3204448255,"time":100,"postTime":150,"preTime":50}
+@@message{"target":"message"}
+	看守に食って掛かったゴンザレスの手下の一人が、無
+	言の看守のふるった銃把の一撃でアゴを砕かれ、倒れ
+	たところに、別の銃把が何度も振り下ろされた。
+
+@@soundfade{"time":500,"volume":0,"target":"Guard_Attack03"}
+@@soundfade{"time":500,"volume":0,"target":"Guard_Attack04"}
+	……ゴンザレス一味にも――容赦がなかった。
+
+@@message{"target":"message"}
+	俺は……。目の前が真っ暗になる。
+	そして溢れだした汗が、その目に流れ込み……。
+	看守に制圧されて動けない身体がどんどん重くなる……。
+
+@@message{"target":"message"}
+	そこに……。
+	食堂を制圧するための部隊だろうか、こちらはほぼ
+	全員が銃で武装した看守たちが進んでくる。
+
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@screeneffect{"y":12,"type":"star","time":200,"x":12}
+//;看守の警笛
+//;↓ひさびさ、真面目な仕事モードのジョシュアとロイド
+@@message{"faceFile":"18_fa_josh_0_0_0_2_0_0.png","label":"ジョシュア","voiceFile":"josh_0054.mp3","target":"message"}
+	「全員、動くな！！　この食堂は封鎖する！
+	　発砲許可が出ているからな！
+	　バカなことは考えるな、伏せていろ！」
+
+@@message{"faceFile":"19_fa_roid_0_2_0_0_0_1_0.png","label":"ロイド","voiceFile":"roid_0070.mp3","target":"message"}
+	「１階の独房で、囚人の他殺体が発見されている……！
+	　その房には隠匿物が大量にあった。
+	　これから一斉に検査を行う、おとなしくしてろよ」
+
+@@message{"target":"message"}
+	……あの二人も、いつもより緊張して――
+	ジョシュアもロイドも殺気だって、銃を構えていた。
+	タダ事ではない。これは……。
+
+@@soundfade{"volume":0,"time":2500}
+@@se{"playCount":0,"ambient":true,"id":"MissionFailed","volume":0,"file":"SE_A5_15462.mp3"}
+@@soundfade{"time":1500,"volume":1,"target":"MissionFailed"}
+@@message{"faceFile":"","label":"看守13","voiceFile":"","target":"message"}
+	「クソ、ギャングどもが。
+	　今度は脱獄用のトンネルを掘っていやがったって？
+	　そこで殺しとか、仲間割れかよ。ったく」
+
+@@message{"faceFile":"","label":"看守10","voiceFile":"","target":"message"}
+	「……あのヒゲデブのせいさ、みんな。全部な！
+	　クソが。悪党どもなんて、全部まとめて黄色いママ
+	　のところに送っちまえばいいんだ――くそったれ」
+
+@@soundfade{"time":1000,"volume":0,"target":"Gian_HeartBeat"}
+@@message{"faceFile":"01_fa_gian_1_0_8_3_4_1_0.png","label":"ジャン","voiceFile":"gian_0580.mp3","target":"message"}
+	「……ファック…………」
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……終わった。
+	……せっかく、ここまで詰めて進めてきたのに――
+	……俺の切り札は、テーブルごとひっくり返された。
+
+@@message{"target":"message"}
+	……あのトンネルが看守に見つかっちまった……。
+	……もう――
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical04_hrz.png"}
+	……このクソッタレたムショからの出口は、無い――
+
+//;フェードアウトなど
+//;トンネル発覚　ゲームオーバー
+// →[GameEnd:]
+@@soundfade{"time":1000,"volume":0,"target":"MissionFailed"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

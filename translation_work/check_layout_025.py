@@ -2,10 +2,10 @@ from pathlib import Path
 import json,sys
 from PIL import ImageFont
 font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf',24)
-FILES=sorted(list(Path('translation_work').glob('prison07_*_ru_025.json'))+list(Path('translation_work').glob('as01_bernardo_*_ru_025.json'))+list(Path('translation_work').glob('as01_bernardo_*_ru_026.json')))
+FILES=sorted(list(Path('translation_work').glob('prison07_*_ru_025.json'))+list(Path('translation_work').glob('as01_bernardo_*_ru_025.json'))+list(Path('translation_work').glob('as01_bernardo_*_ru_026.json'))+list(Path('translation_work').glob('as01_bernardo_*_ru_027.json')))
 tot_issues=0
 for p in FILES:
-    stem=p.name.replace('_ru_025.json','').replace('_ru_026.json','')
+    stem=p.name.replace('_ru_025.json','').replace('_ru_026.json','').replace('_ru_027.json','')
     trans=json.loads(p.read_text())
     blocks=(Path('translation_work')/(stem+'_blocks.txt')).read_text().split('\n\n')
     bad=0

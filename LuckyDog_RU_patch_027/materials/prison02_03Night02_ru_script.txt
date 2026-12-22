@@ -1,0 +1,345 @@
+//シーンID[ prison02_03Night02 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"Rain01","volume":0,"file":"SE_Rain_Loop1.mp3"}
+@@soundfade{"time":1500,"volume":0.8,"target":"Rain01"}
+@@wait{"force":false,"time":1500}
+//;黒画面　演出で行き交うヘッドライトなど
+//;SE:車の騒音　渋滞　遠くの罵声など
+//;背景:森の道路（夜、雨）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	Около полуночи пошёл дождь.
+	Холодный, тяжёлый, он промочил
+	ведущую к Мэдисону дорогу штата
+
+@@message{"target":"message"}
+	и ответвляющийся от неё
+	грунтовый просёлок.
+
+@@message{"target":"message"}
+	В холодной мокрой тьме
+	медленно ползли огни фар,
+	блестевшие сквозь дождь.
+
+@@message{"target":"message"}
+	Грузовики шли вереницей.
+	Машина за машиной —
+	десятки машин.
+
+@@message{"target":"message"}
+	Колонне запретили
+	двигаться по шоссе
+	и проезжать через город.
+
+@@message{"target":"message"}
+	Теперь она шла
+	по окружной лесной дороге,
+	превратившейся в грязь.
+
+//;SE:トラック部隊の騒音　昔クラクション
+@@se{"playCount":0,"ambient":false,"id":"Klaxon01","volume":0.65,"file":"SE_Vehicle_0005.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Водитель 1","voiceFile":"","target":"message"}
+	«Суки! Давайте уже вперёд!
+	Сколько можно
+	в этой грязи торчать?!»
+
+@@soundfade{"time":1500,"volume":0,"target":"Klaxon01"}
+@@message{"faceFile":"","label":"Водитель 2","voiceFile":"","target":"message"}
+	«Не ори! Впереди затор!
+	Что я сделаю?!»
+
+@@message{"faceFile":"","label":"Водитель 1","voiceFile":"","target":"message"}
+	«С чего вдруг затор, мать его?!
+	Тюрьма же уже
+	под самым носом!»
+
+@@message{"target":"message"}
+	На дороге штата колонна
+	хоть и застревала в пробках,
+	но понемногу двигалась.
+
+@@message{"target":"message"}
+	На лесном просёлке
+	машины внезапно
+	встали намертво.
+
+@@message{"faceFile":"","label":"Водитель 2","voiceFile":"","target":"message"}
+	«Тут, похоже, до рассвета
+	провозишься…
+	За дневную-то плату!
+
+@@message{"faceFile":"","label":"Водитель 2","voiceFile":"","target":"message"}
+	Оно того не стоит, чёрт!»
+
+@@message{"target":"message"}
+	Грузовики словно
+	собрали отовсюду:
+	разные модели, разные размеры.
+
+@@message{"target":"message"}
+	Но у всех было
+	кое-что общее…
+
+@@message{"target":"message"}
+	Тенты наглухо закрыты,
+	притянуты к кузовам
+	цепями с замками.
+
+@@message{"target":"message"}
+	Странная колонна.
+	Ведь грузом
+	в этих машинах были…
+
+@@message{"target":"message"}
+	Заключённые на этапе.
+	Под тентами кузова
+	были набиты людьми.
+
+@@message{"target":"message"}
+	Обычные грузовики
+	наспех превратили
+	в тюремные фургоны.
+
+//;SE:トラックの騒音　泥　クラクション
+@@se{"playCount":0,"ambient":false,"id":"Klaxon02","volume":1,"file":"SE_Vehicle_0005.mp3"}
+	Только колонна
+	начинала шевелиться —
+	сразу несколько машин вязли
+
+@@message{"target":"message"}
+	в грязи или съезжали
+	в невидимые в темноте кусты.
+	Колёса застревали намертво.
+
+@@soundfade{"time":1500,"volume":0,"target":"Klaxon02"}
+	Пока их вытаскивали
+	или объезжали,
+	колонна снова стояла.
+
+@@message{"target":"message"}
+	Среди промокших машин
+	мёрзли и злились люди…
+
+@@message{"faceFile":"","label":"Полицейский штата 1","voiceFile":"","target":"message"}
+	«Где надзиратели-регулировщики?!
+	В этом проклятом ливне
+	не продвинуться!»
+
+@@message{"faceFile":"","label":"Полицейский штата 2","voiceFile":"","target":"message"}
+	«Эй, гвардейцы-бойскауты!
+	Уберите свою навозную телегу!
+	Всю дорогу перегородили, суки!»
+
+@@message{"faceFile":"","label":"Гвардеец 1","voiceFile":"","target":"message"}
+	«Заткнись, деревенщина!
+	У нас задача — охранять!
+	Хватит сопли жевать,
+
+@@message{"faceFile":"","label":"Гвардеец 1","voiceFile":"","target":"message"}
+	давай двигай грузовики!»
+
+@@message{"faceFile":"","label":"Полицейский штата 1","voiceFile":"","target":"message"}
+	«Бля, сколько ещё ждать?..»
+
+@@message{"target":"message"}
+	Колонну с опасными преступниками
+	сопровождала полиция штата
+	и вооружённые гвардейцы.
+
+@@message{"target":"message"}
+	Они переругивались,
+	только усугубляя
+	всеобщую неразбериху.
+
+//;SE:トラック動く
+
+@@se{"playCount":0,"ambient":false,"id":"Truck_Drive01","volume":1,"file":"SE_Vehicle_0037.mp3"}
+	Первые машины
+	наконец двинулись.
+	Но колонна опять встала.
+
+@@message{"target":"message"}
+	Промокшие полицейские
+	снова разразились руганью.
+
+@@soundfade{"time":1000,"volume":0,"target":"Truck_Drive01"}
+@@message{"faceFile":"","label":"Полицейский штата 1","voiceFile":"","target":"message"}
+	«А что с поездом?
+	Есть доклады?»
+
+@@message{"label":"Полицейский штата 2","target":"message"}
+	«Не знаю! Первые грузовики
+	уже должны быть в Мэдисоне.
+	Чёрт, куда подевались
+
+@@message{"label":"Полицейский штата 2","target":"message"}
+	эти регулировщики?!»
+
+@@message{"target":"message"}
+	Если перевозку
+	не завершат за ночь,
+	полиция штата, отвечающая за шоссе,
+
+@@message{"target":"message"}
+	окажется в дураках.
+	К раздражённым людям
+	подошёл…
+
+@@message{"label":"Помощник шерифа","target":"message"}
+	«Спасибо за службу, господа!
+	Передовые машины
+	уже высадили зэков в тюрьме.
+
+@@message{"label":"Помощник шерифа","target":"message"}
+	Скоро придут регулировщики.
+	Прошу пока подождать».
+
+@@message{"target":"message"}
+	Холодная влага, дождь
+	и выхлопные газы
+	смешались в тяжёлый туман.
+
+@@message{"target":"message"}
+	В нём шериф
+	надсаживал хриплый голос,
+	окликая гвардейцев.
+
+@@message{"faceFile":"","label":"Полицейский штата 1","voiceFile":"","target":"message"}
+	«Шериф, так мы
+	до утра проторчим!
+	Чёрт… зачем в эту
+
+@@message{"faceFile":"","label":"Полицейский штата 1","voiceFile":"","target":"message"}
+	захолустную тюрьму
+	столько…»
+
+@@message{"faceFile":"","label":"Полицейский штата 2","voiceFile":"","target":"message"}
+	«Нам говорили, на прошлой неделе
+	был последний этап!
+	А сегодня народу ещё больше!»
+
+@@message{"faceFile":"","label":"Полицейский штата 1","voiceFile":"","target":"message"}
+	«Ещё напихают
+	в эту коробку — бунт будет.
+	А расхлёбывать нам…»
+
+@@message{"faceFile":"","label":"Помощник шерифа","voiceFile":"","target":"message"}
+	«Я сам только сегодня узнал!
+	Перевод давно наметили,
+	но ради безопасности
+
+@@message{"faceFile":"","label":"Помощник шерифа","voiceFile":"","target":"message"}
+	держали в секрете,
+	говорят».
+
+@@message{"faceFile":"","label":"Полицейский штата 1","voiceFile":"","target":"message"}
+	«Наш начальник в бешенстве,
+	ему ничего не сказали.
+	Кто вообще этим заправляет?»
+
+@@message{"faceFile":"","label":"Помощник шерифа","voiceFile":"","target":"message"}
+	«Наверняка педики Гувера
+	опять нахрапом пролезли!
+	Сволочи!»
+
+@@message{"faceFile":"","label":"Полицейский штата 2","voiceFile":"","target":"message"}
+	«Бюро расследований?
+	Им-то зачем?»
+
+@@message{"faceFile":"","label":"Помощник шерифа","voiceFile":"","target":"message"}
+	«Откуда мне знать?
+	Сказали только: усилить охрану.
+	С этим грузом риск нападения
+
+@@message{"faceFile":"","label":"Помощник шерифа","voiceFile":"","target":"message"}
+	или побега высокий».
+
+@@message{"faceFile":"","label":"Помощник шерифа","voiceFile":"","target":"message"}
+	«Мол, среди них
+	есть крупная шишка из банды.
+	Может, мальчики из Бюро
+
+@@message{"faceFile":"","label":"Помощник шерифа","voiceFile":"","target":"message"}
+	хотят, чтобы добыча
+	досталась им?»
+
+@@message{"label":"Полицейский штата 2","target":"message"}
+	«Шишка? Ха-ха!
+	В этом ржавом корыте
+	Аль Капоне едет, что ли?»
+
+@@message{"faceFile":"","label":"Помощник шерифа","voiceFile":"","target":"message"}
+	«Капоне уже в Алькатрасе.
+	Мальчики Гувера, видно,
+	хотят взять другого.
+
+@@message{"faceFile":"","label":"Помощник шерифа","voiceFile":"","target":"message"}
+	Ещё покрупнее.
+	А нам одна морока».
+
+@@message{"faceFile":"","label":"Полицейский штата 2","voiceFile":"","target":"message"}
+	«Вот именно.
+	В другом месте бы
+	очки зарабатывали, суки».
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@message{"faceFile":"","label":"Полицейский штата 1","voiceFile":"","target":"message"}
+	«М-м? Кажется,
+	регулировщики пришли.
+	Дай сигнал, сначала патрульные
+
+@@message{"faceFile":"","label":"Полицейский штата 1","voiceFile":"","target":"message"}
+	машины пропустим».
+
+@@message{"target":"message"}
+	Сквозь дождь и тьму
+	раздражённые мужчины заметили
+	далёкий качающийся фонарь.
+
+@@message{"target":"message"}
+	Выплюнули сигареты,
+	которые прикрывали от дождя
+	козырьками фуражек…
+
+@@se{"playCount":0,"ambient":true,"id":"Sherif_Step1","volume":1,"file":"SE_Footstep_0048.mp3"}
+@@message{"faceFile":"","label":"Помощник шерифа","voiceFile":"","target":"message"}
+	«Заглохшие и застрявшие
+	потом вытащим.
+	Пусть бойскауты-гвардейцы
+
+@@message{"faceFile":"","label":"Помощник шерифа","voiceFile":"","target":"message"}
+	их караулят.
+	Сначала вон там
+	дорогу освободите!»
+
+@@message{"target":"message"}
+	Перекрикивая дождь
+	и грохот моторов,
+	мужчины заторопились
+
+@@message{"target":"message"}
+	к своим постам.
+
+@@soundfade{"time":750,"volume":0,"target":"Sherif_Step1"}
+//;※↑↑　共通パートここまで
+// →[prison02_03Night03:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{"id":"Sherif_Step1"}
+@@sestop{"id":"Truck_Drive01"}
+@@sestop{"id":"Klaxon01"}
+@@sestop{"id":"Klaxon02"}
+// END

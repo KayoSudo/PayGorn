@@ -1,0 +1,125 @@
+//シーンID[ prison01_01AM01_intro01 ]
+
+@@params{"randomFlg":false,"parameter":{"DayPrison":"１日目／"},"global":false}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"MorningSIREN_1","volume":0,"file":"SE_A6_19546.mp3"}
+@@soundfade{"time":3000,"volume":0.8,"target":"MorningSIREN_1"}
+//;背景:刑務所/独房（朝）
+
+
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":3000}
+	最悪の、完全に無為な一日があけた次の日。
+
+@@message{"target":"message"}
+	一日、独房に閉じ込められ食事も、水さえも奪われ
+	ていた俺たち囚人は、この監禁がこの日も続くので
+	はないかという恐怖とともに、朝を迎え……。
+
+@@message{"target":"message"}
+	もう、ハラが空きすぎて空腹は感じなくなっていた。
+	だが……水が出ないのが、とにかくつらい。
+	口が渇いて、息をするだけで舌が痛いほどだった。
+
+@@message{"target":"message"}
+	水が出なくて便所が流せないおかげで、俺は丸１日、
+	あの腐ったタマゴの腐臭に付きまとわれていた。
+
+@@message{"target":"message"}
+	貴重な紙で便器に突っ込んでも、あの腐れタマゴは
+	目に染みるような腐臭を、魔王のように放ち続けて
+	俺をうんざりさせていた。
+
+@@soundfade{"time":1500,"volume":0,"target":"MorningSIREN_1"}
+	そして――
+
+//;SE:ざわめき安堵系　鉄格子を開ける　鍵の音
+@@se{"playCount":0,"ambient":false,"id":"Guard_Unlock01","volume":0.5,"file":"SE_Misc_0014.mp3"}
+	看守どもが朝、通廊の扉を開け、独房の点呼と解錠に
+	やってきただけで、囚人たちは地獄から救い出された
+	ような安堵の声を漏らしていた。
+
+@@soundfade{"time":250,"volume":0,"target":"Guard_Unlock01"}
+@@se{"playCount":0,"ambient":false,"id":"DoorOpen01","volume":1,"file":"SE_Facilities_0043.mp3"}
+@@sestop{"id":"MorningSIREN_1"}
+@@message{"target":"message"}
+	囚人たちの番号を読み上げる看守たちの声は、聞き
+	覚えのない男のそれだった。
+	……看守も、増員されたのだろうか？
+
+@@soundfade{"time":250,"volume":0,"target":"DoorOpen01"}
+	……くそ、これで相手がジョシュアかロイドだったら、
+	こっそりとハナシが聞けたかもしれないのに。
+
+@@message{"target":"message"}
+	俺は鉄格子の前で、いつもどおり直立不動で待ち
+	ながら看守がこちらに進んでくるのを目で追う。
+	……やはり、三人組だ。いつもより警備が、固い。
+
+//;↓増員された看守はアルファベットナンバーで
+@@message{"faceFile":"","label":"看守６","voiceFile":"","target":"message"}
+	「おい、おまえ、囚人番号０２８５６出ろ」
+
+@@message{"faceFile":"01_fa_gian_1_0_4_2_1_0_0.png","label":"ジャン","voiceFile":"gian_0061.mp3","target":"message"}
+	「へーい」
+
+@@message{"target":"message"}
+	名前の点呼もなかった。ただ、房の番号が書かれた
+	パネルを読みながら、見知らぬ看守は点呼をすませ、
+	別の看守が独房の鍵を開ける。
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"Guard_Unlock02","volume":1,"file":"SE_Misc_0014.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「ん？　なんだ、貴様……臭いぞ、クソでも漏らしたか」
+
+@@soundfade{"time":250,"volume":0,"target":"Guard_Unlock02"}
+@@message{"faceFile":"01_fa_gian_2_0_0_3_4_0_0.png","label":"ジャン","voiceFile":"gian_0062.mp3","target":"message"}
+	「すんませーん」
+
+@@message{"target":"message"}
+	……俺は余計なことを言わず、隠した腐れタマゴの
+	ことがバレないよう、間抜けなボンクラそのものの
+	声で返事をし……ただ、まっすぐ立っていた。
+
+@@message{"faceFile":"","label":"看守６","voiceFile":"","target":"message"}
+	「よし、次だ。囚人番号……」
+
+@@message{"target":"message"}
+	新顔の看守は、それ以上俺に構う気もないようで、
+	直ぐに次の房に進んでいってくれた。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+@@sound{"volume":0,"file":"BGM_06.mp3"}
+@@soundfade{"volume":1,"time":3000}
+@@image{"file":"BG01_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical03_hrz.png"}
+@@message{"target":"message"}
+	俺は、ホッとしながら通廊に出て…………。
+
+@@message{"target":"message"}
+	――そこで、この階の囚人が出そろうまで待たされ
+	たあと……。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf08_rotate01_clock.png"}
+//;SE:鉄の扉の音
+
+@@message{"target":"message"}
+	看守の手際が悪いせいか、３０分ほど待たされた気が
+	する。そしてようやく俺たちは、やっと外へ……。
+
+@@image{"file":"BG01_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf05_circle01.png"}
+	マヌケな虫みたいになって、通廊を進んでいった。
+
+//;SE:複数の足音
+// →[prison01_01AM01_intro02:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

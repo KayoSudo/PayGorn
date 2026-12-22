@@ -1,0 +1,135 @@
+//シーンID[ prison04_02PM03_off ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:刑務所/中央通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+	За сегодня пока
+	ничего толком не добыл.
+	Уже начинаю дёргаться,
+
+@@message{"target":"message"}
+	стараюсь унять себя…
+
+@@message{"target":"message"}
+	Чёрт… И времени,
+	и инструментов не хватает…
+	Ругательство само срывается.
+
+@@message{"target":"message"}
+	На этот раз
+	надо не только самому уйти,
+	но и остальных вытащить.
+
+@@message{"target":"message"}
+	Сведений нет,
+	тюрьма стала зоной беззакония.
+	Прежними способами
+
+@@message{"target":"message"}
+	отсюда уже
+	никак не выбраться.
+
+@@message{"target":"message"}
+	Всё-таки придётся
+	пустить в ход…
+	тот вариант?..
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	В полутёмном проходе
+	раскрываю ладонь.
+	Раскладываю карты,
+
+@@message{"target":"message"}
+	которые вижу
+	только я.
+
+@@message{"target":"message"}
+	Сел в Мэдисон.
+	Сбежал. Снова сел.
+	И опять по кругу.
+
+@@message{"target":"message"}
+	Четыре раза уже
+	так дурачился.
+	Сейчас пятый…
+
+@@message{"target":"message"}
+	Похоже, теперь
+	придётся достать козырь.
+	Об этом пути на волю
+
+@@message{"target":"message"}
+	я узнал ещё
+	примерно ко второму побегу.
+	Но пока приберегал.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"pattern":"colorMatrix","time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]}}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+//;回想　食堂の光景
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	В Мэдисоне есть лазейка.
+	Знают о ней только
+	некоторые старые зэки.
+
+@@message{"target":"message"}
+	Первый этаж этого корпуса.
+	Камера номер восемь…
+	Сам я туда не лазил.
+
+@@message{"target":"message"}
+	Говорят, через дыру
+	таскали с воли
+	еду, выпивку, письма
+
+@@message{"target":"message"}
+	и прочую контрабанду.
+
+@@message{"target":"message"}
+	Посвящённые не рискуют
+	использовать её для побега.
+	Узнает начальство — заделают.
+
+@@message{"target":"message"}
+	Вот и пользуются
+	помаленьку, годами.
+	Так мне рассказывали…
+
+@@message{"target":"message"}
+	Но без той дыры
+	вытащить всех целыми
+	будет очень непросто…
+
+@@message{"target":"message"}
+	Что там с подземным ходом?
+	Для начала надо
+	разведать восьмую камеру.
+
+@@message{"target":"message"}
+	Там вход.
+	И чтобы играть в крота,
+	тоже нужны инструменты.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"pattern":"colorMatrix","time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]}}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf05_circle02.png"}
+	Тяжёлая предстоит игра…
+
+// →[prison04_02PM04_intro02:]
+@@sestop{}
+// END

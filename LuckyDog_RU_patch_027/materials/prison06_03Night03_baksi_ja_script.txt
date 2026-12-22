@@ -1,0 +1,362 @@
+//シーンID[ prison06_03Night03_baksi ]
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+@@se{"playCount":0,"ambient":true,"id":"AMB_Nature","volume":0,"file":"SE_A3_06057.mp3"}
+@@soundfade{"time":1000,"volume":0.8,"target":"AMB_Nature"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":250}
+//;※※　バクシー覚醒　バクシー一味のミッション開始
+//;※　～刑務所の外部演出から
+//;背景:刑務所/１階通路（夜、消灯）
+// ▼BG：画像コマンド
+@@soundfade{"time":1000,"volume":0.5,"target":"AMB_Nature"}
+@@image{"file":"BG01_09_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+//;画面演出　※＠　画面に、時刻表示？
+//;～　時間的には、０時の５分前など？
+@@message{"target":"message"}
+	独房棟の、１階――
+
+@@message{"target":"message"}
+	中央通路の奥にある、大型の監房は雑居房として使わ
+	れていた。
+	これまでは。１ヶ月前までは……。
+
+@@message{"target":"message"}
+	マフィアやギャング、凶悪犯以外の、転落した市民や
+	けちな悪党たち。半年以下の短期囚を収監するのに使
+	われていた雑居房。その数、２０以上。
+
+@@message{"target":"message"}
+	だが、今のマジソン刑務所では……。
+
+@@soundfade{"time":1000,"volume":0.25,"target":"AMB_Nature"}
+//;SE:監獄の音　ガショーン（鉄格子
+//;うめき声　小さく遠い悲鳴　いびきなど
+@@image{"file":"BG01_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG01_02_01.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@effect{"wait":true,"patterns":[{"pattern":"colorMatrix","easeType":"easeInOut","time":50,"params":{"matrix":[1,0,0,0,-64,0,1,0,0,-64,0,0,1,0,-64,0,0,0,1,0]},"ease":"Circular"}],"id":"UC_Darkness","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+//;暗め　監獄SE　継続
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	雑居房は、規定の倍以上の囚人をつめ込まれた今、
+	凶悪犯も一般囚人も区別なくつめ込まれ、監視も
+	満足に行われない悲惨な穴蔵と化してしまっていた。
+
+@@message{"target":"message"}
+	そして、この雑居房に最優先で押し込まれたのが、
+	ゴンザレス一味に刑務所内での順列を踏みにじら
+	れた、ＧＤのギャング囚人たちだった。
+
+@@message{"target":"message"}
+	労役で酷使された囚人たちが、墜落するような眠りの
+	中で放ついびきが、無数に重なって唸り声のようになっ
+	て闇の中に響く。
+
+@@message{"target":"message"}
+	看守も、この雑居房の並びには夜間監視にも来ない。
+	闇の中、リンチにあったり暴行されている囚人が居る
+	のはわかりきっていて――
+
+@@message{"target":"message"}
+	それに対処ができないのも明らかで……。
+	１週間前から、この通廊と雑居房は深夜になれば、完
+	全な闇と無法の中に沈んでしまって、いた。
+
+//;※　動き出すバクシー一味
+//;SE:ベッドから起き上がる
+//;SE:鉄パイプ
+
+@@se{"playCount":0,"ambient":false,"id":"Pri_Noise01","volume":0.65,"file":"SE_Fantasy_0029.mp3"}
+	４人用の雑居房で２段ベッドが２つのその房には収容
+	人数をはるかに超える囚人たちがつめ込まれ、闇の中
+	で暗く静かに沈んでいた。
+
+@@soundfade{"time":500,"volume":0,"target":"Pri_Noise01"}
+	その雑居房のひとつ――
+
+//;※　動き出すバクシー一味
+
+@@se{"playCount":0,"ambient":false,"id":"Pri_Move01","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	ゴンザレスの息がかかっていない、権力闘争に破れた
+	側のＧＤの囚人たちが押し込まれたその監房の中……。
+	ベッドの上で、男たちの黒い影が、動く。
+
+@@soundfade{"time":500,"volume":0,"target":"Pri_Move01"}
+@@message{"target":"message"}
+	その雑居房には、１０人近い囚人たちが押し込まれて
+	いた。中には床に寝転がっている男たちも……。
+
+//;SE:起き上がる　ゴソゴソ
+//;↓この房の中は、全員、バクシーの部下です
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「……。おい……。そろそろ、だ……」
+
+@@message{"target":"message"}
+	他の房からのいびき、そしてかすかに聞こえてくる
+	鳥や虫の声にすらかき消されそうな小さな声。
+	それが、房の中の男たちの影のあいだを行き交う。
+
+@@se{"playCount":0,"ambient":false,"id":"Pri_Noise02","volume":0.35,"file":"SE_Fantasy_0029.mp3"}
+//;SE:鉄パイプのきしみ　ベッドから降りる
+//;～５～６の人数がコンクリの床で動く
+//;～　↓　これから任務開始、緊張の呼吸な雰囲気で
+@@message{"faceFile":"","label":"囚人Ｃ","voiceFile":"","target":"message"}
+	「…………」
+
+@@soundfade{"time":500,"volume":0,"target":"Pri_Noise02"}
+@@message{"faceFile":"","label":"囚人Ｄ","voiceFile":"","target":"message"}
+	「――…………」
+
+@@message{"faceFile":"","label":"囚人Ｅ","voiceFile":"","target":"message"}
+	「……やるか……」
+
+@@se{"playCount":0,"ambient":false,"id":"Pri_Move02","volume":1,"file":"SE_RBSE_0257.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	黒い男たちの影が、動き――
+	雑居房の中、ベッドを這い降りてコンクリの床の上で、
+	ひとり、ふたり、と……集まってゆく。
+
+@@soundfade{"time":500,"volume":0,"target":"Pri_Move02"}
+//;↓ジャンに心配されていた、胃の悪い囚人です
+@@message{"faceFile":"","label":"囚人53","voiceFile":"","target":"message"}
+	「……ぅ、う……。く……」
+
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「……おい、時間を――」
+
+@@message{"target":"message"}
+	ひそっと、男の一人が短く、鋭くなにか命じるように
+	言うと、ひとりの囚人が――
+	口の中に手指を突っ込み、
+
+@@se{"playCount":0,"ambient":false,"id":"PriD_Finger01","volume":1,"file":"SE_Eros_0026.mp3"}
+@@message{"faceFile":"","label":"囚人Ｄ","voiceFile":"","target":"message"}
+	「……く、ッ……、ん、が……」
+
+@@soundfade{"time":500,"volume":0,"target":"PriD_Finger01"}
+	その男は、上顎の奥、入れ歯を壊して外すと――
+	そのさらに奥から、小さな果物のタネのようなものを
+	つまみ出し、舌でねぶって血を拭い……。
+
+//;SE:マッチ点火
+@@se{"playCount":0,"ambient":false,"id":"Fire","volume":0.6,"file":"SE_A5_09267.mp3"}
+@@effect{"wait":true,"patterns":[{"pattern":"colorMatrix","easeType":"easeInOut","time":250,"params":{"matrix":[3.2,0,0,0,0,0,2.8,0,0,0,0,0,2.5,0,0,0,0,0,1,0]},"ease":"Circular"}],"id":"UC_CandleService","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+//;少し明るくなる雑居房　男たち
+@@image{"file":"BG01_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@soundfade{"time":1000,"volume":0,"target":"Fire"}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+	他の男が、身体で包み込むようにしてマッチを擦り、
+	煙草に火をつける。
+	その小さな口火が、ぼうっと光る中――
+
+@@se{"playCount":0,"ambient":false,"id":"PriD_BreakSuck01","volume":0.35,"file":"SE_A5_13418.mp3"}
+@@message{"target":"message"}
+	さっきの男は、口から取り出した小さな物を……。
+	コンドームで幾重にも包まれた、小さな包みを歯で
+	食い破って、濡らさないよう丁寧に中身を出す。
+
+@@soundfade{"time":250,"volume":0,"target":"PriD_BreakSuck01"}
+@@sestop{"id":"Fire"}
+//;SE:時計の秒針
+@@message{"target":"message"}
+	それは――ベルトを外した、小さな時計。
+	宝石のような、婦人用の高級腕時計だった。
+	小さな火の灯りに、そのガラスの盤面が照らされる中、
+
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「……。よし……」
+
+@@message{"target":"message"}
+	その時計は男の口の中、入れ歯の奥に隠されたまま
+	――まだしっかりと動いて、いた。
+
+@@message{"target":"message"}
+	男たちは、ガラスの奥で動いている棘か虫の触角のよ
+	うな時計の針を見、小さくうなずき――
+	そして、無精髭で汚れた口を小さく、笑いで歪ませる。
+
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「……始めろ。まだでかい音は立てるな」
+
+@@message{"faceFile":"","label":"囚人Ｃ","voiceFile":"","target":"message"}
+	「……了解。おい、煙草もうひとつだ」
+
+@@message{"faceFile":"","label":"囚人Ｄ","voiceFile":"","target":"message"}
+	「……へへ、やっとだ、クソ――」
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"BG01_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	男たちは、ヒソヒソと囁き……。
+	その頃には、ベッドで寝ていた囚人たちは全員床に降
+	り、輪を作って闇の中に何かを隠しながら、動いていた。
+
+@@message{"target":"message"}
+	床で寝ていた囚人たちも起き上がり、そうっと、闇の
+	中でさらに黒い影になって、動き出す。
+	――この雑居房にいた男たちは、ほぼ全員が……。
+
+//;SE:鉄パイプ　小さめ　ゴソゴソ
+@@se{"playCount":0,"ambient":false,"id":"Pri_Move03","volume":1,"file":"SE_LF_0009.mp3"}
+	何の号令も命令もなしに、全員が何かの目的を持って
+	動き出していた。全員、ＧＤのギャングたち――
+	そして、この独房で動いていないのは……。
+
+@@soundfade{"time":500,"volume":0,"target":"Pri_Move03"}
+//;↓任務はこれで終わる、自分も死ぬ　楽になれるが怖い……
+@@message{"faceFile":"","label":"囚人53","voiceFile":"","target":"message"}
+	「……ぅ、うう、や、やるのか……」
+
+@@message{"faceFile":"","label":"囚人Ｅ","voiceFile":"","target":"message"}
+	「――ああ。
+	　けど、あんたの出番はもうチョイ後だ。そこにいな」
+
+@@message{"faceFile":"","label":"囚人53","voiceFile":"","target":"message"}
+	「わ、わかって……る、ぅッ……痛、く……」
+
+@@message{"target":"message"}
+	壁に背を預け、丸くなってしゃがみこんでいた男は、
+	ＧＤではなく、一般囚のその男は――
+
+@@message{"target":"message"}
+	胃の病気とその苦痛で、すっかり痩けてしまった顔に
+	脂汗をにじませ、動き出す男たちに血走った目を向け
+	て……いた。その顔には、恐怖、そして緊張――
+
+@@message{"target":"message"}
+	そして…………。
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf04_cylindrical03_hrz.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//;バクシー登場　～まだ痴呆のイカレモードで
+//;↓うつむいて、半分眠っている雰囲気で　凶暴さ覚醒中……
+//;↓フェイスで、覚醒前のうつむきバージョンなど？
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_5_0_0_0.png","label":"バクシー","voiceFile":"baxy_0087.mp3","target":"message"}
+	「――…………」
+
+@@message{"target":"message"}
+	その房の闇の奥に、もう一人――
+	動いていない男の姿が、あった。
+	その、大きな身体を野獣のように丸めた男は……。
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_5_0_0_0.png","label":"バクシー","voiceFile":"baxy_0088.mp3","target":"message"}
+	「…………」
+
+@@message{"target":"message"}
+	ただ、うめき声とも寝息ともつかない音を喉と肺の奥
+	から漏らしながら、闇の中、首を丸め――
+	汚れたばらばらの髪を、顔の上にへばりつかせていた。
+
+@@message{"target":"message"}
+	動き出したＧＤの男たちは、だが――
+	独房の中で、動こうとしないその二人の男には、それ
+	以上何も言わず、黙々と……。
+
+//;SE:鉄パイプを外す
+@@se{"playCount":0,"ambient":false,"id":"Pipe_Break01","volume":0.45,"file":"SE_School_0009.mp3"}
+	闇の中、小さな煙草の灯り、そして――
+	明らかに、周到に準備され予行がされていたためらい
+	のない動きで、何かの用意を続ける。
+
+@@soundfade{"time":500,"volume":0,"target":"Pipe_Break01"}
+//;SE:鉄パイプ　カチャカチャ（銃
+
+@@se{"playCount":0,"ambient":false,"id":"Pipe_Build01","volume":0.6,"file":"SE_Weapon_0019.mp3"}
+@@message{"target":"message"}
+	一人の男が、寝台から外した鉄パイプを――
+	明らかに、他の部品とは質感の違うその鋼鉄の筒を
+	持って、そこに隠していた別の金属をあてがう。
+
+@@soundfade{"time":500,"volume":0,"target":"Pipe_Build01"}
+//;SE:金属ねじをはめ込む　キュキュ
+
+@@se{"playCount":0,"ambient":false,"id":"Pipe_Build02","volume":0.35,"file":"SE_Weapon_0021.mp3"}
+	金属同士が噛みあい、何かの形を作る音。
+	小さな煙草の火が、ふかされて数度、明るくなると、
+	その鉄パイプの片方にはＬ型の何かが、つけられ――
+
+@@soundfade{"time":500,"volume":0,"target":"Pipe_Build02"}
+//;SE:ジャキン（ショットガンを折る
+
+@@se{"playCount":0,"ambient":false,"id":"Pipe_Build03","volume":0.4,"file":"SE_Misc_0021.mp3"}
+@@message{"target":"message"}
+	鋼鉄の装置が男の手の中で噛みあい、また外れるとき
+	独特の音を無機質に響かせる。
+
+@@soundfade{"time":500,"volume":0,"target":"Pipe_Build03"}
+@@se{"playCount":0,"ambient":false,"id":"Pipe_Build04","volume":0.4,"file":"SE_Misc_0020.mp3"}
+@@message{"faceFile":"","label":"囚人Ｃ","voiceFile":"","target":"message"}
+	「……へへ。……よし、そっちは――」
+
+@@soundfade{"time":500,"volume":0,"target":"Pipe_Build04"}
+@@message{"faceFile":"","label":"囚人Ｄ","voiceFile":"","target":"message"}
+	「こっちも火を……」
+
+@@se{"playCount":0,"ambient":false,"id":"Break_Glass01","volume":0.55,"file":"SE_A6_21570.mp3"}
+	別の囚人は、ベッドの横木にしてあった角材を外し、
+	それを２つ並べ――
+	また別の男が、ポケットから出したガラスの破片を、
+
+@@soundfade{"time":500,"volume":0,"target":"Break_Glass01"}
+//;SE:パリ、パリン（ガラスを押し割る
+@@se{"playCount":0,"ambient":false,"id":"Break_Glass02","volume":0.8,"file":"SE_A6_04130.mp3"}
+@@soundfade{"time":250,"volume":0,"target":"Break_Glass02"}
+	コンクリの上でガラス片を押し割って、鋭利な破片を
+	作ると……それを、ワイパーゴムの溝の中にずらりと
+	並べ、今度はそのゴムを角材２本でサンドイッチし、
+
+@@sestop{"id":"Break_Glass02"}
+//;SE:きつく縛る
+
+@@se{"playCount":0,"ambient":false,"id":"Make_Makana01","volume":1,"file":"SE_A1_07139.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Make_Makana01"}
+	さらに、その角材をワイパーゴムできつく縛って――
+	凶悪な破片が両側にズラリと並んだ、アステカ式の大
+	きな棍棒を作って、握りに布切れを巻く。
+
+@@sestop{"id":"Make_Makana01"}
+	別の男たちは、ベッドの角材、そして鉄パイプを手に、
+	これから闘争か、暴動でも起こそうとする囚人の姿
+	になって――闇の中、静かにうずくまっていた。
+
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「……時間は？」
+
+@@message{"faceFile":"","label":"囚人Ｃ","voiceFile":"","target":"message"}
+	「そろそろ０時――」
+
+//;兄貴を、起こせ:いよいよ計画実行。緊張のこもったようす
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「……オーケー。――兄貴を、起こせ」
+
+@@layervisible{"visible":false,"id":"message"}
+// →[prison07_01escape01:]
+@@soundfade{"time":1000,"volume":0,"target":"AMB_Nature"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@sestop{}
+// END

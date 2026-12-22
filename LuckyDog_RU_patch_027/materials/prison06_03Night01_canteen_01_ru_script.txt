@@ -1,0 +1,196 @@
+//シーンID[ prison06_03Night01_canteen_01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;画面切り替え演出　別カメラ演出シーンへ
+//;背景:刑務所/運動場（夕）
+//;SE:遠くのホイッスル連　ざわめき囚人
+
+@@se{"playCount":0,"ambient":false,"id":"EndBELL_1","volume":0.6,"file":"SE_A6_19546.mp3"}
+@@image{"file":"BG50_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"GuardWhistle1","volume":1,"file":"SE_B3_17587.mp3"}
+@@message{"target":"message"}
+	Колокол, возвещающий конец
+	работ и этого поганого
+	дня, звенит над площадью,
+
+@@message{"target":"message"}
+	и следом — брань
+	и свистки надзирателей.
+
+@@soundfade{"time":500,"volume":0,"target":"EndBELL_1"}
+@@soundfade{"time":250,"volume":0,"target":"GuardWhistle1"}
+@@message{"target":"message"}
+	Толпа заключённых,
+	измотанных работами
+	и солнцем, строится
+
+@@message{"target":"message"}
+	в колонны —
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@sound{"volume":0,"file":"BGM_03.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG01_12_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+	Я, как образцовый
+	заключённый с поручением,
+	отделяюсь от неряшливой
+
+@@message{"target":"message"}
+	колонны и иду к зданию
+	одиночек.
+	 — Пора.
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Надо спешить в столовую,
+	в логово банды Гонсалеса.
+	…Там — последний штрих.
+
+@@message{"target":"message"}
+	…Там, в столовой,
+	встретиться с Саймоном
+	и провести сделку.
+
+@@message{"target":"message"}
+	 — И тогда для побега
+	карты… соберутся.
+
+@@message{"target":"message"}
+	…Я иду и осторожно
+	двигаю рукой.
+	Ощупываю под робой
+
+@@message{"target":"message"}
+	тайник и проверяю
+	«карты» этого плана.
+
+@@message{"target":"message"}
+	Если меня вдруг
+	не вернут в камеру,
+	или переведут, или
+
+@@message{"target":"message"}
+	устроят дезинфекцию —
+	всё имущество
+	я носил с собой.
+
+@@message{"target":"message"}
+	…Жизненно важный
+	набор для вскрытия
+	замков.
+
+@@message{"target":"message"}
+	…И настоящие патроны —
+	пачка долларов,
+	добытая здесь.
+
+@@message{"target":"message"}
+	…А дальше — цифры
+	в голове.
+
+@@message{"target":"message"}
+	…Хорошо.
+	…Осталось — тут —
+
+@@message{"target":"message"}
+	Инструмент, чтобы пролезть
+	в тот тоннель
+	из восьмой камеры,
+
+@@message{"target":"message"}
+	и инструмент, чтобы
+	без потерь вывести
+	четырёх главарей —
+
+@@message{"target":"message"}
+	тогда карты для игры
+	соберутся.
+
+@@message{"target":"message"}
+	А этот козырь выдаст…
+	Не думал, что доверю
+	судьбу целиком
+
+@@message{"target":"message"}
+	тому старику —
+	Саймону, что ждёт
+	в столовой.
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_12_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	Я смешиваюсь
+	с образцовыми, что греются
+	на закатном солнце
+
+@@message{"target":"message"}
+	до камер, а потом —
+	подхожу к другой
+	группе.
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_12_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+//;SE:ざわめき　ギャングたち　笑い
+//;↓ここは、ギャング系の囚人たちの集まりです
+@@message{"faceFile":"","label":"Заключённый 60","voiceFile":"","target":"message"}
+	«А-а, чёрт.
+	Сегодня жара — жуть.
+	Пойдём скорее жрать»
+
+@@message{"faceFile":"","label":"Заключённый 61","voiceFile":"","target":"message"}
+	«Ага, пойдём быстрее,
+	а то останется
+	одна помойка.
+
+@@message{"faceFile":"","label":"Заключённый 61","voiceFile":"","target":"message"}
+	Пусть этим
+	макаронники и чёрные
+	занимаются, ага»
+
+//;SE:ガハハ笑い
+@@message{"target":"message"}
+	Смешиваюсь с шестёрками
+	GD и прибившимися
+	к ним блатными,
+
+@@message{"target":"message"}
+	и иду в столовую.
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+//;SE:多数の足音
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	Я иду, опустив голову,
+	чтобы не показать лицо,
+	и вижу: надзиратели
+
+@@message{"target":"message"}
+	у входа делают вид,
+	что не замечают,
+	и пропускают толпу.
+
+@@message{"target":"message"}
+	…Удалось.
+	Я протискиваюсь сквозь
+	прореху в этих дырявых
+
+@@message{"target":"message"}
+	правилах и иду прямо
+	в логово зверя —
+	в столовую.
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical03_hrz.png"}
+// →[prison06_03Night01_canteen_02:]
+@@sestop{}
+// END

@@ -1,0 +1,480 @@
+//シーンID[ prison01_01AM01_intro02 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_09_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	Нашу колонну привели…
+
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+//;背景:刑務所/運動場（朝）
+// ▼BG：画像コマンド
+@@message{"target":"message"}
+	Ещё по дороге я почуял неладное.
+	Вместо привычной лестницы в столовую
+	нас погнали по другому коридору.
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"StepStop","volume":1,"file":"SE_Footstep_0047.mp3"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW01"}
+@@image{"file":"BG01_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical03_hrz.png"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"","label":"Заключённый 7","voiceFile":"","target":"message"}
+	«П-почему?
+	Что происходит-то?»
+
+@@soundfade{"time":250,"volume":0,"target":"StepStop"}
+@@message{"faceFile":"","label":"Заключённый 3","voiceFile":"","target":"message"}
+	«А завтрак?
+	Какого чёрта?!»
+
+@@message{"target":"message"}
+	И вот мы зачем-то на улице,
+	на пустой площадке.
+	Погода чудная, солнце слепит глаза.
+
+@@message{"target":"message"}
+	То есть сегодня нам
+	только солнечный свет на халяву?
+
+@@message{"faceFile":"","label":"Заключённый 8","voiceFile":"","target":"message"}
+	«Эй, надзиратель!
+	А почему не в столовую?»
+
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW01"}
+@@message{"faceFile":"","label":"Надзиратель 8","voiceFile":"","target":"message"}
+	«Тихо! Молчать!
+	За разговоры — взыскание!»
+
+@@message{"target":"message"}
+	При выходе из корпуса
+	нас передали другим надзирателям.
+	И этот тоже — незнакомая рожа.
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«Кхм… Значит, так.
+	Вы со второго этажа корпуса B?»
+
+@@message{"target":"message"}
+	Голос злой до невозможности.
+	Явно недоспал
+	и перекурил сверх меры.
+
+@@message{"target":"message"}
+	Поглядывая на бумажку
+	в планшете, он изволит объявить:
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«Для начала: правила
+	внутреннего распорядка изменились».
+
+@@soundfade{"volume":0,"time":1500}
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW03","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW03"}
+	По толпе проходит гул.
+	Кто-то уже открывает рот,
+	чтобы выругаться.
+
+@@message{"target":"message"}
+	Но надзиратель не выпускает
+	дубинку из рук,
+	и смельчак тут же сникает.
+
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW03"}
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«Отныне полный паёк
+	выдаётся только работающим.
+	Кто не работает — получает завтрак.
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	Хочешь жрать — работай.
+	Понятно, свиньи?»
+
+@@message{"faceFile":"","label":"Заключённый 7","voiceFile":"","target":"message"}
+	«Ч-что?.. Да как же…»
+
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW04","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1500,"volume":0.3,"target":"AMB_ZAW04"}
+@@message{"target":"message"}
+	На этот раз среди зэков
+	слышатся растерянные возгласы
+	и сдержанный ропот.
+
+@@message{"target":"message"}
+	Надзиратели отмахиваются,
+	как от назойливых мух.
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«Сегодня переносим
+	и обрабатываем привезённую древесину.
+	Рабочую площадку вон там видите?
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	Живо туда, записываться
+	в добровольцы. Всё…»
+
+@@message{"target":"message"}
+	Тут несколько отчаянных зэков
+	не выдерживают
+	и начинают кричать.
+
+@@message{"faceFile":"","label":"Заключённый 8","voiceFile":"","target":"message"}
+	«П-постойте!
+	Мы со вчерашнего дня
+	ни крошки, ни глотка не получили!
+
+@@message{"faceFile":"","label":"Заключённый 8","voiceFile":"","target":"message"}
+	Как же нам работать?
+	Хоть что-нибудь сначала…»
+
+@@message{"faceFile":"","label":"Надзиратель 8","voiceFile":"","target":"message"}
+	«А? Ваша группа
+	вроде уже позавтракала?
+	Корпус B, второй этаж… Ну-ка…»
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«Чёрт, при передаче напутали.
+	Ладно, плевать. Всё равно…
+	Стоять-то чего? На работы, живо!»
+
+@@message{"target":"message"}
+	Сволочи…
+	Эти канцелярские крысы
+	перепутали группы.
+
+@@message{"target":"message"}
+	И выставили нас на улицу
+	голодными.
+
+@@message{"target":"message"}
+	Но возражать сейчас
+	совершенно бесполезно.
+	Это ясно без слов.
+
+@@message{"target":"message"}
+	Опускаю голову, закусив
+	болящие от жажды губы.
+
+@@message{"target":"message"}
+	А недовольный гул всё не стихает.
+	Ряды начинают расползаться.
+
+@@message{"target":"message"}
+	Голод и жажда
+	лишают людей последних сил терпеть.
+
+@@message{"faceFile":"","label":"Заключённый 7","voiceFile":"","target":"message"}
+	«П-постойте, ну постойте!
+	По законам штата
+	принудительный труд запрещён!
+
+@@message{"faceFile":"","label":"Заключённый 7","voiceFile":"","target":"message"}
+	Даже для заключённых!
+	Вы не имеете…»
+
+@@message{"faceFile":"","label":"Надзиратель 8","voiceFile":"","target":"message"}
+	«Разговоры запрещены!
+	Не слышал, что ли?!»
+
+@@message{"faceFile":"","label":"Заключённый 7","voiceFile":"","target":"message"}
+	«А-адвокату скажу!
+	В комиссию по правам человека заявлю!
+	Так с гражданами США…»
+
+@@message{"target":"message"}
+	Сейчас этому безумцу
+	прилетит дубинкой, думаю я.
+	Но надзиратель лишь морщится.
+
+@@message{"target":"message"}
+	И в ход идёт вовсе не его дубинка…
+
+//;↓ホールマン　堅気さんをいじめる権力持ちチンピラです
+@@se{"playCount":0,"ambient":false,"id":"Holeman_Step01","volume":1,"file":"SE_Footstep_0047.mp3"}
+@@message{"faceFile":"","label":"Заключённый 9","voiceFile":"","target":"message"}
+	«Эй, ты».
+
+@@soundfade{"time":500,"volume":0,"target":"Holeman_Step01"}
+@@message{"label":"Заключённый 7","target":"message"}
+	«Ч-что? Вы кто?..»
+
+@@se{"playCount":0,"ambient":false,"id":"Holeman_Swing01","volume":1,"file":"SE_ld1_00084.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"knife_R_b.png"}
+@@se{"playCount":0,"ambient":false,"id":"Holeman_Attack01","volume":0.9,"file":"SE_Weapon_0051.mp3"}
+@@image{"file":"BG01_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"label":"Заключённый 7","target":"message"}
+	«Гх!.. Уэ!»
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":250,"volume":0,"target":"Holeman_Swing01"}
+@@soundfade{"time":500,"volume":0,"target":"Holeman_Attack01"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW04"}
+@@se{"playCount":0,"ambient":false,"id":"Prisoner7_Down","volume":1,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+	Его уже незаметно обступили сзади
+	другие заключённые.
+	И свалили ударами дубинок.
+
+@@message{"target":"message"}
+	Даже я, уж на что привык к тюрьме,
+	смотрю с испугом.
+
+@@soundfade{"time":500,"volume":0,"target":"Prisoner7_Down"}
+@@message{"faceFile":"","label":"Заключённый 10","voiceFile":"","target":"message"}
+	«Разговорчики запрещены!
+	Не расслышал, а?!»
+
+@@message{"target":"message"}
+	Нам остаётся лишь смотреть,
+	оцепенев от внезапной жестокости,
+	как избивают нашего оратора.
+
+@@message{"target":"message"}
+	А надзиратель будто ни при чём:
+	похлопывает дубинкой по плечу
+	и ухмыляется.
+
+//;SE:棍棒でタコ殴り
+@@se{"playCount":0,"ambient":false,"id":"Holeman_Attack02","volume":1,"file":"SE_Weapon_0051.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"faceFile":"","label":"Заключённый 7","voiceFile":"","target":"message"}
+	«Гх… Уа!.. Кха…»
+
+@@soundfade{"time":500,"volume":0,"target":"Holeman_Attack02"}
+	Несколько мужиков
+	совершенно открыто молотят его.
+	Он падает в пыль, весь в крови.
+
+@@message{"target":"message"}
+	И больше не шевелится.
+
+@@message{"target":"message"}
+	П-погодите…
+	Прямо при надзирателях?
+	Откуда у зэков оружие? Почему?..
+
+@@message{"target":"message"}
+	Через несколько секунд
+	перепуганные мозги вспоминают слово.
+
+@@message{"target":"message"}
+	Слово поганее налоговой инспекции
+	и смертной казни.
+
+@@se{"playCount":0,"ambient":false,"id":"Carring_prisoner7","volume":1,"file":"SE_B3_03119.mp3"}
+@@message{"target":"message"}
+	Мужики с дубинками подхватывают
+	избитого, как мешок с мусором.
+
+@@soundfade{"time":500,"volume":0,"target":"Carring_prisoner7"}
+//;センセイ:看守のこと
+@@message{"faceFile":"","label":"Заключённый 9","voiceFile":"","target":"message"}
+	«Мразь. Чего это ты
+	начальство расстраиваешь, а?»
+
+@@message{"faceFile":"","label":"Заключённый 10","voiceFile":"","target":"message"}
+	«Э-э, гражданин надзиратель,
+	с этим-то чего делать?»
+
+@@message{"faceFile":"","label":"Надзиратель 8","voiceFile":"","target":"message"}
+	«Хм. Эй, холлманы.
+	Бросьте его в карцер в подвале.
+
+@@message{"faceFile":"","label":"Надзиратель 8","voiceFile":"","target":"message"}
+	В самую грязную дыру,
+	куда больных сажают. Сойдёт».
+
+@@message{"target":"message"}
+	Холлманы.
+	Так он назвал этих мужиков.
+
+@@message{"target":"message"}
+	Они уволокли человека,
+	которого за попытку отстоять права
+	заключённых избили до полусмерти.
+
+//message{"target":"message"}
+//そして残っていたホールマンたちが……
+//たった数人で、俺たち百人ほどの囚人を棍棒と、
+//恐怖で支配する。
+
+@@message{"target":"message"}
+	Оставшиеся холлманы
+	помахивают своими дубинками —
+	брусками, засунутыми в носки.
+
+@@message{"faceFile":"","label":"Заключённый 10","voiceFile":"","target":"message"}
+	«А вы тоже не дурите!
+	Не то… Сами поняли, да?
+	Мрази!»
+
+@@message{"faceFile":"","label":"Заключённый 8","voiceFile":"","target":"message"}
+	«У-у… Господи…»
+
+@@message{"target":"message"}
+	За эти дни нас столько били,
+	и всякий раз — без шанса спастись.
+
+@@message{"target":"message"}
+	Теперь мы — перепуганный скот,
+	послушный голоду, жажде и страху.
+
+@@image{"file":"BG01_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	Холлманы…
+	Давненько не слышал в тюрьме
+	этого дивного, тошнотворного словца.
+
+@@message{"target":"message"}
+	Хотя где их ещё встретишь,
+	кроме тюрьмы.
+
+@@message{"target":"message"}
+	Охраны и так не хватает.
+	Нескольким десяткам надзирателей
+	за сотнями зэков не уследить.
+
+@@message{"target":"message"}
+	Тут-то и нужны холлманы.
+
+@@message{"target":"message"}
+	Разносят еду, таскают грузы…
+	А взамен — освобождение
+	от принудительных работ,
+
+@@message{"target":"message"}
+	право свободно
+	передвигаться по тюрьме
+	и прочие поблажки.
+
+@@message{"target":"message"}
+	Ещё они следят за зэками
+	вместо надзирателей.
+	И порой сами исполняют наказания.
+
+@@message{"target":"message"}
+	Только что видели.
+
+@@message{"target":"message"}
+	По правилам их должны выбирать
+	из примерных заключённых.
+	А на деле…
+
+@@message{"target":"message"}
+	Всё решают тюремные связи.
+	Выбирает местный пахан —
+	старший холлман —
+
+@@message{"target":"message"}
+	сговорившись с надзирателями.
+	А зэкам и без того тошно.
+	Становится ещё тошнее.
+
+@@message{"target":"message"}
+	К какому дерьму приводит
+	вся эта система холлманов,
+	мы только что увидели.
+
+@@message{"target":"message"}
+	Сволочи…
+
+@@soundfade{"volume":0,"time":1500}
+@@se{"playCount":0,"ambient":false,"id":"StepAll02-01","volume":0.8,"file":"SE_Footstep_0053.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"StepAll02-02","volume":0.6,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG50_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	Шатаясь от голода,
+	по приказу надзирателей и холлманов
+	мы идём на рабочую площадку.
+
+@@message{"target":"message"}
+	И все до одного
+	записываемся в «добровольцы».
+
+@@soundfade{"time":750,"volume":0,"target":"StepAll02-01"}
+@@soundfade{"time":750,"volume":0,"target":"StepAll02-02"}
+//;時間経過　画面切り替え
+//;-----------------------------
+//;SE:ドラム缶　木材を引きずる、積み上げる
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@sound{"volume":1,"file":"BGM_22.mp3"}
+@@image{"file":"BG01_17_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Заключённый 9","voiceFile":"","target":"message"}
+	«Эй! Не копаться!
+	Работай как следует, червяки!»
+
+//;↓絶食後の労働で疲労困憊
+
+@@message{"target":"message"}
+	На так называемом рабочем месте
+	ничего похожего на работу
+	не приготовили.
+
+@@message{"target":"message"}
+	Нашей группе приказали
+	вручную таскать тяжеленые бочки
+	и брёвна от железнодорожных путей
+
+@@message{"target":"message"}
+	в дальний угол прогулочного двора.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@message{"target":"message"}
+	Голодные люди надрываются.
+	Нескольких придавило грузом,
+	есть раненые.
+
+@@message{"target":"message"}
+	Но нас без разговоров заставляют
+	продолжать этот бессмысленный труд…
+
+@@layervisible{"visible":false,"id":"message"}
+//;時間経過
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Whistle_end","volume":1,"file":"SE_B3_17586.mp3"}
+@@image{"file":"BG01_17_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@soundfade{"time":250,"volume":0,"target":"Whistle_end"}
+@@message{"label":"Надзиратель 8","target":"message"}
+	«Корпус B, стройся!
+	Живо, отбросы!»
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"StepAll03-01","volume":0.8,"file":"SE_Footstep_0053.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"StepAll03-02","volume":0.6,"file":"SE_Footstep_0033.mp3"}
+	Кажется, уже после полудня
+	нам наконец разрешают поесть.
+
+@@message{"target":"message"}
+	Колонной бестолковых букашек
+	мы тащимся в столовую.
+
+@@layervisible{"visible":false,"id":"message"}
+// →[prison01_01AM01_intro03:]
+@@soundfade{"time":750,"volume":0,"target":"StepAll03-01"}
+@@soundfade{"time":750,"volume":0,"target":"StepAll03-02"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1000}
+@@sestop{}
+// END

@@ -1,0 +1,300 @@
+//シーンID[ prison01_02PM05_ivan_ep02 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+//;SE:大きな缶がこすれる
+
+@@message{"target":"message"}
+	こんにちは、新入りホールマン、ジャンカルロです。
+	ホールマンはムショの中でも比較的自由に動ける。
+
+@@message{"target":"message"}
+	……というのは、まあタテマエというか理想論。
+	実際には――
+
+@@message{"target":"message"}
+	俺たち下っぱホールマンは４人がかりで、外の作業場
+	にいる囚人たちに水を運ぶ仕事をさせられた。
+	なんでも、脱水症状で倒れている囚人がいるとか。
+
+@@message{"target":"message"}
+	……たぶん、手違いでメシの支給がないまま労役させ
+	られてる連中がいる感じ――
+	これっぽっちの水じゃ、どうにもならなさそうだが。
+
+//;場所移動
+//;背景:刑務所/スクラップ置場（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+	俺たちが水の缶を運ばされたそこは――
+	あの夜、機関車が囚人と一緒に運び込んだ資材のひと
+	つ、スクラップにされた自動車の残骸、その山だった。
+
+@@message{"target":"message"}
+	労役、というか強制労働の囚人たちは、秋だというの
+	にギラギラ照りつける太陽の下、あぶられた虫みたい
+	にノロノロ、ヨロヨロとその鉄くずにとりつき……。
+
+@@message{"target":"message"}
+	オモチャみたいな工具、そして素手で、スクラップの
+	車からタイヤやシートなど非金属の部品を剥がす仕事
+	をさせられていた。
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"看守６","voiceFile":"","target":"message"}
+	「囚人ども！　班ごとに休憩を入れさせてやる。
+	　水をやるから、順序良く並べ！」
+
+@@message{"target":"message"}
+	野蛮な看守の声が響くと、働かされていた囚人たちは
+	よろよろくず鉄の山を離れ……。
+
+@@message{"target":"message"}
+	小さなカップいっぱいの水をもらうため、羊みたいに
+	おとなしく行列していた。
+	……これ、全員分、ねえよなあ。
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「おいホールマン、あとでこの缶を回収しに来い」
+
+@@message{"faceFile":"01_fa_gian_2_0_4_3_3_0_0.png","label":"ジャン","voiceFile":"gian_0152.mp3","target":"message"}
+	「りょうかいでーす、センセイ！」
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	俺はペコペコおじぎをして……その場を、離れる。
+	まだまだ俺のラッキーは残っていましたワー。
+	少しばかりの自由時間が手に入った、そして……。
+
+@@message{"target":"message"}
+	……いたいた。
+	ちょうど、ここで作業させられている連中はイヴァン
+	のいる階の囚人たちだった。
+
+@@message{"target":"message"}
+	ふらふら歩き視線をさまよわせていた俺の目に、
+
+//;イヴァン登場　囚人服
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_1_0_0_0_1_0.png","label":"イヴァン","voiceFile":"ivan_0046.mp3","target":"message"}
+	「ん？　誰かと思ったら、またてめえかよクソ」
+
+@@message{"target":"message"}
+	向こうも同時に俺を見つけた。
+	イヴァンは、サビだらけのモンキーレンチを手にして
+	スクラップの分解をしている最中だった。
+
+@@message{"faceFile":"01_fa_gian_2_0_12_0_6_0_0.png","label":"ジャン","voiceFile":"gian_0153.mp3","target":"message"}
+	「向こうで水配ってるぜ。いかなくていいのか？」
+
+@@message{"faceFile":"06_fa_ivan_4_0_0_3_3_0_0.png","label":"イヴァン","voiceFile":"ivan_0047.mp3","target":"message"}
+	「アホぬかせ。
+	　こんなところの生水なんてヤバくて飲めるかよ。
+	　俺はこんなところで死ぬ気はねえんだクソ」
+
+@@message{"faceFile":"01_fa_gian_1_0_0_1_3_0_0.png","label":"ジャン","voiceFile":"gian_0154.mp3","target":"message"}
+	「はー。意外と細かいのね」
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@message{"target":"message"}
+	俺は周囲に目を……。
+	サボって、だべっているのを看守とかに見つかると
+	ヤバイかなと思ったが――
+
+@@message{"target":"message"}
+	この場所は、例の水配ってる場所からは死角だし
+	好都合。
+
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@message{"faceFile":"06_fa_ivan_1_0_0_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0048.mp3","target":"message"}
+	「それより、てめえ。何しに来たんだよ？」
+
+@@message{"faceFile":"01_fa_gian_1_0_0_5_3_0_0.png","label":"ジャン","voiceFile":"gian_0155.mp3","target":"message"}
+	「んー。いやね。
+	　なんか、そっちで目新しい情報でもあったかなーと」
+
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_3_0_6_1_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0049.mp3","target":"message"}
+	「アホか。そんなすぐにホイホイ新しいネタが転がっ
+	　て来るわけねえだろ。
+	　それに……てめえ、ヒラの兵隊だろうが！？」
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":true,"id":"GDStep1","volume":0,"file":"SE_Footstep_0033.mp3"}
+@@soundfade{"time":500,"volume":1,"target":"GDStep1"}
+@@wait{"force":false,"time":500}
+//;↓ラスタマン風のファンキーなＧＤギャングさん
+@@message{"faceFile":"","label":"囚人12","voiceFile":"","target":"message"}
+	「ヘイ、ブラザー」
+
+@@soundfade{"time":500,"volume":0,"target":"GDStep1"}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_4_0_0_4_4_0_0.png","label":"イヴァン","voiceFile":"ivan_0050.mp3","target":"message"}
+	「あ？」
+
+@@message{"faceFile":"","label":"囚人12","voiceFile":"","target":"message"}
+	「むこうのフォードのスクラップの座席下に、ヨ。
+	　シャバの雑誌みつけたゼ、お前も読みに来い」
+
+@@image{"file":"06_st_ivan_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_1_0_1_0_1_0.png","label":"イヴァン","voiceFile":"ivan_0051.mp3","target":"message"}
+	「ケッ、エロ本見つけたガキじゃねーんだから。
+	　ああ、わかった。あとで行く、サンキュ」
+
+@@message{"faceFile":"","label":"囚人12","voiceFile":"","target":"message"}
+	「そっちのあんた、白カエル」
+
+@@message{"faceFile":"01_fa_gian_2_0_10_4_3_2_0.png","label":"ジャン","voiceFile":"gian_0156.mp3","target":"message"}
+	「へ、はえ？」
+
+@@message{"faceFile":"","label":"囚人12","voiceFile":"","target":"message"}
+	「イヴァンの手下か？
+	　だったらあんたも雑誌見に来てもいいぜ。
+	　パイオーツでけえナオンのグラビアのってるぜ」
+
+@@soundfade{"volume":0,"time":1000}
+	どうも、と俺が生返事……。……ッ、っと！？
+	……このカリブあたりのクロちゃん――
+	凶悪なゲンコツの甲に、ＧＤの刺青がグサリと。
+
+@@se{"playCount":0,"ambient":true,"id":"GDStep2","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"GDStep2"}
+	……こいつ、ＧＤのギャングかよ！？
+	俺が突然の敵側勢力の出現に驚いてるうちに……。
+	そのギャングは、ふらふら頭を揺らし行ってしまう。
+
+@@layervisible{"visible":false,"id":"message"}
+@@sestop{"id":"GDStep2"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"01_fa_gian_2_0_1_2_7_2_0.png","label":"ジャン","voiceFile":"gian_0157.mp3","target":"message"}
+	「お、おい、おい。イヴァンあれ、あれ。
+	　さっきの……ギャングじゃねーか。
+	　しかも、デイバンでうちと揉めてるっていう」
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_3_0_6_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0052.mp3","target":"message"}
+	「ああ？　あー。あいつか、ＧＤの下っぱ野郎だ。
+	　それがなんだってんだ、ああ？」
+
+@@message{"faceFile":"01_fa_gian_2_0_1_0_6_2_0.png","label":"ジャン","voiceFile":"gian_0158.mp3","target":"message"}
+	「いやいや。さすがに……マズイんじゃね？
+	　アレと友達付き合い、ってかブラザーって。
+	　……ＣＲ：５の幹部、でしょ、おまえさあ……」
+
+@@sound{"volume":1,"file":"BGM_02.mp3"}
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"06_fa_ivan_2_0_3_2_0_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0053.mp3","target":"message"}
+	「おまえ、じゃねえ！　叔父貴って呼べこのボケ！
+	　てか、ＧＤのやつらとつるむとなんだってんだ？」
+
+@@message{"faceFile":"01_fa_gian_2_0_1_4_5_2_0.png","label":"ジャン","voiceFile":"gian_0159.mp3","target":"message"}
+	「いやあ、まずいでしょ。
+	　その、状況が状況だし、立場が……」
+
+@@message{"target":"message"}
+	さすがに“裏切り”という言葉をこの場で出すほど
+	俺も蛮勇っていうか、アホじゃないけど……。
+	……というかこいつ、大丈夫か？
+
+@@message{"target":"message"}
+	……敵側のギャングと、慣れ合うとか――
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_2_0_3_3_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0054.mp3","target":"message"}
+	「あのなあ、ったく。相手がギャングだからってだけ
+	　で、野良犬みたいにケンカ売りまくってみろ。
+	　すぐにムショん中が敵だらけになっちまわあ」
+
+@@message{"faceFile":"06_fa_ivan_4_0_0_3_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0055.mp3","target":"message"}
+	「ＧＤっても、いまここで殺しあってるわけじゃねえ。
+	　だったら付き合いがありゃあよ、ネタも手に入るし
+	　色々便利だろうが？　ちがうかボケ」
+
+@@message{"faceFile":"06_fa_ivan_4_0_4_4_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0056.mp3","target":"message"}
+	「それにいろいろ情報欲しい、って言ったのは
+	　テメエだろ？　それに……なにか？　そっち
+	　はＧＤの囚人にパイプ、あるのか？　ええ？」
+
+@@message{"target":"message"}
+	……。
+
+@@message{"target":"message"}
+	……ごもっともでございます。
+
+@@message{"target":"message"}
+	……無難なムショライフを送るために、これまでは意
+	図的にＧＤの奴らとは接触しないようにしていたんだ
+	が。
+
+@@message{"target":"message"}
+	……それが裏目った、というか――
+	……くやしい、イヴァンに正論で説教されてるぞ、俺。
+
+@@image{"file":"06_st_ivan_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_4_0_2_1_4_0_0.png","label":"イヴァン","voiceFile":"ivan_0057.mp3","target":"message"}
+	「ま――さっきのやつのグループにハナシ、つけらあ。
+	　ＧＤ方面で、なんかこの騒ぎのネタが聞けるかもな」
+
+@@message{"faceFile":"01_fa_gian_3_0_4_0_7_1_0.png","label":"ジャン","voiceFile":"gian_0160.mp3","target":"message"}
+	「……ほどほどにな。
+	　俺だからいいけど……ベルナルドあたりに見つかる
+	　とやばいぜ、さっきの」
+
+@@message{"faceFile":"06_fa_ivan_3_0_2_1_5_0_0.png","label":"イヴァン","voiceFile":"ivan_0058.mp3","target":"message"}
+	「フン、こっちはぜんぜん構わねえぜ？
+	　それとも何か？　チクりでもすんのかよ？」
+
+@@message{"faceFile":"01_fa_gian_1_0_4_1_3_0_0.png","label":"ジャン","voiceFile":"gian_0161.mp3","target":"message"}
+	「…………ばーか」
+
+@@image{"file":"06_st_ivan_prison_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"06_fa_ivan_3_0_1_0_3_1_0.png","label":"イヴァン","voiceFile":"ivan_0059.mp3","target":"message"}
+	「！！　ンだとてめえ！？」
+
+@@se{"playCount":0,"ambient":true,"id":"END_GianStep1","volume":1,"file":"SE_Footstep_0031.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@soundfade{"time":2500,"volume":0,"target":"END_GianStep1"}
+	しっかり俺の小声を聞きつけたイヴァンが怒るのを背
+	に、俺はそそくさとその場を逃げ出していた。
+	……たしかに、ＧＤの情報はありがたい、が……。
+
+@@message{"target":"message"}
+	……大丈夫か、あいつ……？
+
+//;ここまで
+// →[prison01_03Night:]
+@@soundfade{"time":1000,"volume":0,"target":"END_GianStep1"}
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

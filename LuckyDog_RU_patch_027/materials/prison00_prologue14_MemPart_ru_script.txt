@@ -1,0 +1,188 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_06.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+//;↓ジョシュア、ふむ、というような。やっときた、な感じで
+//;（隣の看守に気取られないよう）ため息ついた雰囲気で
+@@message{"target":"message"}
+	Один из надзирателей —
+	мой знакомый Джошуа, сейчас на службе.
+
+@@message{"target":"message"}
+	Киваю ему в знак приветствия
+	и собираюсь пройти мимо…
+
+@@sestop{}
+//;SE:ザッ　差し出された警棒
+//;↓顔なじみのジャンに異常を伝えたいが、周りに同業と
+//;囚人がいるので、きびしい雰囲気で
+@@se{"playCount":0,"ambient":false,"id":"Josh_Baton01","volume":1,"file":"SE_Action_0020.mp3"}
+@@soundfade{"volume":0,"time":500}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":1000,"volume":0,"target":"Josh_Baton01"}
+@@message{"faceFile":"18_fa_josh_0_2_0_0_0_0.png","label":"Джошуа","voiceFile":"josh_0001.mp3","target":"message"}
+	«Стоять. Номер 02856!
+	Обе руки на стену. Проверка личных вещей».
+
+@@message{"faceFile":"01_fa_gian_2_0_10_2_0_2_0.png","label":"Джан","voiceFile":"gian_0046.mp3","target":"message"}
+	«А? Эй, погоди… Ты чего вдруг?»
+
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@message{"faceFile":"18_fa_josh_0_0_0_2_0_0.png","label":"Джошуа","voiceFile":"josh_0002.mp3","target":"message"}
+	«Живо! За неповиновение — карцер!»
+
+@@message{"faceFile":"01_fa_gian_3_0_4_0_0_1_0.png","label":"Джан","voiceFile":"gian_0047.mp3","target":"message"}
+	«Э-э?.. Л-ладно, понял».
+
+@@message{"target":"message"}
+	Вокруг останавливаются зэки
+	и скалятся в предвкушении.
+	Это голытьба с пустыми карманами.
+
+@@message{"target":"message"}
+	А что в карманах у тех,
+	кто поспешил убраться, —
+	сами понимаете.
+
+@@se{"playCount":0,"ambient":false,"id":"GianHold","volume":0.6,"file":"SE_Apparel_0006.mp3"}
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"gradation_01_rev.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"target":"EFF2","alpha":0.5,"y":-14,"flipX":false,"file":"vignette_01.png"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":500,"volume":0,"target":"GianHold"}
+	От Джошуа так и веет напряжением.
+	Совсем на себя не похож.
+	Я покорно подчиняюсь.
+
+@@message{"target":"message"}
+	Становлюсь к нему спиной,
+	упираясь обеими руками
+	в стену коридора.
+
+@@sestop{"id":"GianHold"}
+@@message{"target":"message"}
+	Не успеваю даже обрадоваться,
+	что это не Ллойд…
+
+@@message{"target":"message"}
+	Джошуа уже ощупывает меня
+	поверх тюремной робы, похлопывая
+	дубинкой и свободной левой рукой.
+
+@@message{"target":"message"}
+	Что это с ним вдруг?
+	Обычно он не такой строгий.
+	Я что, успел его чем-то разозлить?..
+
+@@message{"target":"message"}
+	При мне вроде бы только
+	сигареты да спички.
+	За них сейчас не наказывают.
+
+@@message{"target":"message"}
+	Так что проблем быть не должно…
+	Ох, хорошо, что яблоки сбыл.
+
+@@message{"target":"message"}
+	…
+
+@@message{"target":"message"}
+	А, чёрт… Вот влип.
+	Яйцо-то…
+
+@@message{"target":"message"}
+	Выносить еду строго запрещено.
+	Я уже приготовился к обыску камеры
+	и карцеру — то есть полному разорению.
+
+@@message{"target":"message"}
+	И тут…
+
+@@message{"faceFile":"18_fa_josh_0_2_0_0_0_0.png","label":"Джошуа","voiceFile":"josh_0003.mp3","target":"message"}
+	«Всё в порядке. Номер 02856!
+	Руки от стены. Смирно!»
+
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+@@message{"target":"message"}
+	А?.. Странно.
+	Он же точно нащупал
+	моё яичко в кармане…
+
+@@message{"target":"message"}
+	Стою столбом, ничего не понимая.
+	А передо мной…
+
+@@message{"faceFile":"","label":"Заключённый 2","voiceFile":"","target":"message"}
+	«Тьфу, скукота».
+
+@@message{"target":"message"}
+	Те, кто надеялся поглазеть на мою беду,
+	с ворчанием расходятся.
+
+@@message{"target":"message"}
+	Второй надзиратель тоже разочарованно
+	снова отворачивается к столовой.
+
+@@message{"faceFile":"01_fa_gian_2_0_0_3_4_2_0.png","label":"Джан","voiceFile":"gian_0048.mp3","target":"message"}
+	«Э-э… Мне можно идти?»
+
+@@message{"target":"message"}
+	Я всё ещё торчу в коридоре,
+	как нашкодивший пацан.
+
+@@message{"target":"message"}
+	Джошуа бросает взгляд по сторонам
+	и негромко, но резко…
+
+//;EV▽▽▽
+//;↓かなり緊張した雰囲気でお願いいたします
+//;bad_ev011
+@@image{"file":"bad_ev011_prison00_prologue14_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"label":"Джошуа","voiceFile":"josh_0004.mp3","target":"message"}
+	«Джанкарло… Вернёшься — сразу собери весь товар.
+	Сразу же…»
+
+@@message{"target":"message"}
+	До меня доносится его шёпот.
+	Что?! Оборачиваюсь…
+
+@@image{"file":"bad_ev011_prison00_prologue14_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"bad_ev011_prison00_prologue14_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"left_right.png"}
+@@wait{"force":false,"time":500}
+//;EVここまで▲▲▲
+
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	А Джошуа уже опять
+	с казённой физиономией
+	следит за столовой.
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

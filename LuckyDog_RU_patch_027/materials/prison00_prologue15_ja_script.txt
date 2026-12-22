@@ -1,0 +1,62 @@
+//シーンID[ prison00_prologue15 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1500}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":1500}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+//;EV▽▽▽
+//;bad_ev012
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+//;SE:抗争　車アクション、銃声など　小さめ
+
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__prison00_prologue15_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"SL","volume":0.3,"file":"SE_DSSE0082.mp3"}
+@@soundfade{"volume":0,"time":1000}
+@@wait{"force":false,"time":1000}
+//;SE:大きくなる、リアルに
+//;↓目覚めかけ、もうろうとした雰囲気で
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	ビクッと身体がケイレンして――俺は、目を覚ました。
+
+@@message{"target":"message"}
+	……音が――夢の中、やかましく鳴り響いていた音が、
+	固いベッドの上でうずくまっていた俺を目覚めさせ、
+	そして困惑させていた。
+
+//soundfade{"time":500,"target":"GateOpen","volume":0}
+@@message{"faceFile":"01_fa_gian_3_0_4_5_0_1_0.png","label":"ジャン","voiceFile":"gian_0051.mp3","target":"message"}
+	「な、なんだぁ……こいつ、は……？」
+
+@@soundfade{"time":1000,"volume":0,"target":"GateOpen_prison00_prologue13"}
+@@soundfade{"time":500,"volume":0,"target":"SL"}
+	くそ、まだアタマがぼけている。
+	……消灯後の独房の暗闇の中、俺は虫けらみたいにベッ
+	ドの上でもがいて、やっと身を起こす。
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":750}
+@@sestop{}
+// →[prison00_prologue16:]
+// END

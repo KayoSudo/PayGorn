@@ -1,0 +1,871 @@
+//シーンID[ prison02_02PM05_guard_ep04 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+//;SE:男たちのざわめき
+@@message{"target":"message"}
+	То беготня, то тягомотина.
+	Наконец работа в столовой
+	закончилась.
+
+@@message{"target":"message"}
+	Холлманам дали передышку.
+	И тут же…
+
+//;SE　ざわめき
+@@message{"target":"message"}
+	Угол столовой заполнили
+	болтовня, дешёвая игра в кости
+	и табачный дым.
+
+@@message{"target":"message"}
+	Днём в дешёвом кабаке
+	бедного квартала — та же картина.
+	Только перегаром не несёт.
+
+@@message{"target":"message"}
+	До следующей работы
+	есть немного времени.
+
+@@message{"target":"message"}
+	Устало подавляю зевок…
+	И всё же стоит подловить
+	зазевавшегося надзирателя
+
+@@message{"target":"message"}
+	и хоть что-нибудь
+	выведать…
+
+//;SE:警棒でコンクリの壁を数度殴る
+@@se{"playCount":0,"ambient":false,"id":"Guard14_Attack","volume":0.65,"file":"SE_Action_0040.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"","label":"Надзиратель 14","voiceFile":"","target":"message"}
+	«Эй, холлман!»
+
+@@soundfade{"time":250,"volume":0,"target":"Guard14_Attack"}
+	За шумом позади
+	ничего не заметил.
+	Надзиратель будто вырос
+
+@@message{"target":"message"}
+	за спиной. От его голоса
+	и стука дубинки я чуть
+	не вскрикиваю. Оборачиваюсь…
+
+@@message{"faceFile":"","label":"Надзиратель 14","voiceFile":"","target":"message"}
+	«Так… Номер 02856.
+	Ты дель Монте?»
+
+@@message{"target":"message"}
+	Отвечаю «да», киваю.
+	Он нехотя смотрит
+	на маленький планшет
+
+@@message{"target":"message"}
+	с прикреплённой запиской…
+
+@@message{"faceFile":"","label":"Надзиратель 14","voiceFile":"","target":"message"}
+	«Хорошо. Пойдёшь
+	на другую работу.
+	Бегом в душевую этого корпуса,
+
+@@message{"faceFile":"","label":"Надзиратель 14","voiceFile":"","target":"message"}
+	убирать будешь».
+
+@@message{"faceFile":"","label":"Надзиратель 14","voiceFile":"","target":"message"}
+	«Живо!»
+
+@@se{"playCount":0,"ambient":false,"id":"Guard14_Step1","volume":1,"file":"SE_Footstep_0023.mp3"}
+@@soundfade{"time":2000,"volume":0,"target":"Guard14_Step1"}
+	Смешав в голосе
+	скуку и раздражение,
+	он разворачивается и уходит.
+
+@@message{"target":"message"}
+	Остальные холлманы
+	словно ослепли
+	и оглохли.
+
+@@sestop{"id":"Guard14_Step1"}
+@@message{"faceFile":"01_fa_gian_1_0_4_1_1_1_0.png","label":"Джан","voiceFile":"gian_0246.mp3","target":"message"}
+	«Ничего не поделаешь…
+	Ну, старшие товарищи, я отлучусь».
+
+@@message{"target":"message"}
+	Бросаю это холлманам,
+	которые почуяли неприятности
+	и отвернулись от них.
+
+@@message{"target":"message"}
+	Один иду в душевую
+	на первом этаже.
+
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+//;SE:足音
+//;背景:刑務所/１階通路（昼）
+// ▼BG：画像コマンド
+@@message{"target":"message"}
+	Душевая — громко сказано.
+	Бетонная коробка:
+	вода льётся, в полу слив.
+
+@@message{"target":"message"}
+	Туда за раз
+	набивают человек двадцать…
+
+@@message{"target":"message"}
+	Сперва сюда загоняют новеньких:
+	моют и обсыпают
+	средством от вшей.
+
+@@message{"target":"message"}
+	Потом, когда перестаёшь
+	быть новеньким,
+	тебе изредка позволяют купаться.
+
+@@message{"target":"message"}
+	Вернее,
+	плескаться в воде.
+
+@@message{"target":"message"}
+	Вода только холодная.
+	Грязно, вонюче, студёно —
+	многие под любым предлогом
+
+@@message{"target":"message"}
+	увиливают от такого мытья.
+	Я среди них, наверное,
+	рекордсмен.
+
+@@message{"target":"message"}
+	И мне эту сраную
+	душевую чистить?
+	Одному?.. Наказание какое-то?
+
+@@message{"target":"message"}
+	Может, я надзирателю
+	или старшему холлману
+	поперёк горла встал?
+
+@@message{"target":"message"}
+	Чёрт, до ночи
+	провозишься…
+
+@@message{"target":"message"}
+	Понуро останавливаюсь
+	перед решёткой,
+	ведущей в душевую…
+
+@@message{"faceFile":"01_fa_gian_1_0_4_2_1_0_0.png","label":"Джан","voiceFile":"gian_0247.mp3","target":"message"}
+	«Э-э… Заключённый номер 02856.
+	Джанкарло Бурбон дель Монте.
+	Велели душевую убрать…»
+
+@@se{"playCount":0,"ambient":false,"id":"JoshuaStep1","volume":0,"file":"SE_Footstep_0027.mp3"}
+@@soundfade{"time":1500,"volume":1,"target":"JoshuaStep1"}
+	Вяло вытягиваюсь
+	по стойке смирно и докладываю.
+	За раздвижной решёткой
+
+@@message{"target":"message"}
+	чья-то фигура
+	движется ко мне…
+
+//;SE:固い足音　革靴とコンクリ
+@@soundfade{"volume":0,"time":500}
+	Что?!
+
+@@soundfade{"time":500,"volume":0,"target":"JoshuaStep1"}
+//;ジョシュア登場
+//;↓まだ他の目があるので事務的に、冷たく
+@@message{"faceFile":"18_fa_josh_0_2_0_0_0_0.png","label":"Джошуа","voiceFile":"josh_0005.mp3","target":"message"}
+	«Так, входи. Приступай к работе! Живо!»
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"01_fa_gian_2_0_1_1_5_1_0.png","label":"Джан","voiceFile":"gian_0248.mp3","target":"message"}
+	«Эй!.. Ты чего, Джош…»
+
+@@message{"target":"message"}
+	Стоп. Плохо.
+	В коридоре полно глаз:
+	зэки по другим поручениям
+
+@@message{"target":"message"}
+	и надзиратели.
+
+@@message{"target":"message"}
+	Проглатываю
+	готовый сорваться возглас.
+	Джошуа бросает на меня взгляд
+
+@@message{"target":"message"}
+	и кивает.
+
+@@message{"target":"message"}
+	В его глазах —
+	облегчение, усталая улыбка.
+	И напряжённая настороженность,
+
+@@message{"target":"message"}
+	от которой будто
+	током бьёт…
+
+@@message{"target":"message"}
+	Что такое?..
+	Впрочем, ни свободы, ни прав,
+	ни выбора у меня сейчас нет.
+
+@@message{"target":"message"}
+	Была не была.
+	Вхожу в душевую.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;背景:刑務所/シャワー室（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_04_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	Но…
+
+@@message{"target":"message"}
+	Похоже, другой зэк
+	уже вычистил здесь
+	всю ту адскую мерзость,
+
+@@message{"target":"message"}
+	для которой даже
+	в тюремном жаргоне названия нет.
+	Так зачем меня вызвали?..
+
+@@message{"target":"message"}
+	Беру стоявшую на полу
+	щётку на длинной ручке
+	и оборачиваюсь.
+
+@@message{"target":"message"}
+	Джошуа тоже поворачивается ко мне,
+	не выпуская дубинку.
+
+@@message{"target":"message"}
+	Он уже немного расслабился.
+	Но в глазах всё ещё
+	совсем не свойственный ему страх:
+
+@@message{"target":"message"}
+	будто у собаки,
+	в которую целятся из ружья.
+
+@@message{"faceFile":"01_fa_gian_2_0_10_4_0_2_0.png","label":"Джан","voiceFile":"gian_0249.mp3","target":"message"}
+	«Э-э… Джошуа?»
+
+@@message{"faceFile":"18_fa_josh_0_2_0_0_1_0.png","label":"Джошуа","voiceFile":"josh_0006.mp3","target":"message"}
+	«Ты пока хоть сделай вид, что работаешь.
+	Фух… Цел, значит, Джан.
+	Прямо отлегло».
+
+@@sound{"volume":0,"file":"BGM_06.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@message{"faceFile":"01_fa_gian_2_0_0_4_6_0_0.png","label":"Джан","voiceFile":"gian_0250.mp3","target":"message"}
+	«Так это… А-а, ты всё подстроил, Джошуа?
+	Спасибо… Ох, как же я по тебе соскучился!»
+
+@@message{"faceFile":"01_fa_gian_4_0_0_1_3_0_0_0.png","label":"Джан","voiceFile":"gian_0251.mp3","target":"message"}
+	«Меня ж одного вызвали! Я уж боялся,
+	тут меня изобьют или всей толпой изнасилуют.
+	Ха-ха!»
+
+@@message{"target":"message"}
+	Шучу — наполовину всерьёз,
+	наполовину от смущения.
+	И тут из слепой зоны,
+
+@@message{"target":"message"}
+	из угла душевой,
+	где рядком стоят унитазы…
+
+//;ロイド登場
+//;↓ロイドは平常運転
+@@message{"faceFile":"19_fa_roid_0_1_1_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0014.mp3","target":"message"}
+	«А, отличная идея!
+	И меня в компанию возьмите!»
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"01_fa_gian_2_0_1_2_2_1_0.png","label":"Джан","voiceFile":"gian_0252.mp3","target":"message"}
+	«Чего?! Ты!..»
+
+@@message{"faceFile":"19_fa_roid_0_1_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0015.mp3","target":"message"}
+	«Привет, Джан. Тебя и ждём.
+	Джошуа, тебе тоже спасибо.
+	Покараулишь, ладно?»
+
+@@message{"target":"message"}
+	Ллойд сидит на грязном унитазе,
+	подстелив под зад
+	газету-таблоид.
+
+@@message{"target":"message"}
+	А я оказываюсь
+	между двух надзирателей…
+
+@@message{"faceFile":"19_fa_roid_0_1_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0016.mp3","target":"message"}
+	«Хорошо, что ты цел, Джан. Правда».
+
+@@message{"target":"message"}
+	Два надзирателя
+	беспокоились обо мне
+	и рады, что я цел?..
+
+@@message{"target":"message"}
+	Трясу головой,
+	пытаясь понять,
+	что вообще происходит.
+
+@@message{"faceFile":"01_fa_gian_4_0_1_0_0_1_0_0.png","label":"Джан","voiceFile":"gian_0253.mp3","target":"message"}
+	«Э-э… Погодите-ка. Вы за меня волновались?
+	Это… с чего бы?»
+
+@@message{"target":"message"}
+	Оба улыбаются.
+	Джошуа будто одновременно
+	смущён и сердит.
+
+@@message{"target":"message"}
+	А Ллойд
+	просто сияет.
+
+@@message{"faceFile":"18_fa_josh_0_3_0_1_0_0.png","label":"Джошуа","voiceFile":"josh_0007.mp3","target":"message"}
+	«Если с заключённым что случится, нам отвечать.
+	И потом… я у тебя в долгу, разве нет?
+	За ту историю с Капоне…»
+
+@@message{"target":"message"}
+	А?..
+	О чём это он?
+
+@@message{"faceFile":"19_fa_roid_0_1_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0017.mp3","target":"message"}
+	«Вот-вот!
+	И потом, Джан, мы же друзья. Ну что ты как чужой?»
+
+@@message{"target":"message"}
+	А?.. Да?
+	С каких это пор?!
+
+@@message{"faceFile":"01_fa_gian_1_0_4_5_2_0_0.png","label":"Джан","voiceFile":"gian_0254.mp3","target":"message"}
+	«Кстати, вас обоих несколько дней не видно было.
+	Я уж решил, куда-то перевели или вовсе уволили».
+
+@@message{"faceFile":"18_fa_josh_0_3_0_1_1_0.png","label":"Джошуа","voiceFile":"josh_0008.mp3","target":"message"}
+	«Всё время с бумагами возились. Намучились».
+
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0018.mp3","target":"message"}
+	«Из других тюрем зэков прислали почти без всякого
+	согласования и предупреждения. Ни снабжение,
+	ни приём наладить не успели. Вот и крутились».
+
+@@message{"target":"message"}
+	А-а, вот почему
+	они несколько дней
+	были связаны по рукам и ногам.
+
+@@message{"target":"message"}
+	Понятно.
+
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0019.mp3","target":"message"}
+	«Ты, наверное, уже понял, Джан…
+	Вы, мафиози, ваша CR:5, — в довольно опасном положении.
+	И в Мэдисоне тоже».
+
+@@message{"target":"message"}
+	Ллойд говорит с намёком…
+	Вот оно что.
+
+@@message{"target":"message"}
+	За последние дни
+	любимая паршивая тюрьма
+	стала просто ужасной тюрьмой.
+
+@@message{"target":"message"}
+	Это я и сам
+	прекрасно знаю.
+
+@@message{"target":"message"}
+	Значит, у наших
+	и на воле
+	дела плохи…
+
+@@message{"faceFile":"19_fa_roid_0_2_0_0_0_1_0.png","label":"Ллойд","voiceFile":"roid_0020.mp3","target":"message"}
+	«И об этом ты, наверное, уже пронюхал…
+	Скоро сюда ещё заключённых привезут.
+	И среди них…»
+
+@@message{"faceFile":"19_fa_roid_0_2_0_1_0_1_0.png","label":"Ллойд","voiceFile":"roid_0021.mp3","target":"message"}
+	«Похоже, какая-то крупная шишка из банды.
+	С охраной и надзором — сплошная головная боль».
+
+@@message{"faceFile":"18_fa_josh_0_3_0_0_0_0.png","label":"Джошуа","voiceFile":"josh_0009.mp3","target":"message"}
+	«В разных тюрьмах штата, похоже,
+	пожары и бунты один за другим.
+	А расхлёбывать нам».
+
+@@message{"faceFile":"19_fa_roid_0_2_0_0_0_1_0.png","label":"Ллойд","voiceFile":"roid_0022.mp3","target":"message"}
+	«Но почему усатый жирдяй-начальник принимает
+	явно больше зэков, чем сюда влезает?
+	И кто вообще разрешил такое безобразие?..»
+
+@@message{"faceFile":"18_fa_josh_0_3_0_1_0_0.png","label":"Джошуа","voiceFile":"josh_0010.mp3","target":"message"}
+	«В последнее время сюда зачастили люди
+	из Федерального бюро расследований.
+	Может, это связано…»
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_0255.mp3","target":"message"}
+	«Ясно… Спасибо, что рассказали.
+	Только вам за это не влетит? Это уже не поблажки,
+	а чуть ли не сговор с заключёнными».
+
+@@message{"target":"message"}
+	И Джошуа, и Ллойд
+	пожимают плечами.
+
+@@message{"faceFile":"18_fa_josh_0_1_0_1_0_0.png","label":"Джошуа","voiceFile":"josh_0011.mp3","target":"message"}
+	«Больше я почти ничем помочь не могу».
+
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0023.mp3","target":"message"}
+	«Вот-вот. Нарушится равновесие сил в тюрьме,
+	начнутся разборки, убийства, а то и до бунта дойдёт…
+	Тогда уж точно бед не оберёмся».
+
+@@message{"faceFile":"19_fa_roid_0_1_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0024.mp3","target":"message"}
+	«Вот я и хочу через тебя предупредить мафиози,
+	чтоб были настороже.
+	Всё исключительно ради порядка в тюрьме!»
+
+@@message{"faceFile":"01_fa_gian_1_0_1_5_1_0_0.png","label":"Джан","voiceFile":"gian_0256.mp3","target":"message"}
+	«Понятно. Спасибо вам.
+	Сейчас могу только поблагодарить…»
+
+@@message{"faceFile":"18_fa_josh_0_1_0_0_0_0.png","label":"Джошуа","voiceFile":"josh_0012.mp3","target":"message"}
+	«Поблагодаришь, когда целым выйдешь на свободу.
+	А пока… Ллойд».
+
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0025.mp3","target":"message"}
+	«А, да-да!»
+
+@@se{"playCount":0,"ambient":false,"id":"Newspaper_Down01","volume":1,"file":"SE_A6_17468.mp3"}
+@@soundfade{"time":750,"volume":0,"target":"Newspaper_Down01"}
+	Ллойд хлопает в ладоши,
+	словно что-то вспомнил,
+	и встаёт с грязного стульчака.
+
+@@message{"target":"message"}
+	Газета, защищавшая его штаны,
+	шурша падает на мокрый пол.
+
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0026.mp3","target":"message"}
+	«Слушай, Джан. Машины когда-нибудь угонял?
+	Ну угонял же, правда?»
+
+@@message{"faceFile":"01_fa_gian_4_0_1_0_0_1_0_0.png","label":"Джан","voiceFile":"gian_0257.mp3","target":"message"}
+	«А? Это ты о чём?»
+
+@@message{"faceFile":"18_fa_josh_0_3_0_0_0_0.png","label":"Джошуа","voiceFile":"josh_0013.mp3","target":"message"}
+	«Если коротко… Возьмёшь на себя чужое дело?
+	Предъявят обвинение —
+	и переведёшься в другую тюрьму. Как тебе, Джан?»
+
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0027.mp3","target":"message"}
+	«Из Мэдисона — под надзор шерифа в Нью-Джерси.
+	Потом суд и реальный срок».
+
+@@message{"faceFile":"18_fa_josh_0_1_0_1_0_0.png","label":"Джошуа","voiceFile":"josh_0014.mp3","target":"message"}
+	«Та окружная тюрьма безопаснее здешней.
+	Опасных преступников там не держат.
+	Место, думаю, довольно вольготное».
+
+@@message{"faceFile":"19_fa_roid_0_1_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0028.mp3","target":"message"}
+	«Да-да. Не будешь чудить — скоро попадёшь
+	на рассмотрение комиссии по досрочному освобождению.
+	Где-то через год вернёшься в Дайван целёхоньким».
+
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Они что, всерьёз
+	обо мне беспокоятся?..
+
+@@message{"target":"message"}
+	Два года… год…
+	Полгода здесь
+	или год в безопасной тюрьме.
+
+@@message{"target":"message"}
+	Да, если сравнивать
+	с нынешним Мэдисоном…
+
+@@message{"target":"message"}
+	Но зачем
+	столько для меня
+	делать?..
+
+@@image{"file":"BG01_04_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"01_fa_gian_4_0_2_0_0_1_0_0.png","label":"Джан","voiceFile":"gian_0258.mp3","target":"message"}
+	«Но почему вы ради меня так стараетесь?
+	Вы ж по тонкому льду ходите: связи с заключённым,
+	подстрекательство к ложным показаниям…»
+
+@@message{"faceFile":"01_fa_gian_1_0_4_1_5_0_0.png","label":"Джан","voiceFile":"gian_0259.mp3","target":"message"}
+	«Начну потом упираться —
+	сами за решётку угодите».
+
+@@message{"target":"message"}
+	Оба красавчика
+	переглядываются
+	и криво улыбаются.
+
+@@message{"target":"message"}
+	По лицам видно:
+	даже в голову
+	такое не приходило.
+
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Ну дают…
+	Стою перед ними
+	и немного размышляю.
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	В Мэдисоне станет ещё хуже.
+	Хоть я и холлман,
+	зэки из банд в любой момент
+
+@@message{"target":"message"}
+	могут на меня взъесться
+	и раздавить.
+
+@@message{"target":"message"}
+	Нас, мафиози из CR:5,
+	меньше числом.
+	Наверное, еле хватит сил
+
+@@message{"target":"message"}
+	защитить самих себя.
+	Даже Бернардо
+	с остальными капо…
+
+@@message{"target":"message"}
+	Им, скорее всего,
+	будет не до меня.
+	Так что лишний год за решёткой
+
+@@message{"target":"message"}
+	в безопасной тюрьме —
+	не такая уж
+	плохая сделка…
+
+@@message{"target":"message"}
+	Но…
+	Не могу.
+	Потому что…
+
+@@image{"file":"BG01_04_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"01_fa_gian_4_0_0_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_0260.mp3","target":"message"}
+	«Спасибо. И простите.
+	Но на это я пойти не могу.
+	Жаль, конечно».
+
+@@message{"target":"message"}
+	Пожимаю плечами,
+	отмахиваюсь.
+	И оба надзирателя
+
+@@message{"target":"message"}
+	на удивление легко…
+
+@@message{"faceFile":"19_fa_roid_0_2_0_1_0_1_0.png","label":"Ллойд","voiceFile":"roid_0029.mp3","target":"message"}
+	«Ясно… Так и думал».
+
+@@message{"faceFile":"18_fa_josh_0_2_0_1_0_0.png","label":"Джошуа","voiceFile":"josh_0015.mp3","target":"message"}
+	«Я же говорил: зря только уговаривать».
+
+@@message{"target":"message"}
+	Они сразу отступают.
+	Тоже пожимают плечами
+	и невозмутимо улыбаются.
+
+@@message{"target":"message"}
+	Чувствую себя так,
+	будто меня проверяли…
+
+@@message{"faceFile":"01_fa_gian_3_0_0_0_1_0_0.png","label":"Джан","voiceFile":"gian_0261.mp3","target":"message"}
+	«Нет, я правда благодарен. Только я же мафиози.
+	Не могу бросить своих, своих дядюшек,
+	а сам сбежать».
+
+@@message{"target":"message"}
+	Наполовину блеф и бравада.
+	Наполовину правда.
+
+//////////////////////////////////////////////
+//▽▽▽▽▽ジュリオ面識の有無で変化▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"Flag_P_Giulio_01","exp":"=="}],"type":"or"}
+//ジュリオON
+@@call{"id":"__prison02_02PM05_guard_ep04_Giulio_ON","clearAfter":false}
+@@else
+//ジュリオOFF
+@@call{"id":"__prison02_02PM05_guard_ep04_Giulio_OFF","clearAfter":false}
+@@endif
+//△△△△△
+//////////////////////////////////////////////
+@@message{"target":"message"}
+	Вещь пустяковая.
+	А нам без неё
+	не прожить.
+
+@@message{"target":"message"}
+	Да, пустяковая,
+	тонкая, как бумага.
+	Обман, нелепое упрямство…
+
+@@message{"target":"message"}
+	Но…
+
+@@message{"target":"message"}
+	Честь. Доблесть. Отвага.
+	И закон — наша омерта.
+	Запятнаешь их — тебе не жить.
+
+@@message{"target":"message"}
+	И ты мёртв: и для других,
+	и на самом деле.
+	Брошу своих здесь, сбегу —
+
+@@message{"target":"message"}
+	на воле мне в Семье
+	места не будет.
+	Ни заработка, ни жизни.
+
+@@message{"target":"message"}
+	Вот и остаётся
+	торчать в этом
+	проклятом месте.
+
+@@image{"file":"BG01_04_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_2_0_12_0_0_0_0.png","label":"Джан","voiceFile":"gian_0262.mp3","target":"message"}
+	«Но всё равно я ваш должник. Джошуа, Ллойд».
+
+@@message{"faceFile":"19_fa_roid_0_2_0_1_0_1_0.png","label":"Ллойд","voiceFile":"roid_0030.mp3","target":"message"}
+	«Прости, что большего сделать не можем.
+	Эх, чего ждать от мелких служащих…
+	Деньги и власть — вот что нужно человеку».
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_0263.mp3","target":"message"}
+	«У нас, блатных, те же дела.
+	Спасибо, правда.
+	Так подставляться ради меня…»
+
+@@message{"faceFile":"18_fa_josh_0_2_0_1_1_0.png","label":"Джошуа","voiceFile":"josh_0016.mp3","target":"message"}
+	«Ой, точно. Ллойд, нам пора.
+	Не то остальные заметят».
+
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0031.mp3","target":"message"}
+	«Да. Ну, Джан… Береги себя.
+	Главное — не умирай, ладно?
+	А, и газету эту уничтожь».
+
+@@message{"faceFile":"01_fa_gian_2_0_10_4_0_0_0.png","label":"Джан","voiceFile":"gian_0264.mp3","target":"message"}
+	«М-м… Ага. До встречи».
+
+//;SE:足音２人　革靴　鉄のスライドゲート
+
+@@se{"playCount":0,"ambient":false,"id":"Gate_Close","volume":0.75,"file":"SE_Facilities_0044.mp3"}
+@@image{"file":"BG01_04_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Надзиратели уходят…
+
+@@soundfade{"time":250,"volume":0,"target":"Gate_Close"}
+@@message{"faceFile":"01_fa_gian_1_0_4_0_1_0_0.png","label":"Джан","voiceFile":"gian_0265.mp3","target":"message"}
+	«Эх…»
+
+@@message{"target":"message"}
+	В мокрой бетонной клетке
+	вздыхаю, опершись на швабру.
+	Вот оно как:
+
+@@message{"target":"message"}
+	упустил свой шанс —
+	и кажется, такую рыбину
+	с крючка спустил…
+
+@@message{"faceFile":"01_fa_gian_1_0_4_5_3_0_0.png","label":"Джан","voiceFile":"gian_0266.mp3","target":"message"}
+	«А, газета…»
+
+@@se{"playCount":0,"ambient":false,"id":"Newspaper_Take01","volume":1,"file":"SE_A6_17468.mp3"}
+@@soundfade{"time":750,"volume":0,"target":"Newspaper_Take01"}
+	Замечаю газету,
+	на которой сидел Ллойд.
+	Поднимаю и прикидываю,
+
+@@message{"target":"message"}
+	что сделать с такой
+	тюремной драгоценностью.
+	Разворачиваю… Что?!
+
+//;SE:新聞紙広げる
+@@se{"playCount":0,"ambient":false,"id":"Newspaper_Open01","volume":1,"file":"SE_A6_17468.mp3"}
+@@soundfade{"volume":0,"time":1000}
+@@message{"faceFile":"01_fa_gian_1_0_9_4_0_1_0.png","label":"Джан","voiceFile":"gian_0267.mp3","target":"message"}
+	«Неужели?.. Серьёзно?..»
+
+@@soundfade{"time":1000,"volume":0,"target":"Newspaper_Open01"}
+//;表示　英文の新聞紙
+@@message{"target":"message"}
+	Таблоид недельной давности.
+	«Нью-Йорк дейли ньюс».
+	Обычные крикливые заголовки
+
+@@message{"target":"message"}
+	огромными буквами…
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	«Правосудие карает
+	Восточное побережье,
+	Чикаго и Детройт!»
+
+@@message{"target":"message"}
+	«Массовая облава
+	на мафию и банды!»
+
+@@message{"target":"message"}
+	«Вслед за Капоне —
+	аресты всё новых главарей?!»
+
+@@message{"target":"message"}
+	«Пресс-конференция BOI!»
+	«Правосудие вырежет опухоль
+	разросшейся мафии!»
+
+@@message{"target":"message"}
+	«Бандиты в ужасе:
+	неопровержимые УЛИКИ злодеяний
+	уже у следствия!»
+
+@@message{"target":"message"}
+	«Интервью с директором
+	Бюро расследований Гувером
+	и другими руководителями!»
+
+@@message{"target":"message"}
+	Заголовков достаточно.
+	Люди из Федерального бюро
+	расследований дают заявления
+
+@@message{"target":"message"}
+	с фотографиями
+	даже этому таблоиду,
+	полному газетных уток.
+
+@@message{"target":"message"}
+	Похоже, на воле
+	нас, мафиози, загнали
+	в ещё более глубокое дерьмо,
+
+@@message{"target":"message"}
+	чем здесь,
+	за стенами Мэдисона.
+
+@@message{"target":"message"}
+	Федеральное бюро расследований.
+	BOI. Эти легавые
+	куда хуже полиции и шерифов.
+
+@@message{"target":"message"}
+	Уже нацелились на нас
+	и повязали салфетки на шею:
+	готовятся к трапезе.
+
+@@message{"target":"message"}
+	Значит, можно
+	благополучно выйти на волю…
+	А Семьи, в которую вернуться,
+
+@@message{"target":"message"}
+	уже не будет?
+	Совсем не смешно.
+
+@@sound{"volume":0,"file":"BGM_06.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@image{"file":"BG01_04_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"01_fa_gian_1_0_4_2_3_1_0.png","label":"Джан","voiceFile":"gian_0268.mp3","target":"message"}
+	«Может, зря я от их предложения отказался…»
+
+@@se{"playCount":0,"ambient":false,"id":"Tear_Newspaper01","volume":0.6,"file":"SE_Apparel_0011.mp3"}
+@@screeneffect{"y":12,"type":"shake2small","time":250,"x":12}
+@@soundfade{"time":250,"volume":0,"target":"Tear_Newspaper01"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Tear_Newspaper02","volume":1,"file":"SE_LF_0004.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Tear_Newspaper02"}
+	Бормочу бессмысленную
+	жалкую фразу.
+	Как ни жаль газету,
+
+@@message{"target":"message"}
+	найдут у меня —
+	хлопот не оберёшься.
+	Разрываю на мелкие клочки…
+
+//;SE:トイレを流す
+@@se{"playCount":0,"ambient":false,"id":"Toilet_Water","volume":0,"file":"SE_Water_0005.mp3"}
+@@soundfade{"time":500,"volume":1,"target":"Toilet_Water"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	И стираю с лица земли.
+	Дело дрянь.
+	Что за решёткой, что на воле.
+
+@@message{"target":"message"}
+	И там, и там.
+
+@@soundfade{"time":1500,"volume":0,"target":"Toilet_Water"}
+@@message{"faceFile":"01_fa_gian_1_0_3_0_6_1_0.png","label":"Джан","voiceFile":"gian_0269.mp3","target":"message"}
+	«Счастливый пёс, да?.. Дерьмо».
+
+@@message{"target":"message"}
+	Ни кости, ни карты,
+	ни газетный гороскоп
+	не помогут с таким кошмаром.
+
+@@message{"target":"message"}
+	Чувствую себя
+	в самом его центре…
+
+@@message{"target":"message"}
+	Пока за мной
+	не пришёл надзиратель,
+	я так и проторчал впустую
+
+@@message{"target":"message"}
+	перед дырой унитаза,
+	поглотившей газету.
+	Безмолвно глядя вниз…
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"volume":0,"time":1500}
+//;ここまで
+// →[prison02_03Night01:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@wait{"force":false,"time":500}
+// END

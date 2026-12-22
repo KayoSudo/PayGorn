@@ -1,0 +1,388 @@
+//シーンID[ as01_bernardo_019 ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;３日目　混乱する現場　事件はそこら中で起こっている
+//;ＳＥ　足音
+//;背景　廊下
+@@se{"playCount":0,"ambient":false,"id":"Chin1","volume":0.6,"file":"SE_ld1_00186.mp3"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Elevator_Open","volume":0.6,"file":"SE_ld1_00185.mp3"}
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical04_hrz.png"}
+@@message{"target":"message"}
+	Наверху
+	меня остановил
+
+@@message{"target":"message"}
+	подчинённый
+	Бернардо —
+	бледный.
+
+@@soundfade{"time":500,"volume":0,"target":"Elevator_Open"}
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_1_0_0_0.png","label":"Джованни","voiceFile":"giovanni_0036.mp3","target":"message"}
+	«Капо Дельмонте,
+	срочная связь
+	из города — от Греголетти.»
+
+@@message{"faceFile":"01_fa_gian_3_1_1_0_4_0_0.png","label":"Джан","voiceFile":"gian_3016.mp3","target":"message"}
+	«…В мой кабинет.
+	Сейчас выйду.»
+
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_Footstep_0022.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+	Жуткое
+	предчувствие,
+	как скрежет.
+
+@@message{"target":"message"}
+	Я бросился
+	в свою комнату —
+
+@@message{"target":"message"}
+	там можно
+	говорить тайно.
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@se{"playCount":0,"ambient":false,"id":"Door_Open1","volume":0.55,"file":"SE_Facilities_0014.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;背景　ジャンの執務室
+
+@@image{"file":"BG10_02_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Door_Open1"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Box_Open","volume":0.8,"file":"SE_445.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Box_Open"}
+@@message{"target":"message"}
+	Солдат
+	открыл ящик
+	в стене,
+
+@@message{"target":"message"}
+	протянул
+	непривычный провод
+
+@@message{"target":"message"}
+	и подключил
+	телефон.
+
+@@sestop{"id":"Box_Open"}
+	Поклонился
+	и убежал,
+	чтобы не слышать.
+
+@@message{"target":"message"}
+	Я торопливо
+	приложил
+	трубку —
+
+//04_fa_luchino_1_1_2_0_1.png
+@@message{"faceFile":"","label":"Лукино","voiceFile":"luchino_0455_phone.mp3","target":"message"}
+	«— Что
+	происходит!?»
+
+@@message{"faceFile":"01_fa_gian_3_1_1_0_5_0_0.png","label":"Джан","voiceFile":"gian_3017.mp3","target":"message"}
+	«Это я должен
+	спросить! Где ты
+	сейчас?»
+
+//04_fa_luchino_5_1_0_0_0_1_0_0.png
+@@message{"faceFile":"","label":"Лукино","voiceFile":"luchino_0456_phone.mp3","target":"message"}
+	«…Вокзал Дайвана.
+	Платформа экспресса
+	забита чужими.»
+
+@@message{"faceFile":"01_fa_gian_2_1_9_1_1_0_0.png","label":"Джан","voiceFile":"gian_3018.mp3","target":"message"}
+	—!?
+
+//;表記:私兵、読み:トルッパ
+//04_fa_luchino_5_1_6_1_0_1_0_0.png
+@@message{"faceFile":"","label":"Лукино","voiceFile":"luchino_0457_phone.mp3","target":"message"}
+	«Частники членов правления
+	в чёрном! Подрались
+	с полицией — и мы.»
+
+//04_fa_luchino_2_1_5_0_3_1_0_0.png
+@@message{"faceFile":"","label":"Лукино","voiceFile":"luchino_0458_phone.mp3","target":"message"}
+	«Кавалли добровольно
+	пошёл с полицией —
+	иначе бы взорвались.»
+
+//;表記:私兵、読み:トルッパ
+@@message{"faceFile":"01_fa_gian_2_1_1_1_7_1_0.png","label":"Джан","voiceFile":"gian_3019.mp3","target":"message"}
+	«Частники
+	членов правления!?»
+
+//04_fa_luchino_4_1_6_4_4_0_0_0_0.png
+@@message{"faceFile":"","label":"Лукино","voiceFile":"luchino_0459_phone.mp3","target":"message"}
+	«Это мне бы спросить!
+	Спрашиваешь — „приказ
+	совета встретить дона“…»
+
+//04_fa_luchino_1_1_1_0_1.png
+@@message{"faceFile":"","label":"Лукино","voiceFile":"luchino_0460_phone.mp3","target":"message"}
+	«Они не „семья“,
+	как мы: без братвы.
+	Нас гнобят с размаху.»
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_1_0.png","label":"Джан","voiceFile":"gian_3020.mp3","target":"message"}
+	Неужели
+	члены правления
+	предали совет?
+
+@@message{"target":"message"}
+	Это был
+	худший
+	вариант.
+
+//04_fa_luchino_2_1_5_0_3_1_0_0.png
+@@message{"faceFile":"","label":"Лукино","voiceFile":"luchino_0461_phone.mp3","target":"message"}
+	«Неясно.
+	Джан, поезд
+	Эрнесто скоро. Что делать—?»
+
+@@message{"faceFile":"01_fa_gian_3_1_1_0_5_1_0.png","label":"Джан","voiceFile":"gian_3021.mp3","target":"message"}
+	«…Жди на месте.
+	Я проверю
+	и сообщу!»
+
+//;ＳＥ　電話切る、チン
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_oku1","volume":0.6,"file":"SE_A6_14396.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Что это
+	значит—?
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_oku1"}
+@@message{"target":"message"}
+	Я бросил
+	телефон,
+	обернулся
+
+@@message{"target":"message"}
+	к связистской —
+	и прямо
+	перед мной…
+
+@@soundfade{"volume":0,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"Door_Open2","volume":0.75,"file":"SE_Facilities_0047.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Без стука
+	открылась
+	дверь.
+
+@@soundfade{"time":500,"volume":0,"target":"Door_Open2"}
+@@se{"playCount":0,"ambient":false,"id":"BonGee_Step01","volume":0.7,"file":"SE_S182-05.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"BonGee_Step01"}
+	Без спроса
+	в кабинет вошли
+
+@@message{"target":"message"}
+	старики и мужики.
+	Знакомые.
+
+@@sestop{"id":"BonGee_Step01"}
+	Члены правления.
+	Впереди
+	привычный Бондоне.
+
+@@sound{"volume":0,"file":"BGM_bad05.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@message{"faceFile":"36_fa_bondone_0_1_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0144.mp3","target":"message"}
+	«Доброе утро,
+	капо Дельмонте.
+	Какое чудесное утро…»
+
+@@message{"target":"message"}
+	За ними
+	члены правления
+	нахально поздоровались.
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_4_0_0.png","label":"Джан","voiceFile":"gian_3022.mp3","target":"message"}
+	«Что надо? Без приглашения
+	в кабинет капо!.. Что
+	делаете на вокзале!?»
+
+@@message{"target":"message"}
+	Сколько раз
+	сегодня я
+	сказал „что это значит“?..
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0145.mp3","target":"message"}
+	«…У нас
+	то же
+	самое.»
+
+@@message{"faceFile":"01_fa_gian_3_1_1_0_5_0_0.png","label":"Джан","voiceFile":"gian_3023.mp3","target":"message"}
+	«Не забывайте: я —
+	второй босс CR:5.
+	Кто выше? Ответьте!»
+
+@@message{"faceFile":"01_fa_gian_2_1_1_0_7_0_0.png","label":"Джан","voiceFile":"gian_3024.mp3","target":"message"}
+	«Что ваши солдаты
+	делают на вокзале?
+	Кавалли увела полиция!»
+
+@@message{"target":"message"}
+	На мой допрос
+	члены правления —
+	свежим лицом.
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0146.mp3","target":"message"}
+	«— От Эрнесто Бонго
+	из Чикаго нам,
+	членам правления, связь.»
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0147.mp3","target":"message"}
+	«Поэтому мы
+	позвали его в Дайван
+	на переговоры.»
+
+@@message{"target":"message"}
+	Ч-чего—?
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"Бондоне","voiceFile":"bondone_0148.mp3","target":"message"}
+	«Приём Бонго — наш.
+	Совет пусть делает
+	своё и без лишних проблем.»
+
+//;怒り
+@@message{"faceFile":"01_fa_gian_3_1_5_0_5_0_0.png","label":"Джан","voiceFile":"gian_3025.mp3","target":"message"}
+	Самоуправство…!!
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"Бондоне","voiceFile":"bondone_0149.mp3","target":"message"}
+	«Проблему создали
+	молодые самодеятели
+	из совета. Мы им помогаем.»
+
+@@message{"faceFile":"01_fa_gian_4_1_4_2_1_0_0_0.png","label":"Джан","voiceFile":"gian_3026.mp3","target":"message"}
+	«Не видел ваших решений!
+	Вчера послали: меры —
+	совет и советник.»
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0150.mp3","target":"message"}
+	«Похоже,
+	порядок
+	перепутался.»
+
+@@message{"faceFile":"01_fa_gian_3_1_1_0_6_0_0.png","label":"Джан","voiceFile":"gian_3027.mp3","target":"message"}
+	«Думаете, капо
+	купится на это?»
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0151.mp3","target":"message"}
+	«Хм. Вопрос: бюджет
+	и права фирм двигают
+	без спроса и толку.»
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"Бондоне","voiceFile":"bondone_0152.mp3","target":"message"}
+	«И ещё не
+	отчитались
+	перед нами!?»
+
+@@message{"target":"message"}
+	Я не понял,
+	о чём это
+	и правда ли
+
+@@message{"target":"message"}
+	вообще —
+	молчу.
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"Бондоне","voiceFile":"bondone_0153.mp3","target":"message"}
+	«— Двигает Ольтрани.
+	Играет в кризис?
+	Или к побегу копит?»
+
+@@message{"faceFile":"01_fa_gian_4_1_5_0_2_1_0_0.png","label":"Джан","voiceFile":"gian_3028.mp3","target":"message"}
+	…
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0154.mp3","target":"message"}
+	«Даже этого
+	не знаете —
+	место капо держится.»
+
+@@message{"target":"message"}
+	Этот
+	Хампти-Дампти
+	цепляет нэрвы.
+
+@@message{"target":"message"}
+	То есть:
+	спокойно,
+	я.
+
+@@message{"target":"message"}
+	Шанс
+	уронить его
+	со стены — позже.
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_0_0.png","label":"Джан","voiceFile":"gian_3029.mp3","target":"message"}
+	«…Бернардо
+	с полицией ладит.
+	Потом — совет с вами.»
+
+@@message{"faceFile":"36_fa_bondone_0_1_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0155.mp3","target":"message"}
+	…Ф…
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_2_0_0_0.png","label":"Джан","voiceFile":"gian_3030.mp3","target":"message"}
+	«Алессандро в Чикаго
+	готовит мир. Совет
+	малит Эрнесто.»
+
+@@message{"target":"message"}
+	На
+	полуслове
+	я заметил.
+
+@@message{"target":"message"}
+	Бондоне
+	и члены правления —
+
+@@message{"target":"message"}
+	эти не
+	собираются
+	слушать…
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0156.mp3","target":"message"}
+	«Про дель Сарто:
+	пропал в Чикаго —
+	опять за юбками.»
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"Бондоне","voiceFile":"bondone_0157.mp3","target":"message"}
+	«Капо двух поколений
+	безответственны —
+	вред организации…»
+
+@@message{"target":"message"}
+	Мне тоже
+	устроить
+	розовую зачистку?
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0158.mp3","target":"message"}
+	«…Скоро поезд.
+	Бонго решаем мы.
+	Совету не мешать.»
+
+@@se{"playCount":0,"ambient":false,"id":"Door_Close1","volume":0.55,"file":"SE_S051-5601.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Door_Close1"}
+	Наговорив
+	всё, что хотели,
+	ушли.
+
+// →[as01_bernardo_020:]
+@@sestop{}
+// END

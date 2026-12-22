@@ -1,0 +1,147 @@
+//シーンID[ prison07_01escape01 ]
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:刑務所/上階通路（夜、消灯）
+// ▼BG：画像コマンド
+@@wait{"force":false,"time":750}
+@@se{"playCount":0,"ambient":true,"id":"LoydStep1","volume":0,"file":"SE_Footstep_0025.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"JoshuaStep1","volume":0,"file":"SE_Footstep_0017.mp3"}
+@@soundfade{"time":500,"volume":0.7,"target":"LoydStep1"}
+@@soundfade{"time":500,"volume":0.7,"target":"JoshuaStep1"}
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;↓時間だよ、風に
+//message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0071.mp3","target":"message"}
+//「……ジョシュア」
+//message{"faceFile":"18_fa_josh_0_3_0_0_0_0.png","label":"ジョシュア","voiceFile":"josh_0055.mp3","target":"message"}
+//「――ああ。定刻通り、いつもどおりやろう」
+@@message{"target":"message"}
+	定時巡回の、深夜０時の見回りを行っている看守の
+	二人が、階段を上がり――
+	この独房棟、最上階の通廊に足音を響かせる。
+
+@@message{"target":"message"}
+	通廊の入り口を封鎖している、鉄格子のゲートの前に
+	いた門番の看守たちが、見回りの足音に気づいて……。
+
+//;SE:木の椅子から立つ
+//;↓顔見知り＆カタブツの面倒なのが来たなあ……
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"gata1","volume":1,"file":"SE_A6_06171.mp3"}
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"LoydStep1"}
+@@wait{"force":false,"time":250}
+@@soundfade{"time":500,"volume":0,"target":"JoshuaStep1"}
+@@message{"faceFile":"","label":"看守10","voiceFile":"","target":"message"}
+	「あ、ああ。おつかれー」
+
+@@soundfade{"time":500,"volume":0,"target":"gata1"}
+	規則では、直立してゲートの向こうの独房の並びと、
+	そして背中合わせに階段の方を監視していなくてはい
+	けない――
+
+@@message{"target":"message"}
+	それに違反し、持ち込んだ椅子に腰掛けていた看守の
+	男たちは、バツが悪そうに椅子から立ち上がる。
+	そして、小さな競馬新聞をたたみながら、
+
+@@message{"faceFile":"","label":"看守Ｃ","voiceFile":"","target":"message"}
+	「えーと、ご苦労さん。今、開ける――」
+
+//;↓ジョシュア、ロイドと、ここの看守たちは顔なじみです
+@@message{"faceFile":"18_fa_josh_0_3_0_1_0_0.png","label":"ジョシュア","voiceFile":"josh_0056.mp3","target":"message"}
+	「……ふぅ……。だらしないぞ」
+
+@@message{"faceFile":"","label":"看守10","voiceFile":"","target":"message"}
+	「……かてえこと言うなよ。
+	　どうせ……ここだけ厳しく見張っても、なあ」
+
+@@message{"faceFile":"18_fa_josh_0_2_0_1_0_0.png","label":"ジョシュア","voiceFile":"josh_0057.mp3","target":"message"}
+	「ほかは関係ないだろう。
+	　いくら規律が乱れていると言っても自分たちが……」
+
+@@message{"faceFile":"19_fa_roid_0_1_0_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0072.mp3","target":"message"}
+	「まーまー。まあまあ。
+	　――やや。ごくろー。なんか、異常は？」
+
+@@message{"faceFile":"","label":"看守10","voiceFile":"","target":"message"}
+	「い、いや。なにも……ないぜ」
+
+@@message{"faceFile":"","label":"看守Ｃ","voiceFile":"","target":"message"}
+	「あれ、今夜の見張りあんたらだったか？
+	　……えーと……。……っ、と、しまった――」
+
+//;SE:鍵穴ガチャ
+@@se{"playCount":0,"ambient":false,"id":"key1","volume":1,"file":"SE_Misc_0017.mp3"}
+	看守の一人が、ゲートの鍵を開けようとして……。
+	そして、その施錠されずに扉を閉じただけだった鍵に
+	気がついて――バツが悪そうに帽子をさわる。
+
+@@soundfade{"time":500,"volume":0,"target":"key1"}
+@@message{"faceFile":"","label":"看守Ｃ","voiceFile":"","target":"message"}
+	「……ああ、いや。さっき、な……」
+
+@@message{"faceFile":"18_fa_josh_0_3_0_1_0_0.png","label":"ジョシュア","voiceFile":"josh_0058.mp3","target":"message"}
+	「……？　どうして、施錠してないんだ？
+	　消灯の時に、施錠は別の班と確認するはず――」
+
+//;↓小声風味で　なんか、ぴーんとやばい予感
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@message{"faceFile":"19_fa_roid_0_2_0_0_0_1_0.png","label":"ロイド","voiceFile":"roid_0073.mp3","target":"message"}
+	「……。まさか……」
+
+@@message{"faceFile":"","label":"看守10","voiceFile":"","target":"message"}
+	「い、いや、違うんだ。ミスじゃねえよ。
+	　消灯の時には、ちゃんと鍵は閉めたさ」
+
+@@message{"faceFile":"","label":"看守Ｃ","voiceFile":"","target":"message"}
+	「そ、そうなんだ。そのあと、な……。
+	　――その、新入りが来て、な。
+	　ついさっき……。あんたら、すれ違わなかったか」
+
+@@message{"faceFile":"18_fa_josh_0_2_0_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0059.mp3","target":"message"}
+	「……！　つい、さっき？　何のことだ。
+	　０時の巡回は俺たちだぞ、ほかに誰が――
+	　新入り？　誰か来たのか？」
+
+//;↓２人揃って、責任逃れでしどろもどろ
+@@message{"faceFile":"","label":"看守Ｃ","voiceFile":"","target":"message"}
+	「あ、ああ。名前は知らねえよ、この間……。
+	　補充された連中の誰かだよ。
+	　名前は……その、みて……なかった――」
+
+@@message{"label":"看守10","target":"message"}
+	「そいつは、あのギャングのメヒコ野郎……。
+	　面会の予定があるっていう囚人を連行してった、
+	　それだけだぜ……？　それも規則通り――」
+
+@@message{"faceFile":"18_fa_josh_0_0_0_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0060.mp3","target":"message"}
+	「……！　なん、だって――まさか……。
+	　連行された囚人は、誰だ？
+	　まさか、ジャン……ジャンカルロか？」
+
+@@message{"faceFile":"","label":"看守Ｃ","voiceFile":"","target":"message"}
+	「え、え……っと、いや――
+	　その……すまない、確認してなかった……。
+	　その、マフィアの……えーと……」
+
+@@message{"faceFile":"18_fa_josh_0_3_0_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0061.mp3","target":"message"}
+	「な……！」
+
+@@message{"faceFile":"","label":"看守10","voiceFile":"","target":"message"}
+	「だ、だってよう……なあ？
+	　あのメヒコ野郎とつるんだ、ヤクザだろう？
+	　もう俺たち、関わりたくねえよ……」
+
+@@message{"faceFile":"19_fa_roid_0_2_0_0_0_1_0.png","label":"ロイド","voiceFile":"roid_0074.mp3","target":"message"}
+	「……行こう――」
+
+// →[prison07_01escape02:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

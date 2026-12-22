@@ -1,0 +1,40 @@
+{
+  "section": "__prison04_02PM04_intro02_CTRL",
+  "choices": [
+    {
+      "section": "__prison04_02PM04_intro02_CTRL",
+      "ja": "食堂",
+      "ru": "Столовая",
+      "call": "__prison04_02PM05_canteen_ep02_CTRL",
+      "branch_translated_027": true
+    },
+    {
+      "section": "__prison04_02PM04_intro02_CTRL",
+      "ja": "独房棟",
+      "ru": "Камерный корпус",
+      "call": "__prison04_02PM06_cellblock_baksi_ep02_01_CTRL",
+      "branch_translated_027": true
+    },
+    {
+      "section": "__prison04_02PM04_intro02_CTRL",
+      "ja": "木工作業場",
+      "ru": "Столярная мастерская",
+      "call": "__prison04_02PM04_intro02_CTRL_SUB",
+      "branch_translated_027": true
+    }
+  ],
+  "woodwork_dispatcher": "__prison04_02PM04_intro02_CTRL_SUB",
+  "woodwork_condition": {
+    "query": [
+      {
+        "value": 1,
+        "name": "Flag_P_Simon_01",
+        "exp": "=="
+      }
+    ],
+    "type": "or"
+  },
+  "then_call": "__prison04_02PM07_woodwork_ep02_01on_CTRL",
+  "else_call": "__prison04_02PM07_woodwork_ep02_02off_01_CTRL",
+  "all_menu_branches_translated": true
+}

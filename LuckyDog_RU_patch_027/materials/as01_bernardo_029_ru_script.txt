@@ -1,0 +1,308 @@
+//シーンID[ as01_bernardo_029 ]
+
+@@sound{"volume":1,"file":"BGM_bad22.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;連絡室
+//;ＳＥ　リンリン連続
+
+@@se{"playCount":0,"ambient":false,"id":"Phone_Bell1","volume":0.65,"file":"SE_Electric_0013.mp3"}
+@@image{"file":"BG10_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	Отчёты из города и звонки
+	за указаниями не смолкали —
+	я перебрался в комнату связи.
+
+@@soundfade{"time":1500,"volume":0,"target":"Phone_Bell1"}
+@@message{"target":"message"}
+	Через час с небольшим — Лукино,
+	Иван и Джулио добрались до города.
+
+@@message{"target":"message"}
+	От всех — за ними, похоже,
+	хвосты и слежка. Как и ждал…
+	в нужный момент не сдвинешься.
+
+@@message{"target":"message"}
+	А у нас в комнате связи
+	была своя беда.
+
+@@message{"target":"message"}
+	От подслушек Бернардо защищён
+	основательно. Но если Бюро
+	взяло ордер — может слушать наши линии.
+
+@@message{"target":"message"}
+	Иначе: незаконный приказ с нашей
+	стороны — и раз, и всё.
+
+@@message{"target":"message"}
+	Чтобы безопасно отдать приказ
+	в город, придётся при каждом
+	звонке гонять связного.
+
+@@message{"target":"message"}
+	Но тогда мы всё время позади,
+	и связных точно перегрызут…
+
+@@message{"target":"message"}
+	И сейчас у штаба наверняка
+	караулят вход, выход и
+	перемещения──
+
+@@message{"faceFile":"01_fa_gian_3_1_5_2_5_1_0.png","label":"Джан","voiceFile":"gian_3105.mp3","target":"message"}
+	Все дороги закрыты… Есть же
+	какой-то выход──!
+
+@@message{"target":"message"}
+	Думай. Обязательно есть выход.
+	Какой-то способ не сорвать
+	замысел Бернардо.
+
+@@message{"target":"message"}
+	И вдруг я…
+
+@@soundfade{"volume":0.5,"time":1000}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"vignette_white01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Бернардо","voiceFile":"bernardo_0573.mp3","target":"message"}
+	— Пойду охлажду голову.
+	…Джан, если снова выбьет
+	предохранитель — на тебе.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"file":"BG10_06_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_2_1_10_1_3_0_0.png","label":"Джан","voiceFile":"gian_3106.mp3","target":"message"}
+	…Предохранитель в комнате…
+
+@@message{"target":"message"}
+	Я вспомнил слова Бернардо
+	прошлой ночью.
+
+@@image{"file":"BG03_18_01.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW2","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"vignette_white01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Комната, где выбивало предохранитель…
+	та самая… верх отеля Дайван,
+	что теперь так дорог.
+
+@@message{"target":"message"}
+	Туда, да──?
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@soundfade{"volume":0,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"AMB_Bell_plus1","volume":0.4,"file":"SE_Electric_0014.mp3"}
+@@image{"file":"BG10_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_3_1_1_0_1_0_0.png","label":"Джан","voiceFile":"gian_3107.mp3","target":"message"}
+	Извините, выйду ненадолго!
+	Держитесь моих указаний — работайте.
+
+@@soundfade{"time":250,"volume":0,"target":"AMB_Bell_plus1"}
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_0_0_0_0.png","label":"Джованни","voiceFile":"giovanni_0040.mp3","target":"message"}
+	Слушаюсь, капо. Э-э…
+
+@@message{"faceFile":"01_fa_gian_2_1_10_2_0_0_0.png","label":"Джан","voiceFile":"gian_3108.mp3","target":"message"}
+	Что?
+
+@@se{"playCount":0,"ambient":false,"id":"AMB_Bell_plus2","volume":0.35,"file":"SE_Electric_0013.mp3"}
+//;表記:隊長、読み:コマンダンテ
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_0_0_0_0.png","label":"Джованни","voiceFile":"giovanni_0041.mp3","target":"message"}
+	— О капитана… позаботьтесь.
+
+@@message{"faceFile":"01_fa_gian_2_1_10_0_2_0_0.png","label":"Джан","voiceFile":"gian_3109.mp3","target":"message"}
+	…Ага.
+
+@@soundfade{"time":500,"volume":0,"target":"AMB_Bell_plus2"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1000}
+//;外
+
+@@se{"playCount":0,"ambient":false,"id":"GianCos","volume":1,"file":"SE_LF_0009.mp3"}
+@@sound{"volume":0,"file":"BGM_gt02.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG10_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	Одному выбраться наружу —
+	пустяк. Джанкарло-побегушник
+	в стихии — впервые за долгое.
+
+@@soundfade{"time":500,"volume":0,"target":"GianCos"}
+@@message{"target":"message"}
+	Рывшись в глубине шкафа,
+	переоделся под старую шпану.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@message{"target":"message"}
+	Потом поймал человека Ивана
+	и вышли через вход к стоянке.
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG10_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Только сели — в бензовоз.
+
+@@se{"playCount":0,"ambient":false,"id":"Truck","volume":1,"file":"SE_Vehicle_0037.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@image{"file":"BG03_45_01_blur.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+	Хвост, конечно, потянулся
+	за бензовозом, но Дайван —
+	всё ещё моё логово.
+
+@@message{"faceFile":"01_fa_gian_3_2_1_0_5_0_0.png","label":"Джан","voiceFile":"gian_3110.mp3","target":"message"}
+	…Дальше без меня!
+
+@@soundfade{"time":500,"volume":0,"target":"Truck"}
+@@se{"playCount":0,"ambient":false,"id":"GianJump","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@soundfade{"time":500,"volume":0,"target":"GianJump"}
+@@se{"playCount":0,"ambient":false,"id":"GianTouchDown","volume":1,"file":"SE_B3_13451_a.mp3"}
+@@image{"file":"BG03_45_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":14,"type":"shake2small","time":250,"x":16}
+@@soundfade{"time":500,"volume":0,"target":"GianTouchDown"}
+@@message{"target":"message"}
+	На перекрёстке, в момент смены
+	сигнала, я спрыгнул в переулок.
+
+@@se{"playCount":0,"ambient":false,"id":"GianDash","volume":1,"file":"SE_Footstep_0052.mp3"}
+@@image{"file":"BG03_60_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@soundfade{"time":1000,"volume":0,"target":"GianDash"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal04_blow.png"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;デイバンホテル外見
+//;デイバンホテルのロビー
+@@image{"file":"BG03_14_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"01_fa_gian_2_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3111.mp3","target":"message"}
+	Ничего не меняется тут…
+
+@@image{"file":"BG03_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Убедившись, что хвост сброшен
+	окончательно, пошёл к стойке──
+
+@@message{"faceFile":"01_fa_gian_4_2_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3112.mp3","target":"message"}
+	Давно не виделись, управляющий.
+
+@@message{"target":"message"}
+	Какой служака: в рваном
+	виде — а узнал меня сразу.
+
+@@message{"faceFile":"01_fa_gian_4_2_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3113.mp3","target":"message"}
+	Мистер Ольтрани бронировал
+	номер на верхнем этаже?
+
+@@se{"playCount":0,"ambient":false,"id":"Key1","volume":1,"file":"SE_Misc_0017.mp3"}
+	Управляющий почтительно
+	поклонился и передал ключ──
+
+@@soundfade{"time":500,"volume":0,"target":"Key1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical04_hrz.png"}
+//;ＳＥ　エレベーターの効果音
+//;デイバンホテル最上階
+
+@@se{"playCount":0,"ambient":false,"id":"Elevator1","volume":1,"file":"SE_A6_28697.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"Elevator1"}
+	Та самая телефонная, где
+	Бернардо проломил стену
+	и заставил техника AT&T чудить.
+
+@@se{"playCount":0,"ambient":false,"id":"Chin","volume":1,"file":"SE_ld1_00186.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":750,"volume":0,"target":"Chin"}
+	Я отпер дверь ключом,
+	только что взятым у управляющего…
+
+@@se{"playCount":0,"ambient":false,"id":"Door_Open1","volume":1,"file":"SE_A6_22582.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":500,"volume":0,"target":"Door_Open1"}
+//;黒画面
+//;ＳＥ　スイッチぱちん
+//;電話部屋
+//;ちょっと泣きそう
+@@image{"file":"BG03_18_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"01_fa_gian_2_2_0_0_6_0_0.png","label":"Джан","voiceFile":"gian_3114.mp3","target":"message"}
+	…Дурак… Предохранитель же
+	не сгорел…!
+
+@@message{"target":"message"}
+	Там всё стоял трон из телефонов,
+	что Бернардо возвёл в прошлом.
+
+@@message{"target":"message"}
+	Я подошёл к трону телефонного короля──
+
+@@message{"faceFile":"01_fa_gian_2_2_3_2_3_0_0.png","label":"Джан","voiceFile":"gian_3115.mp3","target":"message"}
+	…Это… что…?
+
+@@message{"target":"message"}
+	Я замечаю: на выстроенных
+	телефонах — обрывки свежих
+	наклеек. Номера. Почерк Бернардо.
+
+@@message{"faceFile":"01_fa_gian_2_2_10_2_3_0_0.png","label":"Джан","voiceFile":"gian_3116.mp3","target":"message"}
+	Номера телефонов…? Неужели все
+	это — чистые линии…?
+
+@@se{"playCount":0,"ambient":false,"id":"Kami1","volume":1,"file":"SE_A6_17468.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Kami1"}
+	Едва опомнившись, рука
+	коснулась сувенира у телефона.
+
+@@message{"target":"message"}
+	Это… родная записная книжка
+	городских связей.
+
+@@colorflush{"color":4143972351,"time":50,"postTime":50,"preTime":50}
+@@message{"faceFile":"01_fa_gian_3_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3117.mp3","target":"message"}
+	Есть же!!
+
+@@message{"target":"message"}
+	Я понял, понял тебя, Бернардо──!
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+// →[as01_bernardo_030:]
+@@sestop{}
+// END

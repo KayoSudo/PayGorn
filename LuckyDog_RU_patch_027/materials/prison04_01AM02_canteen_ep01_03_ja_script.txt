@@ -1,0 +1,69 @@
+//シーンID[ prison04_01AM02_canteen_ep01_03 ]
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+	電球ハゲがうそぶいた、その時だった。
+
+@@message{"faceFile":"","label":"囚人43","voiceFile":"","target":"message"}
+	「……そろそろ親分が戻る時間だぜ。
+	　出迎えの支度しておくか」
+
+@@message{"faceFile":"","label":"囚人42","voiceFile":"","target":"message"}
+	「だな。うまいこと行ってりゃいいんだが」
+
+@@message{"target":"message"}
+	……食堂の奥の方で、ギャングたちが動き出す音。
+	そして気だるそうな、不機嫌そうな声が行き交う。
+	ボブは、急に干からびたミミズのようになった。
+
+@@message{"target":"message"}
+	……頃合いか。あんまり粘るとやばい。
+
+@@message{"faceFile":"01_fa_gian_3_0_3_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0418.mp3","target":"message"}
+	「……っと。アニキ、俺はこのへんで！
+	　またアイサツに来ますっから」
+
+@@message{"faceFile":"29_fa_bob_0_2_0_0_1.png","label":"ボブ","voiceFile":"bob_0036.mp3","target":"message"}
+	「お、おう。はやく……早くいっちまえ！」
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_Footstep_0011.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+	ボブは俺を野良犬みたいに追っ払って――
+	そして、バリケードの前にひとりで整列するみたいに
+	立って、戻ってくるギャングたちにおびえていた。
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	……さて。このカードはどっちにめくれる？
+	ラッキーな勝札か、それとも持ってるだけでツキが
+	落ちるようなブタか、あるいは……？
+
+@@message{"target":"message"}
+	ともあれ、一つの勝負は切り抜けた。
+	これで、ゴンザレス一味へのつなぎが出来た。
+	あのバカを利用すれば、もっと探れるはずだ――
+
+@@params{"randomFlg":false,"parameter":{"Memo_Prison_Flag_P_prison04_02PM02_on_01":"‐${DayPrison}${ActionPrison}食堂：ゴンザレス一味に接触"},"global":false}
+@@message{"target":"message"}
+	上出来。
+	俺は、看守に呼ばれて仕事先に急ぐ囚人のふりをして
+	通路を足早に進んでいった……。
+
+// →[prison04_02PM01_intro01:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

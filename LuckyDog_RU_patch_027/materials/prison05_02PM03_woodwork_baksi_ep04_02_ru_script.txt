@@ -1,0 +1,349 @@
+//シーンID[ prison05_02PM03_woodwork_baksi_ep04_02 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;ここから画面切り替え　別カメラ演出
+//;↓まだほかの囚人の目を警戒中
+@@sound{"volume":1,"file":"BGM_17.mp3"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_4_0_0_2.png","label":"Бакши","voiceFile":"baxy_0048.mp3","target":"message"}
+	«Ге-хо… го-хо, гу-ху…»
+
+@@message{"target":"message"}
+	Как издыхающая букашка,
+	Бакши ползал
+	по грязной земле —
+
+@@se{"playCount":0,"ambient":false,"id":"Baxy_StdUp01","volume":1,"file":"SE_LF_0009.mp3"}
+	Все, кто был рядом,
+	и надзиратели вдали
+	сделали вид, что не видят,
+
+@@message{"target":"message"}
+	а он, шатаясь,
+	поднимается.
+	Избит так, что не встать.
+
+@@soundfade{"time":500,"volume":0,"target":"Baxy_StdUp01"}
+	И…
+	ползком, к тени,
+	что бросает здание,
+
+@@message{"target":"message"}
+	снова сворачивается
+	клубком, как насекомое,
+
+@@message{"target":"message"}
+	и бережно достаёт
+	остатки сигареты,
+	что стали пепельницей
+
+@@message{"target":"message"}
+	для его руки.
+	Погасшую — грязными
+	длинными пальцами —
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_2_0_0_2.png","label":"Бакши","voiceFile":"baxy_0049.mp3","target":"message"}
+	«Хи… А, а-а. У-у…»
+
+@@message{"target":"message"}
+	Но она в его неуклюжих
+	больших пальцах
+	рассыпалась, треснула,
+
+@@message{"target":"message"}
+	вывалив содержимое,
+	и стала просто
+	грязным клочком бумаги.
+
+//;↓報告の書かれた煙草の紙を、一瞬で読みました
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_2_0_0_2.png","label":"Бакши","voiceFile":"baxy_0050.mp3","target":"message"}
+	«Хи… хи. ――………….
+	Фун ――»
+
+@@message{"target":"message"}
+	Бакши держит
+	обугленный грязный
+	клочок —
+
+@@message{"target":"message"}
+	и его мутные глаза…
+
+@@message{"target":"message"}
+	смотрят в него,
+	как будто в глубину
+	дыры… И тут —
+
+@@message{"faceFile":"58_fa_simon_0_1_0_0_0.png","label":"Саймон","voiceFile":"simon_0041.mp3","target":"message"}
+	«…Хм-м, у-у».
+
+@@message{"target":"message"}
+	Те «примерные» зэки,
+	что делали вид, будто
+	не видят его, —
+
+@@message{"target":"message"}
+	один из них —
+
+@@se{"playCount":0,"ambient":true,"id":"Simon_Step01","volume":0.7,"file":"SE_Footstep_0031.mp3"}
+	сгорбленный,
+	высохший старик —
+	оглядывается.
+
+@@message{"target":"message"}
+	И, держа метлу,
+	что кажется огромной,
+	идёт… к Бакши.
+
+@@soundfade{"time":500,"volume":0,"target":"Simon_Step01"}
+//;↓何このジジイ？　殴るわけにはいかないので演技続行
+@@image{"file":"02_st_baxy_prison1_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_0_0_0_2.png","label":"Бакши","voiceFile":"baxy_0051.mp3","target":"message"}
+	«…? Хи… хи, ау-у…»
+
+@@message{"target":"message"}
+	У этого старика,
+	Симона, в глазах
+	цвет безобидной
+
+@@message{"target":"message"}
+	старой лошади.
+	Он смотрит на Бакши
+	и встаёт прямо
+
+@@message{"target":"message"}
+	перед беднягой.
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0042.mp3","target":"message"}
+	«Фу, фу-фу. Чего ж так
+	пугаться, а? Вымахал
+	такой, а бестолковый».
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_2_0_0_1.png","label":"Бакши","voiceFile":"baxy_0052.mp3","target":"message"}
+	«…Хи…? У-у… у, у-у».
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0043.mp3","target":"message"}
+	«Старика такого,
+	сгорбленного,
+	боишься?»
+
+//;↓なにこのじじい
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_2_0_0_1.png","label":"Бакши","voiceFile":"baxy_0053.mp3","target":"message"}
+	«…У-у…»
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0044.mp3","target":"message"}
+	«Ну и досталось тебе.
+	Хорошо, руки-ноги целы.
+	Тут и к лекарю не попасть».
+
+@@message{"target":"message"}
+	Симон смотрит молча,
+	пока Бакши, как
+	потерянный ребёнок,
+
+@@message{"target":"message"}
+	глядит на него
+	и неуклюже
+	приподнимается.
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0045.mp3","target":"message"}
+	«На, возьми сигарету.
+	Бычки уже не годятся.
+	Что толку хныкать без конца».
+
+//;↓なにこの展開
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_0_0_0_1.png","label":"Бакши","voiceFile":"baxy_0054.mp3","target":"message"}
+	«…У-у… у, ухи…»
+
+@@se{"playCount":0,"ambient":false,"id":"Simon_Cigarette01","volume":1,"file":"SE_Apparel_0006.mp3"}
+	Старик снова
+	оглядывается
+	взглядом бывалого
+
+@@message{"target":"message"}
+	и быстрым движением
+	достаёт из тайника
+	горсть папирос.
+
+@@soundfade{"time":500,"volume":0,"target":"Simon_Cigarette01"}
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0046.mp3","target":"message"}
+	«На, держи.
+	Давай, бери».
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_0_0_0_1.png","label":"Бакши","voiceFile":"baxy_0055.mp3","target":"message"}
+	«…У, у… Ухи…?»
+
+@@message{"target":"message"}
+	Бакши, с глазами
+	мутными, как стекло,
+	берёт протянутое —
+
+@@message{"target":"message"}
+	и смотрит на дешёвые
+	папиросы в грязных
+	больших пальцах.
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0047.mp3","target":"message"}
+	«Да, забирай, ну.
+	…Фу-фу, не глазей просто так.
+	Прячь скорее».
+
+@@se{"playCount":0,"ambient":false,"id":"Baxy_HideCiger01","volume":1,"file":"SE_Apparel_0006.mp3"}
+	Бакши, будто
+	спохватившись,
+	заталкивает папиросы
+
+@@message{"target":"message"}
+	в карман и сжимается,
+	испугавшись.
+
+@@soundfade{"time":500,"volume":0,"target":"Baxy_HideCiger01"}
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0048.mp3","target":"message"}
+	«Вот как… Все папиросы,
+	что выдают, у тебя
+	отбирают сразу».
+
+@@message{"faceFile":"58_fa_simon_0_1_0_0_0.png","label":"Саймон","voiceFile":"simon_0049.mp3","target":"message"}
+	«Тяжко тебе, парень…
+	За едой унижают, бьют…
+	И надзиратели — ничего».
+
+//;↓なんだよこのじじい……　はよどっかいけ……
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_2_0_0_1.png","label":"Бакши","voiceFile":"baxy_0056.mp3","target":"message"}
+	«…У-у… у, ухи…
+	стра-ашно…»
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0050.mp3","target":"message"}
+	«Папиросы прячь от всех.
+	Огонь — ну, огонь…
+	Был бы Джан, у него купить».
+
+//;↓ラッキードッグの、ジャンカルロ？
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_0_0_0_1.png","label":"Бакши","voiceFile":"baxy_0057.mp3","target":"message"}
+	«…Джа… а-н… н».
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0051.mp3","target":"message"}
+	«Да, Джанкарло. Плут
+	он, конечно, но добрый
+	по сути. Для якудзы — мягкий».
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_1_0_0_1.png","label":"Бакши","voiceFile":"baxy_0058.mp3","target":"message"}
+	«…Фу, фу-ха… у…
+	у-у, яку-удза…»
+
+@@message{"target":"message"}
+	Бакши, прикрыв рукой
+	карман с папиросами,
+	сжимается, как
+
+@@message{"target":"message"}
+	замёрзшая большая
+	обезьяна.
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0052.mp3","target":"message"}
+	«Он же холлман,
+	так что, может,
+	и сюда забредёт —»
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+	Старик вытягивает
+	шею и медленно
+	оглядывается…
+
+@@message{"target":"message"}
+	И случайно —
+	тот человек
+	и правда там.
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0053.mp3","target":"message"}
+	«О-о, и верно, он тут!
+	Далековато… вон там,
+	видишь, блондин?»
+
+@@message{"target":"message"}
+	Бакши ловит взглядом
+	мужчину, что бродит
+	там, — Джанкарло…
+
+@@message{"target":"message"}
+	и замирает,
+	не отрывая глаз…
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0059.mp3","target":"message"}
+	«…А-а… кира…
+	ки-и-ра».
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0054.mp3","target":"message"}
+	«Да-да, сияющий блондин —
+	это Джанкарло. Его тут
+	знают: ловец удачи, Лаки Дог».
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0055.mp3","target":"message"}
+	«Фо-фо, он и меня
+	пару раз выручал».
+
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0060.mp3","target":"message"}
+	«Ла…ки-и…?
+	…Ва… н… ва… н».
+
+@@message{"target":"message"}
+	Не отводя взгляда,
+	бормочет,
+	как заклинание…
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0056.mp3","target":"message"}
+	«Тебе тоже тяжко. Но потерпи —
+	будет и на твоей улице
+	праздник, и ночь кончится».
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0057.mp3","target":"message"}
+	«Так что не сдавайся,
+	слышишь».
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_2_0_0_0.png","label":"Бакши","voiceFile":"baxy_0061.mp3","target":"message"}
+	«…У, у-у… …Ха-а».
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0058.mp3","target":"message"}
+	«Ну, пора мне за работу.
+	Я ещё зайду поговорить.
+	Так что не хнычь, фу-фу».
+
+@@se{"playCount":0,"ambient":true,"id":"Simon_Step02","volume":1,"file":"SE_Footstep_0031.mp3"}
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_2_0_0_0.png","label":"Бакши","voiceFile":"baxy_0062.mp3","target":"message"}
+	«…………. …У-у…»
+
+@@soundfade{"time":500,"volume":0,"target":"Simon_Step02"}
+	И когда старик
+	с метлой уходит —
+
+//バクシーは、すっかり短くなっていた煙草をそのまま
+//ポケットの中に押し込んで、ねじ消して……。
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_1_0_0_0.png","label":"Бакши","voiceFile":"baxy_0063.mp3","target":"message"}
+	«…Фу-у…………»
+
+@@message{"target":"message"}
+	Он, грызя ногти,
+	ползком пробирается
+	в сырую тень,
+
+@@message{"target":"message"}
+	что бросает здание.
+
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END
+//;ここまで
+// →[prison05_03Night:]
