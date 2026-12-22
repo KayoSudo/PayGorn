@@ -1,0 +1,372 @@
+//シーンID[ as03_giulio_009 ]
+@@image{"y":-14,"file":"BG03_02_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":true}
+//;SE:遠くから爆音　サイドカーのエンジン音、接近
+
+@@se{"id":"Bellet_Bike01","volume":0,"file":"SE_bike_cruise.mp3","ambient":true,"playCount":0}
+@@soundfade{"time":1000,"volume":0.5,"target":"Bellet_Bike01"}
+	……ん？　俺と、ジュリオの顔が同時に動いた。
+	陸側の方から響いてくる、やけにドダドタした爆音。
+	車のそれとは違う、むき出しのエンジン音が――
+
+@@message{"faceFile":"05_fa_giulio_5_1_0_0_1_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0531.mp3","target":"message"}
+	「……まさか――」
+
+@@message{"target":"message"}
+	その音は、港に積み上げられたコンテナの山、小さな
+	ビルくらいあるその高みが並ぶ隙間から……
+
+@@soundfade{"time":1000,"volume":0,"target":"Bellet_Bike01"}
+@@se{"id":"Bellet_Bike02","volume":1,"file":"SE_Vehicle_0014_a.mp3","ambient":false,"playCount":0}
+@@sound{"file":"BGM_gt09.mp3","volume":1}
+@@message{"label":"襲撃者１","target":"message"}
+	「！？」
+
+//;SE:アクセル全開　ブババババ！
+@@image{"y":-14,"file":"BG00_01_black_filter.png","flipX":false,"target":"EFF1"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf02_horizontal03_blow.png","reverse":false}
+@@se{"id":"Gang01_HIT_A","volume":0.55,"file":"SE_Action_0012.mp3","ambient":false,"playCount":0}
+@@se{"id":"Gang01_HIT_B","volume":1,"file":"SE_A4_11169.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+@@image{"y":-14,"file":"BG03_02_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf02_horizontal04_blow.png","reverse":true}
+@@message{"label":"襲撃者１","target":"message"}
+	「グガ！！」
+
+@@soundfade{"time":500,"volume":0,"target":"Gang01_HIT_A"}
+@@soundfade{"time":500,"volume":0,"target":"Gang01_HIT_B"}
+//;SE:グシャ　ひき逃げアタック
+//;※　側車のつく方向は、モデルや画像などに合わせて調整をお願いいたします
+@@message{"target":"message"}
+	突進してきたのは、歪な形のバイク。
+	側車を左側に付けた、でかい軍用サイドカーだった。
+	黒光りする車体は、１人の男を側車で轢き……
+
+@@soundfade{"time":500,"volume":0,"target":"Bellet_Bike02"}
+@@se{"id":"Bellet_Bike03","volume":1,"file":"SE_Vehicle_0014_a.mp3","ambient":false,"playCount":0}
+@@message{"target":"message"}
+	慌てて、持っていた包みやバッグの中から武器を取り
+	出そうとしている連中めがけて――
+	闘牛のように、サイドカーは突進する。
+
+@@message{"target":"message"}
+	それに跨っているのは……黒服の、男。異形。
+	夜会の燕尾服みたいなスーツを着た、老人だった。
+	……あ、あのじじいは――
+
+@@message{"faceFile":"01_fa_gian_2_1_1_1_1_1_0.png","label":"ジャン","voiceFile":"gian_3795.mp3","target":"message"}
+	「……ジュリオ、あれ！？」
+
+@@message{"faceFile":"05_fa_giulio_5_1_1_1_1_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0532.mp3","target":"message"}
+	「はい……ベレットです。
+	　あの男が来た、ということは――」
+
+@@message{"target":"message"}
+	俺を、船の方へ戻そうとしていたジュリオの手が
+	動いて……何かを迷っているようだった。
+
+@@message{"target":"message"}
+	だがその俺たちの前で、
+
+@@soundfade{"time":1000,"volume":0,"target":"Bellet_Bike03"}
+//;SE:マシンガン数丁　散発的
+@@se{"id":"Gang_MG01","volume":0.45,"file":"SE_Weapon_0005.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+	あの待ち伏せ野郎どもが、撃ち始めた。
+	港のコンクリ、積み上げられたコンテナや木箱の合間
+	を軽々と走り抜けるサイドカーを……撃つ。
+
+@@se{"id":"Bellet_Bike04","volume":1,"file":"SE_Vehicle_0014_a.mp3","ambient":false,"playCount":0}
+//;SE:射撃　跳弾
+@@image{"y":-14,"file":"BG00_01_black_filter.png","flipX":false,"target":"EFF1"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf02_horizontal02_blow.png","reverse":false}
+@@image{"y":-14,"file":"BG03_02_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf02_horizontal02_blow.png","reverse":false}
+@@message{"target":"message"}
+	だが……あのジジイ、只者ではなかった。
+	しゃがみこんだ子牛くらいあるデカいサイドカーを
+	ビビるぐらいの速度で、岸壁ギリギリを疾走し――
+
+@@soundfade{"time":500,"volume":0,"target":"Gang_MG01"}
+@@soundfade{"time":500,"volume":0,"target":"Bellet_Bike04"}
+@@se{"id":"Bellet_Bike05","volume":1,"file":"SE_Vehicle_0013.mp3","ambient":false,"playCount":0}
+@@se{"id":"Gang_MG02","volume":0.55,"file":"SE_Weapon_0006.mp3","ambient":false,"playCount":0}
+//;SE:ひき逃げ
+@@image{"y":-14,"file":"BG00_00_white_filter.png","flipX":false,"target":"EFF1"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf01_vertical02_blow.png","reverse":true}
+@@se{"id":"Gang02_HIT_A","volume":0.55,"file":"SE_Action_0012.mp3","ambient":false,"playCount":0}
+@@se{"id":"Gang02_HIT_B","volume":1,"file":"SE_A4_11169.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+@@image{"y":-14,"file":"BG03_02_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":150,"systemAreaVisible":false}
+@@message{"faceFile":"","label":"襲撃者２","voiceFile":"","target":"message"}
+	「ギャ！！　……あ、あああ！？」
+
+@@soundfade{"time":500,"volume":0,"target":"Gang02_HIT_A"}
+@@soundfade{"time":500,"volume":0,"target":"Gang02_HIT_B"}
+@@message{"target":"message"}
+	側車で跳ね飛ばして、ショットガンを構えていた悪党
+	面を２人ほどまとめて、海に叩き落としたあのジジイ
+	は――
+
+@@soundfade{"time":500,"volume":0,"target":"Gang_MG02"}
+@@soundfade{"time":500,"volume":0,"target":"Bellet_Bike05"}
+@@se{"id":"Bellet_Break","volume":1,"file":"SE_Vehicle_0017.mp3","ambient":false,"playCount":0}
+@@se{"id":"Bellet_Bike06_Idol","volume":1,"file":"SE_Vehicle_0011_loop.mp3","ambient":true,"playCount":0}
+@@message{"target":"message"}
+	弾雨の中、駐めてあった悪党どもの車を楯にして
+	その影に滑り込み……サイドカーは、停まった。
+
+@@soundfade{"time":500,"volume":0,"target":"Bellet_Break"}
+@@message{"faceFile":"47_bellett_0_2_0_1.png","label":"ベレット","voiceFile":"bellett_0025.mp3","target":"message"}
+	「坊ちゃま、こちらへ……！」
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"id":"GiasnGiulio_Dash","volume":1,"file":"SE_Footstep_0005.mp3","ambient":false,"playCount":0}
+//;↓つい、昔の呼び方が
+@@se{"id":"Gang_MG03","volume":0.7,"file":"SE_Weapon_0005.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf02_horizontal03_blow.png","reverse":false}
+@@se{"id":"Ricochets01","volume":1,"file":"SE_DSSE0011.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG03_02_01.png","flipX":false,"target":"back","x":800}
+@@image{"y":-14,"file":"gradation_05_left.png","flipX":false,"target":"EFF1","x":480}
+@@image{"y":-300,"file":"gradation_01.png","flipX":false,"target":"EFF2"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf02_horizontal03_blow.png","reverse":true}
+@@se{"id":"Ricochets02","volume":1,"file":"SE_Weapon_0047.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":500,"volume":0,"target":"GiasnGiulio_Dash"}
+@@message{"target":"message"}
+	俺とジュリオは、走って――
+	サイドカーからは、あの執事の爺様が軽い身のこなしで
+	飛び降り側車の荷台から鞄を回収する。
+
+@@soundfade{"time":500,"volume":0,"target":"Gang_MG03"}
+@@soundfade{"time":250,"volume":0,"target":"Ricochets01"}
+@@soundfade{"time":250,"volume":0,"target":"Ricochets02"}
+@@message{"faceFile":"47_bellett_0_2_0_1.png","label":"ベレット","voiceFile":"bellett_0023.mp3","target":"message"}
+	「……坊ちゃま！！
+	　ここからお逃げください！　すぐに……
+	　官憲のやつらも、ここに駆けつけますぞ！」
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_1_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0533.mp3","target":"message"}
+	「なん……だと――」
+
+@@message{"faceFile":"01_fa_gian_2_1_1_1_7_2_0.png","label":"ジャン","voiceFile":"gian_3796.mp3","target":"message"}
+	「……ポリスが？
+	　おいおい、どういうこった？
+	　この騒ぎの通報にしちゃ早すぎだろ！」
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_1_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0534.mp3","target":"message"}
+	「……クッ。すみません、ジャンさん。
+	　ハメられた、かもしれません。
+	　でも、あなただけは――必ず……」
+
+@@message{"faceFile":"47_bellett_0_0_0_1.png","label":"ベレット","voiceFile":"bellett_0024.mp3","target":"message"}
+	「殺しはお控えを……！
+	　ここはこの老骨に任せて――こちらへ！！」
+
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_2.png","label":"ジュリオ","voiceFile":"giulio_0535.mp3","target":"message"}
+	「……！　ジャン、さん！　すみません……！」
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_1_0.png","label":"ジャン","voiceFile":"gian_3797.mp3","target":"message"}
+	「お、おう！　とにかく……ずらかろう！」
+
+//;↓昔のくせの呼び方、バージョン２
+@@message{"faceFile":"47_bellett_0_0_0_0.png","label":"ベレット","voiceFile":"bellett_0026.mp3","target":"message"}
+	「申し訳ありません、若旦那様。
+	　出先からそのまま駆けつけましたので……
+	　このような不便な乗り物で――」
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_1_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0536.mp3","target":"message"}
+	「――いや。
+	　俺はこの方が乗りやすい。……助かった。
+	　……ジャンさん、乗ってください！」
+
+@@message{"faceFile":"01_fa_gian_2_1_1_1_1_2_0.png","label":"ジャン","voiceFile":"gian_3798.mp3","target":"message"}
+	「えっ？　この……ああ、横のフネのほうか。
+	　……ッ、わわ！！」
+
+//;SE:撃ちまくられ　車に着弾　跳弾
+@@se{"id":"Gang_MG04","volume":0.6,"file":"SE_Weapon_0006.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+	別の場所に動いた悪党どもが、サイドカーの俺たちに
+	滅茶苦茶に撃ちまくってきた。
+	俺が思わず、側車の中に首をすくめると。
+
+@@soundfade{"time":500,"volume":0,"target":"Bellet_Bike06_Idol"}
+//;SE:アクセル開け　ミッション１速　アクセル大きく開け
+//;演出　バイクダッシュ発進
+@@se{"id":"Giulio_Bike01_Start","volume":1,"file":"SE_Vehicle_0014_a.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf06_uni01_center.png","reverse":false}
+@@image{"y":-14,"file":"BG03_02_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf06_uni01_center.png","reverse":false}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+@@message{"faceFile":"01_fa_gian_2_1_2_1_7_2_0.png","label":"ジャン","voiceFile":"gian_3799.mp3","target":"message"}
+	「う、うわ……ッ！？」
+
+@@message{"target":"message"}
+	側車の中で、俺の身体は横方向に落っことされたよう
+	に押し付けられ……
+	サイドカーは右にブレながら猛烈な加速ですっ飛ぶ。
+
+@@message{"target":"message"}
+	俺がやっと、フネから首を上げたときには。
+
+@@message{"target":"message"}
+	サイドカーはコンテナの山の隙間をすり抜け、停まっ
+	ているトラックやトレーラーの車間をチョウか何かの
+	ように軽々すり抜け、走り――
+
+@@soundfade{"time":1000,"volume":0,"target":"Giulio_Bike01_Start"}
+@@soundfade{"time":500,"volume":0,"target":"Gang_MG04"}
+@@message{"label":"襲撃者３","target":"message"}
+	「く！！　マリンコが！　逃がすな！！」
+
+//;SE　投擲
+@@layervisible{"visible":false,"id":"message"}
+@@se{"id":"Bellet_Needle01","volume":1,"file":"SE_A1_07141_a.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@se{"id":"Bellet_Needle02","volume":1,"file":"SE_Action_0020.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+@@message{"label":"襲撃者３","target":"message"}
+	「……ッ、痛え……！　え、え……」
+
+@@message{"label":"襲撃者４","target":"message"}
+	「あのジジイはまかせろ！
+	　お前らは若造どもを仕留め……　あ、うあ……」
+
+@@soundfade{"time":1000,"volume":0}
+//;寒っ:ベレットが投げた針から毒が回ってしにます。
+@@se{"id":"Bellet_Needle03","volume":1,"file":"SE_Action_0020.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+@@message{"label":"襲撃者５","target":"message"}
+	「車を出せ！　追え……ッ　寒……っ」
+
+@@soundfade{"time":250,"volume":0,"target":"Bellet_Needle01"}
+@@soundfade{"time":250,"volume":0,"target":"Bellet_Needle02"}
+@@soundfade{"time":250,"volume":0,"target":"Bellet_Needle03"}
+//;SE:ばったり
+@@se{"id":"Gang05_Down","volume":1,"file":"SE_A5_10317.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+@@message{"faceFile":"47_bellett_0_0_0_1.png","label":"ベレット","voiceFile":"bellett_0027.mp3","target":"message"}
+	「……旦那様。どうか、ご無事で。
+	　これは――
+	　あの男の差し金やもしれません……」
+
+@@soundfade{"time":500,"volume":0,"target":"Gang05_Down"}
+@@message{"target":"message"}
+	先端に抱水クロラールから合成した麻酔を塗布した
+	毒針を投げきってしまった執事ベレットが――猛烈
+	な勢いで港から消え去るサイドカーにお辞儀する。
+
+//;↓スペイン語　豚　クソ野郎
+@@message{"label":"襲撃者６","target":"message"}
+	「セルド！　ぶっ殺してやる！」
+
+@@message{"target":"message"}
+	一人残された執事に、まだ立っている悪党たちが口々
+	にスペイン語の罵倒を吐きながら銃口を向ける。
+	だが……老執事は、涼しい顔で動かない。
+
+//;↓もちろんイヤミで
+@@message{"faceFile":"47_bellett_0_1_0_0.png","label":"ベレット","voiceFile":"bellett_0028.mp3","target":"message"}
+	「……その優雅な訛りのスペイン語――
+	　キューバあたりでかき集められた連中ですかな」
+
+@@message{"target":"message"}
+	その老人に向けられた銃口が火を噴く……
+	その瞬間。
+
+@@layervisible{"visible":false,"id":"message"}
+//;SE:少し離れたライフル
+//;SE:銃に着弾　ひしゃげる鉄と砕ける木
+@@se{"id":"Rifle_ShipSniper01","volume":0.65,"file":"SE_Weapon_0045.mp3","ambient":false,"playCount":0}
+@@wait{"time":250,"force":false}
+@@se{"id":"Gang06_GunBreak_A","volume":1,"file":"SE_Weapon_0046.mp3","ambient":false,"playCount":0}
+@@se{"id":"Gang06_GunBreak_B","volume":0.7,"file":"SE_B9_07108.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+@@message{"target":"message"}
+	悪党の持っていたマシンガンが弾倉の辺りで火花を
+	散らしてひしゃげ、男の手から弾き飛ばされる。
+
+@@soundfade{"time":500,"volume":0,"target":"Gang06_GunBreak_A"}
+@@soundfade{"time":500,"volume":0,"target":"Gang06_GunBreak_B"}
+@@message{"label":"襲撃者７","target":"message"}
+	「う、うわ！？」
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":500,"volume":0,"target":"Rifle_ShipSniper01"}
+//;SE:ライフル　２発ほど　地面で跳弾
+@@se{"id":"Rifle_ShipSniper02","volume":0.65,"file":"SE_Weapon_0045.mp3","ambient":false,"playCount":0}
+@@wait{"time":250,"force":false}
+@@se{"id":"Rifle_ShipSniper02_Ricochets","volume":1,"file":"SE_Weapon_0046.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+@@wait{"time":500,"force":false}
+@@se{"id":"Rifle_ShipSniper03","volume":0.65,"file":"SE_Weapon_0045.mp3","ambient":false,"playCount":0}
+@@wait{"time":250,"force":false}
+@@se{"id":"Rifle_ShipSniper03_Ricochets","volume":1,"file":"SE_Weapon_0047.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+@@message{"target":"message"}
+	ぎょっとして止まった男たちの足元に、立て続けに
+	銃弾が弾けてコンクリの破片で男たちをあわてさせ、
+	タップダンスのように躍らせる。
+
+@@soundfade{"time":500,"volume":0,"target":"Rifle_ShipSniper01"}
+@@soundfade{"time":500,"volume":0,"target":"Rifle_ShipSniper02"}
+@@message{"faceFile":"","label":"襲撃者７","voiceFile":"","target":"message"}
+	「ひ、ひえっ！？　な……どこから！？」
+
+@@message{"target":"message"}
+	彼らは……完全に、狙撃手の照準に捕らえられている
+	のを悟って――
+	その場で凍りつき、銃を持った手をだらりと下げた。
+
+@@message{"faceFile":"47_bellett_0_1_0_0.png","label":"ベレット","voiceFile":"bellett_0029.mp3","target":"message"}
+	「はい。ぷちょへんざ、でございます。
+	　――そのうち、ポリスの車両が到着するはず。
+	　それまでは、そのまま。そのまま」
+
+@@message{"target":"message"}
+	上着の隠しから懐中時計を取り出し、ぱちりと開いて
+	時間を見た老執事は……
+	チラと背後を振り返り、彼のよく知る船――
+
+@@message{"target":"message"}
+	接岸している貨客船カラコルム。
+	そのデッキにいるであろう狙撃手たちに小さくうなずく。
+	……初動は遅れたが、まあ納得できる働きだった。
+
+@@message{"target":"message"}
+	そこに、
+
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf03_slant02_rt.png","reverse":false}
+//;SE:遠くから走ってくるパトカー　サイレン　何台か
+@@se{"id":"PoliceCar_Siren","volume":0,"file":"SE_siren_B.mp3","ambient":true,"playCount":0}
+@@soundfade{"time":1500,"volume":0.15,"target":"PoliceCar_Siren"}
+@@message{"target":"message"}
+	彼がここに来る途中追い抜いてきたデイバン市警の
+	パトカー、そして捜査局のものらしい車何台かが、
+	けたたましいサイレンの音とともに走ってきていた。
+
+@@message{"faceFile":"47_bellett_0_0_0_0.png","label":"ベレット","voiceFile":"bellett_0030.mp3","target":"message"}
+	「しかし……腑に落ちん。
+	　今まで何年も、陰でコソコソと陰謀を巡らせていた
+	　あの男にしては――少々、乱雑がすぎる……」
+
+@@message{"faceFile":"47_bellett_0_1_0_0.png","label":"ベレット","voiceFile":"bellett_0031.mp3","target":"message"}
+	「旦那様……二代目。
+	　またお会いできる日があれば、この老骨――
+	　この上なく幸せにございますぞ……」
+
+//;SE:パトカーのサイレン接近　急ブレーキ　ドアがたくさん開く
+//;シーン切り替え
+// →[as03_giulio_010:]
+@@soundfade{"time":1000,"volume":0,"target":"PoliceCar_Siren"}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

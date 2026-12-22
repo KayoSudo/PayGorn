@@ -1,0 +1,667 @@
+//シーンID[ prison01_01AM04_giulio_ep01 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Немного тревожусь за Бернардо
+	и Лукино: к тюрьме они
+	явно не привыкли.
+
+@@message{"target":"message"}
+	Надеюсь, не натворили глупостей
+	и не загремели в карцер.
+
+@@message{"target":"message"}
+	Ну что ж.
+	С работой пока закончили.
+	Остальные холлманы отдыхают…
+
+@@message{"target":"message"}
+	Раскланиваюсь перед нашим зверем,
+	старшим холлманом,
+	и незаметно поворачиваюсь спиной
+
+@@message{"target":"message"}
+	к тем, кто прикуривает
+	или затевает игру в кости
+	на мелочь. Пора…
+
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"","label":"Надзиратель 10","voiceFile":"","target":"message"}
+	«Заключённый номер 02856,
+	дель Монте! Дель Монте здесь?!»
+
+@@message{"target":"message"}
+	А? Я?..
+	Расталкивая поевших зэков,
+	из столовой пробирается надзиратель.
+
+@@message{"target":"message"}
+	Постукивает дубинкой по ладони
+	и выкрикивает моё имя.
+
+@@message{"faceFile":"01_fa_gian_2_0_10_4_0_2_0.png","label":"Джан","voiceFile":"gian_0090.mp3","target":"message"}
+	«Д-да… Это я. Что такое?»
+
+@@message{"faceFile":"","label":"Надзиратель 10","voiceFile":"","target":"message"}
+	«Дель Монте, я тебя конвоирую.
+	За мной!»
+
+@@soundfade{"volume":0,"time":1500}
+	Конвоирует?.. В карцер, что ли?!
+	Но почему тогда один?
+	И в таких случаях обычно
+
+@@message{"target":"message"}
+	сначала прилетает дубинкой…
+
+@@se{"playCount":0,"ambient":false,"id":"Guard10_Check01","volume":1,"file":"SE_LF_0009.mp3"}
+@@message{"target":"message"}
+	Стою столбом, ничего не понимая.
+	Надзиратель с недовольной рожей
+	слегка тычет в меня дубинкой,
+
+@@message{"target":"message"}
+	обыскивает и…
+
+@@soundfade{"time":1000,"volume":0,"target":"Guard10_Check01"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Gian_Handcuffs01","volume":1,"file":"SE_Misc_0014.mp3"}
+@@message{"target":"message"}
+	Зачем-то надевает наручники.
+
+//;SE:手錠
+
+@@soundfade{"time":1500,"volume":0,"target":"Gian_Handcuffs01"}
+	Ого… Что происходит?
+	Оглядываюсь украдкой.
+
+@@message{"target":"message"}
+	Зэки и холлманы
+	старательно делают вид,
+	что ничего не замечают. Не лезут.
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":true,"id":"Guard10_Step01","volume":1,"file":"SE_S181-36.mp3"}
+	Куда меня ведут? И зачем?
+	Не то что убежать —
+	даже возразить не могу.
+
+@@message{"target":"message"}
+	Меня выводят из столовой…
+
+//;背景:刑務所/中央通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":1500,"volume":0,"target":"GianStep1"}
+@@soundfade{"time":1500,"volume":0,"target":"Guard10_Step01"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Вроде не в карцер.
+
+@@message{"target":"message"}
+	Может, как с утренними работами,
+	тоже напутали?
+	Сейчас отведут на казнь…
+
+@@message{"target":"message"}
+	От этой мысли
+	сводит желудок. Но…
+
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Тоже нет.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+//;背景:刑務所/面会室（昼）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":false,"id":"Guard10_door_Open01","volume":0.9,"file":"SE_A5_07205.mp3"}
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical03_hrz.png"}
+@@message{"faceFile":"","label":"Надзиратель 10","voiceFile":"","target":"message"}
+	«Заключённый номер 02856,
+	дель Монте, доставлен».
+
+@@soundfade{"time":250,"volume":0,"target":"Guard10_door_Open01"}
+@@message{"faceFile":"","label":"Надзиратель 11","voiceFile":"","target":"message"}
+	«Хорошо. Заводи».
+
+@@message{"target":"message"}
+	Меня вводят в комнату,
+	где допрашивают по новым делам
+	и проводят свидания.
+
+@@message{"target":"message"}
+	Особенно с адвокатами
+	и господами
+	из комиссии по правам человека.
+
+@@se{"playCount":0,"ambient":false,"id":"Guard10_doorClose01","volume":0.6,"file":"SE_A5_07206.mp3"}
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Спасибо. Теперь усадите его
+	вот сюда…»
+
+@@message{"target":"message"}
+	Одних надзирателей здесь трое.
+	А за маленьким столом для допросов
+	сидит интеллигентного вида господин.
+
+@@message{"target":"message"}
+	В тюремной обстановке
+	он совсем не к месту.
+
+@@soundfade{"time":250,"volume":0,"target":"Guard10_doorClose01"}
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Присаживайся.
+	Побеседуем немного?»
+
+@@message{"target":"message"}
+	Что?..
+	Отлично сшитый костюм,
+	начищенные до блеска туфли.
+
+@@message{"target":"message"}
+	За тонкими стёклами очков
+	его глаза приветливо щурятся.
+
+@@message{"target":"message"}
+	Адвокат, что ли, этот дяденька?
+	Только я ему зачем?..
+
+@@sound{"volume":0,"file":"BGM_06.mp3"}
+@@soundfade{"volume":1,"time":3000}
+@@se{"playCount":0,"ambient":false,"id":"gian_sitDown01","volume":0.6,"file":"SE_Action_0008.mp3"}
+@@message{"faceFile":"01_fa_gian_2_0_10_4_3_2_0.png","label":"Джан","voiceFile":"gian_0091.mp3","target":"message"}
+	«Э-э… Мистер, вы, случайно, не адвокат
+	из комиссии по правам человека?»
+
+@@soundfade{"time":500,"volume":0,"target":"gian_sitDown01"}
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Нет. Хотя я действительно адвокат.
+	Один господин итальянского
+	происхождения попросил
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	повидаться с тобой.
+	Ты чем-то недоволен?»
+
+@@message{"target":"message"}
+	Смотрю на надзирателей
+	по углам комнаты.
+	Потом на стену слева —
+
+@@message{"target":"message"}
+	на огромное зеркальное окно.
+
+@@message{"target":"message"}
+	За стеклом темно.
+	Оттуда нашу освещённую комнату
+	видно как на ладони.
+
+@@message{"target":"message"}
+	А с этой стороны —
+	только мою дурацкую рожу.
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Прошу прощения. Мне сказали,
+	что ты требуешь особого надзора,
+	так что наручники снять нельзя.
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	Придётся так, извини.
+	Ах да…»
+
+//;SE:紙袋
+
+@@se{"playCount":0,"ambient":false,"id":"gian_gasa01","volume":1,"file":"SE_A6_17479.mp3"}
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"gian_gasa01"}
+	Будто вспомнив о чём-то,
+	адвокат достаёт из-под стола
+	корзинку с бумажным пакетом.
+
+@@message{"target":"message"}
+	И ставит пакет передо мной.
+
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"frame.png"}
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+	Бумага пропиталась жиром.
+	Запах бьёт меня по носу
+	не хуже кулака.
+
+@@message{"target":"message"}
+	Жареное…
+	Жареная курица?!
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Небольшая передача.
+	В окрестностях тюрьмы
+	приличных заведений почти нет.
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	Удалось достать только это…»
+
+//;↓口の中のつばがたまって、しゃべりづらい感じでお願いいたします
+@@message{"faceFile":"01_fa_gian_2_0_9_2_3_2_0.png","label":"Джан","voiceFile":"gian_0092.mp3","target":"message"}
+	«Э-э… Передача?..
+	Н-ну, я…»
+
+@@soundfade{"volume":0,"time":1500}
+	На столе пакет с курицей.
+	А ещё… Ещё!..
+	Только бы это не оказалось сном!
+
+@@message{"target":"message"}
+	Рядом появляются
+	шоколадный батончик
+	и бутылка колы.
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Если хочешь, угощайся,
+	не стесняйся.
+	Времени у нас немного.
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	Можешь есть, пока разговариваем.
+	Я хотел бы…»
+
+@@sound{"volume":1,"file":"BGM_08.mp3"}
+@@message{"target":"message"}
+	С трудом отрываю взгляд
+	от этой сказочной еды.
+	Кошусь на надзирателей.
+
+@@message{"target":"message"}
+	Все как один
+	угрюмые, недовольные…
+
+@@message{"target":"message"}
+	Но нас с адвокатом
+	вроде не замечают.
+
+@@message{"target":"message"}
+	Похоже, дяденька уже
+	подмазал их и начальника
+	бумажками с президентским портретом.
+
+//;SE:紙袋バリバリ
+
+@@se{"playCount":0,"ambient":false,"id":"gian_gasa02","volume":1,"file":"SE_A6_17479.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":1000,"volume":0,"target":"gian_gasa02"}
+	Тут уж не до раздумий.
+	Не до стыда и приличий.
+
+@@message{"target":"message"}
+	Набрасываюсь на мясо,
+	жареное, шоколад и колу —
+	всё, по чему истосковался в тюрьме.
+
+//;SE:チョコレートとコーラ　がっつく
+@@message{"label":"Адвокат","target":"message"}
+	«Разговор, впрочем, пустяковый.
+	Меня попросили узнать,
+	как ты тут, здоров ли.
+
+@@message{"label":"Адвокат","target":"message"}
+	Ха-ха. Кажется,
+	эту просьбу я уже выполнил».
+
+@@message{"faceFile":"01_fa_gian_3_0_3_3_0_1_1.png","label":"Джан","voiceFile":"gian_0093.mp3","target":"message"}
+	«Мгх… А-а, да всё как всегд…
+	Ха-а!.. Пробирает!»
+
+@@se{"playCount":0,"ambient":false,"id":"gian_syuwa01","volume":0.5,"file":"SE_464.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"circle02.png"}
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"circle02.png"}
+@@soundfade{"time":1000,"volume":0,"target":"gian_syuwa01"}
+	Вкус колы и шоколада
+	ударяет сильнее любого спиртного.
+	Аж стону.
+
+@@message{"target":"message"}
+	Тону в сладкой газировке —
+	до боли в голове. С шоколадом во рту
+	вгрызаюсь в жареную курицу.
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Рад, что понравилось.
+	Да, можешь съесть всё».
+
+@@se{"playCount":0,"ambient":false,"id":"gian_gasa03","volume":1,"file":"SE_Kitchen_0007.mp3"}
+@@screeneffect{"y":10,"type":"star","time":250,"x":10}
+@@soundfade{"time":1000,"volume":0,"target":"gian_gasa03"}
+	Налетаю на мясо
+	с постыдной жадностью.
+	Даже жёсткие жилы
+
+@@message{"target":"message"}
+	и хрустящая корка — восторг!
+	Куриные останки
+	падают обратно в пакет.
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Дель Монте, тебе ведь
+	осталось полгода?
+	Держись всё это время.
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	В Дайване тебя многие ждут».
+
+@@message{"faceFile":"01_fa_gian_3_0_3_2_0_1_0.png","label":"Джан","voiceFile":"gian_0094.mp3","target":"message"}
+	«Мф… Хаф… Мгм!..
+	А-а, меня, значит… Ну, спасибо им».
+
+@@message{"target":"message"}
+	Пфа-а!
+	Смываю колой курятину и жир
+	изо рта в горло и желудок.
+
+@@message{"target":"message"}
+	Выдыхаю от блаженства.
+
+@@message{"target":"message"}
+	И наконец в мозгах
+	освобождается место
+	для чего-то, кроме курицы и колы.
+
+@@message{"target":"message"}
+	Кто же это меня
+	так подкармливает?..
+
+@@message{"target":"message"}
+	Комиссия по правам человека?
+	Нет, эти меня не любят.
+	Бернардо? Но он ведь сам тут.
+
+@@message{"target":"message"}
+	Может, старик Кавалли?
+	Похоже на правду…
+
+@@message{"target":"message"}
+	Один из надзирателей
+	смотрит на часы,
+	кивает остальным и кашляет.
+
+@@message{"faceFile":"","label":"Надзиратель 11","voiceFile":"","target":"message"}
+	«Кхм. Время.
+	Свидание окончено».
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Вот как. Ну что ж…
+	Будь здоров, дель Монте».
+
+@@message{"faceFile":"01_fa_gian_2_0_10_4_3_2_0.png","label":"Джан","voiceFile":"gian_0095.mp3","target":"message"}
+	«А… Ага. Э-э…»
+
+//;SE:席を立つ
+
+@@se{"playCount":0,"ambient":false,"id":"gian_stdUp01","volume":0.55,"file":"SE_LF_0009.mp3"}
+@@message{"target":"message"}
+	По приказу конвоира встаю.
+	Он тянет меня за скованные руки
+	и выводит из комнаты.
+
+@@soundfade{"time":250,"volume":0,"target":"gian_stdUp01"}
+@@se{"playCount":0,"ambient":false,"id":"gian_door_Open02","volume":0.5,"file":"SE_A5_07205.mp3"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical03_hrz.png"}
+@@message{"target":"message"}
+	На выходе оглядываюсь
+	на адвоката…
+
+@@soundfade{"time":250,"volume":0,"target":"gian_door_Open02"}
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Хм…»
+
+@@message{"target":"message"}
+	Он смотрит на наручные часы.
+	Всё ещё сидит за столом,
+	который я завалил объедками.
+
+@@message{"target":"message"}
+	А я думал,
+	он уйдёт первым.
+	Может, ждёт ещё кого-то на свидание?
+
+@@message{"target":"message"}
+	Впрочем…
+
+@@message{"target":"message"}
+	До чего же вкусно было!..
+	Вот везёт мне!
+
+//▼ボイス無しでOK。ジャンさんの笑顔を見せたいだけ。
+@@message{"faceFile":"01_fa_gian_2_0_12_3_3_0_0.png","label":"Джан","target":"message"}
+	«М-м-м… ♪»
+
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@sestop{}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"gian_door_close02","volume":0.6,"file":"SE_A5_07206.mp3"}
+//;SE:扉閉まる　連行
+//;演出　視点切り替え　ジュリオ登場
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"","label":"Надзиратель 11","voiceFile":"","target":"message"}
+	«Следующий…
+	Его можно впустить?»
+
+@@soundfade{"time":250,"volume":0,"target":"gian_door_close02"}
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Да, будь добр».
+
+//;SE:扉が開く
+
+@@se{"playCount":0,"ambient":false,"id":"giulio_door_Open01","volume":1,"file":"SE_A5_07205.mp3"}
+	Надзиратель открывает
+	не ту дверь, в которую
+	увели Джанкарло, а другую.
+
+@@message{"target":"message"}
+	В стене с большим
+	зеркальным окном…
+
+//;↓相手が危険人物なので、看守は緊張気味
+@@message{"faceFile":"","label":"Надзиратель 10","voiceFile":"","target":"message"}
+	«Сюда. Заходи…»
+
+@@soundfade{"time":250,"volume":0,"target":"giulio_door_Open01"}
+//;ジュリオ立ち絵　囚人服
+//;↓ふう、と少し安心した、嬉しそうな感じで
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0006.mp3","target":"message"}
+	«…»
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Я вызвал его, как вы просили.
+	Однако…
+	Вы имели в виду именно этого человека?»
+
+@@message{"target":"message"}
+	Другой надзиратель вводит
+	высокого юношу
+	в тюремной робе.
+
+@@message{"target":"message"}
+	На руках юноши — наручники.
+	В комнату обращены спокойные глаза
+	и точёный профиль…
+
+//;↓ジャンさん、とハッキリ言えなかった/照れがある
+@@message{"faceFile":"05_fa_giulio_2_0_0_0_3_0_0_0.png","label":"Джулио","voiceFile":"giulio_0007.mp3","target":"message"}
+	«Хорошо… Он… в порядке…»
+
+@@message{"target":"message"}
+	Молодой человек смотрит
+	на остатки еды после Джанкарло.
+
+@@message{"target":"message"}
+	И щурится, словно любуется
+	прекрасным цветком.
+
+//;↓大クライアントの息子、しかも危険人物相手で
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Садитесь, пожалуйста.
+	Прошу прощения,
+	сейчас велю всё убрать…»
+
+@@message{"faceFile":"05_fa_giulio_1_0_1_0_0.png","label":"Джулио","voiceFile":"giulio_0008.mp3","target":"message"}
+	«Нет… Пусть будет. Не трогай».
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Д-да, конечно.
+	Ваш дедушка просил
+	кое-что вам передать.
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	Кроме того, по другому делу,
+	по которому вам предъявлено
+	обвинение…»
+
+//;SE:書類をめくる
+@@se{"playCount":0,"ambient":false,"id":"bengo_paper01","volume":0.7,"file":"SE_Action_0016.mp3"}
+@@soundfade{"time":750,"volume":0,"target":"bengo_paper01"}
+	Адвокат достаёт из портфеля бумаги
+	и перелистывает их,
+	стараясь не испачкать объедками.
+
+@@message{"target":"message"}
+	А высокий юноша…
+
+@@sestop{"id":"bengo_paper01"}
+	Смотрит на то,
+	что осталось от курицы.
+	На мусор…
+
+@@message{"faceFile":"05_fa_giulio_2_0_0_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0009.mp3","target":"message"}
+	«Он… здесь. Здесь…»
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«По тем двум делам
+	мы, вероятно, добьёмся
+	условного приговора…
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	А?.. Что… Что вы делаете?»
+
+//;SE:紙袋とチキンの骨がさがさ
+@@se{"playCount":0,"ambient":false,"id":"giulio_gasa01","volume":0.45,"file":"SE_A6_17479.mp3"}
+//;↓看守は二人とも袖の下もらってるので、小声で
+@@message{"faceFile":"","label":"Надзиратель 11","voiceFile":"","target":"message"}
+	«Что?! Эй, ты…
+	Это же объедки!
+	Мусор, слышишь?»
+
+@@message{"faceFile":"","label":"Надзиратель 10","voiceFile":"","target":"message"}
+	«Чёрт… Ты что творишь?..»
+
+@@message{"faceFile":"05_fa_giulio_2_0_1_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0010.mp3","target":"message"}
+	«Не обращай внимания. Продолжай.
+	Что сказал дедушка?»
+
+@@soundfade{"time":250,"volume":0,"target":"giulio_gasa01"}
+//;SE:チキンの骨、軟骨をかじる
+@@se{"playCount":0,"ambient":false,"id":"giulio_kajiru01","volume":0.3,"file":"SE_392.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"giulio_kajiru01"}
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Д-да…
+	Он велел вам не думать
+	о глупостях.
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	Во всём подчиниться его решению
+	и до тех пор
+	ничего не предпринимать».
+
+@@sestop{"id":"giulio_kajiru01"}
+//;SE:チキンの骨、軟骨をかじる
+@@message{"faceFile":"05_fa_giulio_3_0_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0011.mp3","target":"message"}
+	«Понятно. Что-нибудь ещё?»
+
+//;↓組織、と言いかけて、会社、と表現
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«От организации…
+	то есть компании — ничего особого.
+	Я действую по поручению
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	господина Бондоне…»
+
+@@message{"faceFile":"05_fa_giulio_3_0_1_1_0_0_0.png","label":"Джулио","voiceFile":"giulio_0012.mp3","target":"message"}
+	«Хорошо. Ещё… обращусь к тебе».
+
+@@se{"playCount":0,"ambient":false,"id":"giulio_gasa02","volume":0.55,"file":"SE_A6_17479.mp3"}
+@@message{"target":"message"}
+	Равнодушно бросив эти слова,
+	юноша кладёт обглоданную кость
+	обратно в мусор…
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":250,"volume":0,"target":"giulio_gasa02"}
+@@message{"target":"message"}
+	И сам протягивает надзирателю
+	скованные руки.
+
+@@message{"faceFile":"05_fa_giulio_2_0_1_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0013.mp3","target":"message"}
+	«Уведи… меня».
+
+//;↓相手が大金持ちマフィア＆超危険殺人犯
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Надзиратель 10","voiceFile":"","target":"message"}
+	«Ах ты… Смирно, слышишь!
+	Будешь сопротивляться —
+	даже вам это с рук не сойдёт!»
+
+//;SE:手錠、連行
+@@se{"playCount":0,"ambient":false,"id":"Giulio_tejou1","volume":1,"file":"SE_Misc_0014.mp3"}
+	Этот молодой заключённый —
+	Джулио ди Бондоне,
+	внук по прямой линии
+
+@@message{"target":"message"}
+	богача итальянского происхождения
+	с Восточного побережья…
+
+@@soundfade{"time":250,"volume":0,"target":"Giulio_tejou1"}
+	После осмотра в специальной камере
+	его под усиленной охраной
+	и неусыпным надзором отвели
+
+@@message{"target":"message"}
+	в корпус, набитый
+	обычными заключёнными.
+
+//;独房収監　演出
+//;ここまで
+// →[prison01_02PM01_intro:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

@@ -1,0 +1,244 @@
+//シーンID[ prison06_01AM02_simon_ep03_01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:刑務所/中央通路（昼）
+// ▼BG：画像コマンド
+@@sound{"volume":0,"file":"BGM_03.mp3"}
+@@soundfade{"volume":1,"time":1000}
+//;～　行動開始の前に、シモン爺との交渉イベント発生です
+//;脱獄ルートとアイテムの確認、シモン爺の死亡フラグON
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	さて、今日も今日とて……
+
+//;背景:刑務所/運動場（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+	俺が、いかにも何かを命じられた雑役囚の顔をして急
+	ぎ足で独房棟の入り口から広場の方へ向かおうとした
+	とき、だった。
+
+//;↓さり気なく、こっちだぞー風に
+@@message{"faceFile":"58_fa_simon_0_1_1_2_0.png","label":"シモン","voiceFile":"simon_0059.mp3","target":"message"}
+	「……。ンホッ、おほん」
+
+@@message{"target":"message"}
+	……ん？
+	俺は、左の方から聞こえてきた少々わざとらしい
+	セキ払いの声に、空咳っぽい音に足をゆるめ、
+
+@@message{"target":"message"}
+	その合図をした相手の姿を見つける。
+	手洗場の手前で、ひどく長く見えるホウキを持って
+	掃き掃除なぞしている老人……。
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@message{"target":"message"}
+	俺は、立ち止まって他人の目を引くミスをしないよう
+	動かした足で、その年老いてしぼんでしまったような
+	囚人、シモン爺のほうへ進む。
+
+//;SE:足音
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@message{"target":"message"}
+	そして、俺はシモン爺の前を通りすぎて――
+	湿ったコンクリの手洗場に並んでいる真鍮の蛇口を
+	ひとつづつ、漏れていないかチェックする……フリ。
+
+@@se{"playCount":0,"ambient":false,"id":"Faucet_OP01","volume":1,"file":"SE_Water_0008.mp3"}
+@@message{"target":"message"}
+	そんな俺の隣に、ひたいの汗を拭きながらちびた老人
+	がやってきて水道の蛇口をひねる。
+
+@@soundfade{"time":500,"volume":0,"target":"Faucet_OP01"}
+@@message{"faceFile":"01_fa_gian_1_0_1_1_1_0_0.png","label":"ジャン","voiceFile":"gian_0527.mp3","target":"message"}
+	「景気はどうだい、爺さん」
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0060.mp3","target":"message"}
+	「ムチャな若造のヤマに乗っかってしまってのう。
+	　こっちは手抜かりはないが、はて、払い戻しの
+	　ほうはどうなるのかのう……フふ」
+
+@@message{"faceFile":"01_fa_gian_1_0_10_0_3_0_0.png","label":"ジャン","voiceFile":"gian_0528.mp3","target":"message"}
+	「そりゃ災難だな。
+	　そういう商売はさっさと終わらせて新しいビジネス
+	　チャンスに賭けるのがいいよ、マジで」
+
+@@message{"faceFile":"58_fa_simon_0_2_0_1_0.png","label":"シモン","voiceFile":"simon_0061.mp3","target":"message"}
+	「ぬかしおる。フフ」
+
+@@message{"target":"message"}
+	どうでもいい世間話をするような爺さんの声だったが、
+	最後に漏れた笑い声が上機嫌なそれだった。
+	……よかった、少しはマシな暮らしに戻れたかな。
+
+@@se{"playCount":0,"ambient":false,"id":"Faucet_CL01","volume":1,"file":"SE_Water_0008.mp3"}
+	シモン爺は、手を洗っていた水道の蛇口を閉めると、
+	囚人服で手を拭いながらひだまりの方へ――
+	俺も、隠しから煙草を出しながらそれに続く。
+
+@@soundfade{"time":500,"volume":0,"target":"Faucet_CL01"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	そこは、ちょうど午前中の新鮮な日差しがそこだけ
+	切り取ったかのように四角く差して暖めている場所
+	だった。
+
+@@message{"target":"message"}
+	そのあたりには、楽な掃除とかの労役をゆるーく命じ
+	られていて、とくに監視もされていない囚人たち、い
+	わゆるコネ持ちや出所の近い模範囚たちが、いた。
+
+@@message{"target":"message"}
+	連中はぽつぽつと数人で集まってタバコを吸ったり、
+	ぼんやり掃き掃除をしたり、雑談をしたり。
+
+@@se{"playCount":0,"ambient":false,"id":"Fire02","volume":1,"file":"SE_A5_09267.mp3"}
+@@colorflush{"color":3355443199,"time":100,"postTime":250,"preTime":50}
+@@soundfade{"time":1000,"volume":0,"target":"Fire02"}
+	俺は、その模範囚のひとり、シモン爺にくっついて陽
+	だまりポケットの中に潜りこみ、煙草に火をつける。
+	爺さんに１本、そして周りにも振る舞う。
+
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//;SE:ゆるやかなざわめき
+@@message{"faceFile":"58_fa_simon_0_2_1_0_0.png","label":"シモン","voiceFile":"simon_0062.mp3","target":"message"}
+	「……ふぅー。たばこが美味いわい、ああ。しみる」
+
+@@sestop{"id":"Fire02"}
+	爺さんが、煙草の煙の向こうで目を細めてしみじみ。
+	俺はだいぶ残りが怪しくなってきたムショ煙草を１本、
+	爺さんから火をもらって、イップク。
+
+@@message{"faceFile":"01_fa_gian_1_0_7_2_3_0_0.png","label":"ジャン","voiceFile":"gian_0529.mp3","target":"message"}
+	「そうか、うまいこといってよかったぜ。
+	　爺さんも、ここ長いんだ――
+	　模範囚にくらいなれねえと、かいがねえもんなあ」
+
+@@message{"target":"message"}
+	その俺に、爺さんは周囲の様子を――
+	肉食獣のような視線で静かに、手練れの技で探って
+	から、しみじみと……言った。
+
+// 売人同士の会話。周りに悟られないよう、ポーカーフェイスで
+@@message{"faceFile":"58_fa_simon_0_1_0_0_0.png","label":"シモン","voiceFile":"simon_0063.mp3","target":"message"}
+	「……おまえの先払いは、受け取ったぞい。
+	　正直、もらいすぎなくらいじゃ――
+	　あのままだったら、わしも長くなかった」
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0064.mp3","target":"message"}
+	「……恩に着るぞい、ジャンカルロ」
+
+@@message{"faceFile":"01_fa_gian_1_0_10_0_5_0_0.png","label":"ジャン","voiceFile":"gian_0530.mp3","target":"message"}
+	「……よせやい。あんたらしくない。
+	　塀の中じゃユダヤ人も泣かす売人にそんなこと
+	　言われると、逆にコワイぜ？」
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0065.mp3","target":"message"}
+	「ふふ、そうじゃなあ。
+	　そうじゃった、まだこれは前金じゃったな。
+	　ふふ、商売はきっちり最後までやらんとな」
+
+@@message{"target":"message"}
+	爺さんが数日前まで押し込められていた独房。
+	人数分のベッドどころか毛布もないあの空間……。
+	独房に何人も押し込めた、息も詰まりそうな閉塞感。
+
+@@message{"target":"message"}
+	あんな場所にいたら、俺だって長くは持たない。
+	いくら同居人がカタギだとはいっても、それが
+	老人に慈悲を見せるかどうかは別問題だ。
+
+@@message{"target":"message"}
+	……実際、“取引”して爺さんを独居房に移さな
+	かったら今ごろ――
+	この爺さんは、下手すりゃモルグで袋詰め……。
+
+@@message{"target":"message"}
+	医務室送りで済んだとしても、薬もベッドも満足に
+	無い病室に放置されるだけで末路は同じ。
+
+@@message{"faceFile":"01_fa_gian_1_0_3_2_5_0_0.png","label":"ジャン","voiceFile":"gian_0531.mp3","target":"message"}
+	「例のハナシは、どうだい。
+	　なんとかなりそうか、ブツだけでも……」
+
+@@message{"faceFile":"58_fa_simon_0_1_1_0_0.png","label":"シモン","voiceFile":"simon_0066.mp3","target":"message"}
+	「――任せておけい。全部、いける」
+
+@@message{"target":"message"}
+	爺さんは、さすがにプロらしく――
+	低く抑えた声だが、狙い違わず俺の耳に飛び込む声で
+	ボソリと言い、短くなった煙草に小枝を刺す。
+
+@@message{"faceFile":"58_fa_simon_0_1_0_0_0.png","label":"シモン","voiceFile":"simon_0067.mp3","target":"message"}
+	「……ロウソクとか糸とか、じゃったな。
+	　まあ、おまえが何に使おうとしとるのか見当はつく。
+	　だから、ちょいと色を付けてやるわい」
+
+@@message{"faceFile":"58_fa_simon_0_1_1_0_0.png","label":"シモン","voiceFile":"simon_0068.mp3","target":"message"}
+	「――懐中電灯と、マリア様のハンカチよりも白い編
+	　み紐３０フィート。どちらも新品じゃ」
+
+@@message{"faceFile":"01_fa_gian_1_0_10_3_2_0_0.png","label":"ジャン","voiceFile":"gian_0532.mp3","target":"message"}
+	「ワオ……！」
+
+@@message{"target":"message"}
+	思わず高らかに口笛を鳴らしそうになった俺に、
+	爺さんは、してやったというような顔をして、
+	続ける。
+
+@@message{"faceFile":"58_fa_simon_0_2_0_2_0.png","label":"シモン","voiceFile":"simon_0069.mp3","target":"message"}
+	「……作業の前は整列と、検査があるからのう。
+	　今はもっておらんが、ちゃあんと、隠してある。
+	　あとはお前に渡すタイミングじゃな――」
+
+@@message{"faceFile":"01_fa_gian_1_0_4_5_3_0_0.png","label":"ジャン","voiceFile":"gian_0533.mp3","target":"message"}
+	「懐中電灯とは、ね。そいつはすげえ……！
+	　しっかし……一体どうやって？」
+
+@@message{"faceFile":"58_fa_simon_0_2_1_0_0.png","label":"シモン","voiceFile":"simon_0070.mp3","target":"message"}
+	「州兵の出入りも、いちおう看守が見張っておるがな。
+	　ザルみたいなもんじゃ」
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0071.mp3","target":"message"}
+	「さすがに武器の管理はきびしいようじゃが、な。
+	　まあ、チョイとしたお小遣いでうっかり忘れ物を
+	　しても、そんなもんだーれも気づきはせん訳じゃ」
+
+@@message{"faceFile":"01_fa_gian_1_0_1_2_3_0_0.png","label":"ジャン","voiceFile":"gian_0534.mp3","target":"message"}
+	「……その発想はなかった。
+	　さすが、マジソンのヌシ。爺さん見なおしたわー」
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0072.mp3","target":"message"}
+	「ふふ、いまごろ褒めてもオマケはつかんぞ。
+	　……まあ、お前の手の中にブツを渡すまでがわしの
+	　シノギじゃからな、まだ終わってはおらん」
+
+@@message{"target":"message"}
+	確かに、爺さんの言うとおり……。
+	いくら模範囚とはいえ、懐中電灯なんてかさばるもの
+	を隠し持ってて、検査されたら一発でアウトだ。
+
+@@message{"target":"message"}
+	だが……いつ消えちまうかわからない、足元の石が照
+	らせるかどうか怪しいロウソクよりは、文明の利器で
+	ある懐中電灯のほうが、確実だ。可能なら欲しい。
+
+@@message{"target":"message"}
+	そのためには。
+	どこかで、爺さんと落ち合う場所……。
+	怪しまれない、ランデヴーの場所が、要る。
+
+// →[prison06_01AM02_simon_ep03_02:]
+@@sestop{}
+// END

@@ -1,0 +1,87 @@
+//シーンID[ prison04_02PM03_off ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:刑務所/中央通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+	今日はまだこれと言って……大した収穫もない。
+	焦れ始める気持ちを宥めながらも……
+
+@@message{"target":"message"}
+	くそ……時間も道具も足りねえな……。
+	つい悪態が口から吐き出る始末――。
+
+@@message{"target":"message"}
+	今度の脱獄は、俺だけじゃなくて仲間のオマケ付き。
+	この情報のない中、無法地帯と化した刑務所じゃ――
+	今までの手法じゃ……到底、脱獄は無理だ。
+
+@@message{"target":"message"}
+	やっぱり……あれで行くしか――ないのか？
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	俺は、薄暗い通路の中で手を開いて――
+	自分にしか見えないカードを、並べてみる。
+
+@@message{"target":"message"}
+	このマジソン刑務所に収監され、そして懲りずに何度
+	も脱獄し、そしてまたぶち込まれ……。
+	そんな馬鹿を繰り返すこと４回。今度の５回目……。
+
+@@message{"target":"message"}
+	今度は――切り札を使うことになりそうだ。
+	……その脱出経路の存在は、２回めの脱獄のころくら
+	いから知っていた。だが、使わずにとっておいた。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"pattern":"colorMatrix","time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]}}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+//;回想　食堂の光景
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	このマジソン刑務所には、古株の囚人、しかもその
+	ごく一部しか知らない“抜け穴”がある。
+
+@@message{"target":"message"}
+	この棟の１階、８番の独房――。
+	俺もその穴には入ったことはない。
+
+@@message{"target":"message"}
+	なんでも、刑務所にシャバの食い物や酒、手紙とかを
+	密輸するために使ってた穴らしい。
+
+@@message{"target":"message"}
+	穴の存在を知っている囚人たちも、そこを脱獄に使っ
+	て刑務所側に塞がれてしまうリスクは冒さないように
+	して末永く、その穴を使っていると聞く――
+
+@@message{"target":"message"}
+	それでもあの穴を……使わないと、全員を無事に
+	ここから出すのはたぶんかなり難しい……。
+
+@@message{"target":"message"}
+	その地下トンネルがどうなってるのか――
+	まずは入り口の８番房の状況を調べる必要がある。
+	あと、もぐらの真似をするのにも道具がいる。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"pattern":"colorMatrix","time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]}}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf05_circle02.png"}
+	……きっつい勝負になりそうだ――
+
+// →[prison04_02PM04_intro02:]
+@@sestop{}
+// END

@@ -1,0 +1,543 @@
+{
+  "controllers": {
+    "__prison04_02PM01_intro_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison04_02PM01_intro"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison04_02PM01_intro"
+        }
+      },
+      {
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": 1,
+              "name": "Flag_P_Gonzalez_01",
+              "exp": "=="
+            }
+          ],
+          "type": "or"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "id": "__prison04_02PM02_on_01_CTRL",
+          "clearAfter": true
+        }
+      },
+      {
+        "command": "else",
+        "data": {}
+      },
+      {
+        "command": "call",
+        "data": {
+          "id": "__prison04_02PM03_off_CTRL",
+          "clearAfter": true
+        }
+      },
+      {
+        "command": "endif",
+        "data": {}
+      }
+    ],
+    "__prison04_02PM04_intro02_CTRL_SUB": [
+      {
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": 1,
+              "name": "Flag_P_Simon_01",
+              "exp": "=="
+            }
+          ],
+          "type": "or"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "id": "__prison04_02PM07_woodwork_ep02_01on_CTRL",
+          "clearAfter": true
+        }
+      },
+      {
+        "command": "else",
+        "data": {}
+      },
+      {
+        "command": "call",
+        "data": {
+          "id": "__prison04_02PM07_woodwork_ep02_02off_01_CTRL",
+          "clearAfter": true
+        }
+      },
+      {
+        "command": "endif",
+        "data": {}
+      }
+    ],
+    "__prison04_02PM05_canteen_ep02_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison04_02PM05_canteen_ep02"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "Flag_P_Gonzalez_02": "=1"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison04_02PM05_canteen_ep02"
+        }
+      },
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "LuckyPoint": "-10"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__LuckyProcess"
+        }
+      },
+      {
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": 1,
+              "name": "Flag_P_Gonzalez_01",
+              "exp": "=="
+            }
+          ],
+          "type": "or"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "id": "__prison04_02PM05_canteen_ep02_01on_01_CTRL",
+          "clearAfter": true
+        }
+      },
+      {
+        "command": "else",
+        "data": {}
+      },
+      {
+        "command": "call",
+        "data": {
+          "id": "__prison04_02PM05_canteen_ep02_02off_CTRL",
+          "clearAfter": true
+        }
+      },
+      {
+        "command": "endif",
+        "data": {}
+      }
+    ],
+    "__prison04_02PM02_on_01_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison04_02PM02_on_01"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison04_02PM02_on_01"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison04_02PM02_on_02_CTRL"
+        }
+      }
+    ],
+    "__prison04_02PM02_on_02_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison04_02PM02_on_02"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison04_02PM02_on_02"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison04_02PM04_intro02_CTRL"
+        }
+      }
+    ],
+    "__prison04_02PM03_off_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison04_02PM03_off"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison04_02PM03_off"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison04_02PM04_intro02_CTRL"
+        }
+      }
+    ],
+    "__prison04_02PM05_canteen_ep02_01on_01_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison04_02PM05_canteen_ep02_01on_01"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison04_02PM05_canteen_ep02_01on_01"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison04_02PM05_canteen_ep02_01on_02_CTRL"
+        }
+      }
+    ],
+    "__prison04_02PM05_canteen_ep02_01on_02_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison04_02PM05_canteen_ep02_01on_02"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison04_02PM05_canteen_ep02_01on_02"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison04_02PM05_canteen_ep02_01on_03_CTRL"
+        }
+      }
+    ],
+    "__prison04_02PM05_canteen_ep02_01on_03_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison04_02PM05_canteen_ep02_01on_03"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison04_02PM05_canteen_ep02_01on_03"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison04_02PM05_canteen_ep02_01on_04_CTRL"
+        }
+      }
+    ],
+    "__prison04_02PM05_canteen_ep02_01on_04_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison04_02PM05_canteen_ep02_01on_04"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "Flag_P_Bob": "=1"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "LuckyPoint": "-30"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__LuckyProcess"
+        }
+      },
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "Flag_P_Tunnel": "=1"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "LuckyPoint": "+10"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__LuckyProcess"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison04_02PM05_canteen_ep02_01on_04"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison04_03Night_CTRL"
+        }
+      }
+    ],
+    "__prison04_02PM05_canteen_ep02_02off_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison04_02PM05_canteen_ep02_02off"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison04_02PM05_canteen_ep02_02off"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison04_03Night_CTRL"
+        }
+      }
+    ]
+  },
+  "body_control_events": {
+    "__prison04_02PM01_intro": [
+      {
+        "after_source_block": 0,
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "ActionPrison": "行動２／"
+          },
+          "global": false
+        }
+      }
+    ],
+    "__prison04_02PM02_on_01": [],
+    "__prison04_02PM02_on_02": [],
+    "__prison04_02PM03_off": [],
+    "__prison04_02PM04_intro02": [],
+    "__prison04_02PM05_canteen_ep02": [],
+    "__prison04_02PM05_canteen_ep02_01on_01": [
+      {
+        "after_source_block": 19,
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "Memo_Prison_Flag_P_Gonzalez_02_prison04_02PM05_canteen_ep02_01on_01": "‐${DayPrison}${ActionPrison}食堂：ゴンザレス一味に潜入"
+          },
+          "global": false
+        }
+      }
+    ],
+    "__prison04_02PM05_canteen_ep02_01on_02": [
+      {
+        "after_source_block": 8,
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "Memo_Prison_Flag_P_Bob_prison04_02PM05_canteen_ep02_01on_02": "‐${DayPrison}${ActionPrison}食堂：一生ボブの子分"
+          },
+          "global": false
+        }
+      }
+    ],
+    "__prison04_02PM05_canteen_ep02_01on_03": [
+      {
+        "after_source_block": 53,
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "Memo_Prison_Flag_P_Tunnel_prison04_02PM05_canteen_ep02_01on_03": "‐${DayPrison}${ActionPrison}食堂：８番房のトンネルを確認"
+          },
+          "global": false
+        }
+      }
+    ],
+    "__prison04_02PM05_canteen_ep02_01on_04": [],
+    "__prison04_02PM05_canteen_ep02_02off": [
+      {
+        "after_source_block": 9,
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "Memo_Prison_Flag_P_Gonzalez_02_prison04_02PM05_canteen_ep02_02off": "‐${DayPrison}${ActionPrison}食堂：ゴンザレス一味に潜入"
+          },
+          "global": false
+        }
+      }
+    ]
+  },
+  "entry_condition": {
+    "query": [
+      {
+        "value": 1,
+        "name": "Flag_P_Gonzalez_01",
+        "exp": "=="
+      }
+    ],
+    "type": "or"
+  },
+  "canteen_continuation_condition": {
+    "query": [
+      {
+        "value": 1,
+        "name": "Flag_P_Gonzalez_01",
+        "exp": "=="
+      }
+    ],
+    "type": "or"
+  },
+  "woodwork_condition": {
+    "query": [
+      {
+        "value": 1,
+        "name": "Flag_P_Simon_01",
+        "exp": "=="
+      }
+    ],
+    "type": "or"
+  },
+  "luck_helper_not_executed": true,
+  "luck_calls_not_combined": true
+}

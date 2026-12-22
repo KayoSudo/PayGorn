@@ -1,0 +1,76 @@
+//シーンID[ prison01_02PM01_intro ]
+//params{"randomFlg":false,"global":false,"parameter":{"TextControl_Bernardo_EP01":"=0"}}
+//params{"randomFlg":false,"global":false,"parameter":{"TextControl_Luchino_EP01":"=0"}}
+//params{"randomFlg":false,"global":false,"parameter":{"TextControl_Ivan_EP01":"=1"}}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@sound{"volume":0,"file":"BGM_06.mp3"}
+@@soundfade{"volume":1,"time":1500}
+	さて……。
+
+@@message{"target":"message"}
+	俺は、時計というものがないムショの中で唯一、
+	時間が流れていると教えてくれるもの……。
+	ハラの空き具合と、陽射しの角度で時間を計る。
+
+@@message{"target":"message"}
+	――夕飯まで、２時間弱……ってトコか。
+	そのときになれば、また囚人たちは大混雑の中で整列
+	させられ、食堂に押し込まれ……。
+
+@@message{"target":"message"}
+	俺たちホールマンは、晩メシが終わるまでは大忙し。
+	そうなる前に――
+	動けるうちに、動いておくべきか……。
+
+//▼１回めの行動で
+//ベルナルド
+//ルキーノ
+//イヴァン
+//それぞれに会った場合でト書きと選択肢変化
+
+@@if{"query":[{"value":1,"name":"TextControl_Bernardo_EP01","exp":"=="}],"type":"or"}
+//ベルナルドに会った
+@@message{"target":"message"}
+	ベルナルド、は――弁護士絡みじゃ、俺に手伝えること
+	はない。どころか無能アピールにしかならねぇ、な。
+	他を当たろう――。
+@@endif
+//----
+
+@@if{"query":[{"value":1,"name":"TextControl_Luchino_EP01","exp":"=="}],"type":"or"}
+//ルキーノに会った
+@@message{"target":"message"}
+	ルキーノ……からは“活動資金”を頂戴したばかり。
+	このタイミングでまた押し掛けても、おねだり坊やと
+	思われるだけだ――他、当たってみるか。
+@@endif
+//----
+
+@@if{"query":[{"value":1,"name":"TextControl_Ivan_EP01","exp":"=="}],"type":"or"}
+//イヴァンに会った
+@@message{"target":"message"}
+	そういや、さっきイヴァンが立ち去った方向。
+	あっちは運動場に向かう通路――ってことは、
+	今ごろお外で“作業”中……か？
+@@message{"target":"message"}
+	刑務所ってのは塀の中全部、だ。
+	建物の外、作業場の状況を確認しておいて
+	損はない――
+@@endif
+@@message{"target":"message"}
+	さぁて、どうしたもんかねぇ……。
+
+@@params{"randomFlg":false,"parameter":{"ActionPrison":"行動２／"},"global":false}
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[prison01_02PM02_bernardo_ep02:＜ベルナルド＞]
+// →[prison01_02PM03_luchino_ep02:＜ルキーノ＞]
+// →[prison01_02PM04_giulio_ep02:＜ジュリオ＞]
+// →[prison01_02PM05_ivan_ep02:＜イヴァン＞]
+// →[prison01_02PM06_guard_ep02:＜看守＞]
+
+// END

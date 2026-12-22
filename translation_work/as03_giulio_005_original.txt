@@ -1,0 +1,166 @@
+//シーンID[ as03_giulio_005 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+//;－－－
+//;＃シーン３　ＣＲ：５本部　ベルナルドと部下たち
+//;背景/ＣＲ：５本部/ベルナルド執務室/夜の照明あり
+//;SE:電話のベル　タイプライター　～事務室の作業音
+@@image{"file":"BG10_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	デイバンの郊外、西側の丘陵地帯。
+	背の低い木とまばらな草に覆われた丘のひとつ――
+
+@@message{"target":"message"}
+	そこには何本もの専用道路が延び、中腹に巡らされた
+	塀の内側には、コンクリの要塞じみた社屋、そして大
+	型の倉庫が、東洋のチェスの駒のように並ぶ。
+
+@@message{"target":"message"}
+	ＤＳＰ――デイバン・シェイディング・ピクチャーズ。
+	ＣＲ：５の本部、そして人員や資産を偽装するために
+	作られた映画会社、その本社がその施設の表の顔だ。
+
+@@se{"playCount":0,"ambient":true,"id":"TypeWriter1","volume":0.85,"file":"SE_S043-1101.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Phone_Bell1_Alex","volume":0.75,"file":"SE_Electric_0013.mp3"}
+@@image{"file":"BG10_05_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Bernardo_TakePhone_Alex","volume":0.75,"file":"SE_A6_14393.mp3"}
+@@soundfade{"time":250,"volume":0,"target":"Phone_Bell1_Alex"}
+@@message{"target":"message"}
+	ＣＲ：５の司令塔である、その電気の玉座。
+	筆頭幹部ベルナルド・オルトラーニの執務室には、
+	普段よりいくぶん静かなベルの音、打鍵音が満ちていた。
+
+@@soundfade{"time":250,"volume":0,"target":"Bernardo_TakePhone_Alex"}
+@@se{"playCount":0,"ambient":false,"id":"Phone_Bell2_Luchino","volume":0.35,"file":"SE_Electric_0014.mp3"}
+//;↓ベルナルド、電話の向こうのオヤジ、アレッサンドロ顧問と会話です
+@@message{"faceFile":"03_fa_bernardo_2_2_1_1_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0762.mp3","target":"message"}
+	「……了解です、コンシリエーレ。
+	　では、お戻りは明日の昼ということで、はい。
+	　そのころには、そうですね。ちょうど……」
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell2_Luchino"}
+@@message{"faceFile":"03_fa_bernardo_2_2_1_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0763.mp3","target":"message"}
+	「ジャンと、ジュリオも一緒にこちらに到着するかと。
+	　ええ、外ですと慌ただしいですからね。
+	　本部で、会合と昼食を。ええ……お気をつけて――」
+
+//;SE:受話器を置く
+
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3"}
+	ベルナルドがＮＹからの、先代ボス、アレッサンドロ
+	顧問からの通話を切ると……。
+	一呼吸置いて、部下が報告する。
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_Oku1"}
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_0_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0057.mp3","target":"message"}
+	「コマンダンテ。先ほど……
+	　マイアミのグレゴレッティ幹部から報告がありました。
+	　あちらも予定通り、問題ないようです」
+
+@@message{"faceFile":"03_fa_bernardo_2_2_1_2_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0764.mp3","target":"message"}
+	「わかった。ということは――
+	　ドン・ヴェスプッチも、お元気そうだな」
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_0_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0058.mp3","target":"message"}
+	「ええ、グレゴレッティ幹部から連絡が。
+	　コンシリエーレ・ヴェスプッチはカニを２皿、ビール
+	　を３本をお召し上がりで、ご機嫌とのことです」
+
+@@message{"faceFile":"03_fa_bernardo_2_2_1_2_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0765.mp3","target":"message"}
+	「エッチェレンテ。
+	　あの方はＣＲ：５、デイバンの恩人だ。
+	　あちらで英気を養ってもらって、また……」
+
+@@message{"faceFile":"03_fa_bernardo_2_2_1_3_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0766.mp3","target":"message"}
+	「……。
+	　そうか、イヴァンとルキーノもしばらくはマイアミか。
+	　あの二人も働き詰めだったからな、いい機会だ」
+
+@@soundfade{"time":125,"volume":0,"target":"TypeWriter1"}
+@@message{"faceFile":"43_fa_zanni_0_0_0_0_0_0.png","label":"ザネリ","voiceFile":"zanni_0054.mp3","target":"message"}
+	「失礼ですが、隊長も――
+	　ここしばらく休暇を取っておられないのでは？
+	　マイアミは難しくとも、どこかで１週間ほど……」
+
+@@message{"faceFile":"03_fa_bernardo_2_2_2_1_2_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0767.mp3","target":"message"}
+	「俺はここに座っているのが一番落ち着くんだ。
+	　それに……明日には、ジャンも戻ってくる。
+	　３ヶ月ぶりに、ジュリオも――いっしょにな」
+
+@@message{"faceFile":"03_fa_bernardo_2_2_2_1_5_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0768.mp3","target":"message"}
+	「例の、コロンビアの鉱山の話でまた忙しくなるぞ」
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_0_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0059.mp3","target":"message"}
+	「ユダヤ系の商会と取引するというお話でしたか。
+	　ラビ・ベニヤミンが明日にはデイバンに来訪される
+	　とのことです、会合の場所はあちらから指定が――」
+
+@@message{"faceFile":"03_fa_bernardo_2_2_1_0_2_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0769.mp3","target":"message"}
+	「やれやれ、ジャンとジュリオには悪いが……
+	　戻った途端に、胃の痛くなりそうな商談が山積みだ。
+	　だが、さすがにこれは代わってやれないしな」
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_1_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0060.mp3","target":"message"}
+	「でも、あの鉱山の話がまとまったら……凄いですよね。
+	　出資比率がうちとあちらの会社で半々だとしても、
+	　年間の純利益だけで……ええ、と、たしか」
+
+@@message{"faceFile":"03_fa_bernardo_2_2_1_2_2_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0770.mp3","target":"message"}
+	「実際には、コロンビア政府にその半分を渡すことに
+	　なるから……４分の１、だな。それでも……
+	　今から財務局のガンつけが恐ろしいくらいの大金だ」
+
+@@message{"faceFile":"03_fa_bernardo_2_2_1_1_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0771.mp3","target":"message"}
+	「だがそれも――
+	　こちらでのハナシがまとまってから、だ。
+	　明日、ジャンたちが戻ってからだな……」
+
+@@message{"faceFile":"43_fa_zanni_0_0_0_0_0_0.png","label":"ザネリ","voiceFile":"zanni_0055.mp3","target":"message"}
+	「……では。
+	　明日のカポたちとの会食は予定通り、
+	　本部の第一ホールでよろしいですか？」
+
+@@message{"faceFile":"03_fa_bernardo_3_2_3_0_2_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0772.mp3","target":"message"}
+	「ああ。――何もなければ。
+	　ジュリオの、ボンドーネ商会の船が遅れることなん
+	　てないだろうしな。予定通り、進めてくれ」
+
+@@message{"faceFile":"43_fa_zanni_0_0_0_0_0_0.png","label":"ザネリ","voiceFile":"zanni_0056.mp3","target":"message"}
+	「了解しました」
+
+@@se{"playCount":0,"ambient":true,"id":"TypeWriter2","volume":1,"file":"SE_S043-1101.mp3"}
+	ベルナルドは、予定通り動いている自分のテーブルの
+	上のスケジュールに、眼鏡を外した双眸を向け……
+	少し疲れてはいるが、満足げな笑みでうなずいた。
+
+@@message{"faceFile":"03_fa_bernardo_2_2_1_0_1_0_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0773.mp3","target":"message"}
+	「……ジャンをもう少し休ませてやりたかったが。
+	　仕方がない。
+	　つくづく、カポというのはつらい仕事だ……」
+
+@@message{"target":"message"}
+	そして――
+	あいつの、ジャンの部下というのはなんと苦労が
+	多くて……甘美なのだろうか。
+
+@@message{"target":"message"}
+	これは言葉に出さず、腹の中だけでひっそり繰り返し
+	た筆頭幹部オルトラーニは。
+	少しだけ目を閉じて、疲れた眼球と脳を休ませた……
+
+//;シーン切り替え
+// →[as03_giulio_006:]
+@@soundfade{"volume":0,"time":1000}
+@@soundfade{"time":1000,"volume":0,"target":"TypeWriter2"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

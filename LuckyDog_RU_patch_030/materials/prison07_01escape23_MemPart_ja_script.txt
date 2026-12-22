@@ -1,0 +1,168 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_08_04_blur_in_right.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni01_center.png"}
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"Gian_RUN","volume":0,"file":"SE_Footstep_0024.mp3"}
+@@soundfade{"time":1000,"volume":0.9,"target":"Gian_RUN"}
+@@image{"file":"BG01_08_04_blur_in_right.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1500,"pattern":"amf06_uni01_center.png"}
+@@endif
+//△△△△△
+
+//;EV▽▽▽
+//;bad_ev022
+//;演出　～ジャンの背後から、バクシーが散弾発砲、派手に
+//;SE:～バクシーのショットガン　ショック演出？
+//;画面とSE　～OOB弾、壁とライトに着弾粉砕
+//;↓突然の衝撃、ガラスの破片
+@@se{"playCount":0,"ambient":false,"id":"Shotgun1","volume":1,"file":"SE_Weapon_0045.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Gian_RUN"}
+@@soundfade{"volume":0,"time":250}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@se{"playCount":0,"ambient":false,"id":"Shotgun1B","volume":1,"file":"SE_DSSE0008.mp3"}
+@@wait{"force":false,"time":250}
+@@image{"file":"bad_ev022_prison07_01escape23_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"MIMINARI","volume":0.05,"file":"SE_DSSE0046_a.mp3"}
+	……な――
+
+@@message{"target":"message"}
+	爆発……？
+
+@@soundfade{"time":1000,"volume":0,"target":"Shotgun1"}
+@@soundfade{"time":1000,"volume":0,"target":"Shotgun1B"}
+@@message{"target":"message"}
+	何かが、爆発して……。
+	アタマのすぐ近くで、何かが吹き飛んで、その衝撃と
+	ナイフみたいな破片が俺をブチのめす。
+
+@@soundfade{"time":250,"volume":0,"target":"MIMINARI"}
+@@se{"playCount":0,"ambient":false,"id":"BUllet_Pass01","volume":1,"file":"SE_DSSE0010.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"BUllet_Pass02","volume":1,"file":"SE_DSSE0011.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"BUllet_Pass03","volume":1,"file":"SE_DSSE0012.mp3"}
+@@image{"file":"bad_ev022_prison07_01escape23_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"BUllet_Pass04","volume":1,"file":"SE_A5_13413.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@message{"label":"ジャン","voiceFile":"gian_dmg_0007.mp3","target":"message"}
+	「ぶぁっ…！！」
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Down","volume":1,"file":"SE_B3_13453_a.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+	俺は……。クソ、死んだか！？　いや……。
+	ぐ……！
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Down"}
+//;EVここまで▲▲▲
+@@soundfade{"time":500,"volume":0,"target":"Barrel_Down"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF4"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@image{"file":"BG01_08_04_deadend_eff1.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_red_filter02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical01_vrt.png"}
+	気づくと、俺は床に転がり、這いつくばって……。
+	落ちて真っ暗になりそうな意識を、必死に、噛み付く
+	ようにしてつなぎとめて――
+
+@@message{"target":"message"}
+	だが、出来るのは虫けらみたいに床の上でもがく、
+	ただそれだけだった……。
+	身体が……クソッ、アタマがうごかねえ……。
+
+//;SE:血がベシャリ　小さめ
+@@se{"playCount":0,"ambient":false,"id":"Gian_Blood01","volume":1,"file":"SE_Eros_0025.mp3"}
+@@message{"target":"message"}
+	……！？
+	俺の目に、汚れた床をどす黒く染めている何かの
+	汚いシミが映る。そのシミは、ボタボタ、と――
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Blood02"}
+	……ま、まさか、俺の血――撃たれた、か……？
+
+@@message{"target":"message"}
+	自分が、意識が――
+	真っ暗で、そしてひどく暖かく感じる失神という
+	穴に落ちていくのを感じ……。
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Action","volume":1,"file":"SE_RBSE_0264.mp3"}
+@@image{"file":"BG01_08_04_dead.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"damage_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	甘い気絶の中に転がり落ちようとする俺を、
+	必死で引きずり上げ、動かそうとした――
+	……とき、だった。
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Action"}
+@@message{"label":"バクシー","voiceFile":"baxy_0153.mp3","target":"message"}
+	「ンだ、こりゃあ。パイプが歪んでやがったぞ。
+	　どんだけズレてんだ、アアン？
+	　ドたま狙ったのによぅ、ハン」
+
+//;SE:鉄パイプ銃身、床に落ちる
+@@se{"playCount":0,"ambient":false,"id":"Barrel_Down","volume":0.35,"file":"SE_B3_01039.mp3"}
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「す、すんません……！」
+
+@@soundfade{"time":500,"volume":0,"target":"Barrel_Down"}
+	……な。……なん、だ……。
+
+//;↓ここのバクシーの笑い声、エフェクト加工など？
+@@message{"label":"バクシー","voiceFile":"baxy_0154.mp3","target":"message"}
+	「ンフゥ？　ハ、ハハーァ、ハッ！　ハ！」
+
+@@message{"target":"message"}
+	……――！！
+
+@@message{"target":"message"}
+	火災の毒煙、悪臭まじりの熱っぽい空気――
+	それが、ビリビリっと震え――
+	空気が、何かの音で吹き飛ばされるような……。
+
+@@message{"label":"バクシー","voiceFile":"baxy_0155.mp3","target":"message"}
+	「ハッ、アッハァー！！　ネズミかと思った、ら！」
+
+@@message{"target":"message"}
+	つんざくような音、怪物が吠えるような、音。
+	それが、気の狂った哄笑だと……。
+	俺が気づいた時は、もう。
+
+@@message{"target":"message"}
+	そいつは――
+
+@@message{"target":"message"}
+	いや、そいつら、は…………。
+
+//;SE:バクシー一味前進
+@@message{"target":"message"}
+	……虫けらのようにのたうつ俺の前に、居た――
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

@@ -1,0 +1,311 @@
+//シーンID[ prison00_prologue03 ]
+//;刑務所のジャンのシーンへ
+//;ＳＥ　ベルの音（起床ブザー）
+//;背景:刑務所/独房（朝）
+//;本編とおなじく、収監状態からゲームスタート
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"image1","alpha":0.5,"y":-14,"flipX":false,"file":"BG50_01_01.png"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@soundfade{"volume":0,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"MorningBELL_1","volume":1,"file":"SE_A6_19546.mp3"}
+@@screeneffect{"y":14,"type":"shake2small","time":250,"x":14}
+@@wait{"force":false,"time":1000}
+//;刑務所のジャンのシーンへ
+//;背景:刑務所/独房（朝）
+//;本編とおなじく、収監状態からゲームスタート
+@@soundfade{"time":1500,"volume":0.5,"target":"MorningBELL_1"}
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"01_fa_gian_1_0_5_0_3_0_0.png","label":"Джан","voiceFile":"gian_0001.mp3","target":"message"}
+	«М-м… у-а-а…
+	М-м… уа-а-ах… Подъём, значит…
+	Да-да, знаю я, встаю, встаю…»
+
+@@soundfade{"time":3000,"volume":0,"target":"MorningBELL_1"}
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":500,"volume":0.25,"target":"AMB_ZAW01"}
+@@se{"playCount":0,"ambient":false,"id":"Sheet01","volume":1,"file":"SE_Apparel_0002.mp3"}
+	По одиночкам корпуса B
+	разносится знакомый мерзкий звон.
+	Утренний подъём. Семь часов.
+
+@@soundfade{"time":250,"volume":0,"target":"Sheet01"}
+@@se{"playCount":0,"ambient":false,"id":"Sheet02","volume":1,"file":"SE_RBSE_0251.mp3"}
+	Доброе утро, сраный тюремный мир.
+
+@@message{"target":"message"}
+	Я сажусь на койке.
+	Холодный железный каркас,
+	матрас — жёстче камня. Ни капли ласки.
+
+@@soundfade{"time":250,"volume":0,"target":"Sheet02"}
+	Ещё толком не проснувшись,
+	я строюсь в шеренгу из одного себя
+	у края света — то есть у решётки.
+
+@@message{"target":"message"}
+	Тут и второй звонок подоспел.
+
+@@se{"playCount":0,"ambient":false,"id":"Morning_GateUnlock01","volume":0.5,"file":"SE_A5_07205.mp3"}
+	По нему господа надзиратели
+	отправляются обходить камеры.
+
+@@message{"target":"message"}
+	Если кого-то из сонных тормозов
+	застанут в постели —
+	наказание обеспечено.
+
+@@soundfade{"time":250,"volume":0,"target":"Morning_GateUnlock01"}
+@@se{"playCount":0,"ambient":true,"id":"Roid_Step01","volume":0,"file":"SE_Footstep_0025.mp3"}
+@@soundfade{"time":1500,"volume":1,"target":"Roid_Step01"}
+@@soundfade{"time":1000,"volume":0,"target":"AMB_ZAW01"}
+	За решётками и стальными дверями
+	маячат такие же полосатые придурки.
+	Все стоят по своим камерам, как и я.
+
+//;SE:響く足音、鉄格子を鳴らす
+@@message{"target":"message"}
+	Слышно, как надзиратель идёт
+	по коридору: перекличка, звон ключей,
+	открывается очередная камера.
+
+@@message{"target":"message"}
+	Вяло жду своей очереди.
+
+@@message{"target":"message"}
+	И вот…
+
+@@soundfade{"time":500,"volume":0,"target":"Roid_Step01"}
+@@sestop{}
+//;SE:警棒で鉄格子を軽く打つ
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0001.mp3","target":"message"}
+	«Заключённый номер… 02856.
+	Джанкарло Бурбон дель Монте!»
+
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@message{"faceFile":"01_fa_gian_1_0_1_1_1_0_0.png","label":"Джан","voiceFile":"gian_0002.mp3","target":"message"}
+	«Ага».
+
+@@message{"target":"message"}
+	Дубинка стучит по прутьям.
+	Мой номер, потом полное имя —
+	всё по уставу, как каждое утро.
+
+@@message{"target":"message"}
+	И я, как каждое утро, отзываюсь.
+
+//;ロイド、上機嫌で、でも愚痴をこぼしたい雰囲気
+//;朝ジャン:朝シャンっぽい語感の
+@@se{"playCount":0,"ambient":false,"id":"Morning_RoomUnlock01","volume":1,"file":"SE_Facilities_0034.mp3"}
+@@message{"faceFile":"19_fa_roid_0_1_1_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0002.mp3","target":"message"}
+	«Хм-хм. С добрым утром, Джан.
+	Эх, увидишь тебя с утра — и сразу на душе спокойнее».
+
+@@soundfade{"time":250,"volume":0,"target":"Morning_RoomUnlock01"}
+	Ллойд гремит связкой ключей,
+	отпирая мою камеру.
+	Я на всякий случай стою смирно.
+
+@@message{"target":"message"}
+	Но на его трёп всё-таки отвечаю.
+
+@@message{"faceFile":"01_fa_gian_1_0_10_1_3_0_0.png","label":"Джан","voiceFile":"gian_0003.mp3","target":"message"}
+	«Э-э… Я что, на тебя успокаивающе действую?»
+
+//;２段目からナイショ話ふうに、音量はそのままで
+@@message{"faceFile":"19_fa_roid_0_1_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0003.mp3","target":"message"}
+	«Ага, может, и так. Только мне бы не просто
+	на тебя смотреть, Джан. Вот если бы мы подружились
+	поближе — мне бы ещё лучше стало».
+
+//;↓相手がガチのアレなので、引きつつ営業スマイル
+@@message{"faceFile":"01_fa_gian_2_0_0_3_4_0_0.png","label":"Джан","voiceFile":"gian_0004.mp3","target":"message"}
+	«Что?.. Э-э… Ха-ха-ха, н-ну спасибо, конечно».
+
+//;SE:鍵を開ける音
+
+@@message{"target":"message"}
+	Ллойд вполголоса перемежает
+	перекличку с этими… приглашениями.
+	Чтобы только я слышал.
+
+@@message{"target":"message"}
+	А я стою себе столбом.
+
+@@message{"target":"message"}
+	Замок открыт, но идти в столовую рано.
+	Сперва должны проверить заключённых
+	и отпереть все камеры на этаже.
+
+@@message{"target":"message"}
+	Так что пока торчу здесь…
+
+@@message{"faceFile":"19_fa_roid_0_1_1_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0004.mp3","target":"message"}
+	«Тебе я всегда рад, Джан. Всё подготовлю как следует,
+	буду ждать, и местечко для нас найду… Хотя, знаешь,
+	мне и внезапно, силой тоже нравится».
+
+@@message{"faceFile":"01_fa_gian_2_0_0_3_4_2_0.png","label":"Джан","voiceFile":"gian_0005.mp3","target":"message"}
+	«Ха, ха-ха… Ну и любитель ты этого дела, а».
+
+@@message{"target":"message"}
+	Тюрьма — тот ещё Содом,
+	где мужики друг дружку имеют.
+
+@@message{"target":"message"}
+	Это так же несомненно,
+	как святость Девы Марии…
+
+@@message{"target":"message"}
+	Но чтоб главным развратником
+	оказался сам надзиратель…
+	И ещё положил глаз именно на меня.
+
+@@message{"target":"message"}
+	Господи, за что?..
+
+//;SE:鉄の扉を開ける
+
+@@message{"target":"message"}
+	Открыв мою дверь, Ллойд
+	почему-то не идёт к следующей камере.
+
+@@message{"target":"message"}
+	Делает вид, что ищет у меня
+	что-нибудь подозрительное,
+	и лениво продолжает:
+
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0005.mp3","target":"message"}
+	«Слушай лучше, Джан. Я говорил? Меня сейчас
+	на стариканов тянет. Прямо пунктик, увлечение такое.
+	Уже по второму кругу, кажется».
+
+@@message{"faceFile":"19_fa_roid_0_1_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0006.mp3","target":"message"}
+	«Особенно когда меня трахает какой-нибудь грязный,
+	сальный старикашка. Вот это меня заводит».
+
+@@message{"target":"message"}
+	И какую рожу мне тут делать?
+	Только и остаётся, что поддакивать:
+	«Ага…» Больше ничего не лезет.
+
+//;汚部屋＝おへや
+@@message{"faceFile":"19_fa_roid_0_1_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0007.mp3","target":"message"}
+	«На прошлой неделе привезли новеньких. Несколько мне
+	приглянулись, я к ним и подкатил. А вчера с одним из них
+	перепихнулись в той самой грязной каморке».
+
+@@message{"faceFile":"19_fa_roid_0_1_0_1_0_1_0.png","label":"Ллойд","voiceFile":"roid_0008.mp3","target":"message"}
+	«А он… как бы это сказать? Неумёха, что ли…»
+
+@@message{"faceFile":"19_fa_roid_0_0_0_1_0_1_0.png","label":"Ллойд","voiceFile":"roid_0009.mp3","target":"message"}
+	«Знаешь таких? Им кажется: чем грубее с партнёром,
+	тем тому приятнее. Вот этот как раз из таких.
+	Просто беда с ним, честное слово».
+
+@@message{"target":"message"}
+	Это мне впору жаловаться.
+	С самого утра такое выслушивать…
+
+@@message{"target":"message"}
+	Но вслух не говорю.
+	Стою смирно и улыбаюсь.
+
+@@message{"target":"message"}
+	Ллойд оглядывает соседние камеры
+	и постукивает дубинкой по плечу.
+	Мол, проверка окончена.
+
+@@message{"faceFile":"19_fa_roid_0_1_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0010.mp3","target":"message"}
+	«А ты всё-таки чудак, Джан. Или как это назвать…
+	Тебе ещё полгода осталось сидеть, да?
+	Уж до тех пор веди себя тихо, прошу тебя».
+
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0011.mp3","target":"message"}
+	«Не сбегал бы — срок бы давно закончился,
+	и ты бы уже на свободе гулял, Джан. Ну вот как ты
+	каждый раз умудряешься улизнуть, а?»
+
+@@message{"faceFile":"01_fa_gian_1_0_10_6_3_0_0.png","label":"Джан","voiceFile":"gian_0006.mp3","target":"message"}
+	«Давай считать это коммерческой тайной».
+
+//;↓途中から、ふっとまじめに（心配で）
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0012.mp3","target":"message"}
+	«Ну, в общем… не вздумай дурить, ладно?
+	Начальник сказал: при попытке побега или бунте
+	разрешает открывать огонь».
+
+@@message{"faceFile":"01_fa_gian_2_0_12_3_4_0_0.png","label":"Джан","voiceFile":"gian_0007.mp3","target":"message"}
+	«Надо же, какие страсти.
+	Да не переживай ты. Побег? Не-е, не собираюсь».
+
+@@message{"faceFile":"19_fa_roid_0_1_0_1_0_1_0.png","label":"Ллойд","voiceFile":"roid_0013.mp3","target":"message"}
+	«Ну, не знаю… Ладно, подумай о том,
+	что я тебе до этого говорил».
+
+//;SE:足音　遠ざかる
+
+@@se{"playCount":0,"ambient":true,"id":"Roid_Step02","volume":1,"file":"SE_Footstep_0025.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Roid_Step02"}
+	Ллойд уходит к следующей камере.
+	А я, всё ещё толком не проснувшись,
+	пялюсь сквозь прутья в пустой коридор.
+
+@@soundfade{"time":250,"volume":0,"target":"Roid_Step02"}
+//;SE:ブザーの音
+
+@@message{"target":"message"}
+	Наконец по этажу разносится гудок.
+	Проверка окончена, все камеры открыты.
+	Можно больше не торчать столбом.
+
+//;SE:囚人たちの足音
+//;背景:刑務所/上階通廊（朝）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":false,"id":"Gian_Step","volume":0.8,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG01_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Нас, мерзавцев,
+	на одном этом этаже — сотня.
+	Две колонны по пятьдесят человек.
+
+@@message{"target":"message"}
+	Под присмотром нескольких надзирателей
+	мы тащимся по коридору,
+	изображая подобие строя.
+
+@@message{"target":"message"}
+	В Мэдисоне даже каторжного труда нет.
+	Работать можно, но по желанию.
+	И за это, представьте, платят.
+
+@@message{"target":"message"}
+	Вот такая тёплая тюрьма —
+	наш Мэдисон.
+
+//;SE:囚人の足音、会話のガヤ
+@@message{"faceFile":"01_fa_gian_1_0_5_2_3_0_0.png","label":"Джан","voiceFile":"gian_0008.mp3","target":"message"}
+	«И как это они позволяют преступникам так легко жить?
+	Хотя нам-то от этого только лучше, конечно».
+
+@@message{"target":"message"}
+	Бормоча себе под нос,
+	я нащупываю в кармане сигареты.
+	После еды затянуться — одно блаженство.
+
+@@message{"target":"message"}
+	Ага. Парочку можно выменять
+	на лишний кусок хлеба.
+
+@@message{"target":"message"}
+	Вот с таким невеликим счастьем
+	я и спускаюсь со всей этой оравой
+	в столовую на первом этаже.
+
+// →[prison00_prologue04:]
+@@soundfade{"time":1000,"volume":0,"target":"Gian_Step"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@sestop{}
+// END

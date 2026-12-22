@@ -1,0 +1,584 @@
+//シーンID[ prison03_03Night01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;画面・演出は共通ルートから引き続き
+//;背景:刑務所/１階通路（夜）
+//;SE:ざわめき静か　遠めの時報ベル
+@@image{"file":"BG01_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"DoorClose","volume":1,"file":"SE_Facilities_0044.mp3"}
+	В тот день нас
+	в конце концов
+	загнали по камерам
+
+@@message{"target":"message"}
+	ещё до вечера.
+
+@@message{"target":"message"}
+	Нет, не всех.
+	Когда нас привели,
+	многих гэдэшников
+
+@@message{"target":"message"}
+	из камер на этом коридоре
+	так и не было видно.
+
+@@soundfade{"time":250,"volume":0,"target":"DoorClose"}
+//;SE:コンクリ棚に空の金属食器
+
+@@se{"playCount":0,"ambient":false,"id":"kacya1","volume":1,"file":"SE_Kitchen_0020.mp3"}
+	Выставляю посуду
+	после еды за решётку
+	и бормочу себе под нос.
+
+@@message{"target":"message"}
+	Сам ужин тоже прошёл
+	в жуткой суматохе.
+
+@@soundfade{"time":500,"volume":0,"target":"kacya1"}
+@@image{"file":"BG01_09_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Столовая-то занята.
+	Нас без объяснений
+	вернули в камеры.
+
+@@message{"target":"message"}
+	Все загудели, перепугались:
+	неужели без ужина?..
+
+@@message{"target":"message"}
+	Но пришли люди
+	из частной фирмы-подрядчика.
+	В Мэдисоне впервые таких вижу.
+
+@@message{"target":"message"}
+	В Синг-Синге, например,
+	к ним уже привыкли.
+
+@@message{"target":"message"}
+	На огромные тележки,
+	чуть ли не строительные машины,
+	нагрузили котлы и подносы.
+
+@@message{"target":"message"}
+	Возили на лифте по этажам,
+	обходили камеры
+	и раздавали еду по одному.
+
+@@message{"target":"message"}
+	Нас, добровольных работяг,
+	заставили им помогать.
+	Потом выдали
+
+@@message{"target":"message"}
+	оставшийся ледяной
+	хлеб с супом
+	и только что вернули в камеры.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"file":"BG01_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Вскоре другая тележка
+	тех же подрядчиков
+	собрала посуду из коридора…
+
+@@se{"playCount":0,"ambient":false,"id":"DayLast_LightDown","volume":1,"file":"SE_Action_0031.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"DayLast_LightDown"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@message{"target":"message"}
+	И вдруг свет погас.
+	К этому я всё ещё
+	не привык.
+
+@@message{"target":"message"}
+	Раньше надзиратели
+	сначала проверяли
+	каждую камеру.
+
+@@message{"target":"message"}
+	Только потом запирали
+	и выключали свет.
+
+@@message{"target":"message"}
+	А без обхода охраны
+	мы словно мыши,
+	запертые в тесных клетках…
+
+@@message{"target":"message"}
+	Так и оставят.
+	Никакого освобождения.
+	Кормят, когда вздумается,
+
+@@message{"target":"message"}
+	а мы здесь до смерти.
+	От этой мысли
+	становится жутко.
+
+@@message{"target":"message"}
+	Для моего плана
+	это хорошо или плохо?..
+	Раздумываю в темноте,
+
+@@message{"target":"message"}
+	к которой глаза
+	ещё не привыкли.
+
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@sound{"volume":0,"file":"BGM_bad14.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Сейчас здесь,
+	в тюрьме Мэдисон…
+
+@@message{"target":"message"}
+	Причины я пока не знаю.
+	Но явно случилось
+	что-то из ряда вон.
+
+@@message{"target":"message"}
+	Тут теперь — как это? —
+	экстерриториальность.
+	Ни законов, ни прав человека,
+
+@@message{"target":"message"}
+	ни тюремных правил.
+	Полное беззаконие.
+
+@@message{"target":"message"}
+	И одна из причин,
+	наверное, наши враги,
+	эти проклятые GD.
+
+@@message{"target":"message"}
+	Но как обычной банде
+	такое под силу?
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//;画面演出　目が慣れてきて～
+//;背景:刑務所/独房（夜、消灯）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	Глаза привыкают.
+	Камера уже не кажется
+	нутром чернильницы.
+
+@@message{"target":"message"}
+	В высокое зарешеченное окно
+	падает свет снаружи…
+
+//;SE:鉄工的な作業の遠い音　汽車の停車場
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	Лунный. И от прожекторов,
+	спешно поставленных
+	у железнодорожной разгрузки
+
+@@message{"target":"message"}
+	и железных ворот.
+	Свет просачивается в окошко,
+	освещает камеру.
+
+@@se{"playCount":0,"ambient":false,"id":"BedAction","volume":0.4,"file":"SE_LF_0010.mp3"}
+	Проверяю: не следят ли за мной
+	из камеры напротив?
+
+@@message{"target":"message"}
+	Не снимаю драного одеяла.
+	Под ним не так заметен
+	человеческий силуэт.
+
+@@soundfade{"time":500,"volume":0,"target":"BedAction"}
+	Медленно соскальзываю
+	с кровати на бетонный пол.
+
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	Жду ещё десять вдохов.
+	Не теряю бдительности.
+	Ни шагов охраны,
+
+@@message{"target":"message"}
+	ни чужих взглядов
+	из соседних камер
+	или напротив.
+
+//;SE:遠く　鉄格子ガンガン　うめき声
+@@message{"target":"message"}
+	Где-то в коридоре
+	несколько зэков стонут,
+	трясут решётки.
+
+@@message{"target":"message"}
+	Видимо, нервы уже
+	не выдерживают.
+	Всё впустую…
+
+@@message{"target":"message"}
+	Обычно охрана с помощниками
+	сразу примчалась бы.
+	Теперь никого.
+
+@@message{"target":"message"}
+	И зэки быстро выбиваются
+	из сил, затихают.
+
+@@message{"target":"message"}
+	Если ум ещё не совсем отшибло,
+	страх побоев мигом
+	приводит в чувство.
+
+@@message{"target":"message"}
+	Смотрю на прямоугольник
+	света из окна.
+	Мэдисон будто взбесился…
+
+@@message{"target":"message"}
+	Но стоит ночью
+	немного пошуметь в камере —
+	никто из охраны
+
+@@message{"target":"message"}
+	на этаж не поднимается.
+	Ни вчера, ни позавчера
+	не приходили.
+
+@@message{"target":"message"}
+	В обычном Мэдисоне
+	заключённым никогда бы
+	не позволили буянить.
+
+@@message{"target":"message"}
+	Это ведь мешает
+	их бизнесу,
+	их заработку.
+
+@@message{"target":"message"}
+	А теперь иначе. Почему?
+	Есть что-то важнее нас?
+	Точно. Может, здесь появился
+
+@@message{"target":"message"}
+	заработок покрупнее?..
+
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Лысая горилла?..
+
+@@message{"target":"message"}
+	Наверное.
+	Девять шансов из десяти,
+	что дело в том гэдэшнике.
+
+@@message{"target":"message"}
+	Гонсалес захватил столовую,
+	а охрана делает вид,
+	что ничего не видит.
+
+@@message{"target":"message"}
+	Почему для него
+	делают исключение?
+	Вот и причина того,
+
+@@message{"target":"message"}
+	во что превратился Мэдисон.
+	Тут сомнений нет.
+
+@@message{"target":"message"}
+	Вопрос в том,
+	что за сделка
+	у лысой гориллы с тюрьмой…
+
+@@message{"target":"message"}
+	И как их дружеское
+	рукопожатие скажется
+	на нашем побеге.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG01_09_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	…Скорее всего…
+
+@@message{"target":"message"}
+	План, который уже месяц
+	зреет у меня в голове,
+	в прежнем виде никуда не годится.
+
+@@message{"target":"message"}
+	Поведение надзирателей.
+	Неожиданно строгая охрана.
+	Вражеские зэки,
+
+@@message{"target":"message"}
+	куда опаснее охраны.
+	Этот бандит влияет
+	на весь план.
+
+@@message{"target":"message"}
+	Без новой вылазки
+	и разведки не обойтись?..
+
+@@message{"target":"message"}
+	Ругаюсь сквозь зубы.
+	Можно ли устроить побег,
+	совсем не считаясь
+
+@@message{"target":"message"}
+	с королём бандитов?..
+
+@@message{"target":"message"}
+	Или…
+	Самого Гонсалеса
+	как-нибудь использовать?..
+
+@@message{"target":"message"}
+	Времени мало.
+	Так или иначе пора решать,
+	какими картами играть.
+
+@@message{"target":"message"}
+	Снова перебираю в голове
+	всё нужное для побега.
+	Почти ничего из списка
+
+@@message{"target":"message"}
+	у меня ещё нет.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Во-первых, сведения.
+	Их придётся собирать самому,
+	хоть по здешним помойкам
+
+@@message{"target":"message"}
+	ползать ради этого.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	Капо я тоже попросил…
+	Но им такого не скажешь:
+	они не то что в побегах —
+
+@@message{"target":"message"}
+	вообще в тюрьме новички.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Их сведения наверняка
+	нельзя принимать
+	за чистую монету.
+
+@@message{"target":"message"}
+	Слишком рискованно.
+	Надёжнее всё же
+	самому разузнать.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+	Чего ещё не хватает?
+	Что непременно нужно?
+	Ах да. Есть место,
+
+@@message{"target":"message"}
+	из которого надо выбраться
+	ещё до самого побега.
+
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Нужен ключ от камеры.
+	Пусть я лучший в деле
+	побегов и вскрытия замков,
+
+@@message{"target":"message"}
+	но голыми руками
+	ничего не сделаешь.
+
+@@message{"target":"message"}
+	Нужны инструменты.
+	Сейчас у меня только
+	старая шпилька для чистки ушей,
+
+@@message{"target":"message"}
+	надёжно припрятанная.
+	Одной не хватит.
+
+@@message{"target":"message"}
+	Нужны пять-шесть штук
+	крепкой проволоки
+	или стальных булавок.
+
+@@message{"target":"message"}
+	Попадут ко мне в руки —
+	и этого хватит.
+	Из камеры выйду меньше чем за минуту.
+
+@@message{"target":"message"}
+	И с камерами капо
+	та же история.
+	Любой замок окажется
+
+@@message{"target":"message"}
+	сговорчивее уличной девицы,
+	которой показали
+	пятидолларовую купюру.
+
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	Можно собрать проволоку
+	и булавки самому…
+	Но охрана тоже знает
+
+@@message{"target":"message"}
+	им цену,
+	так что достать нелегко.
+
+@@message{"target":"message"}
+	Да ещё за мной,
+	любителем повторных побегов,
+	особо следят.
+
+@@message{"target":"message"}
+	Проведают другие зэки,
+	настучат —
+	и всё, конец.
+
+@@message{"target":"message"}
+	Что же делать?..
+	Кого из капо
+	можно попросить?..
+
+@@message{"target":"message"}
+	…
+
+@@message{"target":"message"}
+	Ладно, сначала сведения.
+	Это важнее, чем дышать.
+	Завтра опять придётся
+
+@@message{"target":"message"}
+	носиться туда-сюда…
+
+@@message{"target":"message"}
+	Замечаю: кривой четырёхугольник
+	лунного света сдвинулся
+	на целое пятно на полу.
+
+@@message{"target":"message"}
+	Надо спать.
+	Завтра снова
+	тяжёлый день…
+
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:鉄パイプベッド　きしみ　軽め
+@@se{"playCount":0,"ambient":false,"id":"bed1","volume":0.3,"file":"SE_Apparel_0006.mp3"}
+@@message{"target":"message"}
+	Не снимая одеяла,
+	возвращаюсь на кровать…
+
+@@message{"target":"message"}
+	От мыслей голова
+	разболелась и отяжелела,
+	как при простуде.
+
+@@message{"target":"message"}
+	Обхватываю её
+	и закрываю глаза…
+
+@@soundfade{"time":250,"volume":0,"target":"bed1"}
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1500,"pattern":"amf04_cylindrical02_vrt.png"}
+@@wait{"force":false,"time":1000}
+//;暗転
+// →[prison03_03Night02:]
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+// END

@@ -1,0 +1,279 @@
+//シーンID[ as03_giulio_016 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;＃シーン１２　ＮＹ　駅の駐車場　捜査車両の内部座席
+//;背景　大型セダンの社内、後部座席　窓の外は昼間
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+	ＮＹ、ペンシルヴァニア駅構外の駐車場。
+	その片隅に、ものものしい大型のセダンが３台並んで
+	停められていた。
+
+@@message{"target":"message"}
+	その車内では――
+
+@@message{"faceFile":"13_fa_alex_0_5_1_1_0.png","label":"アレッサンドロ","voiceFile":"alex_0154.mp3","target":"message"}
+	「……なんだよーめし食わせてくれるってんでホイホ
+	　イ付いてきたら車ン中でガレットかよーダマサれたー」
+
+@@message{"target":"message"}
+	マフィアの大物、ＣＲ：５の先代ボスにして顧問のル・
+	オモ、死神アレッサンドロが……
+	新聞で包まれたそば粉のガレットを手に。
+
+@@message{"faceFile":"13_fa_alex_0_3_0_1_0.png","label":"アレッサンドロ","voiceFile":"alex_0155.mp3","target":"message"}
+	「ブロードウェイの真横だぜ、ここーチョットイイレ
+	　ストランなんぞ星の数だろーそれが、こんな屋台の
+	　ガレットとソーダ水とかさー」
+
+@@message{"faceFile":"13_fa_alex_0_5_2_2_0.png","label":"アレッサンドロ","voiceFile":"alex_0156.mp3","target":"message"}
+	「学校帰りに買い食いしてはしゃいでる女学生かよー。
+	　あーダマサれたダマサれた。
+	　これだから官憲ってやつは信用ならねえ知ってたー」
+
+@@message{"faceFile":"19_fa_roid_1_1_3_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0202.mp3","target":"message"}
+	「まあまあ。お互い、立場ってものがある大人ですし。
+	　マフィアの大物と、連邦捜査官」
+
+@@message{"target":"message"}
+	アレッサンドロの横、後部座席の隣には。
+	彼を任意同行した捜査員、ロイド・ロンブローゾ。
+	二人は、屋台のガレットを手に持ったまま話し、
+
+@@message{"faceFile":"19_fa_roid_1_1_3_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0203.mp3","target":"message"}
+	「昼間からレストランで会っているのを見られたらどっ
+	　ちも気まずいじゃ済まないんで……。
+	　チョットイイ席は、またおいおい――」
+
+@@se{"playCount":0,"ambient":false,"id":"GASA_1","volume":0.6,"file":"SE_Kitchen_0007.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":250,"volume":0,"target":"GASA_1"}
+//;↓途中から食べながら
+@@message{"faceFile":"13_fa_alex_0_6_0_0_0.png","label":"アレッサンドロ","voiceFile":"alex_0157.mp3","target":"message"}
+	「ふん、それで――
+	　……おっ、このガレット意外と美味いな。
+	　こりゃあたりだぞ、あとで屋台……ム、教えろよ」
+
+@@message{"target":"message"}
+	大きな口で、ガッガッと屋台飯を堪能したル・オモは。
+
+//;↓ボスモードへ
+@@message{"faceFile":"13_fa_alex_0_0_0_2_0.png","label":"アレッサンドロ","voiceFile":"alex_0158.mp3","target":"message"}
+	「――それで。
+	　うちのせがれどもは、大丈夫なんだろうな」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0204.mp3","target":"message"}
+	「今のところ、ＣＲ：５から逮捕者は誰も……
+	　ですが、貴方たちの本部は捜査局とデイバン市警の
+	　パトカーで包囲中、カポのジャンカルロと――」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0205.mp3","target":"message"}
+	「……大富豪にして、ＣＲ：５幹部。
+	　そしてコロンビアとの黒い噂が絶えない、危険な男。
+	　ジュリオ・ボンドーネは今も、逃走中です」
+
+@@message{"target":"message"}
+	アレッサンドロは、そうか、とだけ答え。
+	ガレットを食い終わった口に瓶のソーダ水を流し込む。
+
+@@message{"faceFile":"19_fa_roid_1_2_3_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0206.mp3","target":"message"}
+	「ドン・アレッサンドロ・デル・サルト。
+	　先に、こちらのハラを割らせていただきましょう。
+	　――俺は、あなたと情報の交換をしたい」
+
+@@message{"faceFile":"19_fa_roid_1_1_3_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0207.mp3","target":"message"}
+	「こちら、捜査局で何が起こっているか。
+	　そちら、ＣＲ：５で何が起こっているのか。
+	　――司法取引とまではいきませんが、どうでしょう」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_0_0_0_0.png","label":"ロイド","voiceFile":"roid_0208.mp3","target":"message"}
+	「ジャンたちは、まだ無事……捕まっていませんが。
+	　動いているのは、あのマヌケのハーヴェイだけじゃ
+	　あない、傭兵まがいの連中を集めている奴も、いる」
+
+@@message{"faceFile":"19_fa_roid_1_1_3_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0209.mp3","target":"message"}
+	「……ジャンたちが無事なうちに――
+	　こちらとしては手を打ちたい、んです。
+	　俺はジャンの身体が欲しい、ぶっちゃけ逮捕したい」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_0_0_0_0.png","label":"ロイド","voiceFile":"roid_0210.mp3","target":"message"}
+	「死体になった彼なんて、見たくないんですわ」
+
+@@message{"faceFile":"13_fa_alex_0_0_0_1_0.png","label":"アレッサンドロ","voiceFile":"alex_0159.mp3","target":"message"}
+	「ふん……口から先に生まれてきたような男の言うこ
+	　となんぞ、聞いてもおれんが――
+	　そんなことを言っている場合でも、ないようだな」
+
+@@message{"target":"message"}
+	アレッサンドロは、運転席の捜査員にカラの瓶と包み
+	を手渡し、グラツィエ、と短く言い。
+	――どっかりと後部座席に座り直した。
+
+//;帳場:
+@@message{"faceFile":"13_fa_alex_0_6_0_1_0.png","label":"アレッサンドロ","voiceFile":"alex_0160.mp3","target":"message"}
+	「先に、そちらから手札を切れ。
+	　この帳場を立てたのは、おまえらだからな」
+
+@@message{"faceFile":"19_fa_roid_1_1_4_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0211.mp3","target":"message"}
+	「ごもっとも――
+	　俺のカジノへようこそ、ウェルカム。
+	　損はするかもしれませんが……失望はさせません」
+
+@@message{"target":"message"}
+	ロイドはそう言って、笑い。
+	彼らが抱えている、組織の歪みを話し出す。
+
+//;演出　時間経過
+//;もどす
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"13_fa_alex_0_0_0_1_0.png","label":"アレッサンドロ","voiceFile":"alex_0161.mp3","target":"message"}
+	「……つまり。今回はフーヴァー長官直々ではなく。
+	　そのハーヴェイ捜査官という男の、ほぼ独断で捜査
+	　チームが動いてる、ってことか」
+
+@@message{"faceFile":"19_fa_roid_1_1_3_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0212.mp3","target":"message"}
+	「ええ、そうなりますね。
+	　そりゃあ、ＣＲ：５のカポをホシにしてあげれば、
+	　カポネ逮捕並みの大手柄、一躍英雄ですよ――」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_0_0_0_0.png","label":"ロイド","voiceFile":"roid_0213.mp3","target":"message"}
+	「でも、法務の捜査礼状も長官の許可もないまま……
+	　独断で、現行犯狙いでマフィアとそこのボスを狙う
+	　となると、やんちゃが過ぎるってもんで」
+
+@@message{"faceFile":"19_fa_roid_1_1_3_0_0_0_0.png","label":"ロイド","voiceFile":"roid_0214.mp3","target":"message"}
+	「貴方たちだって、素人じゃないし。
+	　貴方の部下の、筆頭幹部のあの眼鏡さんはそりゃあ
+	　額縁に入れて飾っておきたいくらいの策士ですからね」
+
+@@message{"faceFile":"19_fa_roid_1_1_3_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0215.mp3","target":"message"}
+	「仮に捜査令状があっても、有罪まで持っていけるか
+	　どうかあやしい――
+	　事実、今までできませんでしたしね。この俺ですら」
+
+@@message{"faceFile":"13_fa_alex_0_0_0_2_0.png","label":"アレッサンドロ","voiceFile":"alex_0162.mp3","target":"message"}
+	「ふん。――それなのに、横車を押す。
+	　それだけの理由が、ハーヴェイにはある。と」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_0_0_0_0.png","label":"ロイド","voiceFile":"roid_0216.mp3","target":"message"}
+	「俺も、そう思います。
+	　……ぶっちゃけ、あいつ――ジャンと幹部の逮捕は
+	　二の次なんじゃないかと、俺たちは疑ってます」
+
+@@message{"faceFile":"13_fa_alex_0_0_1_2_0.png","label":"アレッサンドロ","voiceFile":"alex_0163.mp3","target":"message"}
+	「なんだと？　……まさか――」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_0_0_0_0.png","label":"ロイド","voiceFile":"roid_0217.mp3","target":"message"}
+	「その、まさか――が現実になる前になんとかしたい。
+	　……ＣＲ：５を捜査局がおさえているせいで、今の
+	　ジャンは、孤立無援になっている」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_0_0_0_0.png","label":"ロイド","voiceFile":"roid_0218.mp3","target":"message"}
+	「それがハーヴェイの、その仲間の狙いなら……
+	　今は、かなりまずい状況です」
+
+@@message{"faceFile":"13_fa_alex_0_6_0_2_0.png","label":"アレッサンドロ","voiceFile":"alex_0164.mp3","target":"message"}
+	「その、ハーヴェイって野郎はもちろん、洗っている
+	　んだよな？
+	　……そいつの情報をこちらに流す、その代償は？」
+
+@@message{"faceFile":"19_fa_roid_1_1_3_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0219.mp3","target":"message"}
+	「……あなたたちの、ハラの中を見せて頂ければ」
+
+@@message{"faceFile":"13_fa_alex_0_0_2_1_0.png","label":"アレッサンドロ","voiceFile":"alex_0165.mp3","target":"message"}
+	「……やれやれ。
+	　ベルナルドたちに知られたら――農場行きかな、俺」
+
+@@message{"target":"message"}
+	ため息をついたアレッサンドロは、持っていた煙草入
+	れから取り出したシガリロを大きな口にくわえ。
+	それに、ロイドがライターで火をつけ……
+
+//;演出　時間経過
+//;もどす
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"19_fa_roid_1_2_3_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0220.mp3","target":"message"}
+	「……なるほど。
+	　今、ジャンと行動をともにしている幹部――
+	　ボンドーネが面倒な立場だとは聞いていましたが」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0221.mp3","target":"message"}
+	「俺たちは、てっきり。
+	　先代のドン・コージモ・ボンドーネは貴方たちがと
+	　うに、豚の餌にしちゃったんだと思ってましたよ」
+
+@@message{"faceFile":"13_fa_alex_0_3_0_2_0.png","label":"アレッサンドロ","voiceFile":"alex_0166.mp3","target":"message"}
+	「だったら、どんだけよかったか。
+	　……あのじじい、今でもとんでもない資金を抱えた
+	　まま逃げ回って、うちに攻撃を仕掛けてやがる」
+
+@@message{"faceFile":"13_fa_alex_0_6_2_2_0.png","label":"アレッサンドロ","voiceFile":"alex_0167.mp3","target":"message"}
+	「テメェの孫のジュリオすら、始末する勢いでな。
+	　……いっくら金があっても、権力があっても――
+	　そんな老後だけはまっぴらだな、俺は」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0222.mp3","target":"message"}
+	「しかも、そのお孫さんのボンドーネは――
+	　ちょうどいま、コロンビア絡みのデカいシノギをま
+	　とめに、こちらに戻っているわけですか……」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_0_0_0_0.png","label":"ロイド","voiceFile":"roid_0223.mp3","target":"message"}
+	「……今回の仕掛けは、あの老コージモなのでは」
+
+@@message{"faceFile":"13_fa_alex_0_3_0_2_0.png","label":"アレッサンドロ","voiceFile":"alex_0168.mp3","target":"message"}
+	「サイコロ２こ投げて、７が出るくらいの確率でな。
+	　……だが、あのじじい。見つからんのだ――
+	　……何年も、一体どこに隠れているんだか」
+
+@@message{"faceFile":"19_fa_roid_1_1_3_1_0_0_0.png","label":"ロイド","voiceFile":"roid_0224.mp3","target":"message"}
+	「わかりました、ありがとうございます。
+	　お互い、身内の面倒には苦労しますねえ。
+	　こちらの、ハーヴェイの野郎も――はあ……」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0225.mp3","target":"message"}
+	「いまの、フーヴァー長官体制下の捜査局は……
+	　なんというか、体制の引き締めと腐敗の浄化がきっ
+	　ちりガッチリ進んで、掃除されたあとで――」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_1_0_0_0.png","label":"ロイド","voiceFile":"roid_0226.mp3","target":"message"}
+	「ハーヴェイみたいに、市役所にも入れずにエンコで
+	　捜査局に入ったようなやつは、もう出世の道は完全
+	　にアウト、クビにならないだけましなんですわ」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_0_0_0_0.png","label":"ロイド","voiceFile":"roid_0227.mp3","target":"message"}
+	「それで、あいつたぶんヤケになって――
+	　何処かのやばい奴らと手を組んだ。
+	　俺たちは、そうにらんでいます」
+
+@@message{"faceFile":"13_fa_alex_0_0_0_0_0.png","label":"アレッサンドロ","voiceFile":"alex_0169.mp3","target":"message"}
+	「たいへんだなー捜査局もー」
+
+@@message{"faceFile":"19_fa_roid_1_1_4_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0228.mp3","target":"message"}
+	「今の捜査局で出世できるのは……俺みたいな？
+	　イケメンでスマートで、学歴があって資格持ちで家
+	　柄も良くて、人望もあるデキル青年だけ……」
+
+@@message{"faceFile":"13_fa_alex_0_3_0_1_0.png","label":"アレッサンドロ","voiceFile":"alex_0170.mp3","target":"message"}
+	「こきやがれ。つーか。
+	　そんなイヤミな生き物が実在してんのか……」
+
+@@message{"target":"message"}
+	アレッサンドロがうんざりしながら言った、とき。
+
+@@sestop{}
+// →[as03_giulio_017:]
+// END

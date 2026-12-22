@@ -1,0 +1,108 @@
+//シーンID[ prison00_prologue20 ]
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"MorningSIREN_1","volume":0,"file":"SE_A6_19546.mp3"}
+@@soundfade{"time":1500,"volume":0.7,"target":"MorningSIREN_1"}
+@@image{"file":"BG50_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false}
+@@wait{"force":false,"time":1000}
+//;背景:刑務所/独房（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false}
+	――看守たちは、言った通りのことをした。
+
+//;SE:風で鉄の扉がゆれる　ハエの羽音
+@@message{"target":"message"}
+	朝、お日様が昇ってこのクソッタレたムショの中を照
+	らしても……毎朝恒例の、独房の点呼と開錠は行われ
+	なかった。
+
+@@soundfade{"time":1500,"volume":0,"target":"MorningSIREN_1"}
+	この日は、鍵の束を持った看守ではなく、ショットガ
+	ンをもった三人組の看守が――どっちが檻の中の獣か
+	わからないくらい怒り、警戒しながら通廊を見まわり、
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	そして…………それで終わりだった。
+	昨夜の警告どおり、俺たち囚人は房から出されず、
+	すなわち食事も抜きで――すでに、昼過ぎ。
+
+@@message{"target":"message"}
+	おまけにきっちり水も止められてしまった。
+	昼めしのころに、数人の囚人が大声で騒いだりしたが、
+	すぐに看守に引きずり出されて袋叩きにされていた。
+
+@@message{"target":"message"}
+	その間抜け２、３人で……この階、この棟の囚人ども
+	は全員が、恐怖と恨みで沈黙してしまっていた。
+	ときおり、聞こえるのは――
+
+@@sestop{"id":"MorningSIREN_1"}
+//;SE:板金屋風のスクラップ音　機関車
+@@message{"target":"message"}
+	なにか、板金でもぶっ叩いているような音がどこかから
+	してくるのと、広場の方で看守が怒鳴る声、そして腹を
+	すかせた男たちの低いうめき声だけだった。
+
+@@message{"target":"message"}
+	通廊の扉が閉じられているせいで、この階の空気は
+	どんより濁って、男どもの悪臭で腐っていた。
+	ねばつく熱い空気の中、ハエだけが歓喜し飛び回る。
+
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"frame.png"}
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@message{"target":"message"}
+	……独房の便器から漂う、流せないクソとションベン
+	の臭い、男たちの腐った汗、鼻をつく水虫の臭い。
+	普段よりさらにファッキンなムショの時間が……。
+
+@@message{"target":"message"}
+	独房に中に閉じこめられ、何も出来ないままの時間が
+	ゆるやかに、ゆるやかに、拷問となって流れてゆく。
+	……看守の野郎、上手い手だクソッタレ。
+
+@@message{"target":"message"}
+	……この監禁で、昨夜騒いでいた囚人どもの気力は
+	完全に萎えてしまっているのが、空気伝いにわかる。
+
+@@message{"target":"message"}
+	これで明日、房から出された囚人は羊よりも大人しく
+	なって、看守の監視と棍棒に従うはずだった。
+	……もちろん、俺もバカなことを起こす気はない。
+
+@@message{"target":"message"}
+	――昨夜、何があったのか……。
+	このクソッタレたマジソン刑務所が、どんなクソを
+	新しく詰め込んだのか……気になったが――
+
+@@message{"target":"message"}
+	この檻の外に出られなくちゃ、どうにもならない。
+	俺は、自分の小便の臭いが漂ってくる便器に背を向け、
+	ベッドで身体を虫みたいに丸めているしかなかった。
+
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+////たまご落ちるまで▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__prison00_prologue20_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+////ムービー▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__prison00_prologue20_movie_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+// ▼OPムービー後の黒画面
+@@wait{"force":false,"time":500}
+@@sestop{}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}

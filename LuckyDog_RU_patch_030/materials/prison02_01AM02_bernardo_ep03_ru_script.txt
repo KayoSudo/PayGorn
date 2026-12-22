@@ -1,0 +1,466 @@
+//シーンID[ prison02_01AM02_bernardo_ep03 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Ну что ж.
+	Как там мой старший братец?
+	Удалось устроиться получше?..
+
+@@message{"target":"message"}
+	Выбираю момент,
+	когда работы поубавилось,
+	и иду на площадку,
+
+@@message{"target":"message"}
+	куда вывели
+	группу Бернардо.
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+//;画面切り替え
+//;背景:刑務所/運動場（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+//;SE:ざわめき　ホイッスル　遠め
+
+@@message{"target":"message"}
+	На утренние работы
+	согнали толпу зэков.
+	Они вяло бредут на площадку,
+
+@@message{"target":"message"}
+	словно полчища букашек.
+
+@@message{"target":"message"}
+	Не то что вчера:
+	похоже, работы привезли на всех,
+	а то и с избытком.
+
+@@message{"target":"message"}
+	Без дела никто не стоит.
+
+//;SE:ホイッスル
+@@se{"playCount":0,"ambient":false,"id":"whistle01","volume":1,"file":"SE_B3_17587.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Надзиратель 6","voiceFile":"","target":"message"}
+	«Не копаться, отбросы!
+	Пока не закончите — ни еды, ни воды.
+	Отлынивающих накажем! Ясно?!»
+
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":500,"volume":0,"target":"whistle01"}
+	Под угрозой дубинок и наказания,
+	под ругань надзирателей
+	и холлманов-надсмотрщиков
+
+@@message{"target":"message"}
+	зэки надрываются на работах,
+	чья бестолковость
+	даже неспециалисту видна.
+
+@@message{"target":"message"}
+	Одна группа мажет шпалы
+	кипящим вонючим дёгтем.
+	Другая сверлит в них отверстия
+
+@@message{"target":"message"}
+	ручным сверлом,
+	которое приходится
+	ворочать вчетвером.
+
+@@message{"target":"message"}
+	Хуже всего тем,
+	кого заставили делать
+	бетонные плиты под рельсы.
+
+@@message{"target":"message"}
+	Или какие-то такие блоки.
+	Формы размером с автомобиль…
+
+@@message{"target":"message"}
+	Вручную грузят в мешалку
+	бетон и песок.
+	А воду для неё
+
+@@message{"target":"message"}
+	таскают в тяжёлых бидонах,
+	задыхаясь и шатаясь.
+	Много, очень много воды.
+
+@@message{"target":"message"}
+	Один шланг —
+	и мучиться бы не пришлось…
+	Отворачиваюсь
+
+@@message{"target":"message"}
+	и говорю холлману,
+	который здесь надзирает:
+
+@@message{"faceFile":"01_fa_gian_2_0_4_4_4_0_0.png","label":"Джан","voiceFile":"gian_0167.mp3","target":"message"}
+	«Здрасьте! Из столовой велели уточнить,
+	обед по расписанию? Да-да, за этим и пришёл».
+
+@@message{"faceFile":"","label":"Заключённый 13","voiceFile":"","target":"message"}
+	«Кто знает. Этим подонкам,
+	похоже, пока не закончат,
+	жрать не дадут. Ха-ха! Так им и надо.
+
+@@message{"faceFile":"","label":"Заключённый 13","voiceFile":"","target":"message"}
+	Эй, ты там! Пошевеливайся!»
+
+@@message{"faceFile":"01_fa_gian_2_0_12_3_0_0_0.png","label":"Джан","voiceFile":"gian_0168.mp3","target":"message"}
+	«Ясно, так и передам!»
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+	Вру что попало,
+	лишь бы был повод
+	здесь торчать.
+
+@@message{"target":"message"}
+	Потом брожу,
+	высматривая… Где же он?..
+
+@@message{"target":"message"}
+	Есть. Бернардо.
+	При его росте
+	его сразу видно.
+
+@@message{"target":"message"}
+	Он замечает меня
+	почти одновременно.
+
+//;ベルナルド登場
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+@@message{"faceFile":"03_fa_bernardo_3_0_1_0_5_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0066.mp3","target":"message"}
+	«Джан?! Как ты узнал, что я здесь?»
+
+@@message{"faceFile":"01_fa_gian_1_0_10_5_3_0_0.png","label":"Джан","voiceFile":"gian_0169.mp3","target":"message"}
+	«Где бы ни томилась несчастная леди,
+	я поспешу ей на помощь!
+	Ведь я борец за справедливость — холлман!»
+
+@@image{"file":"03_st_bernardo_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"target":"message"}
+	От моей болтовни
+	Бернардо тихо смеётся.
+	Я заражаюсь его улыбкой
+
+@@message{"target":"message"}
+	и вдруг вспоминаю жизнь на воле.
+	Оба украдкой оглядываемся…
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	Незаметно перемещаемся
+	за груду шпал —
+	подальше от глаз охраны
+
+@@message{"target":"message"}
+	и других холлманов.
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@sound{"volume":1,"file":"BGM_08.mp3"}
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"03_st_bernardo_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"03_fa_bernardo_2_0_1_1_2_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0067.mp3","target":"message"}
+	«От тяжёлого труда я всё-таки избавился.
+	Правда, присутствовать на площадке
+	всё равно приходится. Немного не то, чего я ждал».
+
+@@message{"target":"message"}
+	С этими словами
+	он постукивает концом карандаша
+	по планшету с бумагами.
+
+@@message{"faceFile":"01_fa_gian_1_0_1_1_3_0_0.png","label":"Джан","voiceFile":"gian_0170.mp3","target":"message"}
+	«Бернардо, ты неподражаем. Ученье — свет!»
+
+@@message{"faceFile":"03_fa_bernardo_2_0_1_2_2_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0068.mp3","target":"message"}
+	«Ха-ха… Но разница в образовании
+	в нашей Америке удручает. Ты читать, писать
+	и считать умеешь, а тот надзиратель едва умножает».
+
+@@message{"faceFile":"01_fa_gian_2_0_0_0_4_0_0.png","label":"Джан","voiceFile":"gian_0171.mp3","target":"message"}
+	«Мне тоже досталось. Не был я бедным студентом,
+	как ты, зато в приюте
+	меня муштровали будь здоров».
+
+@@message{"faceFile":"03_fa_bernardo_2_0_1_1_2_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0069.mp3","target":"message"}
+	«А, да… Тот приют… Вернее, монастырь.
+	С той сестрой у меня…
+	Впрочем, выйдем на волю — поговорим».
+
+@@message{"target":"message"}
+	Глаза за очками щурятся.
+	Бернардо чему-то
+	довольно улыбается.
+
+@@message{"target":"message"}
+	Улыбаюсь в ответ,
+	но на душе
+	как-то неспокойно…
+
+@@message{"target":"message"}
+	Когда выйдем на волю…
+	Мне осталось полгода.
+	А тебе, Бернардо?..
+
+@@message{"target":"message"}
+	Четыре года
+	и сколько-то месяцев…
+
+@@message{"target":"message"}
+	Неужели, Бернардо…
+	Может, пора вслух спросить о том,
+	что давно не даёт мне покоя?..
+
+@@message{"target":"message"}
+	Но он заговаривает первым.
+
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"03_fa_bernardo_3_0_1_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0070.mp3","target":"message"}
+	«Ужасное место. Производительность — ни к чёрту.
+	Будь в Дайване предприятие с такими порядками,
+	я бы его живо разорил и выкупил».
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_0172.mp3","target":"message"}
+	«Да уж… Прямо как в том фильме.
+	Как его? Про рабов,
+	которые пирамиды строили».
+
+@@image{"file":"03_st_bernardo_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"03_fa_bernardo_2_0_1_0_2_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0071.mp3","target":"message"}
+	«Ха-ха, а я-то думаю: где я это видел?
+	Но здесь всё хуже. Пирамиды до сих пор стоят,
+	а здешние изделия и трёх дней не протянут».
+
+@@message{"faceFile":"01_fa_gian_2_0_3_2_0_0_0.png","label":"Джан","voiceFile":"gian_0173.mp3","target":"message"}
+	«Это как?»
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@message{"faceFile":"03_fa_bernardo_3_0_1_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0072.mp3","target":"message"}
+	«Видишь, там заливают бетон с арматурой
+	в формы под основания для рельсов?
+	Они непригодны: размеры неверные».
+
+@@message{"faceFile":"01_fa_gian_2_0_1_0_3_2_0.png","label":"Джан","voiceFile":"gian_0174.mp3","target":"message"}
+	«Ого… Серьёзно? Значит, вся эта работа…»
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_3_2_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0073.mp3","target":"message"}
+	«Совершенно бессмысленна. Я только что проверил:
+	размеры отверстий под болты не те. Наверное,
+	на чертеже дюймы с сантиметрами спутали».
+
+@@message{"faceFile":"01_fa_gian_2_0_10_4_3_0_0.png","label":"Джан","voiceFile":"gian_0175.mp3","target":"message"}
+	«С сантиметрами? А, это заморская линейка».
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0074.mp3","target":"message"}
+	«В проект, видимо, попал стандарт импортного
+	паровоза — французского, скажем. Никто не заметил.
+	Ошибка обнаружится, лишь когда всё изготовят…»
+
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"03_st_bernardo_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@message{"faceFile":"03_fa_bernardo_1_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0075.mp3","target":"message"}
+	«Но такой маленький саботаж вполне простителен.
+	Граждан Америки угрозами гонят на каторжный труд.
+	Так им и надо».
+
+@@message{"faceFile":"01_fa_gian_1_0_10_5_3_0_0.png","label":"Джан","voiceFile":"gian_0176.mp3","target":"message"}
+	«Ах, какой злодей! Я, впрочем, знал…
+	Но жаль тех бедолаг,
+	которых зря надрываться заставляют».
+
+@@message{"faceFile":"03_fa_bernardo_2_0_1_3_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0076.mp3","target":"message"}
+	«Что бы ни случилось с этой продукцией,
+	наши кошельки от этого не пострадают.
+	Так что я намеренно ничего не говорю».
+
+@@message{"target":"message"}
+	Теперь нас двоих
+	связывает дурной секрет.
+	Тихо смеёмся — плечи чуть подрагивают.
+
+@@message{"target":"message"}
+	Давно я так не смеялся…
+
+@@message{"target":"message"}
+	Снова оглядываюсь:
+	не смотрит ли кто?
+	Похоже, несколько зэков —
+
+@@message{"target":"message"}
+	наверняка наши солдаты —
+	держатся поодаль
+	и стоят на стрёме.
+
+@@message{"target":"message"}
+	Вот он, Бернардо.
+	Даже за решёткой —
+	большое начальство.
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0177.mp3","target":"message"}
+	«Держи, Бернардо».
+
+@@message{"faceFile":"03_fa_bernardo_2_0_2_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0077.mp3","target":"message"}
+	«Спасибо.
+	Как раз захотелось порции счастья».
+
+@@message{"target":"message"}
+	При виде моих сигарет с воли
+	и спичек он убирает
+	свои дорогие сигареты.
+
+@@message{"target":"message"}
+	И снова так славно улыбается.
+
+//;SE:マッチ　煙草
+@@se{"playCount":0,"ambient":false,"id":"hi","volume":1,"file":"SE_A5_09267.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"hi"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@wait{"force":false,"time":250}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"03_fa_bernardo_2_0_1_0_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0078.mp3","target":"message"}
+	«Ф-фух… После работы
+	такие сигареты даже вкуснее.
+	Как-то… пробирает».
+
+@@message{"faceFile":"01_fa_gian_1_0_11_5_3_0_0.png","label":"Джан","voiceFile":"gian_0178.mp3","target":"message"}
+	«Ах, милый, прямо как старикашка!
+	Хотя… ты и есть старикашка».
+
+@@message{"faceFile":"03_fa_bernardo_3_0_3_0_2_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0079.mp3","target":"message"}
+	«Ха-ха, ну ты…»
+
+@@message{"target":"message"}
+	Бернардо смотрит на груды шпал,
+	на формы для бетона —
+	словно на гробы после бойни.
+
+@@message{"target":"message"}
+	На бедолаг,
+	которых заставляют
+	среди всего этого работать…
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_1_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0080.mp3","target":"message"}
+	«Всё, что производят в тюрьмах,
+	положено закупать и использовать
+	госучреждениям или госпредприятиям».
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0081.mp3","target":"message"}
+	«Шпалы и основания, вероятно, пойдут
+	на государственные железные дороги. А машины
+	там разбирают, видимо, на лом для военных заводов».
+
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"03_st_bernardo_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+@@message{"faceFile":"01_fa_gian_4_0_0_0_4_0_0_0.png","label":"Джан","voiceFile":"gian_0179.mp3","target":"message"}
+	«А-а, понятно… Только знаешь,
+	уж очень пахнет воровством налогов и взятками.
+	И тёплыми местечками для отставных чиновников».
+
+@@message{"faceFile":"03_fa_bernardo_1_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0082.mp3","target":"message"}
+	«Наверняка так и есть.
+	Массовый перевод заключённых — и сразу заказы
+	на соответствующий объём работ… Подозрительно».
+
+@@message{"faceFile":"01_fa_gian_1_0_4_2_1_0_0.png","label":"Джан","voiceFile":"gian_0180.mp3","target":"message"}
+	«Что-то дрянное затевается?
+	Или начальник Брукс
+	всерьёз взялся копить на старость?»
+
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"03_fa_bernardo_3_0_1_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0083.mp3","target":"message"}
+	«Начальнику тюрьмы, да ещё в такой глуши,
+	вряд ли хватит влияния. Может, за этим стоит
+	другая, более жирная личинка».
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_4_0_0_0.png","label":"Джан","voiceFile":"gian_0181.mp3","target":"message"}
+	«Даже если так… Погоди, Бернардо.
+	А вдруг и ваш общий арест,
+	и неприятности нашей Семьи…»
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_0_7_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0084.mp3","target":"message"}
+	«Попробую разузнать.
+	Как назло, в такой момент и адвоката не пускают.
+	Надо как-нибудь завтра…»
+
+@@message{"target":"message"}
+	Что-то я задержался.
+	Зэк, стоящий на стрёме,
+	бросает короткий взгляд.
+
+@@message{"target":"message"}
+	Пора заканчивать.
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_0182.mp3","target":"message"}
+	«Понял.
+	Только береги себя, Бернардо».
+
+@@image{"file":"03_st_bernardo_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"03_fa_bernardo_3_0_3_0_2_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0085.mp3","target":"message"}
+	«Спасибо. Знаешь, когда ты вот так приходишь…»
+
+@@message{"faceFile":"01_fa_gian_1_0_0_1_3_0_0.png","label":"Джан","voiceFile":"gian_0183.mp3","target":"message"}
+	«М-м? Что?»
+
+@@message{"faceFile":"03_fa_bernardo_2_0_1_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0086.mp3","target":"message"}
+	«Да нет. Думаю, что даже в этой поганой тюрьме
+	есть что-то хорошее.
+	На душе становится… немного легче».
+
+@@message{"faceFile":"01_fa_gian_1_0_1_5_0_0_0.png","label":"Джан","voiceFile":"gian_0184.mp3","target":"message"}
+	«Что вы, господин капо!
+	Захваливать младшего братца бесполезно —
+	ничего не получите. Ну, до встречи».
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep2","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal03_blow.png"}
+@@soundfade{"volume":0,"time":1500}
+	Машу Бернардо,
+	подмигиваю часовому:
+	совещание и раздача указаний окончены.
+
+@@message{"target":"message"}
+	И неторопливо,
+	не привлекая внимания…
+
+@@message{"target":"message"}
+	Возвращаюсь к зданию столовой.
+
+@@soundfade{"time":1000,"volume":0,"target":"GianStep2"}
+//;ここまで
+// →[prison02_02PM01_intro:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

@@ -1,0 +1,164 @@
+//シーンID[ as03_giulio_030 ]
+@@sound{"volume":1,"file":"BGM_bad17.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":750}
+//;背景　コージモの病室　明るい　部屋に飾り付け？　花　子供の飾り
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":750}
+@@image{"file":"BG10_46_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1500,"pattern":"amf03_slant01_lt.png"}
+// 初期値に対する操作→操作後の色でreverseで初期値に戻す→で繰り返し
+@@effect{"wait":false,"patterns":[{"time":2500,"params":{"matrix":[1.25,0,0,0,0,0,1.25,0,0,0,0,0,1.25,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"time":2500,"params":{"matrix":[1.25,0,0,0,0,0,1.25,0,0,0,0,0,1.25,0,0,0,0,0,1,0],"reverse":true},"pattern":"colorMatrix"},{"time":2500,"params":{"matrix":[0.75,0,0,0,0,0,0.75,0,0,0,0,0,0.75,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"time":2500,"params":{"matrix":[0.75,0,0,0,0,0,0.75,0,0,0,0,0,0.75,0,0,0,0,0,1,0],"reverse":true},"pattern":"colorMatrix"}],"id":"UC_BrightUpDown","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"back"}
+	聖クララ病院、最上階にあるその病室――
+
+@@message{"target":"message"}
+	そこに入院している患者、その老人はすでに回復の見
+	込みはなく、ベッドに寝たきりではあった、が――
+	彼のもとには、定期的に来客が訪れる。
+
+@@message{"target":"message"}
+	それは、まだ年端もいかない子どもたちの団体。
+	――先年設立された、ボンドーネ財団孤児支援基金。
+	その基金によって、救われた子どもたち。
+
+@@message{"target":"message"}
+	身寄りのない子供、貧困の中の孤児たち。
+	世界から見捨てられているような子どもたちに住む場
+	所、学ぶ機会、未来を与えるための基金。
+
+@@message{"target":"message"}
+	この病室に横たわる老人――
+	ドン・コージモ・ボンドーネは、その財団の名誉総裁、
+	そして資産のほとんどを基金につぎ込んだ男。
+
+@@message{"target":"message"}
+	彼のもとには、週に一度ほど。
+	基金によって未来を与えられ、命をつないだ子どもたち。
+	貧困からすくい上げられ、未来へ羽ばたく子どもたち。
+
+@@message{"target":"message"}
+	この病室には――
+	その子どもたちが、老人の見舞いに訪れるのが習慣に
+	なっていた。
+
+//;↓ここの子どもたち、男女混合　まだ幼稚園くらい
+//;※　イベント画像など入る場合は、子どもたちは揃いの制服　人種様々で
+//;↓……またか……
+@@message{"label":"ボンドーネ","voiceFile":"bondone_0182.mp3","target":"message"}
+	「…………」
+
+@@message{"target":"message"}
+	部屋の中に、看護婦と医師、そして基金職員が付きそ
+	う幼子たちの集団が、かしこまって緊張し、だが。
+	その顔に笑みを浮かべながら……部屋に行進する。
+
+@@message{"target":"message"}
+	子どもたちは、部屋に花を飾り……
+	彼ら、彼女たちが丹精込めて作った、色紙やリボンで
+	作り、クレヨンでメッセージを書いた飾りを置き……
+
+@@message{"target":"message"}
+	そして。
+	ある種の猛獣の群れのように、無力な老人を取り囲む。
+
+@@message{"faceFile":"","label":"男の子Ａ","voiceFile":"","target":"message"}
+	「おじいちゃん、こんにち……は！」
+
+@@message{"faceFile":"","label":"女の子Ａ","voiceFile":"","target":"message"}
+	「今日は、おじいちゃんにお礼をいいに、きたの。
+	　コージモおじいちゃん。
+	　ほんとーに……ありがとう！」
+
+@@message{"faceFile":"","label":"男の子Ｂ","voiceFile":"","target":"message"}
+	「ぼくたちのパパになってくれて……ありがとー！」
+
+@@message{"faceFile":"","label":"男の子Ａ","voiceFile":"","target":"message"}
+	「ありがとーーー！」
+
+@@message{"faceFile":"","label":"女の子Ａ","voiceFile":"","target":"message"}
+	「ありがとーーー！」
+
+@@message{"faceFile":"","label":"女の子Ｂ","voiceFile":"","target":"message"}
+	「ありがとーーー！」
+
+@@message{"faceFile":"","label":"男の子Ａ","voiceFile":"","target":"message"}
+	「おじいちゃんのおかげで、ぼくたち。
+	　まいにち、勉強して、いっぱいあそんで……ます！」
+
+@@message{"faceFile":"","label":"女の子Ｂ","voiceFile":"","target":"message"}
+	「ごはんもいっぱい、たべてるよ！
+	　おじいちゃん、ありがとー！」
+
+@@message{"faceFile":"","label":"女の子Ａ","voiceFile":"","target":"message"}
+	「おじいちゃん、ご病気でうごけなくって、かわいそう。
+	　でも、あたしたち！
+	　いつでもおみまいに、きてあげるからね！」
+
+//;↓……最悪極まる……
+@@message{"label":"ボンドーネ","voiceFile":"bondone_0183.mp3","target":"message"}
+	「…………」
+
+@@message{"faceFile":"","label":"男の子Ｂ","voiceFile":"","target":"message"}
+	「きょう、は……！
+	　みんなで、れんしゅうーしてきた、お歌を。
+	　ここで、おじーちゃんのために、うたいます！」
+
+@@message{"faceFile":"","label":"女の子Ｂ","voiceFile":"","target":"message"}
+	「おじーちゃん、だいすき！　げんきになってね！」
+
+@@message{"faceFile":"","label":"女の子Ａ","voiceFile":"","target":"message"}
+	「じゃあ、みんなー。うたうよー。
+	　……いち、にい。……はい！」
+
+//;↓きらきら星　英語版　きーらきらーひかる～
+@@message{"label":"子供たち","target":"message"}
+	「とうぃんくる、とうぃんくる　りーるーすたー♪
+	　はう　あい　わんだー　わっちゅー、あー♪」
+
+@@message{"label":"ボンドーネ","voiceFile":"bondone_0184.mp3","target":"message"}
+	「…………」
+
+@@message{"target":"message"}
+	――明るく、爽やかな風がやさしく流れる病室に。
+
+@@message{"target":"message"}
+	未来をその小さな身体いっぱいに詰め込んだ幼子たち
+	の歌声が高らかに、命の賛歌のように鳴り響いた。
+	その生命に満ちた調べの中――
+
+@@effectcommand{"command":"commandStop","id":"UC_BrightUpDown"}
+@@image{"file":"BG10_46_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1250}
+@@message{"label":"ボンドーネ","voiceFile":"bondone_0185.mp3","target":"message"}
+	「…………」
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@effect{"wait":true,"patterns":[{"time":10,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"back"}
+	なぜか。うんざりしきったような老人の目が。
+	……窓から見える遠い青空の方に向いて。
+	……歌声の中、ゆっくり閉じられた――。
+
+@@layervisible{"visible":false,"id":"message"}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@soundfade{"volume":0,"time":3000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":3000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+//▲▲▲▲▲▲▲▲▲
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":750}
+@@image{"file":"end_as03_giulio_028.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+// →[GameEnd:]
+// END

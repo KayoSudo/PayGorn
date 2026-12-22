@@ -1,0 +1,117 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常
+@@else
+//回想
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+@@message{"faceFile":"26_fa_gonz_0_0_0_2_0.png","label":"ゴンザレス","voiceFile":"gonz_0008.mp3","target":"message"}
+	「あの野郎のお気に入りも、こうなっちまっちゃあ
+	　おしめぇだなあ。切り込み隊長バクシーよぉ。
+	　えぇ、聞いてんのか？　このヤク中野郎」
+
+@@message{"target":"message"}
+	切り込み隊長……？　ってことは戦闘員！？
+	あの薄気味悪い病気のような奴が……？
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_0_1_0_0_2.png","label":"バクシー","voiceFile":"baxy_0015.mp3","target":"message"}
+	「ふ、ふえ、へ……めし……」
+
+@@se{"playCount":0,"ambient":false,"id":"Gonz_Action01","volume":1,"file":"SE_LF_0013.mp3"}
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0009.mp3","target":"message"}
+	「ヘッ、この――」
+
+@@message{"target":"message"}
+	あのゴリラは、しゃがみ込んで負け犬野郎に手を、
+
+@@soundfade{"time":250,"volume":0,"target":"Gonz_Action01"}
+//;EV▽▽▽
+//;bad_ev002
+//;※　イベントシーン　ゴンザレスとバクシー
+@@soundfade{"volume":0,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Gonz_Action02","volume":1,"file":"SE_Action_0012.mp3"}
+@@image{"file":"bad_ev002_prison03_02PM01_intro12.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@sound{"volume":0,"file":"BGM_21.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@message{"label":"バクシー","voiceFile":"baxy_0016.mp3","target":"message"}
+	「ふ、ふごっ……けお……」
+
+@@soundfade{"time":250,"volume":0,"target":"Gonz_Action02"}
+@@message{"label":"ゴンザレス","voiceFile":"gonz_0010.mp3","target":"message"}
+	「ほれ、遠慮せずに食えよ、このクソ犬が。
+	　ついでに床掃除しとけ、その口で……な！」
+
+//;SE:ドガ
+@@se{"playCount":0,"ambient":false,"id":"Gonz_Attack01","volume":0.7,"file":"SE_A5_13410.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"label":"バクシー","voiceFile":"baxy_0017.mp3","target":"message"}
+	「ふご……！　け、け……けお……」
+
+@@soundfade{"time":250,"volume":0,"target":"Gonz_Attack01"}
+	……ＧＤのゴリラは、あの男の頭をひっつかんで、床
+	のコンクリにたたきつけ、そのまま、タバコの火でも
+	消すようにして、汚穢に顔をねじ当てる。
+
+@@se{"playCount":0,"ambient":false,"id":"Gonz_Attack02","volume":0.7,"file":"SE_Action_0040.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+	何度も、コンクリに頭蓋と歯の当たる音が……。
+
+@@soundfade{"volume":0,"target":"Gonz_Attack02"}
+@@message{"label":"バクシー","voiceFile":"baxy_0018.mp3","target":"message"}
+	「う、うへぇ……う、う……く、ちゃ……」
+
+@@message{"faceFile":"","label":"囚人39","voiceFile":"","target":"message"}
+	「ハハーッハ！　うれしそうに食ってやがりますぜ」
+
+@@message{"faceFile":"","label":"囚人42","voiceFile":"","target":"message"}
+	「ハハッ、なにが味方殺しのマッド・バクシーだ。
+	　ホントの気違いになっちまっちゃ型なしだな！」
+
+@@message{"label":"ボブ","voiceFile":"bob_0011.mp3","target":"message"}
+	「へ、へへ！
+	　アニキ、もっとやっちまってくださいヨォ！」
+
+@@message{"label":"ゴンザレス","voiceFile":"gonz_0011.mp3","target":"message"}
+	「まったく、ヤクはてめえでやるもんじゃねえな。
+	　あれは売ってカネにする、もんだ」
+
+@@message{"label":"囚人43","target":"message"}
+	「全くですね、ボス。
+	　ハハ！　こんな……ヤクぶっこんで暴れるしか
+	　能のねえやつには、お似合いだ！」
+
+//;SE:蹴る
+
+@@se{"playCount":0,"ambient":false,"id":"Pri43_Kick01","volume":1,"file":"SE_Weapon_0013.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"target":"message"}
+	……床のゲロ溜りに、あの男の血が混じっていた。
+
+@@soundfade{"time":250,"volume":0,"target":"Pri43_Kick01"}
+@@se{"playCount":0,"ambient":false,"id":"Baxy_Udon01","volume":1,"file":"SE_A5_13417.mp3"}
+@@message{"target":"message"}
+	……それでも……。
+	……あのイカレ野郎は、ピチャピチャそれを……。
+
+@@soundfade{"time":250,"volume":0,"target":"Baxy_Udon01"}
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常
+@@else
+//回想
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+//;EVここまで▲▲▲
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

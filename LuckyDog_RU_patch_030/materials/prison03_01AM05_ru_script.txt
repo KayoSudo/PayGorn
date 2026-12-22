@@ -1,0 +1,355 @@
+//シーンID[ prison03_01AM05 ]
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	С отвращением смотрю,
+	как мужики дерутся за миски
+	и пускают суп по кругу.
+
+@@message{"target":"message"}
+	Отхожу туда,
+	где поменьше народу.
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+	И тут замечаю…
+
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"target":"image1","flipX":false,"x":800}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf05_circle01.png"}
+@@message{"target":"message"}
+	Всё-таки мой старший
+	и в тюрьме выделяется.
+	Мужчина в очках —
+
+@@message{"target":"message"}
+	на голову выше
+	остальных понурых зэков.
+	Не Лукино, конечно, но всё же.
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep2","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf05_circle01.png"}
+@@message{"target":"message"}
+	Иду к Бернардо,
+	который рассеянно стоит
+	на краю толпы.
+
+@@message{"target":"message"}
+	Даже хлеба в руках нет.
+
+@@message{"target":"message"}
+	Он у горы брёвен,
+	которые ждут, когда зэки
+	превратят их в шпалы.
+
+@@message{"target":"message"}
+	Стоит и будто
+	ничего не замечает…
+
+@@layervisible{"visible":false,"id":"message"}
+//;SE:いきなり肩を掴まれる
+@@se{"playCount":0,"ambient":false,"id":"Luchino_Catch1","volume":1,"file":"SE_LF_0013.mp3"}
+@@soundfade{"time":250,"volume":0,"target":"GianStep2"}
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+	Внезапно огромное ручище
+	хватает меня сзади за плечо.
+	Волосы на загривке дыбом.
+
+@@soundfade{"time":250,"volume":0,"target":"Luchino_Catch1"}
+	Оборачиваюсь…
+	Вернее, меня разворачивают.
+	Перед глазами —
+
+@@message{"target":"message"}
+	огромная чёрно-белая стена.
+
+//;↓ルキーノ登場、警戒してますが落ち着いて
+
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+	С нетронутым хлебом в руке
+	нависает надо мной
+	здоровяк — то ли Гог, то ли Магог.
+
+@@message{"target":"message"}
+	Дядюшка…
+	то есть господин Лукино.
+
+@@message{"faceFile":"04_fa_luchino_4_0_0_3_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0051.mp3","target":"message"}
+	«К Бернардо не подходи».
+
+@@message{"target":"message"}
+	Он стреляет взглядом
+	в сторону Бернардо,
+	потом смотрит на меня сверху.
+
+@@message{"target":"message"}
+	И в глазах, и в голосе
+	всё то же превосходство
+	старшего по рангу.
+
+@@message{"faceFile":"01_fa_gian_2_0_10_4_6_2_0.png","label":"Джан","voiceFile":"gian_0270.mp3","target":"message"}
+	«Не подходить?.. В каком смысле?..»
+
+@@message{"target":"message"}
+	Неужели…
+	раскол среди своих?..
+
+@@se{"playCount":0,"ambient":false,"id":"IvanStep1","volume":0.7,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	В голову лезет
+	совсем паршивая мысль.
+	А глаза, её ближайшие соседи,
+
+@@message{"target":"message"}
+	замечают фигуру,
+	которая выходит
+	из-за спины Лукино.
+
+@@soundfade{"time":500,"volume":0,"target":"IvanStep1"}
+//;↓イヴァン登場　ジャンの昇格でおもしろくねえ！風で
+//;～　イヴァンも、ジャンの幹部昇格＆敵の監視を気づいてます
+
+@@image{"file":"06_st_ivan_prison_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Иван. Господин капо
+	при виде меня сплёвывает
+	и растирает плевок подошвой.
+
+@@message{"target":"message"}
+	Милейшее приветствие.
+
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"target":"image1","flipX":false,"x":350}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+@@message{"faceFile":"04_fa_luchino_5_0_3_0_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0052.mp3","target":"message"}
+	«Всё идёт скверно. Одни плохие новости.
+	Хотя для тебя, похоже,
+	есть одна хорошая».
+
+//;イヴァンにとってのいいニュース:指令書が届かなかった→ジャン昇格はナシ♪
+@@image{"file":"06_st_ivan_prison_002.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_1_0_1_0_1_0.png","label":"Иван","voiceFile":"ivan_0070.mp3","target":"message"}
+	«Ха! Как знать.
+	Раз самой бумаги, самого приказа нет…»
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_2_1_0_0.png","label":"Джан","voiceFile":"gian_0271.mp3","target":"message"}
+	«Да о чём вы вообще?
+	И почему мне нельзя поговорить с Бернардо?..»
+
+@@message{"target":"message"}
+	С кислой миной
+	Иван отламывает кусок
+	от наполовину съеденного хлеба…
+
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_4_0_1_1_0_0_0.png","label":"Иван","voiceFile":"ivan_0071.mp3","target":"message"}
+	«Этот сушёный очкарик… Ха! Облажался.
+	Его связь с волей прихлопнули.
+	Теперь за ним следят».
+
+@@message{"target":"message"}
+	Что?! Облажался?
+	За ним следят?
+	Что случилось?..
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_4_0_0_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0053.mp3","target":"message"}
+	«Это распоряжение самого Бернардо.
+	Его подчинённый только что передал:
+	пока с ним не связываться».
+
+@@image{"file":"04_st_luchino_prison_003.png","y":-14,"target":"image1","flipX":false,"x":350}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_5_0_5_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0054.mp3","target":"message"}
+	«Раскрыли, что он получал приказы Семьи.
+	Сейчас подойдём к Бернардо —
+	нас всех вместе повяжут».
+
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Что?..
+	Раскрыли?..
+
+@@message{"target":"message"}
+	Чуть не смотрю на Бернардо,
+	но вспоминаю предупреждение
+	и сдерживаюсь.
+
+@@message{"target":"message"}
+	Через свидания с адвокатом
+	Бернардо держал связь
+	с нашей CR:5 на воле.
+
+@@message{"target":"message"}
+	И он… облажался?
+	Теперь под колпаком?..
+
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"04_st_luchino_prison_003.png","y":-14,"target":"image1","flipX":false,"x":350}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"04_fa_luchino_1_0_1_0_1.png","label":"Лукино","voiceFile":"luchino_0055.mp3","target":"message"}
+	«Бернардо пасут.
+	Надзиратели и люди GD следят издалека.
+	Подойдём к нему…»
+
+@@message{"faceFile":"04_fa_luchino_1_0_0_0_1.png","label":"Лукино","voiceFile":"luchino_0056.mp3","target":"message"}
+	«Только того и ждут, чтобы избить нас толпой».
+
+@@message{"faceFile":"06_fa_ivan_5_0_2_2_2_0_0.png","label":"Иван","voiceFile":"ivan_0072.mp3","target":"message"}
+	«Но пока очкарика толком не расспросим,
+	не узнаем, что утекло
+	и какой канал связи накрылся».
+
+@@image{"file":"06_st_ivan_prison_002.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_3_0_2_1_1_0_0.png","label":"Иван","voiceFile":"ivan_0073.mp3","target":"message"}
+	«Впрочем, нам в любом случае жопа. Ха!»
+
+@@message{"target":"message"}
+	Иван глумится,
+	словно его это не касается.
+
+@@message{"target":"message"}
+	А взгляд Лукино —
+	что бритвенное лезвие,
+	раскалённое над зажигалкой…
+
+@@message{"faceFile":"01_fa_gian_1_0_4_1_0_0_0.png","label":"Джан","voiceFile":"gian_0272.mp3","target":"message"}
+	«Слушайте… Можно спросить?»
+
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"target":"image1","flipX":false,"x":350}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	Лукино и Иван,
+	старшие по рангу…
+
+@@message{"target":"message"}
+	Чем-то вроде молчания
+	дают мне, рядовому,
+	разрешение продолжать.
+
+@@message{"target":"message"}
+	Подбираю слова…
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_0273.mp3","target":"message"}
+	«Бернардо облажался — это значит…
+	Он не смог получить то, что передавали с воли?
+	Что-то в этом роде?»
+
+@@image{"file":"06_st_ivan_prison_005.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	Оба начальника
+	так и излучают раздражение.
+	Лукино слегка кивает,
+
+@@message{"target":"message"}
+	Иван недовольно фыркает.
+	Понятно…
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"01_fa_gian_2_0_10_0_0_0_0.png","label":"Джан","voiceFile":"gian_0274.mp3","target":"message"}
+	«А вы знаете, что это было?
+	Что Бернардо не смог получить?»
+
+@@message{"faceFile":"04_fa_luchino_2_0_0_0_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0057.mp3","target":"message"}
+	«Хм…»
+
+@@message{"target":"message"}
+	Лукино смотрит неприязненно:
+	«Знаю, но тебе говорить
+	не собираюсь».
+
+@@message{"target":"message"}
+	И всё же…
+
+//;↓周りに聞かれないよう、抑えた感じで
+@@message{"faceFile":"04_fa_luchino_5_0_3_0_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0058.mp3","target":"message"}
+	«Нам, капо, заранее сообщили:
+	сегодня или около того должен прийти приказ».
+
+@@image{"file":"04_st_luchino_prison_003.png","y":-14,"target":"image1","flipX":false,"x":350}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_4_0_0_3_2_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0059.mp3","target":"message"}
+	«Получать его должен был Бернардо.
+	Разумеется, ведь он здесь старший.
+	Но приказ так и не дошёл…»
+
+@@image{"file":"06_st_ivan_prison_002.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_4_0_5_2_6_0_0.png","label":"Иван","voiceFile":"ivan_0074.mp3","target":"message"}
+	«Мало того что облажался,
+	так ещё и бандиты за него взялись.
+	Ха-ха! Хорошо быть старожилом, а?»
+
+@@message{"faceFile":"06_fa_ivan_3_0_8_1_1_0_0.png","label":"Иван","voiceFile":"ivan_0075.mp3","target":"message"}
+	«Я бы так накосячил — сразу пинка под зад.
+	Или на тот свет? Ха-ха! Как ни крути,
+	плану босса теперь крышка!»
+
+@@message{"target":"message"}
+	План босса?
+	Это ещё что?
+	Капо что-то знают?..
+
+@@message{"faceFile":"01_fa_gian_3_0_4_0_0_0_0.png","label":"Джан","voiceFile":"gian_0275.mp3","target":"message"}
+	«Ещё вопрос.
+	Вам известно содержание этого приказа?»
+
+@@image{"file":"04_st_luchino_prison_004.png","y":-14,"target":"image1","flipX":false,"x":350}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	Лукино опять хмурится:
+	«Знаю, но мне не нравится
+	твой тон».
+
+@@message{"target":"message"}
+	Потом вздыхает.
+
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"target":"image1","flipX":false,"x":350}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_2_0_4_2_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0060.mp3","target":"message"}
+	«Нет, не знаю».
+
+@@message{"faceFile":"04_fa_luchino_2_0_5_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0061.mp3","target":"message"}
+	«Но примерно догадываюсь.
+	Перед отправкой сюда, ещё под стражей,
+	связной кое на что намекнул».
+
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_5_0_1_2_2_0_0.png","label":"Иван","voiceFile":"ivan_0076.mp3","target":"message"}
+	«Бред собачий, вот что! Мне старпёры заранее
+	сообщили тайным письмом в тюрьму.
+	Доставить его стоило кучу бабок. Зря потратились».
+
+@@message{"target":"message"}
+	Ага…
+	Знают, но пока
+	со мной делиться не хотят.
+
+@@message{"target":"message"}
+	Оба держатся именно так.
+
+// →[prison03_01AM06:]
+@@sestop{}
+// END
