@@ -1,0 +1,135 @@
+//シーンID[ prison03_02PM01_intro08 ]
+
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"pan1","volume":0.5,"file":"SE_Action_0039.mp3"}
+@@message{"target":"message"}
+	俺が小さく手を叩いて合図をすると、ベルナルドと
+	ルキーノが頷いて通路を見張っていた兵隊たちに無
+	言で合図を送る。
+
+@@soundfade{"time":500,"volume":0,"target":"pan1"}
+@@message{"faceFile":"03_fa_bernardo_2_0_0_1_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0135.mp3","target":"message"}
+	「所内がこの有様では、こうやって全員で集まれるの
+	　も奇跡みたいなものだろうからね。お前が頼りだ」
+
+@@message{"faceFile":"04_fa_luchino_4_0_0_0_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0095.mp3","target":"message"}
+	「だな。しかし、こうなってくると――
+	　看守どもよりも、数が増えて調子に乗っている
+	　ＧＤのギャングどものほうが厄介だな」
+
+@@message{"faceFile":"05_fa_giulio_2_0_0_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0088.mp3","target":"message"}
+	「ジャンさん、指示を……待ってます」
+
+@@se{"playCount":0,"ambient":true,"id":"CR5_Step01","volume":0.75,"file":"SE_Footstep_0054.mp3"}
+	ジュリオの言葉が合図になって、俺たちは臭い泥道の
+	中を動き出す。
+
+@@message{"faceFile":"01_fa_gian_1_0_10_1_3_0_0.png","label":"ジャン","voiceFile":"gian_0354.mp3","target":"message"}
+	「おうよ。あとは……。
+	　俺は、なるべくうまいこと立ちまわってあんたら全員
+	　となるべくツラあわせるようにはしてみるケド……」
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0355.mp3","target":"message"}
+	「とりあえず――そう。
+	　みんな、１週間、こらえてくれ」
+
+@@message{"target":"message"}
+	俺はさしたるプランも確信もないままだったが――
+	ピシっと指を一本立てて、脱獄までの日程らしきもの
+	を幹部たちに伝える。
+
+@@message{"target":"message"}
+	その指と、１週間という言葉に……。
+	男たちの目と顔に、驚愕やら不安やら、希望や度胸やら。
+	様々の感情が幹線道路の車みたいに流れていった。
+
+@@message{"faceFile":"03_fa_bernardo_3_0_3_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0136.mp3","target":"message"}
+	「……わかった。組の方にも、なるべく早くそれを伝え
+	　るようにして、支援を要請するよ。
+	　このくそったれた塀の外にでられたら後は任せてくれ」
+
+@@message{"faceFile":"06_fa_ivan_4_0_2_3_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0118.mp3","target":"message"}
+	「ふん、まあまあ現実味のある数字、だな」
+
+@@message{"faceFile":"04_fa_luchino_5_0_4_0_3_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0096.mp3","target":"message"}
+	「期待してるぜ。何かあったら連絡をくれ」
+
+@@message{"target":"message"}
+	幹部たちは、全員がバラバラの方に動き――
+	雨と泥で汚れた材木の山、その隙間の通路へと、
+	来たときと同じようにバラバラに進む。
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+	……さあて。まずは広場に戻って――
+
+@@message{"target":"message"}
+	脱獄名人、ラッキードッグ・ジャンカルロの手番、
+	キッチリ回してやるとすっか……！
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"volume":0,"time":1500}
+@@soundfade{"time":1000,"volume":0,"target":"CR5_Step01"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image3","flipX":false,"x":480}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+@@image{"file":"06_st_ivan_prison_004.png","y":-14,"target":"image3","flipX":false,"x":480}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_1_0_2_1_1_1.png","label":"イヴァン","voiceFile":"ivan_0119.mp3","target":"message"}
+	「……ン？　おい、おいおいおい、おめえ。
+	　おい、ナイフ使い！」
+
+//;SE:足を止める
+@@message{"faceFile":"06_fa_ivan_2_0_0_0_0_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0120.mp3","target":"message"}
+	「それ！　その役員のジジイどもからのクソッタレた手紙、
+	　きっちり処分しとけよな！　そんなモンからアシが
+	　ついたらやってらんねえからな」
+
+@@message{"faceFile":"05_fa_giulio_1_0_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0089.mp3","target":"message"}
+	「わかって、いる」
+
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"target":"image3","flipX":false,"x":480}
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"03_fa_bernardo_1_0_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0137.mp3","target":"message"}
+	「その書面にも、読んだらすみやかに処分しろと指示
+	　があったな、ジュリオ。
+	　なるべく早く、見つからないよう――慎重に、な」
+
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	男たちが行ってしまうと――
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	ジュリオは、シャツの内側に隠したボンドーネからの
+	秘密書簡を、そうっと生地の上から撫でた。
+	――言われなくても、わかっていた。
+
+@@message{"target":"message"}
+	本来なら、ここに来る前に処分しておくはずのもの。
+	仲間であろうと、他人には見せない性質の書類――
+	それをジュリオは……。
+
+@@message{"target":"message"}
+	凍えた身体で、そこだけが温かいかのような手つきで
+	おさえたまま……しばらく、動かずに、いた。
+	そして、唇だけが震えるように小さく動く。
+
+@@message{"faceFile":"05_fa_giulio_3_0_0_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0090.mp3","target":"message"}
+	「……ジャン、さんのことが書いてある――
+	　……ジャン、さん――」
+
+//;ここまで
+// →[prison03_02PM01_intro09:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

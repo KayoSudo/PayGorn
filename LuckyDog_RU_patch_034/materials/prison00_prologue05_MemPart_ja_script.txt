@@ -1,0 +1,175 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG01_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_06.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG01_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+@@message{"target":"message"}
+	何が“来た”のか――
+	そいつの姿を見なくても、俺はわかっていた。
+	俺は隠せないうんざり感の中でパンをかじる。
+
+@@message{"target":"message"}
+	そこに、
+
+//;EV▽▽▽
+//;bad_ev016
+//;SE:テーブルを蹴る
+//;イヴァン囚人服　登場
+//;↓生意気なジャンにイラッ＆周りの下っぱに見せつける雰囲気で
+@@se{"playCount":0,"ambient":false,"id":"Ivan_Kick","volume":1,"file":"SE_Action_0012.mp3"}
+@@sound{"volume":1,"file":"BGM_02.mp3"}
+@@image{"file":"bad_ev016_prison00_prologue05.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"label":"イヴァン","voiceFile":"ivan_0001.mp3","target":"message"}
+	「おい、てめえこの野郎……」
+
+@@soundfade{"time":250,"volume":0,"target":"Ivan_Kick"}
+	そこに現れたのは……周囲の善良な囚人を無言で追い
+	散らした、いわゆるコワモテのそいつは――
+
+@@sestop{"id":"Ivan_Kick"}
+	朝メシのトレイは持っていない――
+	この男は……ここマジソン刑務所では新入りだが、
+	組織、ＣＲ：５じゃ俺より格上の……そう。
+
+@@message{"target":"message"}
+	例の、一斉逮捕事件のときにパクられたオマヌケさん。
+	ＣＲ：５の幹部の中じゃいちばん若くて下位の――
+	だが、ヒラの俺からすりゃ幹部サマ神サマ。
+
+@@message{"target":"message"}
+	いわゆるオジキとか兄貴とか隊長とか呼ばなくてはな
+	らない格上の男、幹部のフィオーレ……。
+
+@@message{"target":"message"}
+	イヴァン？・フィオーレ……だったかな？
+	そうだ。たぶん。たしか。
+
+@@message{"label":"ジャン","voiceFile":"gian_0013.mp3","target":"message"}
+	「……あんまハデにぶちあげんなって。
+	　看守に見つかったらあとがうるせーだろ」
+
+@@message{"label":"イヴァン","voiceFile":"ivan_0002.mp3","target":"message"}
+	「ハッ、ムショじゃ先輩面かよこの犬っころ」
+
+@@message{"target":"message"}
+	俺より年下のこの幹部様……イヴァンは、立ったまま
+	ケンカしてる雄猫みたいな顔になって俺を見下ろして、
+	いた。
+
+//;EVここまで▲▲▲
+@@image{"file":"BG01_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image1","flipX":false,"x":680}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_1_0_0_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0003.mp3","target":"message"}
+	「おい、てめえ。幹部の俺に、挨拶はどうしたよ？
+	　シカトしやがって、いい度胸じゃねえか」
+
+//;↓最初の挨拶は、キラッ☆という、元気な雰囲気でお願いいたします
+@@message{"faceFile":"01_fa_gian_2_0_8_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0014.mp3","target":"message"}
+	「おはよーございまーす☆
+	　――挨拶は心のオアシス。人権委員会の提供でした」
+
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"target":"image1","flipX":false,"x":680}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"06_fa_ivan_1_0_2_1_1_0.png","label":"イヴァン","voiceFile":"ivan_0004.mp3","target":"message"}
+	「……ッ！　なめてんのか、この、クソッたれ。
+	　てめえ、さっき俺が食堂に来たときにこっちチラ
+	　チラ見てただろ！　なんでソンとき挨拶しねえ！」
+
+@@message{"faceFile":"01_fa_gian_1_0_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_0015.mp3","target":"message"}
+	「なんで見る必要があるんですか。
+	　……って、座れよ。看守がコッチ見てんだって」
+
+@@message{"faceFile":"06_fa_ivan_2_0_5_0_0_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0005.mp3","target":"message"}
+	「この野郎、しかもタメ口かよ……！　クソ！」
+
+//;SE:座る。どかっ
+
+@@image{"file":"BG01_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"Ivan_SitDown","volume":0.3,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":3,"type":"shake2small","time":250,"x":3}
+@@message{"target":"message"}
+	イヴァンは、背後に朝メシのトレイを持った無表情
+	の若い囚人（ＣＲ：５の刺青入り）を立たせたまま、
+	どっかり俺の向かい側にケツを沈め、身を乗り出す。
+
+@@soundfade{"time":250,"volume":0,"target":"Ivan_SitDown"}
+@@message{"faceFile":"06_fa_ivan_2_0_3_0_0_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0006.mp3","target":"message"}
+	「この犬っころが、ナメやがってクソ！
+	　今日こそ、礼儀っていうやつをたっぷり教えて
+	　やらねえとな！　おい、ツラ貸せ、この野郎」
+
+@@sestop{"id":"Ivan_SitDown"}
+@@message{"faceFile":"01_fa_gian_1_0_0_5_0_0_0.png","label":"ジャン","voiceFile":"gian_0016.mp3","target":"message"}
+	「ツラ貸すのはいいけど……。
+	　イヴァン……あんたさぁ。このムショで、看守の
+	　目につかない場所。もう知ってんのかい？」
+
+@@message{"faceFile":"06_fa_ivan_3_0_3_2_3_1_0.png","label":"イヴァン","voiceFile":"ivan_0007.mp3","target":"message"}
+	「……ぐ……！　ンな、もん――」
+
+@@message{"target":"message"}
+	わかりやすい。絶対こいつ、ポーカーとか弱い。
+	俺をボコりたくても、ここでやったら仲良く懲罰。
+	そしてテキトーな物陰の場所もまだ知らない……。
+
+@@message{"target":"message"}
+	そんな、マフィアの幹部としては絶対的な格上だが
+	このムショではまだゲイキャット、いわゆる新人の
+	イヴァンを前に俺は……気付かれないよう、ため息。
+
+@@message{"target":"message"}
+	……しっかし、イヴァン。こいつが幹部かあ。
+	俺がまだデイバンでチンピラ兵隊してた頃……そう。
+	２、３年前か……その頃はこいつもヒラだったはず。
+
+@@message{"target":"message"}
+	こいつは、見かけによらず世渡りが上手いし爺受けも
+	よくて（そのあたり俺と評価が似ているのも何か嫌）
+	シノギのほうも、けっこうなやり手らしい。
+
+@@message{"target":"message"}
+	しかし……この、なんというかねぇ。
+
+@@message{"faceFile":"06_fa_ivan_4_0_0_1_2_0_0.png","label":"イヴァン","voiceFile":"ivan_0008.mp3","target":"message"}
+	「ンだあ？　なにブツブツ言ってやがるこの！」
+
+@@message{"faceFile":"01_fa_gian_1_0_0_0_3_0_0.png","label":"ジャン","voiceFile":"gian_0017.mp3","target":"message"}
+	「あ、いや。なんか、耳鳴りが……」
+
+@@message{"target":"message"}
+	ああ……。あと半年、おとなしくこのムショでお気楽
+	ライフを送ってからデイバンに戻ろうかと思ってたら。
+	まさか、こんなうぜーのまでマジソンに来るとは。
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

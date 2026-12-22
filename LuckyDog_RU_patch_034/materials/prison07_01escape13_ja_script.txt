@@ -1,0 +1,280 @@
+//シーンID[ prison07_01escape13 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;※　～ジャンが探していたはずのジュリオは別の場所で……なシーンです。
+//;画面・演出は　ジュリオを捜索するジャンなどから
+//;背景:刑務所/運動場（夜、消灯）
+//;演出は、刑務所の暴動
+@@se{"playCount":0,"ambient":false,"id":"Bom","volume":0.3,"file":"SE_DSSE0008.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Riot_Voice03","volume":0,"file":"SE_Ambient_0087.mp3"}
+@@soundfade{"time":1500,"volume":0.05,"target":"Riot_Voice03"}
+@@image{"file":"BG01_12_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"GiulioStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@message{"target":"message"}
+	遠くから響いてきた荒れ狂った囚人たちの怒声と、
+	何かの破壊音――
+
+@@message{"target":"message"}
+	看守たちに取り囲まれるようにして歩まされていた、
+	ジュリオ・ディ・ボンドーネはその歩を、止めた。
+	――そして。
+
+@@soundfade{"time":500,"volume":0,"target":"GiulioStep1"}
+@@message{"target":"message"}
+	かすかに首を動かし、音のした方に双眸を向ける。
+
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_1_0_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0145.mp3","target":"message"}
+	「……暴動――か……？」
+
+@@message{"target":"message"}
+	ボソリ、彼にしか聞こえないような声で唇を震わせた
+	ジュリオに、いきなり立ち止まった彼に、
+
+//;↓かなりヤバゲな事態に焦り＆ビビリな弁護士と看守
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「え？　ど、どうしました、その――」
+
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@message{"faceFile":"","label":"看守Ｇ","voiceFile":"","target":"message"}
+	「おい、いきなり止まるな！　歩け、早く！」
+
+//;↓ジャンさん以外、仲間以外のことなので……
+@@message{"faceFile":"05_fa_giulio_1_0_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0146.mp3","target":"message"}
+	「――……脱獄、しているのか、連中」
+
+@@message{"faceFile":"","label":"看守Ｇ","voiceFile":"","target":"message"}
+	「なんだぁ？　てめ……アンタには関係ない！
+	　さっさと進め、でないと……」
+
+@@message{"label":"顧問弁護士","target":"message"}
+	「ま、待て、暴力はよせ。
+	　その……坊っちゃん、ここは危険です。
+	　早くあちらの建物へ――早く、ここは……！」
+
+@@message{"faceFile":"05_fa_giulio_1_0_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0147.mp3","target":"message"}
+	「俺の……移送のことは――」
+
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「は……はい？」
+
+@@message{"faceFile":"05_fa_giulio_1_0_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0148.mp3","target":"message"}
+	「このことは、ちゃんと伝えてある、のだろうな。
+	　この、移送のことは……」
+
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「は、はい、その……。しかし――
+	　この騒ぎです、その……お仲間の、えっと。
+	　デル・モンテ氏が見つかるかどうか」
+
+@@image{"file":"05_st_giulio_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_1_0_1_0_1.png","label":"ジュリオ","voiceFile":"giulio_0149.mp3","target":"message"}
+	「……このことが伝わっていないのなら――
+	　俺は、この刑務所から動かない。
+	　さっきも、言ったはずだ」
+
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「しっ、しかし、これはあのお方の命令……」
+
+@@image{"file":"05_st_giulio_prison_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_1_0_1_0_2.png","label":"ジュリオ","voiceFile":"giulio_0150.mp3","target":"message"}
+	「……ッ――」
+
+@@message{"faceFile":"","label":"看守Ｇ","voiceFile":"","target":"message"}
+	「おい、何をさっきから……！」
+
+@@message{"target":"message"}
+	そのとき、だった。
+
+@@message{"target":"message"}
+	しびれを切らした看守が、警棒を手にしてジュリオの
+	高い位置にあるあごに突きつけようとした、そして。
+	ジュリオの目が、かすかに細くなった、とき。
+
+//;SE:暴動のわめき声　怒声
+@@soundfade{"time":1000,"volume":0.2,"target":"Riot_Voice03"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"囚人77","voiceFile":"","target":"message"}
+	「……やっちまえええ！」
+
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「う、うわ、なんだね……！？」
+
+//;SE:車横転、爆発
+
+@@se{"playCount":0,"ambient":false,"id":"bomb1","volume":0.3,"file":"SE_Vehicle_0026.mp3"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"frame.png"}
+@@se{"playCount":0,"ambient":false,"id":"fire1","volume":0.5,"file":"SE_Ambient_0025.mp3"}
+	ジュリオしか、気づいていなかった方向で――
+	暗闇の向こうで、いきなり火の手が上がった。
+	爆音、そして赤黒い炎が浮かび上がらせたのは……。
+
+@@soundfade{"time":500,"volume":0,"target":"bomb1"}
+	刑務所の駐車場の、一角だった。
+	そこに上がった火の手は、囚人たちが横転させ火を放っ
+	たトラック、そして警備用の車、その爆発だった。
+
+@@soundfade{"time":500,"volume":0,"target":"fire1"}
+@@message{"faceFile":"","label":"囚人78","voiceFile":"","target":"message"}
+	「……あそこにいるぞ！！　ぶっころせええ！」
+
+@@se{"playCount":0,"ambient":true,"id":"Pri_Step1","volume":0.5,"file":"SE_Footstep_0005.mp3"}
+@@soundfade{"time":1000,"volume":0.35,"target":"Riot_Voice03"}
+	車を壊し、ガソリンのかがり火を燃え上がらせた囚人
+	たちが吠え、叫んで――看守と、そして連行されるジュ
+	リオの姿を見てなだれを打って、走る。
+
+@@soundfade{"time":1000,"volume":0,"target":"Pri_Step1"}
+@@image{"file":"BG01_12_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"star","time":250,"x":8}
+@@message{"faceFile":"","label":"看守Ｇ","voiceFile":"","target":"message"}
+	「う、うわ……！　わ、わあああ！」
+
+//;SE:逃げる看守
+@@se{"playCount":0,"ambient":true,"id":"Guard_RunAway1","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@soundfade{"time":3000,"volume":0,"target":"Guard_RunAway1"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「お、おい！　君待ちたまえ……！
+	　あ、あわ、わ……！　坊っちゃん……！」
+
+//;↓暴力と血の臭いに、じわっと狂気テンションＵＰ
+@@message{"faceFile":"05_fa_giulio_5_0_2_1_0_0_0_1_0.png","label":"ジュリオ","voiceFile":"giulio_0151.mp3","target":"message"}
+	「――……。……ふ、フ、っ……」
+
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「にげ、逃げてください、逃げないと！
+	　ひ……ひ！　ひいい……！」
+
+@@sestop{"id":"Guard_RunAway1"}
+	なだれを打って押し寄せてくる囚人たちの群れを前に、
+	ぎりぎり踏みとどまっていた弁護士は――
+	雇い主の御曹司を見捨てて、背を向け逃げ出した。
+
+@@se{"playCount":0,"ambient":false,"id":"Bengo_RunAway1","volume":1,"file":"SE_Footstep_0046.mp3"}
+@@soundfade{"time":3000,"volume":0,"target":"Bengo_RunAway1"}
+	だが――
+	ジュリオは、手錠をされたまま、何かの木か石のよう
+	に微動だにせず、立っていた。
+
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「た、助け――」
+
+@@layervisible{"visible":false,"id":"message"}
+//;SE:離れた場所で、見張り台からのマシンガン掃射　弾がかすめる
+//;↓即死
+@@se{"playCount":0,"ambient":true,"id":"MachineGun1","volume":0.35,"file":"SE_Weapon_0004.mp3"}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@se{"playCount":0,"ambient":false,"id":"Bullet_path01","volume":1,"file":"SE_DSSE0013.mp3"}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"Bengo_Hit01","volume":1,"file":"SE_A5_13393.mp3"}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"Bullet_path02","volume":1,"file":"SE_DSSE0011.mp3"}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"Bengo_Hit02","volume":1,"file":"SE_A5_13410.mp3"}
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「……ギ、ぐあ……！」
+
+@@soundfade{"time":250,"volume":0,"target":"Bengo_Hit"}
+@@se{"playCount":0,"ambient":false,"id":"Bullet_path03","volume":1,"file":"SE_DSSE0012.mp3"}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"Pri78_Hit","volume":1,"file":"SE_ld1_00083.mp3"}
+@@message{"faceFile":"","label":"囚人78","voiceFile":"","target":"message"}
+	「く、クソおおお！　どこか……グガ！」
+
+@@soundfade{"time":250,"volume":0,"target":"Pri78_Hit"}
+//;SE:囚人たち　悲鳴、絶叫　マシンガン
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":250,"volume":0,"target":"MachineGun1"}
+@@se{"playCount":0,"ambient":false,"id":"Bullet_path04","volume":1,"file":"SE_DSSE0013.mp3"}
+@@message{"faceFile":"05_fa_giulio_5_0_0_1_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0152.mp3","target":"message"}
+	「……。撃った、か」
+
+@@message{"target":"message"}
+	ジュリオの目が、火災の煙でけぶっていた遠くの暗い
+	夜空に、ツと動いた。
+	そびえる刑務所の外壁、そこから突き出す監視塔。
+
+@@soundfade{"time":250,"volume":0,"target":"Bullet_path01"}
+@@soundfade{"time":250,"volume":0,"target":"Bullet_path02"}
+@@soundfade{"time":250,"volume":0,"target":"Bullet_path03"}
+@@soundfade{"time":250,"volume":0,"target":"Bullet_path04"}
+//;SE:軍用マシンガン
+@@se{"playCount":0,"ambient":true,"id":"MachineGun2","volume":0.4,"file":"SE_Weapon_0004.mp3"}
+@@colorflush{"color":4093640703,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":4093640703,"time":50,"postTime":25,"preTime":25}
+@@message{"target":"message"}
+	その監視塔から、フラッシュのような銃火が弾ける。
+	州兵たちが、暴徒と化した囚人たちに引き金を――
+	マシンガンから弾丸の雨を容赦なくばらまいていた。
+
+@@se{"playCount":0,"ambient":false,"id":"Pri_death01","volume":0.75,"file":"SE_A5_13416.mp3"}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@message{"target":"message"}
+	強力な軍用マシンガンの弾雨は、見えないギロチンの
+	ように夜の闇を、囚人たちをなぎ払い、引き裂いてゆ
+	く。絶叫と悲鳴がほとばしり、途切れ……。
+
+@@soundfade{"time":250,"volume":0,"target":"Pri_death01"}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@message{"faceFile":"","label":"看守Ｇ","voiceFile":"","target":"message"}
+	「わ、うあ……！　やめ、やめさせろ……！
+	　みんな死んじまうぞ！　く、うわわ！
+	　こっちまで弾が……！」
+
+@@se{"playCount":0,"ambient":false,"id":"Guard_death01","volume":0.75,"file":"SE_Weapon_0047.mp3"}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@message{"target":"message"}
+	どんな命令を受けたのか、あるいは勝手に撃ったか。
+	素人同然の州兵たちは、闇の中で動いているすべての
+	ものに銃口をむけ、引き金を引く。
+
+@@layervisible{"visible":false,"id":"message"}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@soundfade{"time":250,"volume":0,"target":"Guard_death01"}
+@@soundfade{"time":250,"volume":0,"target":"MachineGun2"}
+@@wait{"force":false,"time":500}
+@@sestop{"id":"Bom"}
+@@sestop{"id":"GiulioStep1"}
+@@sestop{"id":"bomb1"}
+@@sestop{"id":"fire1"}
+@@sestop{"id":"Pri_Step1"}
+@@sestop{"id":"Guard_RunAway1"}
+@@sestop{"id":"Bengo_RunAway1"}
+@@sestop{"id":"MachineGun1"}
+@@sestop{"id":"Bullet_path01"}
+@@sestop{"id":"Bengo_Hit01"}
+@@sestop{"id":"Bullet_path02"}
+@@sestop{"id":"Bengo_Hit02"}
+@@sestop{"id":"Bengo_Hit"}
+@@sestop{"id":"Bullet_path03"}
+@@sestop{"id":"Pri78_Hit"}
+@@sestop{"id":"Bullet_path04"}
+@@sestop{"id":"MachineGun2"}
+@@sestop{"id":"Pri_death01"}
+@@sestop{"id":"Guard_death01"}
+// →[prison07_01escape14:]
+// END

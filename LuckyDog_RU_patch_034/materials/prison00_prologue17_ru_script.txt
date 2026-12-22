@@ -1,0 +1,187 @@
+//シーンID[ prison00_prologue17 ]
+
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":1,"file":"BGM_gt18.mp3"}
+	А, это же задняя сторона…
+
+@@message{"target":"message"}
+	Вот чёрт, я и сам уже
+	совсем растерялся.
+	Только сейчас вспомнил, глядя наружу:
+
+@@message{"target":"message"}
+	окна моей камеры
+	и всего этого ряда
+	выходят на задний двор.
+
+@@message{"target":"message"}
+	Там площадка, где зэки гуляют
+	и работают под открытым небом.
+
+@@message{"target":"message"}
+	Я знал: туда проложена одноколейка
+	для подвоза материалов.
+	И здоровенные ворота для поездов есть.
+
+@@message{"target":"message"}
+	Но чтобы ими пользовались…
+	Сколько лет я в Мэдисоне,
+	а такое вижу впервые.
+
+@@message{"target":"message"}
+	Да ещё и среди ночи…
+
+@@message{"target":"message"}
+	Не могу оторвать глаз
+	от паровоза, возникшего из темноты.
+	Но руки больше не держат.
+
+@@message{"target":"message"}
+	Приходится спуститься на пол.
+	Простыню оставляю висеть.
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Down","volume":1,"file":"SE_LF_0014.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Gian_TouchDown","volume":0.65,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":6,"type":"shake2small","time":250,"x":6}
+@@wait{"force":false,"time":500}
+//;SE:刑務所内ざわめき、大きめ　騒ぎ
+// ▼内蔵SEコマンドが作動するまで待つ必要あり
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1500,"volume":0.3,"target":"AMB_ZAW01"}
+@@message{"faceFile":"","label":"Заключённый 3","voiceFile":"","target":"message"}
+	«Этап, что ли, среди ночи?!
+	Эй, надзиратель!»
+
+@@soundfade{"time":250,"volume":0,"target":"Gian_Down"}
+@@soundfade{"time":250,"volume":0,"target":"Gian_TouchDown"}
+	Всё громче шумят зэки.
+	Тревога разрастается в переполох.
+
+@@message{"target":"message"}
+	Плохо дело.
+	Сейчас бунт начнётся…
+
+@@message{"target":"message"}
+	Растираю онемевшие руки
+	и оглядываюсь.
+	Глаза понемногу привыкают к темноте.
+
+@@message{"target":"message"}
+	По ту сторону решётки,
+	через коридор, — ряд камер…
+
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@se{"playCount":0,"ambient":false,"id":"Truck01","volume":0.4,"file":"SE_Vehicle_0037.mp3"}
+@@message{"target":"message"}
+	Вижу зэков,
+	вцепившихся в прутья.
+	Слышу их вопли.
+
+@@message{"target":"message"}
+	И за ними —
+	ещё какой-то грохот.
+
+@@message{"faceFile":"","label":"Заключённый 4","voiceFile":"","target":"message"}
+	«Грузовики…
+	Машины въезжают!»
+
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Грузовики?
+	А поезд, который я только что видел?..
+
+@@message{"target":"message"}
+	Снова мучаю мышцы рук,
+	лезу по простыне
+	и цепляюсь за край окна.
+
+@@message{"target":"message"}
+	И вижу…
+
+@@soundfade{"time":750,"volume":0,"target":"AMB_ZAW01"}
+@@soundfade{"time":750,"volume":0,"target":"Truck01"}
+@@se{"playCount":0,"ambient":false,"id":"Guard_Whistle01","volume":0.3,"file":"SE_B3_17586.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+	Паровоз стоит на запасном пути.
+	Из крытых товарных вагонов
+	выгоняют мужчин — словно скот.
+
+@@sestop{"id":"AMB_ZAW01"}
+@@sestop{"id":"Truck01"}
+@@soundfade{"time":250,"volume":0,"target":"Guard_Whistle01"}
+@@se{"playCount":0,"ambient":false,"id":"Guard_Whistle02","volume":0.3,"file":"SE_B3_17587.mp3"}
+	Все в грязной тюремной робе.
+	Но узор на ней у некоторых другой.
+
+@@message{"target":"message"}
+	Значит, их привезли целой толпой
+	из какой-то тюрьмы в другом штате.
+
+@@message{"target":"message"}
+	Рядом — надзиратели с дробовиками.
+	Под свистки и крики,
+	под удары прикладов людей строят в ряды.
+
+@@soundfade{"time":500,"volume":0,"target":"Guard_Whistle02"}
+	Без цепей…
+
+@@message{"target":"message"}
+	Из судов и следственных тюрем
+	заключённых обычно привозят
+	в наручниках, скованных цепями.
+
+@@message{"target":"message"}
+	А у этих новеньких
+	у всех руки свободны.
+
+//;SE:機関車、蒸気　鉄の大型ゲートが動く
+
+@@se{"playCount":0,"ambient":false,"id":"Steam01","volume":0.25,"file":"SE_S291-70.mp3"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":2000,"volume":0,"target":"Steam01"}
+@@screeneffect{"y":6,"type":"shake2small","time":250,"x":6}
+	Чёрт, руки опять устали…
+	Слабак.
+	Смотрю на огромные железные ворота.
+
+@@message{"target":"message"}
+	Механизм уже начал их закрывать.
+	Паровоз остаётся внутри.
+
+@@se{"playCount":0,"ambient":false,"id":"Gate_Close01","volume":0.6,"file":"SE_A5_07207.mp3"}
+	Огромная чёрная железная плита
+	медленно отсекает вольный мир,
+	куда уходят рельсы.
+
+@@message{"target":"message"}
+	Так вот что я слышал во сне…
+	Звук этих ворот.
+
+@@soundfade{"time":2500,"volume":0,"target":"Gate_Close01"}
+@@soundfade{"volume":0,"time":1500}
+	И тут…
+
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__prison00_prologue17_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+// END

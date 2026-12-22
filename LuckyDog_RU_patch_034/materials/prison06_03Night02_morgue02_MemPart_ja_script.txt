@@ -1,0 +1,202 @@
+//回想パート
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1500}
+@@se{"playCount":0,"ambient":true,"id":"AMB_Fly01","volume":0,"file":"SE_A5_11356.mp3"}
+@@soundfade{"time":1000,"volume":0.2,"target":"AMB_Fly01"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"target":"EFF2","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_01_black_filter.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;監獄編　ラスト展開
+/;最初は閉じ込められたジャンの黒堕ちイメージ風な演出など？
+@@message{"target":"message"}
+	真っ暗で――
+
+@@message{"target":"message"}
+	何も見えない。
+	俺の目は、開いても、閉じてもまったく同じ。
+
+@@se{"playCount":0,"ambient":false,"id":"Fly_on01","volume":0.7,"file":"SE_A5_11358.mp3"}
+	そのかわりに、耳と鼻、口、顔の周り。
+	そう、視覚以外は猛烈に傷めつけられていたこの暗闇
+	の中で、俺は……。
+
+//;SE:ハエの大群　～不快なくらいのリピート？
+@@se{"playCount":0,"ambient":false,"id":"Fly_Away01","volume":1,"file":"SE_RBSE_0252.mp3"}
+@@soundfade{"time":250,"volume":0,"target":"Fly_on01"}
+@@se{"playCount":0,"ambient":false,"id":"Fly_on02","volume":0.7,"file":"SE_A5_11358.mp3"}
+	手を動かして、顔のまわりを払う。
+	だが、それはまったく意味が……ない。
+	そう、この暗闇に充満する腐臭と同じで……。
+
+@@soundfade{"time":500,"volume":0,"target":"Fly_Away01"}
+	この闇の中の空気には、火事の煙や何かの毒ガスのよ
+	うに喉と鼻を刺し、ゆっくりと腐らせるような悪臭、
+	腐臭がねっとりと漂っていた。
+
+@@message{"target":"message"}
+	その暗闇の中、ワンワンと音を立てて――
+
+@@soundfade{"time":1000,"volume":0.2,"target":"AMB_Fly01"}
+	突風の中で、砂粒が飛んできて打ち付けられるような
+	勢いで……俺の顔と、髪と、そして服から出ている手
+	と首のあたりは、ひっきりなしにハエに集られる。
+
+@@message{"target":"message"}
+	この死体安置所で何日もぶっ通しのパーティーを楽し
+	んでいるハエどもは、まだ生きて、立っている俺の身
+	体にも容赦なく集ってきていた。
+
+@@message{"target":"message"}
+	ほうっておくと、髪の毛に潜り込んで、そして口や目、
+	鼻や耳の穴に潜り込もうとしてくる。
+	叩き潰すと、ゾッとするほどの悪臭がはじけ飛ぶ。
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":500,"volume":0,"target":"Fly_on02"}
+@@se{"playCount":0,"ambient":false,"id":"GianStep01","volume":0.6,"file":"SE_RBSE_0262.mp3"}
+@@message{"target":"message"}
+	俺は、数歩、歩いて……。
+
+@@soundfade{"time":250,"volume":0,"target":"GianStep01"}
+@@se{"playCount":0,"ambient":false,"id":"GianStep02","volume":0.6,"file":"SE_RBSE_0261.mp3"}
+@@message{"target":"message"}
+	俺を閉じ込めたスチールの扉の方へと手を伸ばしてよ
+	ろよろ進み、そして――
+
+@@soundfade{"time":250,"volume":0,"target":"GianStep02"}
+//;SE:ドテ　（死体を蹴り、踏みつける）
+//;SE:ガシャン　（鉄パイプストレッチャーにぶつかる
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Kick01","volume":0.6,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	床に転がされていた死体を蹴ってしまい、あわててよ
+	ろめいた手がどこかにあった死体を乗せる台車にひど
+	くぶつかって……。
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Kick01"}
+	……俺は、頭を抱えてうずくまる。
+
+@@message{"target":"message"}
+	……こんな、腐った死体だらけの穴蔵に、真っ暗闇の
+	中に閉じ込められ……死体の肉を食って太ったハエの
+	群れに集られ……。
+
+@@message{"target":"message"}
+	……俺はうずくまったまま……自分の中に……
+	カラダの奥に隠れるくらいに背中を、首を丸めて……
+	固く……小さく……。
+
+//;EV▽▽▽
+//;bad_ev008
+@@se{"playCount":0,"ambient":true,"id":"AMB_Horror01","volume":0,"file":"SE_A5_15462.mp3"}
+@@soundfade{"time":1000,"volume":0.5,"target":"AMB_Horror01"}
+@@image{"file":"bad_ev008_prison06_03Night02_morgue02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+	……看守のやつが、いつ来るのかもわからない。
+	……俺がここに閉じ込められて、どれくらい経つのか。
+	……あとどれくらいでここから出されるか――
+
+@@message{"target":"message"}
+	……わからない。
+
+@@message{"target":"message"}
+	真っ暗で真っ黒で……何も見えない。
+	まるで、うず高く積まれた死体の群れの中にいるよう
+	な……そんな、錯覚すら覚える。
+
+@@message{"target":"message"}
+	暗い中で、汚く臭い虫の群れと悪臭に怯え痛めつけら
+	れながら、俺は…………。
+
+@@message{"target":"message"}
+	アタマの中のヒューズが、恐怖と、そしてこの世界へ
+	の憎悪で吹っ飛びそうになっているのを感じて、そし
+	て何も考えないようにして……ただ、
+
+@@message{"target":"message"}
+	声になってない悲鳴を漏らしながら、髪の毛や顔のそ
+	こら中に潜り込もうとする虫を、払い続ける。
+	……暗闇の中で、ずっと――
+
+@@message{"target":"message"}
+	……俺は…………。もしかしたら――
+
+@@message{"target":"message"}
+	……ああ、かんがえたくない、考えたくない……。
+
+@@message{"target":"message"}
+	……ああああああ。もしかして俺は……。
+
+@@message{"target":"message"}
+	……さっき、誰かといっしょに殺されて……。
+	……そうだった、誰かが死んで、俺も死んで……。
+	……あああ、いやだ、嫌だ、いやだ……。
+
+@@message{"target":"message"}
+	……ここは。真っ暗で臭くて、汚くて。
+	……俺は。つらくて、怖くて、苦しくて。
+
+@@message{"target":"message"}
+	……ここは。
+	……俺は。
+	……こういう地獄に、堕ちたのかもしれない。
+
+@@message{"target":"message"}
+	あああ。
+
+@@message{"target":"message"}
+	ああああああ、いやだ、嫌だ…………。
+
+//;SE:ハエの羽音
+
+@@se{"playCount":0,"ambient":false,"id":"Fly02","volume":0,"file":"SE_A1_06108.mp3"}
+@@soundfade{"time":1000,"volume":0.2,"target":"Fly02"}
+	闇の中、腐った死臭はねっとりと喉と鼻を刺し続ける。
+	ハエどもは調子づいて俺の髪や服の中にまで潜り込み
+	いくら叩いてもきりがなかった。
+
+@@message{"target":"message"}
+	貪欲なハエどもは俺を刺して、血を舐めようとする。
+	その痛みに俺はもがき、暗闇の中で無駄に手を振り口
+	からは、次第に自分でも抑えられない声が――
+
+@@message{"target":"message"}
+	……ああ、やばい。
+	……アタマが、この恐怖と苦痛から逃げられないと。
+	……アタマが、逃げるのをあきらめている。
+
+@@message{"target":"message"}
+	……パチーンとはじけて、何も考えず、何も感じずに
+	いることを選ぼうとしているのが――
+	俺のアタマの奥底にいる俺が、うすうす感づく。
+
+@@message{"target":"message"}
+	……それを止めることは……できない。
+	……いや、しない？
+	……俺は――
+
+@@soundfade{"time":500,"volume":0,"target":"AMB_Horror01"}
+@@soundfade{"time":1500,"volume":0,"target":"Fly02"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"frame.png"}
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"time":1000,"volume":0,"target":"AMB_Fly01"}
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+
+//;EVここまで▲▲▲
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

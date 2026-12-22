@@ -1,0 +1,114 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"AMB","volume":0,"file":"SE_S061-0700.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;場面転換　ウェイト
+//;背景:刑務所/運動場（夜）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_12_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+//;SE:閉まるゲートの音
+
+@@se{"playCount":0,"ambient":false,"id":"gate1","volume":1,"file":"SE_Facilities_0005.mp3"}
+@@image{"file":"BG01_12_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	囚人たちを乗せたトラックの、最後の１台が刑務所の
+	敷地に入り――正面ゲートは、固く閉じられた。
+	サーチライトが暗闇を裂いて閃光を放ち……。
+
+@@soundfade{"time":250,"volume":0,"target":"gate1"}
+	トラックから降ろされた囚人たちは暗がりの中、看守
+	と招集された保安官、そして州軍の兵士たちの銃口に
+	睨まれたまま――ただ、並ばされていた。
+
+@@message{"target":"message"}
+	そのあとも、次から次へと新手の囚人たちがトラック
+	から降ろされ、一部の囚人は、積み荷の機材を下ろす
+	作業を命じられ、働かされていた。
+
+@@message{"target":"message"}
+	つい数分前、響く銃声と、撃たれた男の悲鳴を耳にし
+	ていた囚人たちは、怯えた羊のように押し黙り……。
+	サーチライトの閃光が薙いでゆくたび、身をかがめる。
+
+@@message{"faceFile":"","label":"看守５","voiceFile":"","target":"message"}
+	「つぎ、降りろ！　お前たちだ、急げ！」
+
+@@message{"target":"message"}
+	その中――
+	最後のトラックから、囚人たちが降ろされる。
+
+@@message{"target":"message"}
+	顔に絶望と無力感を貼りつけた囚人たちが、カミソリ
+	の上でも歩かされるかのような足取りで動く中――
+
+//;↓ここか……と、一息。
+//message{"faceFile":"05_fa_giulio_1_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0001.mp3","target":"message"}
+//「――…………」
+@@message{"target":"message"}
+	ひとりだけ、トラックの荷台で手錠をされていた囚人。
+	薄汚れた囚人どもの中……背が高く、囚人服も真新し
+	い男が――品のある顔立ちをした青年が、座っていた。
+
+@@message{"target":"message"}
+	ひとりだけ手錠をされたその青年を、ほかの囚人は彼が
+	死刑囚だと思ったのか、見ない、居ないふりをしていた。
+	だがその青年は――
+
+//message{"faceFile":"05_fa_giulio_1_0_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0002.mp3","target":"message"}
+//「……ここ、だ――」
+@@message{"target":"message"}
+	夜の闇よりも黒く、暗く、底の見えない深い闇色の目
+	でトラックの幌の向こう、刑務所を見たその男は――
+	その若い囚人は、彼にしか聞こえない声でつぶやく。
+
+//;↓ささやきですが、歓喜の匂いがする雰囲気で
+@@message{"target":"message"}
+	その囚人も、弾を装填したいくつもの銃口で監視され、
+	トラックの荷台から降ろされる。
+
+@@layervisible{"visible":false,"id":"message"}
+//;EV▽▽▽
+//;bad_ev015
+@@soundfade{"time":1500,"volume":0,"target":"AMB"}
+@@se{"playCount":0,"ambient":false,"id":"GiulioStep","volume":1,"file":"SE_Footstep_0047.mp3"}
+@@image{"file":"bad_ev015_prison00_prologue19.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant02_rt.png"}
+@@wait{"force":false,"time":500}
+@@message{"label":"ジュリオ","voiceFile":"giulio_0002.mp3","target":"message"}
+	「……ここ、だ――」
+
+@@soundfade{"time":250,"volume":0,"target":"GiulioStep"}
+@@message{"target":"message"}
+	男は自身に向けられた銃口など意に介さないかの
+	ように降り、進み……。
+
+//;↓ささやきですが、歓喜の匂いがする雰囲気で
+@@message{"label":"ジュリオ","voiceFile":"giulio_0003.mp3","target":"message"}
+	「……あのひとが、ここに――」
+
+@@message{"target":"message"}
+	まっすぐ、排気ガスと男たちの垢じみた体臭が満ちた
+	空気の中に立つ。
+
+@@message{"label":"ジュリオ","voiceFile":"giulio_0004.mp3","target":"message"}
+	「……ジャン、さんが…………どうか、無事で――」
+
+@@message{"target":"message"}
+	――看守と銃口に囲まれ一人、連行される中、
+	彼の口が、夜闇の中で静かに、動いた。
+
+@@message{"label":"ジュリオ","voiceFile":"giulio_0005.mp3","target":"message"}
+	「……ジャンさん――……ラッキードッグ…………」
+
+//;EVここまで▲▲▲
+// →[prison00_prologue20:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":750}
+@@sestop{}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

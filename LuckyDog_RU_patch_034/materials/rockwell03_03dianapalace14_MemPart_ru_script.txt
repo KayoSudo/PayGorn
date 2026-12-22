@@ -1,0 +1,122 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_bad02.mp3"}
+@@endif
+//△△△△△
+
+//;EV▽▽▽
+//;bad_ev032
+@@se{"playCount":0,"ambient":false,"id":"arm","volume":1,"file":"SE_RBSE_0252.mp3"}
+@@image{"file":"bad_ev032_rockwell03_03dianapalace14_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	—— Дейва за спиной бывший меня руку,
+	Бакши большая рука крепко схватила.
+
+@@message{"target":"message"}
+	Ужасная сила сжатия была —— тисках
+	зажатый будто крепко схваченный,
+	стряхнуть дело тоже не могу.
+
+@@soundfade{"volume":0,"target":"arm"}
+@@message{"label":"Джан","voiceFile":"gian_0852.mp3","target":"message"}
+	«Т…… ты! Что, делаешь……! Отпусти…… этот!»
+
+@@image{"file":"bad_ev032_rockwell03_03dianapalace14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"label":"Бакши","voiceFile":"baxy_0440.mp3","target":"message"}
+	«И, Дейв. Эй»
+
+@@message{"label":"Дейв","voiceFile":"dave_0169.mp3","target":"message"}
+	«……Ч…… что?»
+
+@@message{"label":"Бакши","voiceFile":"baxy_0441.mp3","target":"message"}
+	«Этот, моя вещь ведь. В следующий раз без предупреждения
+	самовольно тронешь если —— в то время убью, по возможности
+	больно сделав убью»
+
+@@message{"label":"Дейв","voiceFile":"dave_0170.mp3","target":"message"}
+	«У, у-у……»
+
+@@message{"label":"Джан","voiceFile":"gian_0853.mp3","target":"message"}
+	«Ты…… этот сумасшедший парень……! Почему, меня в такое место
+	—— Почему меня в такую чёртовую дыру притащил!»
+
+@@image{"file":"bad_ev032_rockwell03_03dianapalace14_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"label":"Бакши","voiceFile":"baxy_0442.mp3","target":"message"}
+	«Оуоу, совсем бодрым стал похоже ведь. —— Хорошо хорошо. Не
+	умрёшь будто выхаживал дело было ведь»
+
+@@message{"target":"message"}
+	Ч……!? Что……
+
+@@message{"label":"Бакши","voiceFile":"baxy_0443.mp3","target":"message"}
+	«Крови и рвоты и мочи заляпанный катившегося чисто сделав,
+	раны перевязку даже сделал ведь? Этого убогого города в
+	медсестра тётенька нет ведь а-а»
+
+@@message{"target":"message"}
+	……Он……?? ……Почему……??
+
+@@message{"target":"message"}
+	……То время сознание потеряв,
+	умирающего меня? ……Перевязав, ту
+	комнату в прятал……??
+
+@@message{"target":"message"}
+	……Чёрт!! Меня дело…… его……!!
+
+@@message{"target":"message"}
+	……Fanculo, чёрт! ——……Изнасиловал……
+	сделав……!! ……Что думаешь ведь, этот
+	сумасшедший……!?
+
+@@message{"label":"Бакши","voiceFile":"baxy_0444.mp3","target":"message"}
+	«Глаза открыть должен был послезавтра примерно, думал ведь.
+	Делаешь же»
+
+@@message{"label":"Бакши","voiceFile":"baxy_0445.mp3","target":"message"}
+	«Понравился. Домой приходи мой гарнир в мастурбируй хорошо
+	ведь. А, но Бетти-тян НГ на»
+
+@@image{"file":"bad_ev032_rockwell03_03dianapalace14_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Бакши","voiceFile":"baxy_0446.mp3","target":"message"}
+	«То гарнир не наблюдательный ведь»
+
+@@message{"label":"Джан","voiceFile":"gian_0854.mp3","target":"message"}
+	«……! Дурачишься ведь……!! Меня как делать намерен, отвечай
+	porco merda!»
+
+//;はよう＝早う
+@@image{"file":"bad_ev032_rockwell03_03dianapalace14_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Бакши","voiceFile":"baxy_0447.mp3","target":"message"}
+	«Итальянский хорошо не понимаю-й. На-на старик, перевод
+	сделай-ка. А, та сторона чикагский дядя тоже ОК. Быстро»
+
+@@message{"label":"Эрнесто","voiceFile":"ernest_0029.mp3","target":"message"}
+	«……! Ч-что это он ——»
+
+//;EVここまで▲▲▲
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

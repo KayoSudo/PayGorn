@@ -1,0 +1,305 @@
+//シーンID[ as02_luchino_025 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;ロビー
+
+@@image{"y":-14,"file":"BG03_15_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@se{"id":"g_foot","volume":1,"file":"SE_Footstep_0023_a.mp3","ambient":false,"playCount":3}
+	ロビーに降りていくと──予想通りの、ＣＲ：５の兵
+	隊の群れ。
+
+@@message{"target":"message"}
+	……が、何故か、固まって輪になっていた。
+
+@@soundfade{"target":"g_foot","volume":0}
+@@message{"faceFile":"01_fa_gian_2_1_10_2_0_0_0.png","label":"ジャン","voiceFile":"gian_3514.mp3","target":"message"}
+	「なんだ？　どした？」
+
+@@message{"target":"message"}
+	近付いてくと、俺に気付いた部下が、助けを求めるよ
+	うな視線を向けてくる。
+
+@@message{"target":"message"}
+	何か話しているようで、声が届く。
+	なんか、扱いに困っているような──？
+
+@@message{"target":"message"}
+	──て、おい。囲んだ輪の中にいるの、小柄なご婦人
+	じゃねえか！？
+
+@@message{"target":"message"}
+	慌てて、更に近付いていくと──。
+
+//;この時点では名前伏せる？（ストレイフ夫人→女性、などに）
+@@message{"label":"女性","target":"message"}
+	「ですから、ＣＲ：５の幹部の方とお話しさせていた
+	　だきたいんですの──」
+
+@@message{"target":"message"}
+	なんですと？
+
+@@message{"target":"message"}
+	護衛達の肩を叩いて囲みを解かせ、女性の背後から声
+	を掛ける。
+
+@@soundfade{"time":1000,"volume":0}
+@@message{"faceFile":"01_fa_gian_2_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_3515.mp3","target":"message"}
+	「失礼、マダム。どういったご用件で──」
+
+@@se{"id":"Furimuku1","volume":1,"file":"SE_Apparel_0006.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"Furimuku1"}
+	振り返った姿に、思わず息を呑んだ。
+
+@@message{"target":"message"}
+	彼女の腹は大きく膨れ上がっている──妊婦だ。
+	これだけでかいってことは、臨月に近いだろう……。
+
+@@message{"target":"message"}
+	その彼女が、ＣＲ：５の幹部にいったい何の用が──？
+
+@@message{"label":"女性","target":"message"}
+	「貴方は──？」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_3516.mp3","target":"message"}
+	「ＣＲ：５の……
+	　ジャンカルロ・ブルボン・デル・モンテです。
+	　一家の頭領を務めています」
+
+@@message{"label":"女性","target":"message"}
+	「え……貴方が……？」
+
+@@message{"target":"message"}
+	信じられないという目で俺を見て──はっと、妊婦は
+	思い出したような顔になった。
+
+@@message{"target":"message"}
+	え……？
+	あ、そっか、昨日の新聞にデカデカと顔写真載ってたっ
+	けな、俺。
+
+@@sound{"file":"BGM_16.mp3","volume":1}
+@@message{"faceFile":"","label":"ストレイフ夫人","voiceFile":"","target":"message"}
+	「──私は、エリーゼ・ストレイフと申します。
+	　デイバン市警のストレイフ警部補の、妻です」
+
+@@message{"target":"message"}
+	な……。
+
+@@message{"target":"message"}
+	あのポリスのワイフが、何故ここに……？
+
+@@se{"id":"Suwaru1","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"Suwaru1"}
+	俺はとりあえず、近くのソファに妊婦さんを誘導し、
+	話を聞くことにした。
+
+//;時間経過
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_3517.mp3","target":"message"}
+	「……どうしてまた、ここにＣＲ：５の幹部が居ると
+	　思ったんです？」
+
+@@message{"target":"message"}
+	デイバンホテルを根城にしてたのは、本部完成までの、
+	去年の話だ。
+
+@@message{"faceFile":"","label":"ストレイフ夫人","voiceFile":"","target":"message"}
+	「昨夜……遅く戻った主人の上着に、このホテルのマッ
+	　チが入っていましたの。
+	　どなたかと、会っていたような素振りでした」
+
+@@message{"faceFile":"01_fa_gian_1_1_1_1_2_0_0.png","label":"ジャン","voiceFile":"gian_3518.mp3","target":"message"}
+	「ハハ……奥さん流石。
+	　チェック厳しー。
+	　こえーなぁ、嫁貰うの、怖くなりそ」
+
+@@message{"target":"message"}
+	俺の軽口に、夫人はほんの少しリラックスしたのか微
+	笑した。垣間見ただけでも、優しい表情だった。
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_3519.mp3","target":"message"}
+	「大丈夫、浮気じゃないヨ。
+	　会ってたの俺だし、話してたのは──その、デイバ
+	　ンの治安について、だし」
+
+@@message{"faceFile":"","label":"ストレイフ夫人","voiceFile":"","target":"message"}
+	「貴方と──？」
+
+@@message{"target":"message"}
+	ストレイフ夫人は、きつく表情を引き締め、居住まい
+	をただした。
+
+@@message{"faceFile":"","label":"ストレイフ夫人","voiceFile":"","target":"message"}
+	「デルモンテさん……突然の失礼を、お詫びします。
+	　それで……貴方にお訊きしたいのは、貴方がたは、
+	　主人に何を……？」
+
+@@message{"faceFile":"01_fa_gian_2_1_3_2_0_0_0.png","label":"ジャン","voiceFile":"gian_3520.mp3","target":"message"}
+	「何をって……」
+
+@@message{"target":"message"}
+	戸惑う俺に、ぐっと思い詰めたような顔で、夫人が視
+	線を突き刺してきた。
+
+@@message{"faceFile":"","label":"ストレイフ夫人","voiceFile":"","target":"message"}
+	「主人から、ではありませんよね……？
+	　では、もう、主人に関わらないで下さい」
+
+@@message{"faceFile":"","label":"ストレイフ夫人","voiceFile":"","target":"message"}
+	「主人は過ちを、ずっと悔いております。
+	　今でもあの事件を思い出して、深夜にうなされたり
+	　叫んだりするんです……！」
+
+@@message{"target":"message"}
+	──あの事件って、まさか、ルキーノの妻子を殺しち
+	まったことか──？
+
+@@message{"faceFile":"","label":"ストレイフ夫人","voiceFile":"","target":"message"}
+	「それを、あのことを、あのことで主人を脅迫するの
+	　は、もう止めて……！
+	　主人を苦しめないで……！」
+
+@@message{"target":"message"}
+	その時、腑に落ちた。──新聞だ。
+
+@@message{"target":"message"}
+	ストレイフとＣＲ：５の癒着を暴いた──ということ
+	になっていた、あの新聞。あれを見て夫人は、俺達が
+	ストレイフを脅迫していると信じたのだ。
+
+@@message{"target":"message"}
+	あの尻拭き紙は、ルキーノが過去の事件をネタにスト
+	レイフを脅している、と書き立てていた。
+
+@@message{"target":"message"}
+	だが、俺は昨日、ベルナルドの口から聞いている。
+	ストレイフは俺達の協力者ではない、と。
+
+@@message{"target":"message"}
+	誤解だと言って伝わるだろうか、俺は迷いながら、言
+	葉を選び──。
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_5_0_0_0.png","label":"ジャン","voiceFile":"gian_3521.mp3","target":"message"}
+	「その、いいですか、ストレイフ夫人──」
+
+@@soundfade{"time":1000,"volume":0}
+@@message{"faceFile":"04_fa_luchino_1_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0612.mp3","target":"message"}
+	「──なんと勇敢なご婦人だ」
+
+@@message{"faceFile":"01_fa_gian_2_1_10_2_5_2_0.png","label":"ジャン","voiceFile":"gian_3522.mp3","target":"message"}
+	「えっ！？」
+
+@@image{"y":-14,"file":"04_st_luchino_after_001.png","flipX":false,"target":"image1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+	いつの間にか横に来ていたルキーノが、会話に割り込
+	んだ。
+
+@@se{"id":"Suwaru2","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG03_15_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf01_vertical01.png","reverse":false}
+@@soundfade{"time":1500,"volume":0,"target":"Suwaru2"}
+	何か言おうとした俺を視線で止め、ルキーノが俺の隣
+	に腰を下ろす。
+	夫人と目を合わせると、微笑んだ。
+
+@@message{"faceFile":"04_fa_luchino_2_1_2_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0613.mp3","target":"message"}
+	「こんなヤクザの巣に一人、身重の女性が乗り込んで
+	　くるとは。なんという勇気、度胸」
+
+//;ＳＥ　ゆびぱちん
+
+@@se{"id":"yubi1","volume":1,"file":"SE_B9_07101.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"yubi1"}
+	面白そうに、感心したように。
+	笑顔で指を慣らして、はやしてみせた。
+
+@@message{"faceFile":"","label":"ストレイフ夫人","voiceFile":"","target":"message"}
+	「私はただ、主人の──！」
+
+@@message{"target":"message"}
+	ルキーノを見る夫人の表情が、不意に驚きに凍った。
+
+@@message{"faceFile":"","label":"ストレイフ夫人","voiceFile":"","target":"message"}
+	「貴方──グレゴレッティ……！？」
+
+@@message{"target":"message"}
+	昨日の新聞を見たのならば、ルキーノだと分かるのは
+	当然のことだった。
+
+@@message{"faceFile":"04_fa_luchino_4_1_1_0_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0614.mp3","target":"message"}
+	「──ご存知でしたか。それは話が早い」
+
+@@message{"target":"message"}
+	夫人の顔が青ざめる。目の前にいる赤毛の美丈夫、そ
+	の家族をかつて死なせたのは、夫人の夫なのだ。
+
+@@message{"faceFile":"04_fa_luchino_5_1_3_2_3_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0615.mp3","target":"message"}
+	「終わりにしましょう」
+
+@@message{"faceFile":"","label":"ストレイフ夫人","voiceFile":"","target":"message"}
+	「……えっ？」
+
+@@message{"faceFile":"04_fa_luchino_1_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0616.mp3","target":"message"}
+	「ご婦人のその無謀な勇気を讃えて、我々はもうスト
+	　レイフには関わらない、とここで誓いましょう」
+
+@@message{"faceFile":"04_fa_luchino_4_1_0_0_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0617.mp3","target":"message"}
+	「この誓いは──コーサ・ノストラの名誉にかけて」
+
+@@message{"faceFile":"01_fa_gian_4_1_5_2_0_1_0_0.png","label":"ジャン","voiceFile":"gian_3523.mp3","target":"message"}
+	「…………！」
+
+@@message{"target":"message"}
+	ストレイフ夫人は、突然の成り行きに、目を見開いて
+	俺達を見ていた。
+
+@@message{"faceFile":"","label":"ストレイフ夫人","voiceFile":"","target":"message"}
+	「……本……当に……？」
+
+@@message{"target":"message"}
+	コーサ・ノストラの誓いが非常に重たいものなのは、
+	一般人にも知れている。しかし、疑いと恐れを瞳に湛
+	え、夫人はルキーノを見つめ返す──。
+
+@@message{"faceFile":"04_fa_luchino_2_1_2_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0618.mp3","target":"message"}
+	「ああ。信じて下さい。
+	　俺も、昔の事件のことはもう忘れた。
+	　新しい人生を生きて愉しんでいる……」
+
+@@message{"faceFile":"","label":"ストレイフ夫人","voiceFile":"","target":"message"}
+	「忘れ、て……？」
+
+@@message{"faceFile":"04_fa_luchino_2_1_2_2_2_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0619.mp3","target":"message"}
+	「そう。４年も経つんだ。
+	　──もう、ワイフと娘の顔も忘れた」
+
+@@message{"target":"message"}
+	ルキーノが夫人に、にこやかな笑顔を向ける──。
+
+@@message{"target":"message"}
+	顔も忘れたなんて──嘘だ、そんな訳がないと思いな
+	がらも、俺はこの場でそれを口にすることが出来ない。
+
+@@message{"faceFile":"04_fa_luchino_4_1_0_0_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0620.mp3","target":"message"}
+	「認めていただけますね、ボス。
+	　我々はもう、ストレイフに手出しをしない」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_4_0_0_0.png","label":"ジャン","voiceFile":"gian_3524.mp3","target":"message"}
+	「あ、ああ──」
+
+@@message{"target":"message"}
+	俺は、ストレイフ夫人が腹を庇いながら立ち上がり、
+	帰っていくのを、ただ眺め──。
+
+@@message{"target":"message"}
+	車の到着を部下が告げに来るまで、隣のルキーノに声
+	を掛けることも出来ず、ただ座っていた。
+
+// →[as02_luchino_026:]
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@sestop{}
+// END

@@ -1,0 +1,160 @@
+//シーンID[ prison04_03Night ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:刑務所/中央通路（夕）
+//;SE:ざわめき静か　遠めの時報ベル
+
+@@se{"playCount":0,"ambient":false,"id":"EndBELL_1","volume":0.6,"file":"SE_A6_19546.mp3"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	Ну, вот как-то так…
+
+@@message{"target":"message"}
+	Стою, всматриваюсь
+	в округу, затесавшись
+	в толпу зэков,
+
+@@message{"target":"message"}
+	возвращающихся с работ, —
+	и тут по всей тюрьме
+	бьёт вечерний звонок.
+
+@@soundfade{"time":500,"volume":0,"target":"EndBELL_1"}
+	…Время вышло, на сегодня
+	всё. Больше шляться
+	где вздумается нельзя.
+
+@@message{"target":"message"}
+	Придётся изображать
+	паиньку и возвращаться
+	в камеру.
+
+//;SE:ざわめき　大人数の移動
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_gayagaya.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW01"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_04_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	Вмешиваюсь в очередь
+	зэков, за день истёртых
+	до тряпок, и иду
+
+@@message{"target":"message"}
+	к умывальникам…
+	Там дожидаюсь сбора
+	рабочих бригад.
+
+@@message{"faceFile":"","label":"Надзиратель 11","voiceFile":"","target":"message"}
+	«…Закончили — шевелитесь,
+	по камерам! Встать в колонну
+	по одному, живо!»
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+//;↓こっちも疲れていて後半イライラな感じで
+@@message{"faceFile":"","label":"Надзиратель 14","voiceFile":"","target":"message"}
+	«Кто хочет на раздачу?!
+	Живо подняли руки!»
+
+@@soundfade{"time":500,"volume":0,"target":"AMB_ZAW01"}
+	Мигом поднимаю руку
+	и записываюсь сам.
+	Так я заметаю следы
+
+@@message{"target":"message"}
+	того, что только что
+	затесался сюда, —
+	и помогаю подрядчикам…
+
+@@message{"target":"message"}
+	Таскаю в корпус ящики
+	с хлебом и баки с супом,
+	что привезли
+
+@@message{"target":"message"}
+	на огромном грузовике.
+	Последняя, самая тяжкая
+	работа за день…
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":true,"id":"daisya1","volume":0.55,"file":"SE_Vehicle_0038.mp3"}
+//;画面切り替え　
+//;背景:刑務所/１階通路（　）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+//;SE:鉄格子　開く　鍵の音
+@@wait{"force":false,"time":500}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	Так… Волоку
+	чёртовски тяжёлый ящик
+	с посудой и краем
+
+@@message{"target":"message"}
+	мозга считаю.
+
+@@message{"target":"message"}
+	Перед капо CR:5 я ведь
+	разорялся: «побег —
+	это ко мне»…
+
+@@message{"target":"message"}
+	Честно говоря,
+	ситуация…
+
+@@message{"target":"message"}
+	Капо такое ни за что
+	не скажешь, но дела
+	идут скверно.
+
+@@message{"target":"message"}
+	Слишком много здесь
+	всяких нештатных
+	обстоятельств.
+
+//;SE:ガシャン　大量の金属を置く
+@@message{"target":"message"}
+	…Тьфу, у-у.
+	Этот — совсем тяжёлый…
+
+@@message{"target":"message"}
+	…Впрочем, лёгких побегов
+	у меня ещё не было
+	ни одного.
+
+@@message{"target":"message"}
+	…Подготовиться бы получше,
+	но времени, видимо,
+	немного.
+
+@@message{"target":"message"}
+	…Прежде чем кого-то
+	переведут или сунут
+	в карцер…
+
+@@message{"target":"message"}
+	…Прежде чем кого-то
+	из наших убьют
+	и зашьют в мешок для трупов…
+
+@@message{"target":"message"}
+	…Все пятеро вернёмся
+	на волю. В Дайван.
+
+@@soundfade{"time":500,"volume":0,"target":"daisya1"}
+//;SE:台車がゴロゴロ　重く
+// →[prison05_01AM01_intro:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

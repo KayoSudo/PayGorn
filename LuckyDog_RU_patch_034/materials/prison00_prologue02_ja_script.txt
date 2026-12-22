@@ -1,0 +1,236 @@
+//シーンID[ prison00_prologue02 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_bad20.mp3"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":1500}
+//;◆プロローグ
+@@message{"target":"message"}
+	おまえは運の良い奴だ、と――
+	会うやつ誰もが、俺のことをそう言う。
+	会ったことのないやつも、そうウワサをする。
+
+@@message{"target":"message"}
+	本当に俺は、運が良いか、どうか？
+	――もう人生楽勝、勝ち組。なのかどうか？
+	それは、わからない。そもそも……。
+
+@@message{"target":"message"}
+	俺の両親は、俺がまだろくに喋れないようなガキ
+	のころに二人そろって死んじまった。……らしい。
+	らしいっていうのは――俺が、覚えてないからだ。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG03_60_01.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+// Unity版では、カラーマトリクス適用対象レイヤの画像を差し替えた際、
+// 差し替え後の画像は初期値で表示され、次に実行されるコマンドから適用を受ける。
+// そのため、色調変化をループ処理する場合は、差し替え前にコマンド停止、
+// 差し替え後に当たらにループ処理コマンドを設置すること。
+@@effect{"wait":false,"patterns":[{"params":{"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"}],"id":"UC_BrightnessUpDown1","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_white01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	俺の親はどっちもイタリア移民の２世だった。
+	その両親が死んだ……ぶっ殺されちまったのは
+	俺がまだ言葉もろくに喋れないガキの頃だった。
+
+@@message{"target":"message"}
+	なんで、両親がそろって殺されたのかはわからない。
+	強盗か、ラリった気違いの仕業か――
+	ともかく、俺だけがこのシャバで生き残っちまった。
+
+@@message{"target":"message"}
+	俺は、そのときのことを全く、覚えていない。
+	なんでも、血まみれの死体だらけの中でガキの俺は
+	ひとり無傷、両親の死体の前で泣いていたそうだ。
+
+@@message{"target":"message"}
+	両親はぶっ殺されて、俺は赤貧みなしごチルドレン。
+	――果たして。これはラッキーなのかどうか。
+
+@@message{"target":"message"}
+	それから俺は、母方の親戚の家をたらい回しにされた
+	あげく、最終的にデイバンにある修道院つきの孤児院
+	に入れられ、そこで育てられた。
+
+@@effectcommand{"command":"commandStop","id":"UC_BrightnessUpDown1"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG03_46_02.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@effect{"wait":false,"patterns":[{"params":{"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"}],"id":"UC_BrightnessUpDown2","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	孤児院じゃ、叱られたりした思い出だらけだけど……。
+	それでもお涙頂戴話でよく有るような、折檻とか、
+	飢えてやせ細ったりなんてことは一度もなかった。
+
+@@message{"target":"message"}
+	――それは、まあラッキーといえるかもしれない。
+	しかしその後がいけなかった。
+	ま、主に俺が悪いんだけどさ。
+
+@@message{"target":"message"}
+	それで結局、俺はよくあるハナシどおりに人生を
+	踏み外した、ってことになるかな。現状。
+	そう、可哀想な孤児から悪ガキへ、そしてチンピラへ。
+
+@@effectcommand{"command":"commandStop","id":"UC_BrightnessUpDown2"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG03_19_05.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@effect{"wait":false,"patterns":[{"params":{"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"}],"id":"UC_BrightnessUpDown3","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	そのまま俺は順調に道を踏み外して、１６の時に
+	は地元のイタリア系ヤクザ、泣く子はもっと泣く
+	マフィア、ＣＲ：５に入っちまった。
+
+@@message{"target":"message"}
+	チンピラだった俺は、これもラッキーのなせるわざか、
+	鉄砲玉にもさせられず殺されもせず、とんとん拍子に
+	準構成員から構成員へ出世した。
+
+@@message{"target":"message"}
+	構成員、いわゆる兵隊。下っ端だが、ヤクザだ。
+	――これもラッキーなのかどうか。
+	社会一般常識じゃあビミョーなところか。
+
+@@message{"target":"message"}
+	ヤクザになった俺は、シノギを持ってちまちま稼ぎな
+	がら、それでもガキの頃みたいにそこらをホーボーし
+	て、気ままな流れ者暮らしをしていた。
+
+@@effectcommand{"command":"commandStop","id":"UC_BrightnessUpDown3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG01_09_01.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@effect{"wait":false,"patterns":[{"params":{"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"}],"id":"UC_BrightnessUpDown4","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	その間も、下っ端ヤクザの俺はケチなヤマでドジ
+	踏んだりして、何度も刑務所にブチ込まれて――
+	そして。また出たり入ったりしていた。
+
+@@message{"target":"message"}
+	自慢じゃないが……。
+	俺は釈放されてシャバに出た回数よりも、そう。
+	脱獄してムショの外に出た回数のほうが多い男だ。
+
+@@message{"target":"message"}
+	もう、ここまでくると脱獄は趣味のレベルだあね。
+	いろんな刑務所を脱獄したもんだ、オシニング、
+	リバーヒル、そして……麗しのマジソン刑務所。
+
+@@message{"target":"message"}
+	何度も脱獄に成功してるのは、もちろん俺のウデも
+	あってのことだろうが……ああ、これは間違いなく
+	ラッキーのおかげもある、と思う。
+
+@@effectcommand{"command":"commandStop","id":"UC_BrightnessUpDown4"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG10_15_01.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@effect{"wait":false,"patterns":[{"params":{"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"}],"id":"UC_BrightnessUpDown5","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	たしかに、俺はラッキーな男かもしれない。
+	何故だか俺は、昔からファミリー、ＣＲ：５の組の
+	中じゃお偉いさんの年寄りたちに可愛がられていた。
+
+@@message{"target":"message"}
+	おかげで、他のチンピラ君たちよりはまあ恵まれた
+	ヤクザライフを送れているんじゃないかと思う。
+	他にも、運がいいといえば――。
+
+@@effectcommand{"command":"commandStop","id":"UC_BrightnessUpDown5"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG03_43_02.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@effect{"wait":false,"patterns":[{"params":{"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"}],"id":"UC_BrightnessUpDown6","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	昔から俺は、探し物とか尋ね人とかを不思議なくらい
+	難なく見つける。モノを拾うことも多い。そういやデ
+	カいダイヤの指輪を踏んづけたこともあった。
+
+@@message{"target":"message"}
+	それに、バクチはまあ、負けないかな俺。
+	馬券を買えば、これが不思議なぐらいよく当たる。
+	テキトー買いでも、まず外さない。
+
+@@message{"target":"message"}
+	おかげで、俺が競馬場やノミ屋に行くと他の野郎ども
+	が追っかけてオッズが変わっちまう、って言うんで俺
+	はたいていの売り場から出禁をくらっちまってる。
+
+@@effectcommand{"command":"commandStop","id":"UC_BrightnessUpDown6"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG03_28_03.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@effect{"wait":false,"patterns":[{"params":{"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"}],"id":"UC_BrightnessUpDown7","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	他にも……一緒に乗ってた車が事故ってスクラップに
+	なっちまったときも、俺だけ車から放り出されて無傷
+	なんてこともあった。
+
+@@message{"target":"message"}
+	ちょいと付き合ってた女がデキチャッタことも無きゃ
+	その親父や旦那に見つかって鉄砲持ちだされたことも
+	ないし、それにたいてい女のほうからフッてくれる。
+
+@@effectcommand{"command":"commandStop","id":"UC_BrightnessUpDown7"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@effect{"wait":true,"patterns":[{"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"time":30,"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"image1","alpha":0.5,"y":-14,"flipX":false,"file":"BG50_01_01.png"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	……な？　ラッキーだろ？
+	――そう。ラッキーといえば……顔も覚えていない
+	母親の形見、金のリングのペンダントがあってさ……。
+
+@@message{"target":"message"}
+	このリング、何かのカタで取られちまったり騒動で
+	無くしちまったりしても、なぜか、必ず俺の手元に
+	戻ってくる――これもラッキー、なんだろな。
+
+@@message{"target":"message"}
+	まあ、そんなこんなで――
+	他人から見た俺は、ズバ抜けて運がいい男……。
+	らしい。
+
+@@message{"target":"message"}
+	おかげで、知らぬ間に俺は世間様から妙な二つ名まで
+	頂戴しちまったくらいだ。
+	そう。俺の名前…………。
+
+@@message{"target":"message"}
+	親につけられた名前は、ジャンカルロ。
+	普段は、ジャンって呼ばれてる。
+	まあありふれた名前さ。そんでもって……。
+
+@@message{"target":"message"}
+	もうひとつの名前は――――
+
+@@layervisible{"visible":false,"id":"message"}
+// →[prison00_prologue03:]
+// END

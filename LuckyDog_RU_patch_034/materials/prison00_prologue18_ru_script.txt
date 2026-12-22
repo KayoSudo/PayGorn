@@ -1,0 +1,348 @@
+//シーンID[ prison00_prologue18 ]
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW01"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	Никто не сбежал.
+
+@@message{"target":"message"}
+	Идиоты…
+
+@@message{"target":"message"}
+	При такой охране
+	хоть выберись наружу —
+	всё равно далеко не уйдёшь. Аминь.
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"GuardGun","volume":1,"file":"SE_Weapon_0039.mp3"}
+@@wait{"force":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_22.mp3"}
+@@message{"faceFile":"","label":"Надзиратель 1","voiceFile":"","target":"message"}
+	«Не двигаться! Смирно, а то пристрелю!
+	Как те закончить хотите?!
+	Стоять!»
+
+@@soundfade{"time":500,"volume":0,"target":"GuardGun"}
+@@message{"target":"message"}
+	Под новые, вроде бы
+	предупредительные выстрелы
+	и окрики надзирателей руки сдают.
+
+@@message{"target":"message"}
+	Да и смотреть на это
+	больше не хочется…
+
+//;SE:カチャ　ガチ　（鉄パイプを外す
+
+@@se{"playCount":0,"ambient":false,"id":"GetPipe","volume":1,"file":"SE_LF_0010.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@soundfade{"time":1000,"volume":0,"target":"GetPipe"}
+@@message{"target":"message"}
+	Снимаю с решётки
+	зацепившуюся трубку с простынёй,
+	забираю их и спускаюсь на пол.
+
+@@message{"target":"message"}
+	К этому времени…
+
+//;SE:刑務所、騒動
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	Почти все зэки на этаже
+	уже вцепились в решётки.
+	Скалят зубы, словно обезьяны в клетках.
+
+@@message{"target":"message"}
+	От страха и злости
+	снова превратились в зверей
+	и орут.
+
+@@message{"faceFile":"","label":"Заключённый 7","voiceFile":"","target":"message"}
+	«Вы… выпустите меня отсюда!..
+	Господин надзиратель!
+	Надзира-а-атель!..»
+
+@@message{"faceFile":"","label":"Заключённый 3","voiceFile":"","target":"message"}
+	«Чего там стреляют?! Эй, кто-нибудь!
+	Чёрт, Иисусе, красные напали, что ли?!»
+
+@@message{"faceFile":"","label":"Заключённый 2","voiceFile":"","target":"message"}
+	«Ха-ха-ха! Йе-ху! Так их, бля!
+	Давай, перебей их всех!»
+
+@@message{"faceFile":"","label":"Заключённый 6","voiceFile":"","target":"message"}
+	«Слышите, итальяшки,
+	сраные макаронники?!
+	Вы, мафиози, с завтрашнего дня
+
+@@message{"faceFile":"","label":"Заключённый 6","voiceFile":"","target":"message"}
+	будете у меня пол языком вылизывать!
+	Ха-ха! Приехали, приехали!»
+
+@@se{"playCount":0,"ambient":true,"id":"Guard_Step1","volume":0,"file":"SE_Footstep_0005.mp3"}
+@@soundfade{"time":1000,"volume":1,"target":"Guard_Step1"}
+@@message{"target":"message"}
+	Жуткий гвалт.
+	Ещё немного — и бунт…
+
+@@message{"target":"message"}
+	Знаю, один человек
+	решётку не сломает.
+	Но всё равно становится не по себе.
+
+@@message{"target":"message"}
+	И наконец…
+
+@@soundfade{"time":500,"volume":0,"target":"Guard_Step1"}
+//;SE:ホイッスル、警棒で鉄格子を殴る
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"","label":"Надзиратель 3","voiceFile":"","target":"message"}
+	«Вы там! Живо от решёток!
+	В глубь камер! Молчать, молчать,
+	кому говорят!»
+
+@@message{"faceFile":"","label":"Надзиратель 4","voiceFile":"","target":"message"}
+	«Заткнитесь, отбросы! Тихо!
+	А ну живо замолчали, иначе…
+	Ясно вам?!»
+
+//;SE:ショットガン装填
+@@se{"playCount":0,"ambient":false,"id":"Guard_Threaten","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@colorflush{"color":3003121663,"time":100,"postTime":150,"preTime":50}
+@@soundfade{"time":1000,"volume":0,"target":"Guard_Threaten"}
+@@message{"faceFile":"","label":"Заключённый 6","voiceFile":"","target":"message"}
+	«Эй, погоди-погоди… Понял я!»
+
+@@message{"target":"message"}
+	На этаж наконец поднимается
+	отряд надзирателей.
+	Дубинки грохочут по прутьям.
+
+@@message{"target":"message"}
+	И ещё один звук, потише,
+	но куда внушительнее:
+	заряжают дробовики.
+
+@@message{"target":"message"}
+	«Ружья, у них ружья…» —
+	проносится по камерам.
+
+@@message{"target":"message"}
+	Зэки, ещё минуту назад
+	похожие на обезьян в клетках,
+	сникают. Только бормочут под нос.
+
+@@message{"faceFile":"","label":"Заключённый 2","voiceFile":"","target":"message"}
+	«Г-господин надзиратель!..
+	Да что тут происходит?..»
+
+//;SE:鉄格子を殴る
+@@message{"faceFile":"","label":"Надзиратель 3","voiceFile":"","target":"message"}
+	«Тихо! Ни звука! Не шевелиться!
+	Понятно?! Ещё хоть писк —
+	и в карцер!»
+
+@@message{"faceFile":"","label":"Заключённый 3","voiceFile":"","target":"message"}
+	«Ха, всех нас?
+	А карцеров-то столько найдётся?»
+
+//;SE:警棒で人体を強打　数発
+@@se{"playCount":0,"ambient":false,"id":"Guard_Attack01","volume":1,"file":"SE_Weapon_0051.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"faceFile":"","label":"Заключённый 3","voiceFile":"","target":"message"}
+	«А-а! Гх… У-у!..»
+
+@@soundfade{"time":500,"volume":0,"target":"Guard_Attack01"}
+@@message{"faceFile":"","label":"Надзиратель 4","voiceFile":"","target":"message"}
+	«В морг захотели, отбросы?!
+	Ещё хоть звук — стреляю!»
+
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW01"}
+	Слышно, как дубинка
+	от души врезает по дураку,
+	который не отошёл от решётки.
+
+@@message{"target":"message"}
+	Остальные зэки, ещё ворчавшие,
+	затихают, словно их водой окатили.
+
+@@soundfade{"volume":0,"time":3000}
+@@message{"target":"message"}
+	В корпус постепенно возвращается
+	привычная ночная тишина.
+	И во тьме…
+
+@@message{"target":"message"}
+	Снова слышен шум снаружи,
+	у ворот и на площадке.
+
+@@message{"faceFile":"","label":"Надзиратель 3","voiceFile":"","target":"message"}
+	«Ночью шуметь запрещено, мусор!
+	Всех накажем! Завтра целый день
+	просидите здесь!
+
+@@message{"faceFile":"","label":"Надзиратель 3","voiceFile":"","target":"message"}
+	Без еды! Воду тоже перекроем!
+	Сидеть тихо!»
+
+@@message{"faceFile":"","label":"Надзиратель 4","voiceFile":"","target":"message"}
+	«Ещё хоть звук, хоть слово поперёк —
+	буду стрелять.
+	Кто тут в морг хочет?!»
+
+//;SE:鉄格子を殴る
+
+@@message{"target":"message"}
+	Корпус окончательно затих.
+	Только ругань надзирателей
+	и стук сапог — и те затихают.
+
+@@message{"target":"message"}
+	Остаётся лишь гул
+	с площадки снаружи.
+
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	Похоже…
+	Прежняя жизнь закончилась
+	не только для нас.
+
+@@message{"target":"message"}
+	Что-то в поведении надзирателей
+	заставляло так думать.
+
+@@message{"target":"message"}
+	Так вот оно что…
+	Вот что вынюхал старик Саймон.
+	И о чём тайком предупредил Джошуа…
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_BedIN","volume":1,"file":"SE_LF_0009.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"Gian_BedIN"}
+@@message{"target":"message"}
+	Ни сил, ни свободы.
+	Я беспомощнее букашки,
+	которую злой пацан запихнул в клетку.
+
+@@message{"target":"message"}
+	Молча возвращаюсь на жёсткую койку,
+	комкаю простыню на животе.
+
+@@message{"target":"message"}
+	Тихонько отвязываю трубку
+	и пристраиваю на прежнее место.
+	Снаружи всё ещё шумят.
+
+@@message{"target":"message"}
+	Сколько же зэков…
+
+@@message{"target":"message"}
+	Сколько народу
+	привезли сюда, в Мэдисон,
+	я и представить не мог.
+
+@@message{"target":"message"}
+	Ясно было только одно…
+
+@@message{"target":"message"}
+	Дело дрянь…
+
+@@message{"target":"message"}
+	Стараясь не шуметь,
+	достаю своё добро из щели
+	между койкой и стеной, из-за унитаза.
+
+@@message{"target":"message"}
+	Запас сигарет и спичек,
+	немного денег,
+	всякое барахло.
+
+@@message{"target":"message"}
+	Собираю всё и заворачиваю в платок —
+	тоже, между прочим, ценность.
+	Чтобы можно было сразу унести.
+
+@@message{"target":"message"}
+	Прячу спереди в штанах,
+	на уровне яиц,
+	чтоб свёрток с ними сливался.
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Pocket01","volume":1,"file":"SE_Apparel_0006.mp3"}
+	Теперь, даже если внезапно
+	переведут в другую камеру,
+	без гроша не останусь. Как-нибудь выживу.
+
+@@soundfade{"time":250,"volume":0,"target":"Gian_Pocket01"}
+	Хотя такой паршивой ситуации
+	у меня ещё не бывало…
+
+@@message{"faceFile":"01_fa_gian_3_0_3_2_0_0_0.png","label":"Джан","voiceFile":"gian_0056.mp3","target":"message"}
+	«Ах да…»
+
+@@message{"target":"message"}
+	Забыл.
+	Яйцо, которое приберёг
+	за ужином.
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Pocket02","volume":1,"file":"SE_RBSE_0262.mp3"}
+	Прячу его за тюфячок,
+	который заменяет мне подушку.
+	Надо съесть, пока не испортилось.
+
+@@message{"target":"message"}
+	Завтра, пожалуй…
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Pocket02"}
+	Как там наши?..
+
+@@message{"target":"message"}
+	Беспокоиться бесполезно.
+	Но перед глазами встают лица товарищей.
+
+@@message{"target":"message"}
+	Вернее, начальства.
+	Господ капо из CR:5.
+
+@@message{"target":"message"}
+	Может, и им придётся несладко.
+	А таким, как Бернардо,
+	будет ещё тяжелее.
+
+@@message{"target":"message"}
+	Но сейчас
+	я ничего не могу сделать.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical02_vrt.png"}
+@@message{"target":"message"}
+	Скручиваюсь на жёсткой койке,
+	словно прикрывая собой
+	своё скудное добро.
+
+@@message{"target":"message"}
+	Сна не будет, знаю.
+	Но всё равно крепко зажмуриваюсь.
+
+@@message{"target":"message"}
+	Темнота — всё-таки лучшее убежище,
+	чем эта реальность…
+
+@@message{"target":"message"}
+	Я уже всерьёз
+	начинаю так думать…
+
+// →[prison00_prologue19:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

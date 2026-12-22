@@ -1,0 +1,94 @@
+//シーンID[ prison06_03Night01_canteen_06_bob_ep ]
+
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"bad_ev006_prison06_03Night01_canteen_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+	……そのあいだにも、ゴンザレスの手下どもの血走っ
+	た目と、荒々しい検査の手が迫ってくる。
+	俺は……逃げ道、いや、生きる方法を――
+
+@@message{"target":"message"}
+	……その時だった。
+
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「んッ！？　おい、てめえこのハゲ！　ボブ！！
+	　そういやあ、そうだった！
+	　てめえもあのトンネルの係をやりたがってたな！？」
+
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@image{"file":"bad_ev006_prison06_03Night01_canteen_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"label":"ボブ","voiceFile":"bob_0065.mp3","target":"message"}
+	「ひっ……！！　ひ……ち、ちが……」
+
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「てめえ。なに、そんなブルってやがるんだ？
+	　さては……！！」
+
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……隣に立つボブの方から、ションベンの悪臭と不快
+	な水の音が漂ってきていた。
+	そのボブの胸ぐらにギャングの手が伸びた――
+
+@@message{"faceFile":"29_fa_bob_0_2_4_3_1.png","label":"ボブ","voiceFile":"bob_0066.mp3","target":"message"}
+	「ひ、ひええ！！　ち、違……！！」
+
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「うるせえ！！　臭えんだよこの電球ハゲが！！」
+
+@@se{"playCount":0,"ambient":false,"id":"Pri44_Punch1","volume":0.75,"file":"SE_Action_0007.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"Bob_Down","volume":1,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	ギャングの拳が、しどろもどろのボブをコンクリの床
+	に殴り倒し、這いつくばらせていた。
+
+@@soundfade{"time":500,"volume":0,"target":"Pri44_Punch1"}
+@@soundfade{"time":500,"volume":0,"target":"Bob_Down"}
+@@message{"faceFile":"29_fa_bob_0_1_4_3_1.png","label":"ボブ","voiceFile":"bob_0067.mp3","target":"message"}
+	「ひ、ぎぎ……！　ちが、そいつ、も……！
+	　……ぐ、ぐが！！　ぎゃ……」
+
+//;SE:踏みつける
+@@se{"playCount":0,"ambient":false,"id":"Pri44_Kick1","volume":1,"file":"SE_Action_0011.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"label":"囚人44","target":"message"}
+	「このクズが！　てめえなんざ、この臭ぇムショで
+	　ハゲ散らかしてるのがお似合いだ、ボケ！」
+
+@@soundfade{"time":500,"volume":0,"target":"Pri44_Kick1"}
+//;SE:また蹴る
+@@se{"playCount":0,"ambient":false,"id":"Pri44_Kick2","volume":0.75,"file":"SE_Weapon_0013.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"29_fa_bob_0_2_1_3_1.png","label":"ボブ","voiceFile":"bob_0068.mp3","target":"message"}
+	「ぐげえ！！　……た、たすけ……ぐえ！
+	　……た、たのむよ、俺も……。
+	　俺もキューバに……　ぐへえ！！」
+
+@@soundfade{"time":500,"volume":0,"target":"Pri44_Kick2"}
+@@message{"faceFile":"","label":"囚人43","voiceFile":"","target":"message"}
+	「バカが。だーれが、てめえなんぞ連れていくかよ。
+	　用済み以前に、糞の役にもたちやしねえ」
+
+//;殴る蹴る
+
+@@se{"playCount":0,"ambient":false,"id":"Pri43_Punch1","volume":1,"file":"SE_Weapon_0028.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Pri43_Kick1","volume":1,"file":"SE_Action_0011.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	ゴンザレスの手下の一人が吐き捨てると……
+	ボブは、数人のギャングたちにケリを入れられてその
+	まま……コンクリの上で動かなくなった……。
+
+@@soundfade{"time":500,"volume":0,"target":"Pri43_Punch1"}
+@@soundfade{"time":500,"volume":0,"target":"Pri43_Kick1"}
+// →[prison06_03Night01_canteen_07_simon_01:]
+// END

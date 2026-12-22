@@ -1,0 +1,227 @@
+//シーンID[ as03_giulio_011 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;＃シーン８　ＣＲ：５本部　対峙するベルナルドとハーヴェイ捜査員チーム
+//;背景　ＣＲ：５本部　中庭　ゲート前　～前のシーンと同じ
+
+@@image{"y":-14,"file":"BG10_01_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+	――鉄柵と、鉄の扉。
+	それが固く閉じられた、ＣＲ：５本部の正面ゲート。
+	その前では、ＦＢＩ捜査員たちの車と捜査員が居並び、
+
+@@message{"faceFile":"03_fa_bernardo_3_1_1_0_1_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0792.mp3","target":"message"}
+	「…………。――ん……？」
+
+@@se{"id":"BRAKE_1","volume":1,"file":"SE_Vehicle_0016.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"BRAKE_1"}
+	それと対峙していた、ベルナルド・オルトラーニ幹部
+	と彼の部下たち。そこに……
+	丘の坂道を上がってきたセダンが停まり、
+
+//;SE:走ってきた車　開くドア
+
+@@se{"id":"Car_Door_Open1","volume":1,"file":"SE_Vehicle_0021.mp3","ambient":false,"playCount":0}
+	これも捜査員らしい男が、苦り切った顔で進み――
+	捜査員たちのボス、あの肥満腹のハーヴェイ捜査官に
+	何事かを耳打ち、する。
+
+@@soundfade{"time":250,"volume":0,"target":"Car_Door_Open1"}
+@@message{"faceFile":"23_fa_harvey_0_2_0_1_1.png","label":"ハーヴェイ","voiceFile":"harvey_0094.mp3","target":"message"}
+	「……なに？　……チィ、クソが！！　役立たずめ！
+	　では、あいつらは――」
+
+@@message{"target":"message"}
+	ハーヴェイは毒づき、そこまで言ってしまってから。
+	自分を見ているマフィアの黒服たちに気づき。
+	ハッとして口をつぐみ、つばを吐き散らす。
+
+@@message{"faceFile":"23_fa_harvey_0_2_1_1_1.png","label":"ハーヴェイ","voiceFile":"harvey_0095.mp3","target":"message"}
+	「……ファック、くそ！　車に、入れ！」
+
+@@se{"id":"Car_Door_Close1","volume":1,"file":"SE_Vehicle_0023.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Car_Door_Close1"}
+	ハーヴェイは今ごろ、部下を車に入れて自分も入り。
+	そこで何かの指示を吐き散らすのが……見える。
+
+@@image{"y":-14,"file":"03_st_bernardo_after_002.png","flipX":false,"target":"image1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0793.mp3","target":"message"}
+	「……ふん。マヌケめ。――ということは……」
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_0_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0068.mp3","target":"message"}
+	「……カポたちの身柄確保に失敗した。
+	　そんな雰囲気でしたね」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_4_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0794.mp3","target":"message"}
+	「ああ。だろうな。もし違ったら……
+	　俺の卓上小型計算機を賭けてもいい――
+	　……ジャン、無事でいてくれよ」
+
+@@image{"y":-14,"file":"03_st_bernardo_after_003.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_4_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0795.mp3","target":"message"}
+	「……頼むぞ、ジュリオ……！　ジャンを、頼む」
+
+@@se{"id":"Car_Door_Open2","volume":1,"file":"SE_Vehicle_0021.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Car_Door_Open2"}
+	不味いものでも食ったような顔のハーヴェイが車を降
+	りてきた。
+	そこに――
+
+//;SE:鉄のドア、開く　事務所風　～さわやか
+
+@@se{"id":"Gate_Open1","volume":0.5,"file":"SE_A5_07205.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"Gate_Open1"}
+@@se{"id":"bukaStep1","volume":1,"file":"SE_S181-43.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"03_st_bernardo_after_002.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":2000,"volume":0,"target":"bukaStep1"}
+	正面ゲートの脇、監視スリットのある鉄扉が開くとそ
+	こから黒服の部下が走ってきて――
+	ベルナルドに敬礼し、そして……報告の相手を見る。
+
+@@message{"faceFile":"","label":"ベルナルドの部下","voiceFile":"","target":"message"}
+	「コマンダンテ、その……市街から、電話が」
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0796.mp3","target":"message"}
+	「なに？　まさか……待て、ここでは話すな。
+	　俺宛か？　まさかジャン……」
+
+@@message{"faceFile":"","label":"ベルナルドの部下","voiceFile":"","target":"message"}
+	「いえ、それが……
+	　電話の用件は、隊長ではなく――
+	　副隊長、あなた宛に電話で言伝てが」
+
+@@message{"faceFile":"44_fa_giovanni_0_0_1_0_0_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0069.mp3","target":"message"}
+	「……。えっ？　俺？」
+
+@@message{"faceFile":"","label":"ベルナルドの部下","voiceFile":"","target":"message"}
+	「はい、電話は……デイバン市警からです。
+	　ボンドーネ家のベレット執事、からでした。
+	　彼は、いま捜査局に身柄を拘束されており――」
+
+@@image{"y":-14,"file":"03_st_bernardo_after_003.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_6_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0797.mp3","target":"message"}
+	「……！　やはり、あちらでも動いたな。
+	　ということは……ジャンたちは無事、か……？」
+
+@@message{"faceFile":"","label":"ベルナルドの部下","voiceFile":"","target":"message"}
+	「それは……わかりません。
+	　ベレット氏は、副隊長を弁護士として指名したい、
+	　とのことで電話をかけてきました、以上です」
+
+@@message{"faceFile":"44_fa_giovanni_0_0_1_0_1_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0070.mp3","target":"message"}
+	「えっ俺？」
+
+@@message{"faceFile":"03_fa_bernardo_3_1_1_1_4_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0798.mp3","target":"message"}
+	「……なるほど。そういうことか……！」
+
+@@message{"faceFile":"23_fa_harvey_0_2_2_1_1.png","label":"ハーヴェイ","voiceFile":"harvey_0096.mp3","target":"message"}
+	「おい、貴様ら何の話をしている！？」
+
+@@message{"target":"message"}
+	そのハーヴェイを自然極まる無視で、いわゆるシカト
+	したベルナルドは――
+	部下のジョバンニの肩を叩き、命令する。
+
+@@sound{"file":"BGM_13.mp3","volume":1}
+@@image{"y":-14,"file":"03_st_bernardo_after_002.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0799.mp3","target":"message"}
+	「よし。ジョバンニ。
+	　おまえはこれからデイバン市警に急行しろ。
+	　ベレット氏の弁護士として業務に当たれ」
+
+//;↓ちょっと遅れて意味がわかった
+@@message{"faceFile":"44_fa_giovanni_0_0_0_1_1_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0071.mp3","target":"message"}
+	「え、えっと。……。は、はい。承知しました」
+
+@@se{"id":"bukaStep2","volume":1,"file":"SE_S181-18.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_01_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"bukaStep2"}
+	小さく敬礼を返したジョバンニは、その顔に小さな笑
+	み、そして任務への覚悟を浮かべ――
+	車の手配をしに正面ゲートの方へ、走る。
+
+@@message{"faceFile":"23_fa_harvey_0_3_2_1_1.png","label":"ハーヴェイ","voiceFile":"harvey_0097.mp3","target":"message"}
+	「な……！？　お、おい止まれ！　勝手に動くな！
+	　貴様らマフィアは、麻薬密輸と隠蔽の共犯！
+	　その容疑がかかっているんだ……！」
+
+@@message{"faceFile":"23_fa_harvey_0_2_1_1_1.png","label":"ハーヴェイ","voiceFile":"harvey_0098.mp3","target":"message"}
+	「俺たち捜査員の指示に従わないと……！
+	　そのままワッパかけて拘置所にぶち込むぞ！」
+
+//;↓こういうケンカは強い　さすがのベルナルド副官
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_0_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0072.mp3","target":"message"}
+	「自分は、弁護人として被疑者からの召喚を受けてい
+	　ます。これは被疑を受けた市民の正当な権利です。
+	　――それを邪魔立てなさると？」
+
+@@message{"faceFile":"23_fa_harvey_0_1_2_1_1.png","label":"ハーヴェイ","voiceFile":"harvey_0099.mp3","target":"message"}
+	「な……！　きいたようなクチを――」
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_0_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0073.mp3","target":"message"}
+	「先程も申し上げましたが自分はこの州の弁護士資格を
+	　もっている、そして弁護を必要としている市民がいる。
+	　まさかそれを妨害なさると？　法を司るあなた方が？」
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_1_0_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0074.mp3","target":"message"}
+	「被疑者は警察署から電話をしている。
+	　これで指名弁護士が到着しなかったら……
+	　これは明確な権利行使への妨害、州法への侮辱です」
+
+@@message{"faceFile":"23_fa_harvey_0_2_2_1_1.png","label":"ハーヴェイ","voiceFile":"harvey_0100.mp3","target":"message"}
+	「ぐ……！　こ、この……」
+
+@@message{"target":"message"}
+	ハーヴェイは、完全に言に詰まって……いた。
+	論破完了、という顔をしたジョバンニは駐車場へと
+	急ぎ、涼しい顔のベルナルドは――
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_4_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0800.mp3","target":"message"}
+	「……よし、これで外とのパイプが１本――
+	　……ジャン、待っていてくれ。
+	　すぐに、俺も助けに行くぞ…………」
+
+@@message{"target":"message"}
+	筆頭幹部は、小さく独り言で唇を動かす。
+	その彼の目が、おそらく彼らのカポと仲間――
+	ジャンたちが逃げたであろう、西の方向を見る。
+
+@@message{"target":"message"}
+	……のんきなぐらいによく晴れた、５月の空。
+	そこに――
+
+//;SE:遠くの飛行機　プロペラ　レシプロエンジン
+
+@@se{"id":"PLANE_1","volume":0.35,"file":"SE_apengine.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_50_02.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf01_vertical01.png","reverse":true}
+	…………。見慣れない飛行機だった。
+	寸胴の機体に波形外板を張った三発機が――
+
+@@soundfade{"time":2000,"volume":0,"target":"PLANE_1"}
+	……デイバン郊外、西側の丘陵と荒れ地、幹線道路の
+	上空あたりを飛び、ゆっくりと旋回しているのを見た
+	ベルナルドの目が……スッと、眼鏡の下で鋭くなった。
+
+//;シーン切り替え
+// →[as03_giulio_012:]
+@@soundfade{"time":1500,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

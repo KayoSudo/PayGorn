@@ -1,0 +1,150 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@se{"playCount":0,"ambient":false,"id":"naderu1","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad23.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"naderu1","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+//;EV▽▽▽
+//;bad_ev028
+//;SE:キス　ゆるめ　長め
+@@image{"file":"bad_ev028_rockwell01_02baksi06_B_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":6,"type":"star","time":250,"x":6}
+	Рука Бакши схватила моё лицо……
+	погладила? Когда так подумал ──
+	……нельзя даже укусить, крючковатые
+
+@@message{"target":"message"}
+	пальцы Бакши……
+
+@@soundfade{"time":500,"volume":0,"target":"naderu1"}
+@@se{"playCount":0,"ambient":false,"id":"Kojiakeru1","volume":1,"file":"SE_A1_07139_b.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Kojiakeru1"}
+//01_fa_gian_3_4_5_4_1_1_1.png
+@@image{"file":"bad_ev028_rockwell01_02baksi06_B_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"label":"Джан","voiceFile":"gian_0791.mp3","target":"message"}
+	«……Гу, гуфу…… уу……! У, нугу……!»
+
+@@message{"target":"message"}
+	Мой рот, зубы и челюсть поддевая ──
+
+//02_fa_baxy_bad2_0_5_6_4_1_1_0_0.png
+@@message{"label":"Бакши","voiceFile":"baxy_0376.mp3","target":"message"}
+	«Фа, а-а……! А-а…… н, ну…… фу!»
+
+@@message{"target":"message"}
+	В раскрытый мой рот, как огромное
+	насекомое…… покрытый слизью,
+	кровянистой слюной большой длинный
+
+@@message{"target":"message"}
+	язык зурури, заострившись, входит…….
+
+//01_fa_gian_3_4_1_4_1_1_1.png
+@@message{"label":"Джан","voiceFile":"gian_0792.mp3","target":"message"}
+	«……Гу, фуу……! У, фуну…………»
+
+//;↓これがバクシーのファーストキッス物語
+//02_fa_baxy_bad2_0_5_2_4_1_1_0_0.png
+@@message{"label":"Бакши","voiceFile":"baxy_0377.mp3","target":"message"}
+	«……Ну……! У, пуха, ха-а, ха……! ── ……Поцелуй, такое чувство, что
+	ли……? ……А-а, плохо…… ……Т, ха, нуфу……»
+
+//01_fa_gian_3_4_5_4_1_1_1.png
+@@image{"file":"bad_ev028_rockwell01_02baksi06_B_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_0793.mp3","target":"message"}
+	«……Гуну……! Ку, пу……! Фуа……»
+
+@@message{"target":"message"}
+	Меня внутри рта до самого психа
+	изнасиловали……. Липким длинным
+	языком, будто выковыривая, он
+
+@@message{"target":"message"}
+	облизывает мой язык, сжавшийся от
+	страха внутри рта…… и дыхание было
+	отнято.
+
+//02_fa_baxy_bad2_0_5_2_1_1_1_0_0.png
+@@image{"file":"bad_ev028_rockwell01_02baksi06_B_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Бакши","voiceFile":"baxy_0378.mp3","target":"message"}
+	«……Фу, уа……! А, ха, ха-а, ха……! ── А-а, чёрт……! Эта……
+	собачонка, взбесилась……!!»
+
+@@message{"target":"message"}
+	Когда я заметил…… рука Бакши на моей
+	шее ──
+
+@@screeneffect{"y":8,"type":"star","time":250,"x":8}
+//01_fa_gian_3_4_5_5_5_1_1.png
+@@message{"label":"Джан","voiceFile":"gian_0794.mp3","target":"message"}
+	«Гу……! У, у!? Что…………»
+
+//02_fa_baxy_bad2_0_4_1_1_1_1_0_0.png
+@@message{"label":"Бакши","voiceFile":"baxy_0379.mp3","target":"message"}
+	«Из-за тебя…… это……! Чёрт, фак! ……Почему ── чёрт побери.
+	А-а……! Может, лучше было бы просто убить, это ──»
+
+//02_fa_baxy_bad2_0_4_2_1_1_1_0_0.png
+@@message{"label":"Бакши","voiceFile":"baxy_0380.mp3","target":"message"}
+	«……Плохо……. Жаль, но ── а-а, но ……»
+
+//;SE:首がしまる
+@@se{"playCount":0,"ambient":false,"id":"Kubisime1","volume":1,"file":"SE_A1_07139_c.mp3"}
+@@screeneffect{"y":6,"type":"star","time":250,"x":6}
+@@image{"file":"bad_ev028_rockwell01_02baksi06_B_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//01_fa_gian_3_4_6_4_5_1_1.png
+@@message{"label":"Джан","voiceFile":"gian_0795.mp3","target":"message"}
+	«Гу…… га, ха! ……Гу…………»
+
+@@soundfade{"time":500,"volume":0,"target":"Kubisime1"}
+	Меня, пронзённого и изнасилованного
+	этим психом, так и……. Шею душили. ── И
+	теперь, мгновенно.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	…………Стало темно. Ничего не стало
+	понятно.
+
+//;↓ジャンにハマった　みとめたくない……
+@@message{"label":"Бакши","voiceFile":"baxy_0381.mp3","target":"message"}
+	«А-а……. Чёрт, а-а, чёрт…… почему, чёрт……»
+
+@@message{"target":"message"}
+	……В темноте что-то эхом прозвучало ──
+
+@@message{"target":"message"}
+	……И то сразу исчезло. Ничего не
+	осталось…………
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

@@ -1,0 +1,65 @@
+//シーンID[ prison07_01escape06 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;画面　
+//;背景:刑務所/上階通路（夜、消灯）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":true,"id":"Gian_Step1","volume":0,"file":"SE_Footstep_0025.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Luchino_Step1","volume":0,"file":"SE_Footstep_0017.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Ivan_Step1","volume":0,"file":"SE_Footstep_0013.mp3"}
+@@soundfade{"time":1000,"volume":0.7,"target":"Gian_Step1"}
+@@soundfade{"time":1000,"volume":0.7,"target":"Luchino_Step1"}
+@@soundfade{"time":1000,"volume":0.7,"target":"Ivan_Step1"}
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;ベルナルドのいる階
+//;SE:独房でざわめき騒ぐ主人たち、不穏
+//;SE:急ぎ足の足音、ジャンとルキーノ革靴２、イヴァン１
+@@message{"faceFile":"","label":"囚人71","voiceFile":"","target":"message"}
+	「お、おい、火事……火事なんじゃねえのか？
+	　変な臭いがすんぞ、おい！？」
+
+@@message{"faceFile":"","label":"囚人72","voiceFile":"","target":"message"}
+	「やべえよ、やべえよ……。
+	　こっちまで火が回ったら、俺ら……うあああ」
+
+@@message{"faceFile":"","label":"囚人73","voiceFile":"","target":"message"}
+	「あ、ああ！　看守、看守さん……！
+	　ど、どうなって……あ、ああ！　まって、くれ！」
+
+@@message{"target":"message"}
+	独房に閉じ込められたままの囚人たちは、檻の中の
+	ケモノそのものの有様で騒ぎ、怯えて――いた。
+	もう、眠っているものなど誰もいない。
+
+@@message{"target":"message"}
+	空気の中に、明らかに何かが燃える臭いが漂い始めて
+	いた。
+	煙がここまで上がってきたら、この騒ぎじゃ済まない。
+
+@@message{"target":"message"}
+	……よし。いい頃合いだ。
+
+//;ここまでの騒ぎの中でイヴァン、ルキーノを救出
+//;イヴァンは囚人服、ルキーノは看守服
+//;↓ここのジャンとルキーノ、看守の変装フェイスです
+@@message{"faceFile":"04_fa_luchino_2_4_3_0_0_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0152.mp3","target":"message"}
+	「……フン、やっと騒ぎに火がついてきたな」
+
+@@message{"faceFile":"01_fa_gian_2_5_0_0_3_0_0.png","label":"ジャン","voiceFile":"gian_0635.mp3","target":"message"}
+	「さて、ベルナルドおじさんも連行しにいかねぇと」
+
+@@message{"target":"message"}
+	看守服姿のルキーノが微かにニヤリ。
+	そして俺たちに連行される形のイヴァンが憮然とした
+	表情をしつつも騒ぎの方へ目を向けた。
+
+// →[prison07_01escape07:]
+@@soundfade{"time":750,"volume":0,"target":"LoydStep1"}
+@@soundfade{"time":750,"volume":0,"target":"JoshuaStep1"}
+@@soundfade{"time":750,"volume":0,"target":"Ivan_Step1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

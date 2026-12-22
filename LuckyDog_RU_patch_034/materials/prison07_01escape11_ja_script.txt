@@ -1,0 +1,248 @@
+//シーンID[ prison07_01escape11 ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@se{"playCount":3,"ambient":true,"id":"EM_SIREN_ES11","volume":0,"file":"SE_siren_D.mp3"}
+@@soundfade{"time":2500,"volume":0.05,"target":"EM_SIREN_ES11"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"06_fa_ivan_2_0_3_0_0_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0179.mp3","target":"message"}
+	「どうするよ。
+	　あの野郎は、あきらめるか」
+
+@@message{"target":"message"}
+	周りの房の囚人のハナシじゃ、連れだされたのは
+	サイレンが鳴る少し前……
+
+@@message{"target":"message"}
+	手錠をかけられて、看守３人がかりで連行ってことは、
+	移送か――？
+
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"01_fa_gian_4_5_4_2_1_1_0_1.png","label":"ジャン","voiceFile":"gian_0646.mp3","target":"message"}
+	「バカぬかせ！　全員そろってねえと意味ねえんだ！」
+
+@@message{"faceFile":"06_fa_ivan_3_0_1_0_3_1_0.png","label":"イヴァン","voiceFile":"ivan_0180.mp3","target":"message"}
+	「じゃあ、どうすんだよ！？
+	　早く動かねえと、俺たちもヤバイぞ！！」
+
+@@message{"target":"message"}
+	苛立ったイヴァンの言葉に……。
+	――俺は、もう２秒間だけ使って考える。
+	そして、
+
+@@message{"faceFile":"01_fa_gian_3_5_6_0_5_1_0.png","label":"ジャン","voiceFile":"gian_0647.mp3","target":"message"}
+	「く……！　――みんな、来てくれこっちだ！」
+
+//;SE:小走りジャン　革靴
+
+@@se{"playCount":0,"ambient":true,"id":"CR4_Run01","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@message{"target":"message"}
+	ベルナルドの戸惑う声が聞こえていたが――
+	すぐに、３人分の足音が俺についてきてくれていた。
+
+//;SE:足音　全員
+//;背景:刑務所/１階通路（夜、消灯）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"BG01_09_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+	後ろに、３人の男たちを引き連れて走り、そして。
+	サイレンの鳴り響く通路を急ぎ、
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@soundfade{"time":500,"volume":0,"target":"CR4_Run01"}
+@@wait{"force":false,"time":500}
+//;背景:刑務所/中央通路（夜、消灯）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	俺は通路の角、最後の曲がり角で止まり……。
+	手で静かに３人を制止――
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	この棟、建物の出口の方をうかがう。
+	そこは――看守たちが出入りする通用口だった。
+
+@@message{"target":"message"}
+	普段では、ありえない。
+	頑丈なスチールのドアが、だらしなく開け放たれたま
+	ま――外の、どす黒い夜の闇が覗けていた。
+
+@@message{"target":"message"}
+	そこには……見たところ、看守の姿は……ない。
+
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_4_5_2_0_1_1_0_1.png","label":"ジャン","voiceFile":"gian_0648.mp3","target":"message"}
+	「……ルキーノ。あんた俺と一緒に、先に出てくれ。
+	　向こう側に看守がいたら……黙らせる」
+
+//message{"target":"message"}
+//俺の言葉に、ルキーノは“ン？”という顔をし、
+//そして自分の着ている不格好な制服に気づいて、
+
+//;↓後半、ニヤリ
+@@message{"faceFile":"04_fa_luchino_2_4_3_0_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0158.mp3","target":"message"}
+	「ン？　ああ。そういうことか。
+	　……フン、身体がなまってなけりゃ、いいがな！」
+
+@@message{"target":"message"}
+	暴力の予感に、ニッと歯をむいて笑ったルキーノに俺
+	は頷き……。
+
+@@se{"playCount":0,"ambient":true,"id":"LuchinoStep1","volume":1,"file":"SE_Footstep_0025.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0017.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@message{"target":"message"}
+	看守の仮装をした俺とルキーノが扉の前に進む。
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	――見張りがいる、はずだ。
+	――この騒ぎで、増員されてるかもしれない。
+	そいつらを、速攻で叩きのめさないとここでアウトだ。
+
+@@message{"target":"message"}
+	俺がそう思った途端、だった。
+
+@@se{"playCount":0,"ambient":false,"id":"Luchino_STOP","volume":1,"file":"SE_RBSE_0252.mp3"}
+@@soundfade{"time":250,"volume":0,"target":"LuchinoStep1"}
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"04_fa_luchino_3_4_0_0_3_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0159.mp3","target":"message"}
+	「……！　待て、ジャン。おい」
+
+@@soundfade{"time":250,"volume":0,"target":"Luchino_STOP"}
+@@message{"target":"message"}
+	ガッとルキーノが足を止め、出口を指差す。
+	履きなれない革靴で急ブレーキをかけた俺の足は、
+	ルキーノと同じものを見つけて……固まる。
+
+@@message{"target":"message"}
+	開け放たれているスチールの、頑丈な扉。
+	その向こうには……。
+	ボロ布を放り出したような陰がいくつも、あった。
+
+@@soundfade{"time":2500,"volume":0,"target":"EM_SIREN_ES11"}
+@@message{"target":"message"}
+	そして、空気の中に混じっている強い、血の臭い。
+	近寄ってきた俺たちを誰何したりする声は――
+	……無かった。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	俺は、扉の向こうへ。ルキーノもそれに続く。
+	――そこには……看守は、いなかった。
+
+@@message{"target":"message"}
+	…………――
+
+@@message{"target":"message"}
+	――あったのは、いくつもの死体。
+	看守の服を着たその身体からは、頭蓋からは、地面を
+	濡らすほどの大量のどす黒い血が溢れだしている。
+
+@@message{"target":"message"}
+	どの死体にも、間近から銃弾で身体を抉られた痕。
+	……これは――
+
+//;↓ここで死んでるＧＤは、機関車に向かったバクシー手下の応援
+@@message{"faceFile":"04_fa_luchino_2_4_5_0_1_1_0_1.png","label":"ルキーノ","voiceFile":"luchino_0160.mp3","target":"message"}
+	「全員、殺られてるな。撃たれたか……。
+	　ん？　おい、こいつ――」
+
+//;SE:軽く蹴る
+
+@@se{"playCount":0,"ambient":false,"id":"Luchino_BodyCheck_A","volume":1,"file":"SE_RBSE_0251.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Luchino_BodyCheck_B","volume":1,"file":"SE_A5_13417.mp3"}
+@@message{"target":"message"}
+	ルキーノが、血の海の中でぶっ倒れていた死体の
+	ひとつを、つま先で転がす。
+	そいつは……囚人服を着ている、死体だ。
+
+@@soundfade{"time":250,"volume":0,"target":"Luchino_BodyCheck_A"}
+@@soundfade{"time":250,"volume":0,"target":"Luchino_BodyCheck_B"}
+// ボブと看守ということにしておく
+@@message{"target":"message"}
+	……ほとんどハチの巣にされたその死体――
+	かろうじて原形を留めている首筋には、
+	ＧＤの刺青……。
+
+@@message{"target":"message"}
+	――どういうこった？
+
+@@message{"faceFile":"04_fa_luchino_5_4_5_0_0_1_0_1.png","label":"ルキーノ","voiceFile":"luchino_0161.mp3","target":"message"}
+	「暴動起こした奴が、先にここまで来たのか？
+	　……いや、早すぎるか」
+
+@@message{"target":"message"}
+	くそ、先客が動いてやがるのか……。
+	急がねえと……！
+
+@@message{"target":"message"}
+	俺は手で合図をして、ベルナルドとイヴァンを呼ぶ。
+	駆け寄ってきた２人は、死体と血泥を見……。
+
+@@message{"faceFile":"03_fa_bernardo_3_0_6_1_4_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0148.mp3","target":"message"}
+	「……な！？　なんだ、これは」
+
+@@se{"playCount":0,"ambient":false,"id":"picya1","volume":0.7,"file":"SE_A5_01006.mp3"}
+@@message{"faceFile":"06_fa_ivan_4_0_3_1_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0181.mp3","target":"message"}
+	「チッ、ファック、汚えなあ踏んじまったぞ」
+
+@@soundfade{"time":250,"volume":0,"target":"picya1"}
+@@se{"playCount":0,"ambient":true,"id":"Riot_Voice01","volume":0,"file":"SE_Ambient_0087.mp3"}
+@@soundfade{"time":1500,"volume":0.05,"target":"Riot_Voice01"}
+@@message{"faceFile":"01_fa_gian_3_5_4_0_5_1_0.png","label":"ジャン","voiceFile":"gian_0649.mp3","target":"message"}
+	「たぶん、俺たち以外にも……。
+	　この騒ぎに乗っかってる奴らがいる。
+	　急がないと巻き添え喰らうぜ――ほれ」
+
+@@se{"playCount":0,"ambient":false,"id":"Bom","volume":0.3,"file":"SE_DSSE0008.mp3"}
+	さっきから聞こえていた、建物のどこかから響いてく
+	る荒れ狂った囚人たちの怒声と、何かの破壊音。
+	それが次第に大きくなっていた。
+
+//;SE:服を急いで着る
+@@se{"playCount":0,"ambient":false,"id":"kiru1","volume":0.7,"file":"SE_LF_0014.mp3"}
+@@message{"target":"message"}
+	俺は、その場で手早く看守の服を脱ぎ捨て、
+	持っていた自分の囚人服に足を通す。
+
+@@soundfade{"time":500,"volume":0.05,"target":"Bom"}
+@@soundfade{"time":250,"volume":0,"target":"kiru1"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":750}
+@@sestop{"id":"EM_SIREN_ES11"}
+@@sestop{"id":"CR4_Run01"}
+@@sestop{"id":"LuchinoStep1"}
+@@sestop{"id":"GianStep1"}
+@@sestop{"id":"Luchino_STOP"}
+@@sestop{"id":"Luchino_BodyCheck_A"}
+@@sestop{"id":"Luchino_BodyCheck_B"}
+@@sestop{"id":"picya1"}
+@@sestop{"id":"Bom"}
+@@sestop{"id":"kiru1"}
+// →[prison07_01escape12:]
+// END

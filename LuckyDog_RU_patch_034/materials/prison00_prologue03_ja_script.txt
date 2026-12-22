@@ -1,0 +1,255 @@
+//シーンID[ prison00_prologue03 ]
+//;刑務所のジャンのシーンへ
+//;ＳＥ　ベルの音（起床ブザー）
+//;背景:刑務所/独房（朝）
+//;本編とおなじく、収監状態からゲームスタート
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"image1","alpha":0.5,"y":-14,"flipX":false,"file":"BG50_01_01.png"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@soundfade{"volume":0,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"MorningBELL_1","volume":1,"file":"SE_A6_19546.mp3"}
+@@screeneffect{"y":14,"type":"shake2small","time":250,"x":14}
+@@wait{"force":false,"time":1000}
+//;刑務所のジャンのシーンへ
+//;背景:刑務所/独房（朝）
+//;本編とおなじく、収監状態からゲームスタート
+@@soundfade{"time":1500,"volume":0.5,"target":"MorningBELL_1"}
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"01_fa_gian_1_0_5_0_3_0_0.png","label":"ジャン","voiceFile":"gian_0001.mp3","target":"message"}
+	「……っ、ふぁ……。
+	　む…………ふあぁぁっ……起床時間、ね……。
+	　はいはい、わかってますよ起きますよ……」
+
+@@soundfade{"time":3000,"volume":0,"target":"MorningBELL_1"}
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":500,"volume":0.25,"target":"AMB_ZAW01"}
+@@se{"playCount":0,"ambient":false,"id":"Sheet01","volume":1,"file":"SE_Apparel_0002.mp3"}
+	ここＢ号棟の独居房に、おなじみの耳障りな音が響き
+	渡っていた。毎朝お馴染み、起床のベルの音だ。
+	つまり今は朝の７時。
+
+@@soundfade{"time":250,"volume":0,"target":"Sheet01"}
+@@se{"playCount":0,"ambient":false,"id":"Sheet02","volume":1,"file":"SE_RBSE_0251.mp3"}
+	グッドモーニング。くそったれた刑務所ワールド。
+	俺はカチカチに固くて冷たくてつれない、刑務所の鉄
+	のベッド、そしてマットレスの上で身を起こす。
+
+@@soundfade{"time":250,"volume":0,"target":"Sheet02"}
+	俺が寝ぼけ眼で世界の果て――
+	鉄格子の前で一人ぼっちの整列をしていると、２度め
+	の起床のベルが鳴った。
+
+@@se{"playCount":0,"ambient":false,"id":"Morning_GateUnlock01","volume":0.5,"file":"SE_A5_07205.mp3"}
+	こいつが鳴ったときに、看守サマがこの独居房が並ぶ
+	通廊を巡回に来る――そのときまだベッドに入ってる
+	ノロマは、見つかって罰をくらう。
+
+@@soundfade{"time":250,"volume":0,"target":"Morning_GateUnlock01"}
+@@se{"playCount":0,"ambient":true,"id":"Roid_Step01","volume":0,"file":"SE_Footstep_0025.mp3"}
+@@soundfade{"time":1500,"volume":1,"target":"Roid_Step01"}
+@@soundfade{"time":1000,"volume":0,"target":"AMB_ZAW01"}
+	鉄格子と、鋼鉄の扉の向こうには俺と同じように独房
+	の中で、鉄格子の向こうで立っている間抜けな囚人野
+	郎たちのしましま服が見えていた。
+
+//;SE:響く足音、鉄格子を鳴らす
+@@message{"target":"message"}
+	看守が通廊を進み、囚人たちを点呼しながらその独房
+	の鍵を開けている音が聞こえてきていた。
+	俺は自分の順番が来るのを気だるく、待つ。
+
+@@message{"target":"message"}
+	そして、
+
+@@soundfade{"time":500,"volume":0,"target":"Roid_Step01"}
+@@sestop{}
+//;SE:警棒で鉄格子を軽く打つ
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0001.mp3","target":"message"}
+	「――囚人番号……０２８５６。
+	　ジャン・カルロ・ブルボン・デル・モンテ！」
+
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@message{"faceFile":"01_fa_gian_1_0_1_1_1_0_0.png","label":"ジャン","voiceFile":"gian_0002.mp3","target":"message"}
+	「うっす」
+
+@@message{"target":"message"}
+	看守が、鉄格子を警棒で鳴らしながら俺の番号と、そ
+	してご丁寧にフルネームを規則通り、いつもと同じよ
+	うに呼ぶ。俺も同じく、返事をする。
+
+//;ロイド、上機嫌で、でも愚痴をこぼしたい雰囲気
+//;朝ジャン:朝シャンっぽい語感の
+@@se{"playCount":0,"ambient":false,"id":"Morning_RoomUnlock01","volume":1,"file":"SE_Facilities_0034.mp3"}
+@@message{"faceFile":"19_fa_roid_0_1_1_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0002.mp3","target":"message"}
+	「ふふん。――グッモーニン、ジャン。
+	　いやー、こうやって朝ジャン見るとホッとするな」
+
+@@soundfade{"time":250,"volume":0,"target":"Morning_RoomUnlock01"}
+	看守のロイドが、ジャラジャラした鍵束で俺の房の鍵
+	を開けているあいだも――俺はいちおう、直立不動。
+	それでも、看守の軽口には答えておく。
+
+@@message{"faceFile":"01_fa_gian_1_0_10_1_3_0_0.png","label":"ジャン","voiceFile":"gian_0003.mp3","target":"message"}
+	「……えー。俺ってもしかして癒し系？」
+
+//;２段目からナイショ話ふうに、音量はそのままで
+@@message{"faceFile":"19_fa_roid_0_1_0_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0003.mp3","target":"message"}
+	「うん、そうかもねー。
+	　ホントは顔見るだけじゃなくってさあ。ジャン。
+	　オトモダチになれると俺もっと癒されるんだけど」
+
+//;↓相手がガチのアレなので、引きつつ営業スマイル
+@@message{"faceFile":"01_fa_gian_2_0_0_3_4_0_0.png","label":"ジャン","voiceFile":"gian_0004.mp3","target":"message"}
+	「え。……えーと。ハハハ、そ、そりゃどうも」
+
+//;SE:鍵を開ける音
+
+@@message{"target":"message"}
+	点呼と、そして……いわゆる“おさそい”の言葉を俺
+	にしか聞こえないようにしてロイドが言うあいだも、
+	俺はぼーっと立っているだけ――
+
+@@message{"target":"message"}
+	鍵は開けられても、囚人が外に出て食堂に行っていい
+	のは、この階の独房が全て点呼と点検を終え解放され
+	てからだ。俺はしばらく、このまま……。
+
+@@message{"faceFile":"19_fa_roid_0_1_1_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0004.mp3","target":"message"}
+	「ジャンだったら俺、いつだってウェルカムさ。
+	　バッチリ準備して待っておくし場所も作るからさー。
+	　あー、いきなり無理矢理ってのも好きだけどさー」
+
+@@message{"faceFile":"01_fa_gian_2_0_0_3_4_2_0.png","label":"ジャン","voiceFile":"gian_0005.mp3","target":"message"}
+	「は、ははは……。好きだなー、あんたも」
+
+@@message{"target":"message"}
+	……刑務所の中がソッチ、いわゆるソドム、ホモの巣
+	窟になっちまうのはマリア様が神聖なのと同じで間違
+	い無しの大鉄板、ってやつなんだが……。
+
+@@message{"target":"message"}
+	……まさか、看守が一番その悪徳にどっぷり浸かって
+	いようとは。しかも、そいつが俺のことをお気に入り
+	とか……ああ、神サマ。
+
+//;SE:鉄の扉を開ける
+
+@@message{"target":"message"}
+	俺の房の扉を開けたロイドは――
+	次の房に行かず、何か、俺の房の不審物でもチェック
+	するふりをしながら……気だるそうに、
+
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0005.mp3","target":"message"}
+	「そんなことより聞いてくれよジャン。
+	　言ったっけ？　俺さー、いま歳いったオヤジが
+	　ツボっていうかブームでさ。これ２周目くらいかな」
+
+@@message{"faceFile":"19_fa_roid_0_1_0_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0006.mp3","target":"message"}
+	「それも汚い脂っぽいオヤジにやられるのが熱くてさ」
+
+@@message{"target":"message"}
+	こんなとき、いったいどんな顔すればいいの？
+	というか、はあ、と相づち打つしか俺には出来ない。
+	出来っこない。
+
+//;汚部屋＝おへや
+@@message{"faceFile":"19_fa_roid_0_1_0_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0007.mp3","target":"message"}
+	「先週入った新入りの囚人に良い感じのが何人かいて
+	　さ、ちょっと粉かけといたのよねえ。そしたらその
+	　一人と昨日さあ、例の汚部屋でヤレたんだけどさあ」
+
+@@message{"faceFile":"19_fa_roid_0_1_0_1_0_1_0.png","label":"ロイド","voiceFile":"roid_0008.mp3","target":"message"}
+	「そしたら、なんていうの？　下手っていうかさー」
+
+@@message{"faceFile":"19_fa_roid_0_0_0_1_0_1_0.png","label":"ロイド","voiceFile":"roid_0009.mp3","target":"message"}
+	「いるじゃん？
+	　荒っぽくすりゃ相手が喜ぶと思ってるヤツ、
+	　まさにそれでさー。まいっちゃったよ」
+
+@@message{"target":"message"}
+	そりゃコッチのセリフだよ、朝っぱらから……。
+	という言葉を微笑みの裏側に俺は隠して、直立不動。
+
+@@message{"target":"message"}
+	ロイドは周囲の独房を見、検査終わり、とでもいった
+	ふうに棍棒で肩を叩く。
+
+@@message{"faceFile":"19_fa_roid_0_1_0_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0010.mp3","target":"message"}
+	「しかしジャンも、物好きっていうか。
+	　刑期はあと半年だっけ？
+	　それまではおとなしくしていてよ。頼むから」
+
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0011.mp3","target":"message"}
+	「……脱獄とかしなきゃ、本来ならとっくに刑期が
+	　あけてシャバに戻れてたんだろう、ジャンってば。
+	　まったく、毎回どうやって抜け出すんだか」
+
+@@message{"faceFile":"01_fa_gian_1_0_10_6_3_0_0.png","label":"ジャン","voiceFile":"gian_0006.mp3","target":"message"}
+	「そりゃ企業秘密ってことで、ひとつ」
+
+//;↓途中から、ふっとまじめに（心配で）
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0012.mp3","target":"message"}
+	「……まあ、ともかく――馬鹿なことは考えないでよ。
+	　所長のやつが、脱獄や暴動の時には発砲を許可する、
+	　ってさ」
+
+@@message{"faceFile":"01_fa_gian_2_0_12_3_4_0_0.png","label":"ジャン","voiceFile":"gian_0007.mp3","target":"message"}
+	「……それはそれは。
+	　ダイジョーブだって。脱獄なんて、しないしない」
+
+@@message{"faceFile":"19_fa_roid_0_1_0_1_0_1_0.png","label":"ロイド","voiceFile":"roid_0013.mp3","target":"message"}
+	「どうだか。ま……さっきのハナシ考えておいてよ」
+
+//;SE:足音　遠ざかる
+
+@@se{"playCount":0,"ambient":true,"id":"Roid_Step02","volume":1,"file":"SE_Footstep_0025.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Roid_Step02"}
+	ロイドが別の独房へと行ってしまうと――
+	鉄格子のむこう、がらんとした通廊に俺はまだ半分寝
+	ぼけている目をボンヤリ向けていた。
+
+@@soundfade{"time":250,"volume":0,"target":"Roid_Step02"}
+//;SE:ブザーの音
+
+@@message{"target":"message"}
+	この階の通廊に、点検と解錠完了の合図であるブザー
+	が鳴り響いた。その音に呼ばれて、俺たち囚人はやっ
+	とシケた立ちんぼから解放される。
+
+//;SE:囚人たちの足音
+//;背景:刑務所/上階通廊（朝）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":false,"id":"Gian_Step","volume":0.8,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG01_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	俺たち囚人は――この棟、この階だけで５０人が２列
+	づつで１００人いる悪党どもは、数人の看守が見張る
+	通廊をいちおう隊列らしきものを作って進んでいった。
+
+@@message{"target":"message"}
+	ここマジソン刑務所には強制労働もない。
+	労役はあるけど志願制で、なんとちゃんと報酬が
+	もらえる。ぬるーい刑務所、マジソン刑務所。
+
+//;SE:囚人の足音、会話のガヤ
+@@message{"faceFile":"01_fa_gian_1_0_5_2_3_0_0.png","label":"ジャン","voiceFile":"gian_0008.mp3","target":"message"}
+	「いいのかねえ。悪党に、こんなラクさせちゃって。
+	　――マ、こっちは大助かりですけどー」
+
+@@message{"target":"message"}
+	俺は気だるく独りごとなど吐いて……メシのあとに喫う
+	至福の一服、ポケットの中の煙草の本数を指で探り――
+	うん、２本ばかし取引で使ってパンを１個増やそうか。
+
+@@message{"target":"message"}
+	そんな、ヌルくてしょぼいラッキーに浸って、俺は囚
+	人どもの群れに混じって、１階の食堂へと降りていく。
+
+// →[prison00_prologue04:]
+@@soundfade{"time":1000,"volume":0,"target":"Gian_Step"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@sestop{}
+// END
