@@ -1,0 +1,295 @@
+//シーンID[ prison00_prologue12 ]
+
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"SimonStep","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"SimonStep"}
+@@message{"target":"message"}
+	Саймон замечает его раньше меня
+	и спешно уходит в очередь
+	к другому столу.
+
+@@message{"target":"message"}
+	А я приветствую Бернардо,
+	чуть махнув рукой.
+
+@@sestop{"id":"SimonStep"}
+	Его поднос несут подручные.
+	Бернардо устало улыбается
+	и поднимает указательный палец.
+
+@@message{"target":"message"}
+	Люди у него за спиной
+	тут же расходятся в разные стороны.
+
+//;ベルナルド囚人服姿　登場
+@@image{"file":"03_st_bernardo_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"03_fa_bernardo_2_0_1_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0032.mp3","target":"message"}
+	«Привет, Джан. Как раз вовремя.
+	Есть минутка поговорить?»
+
+@@message{"target":"message"}
+	О, тюремная несправедливость!
+	Я тут стоял и тупо ждал,
+	пока освободится стол…
+
+@@message{"target":"message"}
+	А люди Бернардо
+	молча берутся за дело…
+
+@@message{"target":"message"}
+	Наши из CR:5 сгоняют со скамей
+	тех, кто ещё ест.
+	И вот целый стол к нашим услугам.
+
+//;SE:椅子に座る　食器の音
+@@se{"playCount":0,"ambient":false,"id":"Gian_SitDown","volume":1,"file":"SE_Action_0008.mp3"}
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":250,"volume":0,"target":"Gian_SitDown"}
+	Парни понуро уходят,
+	унося подносы с недоеденным ужином.
+	Я лишь пожимаю плечами.
+
+@@message{"target":"message"}
+	И усаживаюсь за стол,
+	окружённый охраной.
+	Островок драгоценного простора.
+
+@@message{"faceFile":"01_fa_gian_2_0_12_0_3_0_0.png","label":"Джан","voiceFile":"gian_0035.mp3","target":"message"}
+	«Благодарствую. Ну что, милый, умаялся?
+	Поздновато ты сегодня. А, у тебя же встреча была?»
+
+@@message{"target":"message"}
+	Бернардо тоже садится.
+	Вид у него усталый и раздражённый.
+
+@@message{"target":"message"}
+	Втыкает ложку в суп,
+	но ко рту так и не подносит.
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_0_4_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0033.mp3","target":"message"}
+	«Да, была…
+	Чёртова тюрьма. Эти мелкие чинуши…»
+
+@@message{"target":"message"}
+	Подручные, видимо, что-то почуяли
+	и отходят подальше.
+
+@@message{"target":"message"}
+	Бернардо несколько раз
+	сурово оглядывается из-за очков.
+
+@@message{"target":"message"}
+	Проверяет, не услышит ли нас кто —
+	ни посторонние зэки,
+	ни его собственные люди.
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_3_4_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0034.mp3","target":"message"}
+	«Встреча была назначена на три, но её задержали…
+	В итоге я поговорил с адвокатом только по телефону».
+
+@@message{"faceFile":"01_fa_gian_2_0_10_0_0_0_0.png","label":"Джан","voiceFile":"gian_0036.mp3","target":"message"}
+	«Твой адвокат опоздал?.. Да нет, это вряд ли.
+	Что-то случилось?»
+
+@@message{"target":"message"}
+	Бернардо кивает,
+	со вздохом отвечая: «Да».
+
+@@message{"target":"message"}
+	Подносит хлеб ко рту,
+	но тут же кладёт обратно на поднос.
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_2_5_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0035.mp3","target":"message"}
+	«Адвокат прибыл вовремя. Но надзиратели там суетились,
+	видимо, что-то напутали. Два часа прождал,
+	а поговорить не дали и трёх минут».
+
+@@message{"faceFile":"01_fa_gian_3_0_3_0_3_0_0.png","label":"Джан","voiceFile":"gian_0037.mp3","target":"message"}
+	«Сочувствую. Судя по всему,
+	много о делах на воле ты так и не узнал».
+
+@@message{"target":"message"}
+	Он снова пытается поесть хлеба…
+	И снова с досадой бросает его на поднос,
+	будто на нём букашка сидит.
+
+@@message{"faceFile":"03_fa_bernardo_2_0_1_1_5_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0036.mp3","target":"message"}
+	«Вонючий хлеб. Просто невыносимо…
+	Но самое важное я всё-таки выяснил.
+	Думаю, скоро дело сдвинется. И ещё как».
+
+@@message{"target":"message"}
+	Бернардо криво улыбается,
+	макает хлеб в жидкий суп
+	и всё-таки запихивает его в рот.
+
+@@message{"target":"message"}
+	Глядя на это, я немного успокаиваюсь.
+	Можно поесть да поболтать.
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_0038.mp3","target":"message"}
+	«Кстати, ужин уже, а ни придурка Ивана, ни этого рыжего льва
+	нигде не видно.
+	Неужто оба наказание схлопотали?»
+
+@@message{"target":"message"}
+	Рядом никто из рядовых уши не греет,
+	можно особо не стесняться.
+
+@@message{"target":"message"}
+	Бернардо тоже улыбается.
+	Видимо, шутка его немного развеселила.
+
+@@message{"faceFile":"03_fa_bernardo_2_0_1_0_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0037.mp3","target":"message"}
+	«А, эти двое… Сказали, что скука невыносимая,
+	и добровольно пошли на работы.
+	Весь день провели в мастерской. Так что…»
+
+@@message{"target":"message"}
+	А-а, понятно.
+	Вот до такого я бы не додумался.
+	От скуки пойти работать! Надо же.
+
+@@message{"target":"message"}
+	Сейчас, значит, стоят там
+	в чинной очереди к подрядчику,
+	получают сигареты и прочее.
+
+@@message{"target":"message"}
+	А потом придут ужинать.
+	И получат на кусок-другой хлеба больше.
+
+@@message{"target":"message"}
+	Иван-то ладно, но рыжий красавчик…
+	Представляю эту здоровенную тушу
+	в очереди унылых зэков за сигаретами.
+
+@@message{"target":"message"}
+	От одной картинки смешно.
+
+@@message{"target":"message"}
+	Смех…
+	В тюрьме и он на вес золота.
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_2_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0038.mp3","target":"message"}
+	«Так вот, о самом важном… Это касается тебя.
+	Нет, не так.
+	Без тебя мы ничего не сможем сделать».
+
+@@soundfade{"volume":0.5,"time":1500}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":0,"type":"shake2small","time":125,"scale":1.02,"x":4}
+	Шея напрягается,
+	будто по ней что-то скользнуло.
+	Даже не дурное предчувствие…
+
+@@message{"target":"message"}
+	А словно тяжесть какая-то навалилась.
+	Что такое?
+	О чём ты, Бернардо?..
+
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;指令:脱獄＆ジャンのボス就任。という重大なやつがくる。
+@@message{"faceFile":"03_fa_bernardo_2_0_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0039.mp3","target":"message"}
+	«Скоро придёт приказ.
+	Тогда, Джан, я соберу всех наших, кто здесь сидит,
+	и всё тебе расскажу».
+
+@@message{"faceFile":"03_fa_bernardo_2_0_1_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0040.mp3","target":"message"}
+	«Хотел пока только предупредить».
+
+@@message{"faceFile":"01_fa_gian_2_0_3_0_6_0_0.png","label":"Джан","voiceFile":"gian_0039.mp3","target":"message"}
+	«Приказ?..
+	М-м, понял. Значит, скоро…»
+
+@@message{"target":"message"}
+	Бернардо берётся за второй кусок хлеба…
+	Но качает головой.
+	Ну никак в него не лезет.
+
+@@message{"target":"message"}
+	Протягивает кусок мне.
+
+@@message{"target":"message"}
+	Я начинаю смутно догадываться,
+	чего он от меня ждёт.
+
+@@message{"target":"message"}
+	В горле горчит,
+	будто подступил желудочный сок.
+	В груди тяжело.
+
+@@message{"faceFile":"01_fa_gian_3_0_4_0_7_0_0.png","label":"Джан","voiceFile":"gian_0040.mp3","target":"message"}
+	«Слушай, ты ведь не…
+	Бернардо…»
+
+@@message{"target":"message"}
+	Как бы это сказать…
+	Решаюсь, произносить ли то самое слово.
+
+@@message{"target":"message"}
+	В тюрьме оно под таким же запретом,
+	как разговоры о том, с кем спала
+	Дева Мария.
+
+@@message{"faceFile":"03_fa_bernardo_2_0_1_0_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0041.mp3","target":"message"}
+	«Об этом поговорим, когда все соберутся».
+
+@@message{"target":"message"}
+	Он улыбается,
+	но голос у него холодный.
+	Вся моя решимость тут же испаряется.
+
+@@soundfade{"volume":1,"time":1500}
+@@message{"faceFile":"03_fa_bernardo_2_0_1_0_5_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0042.mp3","target":"message"}
+	«И всё-таки… Ха-ха, есть яйцо без ложечки!
+	Сколько же лет я так не делал».
+
+@@message{"faceFile":"01_fa_gian_2_0_1_0_6_0_0.png","label":"Джан","voiceFile":"gian_0041.mp3","target":"message"}
+	«А я ни разу в жизни яйцо ложкой не ел.
+	Вы ж так только желток едите, да?»
+
+@@message{"faceFile":"03_fa_bernardo_2_0_1_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0043.mp3","target":"message"}
+	«Хе-хе, с таким крутым яйцом всё равно не получится…
+	М-м? Джан, а ты своё не будешь?»
+
+@@message{"target":"message"}
+	Он вопросительно наклоняет голову:
+	я-то успел незаметно сунуть яйцо
+	в карман, на место исчезнувших яблок.
+
+@@message{"target":"message"}
+	Подмигиваю ему.
+
+@@message{"faceFile":"01_fa_gian_1_0_1_6_1_0_0.png","label":"Джан","voiceFile":"gian_0042.mp3","target":"message"}
+	«Хорошо, что в Мэдисоне с этим нестрого.
+	Приберегу, ночью перекушу».
+
+@@message{"target":"message"}
+	«Понятно», — говорит Бернардо.
+	Берёт явно переваренное яйцо,
+	ещё более явно несвежее.
+
+@@message{"target":"message"}
+	От него даже до меня
+	доносится странный запах…
+
+@@message{"target":"message"}
+	Если прямо, воняет, будто пукнули.
+	Бернардо откусывает и глотает
+	с видом мученика.
+
+@@message{"target":"message"}
+	Человеку, который на воле
+	привык ходить по ресторанам,
+	наверняка несладко.
+
+// →[prison00_prologue13:]
+@@sestop{}
+// END

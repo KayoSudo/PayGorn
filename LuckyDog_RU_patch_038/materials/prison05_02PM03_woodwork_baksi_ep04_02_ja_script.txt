@@ -1,0 +1,255 @@
+//シーンID[ prison05_02PM03_woodwork_baksi_ep04_02 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;ここから画面切り替え　別カメラ演出
+//;↓まだほかの囚人の目を警戒中
+@@sound{"volume":1,"file":"BGM_17.mp3"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_4_0_0_2.png","label":"バクシー","voiceFile":"baxy_0048.mp3","target":"message"}
+	「げほっ……ごほ、ぐふ……」
+
+@@message{"target":"message"}
+	死にかけの虫けらのように、汚れた土砂の上でのたうっ
+	ていたバクシーは――
+
+@@se{"playCount":0,"ambient":false,"id":"Baxy_StdUp01","volume":1,"file":"SE_LF_0009.mp3"}
+	その場に居た囚人、遠目にこれを見ているはずの看守、
+	全員に見ないふりをされたまま、よろめいてその身
+	を起こす。ひどく蹴られたせいで、立ち上がれない。
+
+@@soundfade{"time":500,"volume":0,"target":"Baxy_StdUp01"}
+	そして……。
+	這いずるようにして、建物が投げる陰の方まで這って
+	いき、そこでまた虫のように身を丸め、
+
+@@message{"target":"message"}
+	あの時投げ捨てられ、自分の手を灰皿代わりにされた
+	たばこの残骸を大事そうにつまみ出す。
+	火の消えたそれを、汚れた長い指で――
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_2_0_0_2.png","label":"バクシー","voiceFile":"baxy_0049.mp3","target":"message"}
+	「ひ……。あ、あー。うー……」
+
+@@message{"target":"message"}
+	だがそれは、不器用なその大きな手指の中で砕け
+	て裂けて、中身をボロボロこぼしてして、ただの
+	汚れた紙切れになってしまっていた。
+
+//;↓報告の書かれた煙草の紙を、一瞬で読みました
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_2_0_0_2.png","label":"バクシー","voiceFile":"baxy_0050.mp3","target":"message"}
+	「ひ……。ひ。――…………。ふん――」
+
+@@message{"target":"message"}
+	バクシーは、焦げた汚い紙切れになってしまったそれ
+	を摘んだまま、濁った目を――
+
+@@message{"target":"message"}
+	なにか、穴の奥でも見つめるような目で、それを
+	見ていた……そこに――
+
+@@message{"faceFile":"58_fa_simon_0_1_0_0_0.png","label":"シモン","voiceFile":"simon_0041.mp3","target":"message"}
+	「……ふむ、ぅ」
+
+@@message{"target":"message"}
+	そのバクシーを、見ないふりをして遠巻きにしていた
+	模範囚たち、その一人が――
+
+@@se{"playCount":0,"ambient":true,"id":"Simon_Step01","volume":0.7,"file":"SE_Footstep_0031.mp3"}
+	しぼんでしまったような小柄な老人が、チラと周囲を
+	見る。そして、ひどく長く見えるホウキを抱えたまま
+	――バクシーの方へと、歩いて……来た。
+
+@@soundfade{"time":500,"volume":0,"target":"Simon_Step01"}
+//;↓何このジジイ？　殴るわけにはいかないので演技続行
+@@image{"file":"02_st_baxy_prison1_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_0_0_0_2.png","label":"バクシー","voiceFile":"baxy_0051.mp3","target":"message"}
+	「……？　ひ……ひ、あうー……」
+
+@@message{"target":"message"}
+	その老人、シモン爺はその目に、年老いた馬のような
+	無害そのものの色を浮かべてバクシーを見、そして。
+	まっすぐ、この哀れな男の前に立つ。
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0042.mp3","target":"message"}
+	「フ、フフ。そんなに怖がること、なかろうが。
+	　でかい図体をしよって、しょうのないやつじゃの」
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_2_0_0_1.png","label":"バクシー","voiceFile":"baxy_0052.mp3","target":"message"}
+	「……。ひ……？　うー……う、うう」
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0043.mp3","target":"message"}
+	「わしみたいなしょぼくれた年寄りが怖いのか？」
+
+//;↓なにこのじじい
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_2_0_0_1.png","label":"バクシー","voiceFile":"baxy_0053.mp3","target":"message"}
+	「……。うー……」
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0044.mp3","target":"message"}
+	「さっきはえらい目にあったのう。
+	　まあ、腕や足を折られんくてよかったわい。
+	　今のここじゃ、医者にも見てもらえんからなあ」
+
+@@message{"target":"message"}
+	シモン爺は、行き場のない子供のようなバクシーが彼
+	を見つめ、いびつな座り方をして身を起こすまでじっ
+	としずかな視線をそそぎ、そして。
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0045.mp3","target":"message"}
+	「ほれ、煙草をやるから。
+	　さっきみたいなシケモクはもういいじゃろ、
+	　いつまでも、べそかいておっても仕方ないぞ」
+
+//;↓なにこの展開
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_0054.mp3","target":"message"}
+	「……。うー……、う、うひ……」
+
+@@se{"playCount":0,"ambient":false,"id":"Simon_Cigarette01","volume":1,"file":"SE_Apparel_0006.mp3"}
+	老人は、またその目に手練れの色を浮かべて周囲をう
+	かがい、そして素早い手つきで自分の隠しから配給の
+	紙巻き煙草をひと掴み、つまみ出していた。
+
+@@soundfade{"time":500,"volume":0,"target":"Simon_Cigarette01"}
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0046.mp3","target":"message"}
+	「ほれ、これをやる。いいから、ほれ」
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_0055.mp3","target":"message"}
+	「……。う、う……。うひ……？」
+
+@@message{"target":"message"}
+	バクシーは、濁ったガラス球のような目と顔のままで
+	その差し出されたものを、受け取り――
+	汚れた、大きな手指の上の薄汚れた煙草を見つめる。
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0047.mp3","target":"message"}
+	「うむ、もってけ、ほれ。
+	　……ふふ、ぼんやり見ておるんじゃあ、ない。
+	　早く、はようしまわんか」
+
+@@se{"playCount":0,"ambient":false,"id":"Baxy_HideCiger01","volume":1,"file":"SE_Apparel_0006.mp3"}
+	バクシーはハッと何かに気づいたように、その煙草を
+	ポケットの中にねじ込んで、怯えて、身を丸くする。
+
+@@soundfade{"time":500,"volume":0,"target":"Baxy_HideCiger01"}
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0048.mp3","target":"message"}
+	「そうか……配給の煙草は全部、配られるそばから
+	　巻き上げられてしまうのか、おまえさんは」
+
+@@message{"faceFile":"58_fa_simon_0_1_0_0_0.png","label":"シモン","voiceFile":"simon_0049.mp3","target":"message"}
+	「つらいのう、おまえさんは……。
+	　めしを食う時まで、ばかにされて、いじめられての
+	　う……。看守も、なんにもしてくれんでなあ」
+
+//;↓なんだよこのじじい……　はよどっかいけ……
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_2_0_0_1.png","label":"バクシー","voiceFile":"baxy_0056.mp3","target":"message"}
+	「……。うー……う、うひ……、こわ、い……」
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0050.mp3","target":"message"}
+	「煙草はほかの奴らには見つからんようにな。
+	　火は、そうじゃなあ……。
+	　ジャンがおったらあいつから買えるんじゃが」
+
+//;↓ラッキードッグの、ジャンカルロ？
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_0057.mp3","target":"message"}
+	「……。じゃ……あん……ん」
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0051.mp3","target":"message"}
+	「ああ、ジャンカルロって男じゃ。
+	　あいつはこすっからいやつじゃが、根は気のいい
+	　男じゃ、ヤクザやるにはぬるいくらいのな」
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_1_0_0_1.png","label":"バクシー","voiceFile":"baxy_0058.mp3","target":"message"}
+	「……。ふ、ふは……う……うー、やくざ……」
+
+@@message{"target":"message"}
+	バクシーは、煙草を隠したポケットの上に手を回した
+	まま、凍えた大きな猿のようにうずくまる。
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0052.mp3","target":"message"}
+	「あいつはホールマンじゃからの、もしかしたら――
+	　ここらにふらっと……」
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+	シモン爺は首を伸ばしながら、ゆっくり見渡した先に
+	……
+	偶然にも――その男はいた。
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0053.mp3","target":"message"}
+	「おお、やっぱりおったわい！
+	　ちょっと遠くじゃが……ほれ、向こうにおるのが――
+	　あの、金髪の男、見えるじゃろ？」
+
+@@message{"target":"message"}
+	シモン爺の視線の先に見える、ふらりふらりと立ち
+	回る男、ジャンカルロを目に捉えたバクシーは……
+	じっと凝視し……
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0059.mp3","target":"message"}
+	「……あー……きら、き……ら」
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0054.mp3","target":"message"}
+	「そうそう、きらきらの金髪の男がジャンカルロじゃ。
+	　あやつはこの刑務所じゃ、ちったあ名が知れておっ
+	　てな。運を引き寄せる男――ラッキードッグ」
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0055.mp3","target":"message"}
+	「ふぉふぉ、わしも何回か助けられたわい」
+
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0060.mp3","target":"message"}
+	「らっ……きー……？
+	　……わ、ん……わ……ん」
+
+@@message{"target":"message"}
+	視線を外すことなく、凝視し続けたまま呪文のように
+	つぶやく……。
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0056.mp3","target":"message"}
+	「あんたも、いじめられてばっかりでつらいがのう。
+	　でもな、じっと我慢しておれば、いつかは晴れの日
+	　もある、夜もあける、そういうものなんじゃよ」
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0057.mp3","target":"message"}
+	「だから、くじけたりしてはいかんぞ、な」
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_2_0_0_0.png","label":"バクシー","voiceFile":"baxy_0061.mp3","target":"message"}
+	「……。う、うう……。……ハァ」
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0058.mp3","target":"message"}
+	「さて、そろそろ仕事に戻らんと、のう。
+	　――またわしが、こうやって話してやるからな。
+	　だから、あんまりべそかくんじゃないぞ、フフ」
+
+@@se{"playCount":0,"ambient":true,"id":"Simon_Step02","volume":1,"file":"SE_Footstep_0031.mp3"}
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_2_0_0_0.png","label":"バクシー","voiceFile":"baxy_0062.mp3","target":"message"}
+	「…………。……うー……」
+
+@@soundfade{"time":500,"volume":0,"target":"Simon_Step02"}
+	そして、ホウキを抱えた老人が行ってしまうと――
+
+//バクシーは、すっかり短くなっていた煙草をそのまま
+//ポケットの中に押し込んで、ねじ消して……。
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_1_0_0_0.png","label":"バクシー","voiceFile":"baxy_0063.mp3","target":"message"}
+	「……ふぅ…………」
+
+@@message{"target":"message"}
+	ガリガリ爪をかみながら、建物が投げかける日陰の
+	湿った方へと、這うようにして歩いて行った。
+
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END
+//;ここまで
+// →[prison05_03Night:]

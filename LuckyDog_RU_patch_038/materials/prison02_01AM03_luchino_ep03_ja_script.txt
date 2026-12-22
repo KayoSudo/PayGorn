@@ -1,0 +1,324 @@
+//シーンID[ prison02_01AM03_luchino_ep03 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	さあて……。
+	おおきいほうの叔父貴は、うまいことやってるかねえ。
+
+@@message{"target":"message"}
+	ホールマンの仕事が一段落――
+	俺は休憩しているホールマン連中の輪から、小便に行
+	くふりをして離れ……ブラブラと、食堂を出る。
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":0.85,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+	……正直、ムショ内の環境は最悪一歩手前。
+	自慢じゃないがムショ慣れしている、ホールマン職に
+	ついている俺でもうんざりしそうな現状――
+
+@@message{"target":"message"}
+	こんな有様の中で、あの幹部様……。
+	ルキーノとかいうあのイケメンマッチョが、はたして
+	上手くやれてるかどうか……ちょっと、気になる。
+
+@@message{"target":"message"}
+	あいつは自信満々だったが……。
+	正直、ムショの中じゃ体格の良さも腕っ節の強さも無
+	意味だ。そんなもの数の暴力の前には、紙切れだ。
+
+@@message{"target":"message"}
+	さすがに、ヤクザの幹部様だから大丈夫……。
+	だといいけどなぁ。
+
+@@message{"target":"message"}
+	もしルキーノが下手打って、このムショの中で他の囚
+	人やホールマンに目をつけられ、潰されたりしたら……。
+	おなじＣＲ：５のこっちにも、火の粉が飛んでくる。
+
+@@message{"target":"message"}
+	せめて、状況がはっきりするまではおとなしくしてお
+	いてもらえると……いいなあ。
+
+@@message{"target":"message"}
+	たしか……ルキーノが収監されている階、その班のメ
+	シはとっくに済んでいて、いまは楽しい楽しい強制労
+	働の時間のはずだった。
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@sestop{"id":"GianStep1"}
+	俺は、様子見のため……外の、作業場へと向かう。
+
+//;背景:刑務所/運動場（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+//;SE:ざわめき　ホイッスルの音　遠め
+@@message{"faceFile":"01_fa_gian_2_0_4_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0185.mp3","target":"message"}
+	「おお、やってるやってる。
+	　……ちわーす、食堂の方からまわされましたー」
+
+@@message{"target":"message"}
+	俺は、労役させられている囚人たちを監視する看守、
+	そして見張りのホールマンたちに声をかける。
+	見張りのホールマンは、つまらなそうにつばを吐き、
+
+@@message{"faceFile":"","label":"囚人14","voiceFile":"","target":"message"}
+	「なんだぁ？　見張りの人数は足りてるぞ。
+	　さっさと残飯集めの仕事にでも戻れ、新入りィ！」
+
+@@message{"faceFile":"01_fa_gian_1_0_10_1_3_0_0.png","label":"ジャン","voiceFile":"gian_0186.mp3","target":"message"}
+	「あ、はいー。了解っす」
+
+@@message{"target":"message"}
+	俺が敬礼すると、見張りのホールマンはまたつばを吐
+	き、棍棒で肩を叩きながら……行ってしまう。
+	俺は看守の目を盗みながら、作業場へ――
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep2","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@soundfade{"time":1500,"volume":0,"target":"GianStep2"}
+@@wait{"force":false,"time":500}
+//;材木を叩く音　積む音
+
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+	うへえ、タール臭え……。
+
+@@message{"target":"message"}
+	そこで行われている作業は――
+	棺桶ぐらいある巨大な木材、タールで真っ黒に塗られ
+	た鉄道の枕木を積み上げ……もちろん人力で。
+
+@@message{"target":"message"}
+	そして、その枕木の両側にステーボルトを通すための
+	穴を、これも人力で――４人がかりで抱えて動かす手
+	回し式のドリルで穴を開ける、過酷な作業だった。
+
+@@message{"target":"message"}
+	こき使われている囚人たちは、枕木の重さ、ドリルの
+	過重によろめき、苦痛に呻きながら……のろのろと、
+	だが監視の目におびえ、作業を続ける。
+
+@@message{"target":"message"}
+	ホールマンの俺に、周囲から冷たい嫉妬と憎悪の視線
+	が飛んでくる中――
+
+@@message{"target":"message"}
+	俺は、あの背の高い赤毛の姿を見つける。
+	いちおう、相手は目上の幹部様でしかもベルナルドみ
+	たいな付き合いもない相手――
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep3","volume":1,"file":"SE_Footstep_0033.mp3"}
+	俺は、ぐるり遠回りして、ルキーノの視界に入る位置
+	からこそこそと、彼の方に近づいていく。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":250,"volume":0,"target":"GianStep3"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"04_fa_luchino_3_0_8_0_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0038.mp3","target":"message"}
+	「ん？　お前……？！　よくここに……」
+
+@@message{"faceFile":"01_fa_gian_1_0_7_5_3_0_0.png","label":"ジャン","voiceFile":"gian_0187.mp3","target":"message"}
+	「しーっ！　ホールマンはどこでも現れるってね」
+
+@@message{"target":"message"}
+	俺は周囲を見……なぜか、周りには他の作業の囚人は
+	いなかった。好都合。俺はルキーノに近づき、
+
+@@message{"faceFile":"01_fa_gian_4_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0188.mp3","target":"message"}
+	「……具合は、どうっすか。
+	　つか意外だな、あんたが自分で働くなんて」
+
+@@message{"faceFile":"04_fa_luchino_1_0_1_0_0.png","label":"ルキーノ","voiceFile":"luchino_0039.mp3","target":"message"}
+	「うん？　ああ、こいつか――」
+
+//;SE:木材の削れる音
+
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+@@se{"playCount":0,"ambient":false,"id":"Luchino_Dril01","volume":0.5,"file":"SE_S291-85.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Luchino_Dril01"}
+@@se{"playCount":0,"ambient":false,"id":"Bowl_Wood01","volume":1,"file":"SE_392.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Bowl_Wood01"}
+	ルキーノは並の人間よりも大きい鋼鉄のドリルを一人
+	でかかえ、そのハンドルを太い腕で廻す。
+	赤錆びたドリルの刃が、軋みながら枕木を穿つ中……。
+
+@@message{"faceFile":"04_fa_luchino_2_0_1_2_2_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0040.mp3","target":"message"}
+	「さっきまでは、他の野郎どももいたんだがな。
+	　あんなへっぴり腰どもとやってたら、かえって危ない。
+	　一人でやったほうがマシってもんだ――っと」
+
+@@message{"target":"message"}
+	……４人で支えて動かすドリルを、一人で操作する男。
+	なんというか……。
+	心配して損したというか。ホッとしたというか。
+
+@@message{"faceFile":"01_fa_gian_2_0_1_4_0_2_0.png","label":"ジャン","voiceFile":"gian_0189.mp3","target":"message"}
+	「大丈夫かよ、それ。
+	　組の兵隊もいるだろ、そいつらに手伝わせればいい
+	　んじゃ……？」
+
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"04_fa_luchino_2_0_1_0_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0041.mp3","target":"message"}
+	「いらんいらん。
+	　最近、檻の中とまずい飯の往復だけで身体がなまって
+	　いたからな。ジムでウェイト上げる代わり、だっと」
+
+@@message{"target":"message"}
+	囚人服の上からでも、ルキーノの腕、脚の筋肉が膨れ、
+	巨大なドリルと硬い木材を服従させているのがわか
+	る。……しっかし、まあ。
+
+@@message{"target":"message"}
+	……ほんと、ムショの中が似合わねー男だ。
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_5_0_0_0.png","label":"ジャン","voiceFile":"gian_0190.mp3","target":"message"}
+	「あんまり無理しなさんなよ。
+	　ここじゃろくなメシも出ないんだ、あんまり身体い
+	　じめてっと、そのうちへたばっちまうぜ？」
+
+@@image{"file":"04_st_luchino_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_4_0_1_0_2_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0042.mp3","target":"message"}
+	「何だ、心配してくれてんのか？　この犬っころめ。
+	　ハハハ、わかってる。
+	　弁護士がなにか差し入れしてくれればいいんだがな」
+
+@@message{"faceFile":"01_fa_gian_1_0_4_1_5_0_0.png","label":"ジャン","voiceFile":"gian_0191.mp3","target":"message"}
+	「……。まだ、弁護士と面会させてもらってない？」
+
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_5_0_3_0_3_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0043.mp3","target":"message"}
+	「ないな。面会はずっと差し止めくらってて、どうに
+	　もならん。
+	　人権委員会とやらにもシカトされてるしな」
+
+@@message{"faceFile":"01_fa_gian_1_0_4_2_3_0_0.png","label":"ジャン","voiceFile":"gian_0192.mp3","target":"message"}
+	「そっかあ……。ま、しゃあねえか。
+	　てか。まだこのムショに人権委員会っていたのか。
+	　てっきりもうヨソいったのかと思った」
+
+@@message{"faceFile":"04_fa_luchino_4_0_0_0_1_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0044.mp3","target":"message"}
+	「なにを言ってる。
+	　この作業場、こいつの仕切りをしているのは連中、
+	　人権委員のやつらだぞ、さっきも来てたぜ」
+
+@@message{"faceFile":"01_fa_gian_2_0_1_0_0_2_0.png","label":"ジャン","voiceFile":"gian_0193.mp3","target":"message"}
+	「え。マジか。なんで、あいつらが……。
+	　てか、お題目のジンケンは？
+	　強制労働はまずいんじゃねーの連中的に」
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	ルキーノは俺の言葉をそよ風のように聞き流しながら、
+	人間の２、３人は沈められそうな量のコンクリをこね……
+
+@@message{"faceFile":"04_fa_luchino_5_0_4_2_3_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0045.mp3","target":"message"}
+	「さっき、ありがたい訓示を垂れていったぜ。
+	　なんでも、俺たち囚人に勤労の尊さとその対価である
+	　食事のありがたさを教え、更生をすすめるとか――」
+
+@@message{"faceFile":"04_fa_luchino_4_0_1_3_3_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0046.mp3","target":"message"}
+	「俺たち凶悪犯を、社会の一員へと戻すプラン、
+	　だとさ」
+
+@@message{"faceFile":"01_fa_gian_1_0_11_2_3_0_0.png","label":"ジャン","voiceFile":"gian_0194.mp3","target":"message"}
+	「ありがたくて涙が出らあ」
+
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……ぶつくさ言いながらも、ルキーノの操作するドリ
+	ルは、遠目に見えるほかの囚人のそれの倍の速さで、
+	枕木に穴を穿ち、進む。
+
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"04_fa_luchino_1_0_1_0_0.png","label":"ルキーノ","voiceFile":"luchino_0047.mp3","target":"message"}
+	「ほら、用事がないんならさっさと行けよ。
+	　でないと……こいつのハンドル回させるぞ」
+
+@@message{"faceFile":"01_fa_gian_4_0_0_1_3_0_0_0.png","label":"ジャン","voiceFile":"gian_0195.mp3","target":"message"}
+	「あー、はいはい。失礼しやした～」
+
+@@message{"target":"message"}
+	……心配するまでもなかったか。
+	作業でも、目立ちすぎるのはマズイとは思うが――
+	彼は彼で、ムショに順応しているのかも……ね。
+
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	くるり、きびすを返した俺の背中に、
+
+@@message{"faceFile":"04_fa_luchino_2_0_2_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0048.mp3","target":"message"}
+	「また来いよ、ラッキードッグ。
+	　こっちからは、おまえを呼び出すことも出来んから
+	　な」
+
+@@message{"faceFile":"04_fa_luchino_4_0_1_0_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0049.mp3","target":"message"}
+	「……弁護士と話ができて――
+	　事態が動いたら、いろいろおまえには仕事をしても
+	　らうことになるからな。覚悟しておけ」
+
+@@message{"faceFile":"01_fa_gian_1_0_4_1_5_0_0.png","label":"ジャン","voiceFile":"gian_0196.mp3","target":"message"}
+	「……仕事、っすか」
+
+@@message{"target":"message"}
+	ベルナルドもそうだが……。
+	この男、ルキーノもなにか計画のひとつふたつをハラ
+	に納めて、ここにいるらしい。
+
+@@message{"target":"message"}
+	……俺はその計画の“お道具”なのか――
+	俺が、ここでデキることといったらアレしかねぇが……
+	そいつをアテにされても……ねぇ？
+
+@@message{"faceFile":"04_fa_luchino_4_0_0_3_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0050.mp3","target":"message"}
+	「それと、弁護士から差し入れがあったら回してやる
+	　からな。いい子にしてることだ。
+	　……早く行け、看守がこっち見てるぞ」
+
+@@message{"faceFile":"01_fa_gian_1_0_7_5_1_0_0.png","label":"ジャン","voiceFile":"gian_0197.mp3","target":"message"}
+	「……っと。すまね」
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep4","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@soundfade{"time":2500,"volume":0,"target":"GianStep4"}
+@@soundfade{"volume":0,"time":1500}
+@@message{"target":"message"}
+	枕木の山の上で、ドリルを回しながらルキーノが
+	小さく警告してくれる。
+	俺は、小さく会釈して……歩き出す。
+
+@@message{"target":"message"}
+	もしかして――
+	気の回しすぎ、いらんお節介だったかな……？
+	案外、上手くやってるのかも。
+
+//;ここまで
+// →[prison02_02PM01_intro:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

@@ -1,0 +1,172 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//;SE:ガタッ　（イヴァンが動く
+@@message{"faceFile":"06_fa_ivan_4_0_3_1_3_1_0.png","label":"Иван","voiceFile":"ivan_0009.mp3","target":"message"}
+	«Тьфу… Чёрт, этот очкарик…»
+
+@@message{"target":"message"}
+	И тут Иван как-то странно заёрзал.
+	Привстал, заскрипев скамьёй…
+
+@@message{"target":"message"}
+	В глазах сомнение:
+	то ли встать, то ли так и сидеть,
+	развалившись. А тем временем…
+
+//;EV▽▽▽
+//;bad_ev018
+//;ベルナルド囚人服　登場
+@@sound{"volume":0,"file":"BGM_06.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@image{"file":"bad_ev018_prison00_prologue06.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"ru_ld.png"}
+@@wait{"force":false,"time":250}
+@@message{"label":"Бернардо","voiceFile":"bernardo_0001.mp3","target":"message"}
+	«Привет, доброе утро, дорогуша. Можно рядом?»
+
+@@message{"label":"Джан","voiceFile":"gian_0018.mp3","target":"message"}
+	«Конечно, милый. С добрым утром.
+	Не царская ложа, но для тебя место
+	всегда забронировано».
+
+@@message{"label":"Бернардо","voiceFile":"bernardo_0002.mp3","target":"message"}
+	«Какая честь».
+
+//;SE:座る
+@@se{"playCount":0,"ambient":false,"id":"Ber_Shitdown","volume":0.8,"file":"SE_RBSE_0257.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Ber_Shitdown"}
+	Рядом со мной, на место старика Саймона,
+	садится высокий мужчина
+	в очках и тюремной робе.
+
+@@message{"target":"message"}
+	Зэк из CR:5, стоящий у него за спиной,
+	подаёт ему поднос.
+
+//;EVここまで▲▲▲
+@@image{"file":"BG01_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"06_fa_ivan_3_0_0_1_1_0_0.png","label":"Иван","voiceFile":"ivan_0010.mp3","target":"message"}
+	«А… здорово. Бернардо…»
+
+@@message{"faceFile":"03_fa_bernardo_2_0_1_1_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0003.mp3","target":"message"}
+	«Что с тобой, Иван? Вид у тебя невесёлый.
+	И ещё… Завтракать не собираешься?»
+
+@@sestop{"id":"Ber_Shitdown"}
+@@message{"target":"message"}
+	От слов моего соседа, Бернардо,
+	Иван кривится, будто гадость проглотил,
+	и выхватывает поднос у своего подручного.
+
+@@message{"faceFile":"06_fa_ivan_4_0_0_3_0_0_0.png","label":"Иван","voiceFile":"ivan_0011.mp3","target":"message"}
+	«Не твоё дело, бля, фак!..»
+
+@@message{"target":"message"}
+	Зло вгрызается в хлеб…
+	И вот теперь гримаса уже неподдельная.
+
+@@message{"target":"message"}
+	А рядом со мной
+	спокойно улыбается человек в очках…
+
+@@message{"target":"message"}
+	Это мой старший брат по семье,
+	Бернардо. Один из капо CR:5 —
+	Бернардо Ортолани.
+
+@@message{"target":"message"}
+	Его тоже сюда упекли —
+	ему, конечно, не повезло.
+	А вот мне это даже на руку.
+
+@@message{"target":"message"}
+	Потому что…
+
+@@message{"target":"message"}
+	Среди капо Бернардо —
+	второй по старшинству.
+
+@@message{"target":"message"}
+	А Иван, самый младший,
+	при нём как пёс,
+	которому скомандовали: «Ждать!»
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0004.mp3","target":"message"}
+	«Однако в тюрьме всё по-прежнему… Хуже некуда.
+	Всё, за что ни возьмись. Особенно еда.
+	От этого вонючего хлеба меня просто воротит».
+
+@@message{"faceFile":"01_fa_gian_4_0_0_1_3_0_0_0.png","label":"Джан","voiceFile":"gian_0019.mp3","target":"message"}
+	«Ну-ну. Да, кормёжка та ещё, зато три раза в день,
+	и вкалывать не надо. Хоть за это спасибо, а?
+	И потом, сударь: раз в неделю мясо подают!»
+
+@@message{"faceFile":"03_fa_bernardo_3_0_3_2_3_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0005.mp3","target":"message"}
+	«Ха-ха-ха! Мясо? Те старые башмаки,
+	из которых весь навар выварили в суп?
+	Впрочем, не мне сейчас привередничать».
+
+@@message{"target":"message"}
+	Мы с Бернардо сидим рядышком
+	и вкушаем завтрак, за который на воле
+	и одного цента было бы жалко.
+
+@@message{"target":"message"}
+	А Иван сверлит взглядом
+	недосоленный суп.
+
+@@message{"faceFile":"06_fa_ivan_4_0_0_2_1_0_0.png","label":"Иван","voiceFile":"ivan_0012.mp3","target":"message"}
+	«Фак!.. Слышь, а если тут на работы записаться,
+	кормить будут получше?»
+
+@@message{"faceFile":"01_fa_gian_2_0_8_4_3_0_0.png","label":"Джан","voiceFile":"gian_0020.mp3","target":"message"}
+	«А? Ну да. Дело добровольное: кто успел, тот и записался.
+	Бетон мешать, блоки делать — так, лёгкая работа.
+	За день — несколько сигарет и добавка хлеба».
+
+@@message{"faceFile":"06_fa_ivan_2_0_0_0_0_0_0_0.png","label":"Иван","voiceFile":"ivan_0013.mp3","target":"message"}
+	«Чего?! Это что за нищенская подёнщина?!
+	Да любой чернорабочий на воле по пятьдесят пять центов
+	в день получает! Сраная тюрьма, мать её!»
+
+@@message{"target":"message"}
+	Иван орёт так, что, кажется,
+	вот-вот прямо в столовой сплюнет.
+	И в ярости рвёт зубами мерзкий хлеб.
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_3_5_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0006.mp3","target":"message"}
+	«Когда-то я сидел с принудительными работами…
+	это было ужасно. Хотя кормили получше, чем здесь…»
+
+@@message{"target":"message"}
+	Бернардо опускает голову,
+	будто вспомнил что-то скверное.
+
+@@message{"target":"message"}
+	Говорит уже еле слышно…
+	И голос совсем гаснет,
+	оборвавшись на полуслове.
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

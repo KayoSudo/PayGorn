@@ -1,0 +1,241 @@
+//シーンID[ as01_bernardo_010 ]
+@@layervisible{"visible":false,"id":"message"}
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":750}
+//;キィサイド店内
+//;ＳＥ　グラスがガチャーン破壊音
+@@image{"file":"BG10_42_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"Glass1","volume":1,"file":"SE_Action_0004.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"ヤクザ１","voiceFile":"","target":"message"}
+	「ハッハー、しけた店だぜ！
+	　もっと高い酒持ってこいよ！！」
+
+@@message{"target":"message"}
+	目付きの悪い男が、突然、ステージに向けて酒の
+	入ったグラスを投げつけた。
+
+@@message{"label":"ヤクザ２","target":"message"}
+	「ねえちゃん、ホラ、暗ぇ歌歌ってねえで酌でも
+	　しろや！」
+
+@@soundfade{"time":500,"volume":0,"target":"Glass1"}
+@@message{"target":"message"}
+	オーナーである女性歌手の歌を落ち着いた空気で
+	楽しんでいた客達が、一瞬、騒然となる。
+
+@@message{"faceFile":"","label":"ヤクザ１","voiceFile":"","target":"message"}
+	「おらおら、さっさと酌しねーかオバン！」
+
+@@message{"faceFile":"63_fa_nastassja_0_1_0_1_0.png","label":"ナスターシャ","voiceFile":"nastassja_0011.mp3","target":"message"}
+	「お客様、何を──」
+
+@@message{"target":"message"}
+	突然暴れ出した一見の客に、ナスターシャは戸惑い
+	つつも、ステージから降りた。
+
+@@message{"faceFile":"","label":"ボーイ","voiceFile":"","target":"message"}
+	「ちょっと、やめっ……うわぁ！！」
+
+@@se{"playCount":0,"ambient":false,"id":"Naguru1","volume":0.95,"file":"SE_Action_0007.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+	ステージに寄ろうとした男の一人を制止したボーイが、
+	激しく殴り飛ばされる。
+
+@@soundfade{"time":500,"volume":0,"target":"Naguru1"}
+@@message{"faceFile":"63_fa_nastassja_0_2_0_1_1.png","label":"ナスターシャ","voiceFile":"nastassja_0012.mp3","target":"message"}
+	「なっ……止めて！」
+
+@@message{"faceFile":"","label":"ヤクザ１","voiceFile":"","target":"message"}
+	「うっせえー！！　ギャハハハハ！」
+
+//;ＳＥ　テーブルひっくり返し
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"TableCrush_01","volume":1,"file":"SE_A5_07220_c.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"target":"message"}
+	叫んで、男は隣席のテーブルを上の皿とグラスごと
+	ひっくり返した。
+
+@@soundfade{"time":500,"volume":0,"target":"TableCrush_01"}
+@@message{"faceFile":"63_fa_nastassja_0_2_0_1_1.png","label":"ナスターシャ","voiceFile":"nastassja_0013.mp3","target":"message"}
+	「……ピアノは、ピアノは止めて！」
+
+@@message{"target":"message"}
+	彼女の悲痛な制止に耳を貸す訳もなく、椅子を頭上に
+	振り上げた男が、思い切りピアノの鍵盤にそれを叩き
+	つける。
+
+@@se{"playCount":0,"ambient":false,"id":"Piano_Crush_A","volume":1,"file":"SE_A5_07219_short.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Piano_Crush_B","volume":1,"file":"SE_shock2.mp3"}
+@@colorflush{"color":2868903935,"time":100,"postTime":150,"preTime":50}
+@@message{"target":"message"}
+	不協和音と共に、白鍵と黒鍵が飛び散った。
+
+@@soundfade{"time":1000,"volume":0,"target":"Piano_Crush_A"}
+@@soundfade{"time":1000,"volume":0,"target":"Piano_Crush_B"}
+@@message{"faceFile":"63_fa_nastassja_0_1_1_1_1.png","label":"ナスターシャ","voiceFile":"nastassja_0014.mp3","target":"message"}
+	「なんてことを……！」
+
+@@soundfade{"volume":0,"time":250}
+//;ＳＥ　扉バタン、ドタドタ入ってくる
+@@se{"playCount":0,"ambient":false,"id":"Ivan_DoorOpen_A","volume":1,"file":"SE_Facilities_0014.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Ivan_DoorOpen_B","volume":0.5,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG10_42_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"06_st_ivan_after_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_2_1_2_0_0_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0470.mp3","target":"message"}
+	「──てめーら、何やってやがるッ！！
+	　ナニモンだァ！？　それ以上やりやがったら
+	　この俺が承知しねーぞッ！！」
+
+@@soundfade{"time":500,"volume":0,"target":"Ivan_DoorOpen_A"}
+@@soundfade{"time":500,"volume":0,"target":"Ivan_DoorOpen_B"}
+@@sound{"volume":1,"file":"BGM_gt18.mp3"}
+@@message{"target":"message"}
+	突如響いた怒声に、男達の狼藉の手が止まる。
+
+@@message{"faceFile":"","label":"ヤクザ１","voiceFile":"","target":"message"}
+	「……んだぁテメー？
+	　いきがるなよチンピラが。年増の前で格好つけても
+	　しょうがないぜ？」
+
+@@message{"faceFile":"06_fa_ivan_2_1_3_2_0_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0471.mp3","target":"message"}
+	「黙れ、おめーら、カタギに手ぇ出すなんて最下層の
+	　クズだぞ、自分が他所の土地で何やったか、わかっ
+	　てんのか？」
+
+@@message{"target":"message"}
+	イヴァンの部下の誘導で、店内の客達がイヴァンの
+	横を通り、外へと逃がされていく。
+
+@@message{"faceFile":"","label":"ヤクザ２","voiceFile":"","target":"message"}
+	「ハァ？　お前、ＣＲ：５のチンピラか？
+	　俺達のことを知ってるみたいだな」
+
+@@message{"target":"message"}
+	彼らはイヴァンがＣＲ：５の幹部であることを知らず、
+	そして考えてもみなかった。
+
+@@message{"faceFile":"","label":"ヤクザ１","voiceFile":"","target":"message"}
+	「去年、田舎者のおめぇらを助けてやった
+	　コリーダ・ネッロだ！
+	　ほれ、頭を下げろよ！」
+
+@@image{"file":"06_st_ivan_after_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_2_1_4_2_0_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0472.mp3","target":"message"}
+	「………………」
+
+@@message{"faceFile":"","label":"ヤクザ２","voiceFile":"","target":"message"}
+	「あぁん！？　やる気か！？」
+
+@@message{"target":"message"}
+	イヴァンは、体重を前に出ていた右足に乗せかけ──
+	すんでのところで、戻した。
+
+@@message{"target":"message"}
+	彼らに手を出してはならない。
+	それが至上命令だった。
+
+@@image{"file":"06_st_ivan_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_1_1_0_0_1_0.png","label":"イヴァン","voiceFile":"ivan_0473.mp3","target":"message"}
+	「……ケガで済む内に帰れ。
+	　１分、待つ。その間に出ていかない時は──」
+
+@@message{"faceFile":"06_fa_ivan_1_1_0_0_1_0.png","label":"イヴァン","voiceFile":"ivan_0474.mp3","target":"message"}
+	「これで、血ぃ、吐かす」
+
+@@se{"playCount":0,"ambient":false,"id":"Kobushi1","volume":1,"file":"SE_A1_07139_c.mp3"}
+@@soundfade{"time":750,"volume":0,"target":"Kobushi1"}
+	拳を握り、淡々と言ったイヴァンに、男達は妙な圧力
+	を感じて目を見合わせ──。
+
+@@message{"faceFile":"","label":"ヤクザ１","voiceFile":"","target":"message"}
+	「ほう──やれるもんならやってみろよ！
+	　俺たちに怪我させたらどうなるか分かってんのか？
+	　病院への治療費だけでてめえ、一生食えなくなるぜ」
+
+@@message{"target":"message"}
+	男は型どおりの煽り文句を吐き、気炎を上げる。
+
+@@message{"target":"message"}
+	男の片方が、イヴァンに近寄り──ペッと、イヴァン
+	の顔に向けて唾を吐きかけた。
+
+@@se{"playCount":0,"ambient":false,"id":"Yokeru1","volume":1,"file":"SE_LF_0014.mp3"}
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG10_42_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@message{"target":"message"}
+	イヴァンは瞬間、ボクサーのようなフットワークで
+	汚い液体の投射を避け──。
+
+@@soundfade{"time":500,"volume":0,"target":"Yokeru1"}
+	そして最後の堤防が、決壊した。
+
+@@sound{"volume":1,"file":"BGM_18.mp3"}
+@@screeneffect{"y":20,"type":"star","time":150,"x":20}
+@@message{"faceFile":"06_fa_ivan_2_1_2_2_0_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0475.mp3","target":"message"}
+	「死ねやゴルアァァァァッ！！」
+
+//;ＳＥ　ドカッ
+
+@@se{"playCount":0,"ambient":false,"id":"Ivan_Punch1","volume":1,"file":"SE_Action_0007.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+	相手に何も言う暇も与えず、その顎下に拳を叩きつけ
+	た。
+
+@@soundfade{"time":500,"volume":0,"target":"Ivan_Punch1"}
+@@message{"faceFile":"","label":"ヤクザ１","voiceFile":"","target":"message"}
+	「ギャッ……！？」
+
+@@se{"playCount":0,"ambient":false,"id":"Crush_yak01","volume":1,"file":"SE_A5_07219_short.mp3"}
+@@message{"label":"ヤクザ２","target":"message"}
+	「何しやがるこの──」
+
+@@se{"playCount":0,"ambient":false,"id":"Ivan_Punch2","volume":1,"file":"SE_Action_0007.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"label":"ヤクザ２","target":"message"}
+	「グブォッ！！」
+
+@@message{"faceFile":"06_fa_ivan_3_1_1_2_3_0_0.png","label":"イヴァン","voiceFile":"ivan_0476.mp3","target":"message"}
+	「吐け吐け、赤く染まりやがれッ！！
+	　カスどもっ！」
+
+@@soundfade{"time":500,"volume":0,"target":"Crush_yak01"}
+@@soundfade{"time":500,"volume":0,"target":"Ivan_Punch2"}
+@@se{"playCount":0,"ambient":false,"id":"Punch_kick1","volume":1,"file":"SE_Weapon_0031.mp3"}
+@@image{"file":"BG10_42_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"target":"message"}
+	大乱闘……
+
+@@se{"playCount":0,"ambient":false,"id":"Crush_Yak02","volume":1,"file":"SE_A5_10317.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"Ivan_Action","volume":1,"file":"SE_B9_07110.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"target":"message"}
+	──正確には、イヴァンからの一方通行の暴力が、
+	キィサイドの店内を吹き荒れた。
+
+@@soundfade{"time":500,"volume":0,"target":"Ivan_Action"}
+@@soundfade{"time":1000,"volume":0,"target":"Punch_kick1"}
+@@soundfade{"time":500,"volume":0,"target":"Crush_Yak02"}
+// →[as01_bernardo_011:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":750}
+@@sestop{}
+// END

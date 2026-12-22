@@ -1,0 +1,290 @@
+//シーンID[ rockwell01_01ambush01 ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;ここからロックウェル編
+//;シカゴギャングの待ち伏せ
+//;背景:森林（早朝、曇）
+@@se{"playCount":0,"ambient":true,"id":"Ambient_Forest","volume":0,"file":"SE_S311-66.mp3"}
+@@soundfade{"time":1500,"volume":0.2,"target":"Ambient_Forest"}
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep1","volume":0,"file":"SE_Footstep_0054.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"FukusuStep1"}
+@@image{"file":"BG50_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	――時刻でいえば、もう明け方を過ぎていた。
+	だが……。
+
+@@image{"file":"BG04_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	その森の中は、薄気味悪い暗がりの中に沈んでいた。
+	そこを……。
+
+//;SE:１０人ほど　むりくり木立の中を進む
+
+@@message{"target":"message"}
+	木立のあいだをかき分けるようにして進む男たちの
+	姿があった。
+	それは――煤煙、そして他人の血で汚れた囚人服。
+
+@@message{"target":"message"}
+	道を知っている囚人服のギャングを先頭に――
+	看守から奪った散弾銃、ピストルを、そして鉄パイプ
+	をもった脱獄囚。
+
+@@message{"target":"message"}
+	バクシーとその部下たちは、道のないその木々の間を、
+	だが明らかな目的を持って急ぎ足で進んでいた。
+	その一味の中…………。
+
+//;SE:大勢の足音　踏みしだかれる木々
+@@se{"playCount":0,"ambient":false,"id":"Gian_Step_DMG","volume":0.75,"file":"SE_Footstep_0053_a.mp3"}
+@@message{"faceFile":"01_fa_gian_3_6_5_4_5_1_0.png","label":"ジャン","voiceFile":"gian_dmg_0001.mp3","target":"message"}
+	「っ…！」
+
+@@soundfade{"time":250,"volume":0,"target":"Gian_Step_DMG"}
+	……俺は、前後からショットガンの銃口で脅されなが
+	ら連中の行軍のど真ん中を、歩かされていた。
+	……体中が、痛い。一歩ごとが、拷問だった……。
+
+@@message{"target":"message"}
+	……とっくに靴はなくなっていた。
+	……一歩進むごとに、足、両の膝に釘を打ち込まれる、
+	……そんな拷問が、つづく……。
+
+@@message{"target":"message"}
+	――さっきは……俺は…………。
+
+@@soundfade{"time":1500,"volume":0.3,"target":"FukusuStep1"}
+//;短い回想　トンネルの中　落盤
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG01_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.3,"y":-14,"flipX":false,"file":"vignette_01.png"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	――そうだった……。
+	あのトンネルの中で、支柱が崩れてきて……。
+	俺は落盤の下敷きに、なった……はず、だった。
+
+@@message{"target":"message"}
+	……あそこで、死んだと思っていた。
+	……だが。
+	……いま、こうしてこのクソッタレどもの捕虜――
+
+@@message{"target":"message"}
+	……俺は、こいつらに助けられた？
+	……あの落盤から引きずり出されて――
+	……そして、こうして歩かされている――
+
+@@message{"target":"message"}
+	……どこへ？
+
+@@soundfade{"time":1000,"volume":0.5,"target":"FukusuStep1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG04_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"囚人Ｄ","voiceFile":"","target":"message"}
+	「フラフラすんな！　歩け、おら！」
+
+//;SE:殴る
+@@se{"playCount":0,"ambient":false,"id":"naguru1","volume":1,"file":"SE_Action_0009.mp3"}
+@@screeneffect{"y":8,"type":"star","time":250,"x":8}
+	少しでもよろめいて足を止めると、手ひどく殴られる。
+	……ぶっ倒れない、ぎりぎりの暴力。
+	……こいつら、俺をどこへ……？
+
+@@soundfade{"time":500,"volume":0,"target":"naguru1"}
+	苦痛にゆがむ俺の目には、囚人服姿のままのギャング、
+	そして――
+	……あのキチガイ野郎の、電柱のようにデカイ身体……
+
+@@message{"target":"message"}
+	それだけが、映っていた。
+	……どれくらい、歩かされたか――
+
+@@soundfade{"time":1000,"volume":0,"target":"FukusuStep1"}
+@@message{"faceFile":"","label":"囚人Ｅ","voiceFile":"","target":"message"}
+	「……待った。ボス、止まってください」
+
+@@soundfade{"time":1500,"volume":0,"target":"Ambient_Forest"}
+@@image{"file":"02_st_baxy_prison2_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_1_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0222.mp3","target":"message"}
+	「ンあ。どうしたあ。
+	　ランデブーのベッドはもうちょい先だろ」
+
+@@message{"faceFile":"","label":"囚人Ｅ","voiceFile":"","target":"message"}
+	「タイヤの跡……。
+	　なんか、俺たちとは別の連中の痕跡が――
+	　先、見てきます」
+
+//;保安官かな？　で、あ～、CR5のお迎えね、と察する
+@@message{"faceFile":"02_fa_baxy_bad2_0_1_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0223.mp3","target":"message"}
+	「んだとお？　保安官かカウボーイか？
+	　あ～」
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	…………！　……まさ、か――
+
+@@message{"target":"message"}
+	苦痛で、考えることをやめていた俺のアタマの中に。
+	――閃光のような何かが、走った。
+	まさか……組の連中が、ここに……！？
+
+@@message{"target":"message"}
+	俺は、もう少しで、大声で叫びそうになった。
+	――まだだ……。
+	もし、助けが来ているのなら…………。
+
+@@message{"target":"message"}
+	ベルナルドが言っていた、組織の救援チームがここま
+	で来ているのなら……！
+	こいつらと、鉢合わせしてくれたら……！！
+
+@@image{"file":"BG04_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"GangStep_IN01","volume":0,"file":"SE_Footstep_0032.mp3"}
+@@soundfade{"time":1000,"volume":0.65,"target":"GangStep_IN01"}
+	そんな俺の前で――
+
+@@message{"target":"message"}
+	偵察に行ってきたギャングが、足早に戻ってきた。
+
+@@soundfade{"time":250,"volume":0,"target":"GangStep_IN01"}
+@@message{"faceFile":"","label":"囚人Ｅ","voiceFile":"","target":"message"}
+	「車も、誰も。いません。ただ……。
+	　タイヤ跡の周りに、その。服が……」
+
+@@image{"file":"02_st_baxy_prison2_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_5_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0224.mp3","target":"message"}
+	「ン、さっさとずらかった跡だったってか？
+	　服って。なんだよウ、おい。
+	　レイプの現場か？　中身は落ちてなかったか」
+
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep2","volume":0.7,"file":"SE_Footstep_0054.mp3"}
+@@image{"file":"BG04_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	バクシーはそう言って、安全が確保された方向へとず
+	んずん、部下を連れて進んでゆく。
+	俺も、その中で引きずられるように歩かされる。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@layervisible{"visible":false,"id":"message"}
+//;幹部たちの囚人服
+@@soundfade{"time":500,"volume":0,"target":"FukusuStep2"}
+@@image{"file":"BG04_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":250}
+@@screeneffect{"y":10,"type":"shake","time":250,"x":10}
+	……！？　な、な…………
+
+@@message{"faceFile":"","label":"囚人Ｄ","voiceFile":"","target":"message"}
+	「……なんだ、こりゃ。
+	　ムショのシマ服じゃねえか」
+
+//;↓ＣＲ：５幹部の服とわかっていながらトボける
+@@message{"faceFile":"02_fa_baxy_bad2_0_5_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0225.mp3","target":"message"}
+	「ン。んん、ん～？　あれえ。なんだこれえ」
+
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「イチ、に……ぜんぶで、４人ぶんか――
+	　俺たちの他に、脱獄したヤツラがいるようですね。
+	　まずいな、追跡がかかってるかもしれません――」
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_9_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0226.mp3","target":"message"}
+	「ンだよ、野郎の服かよ。
+	　中身入ってたらブッコロだよう、ったく。
+	　なあ、ラッキードギー、ちゅわあん」
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	……まさか――これ……
+
+@@message{"target":"message"}
+	乱雑に脱ぎ捨ててあったが……。
+	――見間違えようがなかった。これは……。
+	――とくに、靴……捨ててある靴が……。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image1","flipX":false,"x":250}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"target":"image2","flipX":false,"x":1050}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"image3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"image4"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"target":"image5","flipX":false,"x":780}
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"target":"image6","flipX":false,"x":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	シャバのものをそのまま履いてきた靴。
+	……見間違えるはずもない、何度も見た……。
+	ベルナルドと、ルキーノの靴だった…………。
+
+// 追記処理
+@@message{"target":"message"}
+	捨ててある囚人服も……間違えるはずもない。
+
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"image3"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"image4"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	各所の刑務所、留置場から集められたせいで、全員が
+	バラバラの意匠の囚人服で……その、シマ服が――
+
+//
+@@message{"target":"message"}
+	鼻をかんだ紙のように、ゴミ屑のように捨ててあった。
+	……４人分――
+	ベルナルド、ルキーノ、イヴァン、そしてジュリオ。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"file":"BG04_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_2_6_4_0_5_2_0.png","label":"ジャン","voiceFile":"gian_0701.mp3","target":"message"}
+	「あ、あいつら……！！
+	　そうか――あいつらだけで、出られたのか……！！」
+
+@@image{"file":"02_st_baxy_prison2_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_0_2_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0227.mp3","target":"message"}
+	「あー。やっぱりそうか。へー、ふぅん。
+	　なーるほどぉ。そーいうことだったんだなあ」
+
+@@message{"faceFile":"01_fa_gian_3_6_5_0_5_1_0.png","label":"ジャン","voiceFile":"gian_0702.mp3","target":"message"}
+	「な、何が言いたい……！？　くそキチガイが――」
+
+@@message{"target":"message"}
+	俺の痛罵に、ショットガンの銃把が降ってきそうに
+	なっていたが――
+	バクシーはそれを目の動きだけで止めさせ、そして。
+
+@@image{"file":"02_st_baxy_prison2_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_0_1_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0228.mp3","target":"message"}
+	「おい。おまえ――」
+
+@@message{"faceFile":"","label":"囚人Ｄ","voiceFile":"","target":"message"}
+	「はい！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_5_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0229.mp3","target":"message"}
+	「もうちっと進んで、迎えが来てるかどうか見てこい。
+	　このヌーディスト共とぶつかってるかもしれねえ」
+
+// →[rockwell01_01ambush02:]
+@@sestop{}
+// END

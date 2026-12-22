@@ -1,0 +1,329 @@
+//シーンID[ prison03_03Night02 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+//;背景:刑務所/事務室（夜、照明）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":false,"id":"Josh_Action01","volume":0.7,"file":"SE_Action_0040.mp3"}
+@@image{"file":"BG01_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"18_fa_josh_0_0_0_2_1_0.png","label":"Джошуа","voiceFile":"josh_0017.mp3","target":"message"}
+	«…Постойте, начальник!
+	Объясните, что всё это значит!
+	Кто эти люди?..»
+
+@@soundfade{"time":250,"volume":0,"target":"Josh_Action01"}
+@@message{"faceFile":"20_fa_brooks_0_1_0_0_0.png","label":"Брукс","voiceFile":"brooks_0011.mp3","target":"message"}
+	«Объяснять… нечего!
+	Молча выполняйте приказанную работу.
+	Это… э… точно! Секретные сведения!»
+
+@@message{"faceFile":"20_fa_brooks_0_1_0_0_0.png","label":"Брукс","voiceFile":"brooks_0012.mp3","target":"message"}
+	«Я не обязан ничего объяснять рядовым надзирателям!»
+
+//;↓最初から話にならないとわかってる＋独り言風にヤレヤレ
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0032.mp3","target":"message"}
+	«О-о, как заговорили».
+
+@@message{"faceFile":"18_fa_josh_0_0_0_2_1_0.png","label":"Джошуа","voiceFile":"josh_0018.mp3","target":"message"}
+	«Но то, что сейчас происходит в тюрьме, —
+	прямое нарушение. Нет… Преступление,
+	попирающее права заключённых!»
+
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_0.png","label":"Брукс","voiceFile":"brooks_0013.mp3","target":"message"}
+	«Права у заключённых? Ха!
+	Чушь собачья! Какие ещё…»
+
+@@message{"faceFile":"18_fa_josh_0_0_0_2_1_0.png","label":"Джошуа","voiceFile":"josh_0019.mp3","target":"message"}
+	«Выслушайте, начальник! Дело не только в правах.
+	Если ничего не делать, скоро может вспыхнуть бунт.
+	Может случиться беда!»
+
+@@message{"faceFile":"18_fa_josh_0_0_0_2_1_0.png","label":"Джошуа","voiceFile":"josh_0020.mp3","target":"message"}
+	«Захвативших столовую нужно немедленно
+	взять под стражу и наказать
+	по законам штата!»
+
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0033.mp3","target":"message"}
+	«Хорошо, если одним бунтом обойдётся».
+
+//;↓さいご、うっかり口を滑らした感じで
+@@message{"faceFile":"20_fa_brooks_0_1_0_0_1.png","label":"Брукс","voiceFile":"brooks_0014.mp3","target":"message"}
+	«Гх… Да замолчи ты, молокосос!
+	Вас это не касается!
+	На этот раз само федеральное правительство…»
+
+@@message{"faceFile":"18_fa_josh_0_3_0_2_1_0.png","label":"Джошуа","voiceFile":"josh_0021.mp3","target":"message"}
+	«…Правительство, говорите?»
+
+//;↓大体、何が起きているかは感づいてる雰囲気で
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0034.mp3","target":"message"}
+	«Сделка, изволите говорить?»
+
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_1.png","label":"Брукс","voiceFile":"brooks_0015.mp3","target":"message"}
+	«…Гх!..»
+
+@@message{"faceFile":"18_fa_josh_0_0_0_2_1_0.png","label":"Джошуа","voiceFile":"josh_0022.mp3","target":"message"}
+	«Что вы имеете в виду, начальник Брукс?!
+	Мэдисон — тюрьма штата Пенсильвания.
+	При чём тут давление федеральных властей?»
+
+@@screeneffect{"y":12,"type":"shake2small","time":250,"x":12}
+@@message{"faceFile":"20_fa_brooks_0_1_0_0_1.png","label":"Брукс","voiceFile":"brooks_0016.mp3","target":"message"}
+	«У-у… Да хватит! Заткнитесь!
+	Я не обязан отчитываться
+	перед такими молокососами!»
+
+//;↓まだ独り言風味＆ヤレヤレ苦笑い
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0035.mp3","target":"message"}
+	«А-а, поймали — и сразу злиться.
+	Ну, с нами-то ладно. Но вот комиссии
+	или присяжным такое говорить…»
+
+//;↓笑いながらもさりげなく凄み追加で
+@@message{"faceFile":"19_fa_roid_0_1_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0036.mp3","target":"message"}
+	«…Нехорошо получится, наверное».
+
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_1.png","label":"Брукс","voiceFile":"brooks_0017.mp3","target":"message"}
+	«Гх!..»
+
+@@message{"faceFile":"18_fa_josh_0_2_0_2_0_0.png","label":"Джошуа","voiceFile":"josh_0023.mp3","target":"message"}
+	«…Объясните, начальник.
+	Кто эти бандиты?
+	Почему им позволено такое беззаконие?..»
+
+//;SE:ドアが開く　事務室のドア
+
+@@se{"playCount":0,"ambient":false,"id":"Norman_IN","volume":0.75,"file":"SE_Facilities_0033.mp3"}
+@@message{"target":"message"}
+	В этот момент…
+
+@@soundfade{"time":250,"volume":0,"target":"Norman_IN"}
+@@se{"playCount":0,"ambient":false,"id":"NormanStep1","volume":1,"file":"SE_Footstep_0027.mp3"}
+@@message{"target":"message"}
+	За спинами мужчин
+	без стука открылась дверь
+	начальственного кабинета.
+
+@@message{"target":"message"}
+	Послышались
+	бесцеремонные шаги.
+
+@@message{"faceFile":"18_fa_josh_0_3_0_1_0_0.png","label":"Джошуа","voiceFile":"josh_0024.mp3","target":"message"}
+	«…»
+
+@@message{"target":"message"}
+	Джошуа и остальные
+	обернулись и увидели…
+
+@@soundfade{"time":250,"volume":0,"target":"NormanStep1"}
+//;ノーマン・エインズワース捜査官　登場
+//;↓相手が下っ端役人なので、にこやかに侮蔑
+@@image{"file":"22_st_norman_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"22_fa_norman_bad1_0_3_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0016.mp3","target":"message"}
+	«В такой час — и с докладом к начальству…»
+
+@@message{"target":"message"}
+	Худощавый мужчина
+	в добротном костюме.
+	За ним — второй,
+
+@@message{"target":"message"}
+	невысокий,
+	в тренчкоте с воротником.
+
+@@message{"faceFile":"22_fa_norman_bad1_0_0_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0017.mp3","target":"message"}
+	«Какие у вас усердные и несговорчивые подчинённые,
+	начальник Брукс».
+
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_0.png","label":"Брукс","voiceFile":"brooks_0018.mp3","target":"message"}
+	«О-о, вы… Как раз вовремя…»
+
+//;↓ハーヴェイ・フォレスト捜査官　登場
+@@message{"faceFile":"23_fa_harvey_0_0_0_0_0.png","label":"Харви","voiceFile":"harvey_0001.mp3","target":"message"}
+	«Живо по местам, мелюзга. Ха!»
+
+//;↓ジョシュアもロイドも、相手が何かうっすら気づきつつ
+@@message{"faceFile":"18_fa_josh_0_3_0_1_1_0.png","label":"Джошуа","voiceFile":"josh_0025.mp3","target":"message"}
+	«…Вы…»
+
+@@message{"faceFile":"19_fa_roid_0_2_0_0_0_1_0.png","label":"Ллойд","voiceFile":"roid_0037.mp3","target":"message"}
+	«Начальник, это у нас…»
+
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_1.png","label":"Брукс","voiceFile":"brooks_0019.mp3","target":"message"}
+	«М… Э-это вас не…»
+
+@@image{"file":"22_st_norman_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0018.mp3","target":"message"}
+	«Вам объяснять мы не обязаны.
+	Но лучше сразу покончить с разговорами.
+	Эй».
+
+@@message{"target":"message"}
+	По приказу человека в костюме
+	толстяк достал из потайного
+	кармана плаща кожаную книжицу.
+
+@@message{"target":"message"}
+	Раскрыл и выставил напоказ:
+	внутри сверкнул
+	серебристый значок.
+
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0038.mp3","target":"message"}
+	«…А-а, вот как».
+
+//;ＢＯＩ＝ビーオーアイ
+@@message{"faceFile":"18_fa_josh_0_2_0_2_1_0.png","label":"Джошуа","voiceFile":"josh_0026.mp3","target":"message"}
+	«BOI?.. Федеральное бюро расследований?
+	Но почему…»
+
+@@message{"faceFile":"23_fa_harvey_0_1_1_1_0.png","label":"Харви","voiceFile":"harvey_0002.mp3","target":"message"}
+	«Не расслышали, сопляки?
+	Начальник отдела сказал:
+	объяснять вам нечего».
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_5_0_0_0_0.png","label":"Норман","voiceFile":"norman_0019.mp3","target":"message"}
+	«Именно. В этом учреждении, тюрьме Мэдисон,
+	никаких нарушений нет. С заключёнными обращаются
+	в рамках федерального законодательства».
+
+//;↓相手がバッジ持ちでも、社会正義は貫きます
+@@message{"faceFile":"18_fa_josh_0_2_0_2_0_0.png","label":"Джошуа","voiceFile":"josh_0027.mp3","target":"message"}
+	«Федерального? О чём вы говорите?
+	Здесь прямо сейчас попирают права заключённых!
+	Принудительный труд, теснота, жуткие условия…»
+
+@@message{"faceFile":"19_fa_roid_0_2_0_0_0_1_0.png","label":"Ллойд","voiceFile":"roid_0039.mp3","target":"message"}
+	«А горилла, которая захватила столовую
+	и устроила там зоопарк, — это что такое?
+	Совсем уж вольготно устроилась».
+
+@@message{"faceFile":"23_fa_harvey_0_2_0_1_0.png","label":"Харви","voiceFile":"harvey_0003.mp3","target":"message"}
+	«Ну и шумные же вы мальчики, а?
+	Могу прямо здесь на вас браслеты надеть.
+	За препятствование следствию».
+
+//;↓職権乱用とか大嫌いな人
+@@message{"faceFile":"18_fa_josh_0_2_0_2_0_0.png","label":"Джошуа","voiceFile":"josh_0028.mp3","target":"message"}
+	«…Оставьте эти дешёвые угрозы».
+
+//;↓独り言で考える雰囲気で
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0040.mp3","target":"message"}
+	«Игры в наручники? Я не против.
+	Но партнёр нужен мускулистый или красавчик,
+	иначе всё насмарку. Всё насмарку».
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0020.mp3","target":"message"}
+	«Погоди».
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0021.mp3","target":"message"}
+	«Это часть расследования государственного масштаба.
+	Крайне важного: мы намерены уничтожить
+	преступные организации мафии и бандитов».
+
+@@image{"file":"22_st_norman_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"22_fa_norman_bad1_0_0_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0022.mp3","target":"message"}
+	«Вас, обслугу, это не касается.
+	Ради следствия изменены и тюремные правила.
+	Вам остаётся им подчиняться».
+
+@@screeneffect{"y":12,"type":"shake2small","time":250,"x":12}
+//;↓やっと威張れる要因を思い出して
+@@message{"faceFile":"20_fa_brooks_0_1_0_0_1.png","label":"Брукс","voiceFile":"brooks_0020.mp3","target":"message"}
+	«И-именно! И рост числа зэков, и работы —
+	всё по особым положениям закона штата
+	о чрезвычайных ситуациях. Да! Нарушений нет!»
+
+@@message{"faceFile":"18_fa_josh_0_0_0_2_1_0.png","label":"Джошуа","voiceFile":"josh_0029.mp3","target":"message"}
+	«Я понимаю: после пожаров и бунтов в других
+	тюрьмах штата их функции передали Мэдисону.
+	Но здесь совершенно невыносимые условия!»
+
+@@message{"faceFile":"18_fa_josh_0_0_0_2_1_0.png","label":"Джошуа","voiceFile":"josh_0030.mp3","target":"message"}
+	«Заключённые тоже люди, американские граждане!
+	Их права тоже должны быть защищены. А вы…»
+
+//;↓面倒になってきてイラッときつつ
+@@image{"file":"22_st_norman_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_3_0_0_0.png","label":"Норман","voiceFile":"norman_0023.mp3","target":"message"}
+	«Хм. Граждане? Права?»
+
+//;↓イタリア、アイルランドは、汚い言葉の雰囲気で
+@@message{"faceFile":"22_fa_norman_bad1_0_2_1_1_0_0_0.png","label":"Норман","voiceFile":"norman_0024.mp3","target":"message"}
+	«Слушай. Здесь грязные преступники: цветные,
+	нелегалы из Италии и Ирландии.
+	Мерзкая свора, хуже насекомых».
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_1_0_0_0.png","label":"Норман","voiceFile":"norman_0025.mp3","target":"message"}
+	«Думаешь, у них есть гражданство?
+	Это злодеи, которых посадили за нарушение закона.
+	С какой стати защищать их права?»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0026.mp3","target":"message"}
+	«Повторяю, наивные мальчики: это расследование
+	ради уничтожения мафии. Ещё капризы — и сочту это
+	помехой исполнению служебных обязанностей».
+
+@@message{"faceFile":"23_fa_harvey_0_4_1_1_0.png","label":"Харви","voiceFile":"harvey_0004.mp3","target":"message"}
+	«Ха-ха! Вернётесь сюда не надзирателями,
+	а зэками. Хотите, а?»
+
+@@message{"faceFile":"18_fa_josh_0_2_0_2_1_0.png","label":"Джошуа","voiceFile":"josh_0031.mp3","target":"message"}
+	«Дать зэкам волю — это следствие?!
+	Да что ваше бюро вообще…»
+
+@@message{"faceFile":"19_fa_roid_0_2_0_0_0_1_0.png","label":"Ллойд","voiceFile":"roid_0041.mp3","target":"message"}
+	«…Джошуа, пойдём».
+
+@@message{"faceFile":"18_fa_josh_0_3_0_2_1_0.png","label":"Джошуа","voiceFile":"josh_0032.mp3","target":"message"}
+	«…Гх…»
+
+@@image{"file":"BG01_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	Ллойд двумя пальцами
+	потянул за рукав рубашки
+	пылающего праведным гневом друга.
+
+@@message{"target":"message"}
+	Потом ухмыльнулся начальнику,
+	который всё ещё
+	сидел за столом.
+
+@@message{"faceFile":"19_fa_roid_0_1_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0042.mp3","target":"message"}
+	«Под арест не хочется, так что мы откланяемся.
+	Ах да, начальник…»
+
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_0.png","label":"Брукс","voiceFile":"brooks_0021.mp3","target":"message"}
+	«М? Ч-что?»
+
+@@message{"faceFile":"19_fa_roid_0_1_0_1_0_1_0.png","label":"Ллойд","voiceFile":"roid_0043.mp3","target":"message"}
+	«Я всё думал: кто же тут пукнул?
+	А это у вас изо рта пахнет.
+	Прямо букет старой гнилой тряпки».
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"20_fa_brooks_0_1_0_0_1.png","label":"Брукс","voiceFile":"brooks_0022.mp3","target":"message"}
+	«Гх! В-вон отсюда!»
+
+@@message{"faceFile":"18_fa_josh_0_3_0_1_1_0.png","label":"Джошуа","voiceFile":"josh_0033.mp3","target":"message"}
+	«Разрешите идти».
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Guards_OUT","volume":1,"file":"SE_ld1_00354.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":250,"volume":0,"target":"Guards_OUT"}
+@@wait{"force":false,"time":500}
+//;SE:扉が閉まる
+// →[prison03_03Night03:]
+@@sestop{}
+// END

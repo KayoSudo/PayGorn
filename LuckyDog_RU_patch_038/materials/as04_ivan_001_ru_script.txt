@@ -1,0 +1,168 @@
+//シーンID[ as04_ivan_001 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;本編アフターストーリー:イヴァン
+//;冒頭の日常？活動シーン
+//;本編からほぼ１年後
+
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	1933 год ── поздняя осень.
+
+//;ＳＥ　電話リンリン　続きます　ここから
+
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3"}
+@@image{"file":"BG10_02_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+	CR:5 штаб ── кабинет капо.
+
+@@message{"target":"message"}
+	Кофе и «блонди» ── перевёл дух ── я
+	был ── начавший звонить ── телефон ──
+	перерыву ── конец ── дал понять.
+
+@@message{"target":"message"}
+	Сегодня ── все офицеры ── по делам ──
+	наружу ── ушли. (Один ── больше не
+	увиливаю ── я уже ── круто)
+
+@@soundfade{"time":1000,"volume":0.5,"target":"Phone_Bell1"}
+//;チョコケーキもぐもぐ
+@@message{"faceFile":"01_fa_gian_2_1_9_2_5_0_0.png","label":"Джан","voiceFile":"gian_3942.mp3","target":"message"}
+	«Беда. Съесть надо…… муг, гу»
+
+@@message{"target":"message"}
+	Дайван и Нью-Йорк ── биржи ── торговое
+	время ── окончив ── 15:00. Общество в
+	целом ── тоже ── 15:00. Послеобеденной
+
+@@message{"target":"message"}
+	передышки ── тот момент.
+
+@@message{"target":"message"}
+	── примерно всегда ── 15:00 ── чуть
+	перевалив ── окрест ── всякие
+	донесения ── до меня ── поднимаются ──
+
+@@message{"target":"message"}
+	часто ── дело вот в чём.
+
+//;呑み込みながら
+@@message{"faceFile":"01_fa_gian_2_1_8_3_4_0_0.png","label":"Джан","voiceFile":"gian_3943.mp3","target":"message"}
+	«Нг…… аиаи, сейчас выйду──т»
+
+//;ＳＥ　電話リンリン　ここまで
+//;ＳＥ　電話を取る
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_1","volume":1,"file":"SE_A6_14393.mp3"}
+	Сегодня тоже ── как и всегда ──
+	работой капо ── займёмся~.
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_1"}
+@@message{"faceFile":"01_fa_gian_3_1_3_0_0_0_0.png","label":"Джан","voiceFile":"gian_3944.mp3","target":"message"}
+	«Дядюшка Длинноногий, вы лысеете? Телеграммой ── жду
+	ответа──»
+
+//;ハゲアタマニアラズ:電報のカタコト文字っぽくおねがいします
+//03_fa_bernardo_2_1_1_3_0_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0867_phone.mp3","target":"message"}
+	«── Лысую голову не имеем. Устал, май хани»
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3945.mp3","target":"message"}
+	«Айё, дарлинг, отдохнувший──пии. Так, с городской полицией как
+	дела?»
+
+//03_fa_bernardo_1_1_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0868_phone.mp3","target":"message"}
+	«……Как обычно ── жадность. Якудзы даже больше. Но ── разговор
+	идёт успешно»
+
+@@message{"target":"message"}
+	По ту сторону телефона ── Бернардо ──
+	улыбку вообразив ── я тоже ── нияри.
+
+@@message{"faceFile":"01_fa_gian_1_1_7_5_3_0_0.png","label":"Джан","voiceFile":"gian_3946.mp3","target":"message"}
+	«Сассуга~. Так, а полицейские ── про BOI…… не то, DOI люди ──
+	что говорят?»
+
+03_fa_bernardo_1_1_1_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0869_phone.mp3","target":"message"}
+	«Как по сведениям. DOI с полицией никак не связаны. Скорее,
+	DOI и не собираются. По-джименски…… но спасибо, впрочем»
+
+@@message{"faceFile":"01_fa_gian_1_1_1_0_0_0_0.png","label":"Джан","voiceFile":"gian_3947.mp3","target":"message"}
+	«Так, значит. Тогда мы── ещё больше ── с полицейскими ──
+	дружить надо ведь»
+
+//03_fa_bernardo_3_1_3_0_0_0_0_0_0.png
+@@message{"label":"Бернардо","voiceFile":"bernardo_0870_phone.mp3","target":"message"}
+	«Ага, доверься. Хорошенько помучив ── нежно обойдёмся── от нас
+	── не смогут оторваться. Как до сих пор»
+
+@@message{"faceFile":"01_fa_gian_2_1_8_3_3_0_0.png","label":"Джан","voiceFile":"gian_3948.mp3","target":"message"}
+	«Дарлинг ── крутой»
+
+//03_fa_bernardo_1_1_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0871_phone.mp3","target":"message"}
+	«Скоро переговоры ── сойдутся ── сведу. ── Это ── кончив ── в
+	штаб ── вернусь»
+
+@@message{"faceFile":"01_fa_gian_1_1_1_5_0_0_0.png","label":"Джан","voiceFile":"gian_3949.mp3","target":"message"}
+	«Жду тебя, дарлинг, постарайся. Пока»
+
+//;ＳＥ　電話を切る
+
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	С этим ── городская полиция ── в
+	отношении DOI ── столь опасаться ── не
+	надо, похоже…….
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_Oku1"}
+@@message{"target":"message"}
+	── В последнее время ── Бернардо ──
+	DOI ── противодействия ── команду ──
+	сформировав ── то да сё ── занят,
+
+@@message{"target":"message"}
+	похоже ── есть.
+
+@@message{"target":"message"}
+	Власти и подвигов ── жаждя ── этим
+	летом ── своей ── организации ──
+	перестройку ── до ── сотворивший, ──
+
+@@message{"target":"message"}
+	по слухам ── диктатор. Федерального
+	следственного бюро ── начальник Гувер.
+
+@@message{"target":"message"}
+	Он ── восточного побережья ── мафию ──
+	вынюхивать ── начал, похоже…… и ──
+	нашей информационной сети ── в ──
+
+@@message{"target":"message"}
+	попадался. Жертвенную овцу ── ищет ──
+	то ── преимущественно ── взгляд.
+
+@@message{"faceFile":"01_fa_gian_1_1_4_2_1_0_0.png","label":"Джан","voiceFile":"gian_3950.mp3","target":"message"}
+	«Наша бухгалтерия ── довольно чистая ── сторона, но. Якудза
+	ведь, стукни ── пыль выйдет ── всё же. Чёлка Бернардо ── тоже
+	хлопоты……»
+
+@@message{"target":"message"}
+	После того ── некоторое время ── перед
+	перерывом ── как же ── один ──
+	бумажную работу ── продолжал.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+// →[as04_ivan_002:]
+@@sestop{}
+// END

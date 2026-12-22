@@ -1,0 +1,208 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad22.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;SE:パンチ　顔面ヒット
+//;EV▽▽▽
+//;bad_ev034
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf06_uni06_rt.png"}
+@@se{"playCount":0,"ambient":false,"id":"punch","volume":1,"file":"SE_Weapon_0028.mp3"}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@message{"label":"Макс","voiceFile":"max_0044.mp3","target":"message"}
+	«Губа……! Бубо-о!?»
+
+@@soundfade{"volume":0,"target":"punch"}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_0916.mp3","target":"message"}
+	«Что случилось. Счастья богини помоги себе»
+
+@@se{"playCount":0,"ambient":false,"id":"punch_plus","volume":1,"file":"SE_Weapon_0028.mp3"}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+//;SE:殴る　連発
+@@message{"label":"Макс","voiceFile":"max_0045.mp3","target":"message"}
+	«Уге, ц! Гуа! Гуп, бу!!»
+
+@@soundfade{"volume":0,"target":"punch_plus"}
+	Я, подушку бью чем проще —— пол в
+	катается, крови и блевотины грязного
+	тот мужчина лицо бью. ……Ничего, не
+
+@@message{"target":"message"}
+	чувствую.
+
+//;SE:殴る
+
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"punch2","volume":1,"file":"SE_A4_11176.mp3"}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	……Интересно ничуто нет. ……Только ——
+	……Чёртова настроение выплюнуть чтобы,
+	бью.
+
+@@soundfade{"volume":0,"target":"punch2"}
+//;SE:ばきっ！ぐちゃ！ぼきっ！連続して殴る音
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"punch3","volume":1,"file":"SE_Weapon_0028.mp3"}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@wait{"force":false,"time":250}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"punch3_plus","volume":1,"file":"SE_A5_13393.mp3"}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":4,"type":"shake2small","time":250,"x":4}
+@@message{"label":"Макс","voiceFile":"max_0046.mp3","target":"message"}
+	«……! Я, ямэ…… губа-а! ……Томе- бухоц! Подожди, угеэ! ……Я,
+	угеэ!»
+
+@@soundfade{"volume":0,"target":"punch3"}
+	……Понял. ……Такого дурака ударь даже,
+	настроение дерьма так. ……Я, этот дурак
+	лицо схватив ——
+
+@@soundfade{"volume":0,"target":"punch3_plus"}
+@@message{"label":"Джан","voiceFile":"gian_0917.mp3","target":"message"}
+	«Простите-извините, а？»
+
+@@message{"label":"Макс","voiceFile":"max_0047.mp3","target":"message"}
+	«У, у……! Гу, бу!? Хя…… ме, гомэ…… н……»
+
+//;SE:殴る
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"punch4","volume":1,"file":"SE_Action_0007.mp3"}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@message{"label":"Макс","voiceFile":"max_0048.mp3","target":"message"}
+	«Хи, ге……! Та, тасу……! Гуэ!»
+
+@@soundfade{"volume":0,"target":"punch4"}
+//;SE:殴る
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"punch4_plus","volume":1,"file":"SE_Weapon_0029.mp3"}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	……Бессмысленно. ……Так биться
+	продолжая если, этот умрёт.
+
+@@soundfade{"volume":0,"target":"punch4_plus"}
+	……Все и вся легко умирают ведь.
+	……Настроение прояснится до боли
+	причинить даже нельзя.
+
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"punch4_plus2","volume":1,"file":"SE_A5_13410.mp3"}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	……Бессмысленно.
+
+@@soundfade{"volume":0,"target":"punch4_plus2"}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"arm","volume":0.55,"file":"SE_Action_0005_a.mp3"}
+@@soundfade{"volume":0,"time":500}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	Такая моя рука…… внезапно, не
+	двигается становится. Кто-то ——
+
+@@soundfade{"volume":0,"target":"arm"}
+//;SE:腕を捕まえる
+@@message{"label":"Бакши","voiceFile":"baxy_0559.mp3","target":"message"}
+	«Ой-ой, то место в остановись-ка»
+
+@@message{"target":"message"}
+	…………
+
+@@message{"target":"message"}
+	Сумасшедший парень, мою руку схватив
+	был. Я……. Пола в растянутого дурака
+	бить прекратил, он смотрю.
+
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"label":"Бакши","voiceFile":"baxy_0560.mp3","target":"message"}
+	«Ты. Кулак жуткое дело стал ведь йо. То чем дальше делая
+	сэндзюри делать не станешь ведь?»
+
+@@message{"label":"Джан","voiceFile":"gian_0918.mp3","target":"message"}
+	«……Ха？»
+
+@@message{"label":"Макс","voiceFile":"max_0049.mp3","target":"message"}
+	«Гу, угу-у……. Хи, хие……»
+
+@@message{"label":"Бакши","voiceFile":"baxy_0561.mp3","target":"message"}
+	«Ха？ не ведь йо. Ты, настолько голове кровь поднялась что ли？
+	Хора»
+
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	Бакши, схваченному моему кулаку
+	направленный взгляд проследил, рука
+	крови в замазана, заметил. ……Кулак
+
+@@message{"target":"message"}
+	разорвался, оттуда кровь капает, было
+	——
+
+@@message{"target":"message"}
+	……Совсем, не заметил. Толком боль
+	тоже, нет.
+
+@@message{"label":"Бакши","voiceFile":"baxy_0562.mp3","target":"message"}
+	«Макса только головы если хорошо но, пола бетон до избивал
+	ведь»
+
+@@message{"target":"message"}
+	……А ——
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

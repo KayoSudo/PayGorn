@@ -1,0 +1,447 @@
+//シーンID[ rockwell05_01casablanca02 ]
+@@sound{"volume":1,"file":"BGM_18.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"02_06_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"gradation_01_rev.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"doorbell","volume":1,"file":"SE_A6_25663.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":0.85,"file":"SE_Action_0040.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"door","volume":1,"file":"SE_Facilities_0023.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	Пулемёты рычат, как попало, — и почти
+	сразу, как только смолкают, дверь
+	магазина вышибают пинком,
+
+@@soundfade{"volume":0,"target":"doorbell"}
+@@soundfade{"volume":0,"target":"door2"}
+@@soundfade{"volume":0,"target":"door"}
+@@se{"playCount":0,"ambient":false,"id":"step","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@message{"faceFile":"","label":"Чикагская мафия 5","voiceFile":"","target":"message"}
+	«Не двигаться! Вы, насекомые!»
+
+@@soundfade{"volume":0,"target":"step"}
+//;↓昨夜の会合に居合わせた人
+@@message{"faceFile":"","label":"Чикагская мафия 1","voiceFile":"","target":"message"}
+	«…! Это он! Вот он, Джанкарло из
+	Дайвана!»
+
+@@message{"target":"message"}
+	…? Эти типы — чикагские…
+
+@@message{"faceFile":"","label":"Чикагская мафия 1","voiceFile":"","target":"message"}
+	«Не думай глупостей, адский ты
+	парень…! — Вставай. Медле-е-енно,
+	медленно…!»
+
+@@message{"target":"message"}
+	…Понятно.
+
+@@se{"playCount":0,"ambient":false,"id":"step2","volume":1,"file":"SE_Footstep_0019.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"glass1","volume":0.6,"file":"SE_B2_09202.mp3"}
+@@soundfade{"volume":0,"target":"step2"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Я медленно встаю с пола, усыпанного
+	осколками стекла. …Мой пистолет на
+	ремне—
+
+@@message{"target":"message"}
+	…Дело плохо: у входа двое с
+	пулемётами. За разбитым стеклом —
+	пулемёт и дробовик. В машине ещё двое…
+
+@@message{"target":"message"}
+	…Нельзя: сейчас вытащу — нас в фарш.
+
+@@image{"file":"02_06_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+//;SE　じゃりっと踏まれ砕けるガラス　
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0975.mp3","target":"message"}
+	«Вот, встал. Что дальше, три раза крутиться?»
+
+@@soundfade{"volume":0,"target":"glass1"}
+@@message{"faceFile":"","label":"Чикагская мафия 5","voiceFile":"","target":"message"}
+	«Кех, у этого парня язык без костей.
+	…Босс, точно он?»
+
+@@message{"faceFile":"","label":"Чикагская мафия 1","voiceFile":"","target":"message"}
+	«…Ага, как пить дать — из-за него…
+	А-а, Иисус!»
+
+@@message{"faceFile":"","label":"Чикагская мафия 1","voiceFile":"","target":"message"}
+	«Тебя здесь я не убью…! Приказ —
+	привезти живым. Жди с нетерпением,
+	потом спокойно приласкаю—»
+
+//;SE:立ち上がるマックス
+
+@@image{"file":"11_st_max_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+	В тот момент… Свалившееся тело Макса,
+	которого я счёл трупом, медленно,
+	дрожа, поднимается.
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0079.mp3","target":"message"}
+	«Ва, ва…! Ава, ва!?»
+
+@@message{"faceFile":"01_fa_gian_bad1_1_1_0_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0976.mp3","target":"message"}
+	«А-а, ты, оказывается, жив. Повезло тебе —»
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0080.mp3","target":"message"}
+	«Я, я ни при чём, я просто прохожий! Я здесь только кофе пил…»
+
+@@message{"faceFile":"","label":"Чикагская мафия 5","voiceFile":"","target":"message"}
+	«Замолчи! Этот громила! …Босс, этот
+	ведь не Бакши?»
+
+@@message{"faceFile":"","label":"Чикагская мафия 1","voiceFile":"","target":"message"}
+	«Бакши другое подразделение загоняет.
+	Этот… просто бродяга или шпана, хах»
+
+@@message{"target":"message"}
+	…! Почему я испытываю облегчение…?
+
+@@message{"target":"message"}
+	Тот псих, по словам Макса, не на
+	стороне предателей. …И, может быть,
+	ещё не умер—
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_3_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0977.mp3","target":"message"}
+	«…Этот парень…! …Вот как— Эй, Макс. Кадровый господин.
+	Хорошо ли говорить свободно?»
+
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0081.mp3","target":"message"}
+	«…! Б-бака! Тихо, тиииише!»
+
+@@message{"target":"message"}
+	Но— Мужчины, налитыми кровью глазами
+	оглядывая магазин в поисках других
+	якудза GD, прячущихся внутри, те
+
+@@message{"target":"message"}
+	глаза…
+
+@@message{"faceFile":"","label":"Чикагская мафия 5","voiceFile":"","target":"message"}
+	«У, увах! Б-бабка?! Ты когда там
+	встала?»
+
+//;リリー
+//;…………
+@@message{"faceFile":"64_50_fa_lily_0_0_0_0.png","label":"Лили","voiceFile":"","target":"message"}
+	«…………»
+
+@@message{"label":"Чикагская мафия 1","target":"message"}
+	«Бабка, ты что, из этого магазина? Не
+	двигайся! Чуть дёрнешься или позвонишь
+	в полицию— Эй!»
+
+//;SE:ガチャ　銃の音
+
+@@se{"playCount":0,"ambient":false,"id":"ju","volume":1,"file":"SE_Weapon_0042.mp3"}
+	Одно из дул направлено на бабку… На
+	Лили, торчавшую над стойкой чуть-чуть,
+	будто бюст восковой куклы.
+
+@@message{"target":"message"}
+	Но старуха не шелохнулась, молча так.
+
+@@soundfade{"volume":0,"target":"ju"}
+@@message{"faceFile":"","label":"Чикагская мафия 1","voiceFile":"","target":"message"}
+	«Не отвечаешь, бабка! Ты слушаешь,
+	бабка!»
+
+@@message{"faceFile":"","label":"Чикагская мафия 5","voiceFile":"","target":"message"}
+	«Лицо видели, босс. Убить лучше, не
+	так ли, эту бабку?»
+
+//;リリー
+//;……
+
+@@message{"faceFile":"64_50_fa_lily_0_0_0_0.png","label":"Лили","voiceFile":"","target":"message"}
+	«……»
+
+@@message{"target":"message"}
+	Я и Макс… Стояли между Лили и
+	чикагскими чертями. Как раз мы — на
+	прямой линии…
+
+@@message{"target":"message"}
+	…— А…!
+
+@@message{"target":"message"}
+	Я смотрю на Лили, не шелохнувшуюся, не
+	сменившую ни оттенка глаз. И… Слова
+	Бакши вспомнил будто током. И.
+
+//;SE ドカッ　ヤクザキック
+@@se{"playCount":0,"ambient":false,"id":"kick","volume":1,"file":"SE_Action_0007.mp3"}
+@@image{"file":"02_06_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal03_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"Gian_Down","volume":1,"file":"SE_B3_13451_a.mp3"}
+@@image{"file":"02_06_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"gradation_01_rev.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0082.mp3","target":"message"}
+	«Руха-а!?»
+
+@@soundfade{"volume":0,"target":"kick"}
+@@se{"playCount":0,"ambient":false,"id":"table","volume":1,"file":"SE_A5_07219_short.mp3"}
+	Я пинаю по животу стоявшего рядом
+	Макса— Тем импульсом я отлетаю и
+	качусь по полу. Макс падает, увлекая
+
+@@message{"target":"message"}
+	задние столы—
+
+@@soundfade{"volume":0,"target":"table"}
+//;SE:テーブル倒れる、食器こわれる
+
+@@se{"playCount":0,"ambient":false,"id":"glass2","volume":1,"file":"SE_B2_09202.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"glass3","volume":1,"file":"SE_A6_04130.mp3"}
+	Внутри магазина — звук разбивающихся
+	столов, звон бьющейся посуды. И—
+	Чикагские мужчины в ужасе направляют
+
+@@message{"target":"message"}
+	дула на меня.
+
+@@message{"faceFile":"","label":"Чикагская мафия 1","voiceFile":"","target":"message"}
+	«! Ты-ы—»
+
+@@soundfade{"volume":0,"target":"glass2"}
+@@soundfade{"volume":0,"target":"glass3"}
+//;SE:バクシーショットガンの轟音　１発め
+
+@@soundfade{"volume":0,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"shot","volume":1,"file":"SE_elephantgun.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Tinnitus","volume":1,"file":"SE_DSSE0046_b.mp3"}
+@@colorflush{"color":-150994945,"time":10,"postTime":50,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"blood","volume":1,"file":"SE_ld1_00083.mp3"}
+@@screeneffect{"y":16,"type":"star","time":250,"x":16}
+	Тц…!!
+
+@@message{"target":"message"}
+	Воздух, мир разрывает грохот, всё
+	трещит и вибрирует. — Внезапно лопнули
+	выстрелы. Нет, скорее взорвалось…
+
+@@soundfade{"volume":0,"target":"blood"}
+@@soundfade{"volume":0,"target":"shot"}
+@@message{"target":"message"}
+	В углу зрения, ставшего от удара
+	стоп-кадром… Один из мафиози теряет
+	человеческий облик, скомканный
+
+@@message{"target":"message"}
+	всмятку.
+
+@@soundfade{"time":500,"volume":0,"target":"Tinnitus"}
+@@message{"faceFile":"","label":"Чикагская мафия 1","voiceFile":"","target":"message"}
+	«…Э? А? Что…»
+
+@@message{"target":"message"}
+	У первого подстреленного мужчины прямо
+	в паху взорвалось— С разинутым лицом
+	верхняя половина тела с разворота
+
+@@message{"target":"message"}
+	обернулась, и лицо припечаталось к
+	полу.
+
+//;SE:バクシーショットガンの轟音　２発め　水平２連
+
+@@se{"playCount":0,"ambient":false,"id":"shot2","volume":1,"file":"SE_elephantgun.mp3"}
+@@colorflush{"color":-134217729,"time":10,"postTime":50,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"meat","volume":1,"file":"SE_ld1_00080.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"blood2","volume":1,"file":"SE_A5_13404.mp3"}
+@@screeneffect{"y":16,"type":"star","time":250,"x":16}
+	Второй, вместе с державшимся
+	пулемётом, рука и грудь стали красным
+	туманом и сдуло… Оба, не успев даже
+
+@@message{"target":"message"}
+	вскрикнуть, стали трупами.
+
+@@soundfade{"volume":0,"target":"shot2"}
+@@soundfade{"volume":0,"target":"blood2"}
+@@soundfade{"volume":0,"target":"meat"}
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0083.mp3","target":"message"}
+	«Хи, хии!»
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_2_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0978.mp3","target":"message"}
+	«Чт… что, а…?»
+
+//;リリー
+//;……
+
+@@sound{"volume":1,"file":"BGM_gt09.mp3"}
+@@image{"file":"02_06_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+@@message{"faceFile":"64_50_fa_lily_0_0_0_0.png","label":"Лили","voiceFile":"","target":"message"}
+	«……»
+
+@@message{"target":"message"}
+	Вокруг бабки, Лили, как после разом
+	выкуренной сигары, поднимался дым.
+	Скатерть, висевшая на стойке,
+
+@@message{"target":"message"}
+	сорвалась и упала—
+
+@@message{"target":"message"}
+	На выглянувшей оттуда доске была новая
+	большая дыра.
+
+@@message{"faceFile":"","label":"Чикагская мафия 6","voiceFile":"","target":"message"}
+	«Ч-что-о!?»
+
+@@message{"faceFile":"","label":"Чикагская мафия 7","voiceFile":"","target":"message"}
+	«Чёрт, босс…!!»
+
+@@message{"target":"message"}
+	Двое якудза, стороживших снаружи
+	магазина, захлёбываясь от грохота,
+	направляют дула внутрь. Но—
+
+//;リリー
+//;――……
+//;SE:ジャキン　銃を構える　いい音で
+
+@@se{"playCount":0,"ambient":false,"id":"ju2","volume":1,"file":"SE_Weapon_0041.mp3"}
+@@message{"faceFile":"64_50_fa_lily_0_0_0_0.png","label":"Лили","voiceFile":"","target":"message"}
+	«—……»
+
+@@soundfade{"volume":0,"target":"ju"}
+	У-у-ва…!
+
+@@message{"target":"message"}
+	Бабка, Ураган-Лили— Внутри стойки,
+	двигая одной рукой, будто шлагбаум.
+	Левую руку она выносит из-за стойки,
+
+@@message{"target":"message"}
+	неспешно.
+
+@@message{"target":"message"}
+	В той руке — огромное оружие было
+	сжато. Оно было горизонтальным
+	двуствольным дробовиком с отпиленным
+
+@@message{"target":"message"}
+	стволом. Но его размер… будто
+	связанных скалок—
+
+//;SE:バクシーショットガンの轟音　１発
+@@se{"playCount":0,"ambient":false,"id":"shot3","volume":1,"file":"SE_elephantgun.mp3"}
+@@colorflush{"color":-83886081,"time":10,"postTime":50,"preTime":50}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"blood3","volume":1,"file":"SE_ld1_00083.mp3"}
+@@message{"faceFile":"","label":"Чикагская мафия 6","voiceFile":"","target":"message"}
+	«Гя!!»
+
+@@message{"target":"message"}
+	Мужчины снаружи, не успев нажать на
+	курок— Грохот прогремел, и выброшенная
+	дробь, буря картечи сносит двоих
+
+@@message{"target":"message"}
+	мужчин одним выстрелом, превращая в
+	кровавый дым.
+
+@@soundfade{"volume":0,"target":"shot3"}
+@@soundfade{"volume":0,"target":"blood3"}
+@@message{"faceFile":"","label":"Чикагская мафия 8","voiceFile":"","target":"message"}
+	«Хи, хии…!!»
+
+@@message{"target":"message"}
+	Оставшийся в машине мужчина поднял
+	крик… „Понтиак“, скрипя шинами,
+	дёргается с места, но…
+
+//;SE:バクシーショットガンの轟音　２発め
+//;SE:グワッシャン　車、クラッシュ
+
+@@se{"playCount":0,"ambient":false,"id":"shot4","volume":1,"file":"SE_elephantgun.mp3"}
+@@colorflush{"color":-100663297,"time":10,"postTime":50,"preTime":50}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"break","volume":0.35,"file":"SE_Vehicle_0025.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"blood4","volume":0.35,"file":"SE_A5_13404.mp3"}
+	—Дробь, выстреленная Лили, изорвала
+	водительское место „Понтиака“, и
+	лобовое стекло окрасилось красным.
+
+@@message{"target":"message"}
+	Машина, с визгом шин врезается в
+	грузовик.
+
+@@soundfade{"volume":0,"target":"shot4"}
+@@soundfade{"volume":0,"target":"break"}
+@@soundfade{"volume":0,"target":"blood4"}
+	…Перестала двигаться.
+
+@@message{"target":"message"}
+	Cazzo, какая мощь…
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0084.mp3","target":"message"}
+	«А-а, а-а! Мой грузовик, этот гад!»
+
+//;リリー
+//;…………
+//;SE:足音　女性
+
+@@se{"playCount":0,"ambient":false,"id":"step3","volume":1,"file":"SE_Footstep_0051.mp3"}
+@@message{"faceFile":"64_50_fa_lily_0_0_0_0.png","label":"Лили","voiceFile":"","target":"message"}
+	«…………»
+
+@@message{"target":"message"}
+	Когда успела— Лили, выйдя из-за
+	стойки, в магазине в ужасном
+	состоянии… С недовольным лицом, будто
+
+@@message{"target":"message"}
+	где-то болит,
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"volume":0,"target":"step3"}
+//;SE:水平二連、操作、オープン
+//;SE:床に散らばる、でかい金属薬莢
+
+@@se{"playCount":0,"ambient":false,"id":"maga","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@wait{"force":false,"time":350}
+@@se{"playCount":0,"ambient":false,"id":"yaku","volume":1,"file":"SE_Misc_0019.mp3"}
+	Лили, двигая обеими руками будто
+	шлагбаум, складывает вдвое два
+	огромных горизонтальных двуствольных
+
+@@message{"target":"message"}
+	дробовика — и роняет на пол четыре
+	гигантских, будто дымовые трубы,
+	гильзы.
+
+@@soundfade{"volume":0,"target":"yaku"}
+@@soundfade{"volume":0,"target":"maga"}
+	И… В огромную кобуру на поясе Лили по
+	одному убирает дробовики, пока… Четыре
+	дроби молча перезаряжает в стволы.
+
+@@image{"file":"02_06_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+//;↓グラーチェ（ありがとう）　タンテ（すっごく）　です
+@@message{"faceFile":"01_fa_gian_bad1_1_1_0_4_0_0_1_0_0.png","label":"Джан","voiceFile":"gian_0979.mp3","target":"message"}
+	«…Спасла ты меня, Лили. Grazie… tante — спасибо…»
+
+@@sestop{}
+//;リリー
+//;……
+@@soundfade{"volume":0,"time":1500}
+@@message{"faceFile":"64_50_fa_lily_0_0_0_0.png","label":"Лили","voiceFile":"","target":"message"}
+	«……»
+
+@@layervisible{"visible":false,"id":"message"}
+// →[rockwell05_01casablanca03:]
+// END

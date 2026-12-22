@@ -1,0 +1,233 @@
+//回想パート
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_24.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+//;背景　星空など？
+@@se{"playCount":0,"ambient":true,"id":"Goso1","volume":0.55,"file":"SE_Footstep_0030.mp3"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+	Вытянув кабель от площадки
+	до Alfa, мы вдвоём спрятались
+	за машиной.
+
+@@soundfade{"time":500,"volume":0,"target":"Goso1"}
+	Бернардо подключает кабель
+	к запальному устройству и
+	сверяется с часами.
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_0_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0663.mp3","target":"message"}
+	«Плохо, занервничал……
+	──А если не запустится?»
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_3264.mp3","target":"message"}
+	«Что ты теперь с серьёзной мордой?
+	Аа, чувства родителя, да?»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_2_2_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0664.mp3","target":"message"}
+	«……Стоит вспомнить цену, и да.»
+
+@@message{"faceFile":"01_fa_gian_1_1_7_1_1_0_0.png","label":"Джан","voiceFile":"gian_3265.mp3","target":"message"}
+	«Ну ты даёшь. Сейчас о деньгах?
+	Считай шуткой на всю жизнь —
+	дёшево выйдет.»
+
+@@message{"target":"message"}
+	──Скоро стрелки покажут ноль.
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0665.mp3","target":"message"}
+	«Слушай, Джан. Нажмём вместе
+	тумблер и запустим её?»
+
+@@message{"faceFile":"01_fa_gian_2_1_4_2_3_0_0.png","label":"Джан","voiceFile":"gian_3266.mp3","target":"message"}
+	«Можно? Делаем!»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0666.mp3","target":"message"}
+	«Тогда руку сюда.── Так.»
+
+@@se{"playCount":0,"ambient":false,"id":"Te1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Te1"}
+@@message{"target":"message"}
+	Мы вдвоём положили руки
+	на кнопку запала: я снизу,
+	Бернардо сверху.
+
+@@message{"target":"message"}
+	Бернардо глянул в старые часы
+	и мягко улыбнулся.
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0667.mp3","target":"message"}
+	«……Успели. Скоро сменится дата.
+	Ровно в ноль запускаем.»
+
+@@message{"faceFile":"03_fa_bernardo_3_1_3_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0668.mp3","target":"message"}
+	«……До старта 15 секунд. В ноль
+	нажимаем. 10 секунд.»
+
+@@message{"faceFile":"01_fa_gian_2_1_0_4_3_0_0.png","label":"Джан","voiceFile":"gian_3267.mp3","target":"message"}
+	«……7, 6, 5, 4.»
+
+@@soundfade{"volume":0,"time":3000}
+//;ここ、可能でしたらタイミング合わせて、音を重ねて下さい。
+//;難しいようでしたら、ジャンの台詞はカットでお願いします。
+//;台詞に対する、ゲーム中のキャラ名表記はナシで大丈夫です。
+//message{"faceFile":"01_fa_gian_2_1_4_4_3_0_0.png","label":"ジャン","voiceFile":"gian_3268.mp3","target":"message"}
+//「３、２、１」
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0669.mp3","target":"message"}
+	«3, 2, 1.»
+
+@@soundfade{"volume":0,"time":0}
+@@message{"faceFile":"01_fa_gian_2_1_4_2_3_0_0.png","label":"Джан","voiceFile":"gian_3269.mp3","target":"message"}
+	«Пуск!!»
+
+@@message{"faceFile":"03_fa_bernardo_3_1_0_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0670.mp3","target":"message"}
+	«Пуск!!»
+
+@@colorflush{"color":-305345332,"time":50,"postTime":250,"preTime":100}
+@@message{"target":"message"}
+	Вдвоём нажали с силой──
+	тумблер включён!
+
+//;ＳＥ　ちりちりパチパチ
+
+@@se{"playCount":0,"ambient":true,"id":"Pachi1","volume":1,"file":"SE_A5_09270.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	От площадки послышался
+	шипящий звук.
+
+@@message{"target":"message"}
+	Звук, как сварка ацетиленом,
+	постепенно нарастал──.
+
+@@soundfade{"time":500,"volume":0,"target":"Pachi1"}
+//;画面フラッシュ
+//;ＳＥ　爆音
+
+@@colorflush{"color":4060086271,"time":50,"postTime":50,"preTime":50}
+@@message{"target":"message"}
+	Вспыхнула белая вспышка.
+	И гул взрыва.
+
+@@se{"playCount":0,"ambient":false,"id":"Bomb1A","volume":0.9,"file":"SE_B9_06089.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Bomb1","volume":0.5,"file":"SE_DSSE0031.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"moonmask_inv.png"}
+@@soundfade{"time":3500,"volume":0,"target":"Bomb1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"bad_ev103_as01_bernardo_049.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_25.mp3"}
+@@message{"label":"Джан","voiceFile":"gian_3270.mp3","target":"message"}
+	«Уо?!»
+
+@@message{"label":"Бернардо","voiceFile":"bernardo_0671.mp3","target":"message"}
+	«Получилось! Пошла!»
+
+@@message{"target":"message"}
+	Ракета пронеслась над нашими
+	пригнутыми головами──.
+
+@@message{"target":"message"}
+	Со страшной скоростью она
+	неслась прямо в небо.
+
+@@message{"target":"message"}
+	Узкий силуэт на глазах
+	сжимался в палочку, в точку.
+
+@@message{"label":"Джан","voiceFile":"gian_3271.mp3","target":"message"}
+	«……Кр…… круто……!»
+
+@@message{"target":"message"}
+	След белого пламени остался
+	в звёздном небе——.
+
+@@message{"label":"Бернардо","voiceFile":"bernardo_0672.mp3","target":"message"}
+	«Удалось, пуск успешный! Наша ракета
+	полетела!── И Джан, сегодня твой
+	день рождения. Поздравляю! Люблю!»
+
+@@message{"label":"Джан","voiceFile":"gian_3272.mp3","target":"message"}
+	«……Спасибо, супер настроение,
+	что ты за тип, чёрт, люблю тебя,
+	Бернардо!!»
+
+@@message{"target":"message"}
+	Обнявшись и хлопая друг друга,
+	мы смотрели в небо, следя
+	за ракетой.
+
+@@message{"label":"Джан","voiceFile":"gian_3273.mp3","target":"message"}
+	«Аа, красиво, тот белый свет……
+	Круто, всё выше и выше.»
+
+@@message{"label":"Джан","voiceFile":"gian_3274.mp3","target":"message"}
+	«Слышь, ракета…… мальчик, да!!»
+
+@@message{"label":"Бернардо","voiceFile":"bernardo_0673.mp3","target":"message"}
+	«Ага. Он наш сын. И однажды……»
+
+@@message{"label":"Джан","voiceFile":"gian_3275.mp3","target":"message"}
+	«До космоса──!»
+
+@@layervisible{"visible":false,"id":"message"}
+//▼wasのデフォルトの命令セットはアルファ値がないためunityだと不可視状態に処理される
+//SepiaとSepia_REVには同一のマトリクスを書くこと
+@@effect{"wait":true,"patterns":[{"time":1000,"params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_Sepia","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+//
+@@message{"target":"message"}
+	──Они не знают, что это одно из
+	семян, ведущих к освоению
+	космоса, прорастающих по миру
+
+@@message{"target":"message"}
+	в то время.
+
+@@message{"target":"message"}
+	И что в ближайшем будущем план
+	высадки на Луну станет делом
+	соперничающих держав——
+
+@@message{"target":"message"}
+	и будет осуществлён——.
+
+@@message{"target":"message"}
+	Двое мужчин на пляже Дайвана
+	смотрят в звёздное небо.
+
+@@message{"target":"message"}
+	Второй капо CR:5, Лакки Дог
+	Джанкарло. Его правая рука —
+	первый в совете Бернардо Ортолани.
+
+@@message{"target":"message"}
+	На мир двоих медленно опускается
+	серебряный занавес…….
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1500,"pattern":"moonmask.png"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@soundfade{"volume":0,"time":1500}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":2000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}

@@ -1,0 +1,244 @@
+//シーンID[ as04_ivan_004 ]
+
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;　じじいリスト……病院ヴェスプッチ、棺桶Ａ、ゴーレムＢ、つやつやＣ
+//;　長老会メンバーのＡＢＣ（他）の名前、お手数ですがつけていただければ幸いです
+//;背景　夜の執務室
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG10_02_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	Бумажной работы ── вернувшись ──
+	увлечённо ── пока ── окна ── снаружи
+	── тёмным ── становилось ── начало.
+
+@@se{"playCount":0,"ambient":false,"id":"IvanStep1","volume":0,"file":"SE_Footstep_0024.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"IvanStep1"}
+@@message{"target":"message"}
+	М, пора ── думал ── если ── точно ──
+	шумные ── шаги ── коридора ── из ──
+	начали раздаваться.
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":500,"volume":0,"target":"IvanStep1"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Door_Open1","volume":1,"file":"SE_Facilities_0047.mp3"}
+@@message{"target":"message"}
+	Как обычно ── шумно ── дверь ──
+	распахнув ── кабинет ── входящий ──
+	дурак один──.
+
+@@soundfade{"time":500,"volume":0,"target":"Door_Open1"}
+@@image{"file":"06_st_ivan_after_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_3_1_7_1_4_0_0.png","label":"Иван","voiceFile":"ivan_0676.mp3","target":"message"}
+	«Эй, Джан, вернулся!»
+
+@@message{"target":"message"}
+	Пришёл. Занятого совета капо ── член
+	── последний 1 ──.
+
+@@image{"file":"06_st_ivan_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"01_fa_gian_1_1_10_1_3_0_0.png","label":"Джан","voiceFile":"gian_3969.mp3","target":"message"}
+	«Видно ── не понять, что ли. С возвращением, Иван-тян, устал?»
+
+@@message{"faceFile":"06_fa_ivan_2_1_3_3_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0677.mp3","target":"message"}
+	«Тян не говори. ── А-а, устал…… ты ── хорош ведь, так ── сидя
+	── если быть ── можно ведь?»
+
+@@se{"playCount":0,"ambient":false,"id":"Suwaru_1","volume":1,"file":"SE_Action_0008.mp3"}
+@@image{"file":"BG10_02_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+	Фу ── нарочито ── вздохнув ── на
+	диване ── развалился ── ёро-ёро ──
+	вокруг ── оглядываясь.
+
+@@soundfade{"time":500,"volume":0,"target":"Suwaru_1"}
+@@message{"faceFile":"06_fa_ivan_3_1_0_1_1_0_0.png","label":"Иван","voiceFile":"ivan_0678.mp3","target":"message"}
+	«……Внезапных ── дел ── не вошло ли, правда? Я уже ── могу ──
+	следующая работа ── на. Ты ── жду»
+
+@@message{"target":"message"}
+	── Дитя, что ли. Сова-сова ── ясно
+	ведь.
+
+@@message{"target":"message"}
+	После этого ── по плану ── если точно
+	── важной персоне ── с ── регулярная
+	встреча ── было.
+
+@@message{"target":"message"}
+	Второй ── я ── и ── водитель
+	одновременно ── телохранитель ── Иван
+	── двое ── в городе ── где-то ── для
+
+@@message{"target":"message"}
+	── тайного совещания ── идём.
+
+@@message{"faceFile":"01_fa_gian_4_1_4_0_3_1_0_0.png","label":"Джан","voiceFile":"gian_3970.mp3","target":"message"}
+	«Ещё ── только ── бумаг ── 2 ── осталось ведь! Господину ──
+	грубость чтобы не было ── зубы почисти ── жди»
+
+@@message{"target":"message"}
+	……Так ── я тоже ── напряжён ── слегка,
+	похоже. Сдерживай ── сдерживай.
+
+@@message{"target":"message"}
+	Я ── насколько можно ── спокойно ──
+	оставшиеся документы ── доделал──.
+
+@@se{"playCount":0,"ambient":false,"id":"KAMI_1","volume":1,"file":"SE_A6_17477.mp3"}
+	Весьма освежившаяся настроением ──
+	подчинённого позвав ── когда ── стола
+	── на ── грудой ── документы ──
+
+@@message{"target":"message"}
+	передал.
+
+@@soundfade{"time":500,"volume":0,"target":"KAMI_1"}
+@@message{"faceFile":"01_fa_gian_2_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3971.mp3","target":"message"}
+	«Всё ── кончил ── дальше ── прошу──. Всем ── ответственным ──
+	привет»
+
+@@message{"faceFile":"","label":"Подчинённый","voiceFile":"","target":"message"}
+	«Понял. Устали вы ── капо»
+
+//;まじめっぽく
+@@message{"faceFile":"01_fa_gian_1_1_6_1_2_0_0.png","label":"Джан","voiceFile":"gian_3972.mp3","target":"message"}
+	«Сейчас ── я и Иван ── совета старейшин ── встречу ── идём.
+	Возвращение ── когда ── будет ── неизвестно. Чего экстренного
+	── в случае ── Бернардо ── суждение спросите»
+
+//;夜
+//;ＳＥ　メルセデス発進
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"BenzStart","volume":1,"file":"SE_Vehicle_0018.mp3"}
+@@image{"file":"BG10_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf06_uni08_rd.png"}
+	Ивана ── Мерседес ── вечерних сумерек
+	── в ── свет начали зажигать ──
+	освещённые ── под ── стартовал.
+
+@@soundfade{"time":500,"volume":0,"target":"BenzStart"}
+@@se{"playCount":0,"ambient":false,"id":"Engine_1","volume":0.5,"file":"SE_Vehicle_0037.mp3"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;伸びをしたりあくびしたりリラックス
+@@sound{"volume":1,"file":"BGM_08.mp3"}
+@@message{"faceFile":"01_fa_gian_2_1_1_3_6_0_0.png","label":"Джан","voiceFile":"gian_3973.mp3","target":"message"}
+	«Ку-ва-а~, у-о-…… Н-а, что-то ── шея бакит ── сказала……»
+
+@@message{"faceFile":"06_fa_ivan_3_1_6_1_5_0_0.png","label":"Иван","voiceFile":"ivan_0679.mp3","target":"message"}
+	«Страшное не говори. А-а ── твой ── перед днём рождения ──
+	необычайно ── занят ── был ведь……»
+
+@@message{"target":"message"}
+	Водительском месте ── табак ──
+	пускающий ── Иван ── рядом ── кок-кок
+	── кивая.
+
+@@message{"target":"message"}
+	Недавно ── наконец ── запас ──
+	появился ── но ── серьёзно ── тяжело
+	было!
+
+@@soundfade{"time":500,"volume":0,"target":"Engine_1"}
+@@se{"playCount":0,"ambient":true,"id":"Engine_2","volume":0,"file":"SE_Vehicle_0030_loop.mp3"}
+@@soundfade{"time":1000,"volume":0.2,"target":"Engine_2"}
+@@message{"faceFile":"01_fa_gian_2_1_12_0_6_0_0.png","label":"Джан","voiceFile":"gian_3974.mp3","target":"message"}
+	«Вот так ── ездить ── когда в последний раз……?»
+
+@@message{"faceFile":"06_fa_ivan_4_1_1_1_4_0_0.png","label":"Иван","voiceFile":"ivan_0680.mp3","target":"message"}
+	«Ты ── тоже ── я ── тоже ── занят ── вдвоём ── медленно ──
+	время ── почти ── не было ведь……»
+
+@@message{"target":"message"}
+	И ── после этого ── далее ── День
+	благодарения ~ Рождество ~ конец года
+	~ Новый год ── и ── бурный ── кому
+
+@@message{"target":"message"}
+	спать нельзя ── ход ── был определён
+	уже.
+
+@@message{"target":"message"}
+	Прошлом году ── я ── этим ──
+	рождественских подарков ── в ──
+	желаемого ── вещи ── первое место ──
+
+@@message{"target":"message"}
+	сон ── стало.
+
+//;伸びとかしつつ
+@@message{"faceFile":"01_fa_gian_1_1_7_0_3_0_0.png","label":"Джан","voiceFile":"gian_3975.mp3","target":"message"}
+	«Н ── ……. Такое ── время ── дающих ── тех ── дедушек ──
+	благодарность ── правда~»
+
+@@message{"faceFile":"06_fa_ivan_3_1_2_1_2_0_0.png","label":"Иван","voiceFile":"ivan_0681.mp3","target":"message"}
+	«Оу ── побыстрее ── умирают бы, или── неизбежно ── сегодня
+	только ── думать прекратить сделаю»
+
+@@message{"target":"message"}
+	Сейчас ── идущий ── совета старейшин
+	── встреча── и ── называя ── красиво
+	── но. Ничего ── не ── дело есть.
+
+@@message{"target":"message"}
+	CR:5 ── предшественника ── семьи
+	Тосканини ── времён ── с ── этого ──
+	города Дайване ── в ── выжившие ──
+
+@@message{"target":"message"}
+	возрастные ── мужчины.
+
+@@message{"target":"message"}
+	── некогда ── Роза зачистку ──
+	Алессандро отец ── Кавалли дедушка ──
+	вместе с ── пережившие ── старики.
+
+@@message{"target":"message"}
+	Те ── бывшие офицеры ── бывшие члены
+	правления ── бывшие советники ── такие
+	── крупные ── Бондоне ── как ── даже
+
+@@message{"target":"message"}
+	── не став ── в отставке ── своей
+	жизни ── остаток ── собой ── как ──
+	живущие.
+
+@@message{"target":"message"}
+	Такие ── дедушки ── собрание ── совет
+	старейшин ── называется. Ну ── суть ──
+	клуб отшельников ── есть.
+
+@@message{"target":"message"}
+	Периодически ── открываемая ── та
+	встреча ── в ── CR:5 ── из ── почтение
+	── выражая ── капо ── лично ──
+
+@@message{"target":"message"}
+	участвует ── обычай ── что…….
+
+@@message{"target":"message"}
+	Обычай ── то есть ── ну ── моё
+	поколение ── при ── сделанный ── то
+	есть ── самовольно ── создал ── но.
+
+@@soundfade{"time":1000,"volume":0,"target":"Engine_2"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+// →[as04_ivan_005:]
+@@sestop{}
+// END

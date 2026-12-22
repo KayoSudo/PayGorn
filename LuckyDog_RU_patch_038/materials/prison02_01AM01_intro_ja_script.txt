@@ -1,0 +1,112 @@
+//シーンID[ prison02_01AM01_intro ]
+
+@@params{"randomFlg":false,"parameter":{"DayPrison":"２日目／"},"global":false}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+//;背景:刑務所/独房（早朝）
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	ホールマンには役得っぽいものが、いくつかある。
+
+@@message{"target":"message"}
+	例えば……。
+	ある程度自由にムショの中を動きまわることが出来る。
+	労役をせずにすみ、火とか売って小遣い稼ぎが出来る。
+
+@@message{"target":"message"}
+	しかし――
+	そのかわりの代償を支払わなくてはいけない。
+
+@@message{"target":"message"}
+	ホールマンをクビになるリスクや、囚人から向けられ
+	る怨嗟と憎悪。
+
+@@message{"target":"message"}
+	そして……。
+
+//;SE:遠くで鉄の扉　解錠　開く
+@@se{"playCount":0,"ambient":false,"id":"Morning_Unlock01","volume":0.5,"file":"SE_A5_07205.mp3"}
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+	この階の出入り口を閉ざしている、鉄の扉が開かれる
+	音が闇の中に響いてきた。
+	あと１０分ほどで、起床のベルが鳴り響くが……。
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":250,"volume":0,"target":"Morning_Unlock01"}
+@@se{"playCount":0,"ambient":true,"id":"KansyuStep1","volume":0,"file":"SE_Footstep_0025.mp3"}
+@@soundfade{"time":1000,"volume":0.7,"target":"KansyuStep1"}
+@@se{"playCount":0,"ambient":false,"id":"okiru1","volume":1,"file":"SE_LF_0009.mp3"}
+	俺は、まだほかの囚人たちのイビキが聞こえる暗闇の
+	なかで、耳ざとくその音を聞きつけ――
+	ベッドから這い降り、鉄格子の前で直立不動。
+
+@@soundfade{"time":250,"volume":0,"target":"okiru1"}
+	そこに、看守の一人が足早にやってきて俺にガンを飛
+	ばし、きちんと起きているのを残念そうな目で見なが
+	ら……独房の鉄格子を解錠してゆく。
+
+@@soundfade{"time":250,"volume":0,"target":"KansyuStep1"}
+@@se{"playCount":0,"ambient":false,"id":"Morning_RoomUnlock01","volume":1,"file":"SE_Facilities_0034.mp3"}
+@@message{"target":"message"}
+	……このとき、うっかり起きそびれたりしたら大変だ。
+	仕事をサボっているとみなされ、せっかくのホールマ
+	ン職を失うばかりか――
+
+@@soundfade{"time":250,"volume":0,"target":"Morning_RoomUnlock01"}
+@@message{"target":"message"}
+	いままで彼らにいじめられ、その職を羨望していた他
+	の囚人たちから、手ひどいイジメを受けることになる。
+
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+//;SE:足音急ぐ
+@@message{"target":"message"}
+	ほかの囚人どもを檻から出すのは、看守の仕事だ。
+	俺たちホールマンは、食堂や洗面所、そして外の作業
+	場のそれぞれの受け持ちに向かう。
+
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":500}
+//;暗転
+//;背景:刑務所/食堂（朝）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+//;SE:ざわめき
+
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@message{"target":"message"}
+	……といっても、仕事はすぐ終わる。
+
+@@sound{"volume":0,"file":"BGM_06.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@message{"target":"message"}
+	あとはまた１日、ホールマン特権のフリータイム。
+	さて……今日はどう動く、俺……？
+
+@@params{"randomFlg":false,"parameter":{"ActionPrison":"行動１／"},"global":false}
+//;ここから移動選択肢　各幹部　看守と囚人
+//;※　ジュリオ２回目のイベント発生後は、ジュリオの選択肢に名前表示
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[prison02_01AM02_bernardo_ep03:＜ベルナルド＞]
+// →[prison02_01AM03_luchino_ep03:＜ルキーノ＞]
+// →[prison02_01AM04_giulio_ep03:＜ジュリオ面識あり＞]
+// →[prison02_01AM04_giulio_epxx:＜ジュリオ面識なし＞]
+// →[prison02_01AM05_ivan_ep03:＜イヴァン＞]
+// →[prison02_01AM06_guard_ep03:＜看守＞]
+@@sestop{}
+// END

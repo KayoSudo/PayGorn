@@ -1,0 +1,449 @@
+//シーンID[ as03_giulio_013 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;ＣＲ：５本部　幽閉状態にあるベルナルドとそのチーム
+//;背景は　ＣＲ：５本部の外観から？　その場合　日中から
+//;背景　ＣＲ：５本部　ベルナルドの電話部屋　あるいは会議室
+//;演出　～いつもの電話のベル、作業音は無し
+
+@@image{"y":-14,"file":"BG10_01_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@sound{"file":"BGM_03.mp3","volume":1}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG10_06_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"target":"message"}
+	Одна из комнат в глубине штаба CR:5.
+
+@@message{"target":"message"}
+	Несколько телефонных линий ──
+
+@@message{"target":"message"}
+	соответствующие аппараты ──
+
+@@message{"target":"message"}
+	различная электротехника ── та комната──
+
+@@message{"target":"message"}
+	Провода и электротехника ── кабинет ──
+
+@@message{"target":"message"}
+	старшего капо Бернардо.
+
+@@message{"target":"message"}
+	Обычно ── днём и ночью ── звонки ──
+
+@@message{"target":"message"}
+	подчинённые и Бернардо ── отвечают.
+
+@@message{"target":"message"}
+	Командная комната CR:5 ──
+
+@@message{"target":"message"}
+	эта её площадь ── молчала, тишина.
+
+@@message{"target":"message"}
+	В комнате без курения ──
+
+@@message{"target":"message"}
+	запах проводов и резины ── полнит.
+
+//;SE:電話のベル　４回ほど　とる
+
+@@se{"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"id":"Juwaki1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki1"}
+	Один аппарат зазвонил.
+
+@@message{"target":"message"}
+	Подчинённый трубку снял ── кратко
+
+@@message{"target":"message"}
+	поговорил──
+
+@@message{"target":"message"}
+	с доской записей ── к трону.
+
+//;↓普通の部下はコマンダンテではなく、隊長・副隊長で
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«── Капитан. От заместителя капитана
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	из города.
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	В камере полиции Дайвана ── с
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	господином Беретто встретился.
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	Как защитник ── рядом останется ── так
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	говорит»
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0801.mp3","target":"message"}
+	«Понял. ……Он знает, что штаб прослушивается,
+	важного ничего не говорил, должно быть──»
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«Да. Но всё же……
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	Пойман один глупец, а мотоцикл ──
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	украли ── со слов господина Беретто,
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	узнали»
+
+@@message{"target":"message"}
+	На доклад этот……
+
+@@message{"target":"message"}
+	Бернардо локти на стол опёр ──
+
+@@message{"target":"message"}
+	лоб в сложенные руки погрузив──
+
+@@message{"target":"message"}
+	вздох облегчения ── выдался.
+
+@@message{"faceFile":"03_fa_bernardo_4_1_2_3_1_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0802.mp3","target":"message"}
+	«……Он услал их…… значит.
+	Господину Беретто ── внеочередную премию дать хочется.
+	Осталось……»
+
+@@message{"faceFile":"03_fa_bernardo_4_1_0_4_4_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0803.mp3","target":"message"}
+	«Джан с Джулио ── целы бы были. ……Чёрт. Не думал, что наша
+	группировка ── я, оставленный за главного── окажусь в осаде от
+	мелочи Бюро»
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо B","voiceFile":"","target":"message"}
+	«От советника Алессандро ── пока
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо B","voiceFile":"","target":"message"}
+	вестей нет.
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо B","voiceFile":"","target":"message"}
+	Прибыл бы он сюда ── полиция снаружи
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо B","voiceFile":"","target":"message"}
+	ждущая ──
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо B","voiceFile":"","target":"message"}
+	с шумом встретила бы, но и……
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо B","voiceFile":"","target":"message"}
+	и этого пока нет.»
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"Бернардо","voiceFile":"bernardo_0804.mp3","target":"message"}
+	«……Отца ── так легко не возьмут, думаю.
+	Вероятно ── власти где-то задержали.
+	Хорошо бы какая-нибудь связь была»
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«……Капо Джанкарло ── они──
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	сюда ── позвонят ли?
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	Хоть в безопасное место спрятались бы……»
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«Прослушивают ── место вычислят……»
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0805.mp3","target":"message"}
+	«Оба ── настолько неосторожны ── не думаю.
+	……Подтвердить безопасность Джана ── тоже хочется, правда.
+	Ах──»
+
+@@se{"id":"SUWARU_1","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"SUWARU_1"}
+	Бернардо, очки сняв……
+
+@@message{"target":"message"}
+	глубоко в кресле тонул, лицо ──
+
+@@message{"target":"message"}
+	большой рукой закрыв── глаза прикрыл.
+
+@@message{"target":"message"}
+	И ── тоном бесполезного разговора──
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_3_1_0_0_1.png","label":"Бернардо","voiceFile":"bernardo_0806.mp3","target":"message"}
+	«Когда-нибудь…… в своё время──
+	изобретён будет переносной беспроводной телефон ──
+	таких тревог ── не будет……»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_0_2_0_0_1.png","label":"Бернардо","voiceFile":"bernardo_0807.mp3","target":"message"}
+	«Ну, и его ── прослушивать начнут, пожалуй──»
+
+@@message{"target":"message"}
+	Бернардо слова оборвал ──
+
+@@message{"target":"message"}
+	в комнате тяжёлая тишина повисла.
+
+@@message{"target":"message"}
+	В той атмосфере…… подчинённый ──
+
+@@message{"target":"message"}
+	всё ещё горячий кофе в чашку налил──
+
+@@message{"target":"message"}
+	Подвинул по столу ── перед капитаном ──
+
+@@message{"target":"message"}
+	и сказал.
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо B","voiceFile":"","target":"message"}
+	«Противник в этот раз…… только Бюро?»
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"Бернардо","voiceFile":"bernardo_0808.mp3","target":"message"}
+	«Нет, вряд ли.
+	……По словам господина Беретто ── в порту Дайвана
+	нападали на Джана не полицейские»
+
+@@message{"faceFile":"03_fa_bernardo_1_1_2_0_1.png","label":"Бернардо","voiceFile":"bernardo_0809.mp3","target":"message"}
+	«Кто-то ── подкупил Бюро ── и пытается уничтожить нас, CR:5, и
+	дом Бондоне. ……Чуть не удалось им── обе стороны──»
+
+@@message{"target":"message"}
+	До этого договорив ── Бернардо……
+
+@@message{"target":"message"}
+	в собственных мыслях ── собственных
+
+@@message{"target":"message"}
+	словах ──
+
+@@message{"target":"message"}
+	недоработку ── ошибку ── заметив ──
+
+@@message{"target":"message"}
+	замолчал.
+
+@@message{"target":"message"}
+	……Нынешний враг ── с властью люди.
+
+@@message{"target":"message"}
+	……По крайней мере ── не GD.
+
+@@message{"target":"message"}
+	……Враги Союза ── коварнее действовали
+
+@@message{"target":"message"}
+	бы.
+
+@@message{"target":"message"}
+	……Противник нынешний ── готов хорошо,
+
+@@message{"target":"message"}
+	но где-то…
+
+@@message{"target":"message"}
+	……Дыра есть ── то есть ── промах.
+
+@@message{"target":"message"}
+	……Ну, из-за промаха этого я в осаде и
+
+@@message{"target":"message"}
+	сижу.
+
+//;SE:電話のベル
+
+@@se{"id":"Phone_Bell2","volume":1,"file":"SE_Electric_0013.mp3","ambient":true,"playCount":0}
+@@image{"y":-14,"file":"BG10_06_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+	Там── ещё телефон зазвонил.
+
+@@message{"target":"message"}
+	Из городской обычной линии ── аппарат ──
+
+@@message{"target":"message"}
+	один звонил и звонил──
+
+@@message{"target":"message"}
+	взгляды мужчин к себе привлекая.
+
+//;SE:受話器を取る
+
+@@soundfade{"time":250,"volume":0,"target":"Phone_Bell2"}
+@@se{"id":"Juwaki2","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_06_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki2"}
+	Один из подчинённых трубку снял.
+
+@@message{"target":"message"}
+	Поговорив несколько слов──
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«……Капитан. ── «Уборщик», это»
+
+@@message{"faceFile":"03_fa_bernardo_3_1_1_1_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0810.mp3","target":"message"}
+	«Что? Рагтриф, значит……»
+
+@@message{"target":"message"}
+	Уборщик. Рагтриф.
+
+@@message{"target":"message"}
+	Компания клининговая у него.
+
+@@message{"target":"message"}
+	«Уборку» CR:5 ── он один берёт ──
+
+@@message{"target":"message"}
+	человек.
+
+@@message{"target":"message"}
+	……Знает ли Рагтриф ── тут осада ──
+
+@@message{"target":"message"}
+	линии все открыто прослушивают?
+
+@@message{"target":"message"}
+	Секунды подумав несколько ── Бернардо ──
+
+@@message{"target":"message"}
+	трубку взял.
+
+@@soundfade{"time":1000,"volume":0}
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0811.mp3","target":"message"}
+	«……Это я──»
+
+@@message{"target":"message"}
+	Не как всегда ── коротко сказал Бернардо.
+
+@@message{"target":"message"}
+	Дойдёт ли до Рагтрифа──
+
+@@message{"target":"message"}
+	……Но. С той стороны трубки──
+
+//;↓ラグトリフは電話の向こう　～今回の事態・盗聴に気づいています　能天気
+//42_fa_rag_0_0_1_1_0_0.png
+@@message{"faceFile":"","label":"Рагтриф","voiceFile":"rag_0123_phone.mp3","target":"message"}
+	«── Алло?
+	Простите, но сегодня к вам не получится прийти»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_4_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0812.mp3","target":"message"}
+	«……Раг?»
+
+//42_fa_rag_0_6_1_1_0_0.png
+@@message{"faceFile":"","label":"Рагтриф","voiceFile":"rag_0124_phone.mp3","target":"message"}
+	«Нет, это «Лав энд Пис Клининг Компани». Э-э, у вас сегодня ──
+	уборка сантехники, верно? Сегодня новичок Ив и Кобан тоже
+	должны были прийти……»
+
+//42_fa_rag_0_6_0_1_0_0.png
+@@message{"faceFile":"","label":"Рагтриф","voiceFile":"rag_0125_phone.mp3","target":"message"}
+	«А тут у нас ── срочная работёнка подвернулась»
+
+@@message{"target":"message"}
+	……Атмосфера странная. Не обычный
+
+@@message{"target":"message"}
+	Рагтриф.
+
+@@message{"target":"message"}
+	……Беззаботность ── как будто под кайфом.
+
+@@message{"target":"message"}
+	……Раг всё понял.
+
+@@message{"target":"message"}
+	Молчащему Бернардо ──
+
+//;↓車ばっかり　がポイント
+//42_fa_rag_0_6_1_5_0_0.png
+@@message{"faceFile":"","label":"Рагтриф","voiceFile":"rag_0126_phone.mp3","target":"message"}
+	«На главной трассе западнее Дайвана, говорят, авария.
+	Попросили там прибрать заодно. Эх. Машины одни ── сколько штук
+	── в металлолом. Да»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0813.mp3","target":"message"}
+	«……. Понятно, срочная работа ── ничего не поделаешь»
+
+//42_fa_rag_0_6_0_1_0_0.png
+@@message{"faceFile":"","label":"Рагтриф","voiceFile":"rag_0127_phone.mp3","target":"message"}
+	«Как уберёмся здесь ── к вам сразу.
+	Да, спасибо. Тогда──»
+
+//;SE:受話器を置く
+@@se{"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":1000,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_Oku1"}
+@@message{"faceFile":"03_fa_bernardo_4_1_2_3_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0814.mp3","target":"message"}
+	«……Друзья ── вещь нужная.
+	Джан с Джулио ── вероятно──
+	сеть засады прорвав ── целы, сбежали»
+
+@@message{"target":"message"}
+	На слова те ── мужчины в комнате
+
+@@message{"target":"message"}
+	«о-о» ── загудели.
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"Бернардо","voiceFile":"bernardo_0815.mp3","target":"message"}
+	«……Чёрт, сейчас отсюда мы ничего не можем.
+	── Из города, от Дзанни ── вестей нет?»
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«Оттуда ── пока ничего»
+
+@@message{"target":"message"}
+	«Так», ── ответил Бернардо ──
+
+@@message{"target":"message"}
+	на высокий потолок тёмной комнаты ──
+
+@@message{"target":"message"}
+	посмотрел.
+
+@@message{"target":"message"}
+	……В любом случае ── информации мало.
+
+@@message{"target":"message"}
+	Но ── капо Джан, вероятно, цел……
+
+@@message{"target":"message"}
+	У того Джана ── лучшая на свете охрана.
+
+@@message{"target":"message"}
+	Несколько невидимых карт ── Бернардо
+
+@@message{"target":"message"}
+	вспомнил──
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_3_5_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0816.mp3","target":"message"}
+	«……Хорошо, что хоть я в отпуск не уехал»
+
+@@message{"target":"message"}
+	Самоиронично ── Бернардо сказал.
+
+@@message{"target":"message"}
+	Рядовые подчинённые ── не ответили……
+
+@@message{"target":"message"}
+	В комнате ── тяжёлая тишина снова полна.
+
+//;シーン切り替え
+// →[as03_giulio_014:]
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

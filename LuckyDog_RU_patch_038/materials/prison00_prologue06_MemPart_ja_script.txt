@@ -1,0 +1,144 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//;SE:ガタッ　（イヴァンが動く
+@@message{"faceFile":"06_fa_ivan_4_0_3_1_3_1_0.png","label":"イヴァン","voiceFile":"ivan_0009.mp3","target":"message"}
+	「……ッ、げ……。くそ、あのメガネ野郎……」
+
+@@message{"target":"message"}
+	急に、俺の目の前で――イヴァンが挙動不審になった。
+	ガタッとケツを浮かせて……立ち上がるか、それとも
+	このままふんぞり返るか、その目が迷っているうち……
+
+//;EV▽▽▽
+//;bad_ev018
+//;ベルナルド囚人服　登場
+@@sound{"volume":0,"file":"BGM_06.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@image{"file":"bad_ev018_prison00_prologue06.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"ru_ld.png"}
+@@wait{"force":false,"time":250}
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0001.mp3","target":"message"}
+	「やあ、おはようハニー。隣、いいかな？」
+
+@@message{"label":"ジャン","voiceFile":"gian_0018.mp3","target":"message"}
+	「――もちろんよ、ダーリン。
+	　おはよーさん。
+	　特等席とはいかねえが、ここはあんたの指定席だぜ」
+
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0002.mp3","target":"message"}
+	「そいつは光栄だ」
+
+//;SE:座る
+@@se{"playCount":0,"ambient":false,"id":"Ber_Shitdown","volume":0.8,"file":"SE_RBSE_0257.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Ber_Shitdown"}
+	俺の隣――さっきまでシモン爺さんの座っていた場所
+	に背が高い、眼鏡の囚人服姿が腰を下ろす。
+	背後のＣＲ：５系囚人が持ってたトレイを差し出した。
+
+//;EVここまで▲▲▲
+@@image{"file":"BG01_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"06_fa_ivan_3_0_0_1_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0010.mp3","target":"message"}
+	「……お、おう。ベルナルド……」
+
+@@message{"faceFile":"03_fa_bernardo_2_0_1_1_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0003.mp3","target":"message"}
+	「どうした、イヴァン。浮かない顔だな。
+	　それと――食わないのか、朝食？」
+
+@@sestop{"id":"Ber_Shitdown"}
+@@message{"target":"message"}
+	俺の隣の男……ベルナルドの言葉に、イヴァンは不味
+	いものでも食ったような顔になって、背後の手下から
+	朝メシのトレイをひったくった。
+
+@@message{"faceFile":"06_fa_ivan_4_0_0_3_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0011.mp3","target":"message"}
+	「余計な世話だ、クソ、ファック……！」
+
+@@message{"target":"message"}
+	イライラとパンを食いちぎって……本当に不味そうな
+	ツラをするイヴァン。
+	そして俺の隣、静かにほほ笑む眼鏡の男――
+
+@@message{"target":"message"}
+	この男が、組じゃ俺の兄貴分、ベルナルド。
+	ＣＲ：５幹部、ベルナルド・オルトラーニ。
+
+@@message{"target":"message"}
+	こいつもここにブチ込まれたのは、まあ災難だが、俺
+	にとっては少々ありがたい。
+	なぜなら……。
+
+@@message{"target":"message"}
+	ベルナルドは組織の幹部位では上から２番目。
+	いちばん下のイヴァンは、“待て”をされた犬と一緒。
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0004.mp3","target":"message"}
+	「しかし……ムショというやつは相変わらず――
+	　何から何まで最低だな。……特にこのメシ。
+	　この臭いパンだけはどうにも受け付けられないよ」
+
+@@message{"faceFile":"01_fa_gian_4_0_0_1_3_0_0_0.png","label":"ジャン","voiceFile":"gian_0019.mp3","target":"message"}
+	「まーまー。こんなメシだけど、労役ナシでも３食
+	　食わしてくれるだけ、ありがたく……ね？
+	　それにぃ。週に１度は肉が出ますよ旦那さん」
+
+@@message{"faceFile":"03_fa_bernardo_3_0_3_2_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0005.mp3","target":"message"}
+	「ハハハ、肉ったって、スープを煮だすのに使った
+	　ボロ靴みたいなやつだろう？
+	　……ま、今は贅沢言える身分じゃないけど、ね」
+
+@@message{"target":"message"}
+	俺とベルナルドは並んで、シャバなら１セント払う
+	気になるかどうかもあやしいショボイ朝食を、頂く。
+	イヴァンは塩気の薄いスープにガンをつけ、
+
+@@message{"faceFile":"06_fa_ivan_4_0_0_2_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0012.mp3","target":"message"}
+	「ファック……！
+	　……おい。ここじゃ、労役ってのをすりゃあ、
+	　メシがマシになんのか？」
+
+@@message{"faceFile":"01_fa_gian_2_0_8_4_3_0_0.png","label":"ジャン","voiceFile":"gian_0020.mp3","target":"message"}
+	「ん？　ああ、そうねー。志願制早い者勝ちだけど。
+	　コンクリ練ってブロック作ったり、ま、軽作業さ。
+	　１日やるとタバコ何本かとパンを余計にもらえるよ」
+
+@@message{"faceFile":"06_fa_ivan_2_0_0_0_0_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0013.mp3","target":"message"}
+	「ハァ！？　ンだ、そのシケた日当はよ！？
+	　そこらの日雇い土方だって、１日に５５セントは稼
+	　ぐっつーのによ！　ああクソ、シケたムショだぜ」
+
+@@message{"target":"message"}
+	イヴァンは食堂でツバでも吐きかねない剣幕で怒鳴り、
+	その不味いパンを怒りに任せて食いちぎっていた。
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_3_5_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0006.mp3","target":"message"}
+	「……昔、懲役くらったときは、最低だったな。
+	　メシはこれよりマシだったが――」
+
+@@message{"target":"message"}
+	ベルナルドは、何か嫌なものでも思い出したかのよう
+	にうつむき、弱い声を……その声も、しぼんだように
+	途中で消える。
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

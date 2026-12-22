@@ -1,0 +1,165 @@
+//シーンID[ as02_luchino_044 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;ノーマンを始末した後
+
+@@se{"id":"Sinbun1","volume":1,"file":"SE_A6_17469.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf03_slant01_lt.png","reverse":true}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf03_slant01_lt.png","reverse":true}
+@@soundfade{"time":1500,"volume":0,"target":"Sinbun1"}
+@@sound{"file":"BGM_17.mp3","volume":1}
+	特集記事の先鋒を切ったのは、デイバン・トリビュー
+	ン紙だった。
+
+//▼wasのデフォルトの命令セットはアルファ値がないためunityだと不可視状態に処理される
+//SepiaとSepia_REVには同一のマトリクスを書くこと
+@@image{"y":-14,"file":"BG03_45_01.png","flipX":false,"target":"image1"}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@effect{"wait":true,"patterns":[{"time":50,"pattern":"colorMatrix","params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]}}],"id":"UC_Sepia","loop":false,"motionBlur":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	『デイバンを狙ったギャング達の横暴は、捜査部と市
+	警の協力により阻止された』
+
+@@message{"target":"message"}
+	『本紙はこの事件の詳細と、悲劇の英雄達の足跡を追
+	う──』
+
+@@message{"target":"message"}
+	『地元マフィアであるＣＲ：５の幹部襲撃に端を発した、
+	ギャング達によるデイバン侵攻』
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@image{"y":-14,"file":"BG10_44_01.png","flipX":false,"target":"image1"}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@effect{"wait":true,"patterns":[{"time":50,"pattern":"colorMatrix","params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]}}],"id":"UC_Sepia2","loop":false,"motionBlur":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+	『続いて発生した一般市民襲撃事件で、凶弾は、罪の
+	ない妊婦までをも襲った』
+
+@@message{"target":"message"}
+	『新鋭の連邦捜査部は、事件初期よりこの事態を重く
+	みており、デイバンへ優秀な捜査官を投入した──』
+
+@@message{"target":"message"}
+	『連邦捜査部より派遣されたノーマン捜査官は、デイ
+	バン市警との協力体制の元、見事、犯人一味の特定に
+	成功する。』
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@effect{"wait":true,"patterns":[{"time":50,"pattern":"colorMatrix","params":{"reverse":true,"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]}}],"id":"UC_Sepia_REV","loop":false,"motionBlur":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@message{"faceFile":"06_fa_ivan_1_1_0_1_0_1.png","label":"イヴァン","voiceFile":"ivan_0613.mp3","target":"message"}
+	「…………オイ。これ、……」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_2_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0747.mp3","target":"message"}
+	「まぁ我慢して、先へ読み進めてくれ」
+
+@@image{"y":-14,"file":"BG10_17_01.png","flipX":false,"target":"image1"}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@effect{"wait":true,"patterns":[{"time":50,"pattern":"colorMatrix","params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]}}],"id":"UC_Sepia3","loop":false,"motionBlur":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	『しかし、その逮捕に際しては、ギャングの強固な抵
+	抗から、デイバンブロンクス近くの市街にて銃撃戦が
+	発生する事態となった』
+
+@@message{"target":"message"}
+	『この銃撃戦は、ギャング側全員の死亡、捜査部およ
+	び市警の側も６名が死亡──と凄惨苛酷をきわめた』
+
+@@message{"target":"message"}
+	『この銃撃戦で、ノーマン捜査官と部下の４名が悲劇
+	の殉職と相成った──』
+
+@@message{"target":"message"}
+	『また、捜査部に協力した、市警のストレイフ警部補
+	もこの時、殉職している』
+
+@@message{"target":"message"}
+	『これまで報道されていなかったが──死亡したスト
+	レイフ警部補は、先の事件の犠牲者遺族でもあった』
+
+@@message{"target":"message"}
+	『一般市民襲撃事件で死亡したストレイフ夫人は、彼
+	の妻である』
+
+@@message{"target":"message"}
+	『ストレイフ夫人は死亡後に女の赤ん坊を出産した。
+	奇跡的に助けられたこの赤ん坊の存在は不幸中の幸い
+	であったのだが──』
+
+@@message{"target":"message"}
+	『結局、この赤ん坊は現在、孤児となった──。
+	彼女は、両親の双方をギャング達の陵虐により失った
+	ことになる』
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@image{"y":-14,"file":"BG03_19_04.png","flipX":false,"target":"image1"}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@effect{"wait":true,"patterns":[{"time":50,"pattern":"colorMatrix","params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]}}],"id":"UC_Sepia4","loop":false,"motionBlur":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	『悪辣なギャングの侵攻は、英雄的なノーマン捜査官
+	の活躍により、見事食い止められた。大きな犠牲を払
+	いつつも、デイバンに平和が帰ってきた』
+
+@@message{"target":"message"}
+	『弊紙は、事件の被害者、そして殉職したノーマン捜
+	査官を始めとする英雄達の勇敢な活躍に心より、哀悼
+	の意と敬意を評すものである──。』
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@effect{"wait":true,"patterns":[{"time":50,"pattern":"colorMatrix","params":{"reverse":true,"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]}}],"id":"UC_Sepia_REV2","loop":false,"motionBlur":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"y":-14,"file":"BG10_08_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":1000,"systemAreaVisible":false,"pattern":"amf01_vertical01.png","reverse":true}
+@@message{"faceFile":"05_fa_giulio_3_1_1_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0472.mp3","target":"message"}
+	「ああ……いいんじゃ……ないか」
+
+@@message{"faceFile":"06_fa_ivan_3_1_6_1_4_0_0.png","label":"イヴァン","voiceFile":"ivan_0614.mp3","target":"message"}
+	「ある意味、ほめ殺しってやつか……」
+
+@@message{"faceFile":"04_fa_luchino_1_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0742.mp3","target":"message"}
+	「ノーマンが死に、こういうことにされちまったら、
+	　これ以上、捜査部も調査する訳にはいかなくなるか
+	　らな」
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0748.mp3","target":"message"}
+	「ひとまず、こうまとめるのが最善かと思ってね。
+	　──これから、他紙への鼻薬も、効いてくるよ」
+
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@image{"y":-14,"file":"BG50_01_01.png","flipX":false,"alpha":0.6,"target":"EFF1"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	その特集記事の内容を、各紙が競って追随した。
+
+@@message{"target":"message"}
+	市民は、連邦捜査部の活躍に喝采と拍手を送り、残さ
+	れたストレイフの遺児を思って同情の涙を流した。
+
+@@message{"target":"message"}
+	市民達は事件の真実を知らぬままに──ベルナルドの
+	情報操作によって、この春の秘された戦争は、一時の
+	終結を見たのだった。
+
+// →[as02_luchino_045:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

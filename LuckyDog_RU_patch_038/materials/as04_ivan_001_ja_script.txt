@@ -1,0 +1,149 @@
+//シーンID[ as04_ivan_001 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;本編アフターストーリー:イヴァン
+//;冒頭の日常？活動シーン
+//;本編からほぼ１年後
+
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	１９３３年、晩秋──。
+
+//;ＳＥ　電話リンリン　続きます　ここから
+
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3"}
+@@image{"file":"BG10_02_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+	ＣＲ：５本部、カポ執務室。
+
+@@message{"target":"message"}
+	コーヒーとブロンディで一息吐いていた俺は、
+	鳴り始めた電話に、休憩の終わりを知る。
+
+@@message{"target":"message"}
+	今日は幹部全員、シノギで外へお出掛けだ。
+	（ひとりきりでもサボらなくなった俺、すごい）
+
+@@soundfade{"time":1000,"volume":0.5,"target":"Phone_Bell1"}
+//;チョコケーキもぐもぐ
+@@message{"faceFile":"01_fa_gian_2_1_9_2_5_0_0.png","label":"ジャン","voiceFile":"gian_3942.mp3","target":"message"}
+	「やべ。食っちまお……むぐ、ぐ」
+
+@@message{"target":"message"}
+	デイバンとＮＹの証券取引所が、立会時間を終える
+	午後３時。
+	世間様全般も、午後の一息を入れたりする午後３時。
+
+@@message{"target":"message"}
+	──だいたいいつも、３時を少し過ぎたあたりから、
+	あれこれの報告が俺のとこまで上がってくることが
+	多いワケ。
+
+//;呑み込みながら
+@@message{"faceFile":"01_fa_gian_2_1_8_3_4_0_0.png","label":"ジャン","voiceFile":"gian_3943.mp3","target":"message"}
+	「んっ……あいあい、今出ますよーっと」
+
+//;ＳＥ　電話リンリン　ここまで
+//;ＳＥ　電話を取る
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_1","volume":1,"file":"SE_A6_14393.mp3"}
+	今日も今日とて、カポのお仕事に勤しみましょ～。
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_1"}
+@@message{"faceFile":"01_fa_gian_3_1_3_0_0_0_0.png","label":"ジャン","voiceFile":"gian_3944.mp3","target":"message"}
+	「あしながおじ様、貴方は禿げていらっしゃいますの？
+	　電報でお返事待ってまーす」
+
+//;ハゲアタマニアラズ:電報のカタコト文字っぽくおねがいします
+//03_fa_bernardo_2_1_1_3_0_0_0_0.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0867_phone.mp3","target":"message"}
+	「──ハゲアタマニアラズ。
+	　お疲れ様、マイハニー」
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_3945.mp3","target":"message"}
+	「あいよダーリン、おつかれっぴゅー。
+	　で、市警の皆さんはいかが？」
+
+//03_fa_bernardo_1_1_0_0_0.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0868_phone.mp3","target":"message"}
+	「……相変わらず、強欲さ。ヤクザ以上にね。
+	　けど、おハナシは順調だよ」
+
+@@message{"target":"message"}
+	電話の向こうのベルナルドの微笑みを想像し、
+	俺もニヤリ。
+
+@@message{"faceFile":"01_fa_gian_1_1_7_5_3_0_0.png","label":"ジャン","voiceFile":"gian_3946.mp3","target":"message"}
+	「さっすが～。ほいで、おまわりさんは、ＢＯＩ……
+	　じゃなかったＤＯＩの連中のこと、なんて言ってる？」
+
+03_fa_bernardo_1_1_1_0_0.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0869_phone.mp3","target":"message"}
+	「情報通り。ＤＯＩと市警の連携は全く取れていない。
+	　というか、ＤＯＩ側に、取るつもりがないようだ。
+	　Ｇメンらしいというか……ありがたいけどね」
+
+@@message{"faceFile":"01_fa_gian_1_1_1_0_0_0_0.png","label":"ジャン","voiceFile":"gian_3947.mp3","target":"message"}
+	「そっか。そんじゃ俺達は──
+	　もっともっと、おまわりさんと仲良くしないとねェ」
+
+//03_fa_bernardo_3_1_3_0_0_0_0_0_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0870_phone.mp3","target":"message"}
+	「ああ、おまかせあれ。
+	　たっぷり苛めてから、優しく扱ってやって──
+	　俺達から離れられなくさせるさ。今まで通り」
+
+@@message{"faceFile":"01_fa_gian_2_1_8_3_3_0_0.png","label":"ジャン","voiceFile":"gian_3948.mp3","target":"message"}
+	「ダーリンかっこいー」
+
+//03_fa_bernardo_1_1_0_0_0.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0871_phone.mp3","target":"message"}
+	「もうすぐ交渉がまとまる、まとめる。
+	　──これが終わったら、本部に戻るよ」
+
+@@message{"faceFile":"01_fa_gian_1_1_1_5_0_0_0.png","label":"ジャン","voiceFile":"gian_3949.mp3","target":"message"}
+	「待ってるわダーリン、頑張って。
+	　じゃ」
+
+//;ＳＥ　電話を切る
+
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	これなら市警の方は、それほどＤＯＩ絡みでは
+	警戒しなくて大丈夫そうだな……。
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_Oku1"}
+@@message{"target":"message"}
+	──ここんとこベルナルドは、ＤＯＩ対策チームを
+	編成して、あれやこれや忙しそうにしている。
+
+@@message{"target":"message"}
+	権力と手柄欲しさに、この夏、所属組織の改編まで
+	やってのけたという噂の独裁者。
+	連邦捜査部長官フーヴァー。
+
+@@message{"target":"message"}
+	奴が、東海岸のマフィアを嗅ぎ回り始めたらしい……
+	と、俺達の情報網に引っ掛かっていた。
+	生贄の羊を探してる、というのがもっぱらの見方だ。
+
+@@message{"faceFile":"01_fa_gian_1_1_4_2_1_0_0.png","label":"ジャン","voiceFile":"gian_3950.mp3","target":"message"}
+	「うちは帳簿とか、かなりキレイにしてる方だけど。
+	　ヤクザだもん、叩けばホコリ出るもんなー。
+	　ベルナルドの前髪も大変ね……」
+
+@@message{"target":"message"}
+	それからしばらく、休憩前と同じように一人で
+	書類仕事を続けた。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+// →[as04_ivan_002:]
+@@sestop{}
+// END

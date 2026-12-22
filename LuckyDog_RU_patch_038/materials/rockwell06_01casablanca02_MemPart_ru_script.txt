@@ -1,0 +1,118 @@
+//回想パート
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_17.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽
+//;bad_ev043
+//;SE:ジュウ　肉が焼ける
+@@image{"file":"bad_ev042_rockwell06_01casablanca02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@se{"playCount":0,"ambient":false,"id":"ju2","volume":0,"file":"SE_A5_09278.mp3"}
+@@soundfade{"time":500,"volume":0.45,"target":"ju2"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"ju2"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@message{"label":"Джан","voiceFile":"gian_1170.mp3","target":"message"}
+	«…Тц! Ы-м-м…»
+
+@@message{"target":"message"}
+	…Превыше ожиданий. Невольно стон
+	утекает. …Жгучая боль — как раз это и
+	есть. …Кончик лишь вонзился — перед
+
+@@message{"target":"message"}
+	глазами «чик-чик» искрит.
+
+//;SE:ジリジリ　肉が焼ける
+@@message{"label":"Бакши","voiceFile":"baxy_0788.mp3","target":"message"}
+	«…тц, тб…»
+
+@@message{"target":"message"}
+	…Перед глазами белеет, затем
+	совершенно чернеет. …Больно. Горячо, и
+	вырезает… острая боль. …Рука Бакши,
+
+@@message{"target":"message"}
+	кончик медленно двигается —
+
+@@message{"target":"message"}
+	…Чёрт, не пот, а слёзы выходят…!
+	…Притом, чёрт — …уж точно, член
+	съёжился и в волосах спрятался.
+
+@@message{"label":"Джан","voiceFile":"gian_1171.mp3","target":"message"}
+	«…Действует, а…! Вот это…»
+
+@@message{"label":"Бакши","voiceFile":"baxy_0789.mp3","target":"message"}
+	«…Правда. Хорошо —»
+
+@@message{"target":"message"}
+	…На время раскалённый кончик отошёл.
+	…закончилось — нет, Fanculo…! …Буква G
+	только закончилась.
+
+@@message{"target":"message"}
+	Бакши ещё раз на свече нож обжёг. И
+	обожжённый сажей и пламенем кончик —
+	ещё раз в мой нижний живот вонзает.
+
+//;SE:ジュウウ　焼ける肉
+@@se{"playCount":0,"ambient":false,"id":"ju3","volume":0.55,"file":"SE_A5_09271.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"ju3"}
+@@message{"label":"Джан","voiceFile":"gian_1172.mp3","target":"message"}
+	«Ку, а…! Тц, ф-уу…»
+
+@@message{"target":"message"}
+	…Мой нижний живот, от следов ожога
+	буквы G просочившейся кровью
+	загрязнён, и там — на этот раз
+
+@@message{"target":"message"}
+	разрезанная линия, и рваная рана, и
+	буква D…
+
+//;SE:ジリジリ
+
+@@message{"target":"message"}
+	Раскалённым лезвием вырезается, и
+	затем —
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+@@wait{"force":false,"time":1500}
+@@image{"file":"BG02_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"02_fa_baxy_bad2_3_1_6_2_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0790.mp3","target":"message"}
+	«……。Ф-уу…»
+
+@@message{"target":"message"}
+	Вместе с горячим, похожим на вздох
+	голосом Бакши, тот кончик наконец от
+	меня отделился.
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

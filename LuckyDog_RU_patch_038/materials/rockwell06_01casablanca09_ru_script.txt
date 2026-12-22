@@ -1,0 +1,305 @@
+//シーンID[ rockwell06_01casablanca09 ]
+@@sound{"volume":1,"file":"BGM_bad20.mp3"}
+@@image{"file":"BG02_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@soundfade{"time":1500,"volume":0,"target":"sawa"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":2500}
+@@sestop{}
+//;画面切り替え　イベントシーン終わり　フェードアウト
+//;背景:ロックウェル/カサブランカ/モーテル
+//;SE:セロファン、ラップのような音（ピィー、パリパリ）
+
+@@image{"file":"BG02_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"bed","volume":1,"file":"SE_bed2.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@message{"target":"message"}
+	Оставшейся простынёй тело высушив — я,
+	всё же тело тоже, и эрекция тоже
+	наполовину будто устала… на кровать и
+
+@@message{"target":"message"}
+	диван падаю.
+
+@@message{"target":"message"}
+	Бакши, тот самый мятной водой мой
+	поясницы GD, и затем плеча откусанный
+	след, и всего тела раны вытирая, там
+
+@@message{"target":"message"}
+	только что вазелин привычным
+	движением намазывает —
+
+@@soundfade{"time":500,"volume":0,"target":"bed"}
+@@se{"playCount":0,"ambient":false,"id":"houtai","volume":1,"file":"SE_RBSE_0261.mp3"}
+	Поясницы и плеча ранам, на вазелин
+	сверху целлофан бумагу приклеивает,
+	там ткань и бинт обматывает… Грудо, но
+
+@@message{"target":"message"}
+	привычное движение лечение было.
+
+@@message{"target":"message"}
+	То закончив, Бакши собственную боковую
+	рану дезинфицирует, там тоже целлофан
+	приклеивает ткань обматывает. …То
+
+@@message{"target":"message"}
+	пулевая рана, уже закрываться начала
+	была.
+
+@@message{"target":"message"}
+	…Крепкий парень ведь — …Я тоже,
+	оказывается такой, но.
+
+@@soundfade{"time":500,"volume":0,"target":"houtai"}
+// ■□■□■□■□■□■□■□■□■□■□■□■□■□■□■□
+// 直前シーンが［ひとりシャワー｜ふたりシャワー］でバクシーのフェイス変化
+// ▼バクシーの着衣←→全裸変化
+@@if{"query":[{"value":8,"name":"Count_Baxy","exp":">="}],"type":"and"}
+//casablanca08_subを通ってたら：脱ぐ
+@@message{"faceFile":"02_fa_baxy_bad2_2_3_2_0_0_0_0_0.png","label":"Бакши","target":"message","voiceFile":"baxy_0894.mp3"}
+	«…Оши. Завтра снова, целлофан менять будем»
+//OFF
+@@else
+//casablanca08_subを通ってないなら：ふるちんチョッキ
+@@message{"faceFile":"02_fa_baxy_bad2_3_3_2_0_0_0_0_0.png","label":"Бакши","target":"message","voiceFile":"baxy_0894.mp3"}
+	«…Оши. Завтра снова, целлофан менять будем»
+@@endif
+
+@@message{"target":"message"}
+	…Некоторое время, оба, ничего не
+	говорили. Как-то, поясницу простыни
+	остатками обмотав — оба не двигаясь,
+
+@@message{"target":"message"}
+	молча. Спать, идти говоря нет.
+
+@@message{"target":"message"}
+	…Некоторое время — я и Бакши молча.
+	Одно и то же смотрели. Тихо, угольками
+	становящийся костёр смотрели.
+
+@@message{"target":"message"}
+	И затем. Я в тот огонь стула остатки
+	будто что-то заставил съесть — «пати»
+	радующегося пламени голос услышав
+
+@@message{"target":"message"}
+	после. Сказал.
+
+@@message{"faceFile":"01_fa_gian_bad1_2_2_3_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1290.mp3","target":"message"}
+	«…Так. С завтрашнего дня что делать»
+
+// ▼バクシーの着衣←→全裸変化
+@@if{"query":[{"value":"8","name":"Count_Baxy","exp":">="}],"type":"and"}
+//casablanca08_subを通ってたら：脱ぐ
+@@message{"faceFile":"02_fa_baxy_bad2_2_5_3_0_0_0_0_0.png","label":"Бакши","target":"message","voiceFile":"baxy_0895.mp3"}
+	«Хм-м. Что делать будем ведь, что станет ведь»
+//OFF
+@@else
+//casablanca08_subを通ってないなら：ふるちんチョッキ
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_3_0_0_0_0_0.png","label":"Бакши","target":"message","voiceFile":"baxy_0895.mp3"}
+	«Хм-м. Что делать будем ведь, что станет ведь»
+@@endif
+
+// ▼バクシーの着衣←→全裸変化
+@@if{"query":[{"value":"8","name":"Count_Baxy","exp":">="}],"type":"and"}
+//casablanca08_subを通ってたら：脱ぐ
+@@message{"faceFile":"02_fa_baxy_bad2_2_5_6_4_0_0_0_0.png","label":"Бакши","target":"message","voiceFile":"baxy_0896.mp3"}
+	«Штаб сгорел и взлетел ведь. Солдаты умерли или убежали, почти
+	уничтожены ведь. GD, честно говоря уже пустой зад ведь»
+//OFF
+@@else
+//casablanca08_subを通ってないなら：ふるちんチョッキ
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_6_4_0_0_0_0.png","label":"Бакши","target":"message","voiceFile":"baxy_0896.mp3"}
+	«Штаб сгорел и взлетел ведь. Солдаты умерли или убежали, почти
+	уничтожены ведь. GD, честно говоря уже пустой зад ведь»
+@@endif
+
+// ▼バクシーの着衣←→全裸変化
+@@if{"query":[{"value":"8","name":"Count_Baxy","exp":">="}],"type":"and"}
+//casablanca08_subを通ってたら：脱ぐ
+@@message{"faceFile":"02_fa_baxy_bad2_2_9_1_2_0_0_0_0.png","label":"Бакши","target":"message","voiceFile":"baxy_0897.mp3"}
+	«Ну, всё равно старик выжил ведь. Предавший Дейв, чикагский
+	дурак вместе испепелён. …Притом — а»
+//OFF
+@@else
+//casablanca08_subを通ってないなら：ふるちんチョッキ
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_2_0_0_0_0.png","label":"Бакши","target":"message","voiceFile":"baxy_0897.mp3"}
+	«Ну, всё равно старик выжил ведь. Предавший Дейв, чикагский
+	дурак вместе испепелён. …Притом — а»
+@@endif
+
+@@message{"target":"message"}
+	…?
+
+// ▼バクシーの着衣←→全裸変化
+@@if{"query":[{"value":"8","name":"Count_Baxy","exp":">="}],"type":"and"}
+//casablanca08_subを通ってたら：脱ぐ
+@@message{"faceFile":"02_fa_baxy_bad2_2_0_7_0_0_0_0_0.png","label":"Бакши","target":"message","voiceFile":"baxy_0898.mp3"}
+	«Я и ты есть ведь. Ну, как-то станет ведь»
+//OFF
+@@else
+//casablanca08_subを通ってないなら：ふるちんチョッキ
+@@message{"faceFile":"02_fa_baxy_bad2_3_0_7_0_0_0_0_0.png","label":"Бакши","target":"message","voiceFile":"baxy_0898.mp3"}
+	«Я и ты есть ведь. Ну, как-то станет ведь»
+@@endif
+
+@@message{"faceFile":"01_fa_gian_bad1_2_2_5_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1291.mp3","target":"message"}
+	«Банда только двоих что ли… Плоховато ведь, трущобные
+	мальчишки ещё лучше ведь»
+
+// ▼バクシーの着衣←→全裸変化
+@@if{"query":[{"value":"8","name":"Count_Baxy","exp":">="}],"type":"and"}
+//casablanca08_subを通ってたら：脱ぐ
+@@message{"faceFile":"02_fa_baxy_bad2_2_11_1_2_0_0_0_0.png","label":"Бакши","target":"message","voiceFile":"baxy_0899.mp3"}
+	«Босс один, пушечное мясо двое, а. Ха-ха-ха, жалкому Роквеллу
+	подходит ведь. …Ну. Чем сегодня уже… спать, а…?»
+//OFF
+@@else
+//casablanca08_subを通ってないなら：ふるちんチョッキ
+@@message{"faceFile":"02_fa_baxy_bad2_3_11_1_2_0_0_0_0.png","label":"Бакши","target":"message","voiceFile":"baxy_0899.mp3"}
+	«Босс один, пушечное мясо двое, а. Ха-ха-ха, жалкому Роквеллу
+	подходит ведь. …Ну. Чем сегодня уже… спать, а…?»
+@@endif
+
+@@message{"faceFile":"01_fa_gian_bad1_2_3_1_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1292.mp3","target":"message"}
+	«…Я спать буду ведь — то есть. Уже не делай ведь? Всё равно,
+	задница болит ведь. Этот дурак»
+
+// ▼バクシーの着衣←→全裸変化
+@@if{"query":[{"value":"8","name":"Count_Baxy","exp":">="}],"type":"and"}
+//casablanca08_subを通ってたら：脱ぐ
+@@message{"faceFile":"02_fa_baxy_bad2_2_2_2_2_0_0_0_0.png","label":"Бакши","target":"message","voiceFile":"baxy_0900.mp3"}
+	«…Угу»
+//OFF
+@@else
+//casablanca08_subを通ってないなら：ふるちんチョッキ
+@@message{"faceFile":"02_fa_baxy_bad2_3_2_2_2_0_0_0_0.png","label":"Бакши","target":"message","voiceFile":"baxy_0900.mp3"}
+	«…Угу»
+@@endif
+
+@@message{"faceFile":"01_fa_gian_bad1_2_3_0_3_0_0_1_0_0.png","label":"Джан","voiceFile":"gian_1293.mp3","target":"message"}
+	«Не грусти, этот паршивец. …Сколько накопилось ведь. Остальное
+	один подрочи, и спи… уже»
+
+// ▼バクシーの着衣←→全裸変化
+@@if{"query":[{"value":"8","name":"Count_Baxy","exp":">="}],"type":"and"}
+//casablanca08_subを通ってたら：脱ぐ
+@@message{"faceFile":"02_fa_baxy_bad2_2_5_6_4_0_0_0_0.png","label":"Бакши","target":"message","voiceFile":"baxy_0901.mp3"}
+	«…Так сделаю. …А-а, чёрт. Но са-а. Такие вещи. Есть ведь?»
+//OFF
+@@else
+//casablanca08_subを通ってないなら：ふるちんチョッキ
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_6_4_0_0_0_0.png","label":"Бакши","target":"message","voiceFile":"baxy_0901.mp3"}
+	«…Так сделаю. …А-а, чёрт. Но са-а. Такие вещи. Есть ведь?»
+@@endif
+
+// ▼バクシーの着衣←→全裸変化
+@@if{"query":[{"value":"8","name":"Count_Baxy","exp":">="}],"type":"and"}
+//casablanca08_subを通ってたら：脱ぐ
+@@message{"faceFile":"02_fa_baxy_bad2_2_5_6_5_0_0_0_0.png","label":"Бакши","target":"message","voiceFile":"baxy_0902.mp3"}
+	«Сильно голоден когда са-а. Салями один ломтик только, съел,
+	будто? Наоборот живот голоден, тяжело ведь, что»
+//OFF
+@@else
+//casablanca08_subを通ってないなら：ふるちんチョッキ
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_6_5_0_0_0_0.png","label":"Бакши","target":"message","voiceFile":"baxy_0902.mp3"}
+	«Сильно голоден когда са-а. Салями один ломтик только, съел,
+	будто? Наоборот живот голоден, тяжело ведь, что»
+@@endif
+
+@@message{"faceFile":"01_fa_gian_bad1_2_4_0_3_0_0_1_0_0.png","label":"Джан","voiceFile":"gian_1294.mp3","target":"message"}
+	«Не моё дело. …Я уже спать буду ведь — …Чёрт, что-то живот
+	голоден стал. …………Cazzo»
+
+// ▼バクシーの着衣←→全裸変化
+@@if{"query":[{"value":"8","name":"Count_Baxy","exp":">="}],"type":"and"}
+//casablanca08_subを通ってたら：脱ぐ
+@@message{"faceFile":"02_fa_baxy_bad2_2_5_3_0_0_0_0_0.png","label":"Бакши","target":"message","voiceFile":"baxy_0903.mp3"}
+	«…Завтра станет если, еды сообразим надо ведь. Оружия патроны
+	нужны и — и то, наверно двигающаяся машина…. …Эй. О-о-ой»
+//OFF
+@@else
+//casablanca08_subを通ってないなら：ふるちんチョッキ
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_3_0_0_0_0_0.png","label":"Бакши","target":"message","voiceFile":"baxy_0903.mp3"}
+	«…Завтра станет если, еды сообразим надо ведь. Оружия патроны
+	нужны и — и то, наверно двигающаяся машина…. …Эй. О-о-ой»
+@@endif
+
+@@image{"file":"BG02_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"volume":0.55,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical01_vrt.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	…Бакши, тот парень что-то говорил, но.
+	…Я, «стон» сном упал был.
+	…Собственный, храпа почти ставший
+
+@@message{"target":"message"}
+	сонный вздох чувствую.
+
+@@message{"label":"Бакши","voiceFile":"baxy_0904.mp3","target":"message"}
+	«…Э-э-то»
+
+@@se{"playCount":0,"ambient":false,"id":"baku","volume":1,"file":"SE_RBSE_0258.mp3"}
+	…Бакши двигается признаки был.
+	…Неужели — навалится не придёт, ведь…
+	…Угу, не приходит. …Где-то, ушёл —
+
+@@message{"target":"message"}
+	…Нет, ещё этой комнате есть. …Бакши,
+	этой комнате — не двигается
+	становится. …Я почему-то, сильно
+
+@@message{"target":"message"}
+	успокоился.
+
+@@soundfade{"time":500,"volume":0,"target":"baku"}
+	…В тот порыв, «гаку» совершенно тёмный
+	сон в… …Упал.
+
+@@soundfade{"volume":0,"time":1500}
+//;フェードアウト
+//;ウェイト演出
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":5000}
+@@image{"file":"BG02_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical01_vrt.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	…Что такое. …Вдруг, глаза двигались
+	был. …Я сонный головой, и глазами —
+	…туманно, комнату глядя… и затем.
+
+@@message{"label":"Бакши","voiceFile":"baxy_0905.mp3","target":"message"}
+	«…Тц, тцу…! Ку, у, у! У-а…! …Джа…а-н… ха, ха-а…! Ут…!! У-о…»
+
+@@message{"target":"message"}
+	…………. …Тот дурак парень. — Правда
+	подрочил был………………
+
+@@message{"target":"message"}
+	……………… ………… …Спать…………
+
+@@image{"file":"BG02_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":1000}
+//;フェードアウト
+// →[rockwell06_02book:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical01_vrt.png"}
+@@wait{"force":false,"time":2000}
+@@sestop{}
+// END

@@ -1,0 +1,104 @@
+//シーンID[ as02_luchino_007 ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;本部の部屋
+
+@@image{"file":"BG10_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	Вечер окончен──
+
+@@message{"target":"message"}
+	Вернувшись в штаб с усталым телом,
+	было уже около смены даты.
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_DoorOpen01","volume":1,"file":"SE_Facilities_0047.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3"}
+@@image{"file":"BG10_03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+//;ＳＥ　電話のベル
+@@message{"target":"message"}
+	Едва вошёл в комнату — зазвонил телефон.
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_DoorOpen01"}
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki1","volume":1,"file":"SE_A6_14393.mp3"}
+@@wait{"force":false,"time":500}
+//;ダーリン-ハニーのおふざけは役割固定ではないので、このままでだいじょうぶです。
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@message{"faceFile":"01_fa_gian_3_1_3_2_0_0_0.png","label":"Джан","voiceFile":"gian_3329.mp3","target":"message"}
+	«А-ло…… В эту пору звонит только
+	Бернардо, хани?»
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki1"}
+//03_fa_bernardo_1_1_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0674_phone.mp3","target":"message"}
+	«В точку, Джанкарло, дарлинг.
+	Только что вернулся с вечера?»
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_3_0_0.png","label":"Джан","voiceFile":"gian_3330.mp3","target":"message"}
+	«Ага. А ты сейчас── в отеле Дайван?
+	Ведь ездил улаживать размещение
+	группы Бандини?»
+
+//03_fa_bernardo_2_1_1_1_0_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0675_phone.mp3","target":"message"}
+	«Уже всё. Только что все благополучно
+	вошли в комнаты. Дальше — их охрана.
+	В Дайване им только на ночь.»
+
+@@message{"target":"message"}
+	Теперь приёмная задача у меня,
+	Лукино и Бернардо полностью окончена.
+
+@@message{"target":"message"}
+	Проводы завтра — у старика Кавалли,
+	который встречал их и сегодня.
+
+//03_fa_bernardo_1_1_0_0_0.png
+@@message{"label":"Бернардо","voiceFile":"bernardo_0676_phone.mp3","target":"message"}
+	«Кстати, Джан── господин и госпожа Бандини
+	и остальные в полном восторге.
+	Что ты сделал, наш капо?»
+
+@@message{"faceFile":"01_fa_gian_2_1_3_3_6_2_0.png","label":"Джан","voiceFile":"gian_3331.mp3","target":"message"}
+	«А-а, ну, так, случайно?»
+
+//03_fa_bernardo_3_1_3_0_0_0_0_0_0.png
+@@message{"label":"Бернардо","voiceFile":"bernardo_0677_phone.mp3","target":"message"}
+	«Господа Бандини оба наперебой
+	хвалили тебя без остатка.»
+
+@@message{"faceFile":"01_fa_gian_2_1_12_4_4_0_0.png","label":"Джан","voiceFile":"gian_3332.mp3","target":"message"}
+	«Да, было случайно, но──
+	я ведь Лакки Дог.»
+
+//03_fa_bernardo_2_1_1_0_0_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0678_phone.mp3","target":"message"}
+	«О? Подробно спрошу позже,
+	но── встреча — полный успех.
+	Отличная работа, сегодня отдыхай.»
+
+@@message{"faceFile":"01_fa_gian_2_1_12_3_6_0_0.png","label":"Джан","voiceFile":"gian_3333.mp3","target":"message"}
+	«Понял.
+	Сегодня лягу рано, спокойной ночи-и»
+
+//;ＳＥ　電話切る、チン
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_Oku1","volume":0.75,"file":"SE_Electric_0015.mp3"}
+	Звук повесившей трубки──.
+
+@@message{"target":"message"}
+	Я наконец осознал, что сегодняшняя
+	работа полностью окончена.
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_Oku1"}
+// →[as02_luchino_008:]
+// END

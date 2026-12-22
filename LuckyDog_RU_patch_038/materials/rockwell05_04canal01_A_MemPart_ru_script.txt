@@ -1,0 +1,69 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"AMB_Canal01","volume":0,"file":"SE_Ambient_0059.mp3"}
+@@soundfade{"time":1500,"volume":0.1,"target":"AMB_Canal01"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽bad_ev039
+@@image{"file":"bad_ev039_rockwell05_04canal01_A.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical05_slt_lt.png"}
+@@message{"label":"Итан","voiceFile":"ethan_0147.mp3","target":"message"}
+	« … П о х о ж е , ж и в — »
+
+@@message{"target":"message"}
+	Т у т ж е р я д о м с о м н о й , л е
+	ж а щ и м н а в з н и ч ь , — с п и н
+	о й к о с л е п и т е л ь н о м у с о
+
+@@message{"target":"message"}
+	л н ц у , з а г о р а ж и в а я с в е
+	т с в о е й т е н ь ю , б у д т о з а
+	щ и щ а я м е н я … — с т о я л И т а
+
+@@message{"target":"message"}
+	н .
+
+@@message{"target":"message"}
+	И т а н т о ж е б ы л м о к р ы м н а
+	с к в о з ь , с е г о п р а в о й р у
+	к и к а п а л а в о д а в п е р е м е
+
+@@message{"target":"message"}
+	ш к у с к р о в ь ю . … А м о р д а …
+	с о в с е м с т а р ч е с к а я .
+
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf06_uni07_rt.png"}
+	Я у с и л и е м в о л и з а с т а в и
+	л т е л о п о д н я т ь с я … В ы й д
+	я и з т е н и И т а н а , я п о л у ч
+
+@@message{"target":"message"}
+	и л у д а р с о л н е ч н о г о с в е
+	т а в г л а з а . … Ч ё р т о в ы … в
+	с ё т е л о б о л и т … !
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"time":1500,"volume":0,"target":"AMB_Canal01"}
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

@@ -1,0 +1,149 @@
+//シーンID[ as01_bernardo_016 ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":750}
+@@se{"playCount":2,"ambient":false,"id":"Knock1","volume":1,"file":"SE_Facilities_0017_a.mp3"}
+@@image{"file":"BG50_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;３日目　シカゴからやってくるエルネストとその一味　ＣＲ：５に動揺
+//;ジャンの寝室
+//;ＳＥ　ノック
+@@message{"target":"message"}
+	重たいノックの音が、俺の目を覚ました。
+	腹時計によれば多分、朝の６時。
+
+@@soundfade{"time":500,"volume":0,"target":"Knock1"}
+@@image{"file":"BG10_03_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@message{"faceFile":"01_fa_gian_1_4_3_6_1_0_0.png","label":"ジャン","voiceFile":"gian_2990.mp3","target":"message"}
+	「ん……。……なんだ、何かあったのか？」
+
+//;扉の向こうから
+@@message{"label":"イヴァン","voiceFile":"ivan_0486.mp3","target":"message"}
+	「──俺だ、ジャン。起きてくれ」
+
+@@message{"target":"message"}
+	──イヴァン？
+
+//;ＳＥ　扉を開いてイヴァンを迎え入れる
+
+@@se{"playCount":0,"ambient":false,"id":"Door_Open1","volume":1,"file":"SE_Facilities_0042.mp3"}
+@@image{"file":"BG10_03_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	俺は急ぎベッドから降りて、イヴァンを部屋に入れる。
+
+@@soundfade{"time":500,"volume":0,"target":"Door_Open1"}
+@@image{"file":"06_st_ivan_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_4_1_1_1_4_0_0.png","label":"イヴァン","voiceFile":"ivan_0487.mp3","target":"message"}
+	「すまねえが、勝手に動かせてもらったぜ」
+
+@@message{"faceFile":"01_fa_gian_4_4_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2991.mp3","target":"message"}
+	「どうした？」
+
+@@message{"faceFile":"06_fa_ivan_4_1_1_1_2_0_0.png","label":"イヴァン","voiceFile":"ivan_0488.mp3","target":"message"}
+	「シカゴに放っている兵隊からの報告でな。
+	　シカゴのエルネストが、何故かコッチに――
+	　デイバンに向かって特急電車で移動中らしい」
+
+@@message{"faceFile":"01_fa_gian_2_4_1_2_1_2_0.png","label":"ジャン","voiceFile":"gian_2992.mp3","target":"message"}
+	「なんだって──？」
+
+@@sound{"volume":1,"file":"BGM_gt18.mp3"}
+@@message{"faceFile":"06_fa_ivan_4_1_3_2_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0489.mp3","target":"message"}
+	「誰も聞いてなかった。みんなそうだ。
+	　おかげで、その報告以降、朝の４時から本部は混乱
+	　状態だ」
+
+@@message{"faceFile":"06_fa_ivan_4_1_1_3_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0490.mp3","target":"message"}
+	「夜が明ける前、ようやくコリーダ・ネッロの留守居
+	　役に連絡がついて。そのとおりだ、とさ」
+
+@@message{"faceFile":"06_fa_ivan_4_1_1_1_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0491.mp3","target":"message"}
+	「──ジュリオは、いつでもエルネストをハジけるよ
+	　うに、ヒットチームと共に市内で待機してる」
+
+@@message{"faceFile":"06_fa_ivan_4_1_1_3_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0492.mp3","target":"message"}
+	「ルキーノは、ホテルやレストランの準備をしてる。
+	　“平和的交渉”をまるっきり準備しない訳にもいか
+	　ねえからな──」
+
+@@message{"faceFile":"01_fa_gian_2_4_10_0_7_2_0.png","label":"ジャン","voiceFile":"gian_2993.mp3","target":"message"}
+	「シカゴの、アレッサンドロ親父は？」
+
+@@message{"faceFile":"06_fa_ivan_3_1_6_1_8_0_0.png","label":"イヴァン","voiceFile":"ivan_0493.mp3","target":"message"}
+	「オヤジとは連絡が取れねえらしい……。
+	　ベルナルドと連絡室が、エルネストと、親父の
+	　所在の確認と対処で、朝からバッタバタだァ」
+
+@@message{"faceFile":"06_fa_ivan_4_1_5_1_6_0_0.png","label":"イヴァン","voiceFile":"ivan_0494.mp3","target":"message"}
+	「まだオメーは寝かせとけってことだったが、
+	　ベルナルドがテンパっててよ。行ってやれや。
+	　オメーが来たら、あいつ落ち着くだろ」
+
+@@message{"faceFile":"01_fa_gian_3_4_0_0_3_0_0.png","label":"ジャン","voiceFile":"gian_2994.mp3","target":"message"}
+	「……サンキュ、イヴァン。
+	　──こうしちゃいられねえな」
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Wear","volume":1,"file":"SE_LF_0009.mp3"}
+	イヴァンに礼を言いながら、慌ただしく服を着込む。
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Wear"}
+@@se{"playCount":0,"ambient":false,"id":"Gian_Wear_2","volume":0.6,"file":"SE_RBSE_0258.mp3"}
+@@message{"faceFile":"06_fa_ivan_5_1_2_1_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0495.mp3","target":"message"}
+	「なあ、ジャンよぅ……俺は、どうすりゃ良い？」
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Wear_2"}
+	いつになく気弱なイヴァンに、俺は目をパチクリした。
+
+// ネクタイ問題▼▼▼▼▼▼▼▼▼▼▼▼
+//message{"faceFile":"01_fa_gian_2_2_12_0_4_0_0.png","label":"ジャン","voiceFile":"gian_2995.mp3","target":"message"}
+//「──じゃ、まずはお前のネクタイ貸してくれ。
+//　今日は気分を変える」
+//message{"faceFile":"06_fa_ivan_4_1_5_1_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0496.mp3","target":"message"}
+//「──おうよ」
+//;ＳＥ　ネクタイのシルクの衣擦れ
+//se{"playCount":0,"ambient":false,"id":"Gian_Wear_3","volume":1,"file":"SE_Apparel_0001.mp3"}
+//soundfade{"time":1000,"volume":0,"target":"Gian_Wear_3"}
+//俺はイヴァンが抜いたネクタイを受け取ると、普段と
+//同じノットに、でもきつめに締めた。
+//image{"file":"06_st_ivan_after_001.png","y":-14,"flipX":false,"target":"image1"}
+//alphafade{"systemAreaVisible":false,"time":500}
+//message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2996.mp3","target":"message"}
+//「ん──イイ感じだ。サンキュな。
+//　それからも一つ、命令がある」
+// ▲▲▲▲▲▲▲▲▲▲▲ネクタイ問題
+// ▼帳尻テキスト
+@@message{"target":"message"}
+	……感じちゃってんのか、コイツ。
+	セキニンとかそういう系の。
+
+@@message{"target":"message"}
+	こういうとき、カポの務めは――
+	いや、俺が仲間に対して、してやれること。
+	するべきこと、は――
+// ▲帳尻テキスト
+
+@@message{"faceFile":"01_fa_gian_2_2_12_0_2_0_0.png","label":"ジャン","voiceFile":"gian_2997.mp3","target":"message"}
+	「──市街に部下をばらまいて、シカゴから侵入して
+	　るヤクザたちの居場所を全部あぶり出してくれ。
+	　漏らさずに。頼んだぜ？」
+
+// ▼帳尻テキスト
+@@message{"target":"message"}
+	イヴァンは、乾いた唇に潤いを与える所作と
+	ひと呼吸を挟んで――
+// ▲帳尻テキスト
+
+@@image{"file":"06_st_ivan_after_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_3_1_2_1_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0497.mp3","target":"message"}
+	「──わかった、任せろ！」
+
+// →[as01_bernardo_017:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

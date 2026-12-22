@@ -1,0 +1,259 @@
+//シーンID[ rockwell05_03gdhq03 ]
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@wait{"time":1000,"force":false}
+//;背景:ロックウェル/運河付近
+
+@@image{"y":-14,"file":"BG02_11_03.png","target":"back","flipX":false}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf02_horizontal02_blow.png","reverse":false}
+@@wait{"time":500,"force":false}
+@@message{"target":"message"}
+	П е р е д з д а н и е м ш т а б - к в
+	а р т и р ы G D — с т о я л и а в т о
+	м о б и л и и н е с к о л ь к о г р у
+
+@@message{"target":"message"}
+	з о в и к о в м а ф и о з и , п р и м
+	ч а в ш и х с я и з Ч и к а г о .
+
+@@message{"target":"message"}
+	В о к р у г в х о д а м а ф и о з и ,
+	з а х в а т и в ш и е э т о м е с т о
+	, д а ж е н е п р я ч у т с я — с п у
+
+@@message{"target":"message"}
+	л е м ё т а м и и д р о б о в и к а м
+	и в р у к а х — о н и у ж е с ч и т а
+	л и с е б я п о б е д и в ш и м и .
+
+@@message{"target":"message"}
+	Н о т у д а .
+
+//;SE:走ってくるトラック
+@@se{"ambient":false,"playCount":0,"volume":0.65,"file":"SE_Vehicle_0037.mp3","id":"tra"}
+@@message{"faceFile":"","target":"message","label":"Чикагская мафия 16","voiceFile":""}
+	« Х м ? Ч т о э т о з а г р у з о в и
+	к ? »
+
+@@message{"faceFile":"","target":"message","label":"Чикагская мафия 17","voiceFile":""}
+	« Т е , ч т о у ш л и т у д а , в е р
+	н у л и с ь ? К т о э т о , и н т е р
+	е с н о ? Б а к ш и б ы л , а д а л ь
+
+@@message{"faceFile":"","target":"message","label":"Чикагская мафия 17","voiceFile":""}
+	ш е — »
+
+@@message{"faceFile":"","target":"message","label":"Подчинённый Дейва 2","voiceFile":""}
+	« О т р я д , и с к а в ш и й Л а к и
+	- Д о г а ? … Н е т , н е о н . Ч т о
+	э т о з а г р у з о в и к … »
+
+@@message{"faceFile":"","target":"message","label":"Чикагская мафия 16","voiceFile":""}
+	« Р а з д о л б а н н ы й в е д ь , т
+	о т г р у з о в и к . Ч т о … ? … ! Э
+	й , с т о й ! Э й ! ! »
+
+@@message{"faceFile":"","target":"message","label":"Чикагская мафия 17","voiceFile":""}
+	« П л о х о д е л о , в р ы в а е т с
+	я … »
+
+@@message{"faceFile":"","target":"message","label":"Подчинённый Дейва 2","voiceFile":""}
+	« С т р е л я й т е , с т р е л я й т
+	е ж е ! ! »
+
+@@message{"target":"message"}
+	— В р ы в а е т с я р а з д о л б а н
+	н ы й г р у з о в и к . Н а н е г о н
+	а с т а в л я ю т с т в о л ы , н о …
+
+@@message{"faceFile":"01_fa_gian_bad1_1_6_6_1_0_0_0_0_0.png","target":"message","label":"Джан","voiceFile":"gian_1062.mp3"}
+	« П о з д н о . — Д а в а й ж е ! »
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_10_5_1_0_0_0_0.png","target":"message","label":"Бакши","voiceFile":"baxy_0682.mp3"}
+	« Ф а - а - а - а к ! П о л н ы м з а л п о м ! ! »
+
+//;SE:ショットガン
+//;6→5
+
+@@sound{"file":"BGM_bad02.mp3","volume":1}
+@@colorflush{"preTime":50,"time":10,"postTime":50,"color":4127195135}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_elephantgun.mp3","id":"shot"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@wait{"time":250,"force":false}
+@@message{"target":"message"}
+	Н а г р у з о в и к е д р о б о в и к
+	Б а к ш и и з в е р г а е т о г о н ь
+	. — Г р о х о т и в з р ы в , б у д т
+
+@@message{"target":"message"}
+	о п л а м я , и з р ы г а е м о е д р
+	а к о н о м . И в ы п у щ е н н а я и
+	м о л е н ь я к а р т е ч ь ,
+
+@@soundfade{"target":"shot","volume":0}
+//;SE:車に命中　一発スクラップ
+
+@@se{"ambient":false,"playCount":0,"volume":0.75,"file":"SE_Vehicle_0025.mp3","id":"crash"}
+	в м е с т е с г а н г с т е р а м и ,
+	с т о я в ш и м и в п е р е д и , в д
+	р е б е з г и р а з д а в и л а п е р
+
+@@message{"target":"message"}
+	е д о к с е д а н а и п е р е в е р н
+	у л а к у з о в . Н а к о н е ц м а ф
+	и о з и о т к р ы л и о г о н ь —
+
+@@soundfade{"target":"crash","volume":0}
+//;SE:マシンガン　連打
+//;SE:跳弾　トラックに当たる　タイヤの悲鳴
+@@se{"ambient":false,"playCount":0,"volume":0.4,"file":"SE_Weapon_0036.mp3","id":"machi"}
+@@wait{"time":250,"force":false}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Weapon_0047.mp3","id":"chou"}
+@@wait{"time":150,"force":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Weapon_0047.mp3","id":"chou3"}
+@@wait{"time":150,"force":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Weapon_0046.mp3","id":"chou2"}
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_2_0_0.png","target":"message","label":"Макс","voiceFile":"max_0136.mp3"}
+	« У , у в а - а - а ! ? Ш и н ы а - а - а ! ? »
+
+@@message{"faceFile":"01_fa_gian_bad1_1_5_0_3_0_0_0_0_0.png","target":"message","label":"Джан","voiceFile":"gian_1063.mp3"}
+	« Н е о с т а н а в л и в а й с я ! Т а к и и д и - и ! ! »
+
+@@soundfade{"target":"machi","volume":0}
+@@soundfade{"target":"chou","volume":0}
+@@soundfade{"target":"chou3","volume":0}
+@@soundfade{"target":"chou2","volume":0}
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_2_0_0.png","target":"message","label":"Макс","voiceFile":"max_0137.mp3"}
+	« Э , э ! ? Н о д а л ь ш е - т о з д а н и е … ! А , а - а -
+	а ! Т о р м о з а - а - а ! ? Д а в л ю — н е р а б о т а ю т
+	… ! »
+
+@@message{"target":"message"}
+	К ч е с т и е г о , г р у з о в и к с
+	л о п н у в ш е й п е р е д н е й ш и
+	н о й с о д н о й с т о р о н ы М а к
+
+@@message{"target":"message"}
+	с в ы р о в н я л и п у с т и л д а л
+	ь ш е — п о х о ж е , л о п н у л и т
+	о р м о з н о й ш л а н г .
+
+@@message{"target":"message"}
+	Г р у з о в и к с о т к а з а в ш и м
+	и т о р м о з а м и з а м е д л и т ь
+	с я н е м о ж е т . — К о р и ч н е в
+
+@@message{"target":"message"}
+	о е з д а н и е в с ё б л и ж е и б л
+	и ж е п е р е д г л а з а м и .
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_10_1_1_0_0_0_0.png","target":"message","label":"Бакши","voiceFile":"baxy_0683.mp3"}
+	« У о - о - о - о н ! А м е р и к а н с к и е г о р к и К о н
+	и - А й л е н д а — м е в е д ь н е ! П р а в д а , н е е з д
+	и л н и к о г д а . »
+
+@@message{"faceFile":"01_fa_gian_bad1_1_6_0_1_0_0_0_0_0.png","target":"message","label":"Джан","voiceFile":"gian_1064.mp3"}
+	« Х а ! В с л е д у ю щ и й р а з с в о ж у т е б я ! — Е с л
+	и ж и в ы м о с т а н е ш ь с я , а ! ! »
+
+//;SE:マシンガン
+@@se{"ambient":false,"playCount":0,"volume":0.4,"file":"SE_Weapon_0036.mp3","id":"machi2"}
+@@message{"faceFile":"","target":"message","label":"Чикагская мафия 17","voiceFile":""}
+	« Ч - ч ё р т ! О с т а н о в и - и -
+	и с ь ! ! »
+
+@@message{"faceFile":"","target":"message","label":"Подчинённый Дейва 2","voiceFile":""}
+	« О , о п а с н о , в р ы в а е т с я
+	! »
+
+@@soundfade{"target":"machi2","volume":0}
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_2_0_0.png","target":"message","label":"Макс","voiceFile":"max_0138.mp3"}
+	« Х и , б и - э - э - э ! ? Б о ж е ч к и ! ! С т р а ш н о -
+	а - а - а - а ! ! »
+
+@@soundfade{"target":"tra","volume":0}
+//;SE:トラック、クラッシュ
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Vehicle_0026.mp3","id":"crash2"}
+@@soundfade{"volume":0,"target":"crash2","time":1000}
+@@screeneffect{"y":25,"type":"shake2small","time":250,"x":25}
+	Г р у з о в и к М а к с а в р е з а е
+	т с я в с е д а н я к у д з а , с т о
+	я щ и й , п е р е г о р а ж и в а я д
+
+@@message{"target":"message"}
+	о р о г у , с у ж а с а ю щ и м у д а
+	р о м и г р о х о т о м , е д в а н е
+	п е р е в о р а ч и в а я с ь —
+
+@@message{"target":"message"}
+	Я и Б а к ш и , е д в а н е с б р о ш
+	е н н ы е у д а р о м , о т ч а я н н
+	о в ц е п и в ш и с ь , в ы т е р п е
+
+@@message{"target":"message"}
+	л и … И .
+
+@@message{"faceFile":"01_fa_gian_bad1_1_5_0_3_0_0_0_0_0.png","target":"message","label":"Джан","voiceFile":"gian_1065.mp3"}
+	« М а к с , Б а к ш и , п р ы г а й т е ! »
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_1_0_0_0_0.png","target":"message","label":"Бакши","voiceFile":"baxy_0684.mp3"}
+	« О - у ! Х а - х а - а , с т р а ш н о - о - о ! »
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_2_0_0.png","target":"message","label":"Макс","voiceFile":"max_0139.mp3"}
+	« Б е з р а с с у д с т в о ! Т ы - ы - ы ! П о т о м з а п о
+	м н и э т о ! »
+
+@@layervisible{"id":"message","visible":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Vehicle_0021.mp3","id":"door"}
+@@wait{"time":500,"force":false}
+@@soundfade{"target":"door","volume":0}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Vehicle_0021.mp3","id":"door2"}
+@@wait{"time":500,"force":false}
+@@soundfade{"target":"door2","volume":0}
+//;SE:車のドア　ガタガタ揺する
+//;開かねえや＝あかねえや
+//;壊けた＝こわけた:方言
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_1_0_0.png","target":"message","label":"Макс","voiceFile":"max_0140.mp3"}
+	« … А . Д в е р ь . Н е о т к р ы в а е т с я в е д ь . С л о
+	м а л а с ь . У г у . »
+
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_2_0_0.png","target":"message","label":"Макс","voiceFile":"max_0141.mp3"}
+	« Н е х о ч у - у - у ! У м и р а т ь н е х о ч у - у - у - у
+	- у ! ! »
+
+@@message{"target":"message"}
+	Я и Б а к ш и — и з н е с у щ е г о с
+	я к в х о д у з д а н и я г р у з о в
+	и к а с о т к а з а в ш и м и т о р м
+
+@@message{"target":"message"}
+	о з а м и — и з г р у з о в и к а , з
+	а м е д л е н н о г о с т о л к н о в
+	е н и е м , п р ы г а е м в н и з .
+
+@@sestop{}
+//;SE:着地、ダメージのあるショック
+//;流用:殴られる声
+//;SE:ゴロゴロ　転がる　殴られる感じ
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Action_0021.mp3","id":"down2"}
+@@image{"y":-14,"file":"gradation_01_rev.png","target":"EFF1","flipX":false}
+@@alphafade{"time":150,"systemAreaVisible":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_A5_10317.mp3","id":"down"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	Я к а ч у с ь п о а с ф а л ь т у — и
+	в м о и х г л а з а х … г р у з о в и
+	к - д ж а г г е р н а у т с М а к с о
+
+@@message{"target":"message"}
+	м .
+
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_2_0_0.png","target":"message","label":"Макс","voiceFile":"max_0142.mp3"}
+	« О г а - а - а - а - а - а ! ! »
+
+@@soundfade{"target":"down","volume":0}
+@@soundfade{"target":"down2","volume":0}
+// →[rockwell05_03gdhq04:]
+// END
