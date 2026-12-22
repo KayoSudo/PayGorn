@@ -1,0 +1,162 @@
+//シーンID[ as01_bernardo_047 ]
+
+
+@@sound{"volume":1,"file":"BGM_gt09.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;別カメラ演出
+@@image{"file":"BG10_27_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	Дайван, город.
+	Мемориальная больница
+	Святого Андрея.
+
+@@message{"target":"message"}
+	В эту больницу CR:5 жертвует много,
+	а советник Кавалли участвует
+	в управлении.
+
+@@message{"target":"message"}
+	Часть стационара караулили
+	не медсёстры, а крепкие
+	мужчины-сиделки.
+
+@@message{"target":"message"}
+	Там лежат чикагские якудза.
+	Не только нуждающиеся в лечении —
+
+@@message{"target":"message"}
+	некоторых привезли силой
+	и запугали.
+
+//;イヴァンに殴られたヤクザです
+@@message{"faceFile":"","label":"Бандит 1","voiceFile":"","target":"message"}
+	«Чёрт, эти…… возомнили.
+	Придёт босс с подмогой из Чикаго —
+	всех перебьём тех уродов——»
+
+//;ＳＥ　カーテン開ける、シャッ
+
+@@se{"playCount":0,"ambient":false,"id":"Curtain1","volume":1,"file":"SE_Facilities_0009.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+@@image{"file":"BG10_27_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@soundfade{"time":1500,"volume":0,"target":"Curtain1"}
+	К бранящимся занавеску открыл
+	посетитель.
+
+@@message{"target":"message"}
+	Увидев лицо, мужчины онемели.
+
+@@image{"file":"04_st_luchino_after_001.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@image{"file":"06_st_ivan_after_002.png","y":-14,"target":"image2","flipX":false,"x":930}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_1_1_1_0_0_0.png","label":"Иван","voiceFile":"ivan_0544.mp3","target":"message"}
+	«Хей.»
+
+//;表記:よう、よみ:セーラ
+@@message{"faceFile":"04_fa_luchino_1_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0489.mp3","target":"message"}
+	«Йо.»
+
+@@message{"target":"message"}
+	Иван и Лукино, с цветами и корзиной
+	фруктов, бодро улыбались.
+
+@@message{"faceFile":"","label":"Бандит 1","voiceFile":"","target":"message"}
+	«……Ч-ч-что вам надо?!»
+
+@@message{"target":"message"}
+	С появлением двух капо CR:5
+	якудза „Колледы Нелло“
+	потеряли самообладание.
+
+@@message{"faceFile":"04_fa_luchino_5_1_4_0_3_0_0_0.png","label":"Лукино","voiceFile":"luchino_0490.mp3","target":"message"}
+	«Ну…… важные гости, похоже, ранены.»
+
+@@message{"faceFile":"06_fa_ivan_4_1_2_2_0_0_0.png","label":"Иван","voiceFile":"ivan_0545.mp3","target":"message"}
+	«Ты ведь говорил, верно?»
+
+@@message{"faceFile":"","label":"Бандит 1","voiceFile":"","target":"message"}
+	«Ч-ч-что.»
+
+@@se{"playCount":0,"ambient":false,"id":"Oku1","volume":1,"file":"SE_A6_21568.mp3"}
+	Иван поставил корзину фруктов
+	к подушке.
+
+@@soundfade{"time":500,"volume":0,"target":"Oku1"}
+@@message{"faceFile":"06_fa_ivan_4_1_2_1_0_0_0.png","label":"Иван","voiceFile":"ivan_0546.mp3","target":"message"}
+	«Ты говорил: раню тебя —
+	на лечение не заработаю
+	на всю жизнь, так?»
+
+@@message{"faceFile":"06_fa_ivan_3_1_8_1_1_0_0.png","label":"Иван","voiceFile":"ivan_0547.mp3","target":"message"}
+	«Ладно, я всю жизнь
+	о тебе позабочусь.»
+
+@@se{"playCount":0,"ambient":false,"id":"Goso1","volume":1,"file":"SE_LF_0009.mp3"}
+	Будто шутя, Иван достал──
+	зловеще огромный ржавый
+	трубный ключ.
+
+@@soundfade{"time":500,"volume":0,"target":"Goso1"}
+@@message{"faceFile":"06_fa_ivan_4_1_2_1_4_0_0.png","label":"Иван","voiceFile":"ivan_0548.mp3","target":"message"}
+	«Спросил врача: одна рука,
+	сложный перелом — месяц
+	в больнице.»
+
+@@message{"target":"message"}
+	Якудза завопили цепочкой.
+
+//安い喧嘩を売れる相手ではないと、気付くのが遅いん
+//だよ……。ルキーノは心の中で呟いた。
+
+@@message{"faceFile":"04_fa_luchino_4_1_3_1_1_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0491.mp3","target":"message"}
+	«Позаботимся-ка полгода для начала,
+	Иван.»
+
+@@message{"faceFile":"06_fa_ivan_3_1_2_1_5_0_0.png","label":"Иван","voiceFile":"ivan_0549.mp3","target":"message"}
+	«Верно.»
+
+@@message{"target":"message"}
+	Накопленное раздражение Иван
+	превратил в лицемерную улыбку──.
+
+@@se{"playCount":0,"ambient":false,"id":"Furu1","volume":1,"file":"SE_Action_0030.mp3"}
+@@image{"file":"BG10_27_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":500,"volume":0,"target":"Furu1"}
+	Гигантский трубный ключ
+	он легко занёс.
+
+@@se{"playCount":0,"ambient":false,"id":"Gan1","volume":0.7,"file":"SE_Action_0007.mp3"}
+@@wait{"force":false,"time":50}
+@@se{"playCount":0,"ambient":false,"id":"Boki1","volume":1,"file":"SE_ld1_00258.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;ＳＥ　骨の砕ける音
+//;ＳＥ　悲鳴
+//;↓こちら台本化用にキャラ名を入れていますが、
+//;ゲーム中にはテキストを出さず、ここ固有の悲鳴ＳＥとして扱っていただければ幸いです。
+@@screeneffect{"y":14,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"Бандит 1","voiceFile":"","target":"message"}
+	«Гьяаааааа——!!»
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"volume":0,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"Gan1"}
+@@soundfade{"time":500,"volume":0,"target":"Boki1"}
+// →[as01_bernardo_048:]
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+// END

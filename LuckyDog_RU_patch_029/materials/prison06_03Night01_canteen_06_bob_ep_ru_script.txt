@@ -1,0 +1,131 @@
+//シーンID[ prison06_03Night01_canteen_06_bob_ep ]
+
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"bad_ev006_prison06_03Night01_canteen_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+	…А тем временем
+	окровавленные взгляды
+	людей Гонсалеса
+
+@@message{"target":"message"}
+	и грубые руки досмотра
+	ближе.
+	Я… выход, нет —
+
+@@message{"target":"message"}
+	способ выжить —
+
+@@message{"target":"message"}
+	…И тут.
+
+@@message{"faceFile":"","label":"Заключённый 44","voiceFile":"","target":"message"}
+	«М!? Эй ты, лысый!
+	Боб!! А ведь верно!
+	Ты ведь тоже хотел
+
+@@message{"faceFile":"","label":"Заключённый 44","voiceFile":"","target":"message"}
+	служить у того
+	тоннеля, а!?»
+
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@image{"file":"bad_ev006_prison06_03Night01_canteen_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"label":"Боб","voiceFile":"bob_0065.mp3","target":"message"}
+	«Хи……!! Хи… ч-че… нет…»
+
+@@message{"faceFile":"","label":"Заключённый 44","voiceFile":"","target":"message"}
+	«Эй ты. Чего так
+	трясёшься?
+	Значит…!!»
+
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	…От стоящего рядом
+	Боба несёт мочой
+	и слышен
+
+@@message{"target":"message"}
+	неприятный звук воды.
+	А рука бандита
+	тянется к его груди —
+
+@@message{"faceFile":"29_fa_bob_0_2_4_3_1.png","label":"Боб","voiceFile":"bob_0066.mp3","target":"message"}
+	«Хи, хи-и-и!! Ч-ч-нет…!!»
+
+@@message{"faceFile":"","label":"Заключённый 44","voiceFile":"","target":"message"}
+	«Заткнись!!
+	Воняешь, лампа
+	ебучая!!»
+
+@@se{"playCount":0,"ambient":false,"id":"Pri44_Punch1","volume":0.75,"file":"SE_Action_0007.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"Bob_Down","volume":1,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	Кулак бандита сбивает
+	бормочущего Боба
+	на бетонный пол
+
+@@message{"target":"message"}
+	и распластывает там.
+
+@@soundfade{"time":500,"volume":0,"target":"Pri44_Punch1"}
+@@soundfade{"time":500,"volume":0,"target":"Bob_Down"}
+@@message{"faceFile":"29_fa_bob_0_1_4_3_1.png","label":"Боб","voiceFile":"bob_0067.mp3","target":"message"}
+	«Хи, ги-ги…! Нет, он же то…! …Гх, гха!! Гя…»
+
+//;SE:踏みつける
+@@se{"playCount":0,"ambient":false,"id":"Pri44_Kick1","volume":1,"file":"SE_Action_0011.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"label":"Заключённый 44","target":"message"}
+	«Ах ты, мразь!
+	Твоё место в этой
+	вонючей тюрьме —
+
+@@message{"label":"Заключённый 44","target":"message"}
+	лысиной светить,
+	дубина!»
+
+@@soundfade{"time":500,"volume":0,"target":"Pri44_Kick1"}
+//;SE:また蹴る
+@@se{"playCount":0,"ambient":false,"id":"Pri44_Kick2","volume":0.75,"file":"SE_Weapon_0013.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"29_fa_bob_0_2_1_3_1.png","label":"Боб","voiceFile":"bob_0068.mp3","target":"message"}
+	«Гх-гхе-э!! …П-помоги… гхе! …Прошу, я тоже… Я тоже на Кубу…
+	гх-хе-э!!»
+
+@@soundfade{"time":500,"volume":0,"target":"Pri44_Kick2"}
+@@message{"faceFile":"","label":"Заключённый 43","voiceFile":"","target":"message"}
+	«Дурак. Кто ж тебя
+	с собой возьмёт.
+	Ты и до нужника
+
+@@message{"faceFile":"","label":"Заключённый 43","voiceFile":"","target":"message"}
+	не нужен — дерьма
+	и то меньше»
+
+//;殴る蹴る
+
+@@se{"playCount":0,"ambient":false,"id":"Pri43_Punch1","volume":1,"file":"SE_Weapon_0028.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Pri43_Kick1","volume":1,"file":"SE_Action_0011.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	Один из людей
+	Гонсалеса сплёвывает…
+	и Боба, получившего
+
+@@message{"target":"message"}
+	пинки от нескольких
+	бандитов, оставляют
+	недвижимым на бетоне…
+
+@@soundfade{"time":500,"volume":0,"target":"Pri43_Punch1"}
+@@soundfade{"time":500,"volume":0,"target":"Pri43_Kick1"}
+// →[prison06_03Night01_canteen_07_simon_01:]
+// END

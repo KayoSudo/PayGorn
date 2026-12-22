@@ -1,0 +1,174 @@
+//シーンID[ prison03_02PM01_intro08 ]
+
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"pan1","volume":0.5,"file":"SE_Action_0039.mp3"}
+@@message{"target":"message"}
+	Тихо хлопаю в ладоши,
+	подавая знак.
+	Бернардо и Лукино кивают
+
+@@message{"target":"message"}
+	и молча сигналят бойцам,
+	которые сторожат проход.
+
+@@soundfade{"time":500,"volume":0,"target":"pan1"}
+@@message{"faceFile":"03_fa_bernardo_2_0_0_1_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0135.mp3","target":"message"}
+	«При нынешних порядках в тюрьме
+	собрать нас всех вместе — уже почти чудо.
+	Надеемся на тебя».
+
+@@message{"faceFile":"04_fa_luchino_4_0_0_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0095.mp3","target":"message"}
+	«Да. И при таком раскладе
+	GD куда опаснее надзирателей.
+	Их всё больше, и они совсем обнаглели».
+
+@@message{"faceFile":"05_fa_giulio_2_0_0_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0088.mp3","target":"message"}
+	«Господин Джан, буду… ждать указаний».
+
+@@se{"playCount":0,"ambient":true,"id":"CR5_Step01","volume":0.75,"file":"SE_Footstep_0054.mp3"}
+	Слова Джулио
+	словно подают сигнал.
+	Мы трогаемся с места
+
+@@message{"target":"message"}
+	по вонючей грязной дорожке.
+
+@@message{"faceFile":"01_fa_gian_1_0_10_1_3_0_0.png","label":"Джан","voiceFile":"gian_0354.mp3","target":"message"}
+	«Ага. И ещё… Я постараюсь извернуться так,
+	чтобы как можно чаще
+	видеться с каждым из вас…»
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0355.mp3","target":"message"}
+	«А пока… Да.
+	Продержитесь неделю».
+
+@@message{"target":"message"}
+	Ни внятного плана,
+	ни уверенности у меня нет.
+	Но я поднимаю палец
+
+@@message{"target":"message"}
+	и объявляю капо
+	что-то вроде срока побега.
+
+@@message{"target":"message"}
+	Палец. Слово «неделя».
+	По лицам мужчин
+	проносится целый поток чувств:
+
+@@message{"target":"message"}
+	изумление, тревога,
+	надежда, решимость…
+	Как машины по шоссе.
+
+@@message{"faceFile":"03_fa_bernardo_3_0_3_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0136.mp3","target":"message"}
+	«…Хорошо. Постараюсь скорее известить Семью
+	и запросить поддержку. За этой чёртовой стеной
+	можешь положиться на меня».
+
+@@message{"faceFile":"06_fa_ivan_4_0_2_3_1_0_0.png","label":"Иван","voiceFile":"ivan_0118.mp3","target":"message"}
+	«Хм. Вроде бы реальный срок».
+
+@@message{"faceFile":"04_fa_luchino_5_0_4_0_3_0_0_0.png","label":"Лукино","voiceFile":"luchino_0096.mp3","target":"message"}
+	«Рассчитываю на тебя. Что случится — дай знать».
+
+@@message{"target":"message"}
+	Капо расходятся
+	в разные стороны.
+	Как и по дороге сюда,
+
+@@message{"target":"message"}
+	каждый выбирает свой проход
+	между штабелями,
+	измазанными дождём и грязью.
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+	…Ну что, сначала во двор…
+
+@@message{"target":"message"}
+	Теперь ход
+	мастера побегов Джанкарло,
+	Счастливого пса.
+
+@@message{"target":"message"}
+	Сыграем как следует!..
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"volume":0,"time":1500}
+@@soundfade{"time":1000,"volume":0,"target":"CR5_Step01"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image3","flipX":false,"x":480}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+@@image{"file":"06_st_ivan_prison_004.png","y":-14,"target":"image3","flipX":false,"x":480}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_1_0_2_1_1_1.png","label":"Иван","voiceFile":"ivan_0119.mp3","target":"message"}
+	«…М? Эй, эй-эй, ты!
+	Мастер ножа!»
+
+//;SE:足を止める
+@@message{"faceFile":"06_fa_ivan_2_0_0_0_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0120.mp3","target":"message"}
+	«Это сраное письмо от старпёров из правления
+	уничтожь как следует!
+	Не хватало ещё из-за него спалиться».
+
+@@message{"faceFile":"05_fa_giulio_1_0_1_0_0.png","label":"Джулио","voiceFile":"giulio_0089.mp3","target":"message"}
+	«Я… знаю».
+
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"target":"image3","flipX":false,"x":480}
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"03_fa_bernardo_1_0_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0137.mp3","target":"message"}
+	«В самом письме тоже велено немедленно уничтожить его
+	после прочтения. Не затягивай, Джулио.
+	И осторожнее, чтобы не нашли».
+
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	Мужчины ушли…
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Джулио осторожно погладил
+	сквозь рубашку
+	спрятанное письмо Бондоне.
+
+@@message{"target":"message"}
+	Он и без них знал.
+
+@@message{"target":"message"}
+	Письмо следовало уничтожить
+	ещё до прихода сюда.
+	Такие бумаги не показывают
+
+@@message{"target":"message"}
+	никому, даже товарищам.
+	Но Джулио…
+
+@@message{"target":"message"}
+	Прижимал его рукой,
+	словно на всём замёрзшем теле
+	только там осталось тепло.
+
+@@message{"target":"message"}
+	Некоторое время не двигался.
+	Лишь губы чуть дрогнули,
+	едва шевельнулись.
+
+@@message{"faceFile":"05_fa_giulio_3_0_0_1_0_0_0.png","label":"Джулио","voiceFile":"giulio_0090.mp3","target":"message"}
+	«…Здесь написано о господине Джане.
+	…Господин Джан…»
+
+//;ここまで
+// →[prison03_02PM01_intro09:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

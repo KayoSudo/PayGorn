@@ -1,0 +1,225 @@
+//シーンID[ prison00_prologue12 ]
+
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"SimonStep","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"SimonStep"}
+@@message{"target":"message"}
+	俺より先に、それに気づいたシモン爺はそそくさと
+	別のテーブルの順番待ちへと行ってしまう。
+	俺は、小さく手を振ってベルナルドに挨拶――
+
+@@sestop{"id":"SimonStep"}
+	背後の部下たちにトレイをもたせているベルナルドは、
+	少し疲れた感じで笑って、俺にむかって人差し指を
+	ピ、と立て……部下がバラバラと散ってゆく。
+
+//;ベルナルド囚人服姿　登場
+@@image{"file":"03_st_bernardo_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"03_fa_bernardo_2_0_1_1_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0032.mp3","target":"message"}
+	「やあ、ジャン。ちょうど良かった――
+	　少し話せるかい」
+
+@@message{"target":"message"}
+	……ああ。ムショの無情よ、不条理よ。
+	テーブルが空くのをぼけーっと待ちぼうけしていた俺
+	の前で、ベルナルドの部下が無言で動き――
+
+@@message{"target":"message"}
+	ＣＲ：５の囚人たちが、食事中だった連中を立たせ、
+	テーブルをまるっとひとつ、俺たちの予約席にしてし
+	まっていた。
+
+//;SE:椅子に座る　食器の音
+@@se{"playCount":0,"ambient":false,"id":"Gian_SitDown","volume":1,"file":"SE_Action_0008.mp3"}
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":250,"volume":0,"target":"Gian_SitDown"}
+	……食いかけのトレイを持って、トボトボ立ち去る野
+	郎どものあいだで肩をすくめ……。
+	見張りが囲んだテーブルに、貴重な空間に俺は座る。
+
+@@message{"faceFile":"01_fa_gian_2_0_12_0_3_0_0.png","label":"ジャン","voiceFile":"gian_0035.mp3","target":"message"}
+	「……どーも。
+	　おつかれ、ダーリン。今日は遅かったじゃないの。
+	　あー、面会だったっけか今日」
+
+@@message{"target":"message"}
+	同じく座ったベルナルドは、うんざりし、そして何か
+	イラついているような顔でスープ皿にスプーンを突き
+	刺し、それを口に運ぶでもなく……。
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_0_4_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0033.mp3","target":"message"}
+	「ああ、そうだったんだがね……。
+	　くそ、この刑務所……木っ端役人どもが――」
+
+@@message{"target":"message"}
+	何かを察したのか、ベルナルドの部下たちが遠巻きに
+	なって……。
+
+@@message{"target":"message"}
+	ベルナルドは、周りの囚人、そして部下たちも、この
+	会話からは離れているのを眼鏡の下の険しい目で、確
+	かめるように何度か見――
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_3_4_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0034.mp3","target":"message"}
+	「３時からの予定だった面会が、ズレこんでね……。
+	　結局、弁護士とは電話でしか話せなかったよ」
+
+@@message{"faceFile":"01_fa_gian_2_0_10_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0036.mp3","target":"message"}
+	「あんたンとこの弁護士が遅刻……のわきゃー、ねえ
+	　よな。なんか、あったん？」
+
+@@message{"target":"message"}
+	ああ、とベルナルドは低く、ため息混じりにうなずき、
+	パンをかじろうとしてまたすぐに、それをトレイに
+	戻してしまう。
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_2_5_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0035.mp3","target":"message"}
+	「弁護士は予定通り来たんだが、どうも看守どもが
+	　不手際をやらかしたか、ばたついていてね。
+	　２時間待たされて、３分も話せなかったよ」
+
+@@message{"faceFile":"01_fa_gian_3_0_3_0_3_0_0.png","label":"ジャン","voiceFile":"gian_0037.mp3","target":"message"}
+	「……おつかれ。その様子だと――
+	　あんまり外の様子は探れなかったみたいね」
+
+@@message{"target":"message"}
+	ベルナルドは、またパンを食おうとしたが……。
+	そのパンに虫でもついていたかのように、またそいつ
+	を忌々しそうにトレイの上に転がした。
+
+@@message{"faceFile":"03_fa_bernardo_2_0_1_1_5_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0036.mp3","target":"message"}
+	「臭いパンだ、ほんとうに嫌になる……。
+	　――それでも、最重要事項に関しては確認が取れた。
+	　おそらく、そう遠くない日に動くさ……でっかくな」
+
+@@message{"target":"message"}
+	ベルナルドが、苦笑しながらも、パンを薄いスープに
+	浸してもさもさ口に押しこむのを見て――
+	俺も、少しだけ安心してメシと、ハナシをする。
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_3_0_0_0.png","label":"ジャン","voiceFile":"gian_0038.mp3","target":"message"}
+	「……そーいや。晩メシだっつーのにイヴァンのタコ
+	　と、あの赤毛ライオンの姿が見当たらねーんだけど。
+	　まさかそろって懲罰くらったんかな」
+
+@@message{"target":"message"}
+	近くに聞き耳をたてている兵隊もいないんで、俺も気
+	楽に言い放題だ。ベルナルドも、ジョークで気が楽に
+	なったのか、にこり笑って、
+
+@@message{"faceFile":"03_fa_bernardo_2_0_1_0_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0037.mp3","target":"message"}
+	「ああ。あの二人は――あんまりにも退屈だ、ってね。
+	　労役を志願して、昼間はずっと作業場で働いてたよ。
+	　だから――」
+
+@@message{"target":"message"}
+	あー、なるほど。その発想はなかった。
+	退屈だから働くだなんて、よく思いつくもんだ。
+
+@@message{"target":"message"}
+	あの二人は今ごろ、労役場で出入りの業者のところに
+	行儀よく並んでタバコとかもらって、それから食堂に
+	来てパンが１、２個増えた晩メシってことか。
+
+@@message{"target":"message"}
+	イヴァンはともかく、あの赤毛の伊達男がでかい図体
+	で、しょぼくれた囚人の列に混じって煙草をもらって
+	る光景を想像すると、それだけで笑えてきた。
+
+@@message{"target":"message"}
+	笑い――こいつも、ムショじゃあ貴重品だ。
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_2_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0038.mp3","target":"message"}
+	「重要事項に関してだが――
+	　……それは、お前に関係ある――いや。
+	　お前がいないとどうにもならない、ことだ」
+
+@@soundfade{"volume":0.5,"time":1500}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":0,"type":"shake2small","time":125,"scale":1.02,"x":4}
+	俺の首筋が、ぞわりと何かに触られたように強張った。
+	悪い予感というより、なにか……ズン、と重い感じ。
+	なんだろう――何が言いたい、ベルナルド……？
+
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;指令:脱獄＆ジャンのボス就任。という重大なやつがくる。
+@@message{"faceFile":"03_fa_bernardo_2_0_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0039.mp3","target":"message"}
+	「もうじき……指令が、来る。
+	　そのときは、ジャン――
+	　ここにいる、全員を集めてお前に話すよ」
+
+@@message{"faceFile":"03_fa_bernardo_2_0_1_1_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0040.mp3","target":"message"}
+	「それだけ言っておきたくてね」
+
+@@message{"faceFile":"01_fa_gian_2_0_3_0_6_0_0.png","label":"ジャン","voiceFile":"gian_0039.mp3","target":"message"}
+	「指令って……。
+	　……ン、わかった。もうじき、ね――」
+
+@@message{"target":"message"}
+	ベルナルドは、２枚目のパンを食べようとして……。
+	やはり、どうしても胃が受け付けない感じで首を振り、
+	それを俺の方によこす。
+
+@@message{"target":"message"}
+	ベルナルドが俺になにを期待しているのか、薄々と気
+	づいてしまって――喉の奥あたりが、胃液っぽい苦さ
+	で胸苦しくなってきていた。
+
+@@message{"faceFile":"01_fa_gian_3_0_4_0_7_0_0.png","label":"ジャン","voiceFile":"gian_0040.mp3","target":"message"}
+	「なあ、まさか、あんた……。
+	　ベルナルド……」
+
+@@message{"target":"message"}
+	なんと言っていいか……俺が、ムショの中では
+	マリア様の男性経験くらいにタブーになるその
+	“単語”を口にすべきかどうか迷っていると、
+
+@@message{"faceFile":"03_fa_bernardo_2_0_1_0_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0041.mp3","target":"message"}
+	「……その話は、全員がそろってからにしよう」
+
+@@message{"target":"message"}
+	ほほ笑んではいるが、冷たいベルナルドの声が飛んで
+	きて俺は気勢をそがれてしまう。
+
+@@soundfade{"volume":1,"time":1500}
+@@message{"faceFile":"03_fa_bernardo_2_0_1_0_5_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0042.mp3","target":"message"}
+	「それにしても……ハハ、スプーンなしでタマゴを食
+	　うなんて。
+	　何年ぶりだろうな」
+
+@@message{"faceFile":"01_fa_gian_2_0_1_0_6_0_0.png","label":"ジャン","voiceFile":"gian_0041.mp3","target":"message"}
+	「えー。俺、スプーンで卵食ったことなんてねえなあ。
+	　あれって黄身しか食わねえんでしょ」
+
+@@message{"faceFile":"03_fa_bernardo_2_0_1_1_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0043.mp3","target":"message"}
+	「フフ、こんな固茹でのは無理だけどね……。
+	　ん？　ジャンはタマゴ、食べないのかい？」
+
+@@message{"target":"message"}
+	こそっと素早く、タマゴを消え失せたリンゴの代わり
+	にポケットに隠した俺に、ベルナルドが首を傾げていた。
+	俺はウィンクひとつ、
+
+@@message{"faceFile":"01_fa_gian_1_0_1_6_1_0_0.png","label":"ジャン","voiceFile":"gian_0042.mp3","target":"message"}
+	「マジソンはこのへんぬるいから助かるわー。
+	　こいつは、あとで夜食にするサ」
+
+@@message{"target":"message"}
+	なるほど、とベルナルドは言って……。
+	明らかに茹で過ぎの上に、もっと明らかに古いせいで
+	ここまでヘンな臭いがしてくるゆで卵を――
+
+@@message{"target":"message"}
+	もっと有り体に言えば、屁の臭いのするそれを、なに
+	かの苦行に耐えるようにしてかじって飲み下す。
+	……街じゃレストラン通いしてた男にはキツそうだ。
+
+// →[prison00_prologue13:]
+@@sestop{}
+// END

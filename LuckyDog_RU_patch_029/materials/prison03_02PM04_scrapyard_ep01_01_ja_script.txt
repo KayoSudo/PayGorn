@@ -1,0 +1,196 @@
+//シーンID[ prison03_02PM04_scrapyard_ep01_01 ]
+
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant02_rt.png"}
+	……よし、イケるな。
+	俺はコソコソと、なおかつ看守やほかの囚人どもの目
+	を引かないように気をつけながら動き……。
+
+@@message{"target":"message"}
+	労役の作業が行われている広場の東側に、進む。
+	例の幹部会議をぶちあげた、あの材木置場とは別の場所。
+	刑務所の外から鉄道が引かれている広場だ。
+
+@@message{"target":"message"}
+	そこには、塗装が色あせたりすでにサビだらけだった
+	りするスクラップの車が積み上げられ――
+	そのそこかしこに、白黒の子鬼みたいな囚人どもの姿。
+
+@@message{"target":"message"}
+	スクラップをバラして、鉄くずやゴムを取り出す労役
+	の現場に俺は近づく。
+	……おっと、こっちは看守の監視もキビシめか？
+
+@@message{"target":"message"}
+	この作業場を見張っている看守たちは、人数も多い。
+	その上、囚人たちの手には即凶器になるシロモノば
+	かり握られているせいか、警備もピリピリしてる。
+
+@@message{"target":"message"}
+	俺は、ダメ元で――
+	ショットガンを持って警備している看守に近づき、
+	（強い武器持ってる奴のほうが余裕がある、と踏んだ）
+
+@@message{"faceFile":"01_fa_gian_2_0_1_3_4_0_0.png","label":"ジャン","voiceFile":"gian_0381.mp3","target":"message"}
+	「失礼しまっす、すんませーん。
+	　食堂の方で、コッチの人数数えて来いって言われて。
+	　すぐ、すませますんで……」
+
+@@message{"target":"message"}
+	ダメ元で言ってみた俺のでまかせに、その看守は
+	黙ってあごをしゃくり――だが、
+
+@@message{"faceFile":"","label":"看守Ａ","voiceFile":"","target":"message"}
+	「仕事を済ませたら、必ずまたここを通れ。
+	　持ち物の検査をするからな――」
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":1500,"volume":0,"target":"GianStep1"}
+	……っと、なるほど。
+	俺はペコペコと返事をしながら観衆の前を通り、山と
+	積まれたスクラップの中に、進む。
+
+@@message{"target":"message"}
+	そこでは……。
+
+//;SE:金属の分解　アセチレンバーナー
+@@se{"playCount":0,"ambient":false,"id":"syuu1","volume":1,"file":"SE_Ambient_0071.mp3"}
+	どこかの町工場か板金屋のような、金属をバラすとき
+	のけたたましい音、そしてバーナーが鉄を焼き切る音
+	と独特の悪臭が充満していた。
+
+@@message{"target":"message"}
+	俺は、見知った顔を探し――
+
+//;SE:バーナーSE　閃光など演出
+//;イヴァン登場
+
+@@se{"playCount":0,"ambient":false,"id":"burner1","volume":1,"file":"SE_A5_09270.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"syuu1"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni01_center.png"}
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"burner1"}
+	まぶしっ、と思ったら……。
+	いたいた。イヴァンが背中を丸めて、フォードの廃車
+	にバーナーの火花を散らしているのが見える。
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep2","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	俺は、周囲を警戒しながら……。
+	わざとイヴァンの視野に入るようにして、動く。
+
+@@soundfade{"time":250,"volume":0,"target":"GianStep2"}
+	イヴァンは俺に気づくと、閃光ガードを顔から除け、
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_1_0_0_0_1_0.png","label":"イヴァン","voiceFile":"ivan_0121.mp3","target":"message"}
+	「なんだ、てめえかよ。
+	　相変わらずプラプラひまそうにしやがって、クソ」
+
+@@message{"target":"message"}
+	……いきなりご挨拶だが……まあ、イヴァンだから。
+	俺は立てた指をくるりと回し、イヴァンにこの辺りは
+	安全かどうか無言で尋ねる。
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_1_4_0_0.png","label":"イヴァン","voiceFile":"ivan_0122.mp3","target":"message"}
+	「ああ。大丈夫だっつーの。
+	　でけえ声で話さなきゃ平気だ、聞き耳立ててるやつ
+	　はいねえし、周りがこの音だぜ」
+
+@@message{"faceFile":"01_fa_gian_1_0_0_1_3_0_0.png","label":"ジャン","voiceFile":"gian_0382.mp3","target":"message"}
+	「なるほど。……ココ、ウチの兵隊がいねえな。
+	　大丈夫かよ？」
+
+@@message{"faceFile":"06_fa_ivan_3_0_6_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0123.mp3","target":"message"}
+	「ん？　ああ、そりゃなあ」
+
+@@se{"playCount":0,"ambient":false,"id":"simeru1","volume":0.6,"file":"SE_Water_0008.mp3"}
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"simeru1"}
+	イヴァンは手にしていたアセチレンバーナーのバルブ
+	をいくつか閉め、それをスクラップの上にそっと降ろ
+	す。
+
+//;SE:ガス停止　小さいバックファイア
+@@message{"faceFile":"06_fa_ivan_4_0_1_3_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0124.mp3","target":"message"}
+	「こんなカナモノだらけの場所、危なっかしいからな。
+	　コネか資格持ちでもねえ限り、ヤクザもんはやらせ
+	　てもらえねーんだよ」
+
+@@message{"faceFile":"01_fa_gian_2_0_10_4_3_0_0.png","label":"ジャン","voiceFile":"gian_0383.mp3","target":"message"}
+	「なるほど、そりゃハナシすんのに好都合。
+	　……てか、資格、ってなんの？」
+
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_4_0_1_2_6_0_0.png","label":"イヴァン","voiceFile":"ivan_0125.mp3","target":"message"}
+	「ハァ？　なんだ、おめーも能なしのクチかよ。
+	　こういうバーナーやらの技師のことだよ！」
+
+@@message{"faceFile":"01_fa_gian_2_0_0_4_3_0_0.png","label":"ジャン","voiceFile":"gian_0384.mp3","target":"message"}
+	「……へー、そんなのできたんだ。
+	　ヤクザもんのシノギしてんのに、そんなカタギ
+	　の資格持ってるとか、やるじゃん」
+
+@@message{"faceFile":"01_fa_gian_2_0_12_0_6_0_0.png","label":"ジャン","voiceFile":"gian_0385.mp3","target":"message"}
+	「俺なんかなんももってねー。前科くらいか？」
+
+@@image{"file":"06_st_ivan_prison_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	裏表なしに俺が感心した声を出すと、イヴァンは。
+
+@@image{"file":"06_st_ivan_prison_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_4_0_0_0_0_1_0.png","label":"イヴァン","voiceFile":"ivan_0126.mp3","target":"message"}
+	「し、資格ってのは、べつにオベンキョーしたって
+	　ワケじゃねーよタコ。
+	　こーいうのは現場で覚えんだよ、現場！」
+
+@@image{"file":"06_st_ivan_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_3_0_2_1_5_0_0.png","label":"イヴァン","voiceFile":"ivan_0127.mp3","target":"message"}
+	「……ハハ、ケンカやオンナと一緒だ、ぜ？
+	　実戦で経験したやつじゃねえと、いざって時に役に
+	　立たねーからな、フン」
+
+@@message{"target":"message"}
+	……なるほど。
+	ちなみに、今のナルホドはイヴァンのウンチクにでは
+	なく、こいつがけっこうノせやすいコトについて。
+
+@@message{"faceFile":"01_fa_gian_4_0_0_1_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0386.mp3","target":"message"}
+	「しっかし、イヴァンがこの労役に潜り込んでくれた
+	　のは助かるぜ。マジまじ。
+	　このスクラップ、何かに使えそうだし」
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_4_0_1_2_4_0_0.png","label":"イヴァン","voiceFile":"ivan_0128.mp3","target":"message"}
+	「フン、まああのメガネや赤毛どもじゃあ無理だろ。
+	　……ってか――おめえ」
+
+@@message{"target":"message"}
+	イヴァンがそこまで言ったときだった。
+
+// →[prison03_02PM04_scrapyard_ep01_02:]
+@@sestop{}
+// END

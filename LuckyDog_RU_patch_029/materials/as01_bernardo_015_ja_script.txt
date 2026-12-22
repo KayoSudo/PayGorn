@@ -1,0 +1,114 @@
+//シーンID[ as01_bernardo_015 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+//;別カメラ演出
+@@image{"file":"BG10_33_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	シカゴの某ホテル、ラウンジ──。
+
+@@message{"target":"message"}
+	そこに、ＣＲ：５初代カポ、現在は顧問である
+	アレッサンドロ・デル・サルトの姿があった。
+
+@@message{"target":"message"}
+	椅子に座っている彼を取り巻くのは、コリーダ・
+	ネッロの兵隊達だった。
+	１０人を優に超している。
+
+@@message{"target":"message"}
+	それぞれの手には拳銃が握られていた。
+	ラウンジ内に一般の客の姿はない──。
+
+@@sound{"volume":0,"file":"BGM_20.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG10_33_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"13_fa_alex_0_0_0_0_0.png","label":"アレッサンドロ","voiceFile":"alex_0128.mp3","target":"message"}
+	「──これがシカゴの、コリーダ・ネッロの礼儀か？」
+
+@@message{"target":"message"}
+	開かれた場所での、複数の組織の幹部・頭領による
+	会談。だが、会合場所に指定されたこのラウンジに
+	現れたのはコリーダ・ネッロの兵隊達だけだった。
+
+@@message{"faceFile":"13_fa_alex_0_6_0_1_0.png","label":"アレッサンドロ","voiceFile":"alex_0129.mp3","target":"message"}
+	「遠路はるばるデイバンから来たんだぞ、こっちは」
+
+@@message{"target":"message"}
+	包囲され、外部との連絡を絶たれたというのに
+	アレッサンドロは全く動じず、のんびりと首筋
+	を掻いていた。
+
+@@message{"target":"message"}
+	そんなアレッサンドロの様子を鼻白みつつ、
+	エルネストの部下達が嘲る。
+
+@@message{"label":"エルネストの部下１","target":"message"}
+	「──ボスがこちらに戻るまで、あんたにはここで
+	　お楽しみをしておいてもらえという命令でね」
+
+@@message{"faceFile":"","label":"エルネストの部下２","voiceFile":"","target":"message"}
+	「上に部屋を用意した。
+	　──シカゴのオンナはお嫌いか？」
+
+@@message{"faceFile":"13_fa_alex_0_2_0_2_0.png","label":"アレッサンドロ","voiceFile":"alex_0130.mp3","target":"message"}
+	「あいにく俺は、自分で口説き落としたオンナでない
+	　とエレクティヲンしない体質でな」
+
+@@message{"faceFile":"","label":"エルネストの部下２","voiceFile":"","target":"message"}
+	「だったら、おとなしく寝ていてもらいましょうか――」
+
+@@message{"target":"message"}
+	男達が、銃口をアレッサンドロに集中させる。
+
+//;ＳＥ　どかっと殴る音
+
+@@se{"playCount":0,"ambient":false,"id":"Punch_1","volume":0.8,"file":"SE_Action_0007.mp3"}
+@@image{"file":"BG00_02_red_filter02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@screeneffect{"y":15,"type":"star","time":150,"x":15}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@message{"target":"message"}
+	次の瞬間、背後から、男の一人が銃のグリップで
+	アレッサンドロの後頭部をぶん殴った。
+
+@@soundfade{"time":500,"volume":0,"target":"Punch_1"}
+	激しい殴打音──だが、アレッサンドロは倒れない。
+
+@@message{"faceFile":"","label":"エルネストの部下３","voiceFile":"","target":"message"}
+	「なっ……！？」
+
+@@message{"faceFile":"13_fa_alex_0_6_0_3_0.png","label":"アレッサンドロ","voiceFile":"alex_0131.mp3","target":"message"}
+	「──貴様、こんなもんで頭殴られたらどれだけ
+	　痛いかわかってんのか！？」
+
+@@message{"target":"message"}
+	倒れないどころか、恫喝を始めるアレッサンドロ。
+	エルネストの部下達は、このまさかの反応にビクリ
+	と身体を震わせる。
+
+@@se{"playCount":0,"ambient":false,"id":"Alex_Down01","volume":1,"file":"SE_RBSE_0251.mp3"}
+	その時、アレッサンドロの身体が、ぐらりと揺れた。
+
+@@soundfade{"time":500,"volume":0,"target":"Alex_Down01"}
+@@se{"playCount":0,"ambient":false,"id":"Alex_Down02","volume":1,"file":"SE_Action_0008.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@soundfade{"volume":0,"time":1000}
+@@message{"target":"message"}
+	ずるずる、椅子からその巨体が滑り落ち──
+	アレッサンドロはゆっくりと、やっと、昏睡した。
+
+@@soundfade{"time":500,"volume":0,"target":"Alex_Down02"}
+	エルネストの部下達はしばらく、恐ろしげに倒れた男
+	を眺めていた──。
+
+// →[as01_bernardo_016:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

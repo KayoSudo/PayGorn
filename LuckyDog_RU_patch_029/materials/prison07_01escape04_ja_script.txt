@@ -1,0 +1,116 @@
+//シーンID[ prison07_01escape04 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"Riot_Voice01","volume":0,"file":"SE_Ambient_0087.mp3"}
+@@soundfade{"time":1000,"volume":0.05,"target":"Riot_Voice01"}
+//;画面　背景切り替え
+//;背景:刑務所/雑居房（夜、消灯）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"","label":"囚人Ｃ","voiceFile":"","target":"message"}
+	「……兄貴。支度、できました」
+
+@@message{"target":"message"}
+	房の中のギャングたちは、ＧＤの囚人たちは――
+	いつの間にか、邪悪な神の像をまつる密林の土人の
+	ようにその男の周囲を囲んで、いた。
+
+@@message{"target":"message"}
+	ゴンザレスたちに毎日のようになぶられ殴られ、そし
+	てＧＤの囚人たちからも汚物のように忌み嫌われバカ
+	にされ、唾棄されていた、あの男――
+
+@@message{"target":"message"}
+	バクシーは……。
+	怯えて緊張した、そしてうやうやしい声をかけてくる
+	男たちに囲まれたまま、顔もうつむかせたまま――
+
+//;↓半分、覚醒
+@@message{"faceFile":"02_fa_baxy_bad1_0_0_2_0_0_0.png","label":"バクシー","voiceFile":"baxy_0089.mp3","target":"message"}
+	「……たばこ、ォ……くれ」
+
+@@message{"faceFile":"","label":"囚人Ｄ","voiceFile":"","target":"message"}
+	「は……は、はいっ」
+
+@@se{"playCount":0,"ambient":false,"id":"hi","volume":1,"file":"SE_A5_09267.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1000,"volume":0,"target":"hi"}
+@@image{"file":"BG01_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	ＧＤの一人は、慌てて新しいタバコに火をつけると、
+	それを両手で捧げるようにして丸くなったバクシーに
+	差し出す。その煙草を……。
+
+@@sestop{"id":"hi"}
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_1_0_0_0.png","label":"バクシー","voiceFile":"baxy_0090.mp3","target":"message"}
+	「……ハ、ァ……」
+
+@@message{"target":"message"}
+	バクシーの汚れた手が、指が、つまんで――
+	そして、ばらりと垂れ下がって顔を隠している髪の下
+	に、その煙草を持った手が……。
+
+@@message{"target":"message"}
+	火の方を、吸うかのような手つきで、動く。
+	そして……。
+	だらり開いたバクシーの口から、
+
+//;SE:ピチョ
+
+@@se{"playCount":0,"ambient":false,"id":"picyo1","volume":0.3,"file":"SE_A5_13416.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"picyo1"}
+	唾液にまみれた、ぎょっとするほど長い舌が伸びて、
+	そしてその舌の真ん中に――
+	バクシーの手が、煙草の火をねじつける。
+
+@@sestop{"id":"picyo1"}
+//;SE:ジュツ
+
+@@se{"playCount":0,"ambient":false,"id":"yakedo1","volume":0.45,"file":"SE_A5_09278.mp3"}
+@@soundfade{"time":750,"volume":0,"target":"yakedo1"}
+@@image{"file":"BG00_02_red_filter02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG01_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	厭らしい虫のように、長い舌は煙草の火に灼かれて
+	口の中に引っ込み――
+	バクシーの丸まった背中が咳き込んで、
+
+@@sestop{"id":"yakedo1"}
+@@se{"playCount":0,"ambient":false,"id":"museru1","volume":1,"file":"SE_RBSE_0252.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"02_fa_baxy_bad1_0_5_4_0_0_2.png","label":"バクシー","voiceFile":"baxy_0091.mp3","target":"message"}
+	「げほ、ゲッ……！　うげっ、げっ、げええ……」
+
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「…………」
+
+@@soundfade{"time":500,"volume":0,"target":"museru1"}
+@@message{"target":"message"}
+	そして――
+	突然、苦しそうにもがいていたバクシーの身体が、
+	死んでしまったかのようにピタリと動きを止めた。
+
+@@message{"target":"message"}
+	だが。
+	その停止した身体から、声が――
+	どこか、別の場所から響くような声が――
+
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__prison07_01escape04_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+
+// END

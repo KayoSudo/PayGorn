@@ -1,0 +1,381 @@
+//シーンID[ prison05_02PM04_scrapyard_ep03 ]
+//;画面・演出は共通ルートから引き続き
+//;背景:刑務所/スクラップ置場（昼）
+// ▼BG：画像コマンド
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+//;SE:足音　ジャンの靴　ひとり
+
+@@message{"target":"message"}
+	Скрэпъярд… тут полно
+	опасного,
+	и охрана строгая.
+
+@@message{"target":"message"}
+	Но… тут работает
+	моё обычное: «я только
+	с поручением, господа».
+
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@message{"faceFile":"01_fa_gian_2_0_1_3_6_0_0.png","label":"Джан","voiceFile":"gian_0515.mp3","target":"message"}
+	«Господин надзиратель, всегда
+	вам служим~. Меня послали
+	медоборудование проверить».
+
+@@message{"target":"message"}
+	Лицо у него недовольное,
+	и меня с дробовиком
+	прогоняют…
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	Поспешаю к двум
+	господам капо…
+
+@@message{"target":"message"}
+	Хорошо бы найти
+	их сразу~
+
+//;SE:演出　アセチレンバーナーの音、閃光
+//;イヴァン登場
+//;ジュリオ登場
+@@se{"playCount":0,"ambient":false,"id":"Ivan_Burner01","volume":0.7,"file":"SE_A5_09270.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni01_center.png"}
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_5_0_3_1_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0107.mp3","target":"message"}
+	«А… Джан-сан».
+
+@@soundfade{"time":1000,"volume":0,"target":"Ivan_Burner01"}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_2_0_4_0_2_0_0_0.png","label":"Иван","voiceFile":"ivan_0144.mp3","target":"message"}
+	«А? Чего,
+	собачонка?»
+
+@@message{"target":"message"}
+	И оба сразу — нашлись,
+	дорогая моя.
+
+@@message{"target":"message"}
+	Видно, моя милая
+	просьба дошла
+	куда надо.
+
+@@message{"target":"message"}
+	Джулио, видимо,
+	что-то проверяет —
+	ни капли пота,
+
+@@message{"target":"message"}
+	с бумагами,
+	что-то в них
+	записывает…
+
+@@message{"target":"message"}
+	А Иван, с маской
+	от искр в руке,
+	недовольно кривится
+
+@@message{"target":"message"}
+	и смотрит на меня.
+	Всё та же манера.
+
+@@message{"faceFile":"01_fa_gian_2_0_8_0_3_0_0.png","label":"Джан","voiceFile":"gian_0516.mp3","target":"message"}
+	«Йа-а~»
+
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_2_0_4_3_1_0_0_0.png","label":"Иван","voiceFile":"ivan_0145.mp3","target":"message"}
+	«…Тьфу, тебе-то
+	всё легко».
+
+@@message{"faceFile":"06_fa_ivan_2_0_3_0_0_0_0_0.png","label":"Иван","voiceFile":"ivan_0146.mp3","target":"message"}
+	«Ну — что надо?
+	Сегодня работы много,
+	говори короче».
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	А-а, вот почему
+	он такой.
+	Посмотрев на обоих,
+
+@@message{"target":"message"}
+	я чуть наклоняюсь —
+
+@@message{"faceFile":"01_fa_gian_3_0_4_0_0_0_0.png","label":"Джан","voiceFile":"gian_0517.mp3","target":"message"}
+	«У меня к вам просьба.
+	――Очень важная…
+	без неё план не сдвинуть».
+
+@@image{"file":"06_st_ivan_prison_005.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"target":"message"}
+	От моих слов спина
+	Ивана, что сидел
+	развалясь, вздрогнула.
+
+@@message{"target":"message"}
+	А Джулио — как пёс,
+	которому велели ждать.
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"01_fa_gian_3_0_0_0_7_0_0.png","label":"Джан","voiceFile":"gian_0518.mp3","target":"message"}
+	«Отмычки… понимаете?
+	Длинные, прочные
+	штифты или проволока —»
+
+@@message{"faceFile":"01_fa_gian_3_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0519.mp3","target":"message"}
+	«Влезали в скважину
+	и скользили. Штук пять-шесть —
+	и любой замок откроем».
+
+@@message{"faceFile":"01_fa_gian_3_0_4_0_0_0_0.png","label":"Джан","voiceFile":"gian_0520.mp3","target":"message"}
+	«Их я хочу».
+
+@@message{"faceFile":"06_fa_ivan_2_0_5_3_2_1_0_0.png","label":"Иван","voiceFile":"ivan_0147.mp3","target":"message"}
+	«…Чёрт, морока.
+	Такие штифты на воле
+	валяются где угодно».
+
+@@message{"faceFile":"01_fa_gian_2_0_10_0_0_0_0.png","label":"Джан","voiceFile":"gian_0521.mp3","target":"message"}
+	«Но —
+	без них никого
+	не спасти».
+
+@@message{"target":"message"}
+	На мои твёрдые слова
+	Иван щёлкает языком,
+	но —
+
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_4_0_3_4_0_0_0.png","label":"Иван","voiceFile":"ivan_0148.mp3","target":"message"}
+	«Тьфу…! Ладно,
+	понял. Поищу,
+	куда деваться».
+
+@@message{"faceFile":"05_fa_giulio_3_0_1_0_1_0_0.png","label":"Джулио","voiceFile":"giulio_0108.mp3","target":"message"}
+	«…Передать через
+	передачу — опасно.
+	Искать надо в тюрьме —»
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_4_0_1_3_6_0_0.png","label":"Иван","voiceFile":"ivan_0149.mp3","target":"message"}
+	«Ха, эка невидаль.
+	В этом ломе, скажем,
+	разбери карбюратор —»
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_2_1_0_0.png","label":"Иван","voiceFile":"ivan_0150.mp3","target":"message"}
+	«пружину вытянуть
+	и всё… сгодится?»
+
+@@message{"faceFile":"01_fa_gian_2_0_0_0_5_0_0.png","label":"Джан","voiceFile":"gian_0522.mp3","target":"message"}
+	«О-о, вот это дело.
+	Ага, отлично-отлично.
+	Полагаюсь, Иван».
+
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_3_0_6_1_1_0_0.png","label":"Иван","voiceFile":"ivan_0151.mp3","target":"message"}
+	«Заткнись, придётся
+	сделать…!»
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_4_0_1_2_1_0_0.png","label":"Иван","voiceFile":"ivan_0152.mp3","target":"message"}
+	«Ладно… найти — это
+	полдела. Вопрос, как
+	вынести из этой дыры».
+
+@@message{"target":"message"}
+	Верно.
+	Даже если соберут —
+	найдут надзиратели
+
+@@message{"target":"message"}
+	или зэки, и конец,
+	даже хуже.
+
+@@message{"faceFile":"05_fa_giulio_3_0_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0109.mp3","target":"message"}
+	«…Это можно
+	оставить мне?»
+
+@@message{"faceFile":"01_fa_gian_4_0_5_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_0523.mp3","target":"message"}
+	«Э? А. Ага. Если ты
+	сможешь — спасибо…
+	У тебя есть план?»
+
+@@message{"faceFile":"05_fa_giulio_3_0_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0110.mp3","target":"message"}
+	«Спрятать нож в руке
+	куда труднее, чем
+	проволоку. Главное…»
+
+@@message{"faceFile":"05_fa_giulio_2_0_1_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0111.mp3","target":"message"}
+	«Вынести с площадки
+	и в другом месте отдать
+	вам, Джан-сан, верно?»
+
+@@message{"faceFile":"01_fa_gian_2_0_12_4_3_0_0.png","label":"Джан","voiceFile":"gian_0524.mp3","target":"message"}
+	«Ес, ес. Exactly.
+	Тогда прошу —
+	и чтобы не заметили».
+
+@@if{"query":[{"value":1,"name":"Flag_P_Giulio_01","exp":"=="}],"type":"or"}
+//ジュリオON
+@@call{"id":"__prison05_02PM04_scrapyard_ep03_CTRL_SUB_Giulio_ON","clearAfter":false}
+@@else
+//ジュリオOFF
+@@call{"id":"__prison05_02PM04_scrapyard_ep03_CTRL_SUB_Giulio_OFF","clearAfter":false}
+@@endif
+@@message{"target":"message"}
+	Джулио неловко,
+	но улыбается.
+	Похоже, всё пройдёт
+
+@@message{"target":"message"}
+	гладко, и вечная
+	спешка чуть
+	отпускает.
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_2_5_0_0.png","label":"Иван","voiceFile":"ivan_0153.mp3","target":"message"}
+	«Всё, что ли?»
+
+@@message{"faceFile":"01_fa_gian_2_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0525.mp3","target":"message"}
+	«Как всё гладко, а?»
+
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_4_0_1_3_0_0_0.png","label":"Иван","voiceFile":"ivan_0154.mp3","target":"message"}
+	«Тьфу! ――Иди давай,
+	пока можешь.
+	Скоро смена караула».
+
+@@message{"faceFile":"01_fa_gian_1_0_1_5_1_0_0.png","label":"Джан","voiceFile":"gian_0526.mp3","target":"message"}
+	«О, в самый раз.
+	Тогда, господа,
+	полагаюсь на вас~»
+
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"GianStep2","volume":0.75,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	И из свалки… выхожу ――
+	оглядываясь, следя
+	за надзирателями,
+
+@@message{"target":"message"}
+	что дёрганы из-за
+	охраны…
+
+@@soundfade{"time":250,"volume":0,"target":"GianStep2"}
+@@message{"target":"message"}
+	Я нахожу надзирателя,
+	что следит за часами
+	(не тот, что раньше), —
+
+@@message{"target":"message"}
+	и встаю перед ним
+	по стойке, видя, что
+	он не хочет мороки.
+
+@@message{"faceFile":"","label":"Надзиратель 13","voiceFile":"","target":"message"}
+	«А? А-а, чёрт.
+	Подожди-ка —
+	руки вперёд, ноги шире».
+
+//;SE:服をバサバサ
+
+@@se{"playCount":0,"ambient":false,"id":"Guard_Check01","volume":1,"file":"SE_LF_0013.mp3"}
+	Он, с дубинкой
+	и с брезгливым видом,
+	но тщательно
+
+@@message{"target":"message"}
+	обыскивает меня.
+	Проверяет, не спрятал
+	ли металл, трубку.
+
+@@soundfade{"time":500,"volume":0,"target":"Guard_Check01"}
+@@message{"target":"message"}
+	……Фу-ух, чуть
+	не попался.
+	Обыск серьёзный.
+
+@@message{"target":"message"}
+	Спрячь я железную
+	трубку — точно бы
+	нашли.
+
+@@message{"faceFile":"","label":"Надзиратель 13","voiceFile":"","target":"message"}
+	«…Хм, иди обратно».
+
+@@message{"target":"message"}
+	…Мелкая мелочь
+	в карманах и моё
+	богатство в тайном
+
+@@message{"target":"message"}
+	кармашке под штанами,
+	на которое патент
+	я бы взял, —
+
+@@message{"target":"message"}
+	надзиратель
+	не трогает, и меня
+	отпускают.
+
+//;SE:ジャンの足音
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep3","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@message{"target":"message"}
+	Я иду к корпусу,
+	где столовая, —
+
+@@message{"target":"message"}
+	И думаю о следующем
+	ходе.
+
+@@message{"target":"message"}
+	До нового приказа
+	ещё подвигаться
+	или скоро
+
+@@message{"target":"message"}
+	перекличка и меня
+	вернут в камеру…?
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep3"}
+@@soundfade{"volume":0,"time":1000}
+//;↓フラグ処理ちゅうい
+//;P_Giulio_01=ON なら P_Tool_01をON
+//;P_Giulio_01=OFF なら P_Tool_01をランダムでON/OFF
+// →[prison05_03Night:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

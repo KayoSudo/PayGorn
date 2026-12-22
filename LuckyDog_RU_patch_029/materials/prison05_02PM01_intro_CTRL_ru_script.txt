@@ -1,0 +1,11 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"prison05_02PM01_intro"},"global":false}
+// ▼▼[prison05_02PM01_intro]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__prison05_02PM01_intro"}
+// ▽選択肢
+@@select{}
+@@selectlabel{"label":"Столовая","call":"__prison05_02PM02_canteen_ep04_01_CTRL"}
+@@selectlabel{"label":"Столярная мастерская","call":"__prison05_02PM03_woodwork_baksi_ep04_01_CTRL"}
+@@selectlabel{"label":"Свалка металлолома","call":"__prison05_02PM04_scrapyard_ep03_CTRL"}
+@@endselect

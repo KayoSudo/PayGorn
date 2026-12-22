@@ -1,0 +1,162 @@
+//シーンID[ as02_luchino_041 ]
+
+@@sound{"file":"BGM_21.mp3","volume":1}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;場面転換
+//;ＳＥ　足音
+@@se{"id":"GianStep1","volume":1,"file":"SE_A4_04054.mp3","ambient":true,"playCount":0}
+@@image{"y":-14,"file":"BG10_12_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"01_fa_gian_1_1_6_1_6_0_0.png","label":"ジャン","voiceFile":"gian_3666.mp3","target":"message"}
+	「お前ら！　俺を止めるな、カポ命令だ！」
+
+@@message{"faceFile":"01_fa_gian_3_1_6_0_5_0_0.png","label":"ジャン","voiceFile":"gian_3667.mp3","target":"message"}
+	「俺を止めるつもりだった奴、動ける奴、全員ついて
+	　こい！　チャカ忘れんなよ！
+	　カチコミだ！」
+
+@@message{"faceFile":"01_fa_gian_2_1_2_2_7_0_0.png","label":"ジャン","voiceFile":"gian_3668.mp3","target":"message"}
+	「……倉庫を開け、急いで車を回せ！
+	　目指すはデイバンブロンクスの周辺だ！」
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"GianStep1"}
+	足早に歩きながら周囲に告げた命令に、慌てながらも、
+	部下達が次々と後を追ってくる。
+
+@@se{"id":"Engine1","volume":0.6,"file":"SE_Vehicle_0029.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@soundfade{"time":1000,"volume":0,"target":"Engine1"}
+	車止めに出ると、ちょうど、外から帰ってきた地味な
+	フォードが滑り込んでくるところだった。
+
+@@message{"faceFile":"01_fa_gian_3_1_0_0_4_0_0.png","label":"ジャン","voiceFile":"gian_3669.mp3","target":"message"}
+	「……ほんと、俺ってラッキー」
+
+@@se{"id":"Car_Door_Open1","volume":1,"file":"SE_Vehicle_0021.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Car_Door_Open1"}
+@@wait{"time":500,"force":false}
+@@se{"id":"Noru1","volume":1,"file":"SE_LF_0013.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"Noru1"}
+	後部座席を自分で開けて、中に滑り込む。
+
+@@message{"faceFile":"04_fa_luchino_3_1_8_0_1_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0728.mp3","target":"message"}
+	「……ジャン！？　どうした、何が」
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_0_0_0.png","label":"ジャン","voiceFile":"gian_3670.mp3","target":"message"}
+	「住所はココ」
+
+@@se{"id":"Kami1","volume":1,"file":"SE_A6_17468.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":500,"volume":0,"target":"Kami1"}
+	運転手に、紙切れを渡し──俺は、ルキーノに顔を向
+	けた。
+
+@@message{"faceFile":"01_fa_gian_1_1_1_1_0_0_0.png","label":"ジャン","voiceFile":"gian_3671.mp3","target":"message"}
+	「あ。なんか懐かしいな、コレ──」
+
+@@message{"faceFile":"04_fa_luchino_1_1_1_1_0.png","label":"ルキーノ","voiceFile":"luchino_0729.mp3","target":"message"}
+	「なに──」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_2_0_0_0.png","label":"ジャン","voiceFile":"gian_3672.mp3","target":"message"}
+	「多分、鉄火場。
+	　ストレイフがやばい」
+
+@@message{"faceFile":"","label":"運転手","voiceFile":"","target":"message"}
+	「──お急ぎですね！？」
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_4_0_0.png","label":"ジャン","voiceFile":"gian_3673.mp3","target":"message"}
+	「ああ、飛ばしてくれ！」
+
+@@se{"id":"Kasoku1","volume":1,"file":"SE_Vehicle_0028.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":2000,"volume":0,"target":"Kasoku1"}
+@@image{"y":-14,"file":"BG03_45_01.png","flipX":false,"target":"back"}
+@@image{"y":-14,"file":"BG03_45_01_blur.png","flipX":false,"alpha":0.62,"target":"image1"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+	俺達の乗ったフォードは猛スピードで、背後に部下達
+	の車を引き連れて門を飛び出していった。
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+//;駅裏
+
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@se{"id":"Car_Door_Close1","volume":1,"file":"SE_Vehicle_0023.mp3","ambient":false,"playCount":0}
+	目的地の、１ブロック手前で車を降りた。
+
+@@soundfade{"time":250,"volume":0,"target":"Car_Door_Close1"}
+	寂れた通りに、人気は全く無い。
+
+@@message{"target":"message"}
+	足元を、丸まった新聞紙が風に吹かれてガサガサと転
+	がっていった。
+
+@@message{"target":"message"}
+	ストレイフを呼び出した電話の住所──そこは住人が
+	離れて長い気配のする、アパートの建物だった。
+
+@@se{"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0005.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf02_horizontal04_blow.png","reverse":false}
+@@soundfade{"time":1000,"volume":0,"target":"FukusuStep1"}
+	後続の車が到着するのを音だけで確認し、銃を手に握
+	ると──俺達はアパートの中へ突入していった。
+
+//;アパートの中
+//;ＳＥ　銃声（少し遠い）
+
+@@image{"y":-14,"file":"BG10_17_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf04_cylindrical03_hrz.png","reverse":false}
+@@wait{"time":250,"force":false}
+@@se{"id":"Pistol1","volume":0.5,"file":"SE_Weapon_0001.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":50,"preTime":50,"color":-87241524}
+@@soundfade{"time":1500,"volume":0,"target":"Pistol1"}
+	建物の奥から響いた銃声に、一瞬、身体が竦む。
+
+@@message{"faceFile":"01_fa_gian_2_1_10_2_7_2_0.png","label":"ジャン","voiceFile":"gian_3674.mp3","target":"message"}
+	「今の──」
+
+@@message{"faceFile":"04_fa_luchino_5_1_3_0_0_1_0_0.png","label":"ルキーノ","voiceFile":"luchino_0730.mp3","target":"message"}
+	「始まってる──。気を付けろ、ジャン」
+
+@@message{"target":"message"}
+	ルキーノが革の手袋を嵌めている。
+	俺も、ルキーノの部下から渡された手袋に指を入れた。
+
+@@message{"target":"message"}
+	階段室に入ったところで、ギャング然とした薄汚れた
+	服装の男が、死体になって転がっていた。
+
+@@message{"target":"message"}
+	胸に何発か鉛弾を喰らっている。
+	でも、さっきの銃声はもっと上の階からだった。
+
+@@message{"target":"message"}
+	ってことは、この先に──。
+
+//;ＳＥ　銃声
+//;ＳＥ　返す銃声（連続、マシンガン）
+
+@@se{"id":"Pistol2","volume":0.5,"file":"SE_Weapon_0034.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":150,"preTime":100,"color":-36909876}
+@@message{"target":"message"}
+	また銃声。上で、交戦してる──。
+
+@@soundfade{"time":500,"volume":0,"target":"Pistol2"}
+	──ストレイフ、俺達が行くまで、……くそ……！
+
+// →[as02_luchino_042:]
+@@soundfade{"time":500,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

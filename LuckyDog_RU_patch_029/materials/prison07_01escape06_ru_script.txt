@@ -1,0 +1,67 @@
+//シーンID[ prison07_01escape06 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;画面　
+//;背景:刑務所/上階通路（夜、消灯）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":true,"id":"Gian_Step1","volume":0,"file":"SE_Footstep_0025.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Luchino_Step1","volume":0,"file":"SE_Footstep_0017.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Ivan_Step1","volume":0,"file":"SE_Footstep_0013.mp3"}
+@@soundfade{"time":1000,"volume":0.7,"target":"Gian_Step1"}
+@@soundfade{"time":1000,"volume":0.7,"target":"Luchino_Step1"}
+@@soundfade{"time":1000,"volume":0.7,"target":"Ivan_Step1"}
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;ベルナルドのいる階
+//;SE:独房でざわめき騒ぐ主人たち、不穏
+//;SE:急ぎ足の足音、ジャンとルキーノ革靴２、イヴァン１
+@@message{"faceFile":"","label":"Заключённый 71","voiceFile":"","target":"message"}
+	«Э-эй, пожар?.. Пожар же, да? Вонь
+	какая-то, эй!?»
+
+@@message{"faceFile":"","label":"Заключённый 72","voiceFile":"","target":"message"}
+	«Ой, плохо… Плохо дело… Если огонь сюда
+	дойдёт, нам… а-а-а»
+
+@@message{"faceFile":"","label":"Заключённый 73","voiceFile":"","target":"message"}
+	«А-а! Надзиратель, эй, господин
+	надзиратель! Что там… А-а! Постойте,
+	подождите!»
+
+@@message{"target":"message"}
+	Заключённые, запертые в одиночках,
+	бесятся, как звери в клетках, и напуганы.
+	Никто уже не спит.
+
+@@message{"target":"message"}
+	В воздухе явственно пахнет горелым. Если
+	дым дойдёт сюда, всё это шумом не
+	обойдётся.
+
+@@message{"target":"message"}
+	…Так. Самое время.
+
+//;ここまでの騒ぎの中でイヴァン、ルキーノを救出
+//;イヴァンは囚人服、ルキーノは看守服
+//;↓ここのジャンとルキーノ、看守の変装フェイスです
+@@message{"faceFile":"04_fa_luchino_2_4_3_0_0_0_0_1.png","label":"Лукино","voiceFile":"luchino_0152.mp3","target":"message"}
+	«…Хм, наконец-то шум разгорелся»
+
+@@message{"faceFile":"01_fa_gian_2_5_0_0_3_0_0.png","label":"Джан","voiceFile":"gian_0635.mp3","target":"message"}
+	«Ну что ж, надо бы и дядю Бернардо
+	забрать, пока не поздно»
+
+@@message{"target":"message"}
+	Лукино в форме надзирателя едва заметно
+	ухмыляется. Иван, которого мы ведём как
+	конвоируемого, хмуро глядит на шум.
+
+// →[prison07_01escape07:]
+@@soundfade{"time":750,"volume":0,"target":"LoydStep1"}
+@@soundfade{"time":750,"volume":0,"target":"JoshuaStep1"}
+@@soundfade{"time":750,"volume":0,"target":"Ivan_Step1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

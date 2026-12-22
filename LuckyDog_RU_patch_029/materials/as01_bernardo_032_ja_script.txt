@@ -1,0 +1,136 @@
+//シーンID[ as01_bernardo_032 ]
+
+@@sound{"volume":1,"file":"BGM_gt03.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;４日目　夜　反撃の狼煙
+//;別カメラ演出
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	夜のデイバン市街――。
+
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+	歓楽街、そして堅気の市街で、エルネストの部下……
+	コリーダ・ネッロのマフィア達は、抵抗のない中を、
+	好き放題に暴れていた。
+
+@@message{"target":"message"}
+	そこには、実はＣＲ：５役員の私兵も混じっている。
+
+@@message{"target":"message"}
+	幹部会からカポへと集約される、厳密な命令体系。
+	それと関わりない彼らにとって、幹部会が動きを封じられ
+	た現状は、目の上のたんこぶが消えたようなものだった。
+
+@@message{"target":"message"}
+	俺たちの天下だ、我が世の春だと、２種類の男達が
+	気ままにデイバンを荒らす……。
+
+@@message{"target":"message"}
+	そして……。
+
+@@message{"target":"message"}
+	調子づく彼らに向け、牙を向いたのは──
+	デイバンだった。
+
+//;下町
+
+@@message{"target":"message"}
+	シカゴマフィアの１グループは、雑貨店で売上げを巻
+	き上げると、ついでに店中を破壊した上で、外に出た。
+
+@@message{"target":"message"}
+	次へ移動しようと、表に止めていた車に乗り込む。
+	そこへ向け──
+	浮浪児が片手を上げ、駆け寄ってきた。
+
+@@message{"faceFile":"61_fa_gianmarco_0_2_0_0_0.png","label":"ジャンマルコ","voiceFile":"gianmarco_0004.mp3","target":"message"}
+	「なぁなぁ、煙草買っておくれ、サケもあるよ！」
+
+//;ここのヤクザは、イヴァンに殴られた人と同じでお願いします
+//;唾を吐く
+@@message{"faceFile":"","label":"ヤクザ３","voiceFile":"","target":"message"}
+	「あっち行け、クソガキ！　カーッ！」
+
+@@message{"target":"message"}
+	唾を吐かれても、浮浪児はしぶとく愛想笑いで食い下
+	がったが……。
+
+//;ＳＥ　車の扉、バタン
+
+@@se{"playCount":0,"ambient":false,"id":"Car_Door_Close","volume":1,"file":"SE_Vehicle_0023.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Car_Door_Close"}
+	男達は、さっさと車に乗り込んだ。
+
+@@message{"faceFile":"61_fa_gianmarco_0_3_0_1_0.png","label":"ジャンマルコ","voiceFile":"gianmarco_0005.mp3","target":"message"}
+	「そう言わないでさぁ、トスカニーニ一家の倉庫から
+	　カッパらったヤクもあるんだぜ。
+	　もうアイツラ終わりだろ？　なぁニイさん？」
+
+@@message{"faceFile":"","label":"ヤクザ３","voiceFile":"","target":"message"}
+	「……ヤク？　ほほう……」
+
+@@message{"target":"message"}
+	車内、ヤクザ達は顔を見合わせた。
+	頷いて、一人が、座席の窓ガラスを下ろす。
+
+@@message{"faceFile":"","label":"ヤクザ３","voiceFile":"","target":"message"}
+	「おい。ヤクを見せてみろ──」
+
+@@message{"faceFile":"61_fa_gianmarco_0_0_0_0_0.png","label":"ジャンマルコ","voiceFile":"gianmarco_0006.mp3","target":"message"}
+	「あいよぉ！」
+
+@@se{"playCount":0,"ambient":false,"id":"Gasa1","volume":1,"file":"SE_LF_0009.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Pin1","volume":1,"file":"SE_S121-0612.mp3"}
+@@wait{"force":false,"time":250}
+@@soundfade{"time":1500,"volume":0,"target":"Pin1"}
+@@soundfade{"time":1500,"volume":0,"target":"Gasa1"}
+	ジャンマルコは、ぼろい上着の中に手を突っ込んだ。
+	その内側で小さく、何かの弾ける音。
+
+@@message{"faceFile":"61_fa_gianmarco_0_3_0_0_0.png","label":"ジャンマルコ","voiceFile":"gianmarco_0007.mp3","target":"message"}
+	「──これだよ！」
+
+@@se{"playCount":0,"ambient":false,"id":"Nageru1","volume":1,"file":"SE_LF_0013.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@soundfade{"time":1500,"volume":0,"target":"Nageru1"}
+@@message{"target":"message"}
+	女性の拳ほどのそれを、ジャンマルコは隙間から車内
+	に放り込んだ。
+
+@@message{"target":"message"}
+	それは──ピンを抜かれた、手榴弾。
+
+@@se{"playCount":0,"ambient":false,"id":"Step1","volume":1,"file":"SE_S181-18.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@soundfade{"time":1500,"volume":0,"target":"Step1"}
+	すかさず、ジャンマルコは駆け出し、その場から離れ
+	た。
+
+@@message{"faceFile":"","label":"ヤクザ３","voiceFile":"","target":"message"}
+	「な、なにィ！？　だっ……！
+	　死ねやクソガキ、──ヒィィィーッ！！」
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"Bomb1","volume":0.9,"file":"SE_RBSE_0206.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni08_rd.png"}
+//;ＳＥ　篭もった爆発音
+//;画面効果
+// →[as01_bernardo_033:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"Bomb1"}
+@@wait{"force":false,"time":1000}
+@@sestop{}
+// END

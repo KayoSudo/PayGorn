@@ -1,0 +1,306 @@
+//シーンID[ prison05_02PM03_woodwork_baksi_ep04_01 ]
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant02_rt.png"}
+@@message{"target":"message"}
+	Иду быстрым шагом
+	с видом: «Мне поручение
+	дал сам надзиратель».
+
+@@message{"target":"message"}
+	Сначала — вдоль здания,
+	чтобы не бросаться
+	в глаза…
+
+//;SE:ジャンの足音
+
+@@message{"target":"message"}
+	Осторожно иду
+	от места, где виден
+	выход грузовой.
+
+@@message{"target":"message"}
+	Вдали — колонна зэков,
+	которую гонят
+	на площадку,
+
+@@message{"target":"message"}
+	и надзиратели
+	над ней.
+
+@@message{"target":"message"}
+	…Я тихо иду —
+	мимо группы зэков,
+	что ждут приказа,
+
+@@message{"target":"message"}
+	как скот в загоне,
+	на площадке…
+
+@@message{"target":"message"}
+	Решаю смешаться
+	с кучкой «блатных»,
+	что лениво убираются
+
+@@message{"target":"message"}
+	у рукомойников
+	чуть поодаль, и уже
+	оттуда выбрать место.
+
+@@message{"target":"message"}
+	Иду, нащупывая
+	пальцами сигареты
+	в тайнике…
+
+@@message{"target":"message"}
+	……И тут мои глаза,
+	уши, —
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@soundfade{"volume":0,"time":750}
+//;SE:殴る　倒れる　抑えた感じ
+
+@@se{"playCount":0,"ambient":false,"id":"Pri_Punch01","volume":0.65,"file":"SE_Action_0009.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"target":"message"}
+	Глухие, придавленные,
+	но ясные звуки
+	насилия: удары
+
+@@message{"target":"message"}
+	кулаком или коленом
+	по животу — влетают
+	вместе с картиной.
+
+@@soundfade{"time":250,"volume":0,"target":"Pri_Punch01"}
+//;バクシー、部下との打ち合わせを偽装するためリンチを演出
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal04_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"Baxy_Down01","volume":0.5,"file":"SE_Action_0021.mp3"}
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_4_0_0_2.png","label":"Бакши","voiceFile":"baxy_0044.mp3","target":"message"}
+	«Гу… гу-хе, э-э…
+	Хи, хи-и…»
+
+@@soundfade{"time":500,"volume":0,"target":"Baxy_Down01"}
+@@sound{"volume":1,"file":"BGM_22.mp3"}
+//;SE:蹴る
+//;↓バクシー直属の部下、袋叩きにしろという命令を実行
+@@se{"playCount":0,"ambient":false,"id":"PriB_Kick01","volume":0.7,"file":"SE_A5_04108.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«Ты, воняешь, ты!
+	Таракан!»
+
+@@soundfade{"time":250,"volume":0,"target":"PriB_Kick01"}
+@@se{"playCount":0,"ambient":false,"id":"PriB_Kick02","volume":0.7,"file":"SE_A5_04108.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Заключённый C","voiceFile":"","target":"message"}
+	«Бакши-сама, ты нам
+	никто, ни свой,
+	ни чужой.»
+
+@@message{"faceFile":"","label":"Заключённый C","voiceFile":"","target":"message"}
+	«Дерьмо. Ещё раз
+	подойдёшь — руку
+	сломаю».
+
+@@soundfade{"time":250,"volume":0,"target":"PriB_Kick02"}
+@@message{"faceFile":"02_fa_baxy_bad1_0_5_2_0_0_2.png","label":"Бакши","voiceFile":"baxy_0045.mp3","target":"message"}
+	«Хи, хи-и… хи, у-у».
+
+//;SE:蹴る、２～３
+
+@@se{"playCount":0,"ambient":false,"id":"PriC_Kick01","volume":1,"file":"SE_Action_0011.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+	……Оп-па, нехорошее
+	зрелище.
+
+@@soundfade{"time":250,"volume":0,"target":"PriC_Kick01"}
+@@message{"target":"message"}
+	Зэков ведут
+	на площадку.
+	Одна из групп,
+
+@@message{"target":"message"}
+	что ждёт приказа, —
+	вот она:
+
+@@message{"target":"message"}
+	Там сбились
+	гэдэшники, которых
+	«штатские» зэки
+
+@@message{"target":"message"}
+	боятся и обходят
+	стороной. А за спинами,
+	за стеной из тел, —
+
+//;SE:蹴る、２～３
+@@message{"label":"Заключённый C","target":"message"}
+	«…Из-за тебя и нас
+	всех позорят, наркоман
+	несчастный… придурок!»
+
+//;SE:蹴る
+@@se{"playCount":0,"ambient":false,"id":"PriC_Kick02","volume":0.7,"file":"SE_A5_04108.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"02_fa_baxy_bad1_0_5_4_0_0_2.png","label":"Бакши","voiceFile":"baxy_0046.mp3","target":"message"}
+	«…Ге, ге-хе!»
+
+@@soundfade{"time":250,"volume":0,"target":"PriC_Kick02"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	…Тот чокнутый,
+	Бакши. Свои же
+	гэдэшники пинали его
+
+@@message{"target":"message"}
+	сапогами, как старую
+	газету, выброшенную
+	на помойку.
+
+@@message{"target":"message"}
+	Гэдэшники, конечно,
+	привыкли. Скрывшись
+	за стеной из тел,
+
+@@message{"target":"message"}
+	чтобы не видел
+	надзиратель, они
+	избивают беднягу…
+
+@@message{"target":"message"}
+	…Жалко до тошноты.
+	Но поделать нечего.
+	Остановить или спасти —
+
+@@message{"target":"message"}
+	я не могу.
+
+@@message{"target":"message"}
+	…Мне остаётся
+	отвернуться, лишь бы
+	не встретиться
+
+@@message{"target":"message"}
+	с Бакши взглядом.
+	…Не хочу, чтобы
+	гэдэшники меня
+
+@@message{"target":"message"}
+	заметили.
+
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;↓最後はツバを吐きかけた感じで
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«Ха-ха, опять
+	обмочился, мусор.
+	Ты же… кх».
+
+//;↓シケモクの中にメモ
+@@message{"target":"message"}
+	Гэдэшник плюёт
+	в лицо лежащему
+	Бакши, бросает туда
+
+@@message{"target":"message"}
+	докуренную сигарету…
+
+@@se{"playCount":0,"ambient":false,"id":"PriB_Stmp","volume":0.5,"file":"SE_A5_10317.mp3"}
+@@message{"faceFile":"02_fa_baxy_bad1_0_5_3_0_0_2.png","label":"Бакши","voiceFile":"baxy_0047.mp3","target":"message"}
+	«…У, у… ухи…
+	…Хи-ги!»
+
+@@soundfade{"time":250,"volume":0,"target":"PriB_Stmp"}
+	Бакши тянется
+	за ещё горящим
+	бычком — и сапог
+
+@@message{"target":"message"}
+	гангстера придавливает
+	его руку вместе
+	с огнём.
+
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«Ха-ха, соси
+	бычок, если хочется».
+
+//;↓任務終了、バクシーの手にメモを渡しました。
+@@message{"faceFile":"","label":"Заключённый C","voiceFile":"","target":"message"}
+	«…Эй, пошли уже».
+
+@@se{"playCount":0,"ambient":true,"id":"PriB_Step1","volume":0.8,"file":"SE_Footstep_0033.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"PriC_Step2","volume":0.7,"file":"SE_Footstep_0054.mp3"}
+@@message{"target":"message"}
+	Гэдэшники разом
+	теряют интерес
+	к истерзанному
+
+@@message{"target":"message"}
+	Бакши и уходят,
+	оставив его дёргаться,
+	как насекомое.
+
+@@soundfade{"time":500,"volume":0,"target":"PriB_Step1"}
+@@soundfade{"time":250,"volume":0,"target":"PriC_Step2"}
+@@message{"target":"message"}
+	…Ну вот… невыносимо
+	смотреть…
+	Бакши всё ещё сжимает
+
+@@message{"target":"message"}
+	в руке бычок,
+	перепачканный слюной
+	и песком…
+
+@@message{"target":"message"}
+	Он разглядывает
+	эту грязную скрутку,
+	как сирота —
+
+@@message{"target":"message"}
+	рождественское
+	печенье… и бережно
+	суёт в карман.
+
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	Так, плохо.
+
+@@soundfade{"volume":0,"time":1000}
+@@message{"target":"message"}
+	Если я буду слишком
+	долго на это смотреть,
+	заметят и меня.
+
+@@message{"target":"message"}
+	Жалко, но придётся
+	сделать вид, что
+	я не вижу.
+
+
+@@params{"randomFlg":false,"parameter":{"Memo_prison_Flag_P_Baxy_02_prison05_02PM03_woodwork_baksi_ep04_01":"‐${DayPrison}${ActionPrison}Столярная мастерская: наблюдение за Бакши"},"global":false}
+@@message{"target":"message"}
+	…Смешавшись
+	с «блатными», я слежу
+	за площадкой.
+
+@@message{"target":"message"}
+	Может, найдётся
+	что-нибудь годное…
+
+//;ジャンの移動　足音SEなど
+// →[prison05_02PM03_woodwork_baksi_ep04_02:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END
