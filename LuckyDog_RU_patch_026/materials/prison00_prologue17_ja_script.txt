@@ -1,0 +1,142 @@
+//シーンID[ prison00_prologue17 ]
+
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":1,"file":"BGM_gt18.mp3"}
+	……あ、こっち側はウラ手か――
+
+@@message{"target":"message"}
+	……マズイ、俺もかなり動転している。
+	この光景を見て、ようやく思い出した。俺の独房、そ
+	の並びの窓側は、ムショの裏手に当たる場所……。
+
+@@message{"target":"message"}
+	屋外での作業や、囚人の運動などに使われる広場があ
+	る――そこに、資材搬入用の単線鉄道レールと、汽車
+	専用のドでかいゲートが有るのは知っていた。
+
+@@message{"target":"message"}
+	だが、そいつが使われ、動いているのは……。
+	マジソン刑務所暮らしの長い俺でも、初めて見る光景
+	だった。しかも、こんな夜中……。
+
+@@message{"target":"message"}
+	俺の目は、闇の中に出現した機関車の姿に釘付けだっ
+	た……が――腕の力のほうがもう限界だった。
+	仕方なく、シーツを残したまま俺は床に。
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Down","volume":1,"file":"SE_LF_0014.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Gian_TouchDown","volume":0.65,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":6,"type":"shake2small","time":250,"x":6}
+@@wait{"force":false,"time":500}
+//;SE:刑務所内ざわめき、大きめ　騒ぎ
+// ▼内蔵SEコマンドが作動するまで待つ必要あり
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1500,"volume":0.3,"target":"AMB_ZAW01"}
+@@message{"faceFile":"","label":"囚人３","voiceFile":"","target":"message"}
+	「まさか、こんな夜中に移送か！　おい、看守！」
+
+@@soundfade{"time":250,"volume":0,"target":"Gian_Down"}
+@@soundfade{"time":250,"volume":0,"target":"Gian_TouchDown"}
+	囚人の野郎どもの騒ぎが、不安からくる騒動が大きく
+	なってきていた。
+
+@@message{"target":"message"}
+	……やべえ、暴動になるぞ――
+
+@@message{"target":"message"}
+	俺はしびれた腕をさすりながら……次第に闇に慣れて
+	きた目で、周囲を伺う。
+	鉄格子の向こう、通廊を挟んだ独房の並びに――
+
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@se{"playCount":0,"ambient":false,"id":"Truck01","volume":0.4,"file":"SE_Vehicle_0037.mp3"}
+@@message{"target":"message"}
+	囚人どもが、鉄格子にしがみついて叫んでいるのが
+	見える、その叫びが聞こえる。
+	その騒ぎの向こうから――別の、何かの騒音。
+
+@@message{"faceFile":"","label":"囚人４","voiceFile":"","target":"message"}
+	「トラックが……車が入ってきてるぞ」
+
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	トラック？
+	なら、さっき俺が見た列車は……？
+
+@@message{"target":"message"}
+	俺は腕の筋肉を酷使し、もう一度、シーツをよじ
+	登って窓枠にしがみつく。
+	そこから見えたものは――
+
+@@soundfade{"time":750,"volume":0,"target":"AMB_ZAW01"}
+@@soundfade{"time":750,"volume":0,"target":"Truck01"}
+@@se{"playCount":0,"ambient":false,"id":"Guard_Whistle01","volume":0.3,"file":"SE_B3_17586.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+	鉄路の待機線で停まった機関車、そして箱型の貨車か
+	らぞろぞろと、家畜のように降ろされる男たち、だっ
+	た。
+
+@@sestop{"id":"AMB_ZAW01"}
+@@sestop{"id":"Truck01"}
+@@soundfade{"time":250,"volume":0,"target":"Guard_Whistle01"}
+@@se{"playCount":0,"ambient":false,"id":"Guard_Whistle02","volume":0.3,"file":"SE_B3_17587.mp3"}
+	どいつもこいつも、薄汚れた囚人服。しかも、服の模
+	様が違うのが混じっているということは――別の州の、
+	どこかの刑務所から大量輸送されてきた連中だった。
+
+@@message{"target":"message"}
+	そいつらが……やはり、ショットガンを持った看守た
+	ちに見張られながら――看守たちのホイッスルと怒声、
+	そして銃把で殴られながら、整列させられていた。
+
+@@soundfade{"time":500,"volume":0,"target":"Guard_Whistle02"}
+	……鎖をつけてねえ……
+
+@@message{"target":"message"}
+	裁判所、そして拘置所から送られてくる囚人はたいて
+	い手錠と鎖でつながれて刑務所に送られてくる。
+	だが、あの新入り共は全員、手ぶらだった。
+
+//;SE:機関車、蒸気　鉄の大型ゲートが動く
+
+@@se{"playCount":0,"ambient":false,"id":"Steam01","volume":0.25,"file":"SE_S291-70.mp3"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":2000,"volume":0,"target":"Steam01"}
+@@screeneffect{"y":6,"type":"shake2small","time":250,"x":6}
+	……クソ、もう手が疲れてきやがった……根性なし。
+	俺は、機関車をムショの中に入れたまま閉まろうとし
+	ている、機械式の巨大な鉄のゲートの方を見る。
+
+@@se{"playCount":0,"ambient":false,"id":"Gate_Close01","volume":0.6,"file":"SE_A5_07207.mp3"}
+	線路が伸びている外の世界を、ゆっくり遮断してゆく
+	そのどす黒い、巨大な鉄の板――
+	俺が夢のなかで聞いた音は、こいつの動く音……。
+
+@@soundfade{"time":2500,"volume":0,"target":"Gate_Close01"}
+@@soundfade{"volume":0,"time":1500}
+	――そのとき、だった。
+
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__prison00_prologue17_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+// END

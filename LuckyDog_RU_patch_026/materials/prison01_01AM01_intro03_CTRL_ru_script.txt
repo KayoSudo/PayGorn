@@ -1,0 +1,13 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"prison01_01AM01_intro03"},"global":false}
+// ▼▼[prison01_01AM01_intro03]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__prison01_01AM01_intro03"}
+// ▽選択肢
+@@select{"leading":8}
+@@selectlabel{"label":"Бернардо","call":"__prison01_01AM02_bernardo_ep01_CTRL"}
+@@selectlabel{"label":"Лукино","call":"__prison01_01AM03_luchino_ep01_CTRL"}
+@@selectlabel{"label":"Иван","call":"__prison01_01AM05_ivan_ep01_CTRL"}
+@@selectlabel{"label":"Заключённый","call":"__prison01_01AM04_giulio_ep01_CTRL"}
+@@selectlabel{"label":"Надзиратель","call":"__prison01_01AM06_guard_ep01_CTRL"}
+@@endselect

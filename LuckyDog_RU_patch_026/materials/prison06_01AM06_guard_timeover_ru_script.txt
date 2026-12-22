@@ -1,0 +1,92 @@
+//シーンID[ prison06_01AM06_guard_timeover ]
+//;▽　※監獄編　トンネルの存在がバレるバッドエンド　前振りパート
+//;画面・演出は共通ルートから引き続き
+//;背景:刑務所/１階通路（昼）
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@sound{"volume":0,"file":"BGM_03.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:ざわめき静か　遠めの時報ベル
+@@message{"faceFile":"","label":"Надзиратель 11","voiceFile":"","target":"message"}
+	«М? А, это ты…
+	Эй, стоять»
+
+@@message{"target":"message"}
+	…Плохо. Дурное
+	предчувствие. Я попал
+	под руку надзирателю,
+
+@@message{"target":"message"}
+	который явно искал,
+	кому бы свалить
+	работу поскучнее…
+
+@@message{"faceFile":"","label":"Надзиратель 11","voiceFile":"","target":"message"}
+	«Ты же был холлманом?
+	Отлично. Рабочих рук
+	не хватает, поможешь»
+
+@@message{"target":"message"}
+	…Сказать «нет» тут было
+	нельзя — это было видно
+	по нему. Так же точно,
+
+@@message{"target":"message"}
+	как и то, что «лёгкая
+	работа» не будет
+	лёгкой.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@wait{"force":false,"time":500}
+//;画面切り替え
+//;背景:刑務所/死体安置所（昼）
+// ▼BG：画像コマンド
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG01_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@message{"target":"message"}
+	…В общем, этот надзиратель
+	послал меня в мертвецкую,
+	где воняет так, что отбивает
+
+@@message{"target":"message"}
+	и нос, и глаза,
+	и всё до лёгких…
+
+@@message{"target":"message"}
+	…Там тела лежали
+	без мешков: я укладывал
+	их в мешки, чтобы можно
+
+@@message{"target":"message"}
+	было вывозить,
+	и обливал карболкой.
+
+@@message{"target":"message"}
+	На эту тяжёлую
+	сволочную работу
+	ушёл весь день…
+
+@@message{"target":"message"}
+	…Плохо.
+	…План поехал по швам.
+	…Если так пойдёт и дальше —
+
+@@message{"target":"message"}
+	всё это станет
+	большой ставкой. Слишком
+	большой…
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// →[prison06_01AM99_badend_timeover:]
+// END

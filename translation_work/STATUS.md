@@ -1,3 +1,17 @@
+# as01_bernardo 005–025 COMPLETED — build 026 BUILT AND VERIFIED
+
+Build 026 pipeline done: `make_build_026.py` → `build_patch_026.py` → `build_026_report.json`; `make_verify_026.py` → `verify_patch_026.py` → **All final regression checks passed.**; `LuckyDog_RU_patch_026.zip` written (6 877 111 bytes, sha256 `7df546bc70afbae29109a2e30b2ac6c6b064bcaa31e72ba720efdcaba582699c` — recorded in README_HANDOVER_RU.md). `runtime_tested_026 = false` — not run in game.
+Scope of this pass: as01_bernardo 005–025 (21 scenes, **1013 blocks / 1292 screens / 497 voiced**), JSON suffix `*_ru_026.json` (per-pass convention; keeps verify-025 glob at 40). Cumulative: **8927 / 13451 / 3046**; 245 modified sections, 1622 untouched, 233 scene_statistics. Continuing translations: continuations 257 blocks / 292 screens.
+`check_layout_025.py` → 0 issues (glob now covers `prison07_*_ru_025`, `as01_bernardo_*_ru_025` and `as01_bernardo_*_ru_026` — keep extending when suffixes are added).
+Labels added (make_build_026/make_verify_026): ウェイター/ボーイ → Официант/Мальчик; アル → Алвин; エルネスト → Эрнесто; エルネストの部下１–３ → Подчинённый Эрнесто 1–3; ザネリ → Дзанни; ナスターシャ → Настасья; ボンドーネ → Бондоне; ヤクザ１–４ → Бандит 1–4; 役員私兵１–２ → Частник 1–2; 重役１–３ → Член правления 1–3; ＣＲ：５役員１–２ → Член правления CR:5 1–2. All digit keys via `chr(0xFF10+i)`; `ＣＲ：５` fully wide. label_map values unique (global assert).
+PROJECT-WIDE UNIFICATION applied this pass (old shipped sections included, patch_025 rebuilt): Дэйван→Дайван ×8 (as01_001/002/004, escape21), Рокуэлл→Роквелл ×3 (escape04/05), 役員→«член правления» forms in 13 files (советник kept; 幹部会→«Совет»), 財務局→Казначейство ×5 (incl. 025 b33 rewrite). Patch_025 materials/ZIP regenerated after these fixes.
+as01 controllers 005–026_CTRL unchanged byte-identical (chain `debug+call+call`); bodies 005–025 carry NO params/if/call/select events; RouteName «ベルナルド：アフター» stays Japanese (standing rule). Reading chain linear 004→005→…→025→026_CTRL (026 untranslated); no MemPart in 005–025; reading doc ends with «Эпилог Бернардо переведён до сцены 025…».
+Terms (full list in translation_style.md §Сборка 026): Мулен, Колледа Нелло, Эрнесто Бонго, Капоне, Алькатрас, Роквелл, Biancomangiare (Latin), ГД, Кисайдо, Дзанни, Настасья, CR:5, капо Дельмонте, оберут, Бетти Грэйбл, Хампти-Дампти, Греголетти, Джованни, Алессандро, Барни, Бондоне, Ольтрани, дель Сарто, капо Фиори, дань, Бюро; омерта/Коза Ностра Cyrillic (italian_notes Дополнение 026); no Cazzo/Cavolo in 005–025.
+Fixed during verification: 019 b37 stray CJK «添ёт» → «своё и без лишних проблем»; fused-word typos 007 b8 / 013 («правленияи» → «членами правления»); Cyrillic-lookalike contamination in docs (style/README Japanese terms rebuilt via codepoint maps — typing kana by hand keeps producing Cyrillic н/р/а/ф lookalikes; ALWAYS scan for kana+Cyrillic mixes).
+Remaining: as01_bernardo 026–049 (~957 blocks, incl `_049_MemPart`), __prison99_clear_CTRL scene, everything after; next build 027. Runtime testing of 021–026 still pending user feedback (only 004 wide profile approved).
+
+---
+
 # Day 7 + as01_001–004 COMPLETED — build 025 BUILT AND VERIFIED
 
 Build 025 pipeline done: `make_build_025.py` → `build_patch_025.py` → `build_025_report.json`; `make_verify_025.py` → `verify_patch_025.py` → **All final regression checks passed.**; `LuckyDog_RU_patch_025.zip` written (sha256 recorded in README_HANDOVER_RU.md). `runtime_tested_025 = false` — not run in game.

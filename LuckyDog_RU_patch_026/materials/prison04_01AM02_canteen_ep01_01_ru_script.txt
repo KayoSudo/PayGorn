@@ -1,0 +1,218 @@
+//シーンID[ prison04_01AM02_canteen_ep01_01 ]
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+//;画面・演出は共通ルートから引き続き
+//;背景:刑務所/中央通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@message{"target":"message"}
+	Ничего не поделаешь.
+	Избегать их или использовать —
+	в любом случае стоит
+
+@@message{"target":"message"}
+	разведать, что творится
+	у этих гадов.
+
+//;SE:ざわめき静か　遠めの時報ベル
+@@se{"playCount":0,"ambient":false,"id":"GianStep00","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"GianStep00"}
+@@message{"target":"message"}
+	За углом прохода
+	виден вход в столовую.
+	Останавливаюсь…
+
+@@message{"target":"message"}
+	Нет. Сам застыл.
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Чёрт. Сейчас-то
+	начал нервничать?
+	По правде, струхнул.
+
+@@message{"target":"message"}
+	Но делать нечего.
+	Надо идти.
+
+@@message{"target":"message"}
+	Связаться с шайкой Гонсалеса,
+	которая здесь угнездилась.
+	Как-нибудь выкрутиться,
+
+@@message{"target":"message"}
+	втереться в доверие.
+
+//――そうして……俺の最強の切り札、８番房の
+//地下トンネルがどうなっているのかを探る。
+//まだ使えるのかを確かめる。
+@@message{"target":"message"}
+	Выяснить, не стал ли
+	мой козырь — карта, которую
+	я считаю козырной, —
+
+@@message{"target":"message"}
+	пустышкой…
+
+@@message{"target":"message"}
+	Иначе эта игра
+	уже проиграна.
+	Проклятье. Куда ни плюнь —
+
+@@message{"target":"message"}
+	дрянные шансы.
+
+@@message{"target":"message"}
+	Ругаюсь сквозь зубы
+	и украдкой
+	поглядываю на столовую.
+
+@@message{"target":"message"}
+	Первое препятствие —
+	стена бандитов.
+	Хоть лебезить, хоть ещё что,
+
+@@message{"target":"message"}
+	но надо добиться,
+	чтобы меня пропустили.
+
+@@message{"target":"message"}
+	А там — главная горилла
+	на этой куче дерьма.
+	Гонсалес.
+
+@@message{"target":"message"}
+	Хоть ботинки ему целуй,
+	но в доверие вотрись…
+
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"Заключённый 42","voiceFile":"","target":"message"}
+	«Твою мать, блядь!
+	Который час-то?
+	Нам давно пора сменяться!»
+
+@@message{"faceFile":"","label":"Заключённый 43","voiceFile":"","target":"message"}
+	«Босса всё равно нет.
+	Пойдём внутрь, выпьем.
+	Да ну её, такую работу».
+
+@@message{"faceFile":"","label":"Заключённый 42","voiceFile":"","target":"message"}
+	«На хрена вообще караул?
+	Во всей тюрьме уже
+	ни у кого яиц не хватит
+
+@@message{"faceFile":"","label":"Заключённый 42","voiceFile":"","target":"message"}
+	против нас вякнуть».
+
+@@message{"target":"message"}
+	Караульные совсем раскисли.
+	Тупо ржут,
+	сыплют руганью…
+
+@@message{"target":"message"}
+	Погодите. Босса нет?..
+
+@@message{"target":"message"}
+	В каком смысле?
+	Желудок покалывает,
+	а я пытаюсь сообразить…
+
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"","label":"Заключённый 42","voiceFile":"","target":"message"}
+	«Эй, лысый!
+	Ты, ты!
+	А ну сюда!»
+
+@@soundfade{"volume":0.5,"time":500}
+@@message{"target":"message"}
+	Что?!
+	Заметили меня
+	за углом?!
+
+@@layervisible{"visible":true,"id":"message"}
+@@soundfade{"volume":1,"time":1000}
+@@message{"target":"message"}
+	Нет, вроде не меня.
+	По крайней мере,
+	я не лысый.
+
+//
+@@message{"faceFile":"29_fa_bob_0_0_0_1_1.png","label":"Боб","voiceFile":"bob_0012.mp3","target":"message"}
+	«Д-да!.. Чего, брат?»
+
+@@message{"target":"message"}
+	Этот… Вчера в столовой…
+	Из прихвостней…
+
+@@message{"faceFile":"","label":"Заключённый 42","voiceFile":"","target":"message"}
+	«Ты, говно,
+	кто тебе брат?
+	Лампочка лысая!»
+
+@@message{"faceFile":"29_fa_bob_0_1_2_3_1.png","label":"Боб","voiceFile":"bob_0013.mp3","target":"message"}
+	«И-и!.. П-простите!»
+
+@@message{"faceFile":"","label":"Заключённый 43","voiceFile":"","target":"message"}
+	«Лысый, мы отдохнём пока.
+	Ты тут покарауль вход.
+	До возвращения босса
+
+@@message{"faceFile":"","label":"Заключённый 43","voiceFile":"","target":"message"}
+	никого не впускать!»
+
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"29_fa_bob_0_4_0_1_1.png","label":"Боб","voiceFile":"bob_0014.mp3","target":"message"}
+	«Д-да! Всё понял! Само собой.
+	Даже собаку не пропущу!»
+
+@@message{"target":"message"}
+	До того мелкая сошка,
+	что и по имени не зовут.
+	Кланяется бандитам,
+
+@@message{"target":"message"}
+	а те даже не глядят
+	на его лысину.
+	Уходят вглубь столовой.
+
+@@message{"target":"message"}
+	О?
+	Неплохая карта пришла?
+
+@@message{"target":"message"}
+	У входа остался
+	один-единственный часовой.
+	Жалкий лысый мужичонка.
+
+@@message{"target":"message"}
+	Попался!
+	Шлю воздушный поцелуй
+	своей удаче.
+
+@@message{"faceFile":"29_fa_bob_0_1_3_2_1.png","label":"Боб","voiceFile":"bob_0015.mp3","target":"message"}
+	«…Суки. Возомнили о себе, мать вашу.
+	Да я бы вас, если всерьёз…»
+
+@@message{"target":"message"}
+	Лысый огрызается
+	и ругается. Но тихонько —
+	чтобы бандиты внутри
+
+@@message{"target":"message"}
+	ни за что не услышали.
+	Кулаками после драки машет.
+
+@@message{"target":"message"}
+	Ага. Вот ты какой.
+	С таким будет несложно.
+
+// →[prison04_01AM02_canteen_ep01_02:]
+@@sestop{}
+// END

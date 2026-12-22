@@ -1,0 +1,191 @@
+//シーンID[ prison07_01escape99_badend_hit ]
+// escape22 の次
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_08_04_blur_in_right.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni01_center.png"}
+//;収監中にバクシーとのふれあいがないと、なんとなく撃たれて死亡
+//;SE:ダダッ　駆け出すジャン、ダッシュの数歩
+//;演出　～ジャンの背後から、バクシーが散弾発砲、派手に
+//;SE:～バクシーのショットガン　ショック演出？
+//;画面とSE　～OOB弾、壁とライトに着弾粉砕
+//;↓突然の衝撃、ガラスの破片
+@@soundfade{"volume":0,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Shotgun1","volume":1,"file":"SE_Weapon_0045.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Gian_RUN"}
+@@wait{"force":false,"time":50}
+@@se{"playCount":0,"ambient":false,"id":"barin1","volume":0.25,"file":"SE_Action_0004.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"gusa1","volume":1,"file":"SE_ld1_00080.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"gusa2","volume":1,"file":"SE_A5_13416.mp3"}
+@@image{"file":"BG01_08_04_blur_in_right.png","y":-14,"flipX":false,"target":"back"}
+@@image{"x":664,"y":-14,"file":"BG01_08_04_bokeh8px.png","alpha":0.6,"flipX":false,"target":"image1"}
+@@image{"target":"EFF1","alpha":0.3,"y":-14,"flipX":false,"file":"BG00_02_red.png"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"label":"Джан","voiceFile":"gian_0698.mp3","target":"message"}
+	«У-ва!? Гх, а...!!»
+
+@@soundfade{"time":750,"volume":0,"target":"Shotgun1"}
+@@soundfade{"time":750,"volume":0,"target":"barin1"}
+@@soundfade{"time":750,"volume":0,"target":"gusa1"}
+@@soundfade{"time":750,"volume":0,"target":"gusa2"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"label":"Джан","voiceFile":"gian_0699.mp3","target":"message"}
+	«…! Ггх...!!»
+
+@@message{"target":"message"}
+	…Перед
+	глазами
+
+@@message{"target":"message"}
+	на
+	миг
+	всё
+
+@@message{"target":"message"}
+	стало
+	алым.
+
+@@se{"playCount":0,"ambient":false,"id":"GianDown","volume":1,"file":"SE_A5_10317.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@wait{"force":false,"time":500}
+//;SE:ぶっ倒れる　血の音がビシャア
+//;↓最後の息を吐いて死亡
+@@image{"file":"BG01_08_04_dead.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"BG01_08_04_deadend_eff1.png"}
+@@image{"target":"EFF2","alpha":0.25,"y":-14,"flipX":false,"file":"BG00_02_red.png"}
+@@image{"target":"EFF3","alpha":0.8,"y":-14,"flipX":false,"file":"BG01_08_04_deadend_eff2.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF4"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@effect{"wait":false,"patterns":[{"pattern":"move","easeType":"easeOut","time":1500,"ease":"Cubic","params":{"$y":12,"$x":8}},{"pattern":"move","easeType":"easeIn","time":1500,"ease":"Cubic","params":{"$y":-12,"$x":-8}},{"pattern":"move","easeType":"easeOut","time":1500,"ease":"Cubic","params":{"$y":-12,"$x":-8}},{"pattern":"move","easeType":"easeIn","time":1500,"ease":"Cubic","params":{"$y":12,"$x":8}}],"id":"UC_moveLoop","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"EFF1"}
+@@wait{"force":false,"time":500}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF4"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	…Грохот...
+
+@@message{"target":"message"}
+	выстрел...
+	агония.........
+
+@@se{"playCount":0,"ambient":false,"id":"GianBlood","volume":1,"file":"SE_RBSE_1320.mp3"}
+@@message{"label":"Джан","voiceFile":"gian_0700.mp3","target":"message"}
+	«…Гх... тф……»
+
+@@message{"target":"message"}
+	…Что……
+
+@@message{"target":"message"}
+	это……………
+
+@@soundfade{"time":500,"volume":0,"target":"GianDown"}
+@@soundfade{"time":500,"volume":0,"target":"GianBlood"}
+//;演出　画面がブレ、回転？　かすれてゆがんでゆく？
+//;↓次記のバクシーたちのセリフ、少し遠くでエコー風など？
+//;ジャンがもう死んでしまっているので、別の世界っぽく……
+@@message{"label":"Бакши","voiceFile":"baxy_0218.mp3","target":"message"}
+	«Ха-ха, ха-а!!
+	О, попал~.
+	Метко~. Я молодец~!»
+
+@@message{"target":"message"}
+	…Безумный
+	хохот………………
+
+@@message{"target":"message"}
+	…
+
+@@message{"target":"message"}
+	…Копоть
+	пожара,
+	вонь,
+
+@@message{"target":"message"}
+	жара.........
+	Это...
+
+@@message{"target":"message"}
+	…А,
+	это
+	моя
+
+@@message{"target":"message"}
+	кровь.........
+	…Кровь…
+	…
+
+//;SE:鉄パイプをガチャン　落ちる薬莢
+@@message{"label":"Бакши","voiceFile":"baxy_0219.mp3","target":"message"}
+	«Так. Что это.
+	Он мешкал — я
+	взорвал голову. Ладно.»
+
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«—Брат,
+	поспешим.
+
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	Туннель
+	там.»
+
+@@message{"label":"Бакши","voiceFile":"baxy_0220.mp3","target":"message"}
+	«Ага. —Идём. В
+	этой вонючей норе
+	дел нет. Уж который...»
+
+//;バクシーたちが集団で進む
+@@se{"playCount":0,"ambient":true,"id":"BaksiStep","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"GangStep","volume":1,"file":"SE_Footstep_0058.mp3"}
+@@message{"label":"Бакши","voiceFile":"baxy_0221.mp3","target":"message"}
+	«—Старший ждёт,
+	пар из лысой
+	головы идёт.»
+
+@@soundfade{"time":2000,"volume":0,"target":"BaksiStep"}
+@@soundfade{"time":2000,"volume":0,"target":"GangStep"}
+@@layervisible{"visible":false,"id":"message"}
+//　BlackOutとBlackOut_REVには同一のマトリクスを書くこと
+@@effect{"wait":true,"patterns":[{"pattern":"colorMatrix","easeType":"easeInOut","time":3000,"ease":"Circular","params":{"matrix":[0,0,0,0,-255,0,0,0,0,-255,0,0,0,0,-255,0,0,0,1,0]}}],"id":"UC_BlackOut","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@soundfade{"time":500,"volume":0,"target":"BaksiStep"}
+@@soundfade{"time":500,"volume":0,"target":"GangStep"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	…Было
+	темно.........
+
+@@message{"target":"message"}
+	…Боли
+	нет.........
+
+@@message{"target":"message"}
+	Где я,
+	где…………
+
+@@message{"target":"message"}
+	…Из
+	горла
+
+@@message{"target":"message"}
+	медленно
+	выходит
+	воздух...
+
+@@message{"target":"message"}
+	…
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF4"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@effectcommand{"command":"commandStop","id":"UC_moveLoop"}
+@@effectcommand{"command":"commandStop","id":"UC_BlackOut"}
+//　BlackOutとBlackOut_REVには同一のマトリクスを書くこと
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"pattern":"colorMatrix","time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]}}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+//;演出　スイッチが切れる　一瞬で真っ暗？
+//;ここまで
+// →[GameEnd:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

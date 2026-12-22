@@ -1,0 +1,170 @@
+//シーンID[ prison01_02PM02_bernardo_ep02 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	この状況に、とびきり参った顔してる俺の兄貴分が
+	アタマに浮かぶ。
+	様子見がてらチョイと顔出してみるか。
+
+@@message{"target":"message"}
+	看守やホールマンどもの注意を引かないよう、便所
+	にでも行くようなそぶりで、通路に出た……。
+
+//;背景:刑務所/中央通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+//;SE:足音
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+	俺は、長期囚＆凶悪犯が収監されている上階の独房へ
+	と足を運び……通廊に満ちている、野郎どもが放つ悪
+	臭、ムショの空気の中でハナを使う。
+
+//▼１回めの行動で種火持ってきてるかどうかで、テキスト変化
+@@if{"query":[{"value":"1","name":"TextControl_Bernardo_EP01","exp":"=="},{"value":"1","name":"TextControl_Luchino_EP01","exp":"=="}],"type":"or"}
+//すでに持ってる
+@@message{"target":"message"}
+	俺は、種火のコヨリをくるくる回しながら、タバコの
+	煙の臭いがしない通廊を進む。
+@@else
+//本日はじめての種火
+@@message{"target":"message"}
+	俺は、隠し場所から持ってきた種火のコヨリをくるく
+	る回しながら、タバコの煙の臭いがしない通廊を進む。
+@@endif
+//▲
+
+@@soundfade{"time":1000,"volume":0,"target":"GianStep1"}
+@@message{"target":"message"}
+	……まだ、ほかのホールマンはこの階で商売をしてい
+	ない。
+
+@@message{"target":"message"}
+	……一番新入りのホールマンの俺は、他のホールマン
+	のショバで商売する訳にはいかないが――
+	この階は、誰も商売をしてない空隙地帯だった。
+
+@@message{"target":"message"}
+	これはありがたい。
+	このスキマの理由は、すぐに思いつく。
+
+@@message{"target":"message"}
+	――労役を免除され、ちょっとした労働の代わりに
+	特権が与えられるホールマンは、他の囚人たちから
+	は怨嗟と羨望の両方を向けられる商売だ。
+
+@@message{"target":"message"}
+	……マフィアの幹部クラスや凶悪犯がうじゃうじゃ
+	いるこのフロアで、あんまりツラを覚えられたくな
+	いのはとてもよくわかる。
+
+@@message{"faceFile":"01_fa_gian_2_0_8_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0111.mp3","target":"message"}
+	「えー、右や左の旦那サンがた。一服したくねえか？」
+
+@@message{"target":"message"}
+	俺は、種火を売って独房のあいだを進む。
+	通廊に、枯れ草をいぶしたみたいな配給煙草の
+	ケムリの臭いが広がる中――
+
+@@message{"faceFile":"03_fa_bernardo_1_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0060.mp3","target":"message"}
+	「やあ。こっちもひとつもらえるかな、兄弟」
+
+@@message{"faceFile":"01_fa_gian_1_0_1_5_1_0_0.png","label":"ジャン","voiceFile":"gian_0112.mp3","target":"message"}
+	「オーケイ。
+	　どんなレディのキスよりお熱いのをどーぞ」
+
+@@message{"target":"message"}
+	俺はベルナルドの独房の前で、鉄格子をあいだに
+	挟んでプロメテウスのごとく火を交わし合う。
+	……ベルナルドの表情は――浮かない。
+
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"03_fa_bernardo_2_0_1_2_2_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0061.mp3","target":"message"}
+	「今日、労役の時にね――
+	　俺は書類仕事が出来ると申請してみたんだ。
+	　どうやら明日からは少し楽ができそうだよ」
+
+@@message{"faceFile":"01_fa_gian_1_0_0_0_3_0_0.png","label":"ジャン","voiceFile":"gian_0113.mp3","target":"message"}
+	「なるほど。看守ども、自分の名前が書けるかどうか
+	　もあやしい連中が大半だからなー。
+	　……ったく、仕切りがミスだらけでいやになるぜ」
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_1_4_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0062.mp3","target":"message"}
+	「そのときに、少し嗅ぎまわってみるよ。
+	　……ここに搬入された囚人どもの内訳が気になる。
+	　まさか、全員カタギじゃないだろうしね」
+
+@@message{"target":"message"}
+	……？　という顔をした俺に、ベルナルドはいつもの
+	自信が少し戻った顔で、そして声を低くし、
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_0_4_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0063.mp3","target":"message"}
+	「新入りどもの中に、どれくらいギャングが……。
+	　俺たちと敵対している連中が混じっているか、気に
+	　なる。ＧＤの連中が増えると、厄介だ――」
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0064.mp3","target":"message"}
+	「もしかしたら、他の刑務所で火事か暴動でもあって、
+	　そこの囚人が移されてきたのかもしれないが。
+	　……どっちにしろ、計画に支障が出る――」
+
+@@message{"target":"message"}
+	シケモクになった煙草を俺によこしたベルナルドは、
+	なにか考えこむようにして視線を落とす。
+	俺は、少し長居し過ぎた独房の前で周囲を見……。
+
+@@message{"faceFile":"01_fa_gian_1_0_1_1_3_0_0.png","label":"ジャン","voiceFile":"gian_0114.mp3","target":"message"}
+	「さて、そろそろヤバイかな。
+	　……また来るぜ、ベルナルド。
+	　今日はもう無理だけどネ」
+
+@@image{"file":"03_st_bernardo_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"03_fa_bernardo_1_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0065.mp3","target":"message"}
+	「ああ。俺の方は上手くやるさ――
+	　なにかあったら、すぐに伝えさせる」
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0115.mp3","target":"message"}
+	「チャオ」
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep2","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	俺は、小さな火がぽっぽっとまたたいている種火を回
+	しながらその場を離れ、他の囚人に火を売りに行く。
+
+@@soundfade{"time":1500,"volume":0,"target":"GianStep2"}
+@@soundfade{"volume":0,"time":1500}
+	……ベルナルドの方でも、収穫はなかったか……。
+	まあ、この現状じゃ仕方がない。
+	……っと、やばい、俺も食堂に戻らないと。
+
+@@message{"target":"message"}
+	仕事でミスってホールマンをクビになったりしたら
+	それこそ手詰まりだ。今は……。
+	あの野獣の下で、まじめに労働するのがお利口だ。
+
+@@message{"target":"message"}
+	俺は急ぎ足で、ホールマンたちがたむろしている食堂
+	の方へと向かった。
+
+//;ここまで
+// →[prison01_03Night:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

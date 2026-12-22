@@ -1,0 +1,101 @@
+// 回想パート
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+@@message{"faceFile":"01_fa_gian_1_0_0_3_1_0_0.png","label":"Джан","voiceFile":"gian_0057.mp3","target":"message"}
+	«А… Точно. Яйцо, яйцо!»
+
+@@se{"playCount":0,"ambient":false,"id":"Search_Egg","volume":0.7,"file":"SE_LF_0010.mp3"}
+@@message{"target":"message"}
+	Вдруг вспоминаю.
+	Проверяю, не смотрят ли
+	ни зэки напротив, ни надзиратели.
+
+@@message{"target":"message"}
+	И достаю из-за подушки сокровище —
+	припрятанное варёное яйцо.
+
+@@soundfade{"time":250,"volume":0,"target":"Search_Egg"}
+	При таком голоде
+	даже одно яйцо…
+
+@@se{"playCount":0,"ambient":false,"id":"Egg_Leak","volume":1,"file":"SE_Eros_0028.mp3"}
+//;EV▽▽▽
+//;bad_ev001
+@@message{"faceFile":"01_fa_gian_3_0_4_2_1_0_0.png","label":"Джан","voiceFile":"gian_0058.mp3","target":"message"}
+	«М-м? У… Это ещё что?»
+
+@@soundfade{"time":250,"volume":0,"target":"Egg_Leak"}
+	Под подушкой треснуло, что ли?..
+	По скорлупе идёт трещина.
+
+@@message{"target":"message"}
+	Из неё на пальцы сочится
+	что-то липкое,
+	похожее на гной…
+
+@@sestop{"id":"Search_Egg"}
+@@sestop{"id":"Egg_Leak"}
+@@se{"playCount":0,"ambient":false,"id":"AMB_EggDown","volume":0,"file":"SE_A5_15462.mp3"}
+@@soundfade{"time":1000,"volume":0.25,"target":"AMB_EggDown"}
+@@message{"faceFile":"01_fa_gian_1_0_8_4_3_1_0.png","label":"Джан","voiceFile":"gian_0059.mp3","target":"message"}
+	«Уэ?! С-сырое?!.. А?..»
+
+@@message{"target":"message"}
+	Почему?
+	Откуда сырое яйцо?
+	Остальные ведь точно ели варёные!..
+
+@@message{"target":"message"}
+	И воняет-то как!..
+
+@@message{"target":"message"}
+	Тухлое?..
+
+@@image{"file":"bad_ev001_prison00_prologue20_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+//01_fa_gian_1_0_8_4_3_1_0.png
+@@message{"label":"Джан","voiceFile":"gian_0060.mp3","target":"message"}
+	«А… Фу!..»
+
+@@message{"target":"message"}
+	От моих рук несёт,
+	как из самого мерзкого
+	общественного сортира.
+
+@@message{"target":"message"}
+	Я невольно роняю яйцо…
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"bad_ev001_prison00_prologue20_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"bad_ev001_prison00_prologue20_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"bad_ev001_prison00_prologue20_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+// ▼OPムービー前の黒画面
+@@se{"playCount":0,"ambient":false,"id":"Egg_Crush","volume":1,"file":"SE_badegg_start.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf05_circle01.png"}
+@@soundfade{"time":500,"volume":0,"target":"Egg_Crush"}
+@@soundfade{"time":1000,"volume":0,"target":"AMB_EggDown"}
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+// END

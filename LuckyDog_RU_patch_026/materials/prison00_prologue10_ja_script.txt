@@ -1,0 +1,118 @@
+//シーンID[ prison00_prologue10 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;SE:男たちのざわめき
+//;背景:刑務所/中央通路（朝）
+
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	もしかして、ウチの組もうだめなんじゃねー……？
+
+@@message{"target":"message"}
+	俺は、絶対に口に出せない独りごとを心で呟きながら
+	歩き――
+
+@@message{"target":"message"}
+	お仲間のイタリア系も、その俺たちと敵対してる
+	ギャング系のやつらもごっちゃになってる通路を
+	進み……。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"GianStep"}
+@@wait{"force":false,"time":500}
+//;背景:刑務所/運動場（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+	メシを食ったんで、起きたばっかりなのに気だるい眠
+	気がまたぶり返してきた。
+	煙草を吸いたいけど、ここじゃマッチがもったいない。
+
+@@message{"target":"message"}
+	お部屋に……自分の独房に戻ればシーツの切れっ端で
+	こしらえた種火がある。煙草に火をつけるだけならそ
+	のほうが経済的だ。マッチは煙草より貴重品……。
+
+@@message{"target":"message"}
+	俺は、ポケットの中の重みに気づいて――頬がゆるむ。
+	ベルナルドたちが揃って残した、あのリンゴの切り身
+	が３つも、ポケットの中に入っていたのだ。
+
+@@message{"target":"message"}
+	……外の世界、シャバじゃ、皆さん稼ぎのいい幹部だ
+	もの。こんな茶色くなったリンゴなんて食べませんわ
+	よねー。役得役得。このオタカラは……。
+
+@@message{"target":"message"}
+	早めにひとつ食っちまうってのもいいし、密造酒やっ
+	てるやつに取引持ちかけるのもいい。
+	久々に、ボイラー室で本物のコーヒー飲むのもアリ。
+
+@@message{"target":"message"}
+	シモン爺さんに渡しても、あんまり欲しいものもない。
+	てか、あの爺さんのシノギも最近はショボイ。
+	まあ、そりゃそうか。本人は事情通ぶってるケド。
+
+@@message{"target":"message"}
+	……あと半年。
+
+@@message{"target":"message"}
+	俺は、ロイドと話していたことを思い出し――
+	そして、ついさっきのベルナルドたちの、ヒラの俺に
+	は重すぎる組織の話も思い出す。
+
+@@message{"target":"message"}
+	……もしかして、ベルナルドは俺に“なにか”を期待
+	しているのかもしれないけど……どうなんだろう。
+
+@@message{"target":"message"}
+	幹部サマが全員、檻の中。
+	もしギャング共との抗争になったら、勝ち目は……？
+	そもそも、ボスまでパクられたり殺られたりしたら。
+
+@@message{"target":"message"}
+	――その時点で、組織は、ＣＲ：５はスーパーの紙袋よ
+	り簡単に、ぺしゃんこになっちまうだろう。
+	それは、ヒラの兵隊の俺でもわかるし。
+
+@@message{"target":"message"}
+	良くしてくれた爺様方や、街の知り合いのことが気に
+	ならないと言ったらウソになるが……。
+	――いまの俺に、何が出来るってーのさ、ねえ。
+
+@@message{"target":"message"}
+	組織や、デイバンの未来とか。
+	今の俺には縁のない、遠い世界の話さあね。
+	――ああ、だるい……眠い。
+
+@@message{"target":"message"}
+	俺は、思い切ってマッチを１本無駄にして、
+
+//;SE:タバコに火
+
+@@se{"playCount":0,"ambient":false,"id":"Match","volume":1,"file":"SE_A5_09267.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@soundfade{"time":1000,"volume":0,"target":"Match"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf05_circle01.png"}
+	煙草に、火をつける。配給品の枯草つめたような煙草
+	でも、煙が目とカラダにしみる。うめえ。
+
+@@message{"target":"message"}
+	……青い空に、薄い煙が揺れて昇って、消えてゆく。
+
+@@message{"target":"message"}
+	……煙が昇って、消えるのが速い。
+	……もう秋でございますねえ。早いもんだ。
+	……あと半年か――
+
+//;暗転
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+// →[prison00_prologue11:]
+@@sestop{}
+// END

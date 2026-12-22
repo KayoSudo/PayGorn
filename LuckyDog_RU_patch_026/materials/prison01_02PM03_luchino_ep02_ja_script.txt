@@ -1,0 +1,232 @@
+//シーンID[ prison01_02PM03_luchino_ep02 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+//;背景:刑務所/中央通路（昼）
+// ▼BG：画像コマンド
+@@message{"target":"message"}
+	……。
+
+@@message{"target":"message"}
+	イザってときに頼りになりそうな、あの幹部サマの
+	様子でも見てくっか――。
+	こんな状況だ、俺の顔を売り込んでおいて損はない。
+
+@@message{"target":"message"}
+	看守やホールマンどもの注意を引かないように、なる
+	べくダラダラ、ゆっくりその場を離れた……。
+
+//;背景:刑務所/中央通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+//;SE:足音
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	俺は、長期囚＆凶悪犯が収監されている上階の独房へ
+	と足を運び……通廊に満ちている、野郎どもが放つ悪
+	臭、ムショの空気の中でハナを使う。
+
+//▼１回めの行動で種火持ってきてるかどうかで、テキスト変化
+@@if{"query":[{"value":"1","name":"TextControl_Bernardo_EP01","exp":"=="},{"value":"1","name":"TextControl_Luchino_EP01","exp":"=="}],"type":"or"}
+//すでに持ってる
+@@message{"target":"message"}
+	俺は、種火のコヨリをくるくる回しながら、タバコの
+	煙の臭いがしない通廊を進む。
+@@else
+//本日はじめての種火
+@@message{"target":"message"}
+	俺は、隠し場所から持ってきた種火のコヨリをくるく
+	る回しながら、タバコの煙の臭いがしない通廊を進む。
+@@endif
+//▲
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@message{"target":"message"}
+	……一番新入りのホールマンの俺は、他のホールマン
+	のショバで商売する訳にはいかないが――
+	この階は、誰も商売をしてない空隙地帯だった。
+
+@@message{"target":"message"}
+	これはありがたい。
+	このスキマの理由は、すぐに思いつく。
+
+@@message{"target":"message"}
+	――労役を免除され、ちょっとした労働の代わりに特
+	権が与えられるホールマンは、他の囚人たちからは恨
+	まれ羨望される商売だ。
+
+@@message{"target":"message"}
+	……マフィアの幹部クラスや凶悪犯がうじゃうじゃい
+	るこのフロアで、あんまりツラを覚えられたくないの
+	はとてもよくわかる。
+
+@@message{"faceFile":"01_fa_gian_1_0_1_1_2_0_0.png","label":"ジャン","voiceFile":"gian_0116.mp3","target":"message"}
+	「お疲れさんです、旦那さん方。イップクいかが～？」
+
+@@message{"target":"message"}
+	俺は、種火を売って独房のあいだを進む。
+	通廊に、枯れ草をいぶしたみたいな配給煙草の
+	ケムリの臭いが広がる中――
+
+@@message{"faceFile":"04_fa_luchino_1_0_1_0_0.png","label":"ルキーノ","voiceFile":"luchino_0030.mp3","target":"message"}
+	「ん？　ジャン……おまえ、なにしてるんだ？」
+
+@@message{"target":"message"}
+	火を売って歩いていた俺に、独房のひとつからいぶか
+	しそうな声が飛んできた。
+	ああ、そっちだったか――ルキーノ発見。
+
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_2_0_12_0_4_0_0.png","label":"ジャン","voiceFile":"gian_0117.mp3","target":"message"}
+	「なにもナニも。
+	　火ぃ、売ってんだよう。ホールマンだし俺」
+
+@@image{"file":"04_st_luchino_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_4_0_1_0_2_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0031.mp3","target":"message"}
+	「なるほど、意外に上手く立ちまわってるんだな。
+	　それで、何か……情報は？」
+
+@@message{"target":"message"}
+	……ソレを、その情報を探しに来たんだけどなー。
+	また空振りか、と内心がっかりする俺の前で、この幹
+	部サマは私物の高級なシガリロ葉巻に火を……。
+
+//;SE:マッチで火
+@@se{"playCount":0,"ambient":false,"id":"hi","volume":1,"file":"SE_A5_09267.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1000,"volume":0,"target":"hi"}
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"04_st_luchino_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_2_0_1_2_4_0_0.png","label":"ジャン","voiceFile":"gian_0118.mp3","target":"message"}
+	「わ、あ。あー。もったいねえ」
+
+@@sestop{"id":"hi"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;↓ふう、は煙草を一服した雰囲気で
+@@message{"faceFile":"04_fa_luchino_2_0_4_0_2_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0032.mp3","target":"message"}
+	「ん？　……ふうーっ、なにがだ」
+
+@@message{"target":"message"}
+	ルキーノは、これも私物の紙マッチで火をつけると
+	あっさりそいつを吹き消して……しまう。
+
+@@message{"target":"message"}
+	煙草よりマッチのほうが貴重だと――
+	……このハデなライオンに言っても？？で終わりなん
+	だろうなあ……。ていうか。
+
+@@message{"target":"message"}
+	ホント、ムショは合わなさそうな男だ……。
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_3_0_0_0.png","label":"ジャン","voiceFile":"gian_0119.mp3","target":"message"}
+	「なんでもね、ッス。
+	　……今日、弁護士と面会できたり……した？」
+
+@@image{"file":"04_st_luchino_prison_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_2_0_4_2_2_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0033.mp3","target":"message"}
+	「出来てたら、まっさきにお前に言ってるよ。
+	　カーヴォロ、今日は一日、汚い木材やドラム缶を
+	　運ばされて終わっちまった。最悪だぞ」
+
+@@message{"target":"message"}
+	とは言っても、まったく疲れていなさそうなこの
+	マッチョは、数口で半ばまで灰になってしまった
+	葉巻を忌々しそうに鉄格子にネジつけて消した。
+
+@@message{"target":"message"}
+	……独房の並ぶ通廊に、ホワンとしそうなほどに甘く
+	いい香りのシガリロの残り香が流れる。
+	いくつもの囚人の目が、ぎらついてこちらを見ていた。
+
+@@message{"target":"message"}
+	……あちゃー、やっぱり目立つな、このライオンは。
+
+@@message{"faceFile":"01_fa_gian_1_0_0_5_5_0_0.png","label":"ジャン","voiceFile":"gian_0120.mp3","target":"message"}
+	「……あんまり、高価い煙草、プカプカしねえほうが
+	　いいよ、あんた……いや、その、叔父貴。
+	　ヘタすっと、リンチ食らってかっぱらわれるぜ」
+
+@@image{"file":"04_st_luchino_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_2_0_2_2_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0034.mp3","target":"message"}
+	「ハハッ、俺をリンチか。
+	　ここのしょぼい野良犬どもが、この俺をか？」
+
+@@message{"target":"message"}
+	このマッチョ、自信満々だが……いやわかるけど。
+	でも、たとえ英雄王コナンでもムショの中じゃ……。
+	ちょっと油断したら、袋叩きにされるのになあ。
+
+//;↓叔父貴、と呼び慣れてなく、ついあんた、と……。
+@@message{"faceFile":"01_fa_gian_3_0_3_0_3_0_0.png","label":"ジャン","voiceFile":"gian_0121.mp3","target":"message"}
+	「……もしかしたら、新入りの囚人どもの中にＧＤの
+	　チンピラがたっぷり紛れ込んでるかも、ね。
+	　あんた……叔父貴だって、背中には目、ついてないだろ」
+
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_4_0_1_0_3_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0035.mp3","target":"message"}
+	「ふん……。わかった、ムショのプロからの忠告、か。
+	　ありがたく聞いておくよ」
+
+@@message{"faceFile":"01_fa_gian_2_0_0_0_6_0_0.png","label":"ジャン","voiceFile":"gian_0122.mp3","target":"message"}
+	「……助かりますわ、叔父貴。
+	　――おっと、少し長居し過ぎた」
+
+@@image{"file":"04_st_luchino_prison_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_1_0_1_0_0.png","label":"ルキーノ","voiceFile":"luchino_0036.mp3","target":"message"}
+	「待てよ、この――カーヴォロ。
+	　……叔父貴、ってのはやめろ。
+	　お前にそう言われると、なんか……気色悪い」
+
+@@message{"faceFile":"01_fa_gian_1_0_1_5_0_0_0.png","label":"ジャン","voiceFile":"gian_0123.mp3","target":"message"}
+	「マアひどい。……了解です、コマンダンテ」
+
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_5_0_3_2_3_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0037.mp3","target":"message"}
+	「ふん。まあ、それに……そのうち、な」
+
+@@message{"target":"message"}
+	？という顔をしている俺に、ルキーノは眠そうな顔ま
+	でして、しっしと俺に手を振った。
+
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	……なんというか、横柄なやつ。
+	……いや、こっちは下っ端で、ルキーノは兄貴分なわけ
+	だからコレでも充分に優しくしてもらってはいるのだが。
+
+@@message{"target":"message"}
+	……しっかし、ほんとムショの似合わねえ男だ……。
+
+@@soundfade{"volume":0,"time":1500}
+	おっと。
+	そろそろ食堂でホールマンの仕事に戻らねえと。
+	俺は、通廊をぐるり回って食堂へと急いだ。
+
+//;ここまで
+// →[prison01_03Night:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

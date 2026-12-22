@@ -1,0 +1,28 @@
+//シーンID[ prison06_01AM03_checkpoint ]
+//　この演出パートが呼び出される前に
+//　ココへ来るか、時間切れへ飛ばすか処理される。
+//　このシーンは分岐後の処理　__prison06_01AM03_checkpoint_CTRL_SUB　に呼び出される。
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@sound{"volume":0,"file":"BGM_03.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	さて、と。
+
+@@params{"randomFlg":false,"parameter":{"ActionPrison":"行動１／"},"global":false}
+//;行き先判定
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[prison06_01AM06_guard_timeover:＜P_Tool_01 == OFF and P_Baxy_01 == OFF＞]
+//;ゲームオーバーコース回避なら選択肢
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[prison06_01AM04_woodwork_ep04_pickingtool:＜木工作業場:P_Tool_01 == ON or P_Baxy_01 == ON:P_Tool_01 == ON＞]
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[prison06_01AM04_woodwork_ep05:＜木工作業場:P_Tool_01 == ON or P_Baxy_01 == ON:P_Tool_01 == OFF＞]
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[prison06_01AM05_scrapyard_ep04:＜スクラップ置場:P_Tool_01 == ON or P_Baxy_01 == ON:P_Baxy_01 == ON＞]
+// →[prison06_01AM05_scrapyard_ep05:＜スクラップ置場:P_Tool_01 == ON or P_Baxy_01 == ON:P_Baxy_01 == OFF＞]
+// END

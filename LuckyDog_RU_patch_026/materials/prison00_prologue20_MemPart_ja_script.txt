@@ -1,0 +1,89 @@
+// 回想パート
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+@@message{"faceFile":"01_fa_gian_1_0_0_3_1_0_0.png","label":"ジャン","voiceFile":"gian_0057.mp3","target":"message"}
+	「……。あ、そうだ、タマゴ、たまご」
+
+@@se{"playCount":0,"ambient":false,"id":"Search_Egg","volume":0.7,"file":"SE_LF_0010.mp3"}
+@@message{"target":"message"}
+	不意に、思い出して……俺は、向かいの房の囚人や看
+	守の目がないのを確かめ、マクラの陰からオタカラを――
+	隠しておいたゆで卵をとりだす。
+
+@@soundfade{"time":250,"volume":0,"target":"Search_Egg"}
+	こいつ一個でも、いまの腹ペコには――
+
+@@se{"playCount":0,"ambient":false,"id":"Egg_Leak","volume":1,"file":"SE_Eros_0028.mp3"}
+//;EV▽▽▽
+//;bad_ev001
+@@message{"faceFile":"01_fa_gian_3_0_4_2_1_0_0.png","label":"ジャン","voiceFile":"gian_0058.mp3","target":"message"}
+	「……ん？　う……なんじゃ、こら」
+
+@@soundfade{"time":250,"volume":0,"target":"Egg_Leak"}
+	……？　マクラの下で、割れてしまったのか……。
+	タマゴの殻には、ヒビが入っていた。そしてそこから、
+	指にねばつく膿みたいなものが、にじみ……。
+
+@@sestop{"id":"Search_Egg"}
+@@sestop{"id":"Egg_Leak"}
+@@se{"playCount":0,"ambient":false,"id":"AMB_EggDown","volume":0,"file":"SE_A5_15462.mp3"}
+@@soundfade{"time":1000,"volume":0.25,"target":"AMB_EggDown"}
+@@message{"faceFile":"01_fa_gian_1_0_8_4_3_1_0.png","label":"ジャン","voiceFile":"gian_0059.mp3","target":"message"}
+	「う、うえ！？　な、ナマああ？　……っ？」
+
+@@message{"target":"message"}
+	なんで？
+	なんで、生の卵が……他のやつが食ってたのは、
+	間違い無くゆで卵だったのに……？？
+
+@@message{"target":"message"}
+	しかも、これ臭え……！？
+
+@@message{"target":"message"}
+	――腐って……？？
+
+@@image{"file":"bad_ev001_prison00_prologue20_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+//01_fa_gian_1_0_8_4_3_1_0.png
+@@message{"label":"ジャン","voiceFile":"gian_0060.mp3","target":"message"}
+	「あ、うわ……！」
+
+@@message{"target":"message"}
+	最悪の公衆便所のような悪臭が、俺の手元から漂って
+	きていた。
+	俺はおもわず、その卵を落っことして――
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"bad_ev001_prison00_prologue20_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"bad_ev001_prison00_prologue20_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"bad_ev001_prison00_prologue20_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+// ▼OPムービー前の黒画面
+@@se{"playCount":0,"ambient":false,"id":"Egg_Crush","volume":1,"file":"SE_badegg_start.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf05_circle01.png"}
+@@soundfade{"time":500,"volume":0,"target":"Egg_Crush"}
+@@soundfade{"time":1000,"volume":0,"target":"AMB_EggDown"}
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+// END
