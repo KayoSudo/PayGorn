@@ -1,0 +1,486 @@
+//シーンID[ as03_giulio_003 ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"Beach01","volume":0,"file":"SE_Ambient_0080.mp3"}
+@@soundfade{"volume":0.35,"target":"Beach01"}
+//;シーン切り替え　～１０００キロ離れたフロリダのシーンへ
+＃シーン２　フロリダで休養中の顧問ヴェスプッチ、ルキーノとイヴァン
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.6,"y":-14,"flipX":false,"file":"BG50_01_03.png"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+//;背景/フロリダ観光地市街/夜景/（あんまり出ないので海岸でも）
+@@message{"target":"message"}
+	Флорида, Майами, Корал-Гейблз.
+
+@@message{"target":"message"}
+	Крайний юг США ── но климат тёплый,
+
+@@message{"target":"message"}
+	и одинаково зимой и летом ──
+
+@@message{"target":"message"}
+	оживлённый курорт, место отдыха.
+
+@@message{"target":"message"}
+	Вдоль побережья ── отели, гавани,
+
+@@message{"target":"message"}
+	киоски, рестораны в ряд.
+
+@@message{"target":"message"}
+	Трасса №1 ── вдоль берега через Майами.
+
+@@message{"target":"message"}
+	── Вдали от шума ── Корал-стрит.
+
+@@message{"target":"message"}
+	Вдоль той улицы тянется канал,
+
+@@message{"target":"message"}
+	обсаженный пальмами.
+
+@@message{"target":"message"}
+	Там, с лучших времён работая,
+
+@@message{"target":"message"}
+	стояла гостиница «Сансет».
+
+//;背景/ホテル・サンセット/ラウンジ・バー
+//;演出　しっとり系音楽
+
+@@image{"file":"BG10_35_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	Из окон бара отеля «Сансет» ──
+
+@@message{"target":"message"}
+	виден недавно готовый сад ──
+
+@@message{"target":"message"}
+	«Венецианский бассейн».
+
+@@message{"target":"message"}
+	И конечно, его чувственный ночной вид──
+
+@@message{"target":"message"}
+	Но на сад сквозь дымчатое стекло
+
+@@message{"target":"message"}
+	смотрит не романтик ── трое мужчин,
+
+@@message{"target":"message"}
+	далёких от романтики.
+
+@@soundfade{"time":500,"volume":0,"target":"Beach01"}
+@@sound{"volume":0,"file":"BGM_bad20.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@layervisible{"visible":false,"id":"message"}
+//;SE:グラスからから　氷
+//;コンシリエーレ:顧問。目上の階級。
+@@se{"playCount":0,"ambient":false,"id":"ice1","volume":0.7,"file":"SE_A6_04094.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_3_1_6_1_0_0_0.png","label":"Иван","voiceFile":"ivan_0618.mp3","target":"message"}
+	«……Э-э. Советник, ещё что-нибудь пьёте?»
+
+@@soundfade{"time":750,"volume":0,"target":"ice1"}
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0025.mp3","target":"message"}
+	«Конечно. Ещё даже сумерки, а не вечер.
+	И, Иван. Гости уже ушли.
+	Зови, как обычно, ── задница чешется»
+
+@@message{"faceFile":"06_fa_ivan_4_1_2_3_6_0_0.png","label":"Иван","voiceFile":"ivan_0619.mp3","target":"message"}
+	«Ха, из вежливости ── а в ответ вот это.
+	Понял, старик.
+	Опять дайкири?»
+
+@@message{"faceFile":"35_fa_vesp_0_1_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0026.mp3","target":"message"}
+	«Ага, клади сахара ── чтоб на дне оставался.
+	Дайкири без сахара ── и то, что должно стоять,
+	не встанет»
+
+//;↓ルキーノはヴェスプッチの直属ではないので、敬称のまま
+//;コンシリエーレ、と呼ぶ形でお願いいたします
+@@message{"faceFile":"04_fa_luchino_1_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0772.mp3","target":"message"}
+	«Ха-ха-ха, рад, что вы здоровы, советник.
+	── Иван, мне тоже ещё.
+	Замороженный дайкири, модный нынче»
+
+@@message{"faceFile":"06_fa_ivan_2_1_3_3_3_0_0_0.png","label":"Иван","voiceFile":"ivan_0620.mp3","target":"message"}
+	«Фак, заказы у вас мелочные.
+	……Грейпфрутовый был, да?
+	Та знаменитая писательница смеётся, чёрт»
+
+//;SE:氷からころ　シェイカーの音
+@@message{"target":"message"}
+	Трое мужчин отдыхают в этом баре.
+
+@@message{"target":"message"}
+	Один ── как хозяин места, основательно
+
+@@message{"target":"message"}
+	расположившийся старик,
+
+@@message{"target":"message"}
+	крепкого сложения.
+
+@@message{"target":"message"}
+	Другой молодой ── в щегольском костюме,
+
+@@message{"target":"message"}
+	крупный мужчина с рыжими волосами,
+
+@@message{"target":"message"}
+	тело тренированное спортом.
+
+@@message{"target":"message"}
+	Третий ── рукава рубашки закатав……
+
+@@message{"target":"message"}
+	иногда сыплют английским сленгом, ──
+
+@@message{"target":"message"}
+	но ловкой рукой ── шейкер, стаканы,
+
+@@message{"target":"message"}
+	бутылки ── молодой человек.
+
+@@message{"target":"message"}
+	Совсем не похожие трое ── но──
+
+@@message{"target":"message"}
+	Все они ── важные люди CR:5, мафии,
+
+@@message{"target":"message"}
+	гнездящейся в Дайване, штат Нью-Джерси,
+
+@@message{"target":"message"}
+	далеко отсюда.
+
+@@message{"target":"message"}
+	Старик ── советник и старейшина ──
+
+@@message{"target":"message"}
+	дон Веспуччи.
+
+@@message{"target":"message"}
+	А ещё ── капо CR:5 Лукино Греголетти
+
+@@message{"target":"message"}
+	и капо Иван Фиоре.
+
+@@message{"target":"message"}
+	Эти мужчины ── в приятно охлаждённом
+
+@@message{"target":"message"}
+	кондиционером воздухе……
+
+@@layervisible{"visible":false,"id":"message"}
+//;SE:乾杯のグラス　軽めお上品
+@@se{"playCount":0,"ambient":false,"id":"Kanpai1","volume":1,"file":"SE_Kitchen_0005.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"35_fa_vesp_0_1_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0027.mp3","target":"message"}
+	«Вы хорошо добрались»
+
+@@soundfade{"time":500,"volume":0,"target":"Kanpai1"}
+@@message{"faceFile":"04_fa_luchino_2_1_2_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0773.mp3","target":"message"}
+	«Нет, благодаря вам.
+	Мы тоже впервые за долгое время расправим крылья.
+	И к тому же ── лучшее море Флориды, лучший отель»
+
+@@message{"faceFile":"06_fa_ivan_3_1_8_1_4_0_0.png","label":"Иван","voiceFile":"ivan_0621.mp3","target":"message"}
+	«Фак, наконец-то и у меня настоящий отпуск.
+	Жаль Бернардо, оставшегося за главного в Дайване.
+	Ха-ха, тропики! Не откажусь, старик»
+
+@@message{"target":"message"}
+	До недавнего времени местные ──
+
+@@message{"target":"message"}
+	то есть ── местные итальянцы,
+
+@@message{"target":"message"}
+	не мафия и не Коза Ностра ── но
+
+@@message{"target":"message"}
+	люди теневого бизнеса ── приходили
+
+@@message{"target":"message"}
+	поздороваться.
+
+@@message{"target":"message"}
+	Те люди, видя, что итальянская шишка
+
+@@message{"target":"message"}
+	Веспуччи доволен этим Майами ──
+
+@@message{"target":"message"}
+	с тем же довольством ──
+
+@@message{"target":"message"}
+	и спокойствием вернулись с гостинцем.
+
+@@message{"target":"message"}
+	── Прошлый месяц. Поначалу думал ──
+
+@@message{"target":"message"}
+	лёгкая простуда.
+
+@@message{"target":"message"}
+	Но Веспуччи, чуть не схватив пневмонию,
+
+@@message{"target":"message"}
+	ради предосторожности приехал сюда,
+
+@@message{"target":"message"}
+	в тропический Майами, лечиться.
+
+@@message{"faceFile":"35_fa_vesp_0_1_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0028.mp3","target":"message"}
+	«Мой старый знакомый ── хозяин этого отеля.
+	Вы отдыхайте, не возражаю…… но не перегибайте.
+	Если хотите повеселиться──»
+
+@@message{"faceFile":"04_fa_luchino_5_1_4_0_2_0_0_0.png","label":"Лукино","voiceFile":"luchino_0774.mp3","target":"message"}
+	«Ха-ха-ха, ваш совет крепко запомню.
+	Но…… у меня какое-то время гулять не получится.
+	Завтра посмотрю ту самую яхту»
+
+@@message{"faceFile":"06_fa_ivan_1_1_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0622.mp3","target":"message"}
+	«Нашлась какая-то находка ── судно продаётся, да?
+	Любишь ты это, Лукино»
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0029.mp3","target":"message"}
+	«И сколько стоит яхта, а?
+	Ах, здесь о деньгах не говори.
+	Разбудишь спящего призрака ── будет шумно»
+
+@@message{"faceFile":"04_fa_luchino_1_1_1_0_0.png","label":"Лукино","voiceFile":"luchino_0775.mp3","target":"message"}
+	«Ничего особенного.
+	С вашего позволения── это вам двоим, помешанным на машинах.
+	Особенно тебе, Иван, слышать такое не хочется»
+
+@@message{"faceFile":"06_fa_ivan_4_1_1_1_4_0_0.png","label":"Иван","voiceFile":"ivan_0623.mp3","target":"message"}
+	«Заткнись. ……Ах да, старик.
+	Тот самый «Бентли».
+	Спустил с трейлера и поставил в здешний гараж»
+
+//;右前＝みぎまえ
+@@message{"faceFile":"06_fa_ivan_4_1_3_2_0_0_0.png","label":"Иван","voiceFile":"ivan_0624.mp3","target":"message"}
+	«Спицы правого переднего колеса ── лучше перетянуть.
+	И вообще, что за машина……
+	Сцепление вовсю буксует, пора менять»
+
+//;↓ここの　ハァ？　は年甲斐もなく、不良漫画風味でおねがいします
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0030.mp3","target":"message"}
+	«Ха? Ты что несёшь?
+	Это и есть гоночное сцепление.
+	Не то что домашние «Мерседесы»»
+
+@@message{"faceFile":"35_fa_vesp_0_1_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0031.mp3","target":"message"}
+	«Ну, за то, что привёз сюда мой «Бентли», спасибо.
+	── Дуф-фу-фу.
+	Мог бы, между прочим, и своим ходом доехать»
+
+//;因業＝いんごう
+@@message{"faceFile":"06_fa_ivan_3_1_6_1_2_0_0.png","label":"Иван","voiceFile":"ivan_0625.mp3","target":"message"}
+	«Шутки шепчи ночью в подушку, старик.
+	Такая дряхлая колымага ещё до выезда из Дайвана
+	сломается и станет металлоломом»
+
+@@message{"faceFile":"06_fa_ivan_4_1_4_4_0_0_0.png","label":"Иван","voiceFile":"ivan_0626.mp3","target":"message"}
+	«Потому я, добренький, специально погрузил её на трейлер
+	и привёз сюда.
+	Чёрт, почему я дорос до капо── факт»
+
+@@message{"target":"message"}
+	Иван, вспомнив долгое путешествие
+
+@@message{"target":"message"}
+	сюда, в Майами…… пробормотал
+
+@@message{"target":"message"}
+	от души: «фак».
+
+@@message{"target":"message"}
+	Мохито из длинного стакана
+
+@@message{"target":"message"}
+	одним глотком допил до конца.
+
+@@message{"faceFile":"06_fa_ivan_2_1_5_3_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0627.mp3","target":"message"}
+	«От Дайвана сюда ── больше тысячи миль проехал, чёрт.
+	Из-за этого только левая рука странно загорела!»
+
+@@message{"faceFile":"04_fa_luchino_4_1_1_0_2_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0776.mp3","target":"message"}
+	«Прости, я один приехал на поезде на шаг раньше»
+
+@@message{"faceFile":"35_fa_vesp_0_1_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0032.mp3","target":"message"}
+	«Твою верность, Иван, что не отдал мой «Бентли»
+	какому попало перевозчику, ── не забуду.
+	── А, ещё ── подавай то же, что себе»
+
+@@message{"faceFile":"04_fa_luchino_2_1_2_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0777.mp3","target":"message"}
+	«Я тоже возьму этот мохито.
+	А, листья не слишком дави──»
+
+@@message{"faceFile":"06_fa_ivan_3_1_3_1_1_1_0.png","label":"Иван","voiceFile":"ivan_0628.mp3","target":"message"}
+	«Такое простое ── сам себе сделай!
+	Эх, ничего не поделаешь……»
+
+@@message{"target":"message"}
+	Иван, ворча, выстроил три бокала
+
+@@message{"target":"message"}
+	и привычными руками готовит мохито.
+
+@@message{"target":"message"}
+	Бармен здешнего бара сегодня ──
+
+@@message{"target":"message"}
+	внеплановый выходной.
+
+@@message{"target":"message"}
+	── Капо CR:5 Лукино и Иван ──
+
+@@message{"target":"message"}
+	под предлогом навестить дона Веспуччи,
+
+@@message{"target":"message"}
+	отдыхающего во Флориде ──
+
+@@message{"target":"message"}
+	впервые за долгое время ──
+
+@@message{"target":"message"}
+	взяли долгий отпуск.
+
+@@message{"target":"message"}
+	На этом отпуске Лукино собирается купить
+
+@@message{"target":"message"}
+	выставленную в Майами новую яхту ──
+
+@@message{"target":"message"}
+	в отличном настроении.
+
+@@message{"target":"message"}
+	А Иван, он……
+
+@@message{"target":"message"}
+	Дон Веспуччи ── его благодетель,
+
+@@message{"target":"message"}
+	уступивший ему место капо.
+
+@@message{"target":"message"}
+	От долгого отдыха скучая ── советник ──
+
+@@message{"target":"message"}
+	его любимую машину, «Бентли»,
+
+@@message{"target":"message"}
+	оставленную в Дайване……
+
+@@message{"target":"message"}
+	Чтобы с драгоценной английской машиной
+
+@@message{"target":"message"}
+	ничего не случилось ── Иван лично
+
+@@message{"target":"message"}
+	погрузил её на трейлер и вёз ──
+
+@@message{"target":"message"}
+	из Дайвана через Нью-Джерси ──
+
+@@message{"target":"message"}
+	через множество штатов ── сюда.
+
+@@message{"faceFile":"04_fa_luchino_1_1_1_0_0.png","label":"Лукино","voiceFile":"luchino_0778.mp3","target":"message"}
+	«……Советник. С вашего позволения──
+	здесь, в Майами, гонять на машине ── лучше бы воздержаться?
+	Дороги незнакомые……»
+
+@@message{"faceFile":"35_fa_vesp_0_0_1_0_0.png","label":"Веспуччи","voiceFile":"vesp_0033.mp3","target":"message"}
+	«Лишняя забота.
+	Здешние дороги я заранее объехал на прокатной.
+	А на «Форде» модели A чуть не уснул за рулём»
+
+@@message{"target":"message"}
+	Старик нарочно широко зевнул ── и
+
+@@message{"target":"message"}
+	Иван, поставив мохито перед Лукино,
+
+@@message{"target":"message"}
+	поднял третий бокал в руке……
+
+@@message{"target":"message"}
+	Тихо: «Ваше здоровье.»
+
+@@message{"faceFile":"06_fa_ivan_4_1_2_0_4_0_0.png","label":"Иван","voiceFile":"ivan_0629.mp3","target":"message"}
+	«Нынешние «Форды» быстры.
+	Новая V8, что недавно вышла ── вот она опасна.
+	Машина лёгкая ── разгон как пуля»
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0034.mp3","target":"message"}
+	«Американские машины ── всё равно что.
+	А впрочем, Иван, почему ты свой «Мерседес» с собой не взял?
+	Тогда бы──»
+
+@@message{"faceFile":"06_fa_ivan_1_1_2_1_0_1.png","label":"Иван","voiceFile":"ivan_0630.mp3","target":"message"}
+	«……Сразу говорю ── гонок на общественной дороге не будет!
+	И заметь возраст, старик»
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0035.mp3","target":"message"}
+	«Молодой, а скучный ты человек»
+
+@@message{"faceFile":"04_fa_luchino_1_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0779.mp3","target":"message"}
+	«Ха-ха-ха, ну-ну. Советник.
+	Кстати, рыбалку здешнюю пробовали?
+	Сейчас как раз лучший сезон»
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0036.mp3","target":"message"}
+	«А? А, рыбалка.
+	Старые друзья звали ── пару раз пробовал.
+	Целый день на лодке ── поймал только махи-махи»
+
+@@message{"faceFile":"35_fa_vesp_0_0_1_1_0.png","label":"Веспуччи","voiceFile":"vesp_0037.mp3","target":"message"}
+	«Жарко, лодка качается, мутит.
+	── Рыбалка ── дерьмо»
+
+@@message{"faceFile":"04_fa_luchino_2_1_2_0_2_0_0_0.png","label":"Лукино","voiceFile":"luchino_0780.mp3","target":"message"}
+	«Не повезло. Но это потому, что……
+	приманка малая или лодка плохая.
+	Завтра примерно я выведу судно. Как?»
+
+@@message{"faceFile":"04_fa_luchino_4_1_3_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0781.mp3","target":"message"}
+	«Иван, ты как?
+	Поймать троллингом марлина ── десять футов+
+	── высший класс!»
+
+@@message{"faceFile":"06_fa_ivan_3_1_6_1_2_1_0.png","label":"Иван","voiceFile":"ivan_0631.mp3","target":"message"}
+	«Тьфу, как о море ── так тараторишь»
+
+//;↓少し酒が回ってきてます
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0038.mp3","target":"message"}
+	«……Рыба-меч, значит. Правда поймается?
+	Иногда в гавани парни напоказ вешают.
+	Ну, если поймаем ── весело будет»
+
+@@message{"faceFile":"04_fa_luchino_5_1_4_0_3_0_0_0.png","label":"Лукино","voiceFile":"luchino_0782.mp3","target":"message"}
+	«Решено.
+	Тогда завтра ── предоставьте это мне──
+	Иван, вкусно у тебя. Ещё один»
+
+@@message{"faceFile":"06_fa_ivan_2_1_3_3_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0632.mp3","target":"message"}
+	«Иногда и сам себе сделай»
+
+@@sestop{}
+// →[as03_giulio_004:]
+// END

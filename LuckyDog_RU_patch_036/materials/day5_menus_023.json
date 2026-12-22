@@ -1,0 +1,81 @@
+{
+  "morning": {
+    "section": "__prison05_01AM01_intro_CTRL",
+    "menu_shown_when_tunnel_unconfirmed": true,
+    "tunnel_transfers_precede_menu": [
+      "__prison05_01AM04_woodwork_ep03_on_CTRL",
+      "__prison05_01AM04_woodwork_ep03_on_CTRL",
+      "__prison05_01AM04_woodwork_ep03_off_CTRL"
+    ],
+    "choices": [
+      {
+        "ja": "食堂",
+        "ru": "Столовая",
+        "call": "__prison05_01AM01_intro_CTRL_SUB",
+        "canteen_variant_condition": {
+          "query": [
+            {
+              "value": 1,
+              "name": "Flag_P_Gonzalez_02",
+              "exp": "=="
+            }
+          ],
+          "type": "or"
+        },
+        "variants": [
+          "__prison05_01AM02_canteen_ep03_01on",
+          "__prison05_01AM02_canteen_ep03_02off"
+        ]
+      },
+      {
+        "ja": "独房棟",
+        "ru": "Камерный корпус",
+        "call": "__prison05_01AM03_cellblock_baksi_ep03_CTRL"
+      },
+      {
+        "ja": "木工作業場",
+        "ru": "Столярная мастерская",
+        "call_when_help_pending": "__prison05_01AM04_woodwork_ep03_off_CTRL",
+        "call_otherwise": "__prison05_01AM04_woodwork_ep03_on_CTRL",
+        "condition": {
+          "query": [
+            {
+              "value": 0,
+              "name": "Flag_P_Simon_02",
+              "exp": "=="
+            },
+            {
+              "value": 1,
+              "name": "Flag_P_Simon_01",
+              "exp": "=="
+            }
+          ],
+          "type": "and"
+        }
+      }
+    ],
+    "woodwork_dispatcher_unchanged": true,
+    "every_choice_ends_in_afternoon_intro": true
+  },
+  "afternoon": {
+    "section": "__prison05_02PM01_intro_CTRL",
+    "choices": [
+      {
+        "ja": "食堂",
+        "ru": "Столовая",
+        "call": "__prison05_02PM02_canteen_ep04_01_CTRL"
+      },
+      {
+        "ja": "木工作業場",
+        "ru": "Столярная мастерская",
+        "call": "__prison05_02PM03_woodwork_baksi_ep04_01_CTRL"
+      },
+      {
+        "ja": "スクラップ置場",
+        "ru": "Свалка металлолома",
+        "call": "__prison05_02PM04_scrapyard_ep03_CTRL"
+      }
+    ],
+    "every_choice_ends_in_night": true
+  }
+}

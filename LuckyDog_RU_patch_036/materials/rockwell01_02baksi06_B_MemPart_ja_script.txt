@@ -1,0 +1,140 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@se{"playCount":0,"ambient":false,"id":"naderu1","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad23.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"naderu1","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+//;EV▽▽▽
+//;bad_ev028
+//;SE:キス　ゆるめ　長め
+@@image{"file":"bad_ev028_rockwell01_02baksi06_B_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":6,"type":"star","time":250,"x":6}
+	バクシーの手が、俺の顔を……つかんで、撫でた？
+	そう思った時には――
+	噛むことも出来ない、バクシーの鉤爪の指が……
+
+@@soundfade{"time":500,"volume":0,"target":"naderu1"}
+@@se{"playCount":0,"ambient":false,"id":"Kojiakeru1","volume":1,"file":"SE_A1_07139_b.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Kojiakeru1"}
+//01_fa_gian_3_4_5_4_1_1_1.png
+@@image{"file":"bad_ev028_rockwell01_02baksi06_B_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"label":"ジャン","voiceFile":"gian_0791.mp3","target":"message"}
+	「……グ、ぐふ……ぅう……！　う、ぬぐ……！」
+
+@@message{"target":"message"}
+	俺の口を、歯と顎をこじ開けて――
+
+//02_fa_baxy_bad2_0_5_6_4_1_1_0_0.png
+@@message{"label":"バクシー","voiceFile":"baxy_0376.mp3","target":"message"}
+	「ファ、ああ……！　あー……ン、ぬ……ふ！」
+
+@@message{"target":"message"}
+	開かされた俺の口に、巨大な虫のような……
+	粘液の、血混じりの唾液にまみれた、大きく長い舌が
+	ズルリ、尖りながら入って来て……。
+
+//01_fa_gian_3_4_1_4_1_1_1.png
+@@message{"label":"ジャン","voiceFile":"gian_0792.mp3","target":"message"}
+	「……ぐ、フゥ……！　ぅ、ふぬ…………」
+
+//;↓これがバクシーのファーストキッス物語
+//02_fa_baxy_bad2_0_5_2_4_1_1_0_0.png
+@@message{"label":"バクシー","voiceFile":"baxy_0377.mp3","target":"message"}
+	「……ヌ……！　ゥ、ぷハ、はあ、は……！
+	　――……キスって、こういうかんじか……？
+	　……ぁあ、やべー……　……ッ、ハ、ヌふ……」
+
+//01_fa_gian_3_4_5_4_1_1_1.png
+@@image{"file":"bad_ev028_rockwell01_02baksi06_B_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"ジャン","voiceFile":"gian_0793.mp3","target":"message"}
+	「……グぬ……！　ク、ぷ……！　ふあ……」
+
+@@message{"target":"message"}
+	俺は、口の中までキチガイ野郎に犯され……。
+	粘った長い舌で、口の中、怯えて縮こまった俺の舌を
+	ほじくるように舐め回され……呼吸を奪われていた。
+
+//02_fa_baxy_bad2_0_5_2_1_1_1_0_0.png
+@@image{"file":"bad_ev028_rockwell01_02baksi06_B_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"バクシー","voiceFile":"baxy_0378.mp3","target":"message"}
+	「……ふ、ぅあ……！　ア、ハ、はあ、は……！
+	　――ああ、クソ……！
+	　この……犬っころ、ふざけやがって……！！」
+
+@@message{"target":"message"}
+	気づくと……バクシーの手が、俺の首に――
+
+@@screeneffect{"y":8,"type":"star","time":250,"x":8}
+//01_fa_gian_3_4_5_5_5_1_1.png
+@@message{"label":"ジャン","voiceFile":"gian_0794.mp3","target":"message"}
+	「ぐ……！　ぅ、う！？　な…………」
+
+//02_fa_baxy_bad2_0_4_1_1_1_1_0_0.png
+@@message{"label":"バクシー","voiceFile":"baxy_0379.mp3","target":"message"}
+	「てめえの……せい、だ……！　クソ、ファック！
+	　……なんで――チクショウ。
+	　ああ……！　ぶっ殺しといたほうがいいかな、これ――」
+
+//02_fa_baxy_bad2_0_4_2_1_1_1_0_0.png
+@@message{"label":"バクシー","voiceFile":"baxy_0380.mp3","target":"message"}
+	「……やべえ……。もったいねえけど――あー、でも
+	　……」
+
+//;SE:首がしまる
+@@se{"playCount":0,"ambient":false,"id":"Kubisime1","volume":1,"file":"SE_A1_07139_c.mp3"}
+@@screeneffect{"y":6,"type":"star","time":250,"x":6}
+@@image{"file":"bad_ev028_rockwell01_02baksi06_B_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//01_fa_gian_3_4_6_4_5_1_1.png
+@@message{"label":"ジャン","voiceFile":"gian_0795.mp3","target":"message"}
+	「ぐ……ガ、はッ……！　……ぐ…………」
+
+@@soundfade{"time":500,"volume":0,"target":"Kubisime1"}
+	俺は、キチガイ野郎に貫かれ、犯されたまま……。
+	首を絞められて、いた。
+	――そして、今度は一瞬で。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	…………真っ暗に、なった。何もわからなくなった。
+
+//;↓ジャンにハマった　みとめたくない……
+@@message{"label":"バクシー","voiceFile":"baxy_0381.mp3","target":"message"}
+	「あー……。クソ、ああ、クソ……なんで、くそ……」
+
+@@message{"target":"message"}
+	……暗闇で何かの音が響いて――
+
+@@message{"target":"message"}
+	……それもすぐに、消えて。何も無くなった…………
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

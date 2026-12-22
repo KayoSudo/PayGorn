@@ -1,0 +1,292 @@
+//シーンID[ prison06_03Night01_canteen_07_simon_01 ]
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"gradation_01_rev.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	――クソ、逃げることもできねえか…………。
+
+@@sestop{}
+@@message{"target":"message"}
+	隠しに入っている懐中電灯や他のブツを捨てるにも、
+	これだけ野郎どもの目があったら……無理だ。
+	ちょっと動いただけでも、目をつけられる。
+
+@@message{"target":"message"}
+	俺は、冷たく真っ黒な絶望が胸からノドのあたりに
+	せり上げてきて――
+	呼吸ができなくなるほどの恐怖に、身体が力を……。
+
+@@message{"target":"message"}
+	……失って、へたり込んで――
+
+//;SE:トスッ　服の上から小突く
+@@se{"playCount":0,"ambient":false,"id":"Simon_Poke01","volume":0.6,"file":"SE_RBSE_0252.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":0}
+	――ぐにゃり、崩れそうになった俺の身体に、脚に、
+	何かが軽く蹴ったような感覚が、刺さった。
+	……なんだ……？
+
+@@soundfade{"time":500,"volume":0,"target":"Simon_Poke01"}
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;↓声を潜めて。覚悟を決めた爺
+@@message{"faceFile":"58_fa_simon_0_0_0_1_0.png","label":"シモン","voiceFile":"simon_0111.mp3","target":"message"}
+	「……。しっかり、せい……！
+	　――おまえは……」
+
+@@message{"faceFile":"01_fa_gian_3_0_4_0_7_1_0.png","label":"ジャン","voiceFile":"gian_0591.mp3","target":"message"}
+	「……な――じい、さ…………？」
+
+@@message{"faceFile":"58_fa_simon_0_1_0_2_0.png","label":"シモン","voiceFile":"simon_0112.mp3","target":"message"}
+	「おまえは、自分のシノギを仕上げい……！
+	　おまえは……しくじるなよ、ジャンカルロ……！」
+
+@@message{"target":"message"}
+	最初、なんだかわからなかった。
+	完全にビビって、真っ黒になっていた俺のアタマの
+	中で、それがシモン爺の声だと気づいて――
+
+@@message{"target":"message"}
+	あの爺さんが、背後から俺にカツを入れ、何かを
+	言って、そして――
+	俺が、それに気づいたときには、もう。
+
+//;SE:走る　一人（シモン爺）
+@@se{"playCount":0,"ambient":true,"id":"Simon_Step01","volume":1,"file":"SE_Footstep_0011.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@message{"target":"message"}
+	俺の背後で、誰かが……走った。
+
+@@soundfade{"time":500,"volume":0,"target":"Simon_Step01"}
+@@message{"faceFile":"","label":"囚人39","voiceFile":"","target":"message"}
+	「ん？　おい、誰だ、てめえ止まれ！！」
+
+@@message{"faceFile":"","label":"囚人42","voiceFile":"","target":"message"}
+	「ジジイが逃げた！　そいつだ捕まえろ！」
+
+@@message{"faceFile":"01_fa_gian_2_0_10_2_1_2_0.png","label":"ジャン","voiceFile":"gian_0592.mp3","target":"message"}
+	「……！？　ッ、爺さ……！」
+
+@@message{"target":"message"}
+	シモン爺は、首をえぐられるのを待ってる羊の群れの
+	ような俺たちの輪の中から、あの小さな身体で走り、
+	出口の方へと逃げ――
+
+//;SE:殴る
+@@se{"playCount":0,"ambient":false,"id":"Pri42_Punch01","volume":1,"file":"SE_Weapon_0051.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"58_fa_simon_0_1_2_2_1.png","label":"シモン","voiceFile":"simon_0113.mp3","target":"message"}
+	「ぐ、はあ……！」
+
+@@soundfade{"time":500,"volume":0,"target":"Pri42_Punch01"}
+@@message{"faceFile":"","label":"囚人43","voiceFile":"","target":"message"}
+	「てめえ！　このジジイ！」
+
+//;↓痛みをこらえて、最後の仕掛け
+@@message{"faceFile":"58_fa_simon_0_0_2_1_1.png","label":"シモン","voiceFile":"simon_0114.mp3","target":"message"}
+	「く……ぬ、ぬ……！　く――」
+
+@@message{"target":"message"}
+	シモン爺は、出口を固めていたギャングどもの身体の
+	間をくぐる前に……振り下ろされた鉄パイプで首をひ
+	どく殴られ、よろめき――そして、
+
+//;SE:ゴト、パリーン（ガラスの瓶が落ちて割れる
+@@soundfade{"volume":0,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Bottle_Break01","volume":1,"file":"SE_B9_07099.mp3"}
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf05_circle02.png"}
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf05_circle02.png"}
+	老人の足元で、ガラスの瓶が落ち、砕けて割れる音が
+	鳴り響いて――
+	その無機質な鋭い音に、全員の顔が硬直する。
+
+@@soundfade{"time":500,"volume":0,"target":"Bottle_Break01"}
+//;↓やった……
+@@message{"faceFile":"58_fa_simon_0_1_1_3_1.png","label":"シモン","voiceFile":"simon_0115.mp3","target":"message"}
+	「く……ぐ、フ…………」
+
+@@message{"faceFile":"","label":"囚人43","voiceFile":"","target":"message"}
+	「じじい、てめえ……！？　おい、こいつ！」
+
+@@message{"faceFile":"26_fa_gonz_0_2_1_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0063.mp3","target":"message"}
+	「なんだぁ、今のは！？　おい！」
+
+@@message{"faceFile":"","label":"囚人44","voiceFile":"","target":"message"}
+	「ガラスだ……。おい！
+	　そのジジイを逃がすな、連れてこい！」
+
+//;SE:ざわっとする
+@@message{"faceFile":"01_fa_gian_2_0_10_1_4_2_0.png","label":"ジャン","voiceFile":"gian_0593.mp3","target":"message"}
+	「……じ、じいさ……ん……！」
+
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.75,"y":-14,"flipX":false,"file":"gradation_01_rev.png"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	俺は、漏れてしまった声を――
+	必死になって喉の奥に戻そうと、息をつまらせる。
+	……！？　な、なんで……シモン爺！？
+
+@@message{"target":"message"}
+	……爺さん、なにを――なんで……！？
+
+@@message{"faceFile":"","label":"囚人43","voiceFile":"","target":"message"}
+	「オラ、こっちだジジイ！」
+
+@@message{"target":"message"}
+	俺は、声を上げることもできず……。
+	ただ、身内のようなあの老人が、いったい何を思った
+	のか……逃げようとして、そして――
+
+@@message{"target":"message"}
+	……最悪の状況で、この血に飢えたケダモノのような
+	ギャングどもに捕らえられるのを見ていることしかで
+	きなかった。
+
+@@message{"faceFile":"","label":"囚人43","voiceFile":"","target":"message"}
+	「ボス、コイツが持ってたビンです！
+	　割れちまってますが、こいつぁ……」
+
+@@message{"faceFile":"26_fa_gonz_0_2_0_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0064.mp3","target":"message"}
+	「クソッ、こいつか……？　見せろ！」
+
+@@message{"target":"message"}
+	ゴンザレスが、手下の差し出したガラスの瓶を……。
+	底のほうが砕け、斜めに割れてしまっているガラスの
+	ビンをその手に引っ掴む。
+
+@@message{"target":"message"}
+	そのガラスビン……。
+	傷だらけで、白く濁ったその小さなビンは――
+
+@@message{"target":"message"}
+	見覚えが、あった。
+	その、擦り切れて白っぽくなったコーラのビンは、
+	シモン爺があのとき……！
+
+@@message{"target":"message"}
+	まだ、このマジソンがドブ溜めに落ちる前――
+	シモン爺が、酒を作る連中とシノギがあると自慢して
+	俺に見せていた、あのビン……だった。
+
+@@message{"target":"message"}
+	爺さん……なんで…………。
+	俺は、じっと動かず、口も聞かず、ただ……。
+	わけがわからないまま、この光景を見るしか無い。
+
+@@sound{"volume":0,"file":"BGM_22.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@message{"faceFile":"","label":"囚人39","voiceFile":"","target":"message"}
+	「ジジイ、てめえか……！」
+
+//;SE:蹴る
+@@se{"playCount":0,"ambient":false,"id":"Pri39_Kick01","volume":1,"file":"SE_A4_11168.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"58_fa_simon_0_1_2_3_1.png","label":"シモン","voiceFile":"simon_0116.mp3","target":"message"}
+	「うぅ……」
+
+@@soundfade{"time":500,"volume":0,"target":"Pri39_Kick01"}
+	囚人の一人に、手ひどく蹴飛ばされ……。
+	シモン爺のちびた身体は、ボロ布か、野良犬のように
+	転がされて――そして、その老人の服を、
+
+@@message{"faceFile":"26_fa_gonz_0_0_0_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0065.mp3","target":"message"}
+	「まだ殺すなよ……！
+	　少し、おしゃべりしてもらわねえとなあ」
+
+@@message{"faceFile":"58_fa_simon_0_1_0_3_1.png","label":"シモン","voiceFile":"simon_0117.mp3","target":"message"}
+	「ぐ……ぐ、ぅ……。なんの、こと――」
+
+//;SE:ドカ　殴る
+@@se{"playCount":0,"ambient":false,"id":"Gonz_Punch01","volume":0.6,"file":"SE_Action_0007.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"target":"message"}
+	ゴンザレスに掴み上げられた、子供のように小さな
+	シモン爺の身体に、容赦の無い拳が突き刺さる。
+	爺さんは、言葉をつまらせ……。
+
+@@soundfade{"time":500,"volume":0,"target":"Gonz_Punch01"}
+	……！
+	じ、じいさん……
+
+@@message{"faceFile":"26_fa_gonz_0_1_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0066.mp3","target":"message"}
+	「こんなビンを隠してやがって。
+	　てめえか、ジジイ。
+	　俺たちのブツにきたねえ手で触って、しかも……」
+
+//;SE:ドカ
+@@se{"playCount":0,"ambient":false,"id":"Gonz_Punch02","volume":0.8,"file":"SE_Action_0007.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"26_fa_gonz_0_2_1_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0067.mp3","target":"message"}
+	「可愛い手下を、くそが――
+	　穴の場所まで、看守のけつの穴にバレちまった。
+	　言えよ……早く歌えば、楽にしてやるぜ？」
+
+@@soundfade{"time":500,"volume":0,"target":"Gonz_Punch02"}
+@@message{"faceFile":"58_fa_simon_0_1_2_3_1.png","label":"シモン","voiceFile":"simon_0118.mp3","target":"message"}
+	「ぐ、ぶ……うう、ぅ。
+	　ば……バレちまっちゃあ、しかたねえわい。
+	　そ、そう……じゃ。わしじゃよ、あの穴の――」
+
+@@message{"faceFile":"","label":"囚人41","voiceFile":"","target":"message"}
+	「……てめえ！　このゴキブリ野郎……」
+
+@@message{"faceFile":"58_fa_simon_0_2_0_1_1.png","label":"シモン","voiceFile":"simon_0119.mp3","target":"message"}
+	「おまえらのしみったれた穴で、だいぶ、フフ。
+	　稼がせて……もらったわい！
+	　酒はみんな、売っちまったよ、残念だったなあ」
+
+@@message{"faceFile":"","label":"囚人57","voiceFile":"","target":"message"}
+	「クソが……！
+	　俺らのダチやったのもてめえか、シラミ野郎！」
+
+@@message{"faceFile":"58_fa_simon_0_2_0_1_1.png","label":"シモン","voiceFile":"simon_0120.mp3","target":"message"}
+	「お……おうともよ！
+	　ギャングが聞いて呆れる、わい。
+	　こんなじじいに、いいようにひねられおって」
+
+//;↓なんかあやしーなあ
+@@message{"faceFile":"26_fa_gonz_0_1_0_1_0.png","label":"ゴンザレス","voiceFile":"gonz_0068.mp3","target":"message"}
+	「……。ケッ、じじい……」
+
+@@message{"target":"message"}
+	無関係のふりをして、うつむいていても聞こえてくる
+	シモン爺の、声。なかば、自棄になったような声。
+	……しかも――
+
+@@message{"target":"message"}
+	あのトンネルに、いくら擦れっ枯らしとはいえ、
+	カタギのシモン爺が近づけるわけがない。
+	……なんで、シモン爺は自分が犯人だなんて――
+
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical01.png"}
+	俺は、ギクッとして顔を上げてしまう。
+	そして……ゴンザレスに掴み上げられた、片手だけで
+	捻り潰されてしまいそうなそのちびた身体を……。
+
+@@message{"target":"message"}
+	傷めつけられ、油汗を浮かべた禿げた頭と、顔を見、
+	そして――
+	俺は気づいて、目の前が次第に暗くぼやけてくる。
+
+@@message{"target":"message"}
+	……まさか、爺さん――
+	……俺を、ブツを持っている俺をかばうために――
+	……奴らに俺が調べられる前に、自分……で……。
+
+@@message{"target":"message"}
+	…………爺さん…………！？
+
+// →[prison06_03Night01_canteen_07_simon_02:]
+@@sestop{}
+// END

@@ -1,0 +1,96 @@
+//シーンID[ rockwell05_02baksi02 ]
+
+
+@@sound{"volume":1,"file":"BGM_bad07.mp3"}
+@@image{"file":"BG02_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@wait{"force":false,"time":1500}
+@@se{"playCount":0,"ambient":true,"id":"tra","volume":0,"file":"SE_B9_17280.mp3"}
+@@soundfade{"time":1000,"volume":0.6,"target":"tra"}
+@@image{"file":"BG02_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@wait{"force":false,"time":500}
+//;画面切り替え
+//;ロックウェル　市街　ジャンたち視点
+//;SE:疾走するトラック　荷台の上
+@@message{"faceFile":"01_fa_gian_bad1_1_8_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1014.mp3","target":"message"}
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0104.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0105.mp3","target":"message"}
+
+@@message{"faceFile":"01_fa_gian_bad1_1_8_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1015.mp3","target":"message"}
+
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0106.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+//;SE:銃声　連続　少し遠く
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"ransha","volume":0.3,"file":"SE_Weapon_0034.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":250,"volume":0,"target":"ransha"}
+@@message{"faceFile":"01_fa_gian_bad1_1_4_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1016.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0107.mp3","target":"message"}
+
+@@message{"faceFile":"01_fa_gian_bad1_1_8_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1017.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0108.mp3","target":"message"}
+
+@@message{"faceFile":"01_fa_gian_bad1_1_8_6_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1018.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"faceFile":"","label":"シカゴマフィア12","voiceFile":"","target":"message"}
+
+@@message{"faceFile":"","label":"シカゴマフィア13","voiceFile":"","target":"message"}
+
+//;SE:銃声連発
+@@se{"playCount":0,"ambient":false,"id":"rai","volume":1,"file":"SE_Weapon_0038.mp3"}
+@@wait{"force":false,"time":450}
+@@se{"playCount":0,"ambient":false,"id":"rai2","volume":1,"file":"SE_Weapon_0039.mp3"}
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0109.mp3","target":"message"}
+
+@@soundfade{"volume":0,"target":"rai"}
+@@soundfade{"volume":0,"target":"rai2"}
+//;SE:トラック　加速　ぽんこつ
+
+@@se{"playCount":0,"ambient":false,"id":"tra2","volume":1,"file":"SE_Vehicle_0029.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"pis","volume":1,"file":"SE_Weapon_0032.mp3"}
+
+@@soundfade{"volume":0,"target":"pis"}
+@@soundfade{"time":1500,"volume":0.8,"target":"tra"}
+@@soundfade{"time":1000,"volume":0,"target":"tra2"}
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+// ----------------------------------------
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__rockwell05_02baksi02_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+//-----------------------------------------
+
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@sestop{}
+// →[rockwell05_02baksi03:]
+// END

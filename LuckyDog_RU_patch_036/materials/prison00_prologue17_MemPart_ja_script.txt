@@ -1,0 +1,173 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;SE:ホイッスル、怒声
+@@message{"faceFile":"","label":"看守１","voiceFile":"","target":"message"}
+	「……貴様！　動くな、とまれ！　止まれ！！」
+
+@@sestop{}
+@@se{"playCount":0,"ambient":false,"id":"Guard_Whistle03","volume":0.85,"file":"SE_B3_17588.mp3"}
+@@screeneffect{"y":12,"type":"shake2small","time":250,"x":12}
+@@se{"playCount":0,"ambient":false,"id":"Guard_Whistle04","volume":1,"file":"SE_B3_17587.mp3"}
+@@message{"faceFile":"","label":"看守２","voiceFile":"","target":"message"}
+	「動くな！　てめえらも動くなあ！　ぶっ殺すぞ！」
+
+@@message{"target":"message"}
+	殺気立ったホイッスル、そして看守の怒声が弾け――
+
+@@soundfade{"time":500,"volume":0,"target":"Guard_Whistle03"}
+@@message{"faceFile":"01_fa_gian_2_0_1_1_1_2_0.png","label":"ジャン","voiceFile":"gian_0055.mp3","target":"message"}
+	「あ……！　ばっかやろ、ムリだ……」
+
+@@soundfade{"time":500,"volume":0,"target":"Guard_Whistle04"}
+@@message{"target":"message"}
+	羊の群れみたいに並ばされていた囚人たちの群れから、
+	３、４人の囚人たちが、看守のスキマを、サーチライト
+	の光芒をくぐって……。
+
+@@message{"faceFile":"","label":"看守１","voiceFile":"","target":"message"}
+	「……止まれ！　撃つぞ、止まれ！！」
+
+@@message{"target":"message"}
+	その囚人たちは、ゆっくり閉まり始めているゲートの
+	ほうへ、獣のように身をかがめ走っていた。
+	その姿に、並ぶ囚人たちも動揺する。
+
+//;EV▽▽▽
+//;bad_ev014
+//;SE:銃声、ショットガン数発
+
+@@se{"playCount":0,"ambient":false,"id":"Guard_Shotgun01","volume":0.7,"file":"SE_Weapon_0039.mp3"}
+@@sound{"volume":1,"file":"BGM_23.mp3"}
+@@image{"file":"bad_ev014_prison00_prologue17_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"target":"message"}
+	看守たちは逃げる男たちに向けて――空への威嚇
+	ではなく――ショットガンをぶっ放していた。
+
+@@soundfade{"time":500,"volume":0,"target":"Guard_Shotgun01"}
+@@message{"faceFile":"","label":"囚人４","voiceFile":"","target":"message"}
+	「ひ……！？　う、うわ、銃声だ！」
+
+@@message{"faceFile":"","label":"囚人３","voiceFile":"","target":"message"}
+	「な、なんだあ！？　おい、おい！　どうなってる！」
+
+@@message{"target":"message"}
+	銃声を聞きつけた、この階の囚人たちの騒ぎも大きく
+	なる。だが、俺の目と意識は、窓の向こうの有様に釘
+	付けになっていた。
+
+@@message{"target":"message"}
+	……閉まりつつあるゲートへと、脱兎のごとく走って
+	いた男のうち、二人は、散弾に捉えられてその場に崩
+	れ、のたうち、動かなくなっていた。
+
+@@message{"faceFile":"","label":"看守１","voiceFile":"","target":"message"}
+	「止まれ！！　クソ、貴様らも動くな、死にたいか！」
+
+//;SE:ショットガン
+
+@@se{"playCount":0,"ambient":false,"id":"Guard_Shotgun02","volume":0.6,"file":"SE_Weapon_0038.mp3"}
+@@colorflush{"color":2868903935,"time":100,"postTime":100,"preTime":50}
+@@message{"target":"message"}
+	看守たちは、動揺している囚人たちを威嚇し、空へと
+	向けてショットガンを撃っていた。
+	逃げる、残りの一人にも銃口が向く――
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":500,"volume":0,"target":"Guard_Shotgun02"}
+//;SE:遠距離マシンガン　１連射短め（ジャムった）
+@@se{"playCount":0,"ambient":false,"id":"MachineGun1","volume":0.55,"file":"SE_Weapon_0002.mp3"}
+@@colorflush{"color":2801795071,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":2801795071,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":2801795071,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":2801795071,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":2801795071,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":2801795071,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":2801795071,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":2852126719,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":2868903935,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":2868903935,"time":50,"postTime":25,"preTime":25}
+@@message{"target":"message"}
+	俺は、暗闇をつんざいたその銃声に驚いて窓から手を
+	離してしまいそうになった。
+	その音は、映画くらいでしか聞いたことのない……。
+
+@@message{"target":"message"}
+	あの見張り塔、そこのサーチライトの光芒と一緒になっ
+	て撃たれた、戦争で使うマシンガンの音だった。
+	心臓をワシづかみにする、恐ろしい銃声――
+
+//;SE:男たちの悲鳴、遠く
+
+@@soundfade{"time":1000,"volume":0,"target":"MachineGun1"}
+@@message{"target":"message"}
+	だがその銃弾は、逃げる囚人ではなく……
+	どうやら、おとなしくしていた囚人たちの群れへ
+	飛び込んだようだった。
+
+@@message{"target":"message"}
+	羊の群れのようだった囚人たちの固まりが、そこだけ
+	バターをナイフでえぐったように――見えない鞭で殴
+	られたように、線になってバタバタ倒れていた。
+
+@@message{"target":"message"}
+	窓の外は……地獄のような有様だった。
+	従順な囚人たちは、突然撃たれたことに怒りを覚える
+	前に恐怖で支配され、その場に全員凍りつく。
+
+@@message{"target":"message"}
+	そして……地獄の門、鋼鉄のゲートの閉まる隙間へと
+	走っていた囚人は――
+
+//;SE:銃声ショットガン　複数
+
+@@se{"playCount":0,"ambient":false,"id":"Guard_Shotgun03","volume":0.65,"file":"SE_Weapon_0038.mp3"}
+@@colorflush{"color":2919235583,"time":100,"postTime":100,"preTime":50}
+@@message{"target":"message"}
+	……ギャッ、と遠い、傷ついた男の悲鳴がした。
+	その無謀な囚人は、ゲートにたどり着いたところで
+	散弾に足か何かをえぐられ、転び――
+
+@@soundfade{"time":500,"volume":0,"target":"Guard_Shotgun03"}
+//;SE:ゲート動く、閉まる　SE　男の悲鳴　遠く
+//;SE:遠く、フライドチキンの骨
+@@se{"playCount":0,"ambient":false,"id":"Gate_Close02","volume":1,"file":"SE_A5_07207.mp3"}
+//message{"target":"message"}
+//……うげ……。俺は思わず、目をそらしてしまった。
+//
+@@image{"file":"bad_ev014_prison00_prologue17_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	油圧かモーターかで動くゲートは、そのレールの上に、
+	傷ついた男を乗せたまま……
+
+@@se{"playCount":0,"ambient":false,"id":"Prisoner_Press","volume":0.4,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"bad_ev014_prison00_prologue17_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	重々しく、閉じた。
+
+//
+@@soundfade{"time":750,"volume":0,"target":"Gate_Close02"}
+@@soundfade{"time":750,"volume":0,"target":"Prisoner_Press"}
+//;EVここまで▲▲▲
+// →[prison00_prologue18:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

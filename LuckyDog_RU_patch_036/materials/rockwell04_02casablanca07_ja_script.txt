@@ -1,0 +1,250 @@
+//シーンID[ rockwell04_02casablanca07 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;背景:ロックウェル/カサブランカ/モーテル
+//;演出　目覚めの一瞬　カットイン
+@@image{"file":"BG02_07_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf04_cylindrical01_vrt.png"}
+@@wait{"force":false,"time":1000}
+@@message{"faceFile":"01_fa_gian_bad1_1_4_4_4_0_0_2_0_0.png","label":"ジャン","voiceFile":"gian_0956.mp3","target":"message"}
+	「……ぅ、あ……！！　―――ぁ……」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf04_cylindrical01_vrt.png"}
+@@image{"file":"BG02_07_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf04_cylindrical01_vrt.png"}
+	俺は――
+	……ここは、どこだ……？？
+	……汚い天井、穴が開いていやがる天井……。
+
+@@message{"target":"message"}
+	……しみだらけの汚いベッド、ボロボロの壁紙。
+	……埃でくすんだ窓から差し込む、陽射し。
+	……焚き火と灰の匂いがかすかに残る、ぬるい空気。
+
+@@message{"target":"message"}
+	ここは――　……ああ、くそったれ、カーヴォロ。
+
+//;SE:ベッドで起き上がる
+
+@@se{"playCount":0,"ambient":false,"id":"bed","volume":1,"file":"SE_bed.mp3"}
+	……カッツォ、くそ……
+
+@@message{"target":"message"}
+	……くだらねえ。
+	ここは――あのキチガイ野郎、バクシーの使っている
+	ロックウェルの何処かにある隠れ家、ヤサだ。
+
+@@soundfade{"volume":0,"target":"bed"}
+	……くだらねえ。
+	俺は――くだらない夢を見ていて、そいつにうなされ
+	でもしていたらしい。本当にくだらない。
+
+@@message{"target":"message"}
+	……夢なんて、みんなそうだ。
+	覚めてみれば、どうだっていい。くだらない。
+
+//;SE:ベッドから降りる
+
+@@se{"playCount":0,"ambient":false,"id":"bed2","volume":1,"file":"SE_bed2.mp3"}
+	……部屋の中には誰も居ない。
+	バクシーの野郎は影も形もない。そして……。
+	部屋のドアは、半開きになって、風に揺れていた。
+
+@@soundfade{"volume":0,"target":"bed2"}
+	……ふざけやがって。鍵どころか、見張りも居ねえ。
+	……今の俺には――
+	……捕まえておく、捕虜の価値もない、ってか。
+
+@@message{"target":"message"}
+	くそったれ……。
+	――いま、何時だ……。
+	つーか、俺は……。
+
+@@message{"target":"message"}
+	……どうすりゃいい？
+	昨日の夜までは、あのキチガイ野郎の捕虜、いや……
+	オモチャだった、飼われていたようなもんだ。
+
+@@message{"target":"message"}
+	……それが――
+	今の俺は、廃屋で寝泊まりするホンモノの野良犬と
+	何も変わりはしない。
+
+@@message{"target":"message"}
+	……――？
+
+//;画像　テーブルの上の４５口径ルガーとドル札
+
+@@message{"target":"message"}
+	ふと目線をずらした埃だらけのテーブルの上には……
+	転げ落ちた飲みかけの水の瓶のかわりに、見覚えの
+	ないシロモノがどん、と鎮座していた。
+
+@@message{"target":"message"}
+	……どちらも、昨夜、寝るときにはなかった。
+
+@@message{"target":"message"}
+	……――
+	マジかよ……
+
+//;SE:ゴトリ　銃と触れるテーブル
+
+@@se{"playCount":0,"ambient":false,"id":"goto","volume":1,"file":"SE_A6_21562.mp3"}
+	俺は……真っ黒い鋼鉄のカタマリを、手に取る。
+	ずっしりと重い。
+	ピストル。見たこともない種類の。
+
+@@soundfade{"volume":0,"target":"goto"}
+	このピストル用の、予備……だろうか？
+	くすんだ黄色い弾丸が並んだ弾倉が、２つ、別にある。
+
+@@message{"target":"message"}
+	よく手入れされていそうな、冷たいオイルの臭いと
+	かすかな照り。
+
+@@message{"target":"message"}
+	……こいつを――俺に持っていろ、ってことか？
+
+@@message{"target":"message"}
+	……どういうことだよ、俺は捕虜じゃないのか？
+	……武器なんて、銃を持たせてどういうつもりだ？
+	……あいつら……どこまで、俺を舐めている？
+
+@@message{"target":"message"}
+	カッツォ……！
+	あの野郎、どこに――
+
+@@se{"playCount":0,"ambient":false,"id":"pokke","volume":1,"file":"SE_RBSE_0263.mp3"}
+@@message{"target":"message"}
+	俺は、そのピストルを持って……。
+	しばらく迷ってから、そいつをズボンの前に、
+	西部劇のチンピラみたいにつっこんでおく。
+
+@@soundfade{"volume":0,"target":"pokke"}
+@@message{"target":"message"}
+	予備の弾倉をポケットに、そして……
+	そのピストルを文鎮代わりに載せられていた、紙の束に……
+	俺は、目を向けて――しばらく、固まる。
+
+@@message{"target":"message"}
+	……なんで、だ……？
+
+@@message{"target":"message"}
+	紙切れと、使いふるしのドル札の束、だった。
+	ドル札は１ドルと５ドルが混じった、５０ドルくらい
+	のカネだった。
+
+@@message{"target":"message"}
+	その下にあった、紙切れには――
+	最初は印刷かと思った、それくらい堅苦しい字で――。
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"paper","volume":1,"file":"SE_Action_0016.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"volume":0,"target":"paper"}
+	“これをやる　あとは好きにしろ　Ｅ．Ｍ”
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	ただ、それだけ。
+
+@@message{"target":"message"}
+	なんだよ……。好きに、しろって――
+	どういう……こった、よ……？
+
+@@message{"target":"message"}
+	このピストルとカネを置いていったやつのメッセージ、
+	なのだろうか……？　好きにしろ……？？
+	それと、誰だ……？　Ｅ．Ｍ……？
+
+@@message{"target":"message"}
+	………………。
+	……なんで……だよ――
+
+@@message{"target":"message"}
+	そう……あの男の名前――
+	イーサン・マックロア、ＧＤのボスの名前――
+	あのとき、昨日の夜……
+
+@@message{"target":"message"}
+	俺に……
+
+//;↓回想のリピートシーンです
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG02_04_02.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf05_circle01.png"}
+@@wait{"force":false,"time":1000}
+//▼wasのデフォルトの命令セットはアルファ値がないためunityだと不可視状態に処理される
+//SepiaとSepia_REVには同一のマトリクスを書くこと
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_Sepia","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@mosaic{"cross":false}
+//12_fa_ethan_0_1_0_0.png
+@@message{"label":"イーサン","voiceFile":"ethan_0107.mp3","target":"message"}
+	「――お前の好きにしろ。
+	　自分の好きな道を選べ。
+	　誰も邪魔はしないし―――誰も助けはしない」
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"pattern":"amf05_circle01.png"}
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0],"reverse":true},"pattern":"colorMatrix"}],"id":"UC_Sepia_REV","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG02_07_01.png","y":-14,"flipX":false,"target":"back"}
+@@mosaic{"cross":false}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	好きにしろと、あの時も言っていた…………
+	……俺に、ここから出てどっかに行け、ってか。
+
+@@message{"target":"message"}
+	……。
+	……ッ！
+
+@@message{"target":"message"}
+	クソ、くそ！！
+
+//;SE:テーブルをけとばす
+
+@@se{"playCount":0,"ambient":false,"id":"kick","volume":1,"file":"SE_A5_04108.mp3"}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"table","volume":0.5,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	俺は、テーブルを蹴飛ばして――
+	薄汚れた、ボロボロのドル札の束を鷲掴みにした。
+	それをポケットにねじ込む…………
+
+@@message{"target":"message"}
+	この薄汚い廃屋の部屋ですら、俺の場所ではない。
+	……俺は――
+	風に吹かれる埃ゴミとおんなじだった。
+
+@@soundfade{"volume":0,"target":"kick"}
+@@soundfade{"volume":0,"target":"table"}
+//;SE:ドアが軋む
+
+@@se{"playCount":0,"ambient":false,"id":"door","volume":1,"file":"SE_A6_22582.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf06_uni04_lt.png"}
+	――鍵もかかっていなかったドアを開けて。
+
+@@soundfade{"volume":0,"target":"door"}
+@@se{"playCount":0,"ambient":false,"id":"step","volume":1,"file":"SE_S182-16.mp3"}
+	――俺は、からっぽの街の中に歩いて行った。
+
+@@wait{"force":false,"time":1000}
+//;SE:ジャンの足音
+//;フェードアウト
+//;このシーン　ここまでです
+// →[rockwell04_03town:]
+@@soundfade{"time":1500,"volume":0,"target":"step"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG02_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1500,"pattern":"amf06_uni04_lt.png"}
+@@sestop{}
+// END

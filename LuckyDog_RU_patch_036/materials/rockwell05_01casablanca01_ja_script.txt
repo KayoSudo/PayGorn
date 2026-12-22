@@ -1,0 +1,331 @@
+//シーンID[ rockwell05_01casablanca01 ]
+@@sound{"volume":1,"file":"BGM_bad04.mp3"}
+@@image{"file":"02_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"car","volume":0,"file":"SE_Vehicle_0036.mp3"}
+@@soundfade{"time":1000,"volume":0.5,"target":"car"}
+@@wait{"force":false,"time":3000}
+@@soundfade{"time":500,"volume":0,"target":"car"}
+@@se{"playCount":0,"ambient":false,"id":"bre","volume":0.5,"file":"SE_Vehicle_0017.mp3"}
+//;ＧＤ内部抗争開始
+//;SE:走行音が遠くから近づいてくる
+//;SE:ギギギ―！と耳障りなブレーキの音
+
+@@message{"target":"message"}
+	……？
+	なんだ……？
+
+@@soundfade{"time":500,"volume":0,"target":"bre"}
+	こんなめしでも、気がそらされるとイラッとくる。
+	俺は、薄汚れたガラス窓から音のしてきた方を。
+	外の街路を、見る。
+
+@@message{"target":"message"}
+	そこには、おんぼろのフォードトラックが歩道に乗り
+	上げるようにして慌てて停車。そして、
+
+//;SE:トラックのドア
+
+@@se{"playCount":0,"ambient":false,"id":"car_door","volume":0.45,"file":"SE_Vehicle_0021.mp3"}
+	そのドアが開くと……
+	大柄なむさ苦しい野郎が、運転席から転げるように
+	して降り、そしてこの店のドアに走ってくる。
+
+@@soundfade{"time":500,"volume":0,"target":"car_door"}
+//;SE:店のドア　荒っぽく開く
+
+@@se{"playCount":0,"ambient":false,"id":"doorbell","volume":1,"file":"SE_A6_25663.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":0.15,"file":"SE_Action_0012.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"door","volume":1,"file":"SE_Facilities_0023.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	そのむさ苦しい野郎は、
+
+//;フェアダムト:ドイツ語の“くそったれ”
+@@soundfade{"volume":0,"target":"doorbell"}
+@@soundfade{"volume":0,"target":"door2"}
+@@soundfade{"volume":0,"target":"door"}
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0058.mp3","target":"message"}
+	「ハア、ハア……！　フェアダムト！
+	　チクショウなんで俺様がこんな……！」
+
+//;SE:足音ドタドタ
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"step","volume":1,"file":"SE_Footstep_0026_old.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"volume":0,"target":"step"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"caunt","volume":1,"file":"SE_Action_0011.mp3"}
+@@screeneffect{"y":3,"type":"shake2small","time":250,"x":3}
+@@image{"file":"11_st_max_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+	よろめくように店内に駆け込み、カウンターにかじり
+	ついたそいつは――。
+
+@@soundfade{"volume":0,"target":"caunt"}
+	そいつの顔には見覚えがあった。
+	……なんだっけ。誰だったか。
+	……俺は、記憶力には自信があったはずだが――
+
+@@message{"target":"message"}
+	久々のシャバのめし、甘味、コーヒーでアタマが仕事
+	をサボタージュしていた。
+	というか、覚えていなくてもいいリストの、顔だった。
+
+@@message{"target":"message"}
+	そのむさ苦しい野郎は、汗まみれで……。
+	その顔には、明らかに焦燥と恐怖が、はりついていた。
+	……その色に――俺の目が細くなったのが、わかる。
+
+//;シャイセ:ドイツ語の“クソ”。ファック的な
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0059.mp3","target":"message"}
+	「おい、ババア！　ガスだ、ガソリンありったけ出せ！
+	　シャイセ！　もうこんな街にいられるか……！
+	　俺は自分の生まれ故郷に帰らせてもらうぜ！」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0963.mp3","target":"message"}
+	「おい、おまえ――」
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0060.mp3","target":"message"}
+	「ンあ？　なんだ、てめ……げっ！
+	　て、てめえ、デイバンの、ＣＲ：５のラッキ……」
+
+//;SE:パンチ　ビンタ系？　いい音で
+@@se{"playCount":0,"ambient":false,"id":"binta","volume":1,"file":"SE_Action_0005.mp3"}
+@@screeneffect{"y":14,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0061.mp3","target":"message"}
+	「ほげえ！！」
+
+@@soundfade{"volume":0,"target":"binta"}
+@@message{"faceFile":"01_fa_gian_bad1_1_2_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0964.mp3","target":"message"}
+	「……その名前を出すなって、昨日言ったろうが。
+	　今度は殺すぞ。
+	　――それで。てめえ、何をそんなにあわててんだ？」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0965.mp3","target":"message"}
+	「何かヘマやって、街にいられなくなったのか」
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0062.mp3","target":"message"}
+	「ば、バッカやろう、俺様みたいなデキるギャングが
+	　ヘマなんぞやらかすかよ！
+	　あ、あ！　そんなことよりババア、おいババア！！」
+
+@@message{"faceFile":"64_50_fa_lily_0_0_0_0.png","label":"リリー","voiceFile":"","target":"message"}
+	「…………」
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0063.mp3","target":"message"}
+	「ガソリンだ、ありったけ――
+	　おい！　聞いてんのかバ……　ほげえ！！」
+
+@@image{"file":"02_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"binta2","volume":1,"file":"SE_Action_0009.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@se{"playCount":0,"ambient":false,"id":"down","volume":1,"file":"SE_Action_0021.mp3"}
+	いつの間に――
+	カウンターの中から、ノーモーションでスイングされ
+	た棒状のもの……ガラガラヘビを殺すのに使う熊手が。
+
+@@soundfade{"volume":0,"target":"down"}
+@@soundfade{"volume":0,"target":"binta2"}
+	マックスとかいうマヌケの横っ面をクリーンヒット、
+	そして床へ撃沈。
+
+@@se{"playCount":0,"ambient":false,"id":"coffee","volume":1,"file":"SE_Kitchen_0016.mp3"}
+@@message{"target":"message"}
+	俺は、飲みさしのコーヒーが入ったカップを持って
+	席を立ち、その間抜けの前に。
+	もったいないが、上からコーヒーを飲ませてやる。
+
+@@soundfade{"volume":0,"target":"coffee"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0064.mp3","target":"message"}
+	「……。……ブッ、げっ、げほ！　うぼあ！
+	　アツ、熱い、あつっ！！」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_5_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0966.mp3","target":"message"}
+	「寝てんなよ」
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0065.mp3","target":"message"}
+	「ゲブ、あち……！
+	　寝てねえ！　失神してんだよ！　シャイセ！
+	　ちくしょう、どいつもこいつも殺す気かよ……」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0967.mp3","target":"message"}
+	「それで。何があった？」
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0066.mp3","target":"message"}
+	「あ、あ！　こんなことしてる場合じゃねえ！
+	　反乱だよ、反乱！　裏切りだ！
+	　デイヴの野郎が、ボスに手ェ、あげやがった！」
+
+@@soundfade{"volume":0,"time":1000}
+@@message{"faceFile":"01_fa_gian_bad1_1_3_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0968.mp3","target":"message"}
+	「なん……だと？　ボス……？　イーサンか！？
+	　デイヴって、あの臭ぇスーツのクソッタレか」
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0067.mp3","target":"message"}
+	「うちにはデイヴはひとりしかいねえ！
+	　あの野郎、後輩のくせに……！
+	　この俺まで殺そうとしやがった、気ィ狂ってやがる！」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0969.mp3","target":"message"}
+	「……それで、イーサ……あのハゲは？」
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0068.mp3","target":"message"}
+	「……朝起きて事務所にいったら、ボスは監禁されて
+	　て直属の兵隊はみんな逃げるか殺されちまってた！」
+
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0069.mp3","target":"message"}
+	「デイヴの野郎、どこから連れてきたのかしらねえが
+	　とんでもねえ数の兵隊そろえていやがる。
+	　先輩の俺まで撃ってきやがって……あの野郎！」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_4_3_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_0970.mp3","target":"message"}
+	「……じゃあ……。――う……！！
+	　じゃあ。あのキチガイ――」
+
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0070.mp3","target":"message"}
+	「バクシーか？」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_3_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_0971.mp3","target":"message"}
+	「……。そうだ。
+	　バクシーは？　アイツもやられちまったのか？」
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0071.mp3","target":"message"}
+	「しらねえよ、そんなの！　ただ……。
+	　俺が見た死体の中には、バクシーのはなかったぜ。
+	　あの電柱野郎、死体でも見りゃ一目でわからあ」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_1_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_0972.mp3","target":"message"}
+	「そう、か……。
+	　じゃあ、あいつはまだ無事か？
+	　――あいつ、何をやってるんだ……？」
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0072.mp3","target":"message"}
+	「さあな。……まあ、今ごろ――
+	　バクシーの野郎は俺様と違って機転が利かねえ、も
+	　うデイヴに捕まって、なぶり殺しに……」
+
+//;SE:マックスをパンチ
+@@se{"playCount":0,"ambient":false,"id":"binta3","volume":1,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0073.mp3","target":"message"}
+	「ほげえ！！」
+
+@@soundfade{"volume":0,"target":"binta3"}
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+	……ストロンツォ、どうなっていやがる――
+
+@@message{"target":"message"}
+	ＧＤの内乱、デイヴが裏切り……。
+	――あのじじい、イーサンが捕まっている……？
+	そして。バクシーはどうなったか、わからない。
+
+@@message{"target":"message"}
+	たぶん――
+	デイヴの野郎は、協力者が出来たか前準備があったの
+	だろう。
+
+@@message{"target":"message"}
+	このマックスの言うことが本当なら見事な反逆だ。
+	……下手すりゃ、今ごろもうイーサンは死体だ。
+	そうすれば、この街はデイヴの支配下――
+
+@@message{"target":"message"}
+	俺は、ひどく昔のことに感じるが……
+	――ホンの昨日の、あのホテルでの光景を思い出す。
+	デイヴが、俺を見つけたらどうするか？
+
+@@message{"target":"message"}
+	考えるまでもなかった。
+	――少なくとも。
+	ここでコーヒーを飲んでいられる状況ではない。
+
+@@message{"target":"message"}
+	……ここから、逃げる――どうやって……。
+	……ここに残って――
+	……どうするよ？
+
+@@message{"target":"message"}
+	行き先どころか、逃げ場すらなくなったか。
+	俺は胃酸の味がする真っ黒な絶望が喉元にせり上がる
+	のを感じ、だが――心臓は、鼓動を次第に速くする。
+
+@@message{"target":"message"}
+	……これは――ビビってるのか。俺は……
+
+@@message{"target":"message"}
+	……いや――違う。これは…………
+
+@@image{"file":"11_st_max_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0074.mp3","target":"message"}
+	「う、ううっ……。てめえこのやろう！
+	　さっきからポンポン俺様のことを殴りゃがって！
+	　あっ違う昨日からだ！　もうゆるさねえ！」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0973.mp3","target":"message"}
+	「……おまえ、どこに逃げるつもりだったんだ」
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0075.mp3","target":"message"}
+	「ハァ？　そんなん決まってんだろが！
+	　もうこんなシケたギャングなんざコリゴリだ！
+	　今度こそ故郷のデトロイトに戻って……」
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0076.mp3","target":"message"}
+	「ムッティに、ママに孝行して暮らすんだ！
+	　俺には……こう見えても故郷に彼女がいるんだ！
+	　俺、もう許嫁のあの子と所帯持って店を――」
+
+@@se{"playCount":0,"ambient":false,"id":"car2","volume":0,"file":"SE_Vehicle_0036.mp3"}
+@@soundfade{"time":1000,"volume":0.5,"target":"car2"}
+	マックスがまくし立てていたとき……。
+	俺の目に、汚れたガラスの向こう――幹線道路を
+	突進してくる一台のセダンが、映った。
+
+@@soundfade{"time":500,"volume":0,"target":"car2"}
+@@soundfade{"volume":0,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"bre2","volume":0.5,"file":"SE_Vehicle_0017.mp3"}
+	その車、ピカピカのポンティアックは……。
+	マックスのトラックにぶつける勢いで突っ込んでくる
+	と急ブレーキをかけ、ドアを開ける前に――
+
+@@soundfade{"time":500,"volume":0,"target":"bre2"}
+	開いていた窓から、真っ黒な銃口がいくつもこっちに
+	ガンを飛ばしていた――
+	俺はひとり、汚い床に伏せる。
+
+@@sound{"volume":1,"file":"BGM_18.mp3"}
+@@message{"faceFile":"01_fa_gian_bad1_1_5_2_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_0974.mp3","target":"message"}
+	「婆さん！　アブねえ逃げろ！！」
+
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0077.mp3","target":"message"}
+	「えっ」
+
+@@se{"playCount":0,"ambient":false,"id":"huse","volume":1,"file":"SE_LF_0014.mp3"}
+@@image{"file":"02_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"gradation_01_rev.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"machine","volume":0.25,"file":"SE_Weapon_0006.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"glass","volume":1,"file":"SE_A5_09287.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	マックスが棒立ちのまま、きょとんとしたツラを――
+	そこに、店の外からオレンジ色の銃火が襲いかかる。
+	一瞬でガラスがコナゴナになり、
+
+//;SE:マシンガン　ショットガン斉射
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0078.mp3","target":"message"}
+	「うわあああ！！」
+
+@@soundfade{"volume":0,"target":"huse"}
+@@soundfade{"volume":0,"target":"glass"}
+@@soundfade{"volume":0,"target":"machine"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+	伏せた俺の上に、ナイフみたいなガラスが飛び散る。
+
+@@sestop{}
+// →[rockwell05_01casablanca02:]
+// END

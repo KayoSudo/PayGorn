@@ -1,0 +1,393 @@
+//シーンID[ rockwell05_02baksi03 ]
+@@sound{"volume":1,"file":"BGM_bad07.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;場面切り替え
+//;バクシー視点へ
+//;SE:離れた場所での銃撃戦
+//;SE:トラック、車を吹き飛ばす
+@@wait{"force":false,"time":1500}
+@@image{"file":"BG02_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"ruga","volume":0.25,"file":"SE_45luger.mp3"}
+@@wait{"force":false,"time":1500}
+@@se{"playCount":0,"ambient":false,"id":"machi","volume":0.55,"file":"SE_Weapon_0036.mp3"}
+@@wait{"force":false,"time":750}
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_3_3_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_0644.mp3","target":"message"}
+	「……ンあ！？　なんだあ、仲間割れか」
+
+@@message{"target":"message"}
+	バクシーは隠れていたスクラップの陰で、その騒音に
+	気付いた。
+	そして――慎重に、逆側の物陰から小さく顔を出す。
+
+@@message{"target":"message"}
+	その目に映ったのは……。
+	こちらとは別の方向に向かってマシンガンの炎をぶち
+	まけているシカゴの男たち、そして。
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_2_3_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_0645.mp3","target":"message"}
+	「……な。まさか――」
+
+@@message{"target":"message"}
+	突っ込んでくるトラックの、凶暴なスピード。
+	そして――
+	その荷台で、暴風にはためく金色の髪が……見えた。
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_7_5_3_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_0646.mp3","target":"message"}
+	「ウッソぉおおお！？」
+
+@@wait{"force":false,"time":500}
+//;場面切り替え
+//;ジャン視点へ
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@wait{"force":false,"time":1500}
+@@image{"file":"BG02_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+	トラックは、後ろからマシンガンで撃ちまくられ――
+	そして、廃墟になっていた自動車修理工場か何かの前
+	まで突っ込んでゆく。
+
+@@message{"target":"message"}
+	そこにも、マフィアの死体、そして。
+	銃を持ったシカゴ野郎どもの姿が、あった。
+	そいつらは、こちらに銃口を向けるが――
+
+@@message{"target":"message"}
+	明らかに、連中の目と銃口は迷っていた。
+	こっちを撃つか――
+	この先の、追い詰めた何かを撃つか、を。
+
+//;SE:ルガー再装填
+//;6
+
+@@se{"playCount":0,"ambient":false,"id":"maga","volume":1,"file":"SE_Weapon_0043.mp3"}
+	俺は新しい弾倉を食わせた拳銃でトラックの屋根をぶ
+	ん殴り、吠える。
+
+@@message{"faceFile":"01_fa_gian_bad1_1_8_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1032.mp3","target":"message"}
+	「止めろ、マックス！！」
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0119.mp3","target":"message"}
+	「え、えええ！！　そういうのはもっと早く！」
+
+@@soundfade{"volume":0,"target":"maga"}
+@@se{"playCount":0,"ambient":false,"id":"bre","volume":1,"file":"SE_Vehicle_0017.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+//;SE:急ブレーキ　金切音　タイヤズザー
+
+@@message{"target":"message"}
+	それでも、マックスはトラックに急ブレーキ。
+	車体がぐにゃぐにゃ揺れながら軋み――
+	後輪が派手に滑って、車体は倒れそうに横滑りする。
+
+@@message{"faceFile":"","label":"シカゴマフィア14","voiceFile":"","target":"message"}
+	「う、うわああ！！　ギャ！」
+
+@@message{"faceFile":"","label":"デイヴの部下３","voiceFile":"","target":"message"}
+	「アッ、ひぃアアア！！」
+
+@@soundfade{"volume":0,"target":"bre"}
+//;SE:車にはねられる　
+
+@@se{"playCount":0,"ambient":false,"id":"hane","volume":1,"file":"SE_Action_0009.mp3"}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"hane2","volume":0.6,"file":"SE_Action_0040.mp3"}
+@@screeneffect{"y":16,"type":"star","time":150,"x":16}
+@@image{"file":"BG02_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	その横滑りに、マシンガンを構えていたヤクザと、見
+	覚えがあるデイヴの手下の野郎が、派手に跳ね飛ばさ
+	れ――
+
+@@message{"faceFile":"","label":"シカゴマフィア９","voiceFile":"","target":"message"}
+	「て、てめえ！！　ＧＤの――」
+
+@@soundfade{"volume":0,"target":"hane"}
+@@soundfade{"volume":0,"target":"hane2"}
+//;SE:ルガー発射
+//;6→5
+
+@@se{"playCount":0,"ambient":false,"id":"ruga2","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":150,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"blood","volume":0.3,"file":"SE_ld1_00083.mp3"}
+	ヤクザの一人の顔面に俺は大穴を開けて黙らせる。
+	そして、ピストルを向けていたやつにも１発。
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"volume":0,"target":"ruga2"}
+@@soundfade{"volume":0,"target":"blood"}
+//;SE:ルガー発射
+//;5→4
+
+@@se{"playCount":0,"ambient":false,"id":"ruga3","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":150,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"meat","volume":0.45,"file":"SE_ld1_00080.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"blood2","volume":0.45,"file":"SE_A5_13404.mp3"}
+@@wait{"force":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"down","volume":0.45,"file":"SE_Action_0022.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"down2","volume":0.45,"file":"SE_A5_10317.mp3"}
+	そいつもくるくる派手に回ってぶっ倒れると――
+	俺は、見えない相手に向かって。
+	確実にまだ生きている、そう確信した、あいつに。
+
+@@soundfade{"volume":0,"target":"ruga3"}
+@@soundfade{"volume":0,"target":"meat"}
+@@soundfade{"volume":0,"target":"blood2"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"01_fa_gian_bad1_1_5_3_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1033.mp3","target":"message"}
+	「ッ、バクシーーーッ！！
+	　てめえこの！　キチガイ野郎ーーーッ！！」
+
+@@soundfade{"volume":0,"target":"down2"}
+@@soundfade{"volume":0,"target":"down"}
+	叫んだ、肺の中から空気と、血を絞りだすようにして、
+	この硝煙と血の臭いの中で、吠えた。
+	俺のその絶叫に、
+
+//;SE:マシンガン　中距離
+
+@@se{"playCount":0,"ambient":false,"id":"machi2","volume":0.4,"file":"SE_Weapon_0002.mp3"}
+	後方で、マシンガンの銃声が応えて空気を引き裂く。
+	周囲に隠れていたヤクザどもが、殺気立ったツラと銃
+	口をこちらに向け――
+
+@@message{"faceFile":"","label":"シカゴマフィア15","voiceFile":"","target":"message"}
+	「ふざけやがって！　ぶっ殺せ！！」
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"volume":0,"target":"machi2"}
+//;SE:ショットガン
+//;SE:ルガー発射
+//;4→3
+//;SE:ルガー発射
+//;3→2
+
+@@se{"playCount":0,"ambient":false,"id":"shot","volume":0.6,"file":"SE_Weapon_0045.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"ruga4","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":150,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"meat2","volume":0.5,"file":"SE_ld1_00080.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"blood3","volume":0.5,"file":"SE_A5_13403.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"volume":0,"target":"shot"}
+@@soundfade{"volume":0,"target":"ruga4"}
+@@soundfade{"volume":0,"target":"meat2"}
+@@soundfade{"volume":0,"target":"blood3"}
+@@se{"playCount":0,"ambient":false,"id":"ruga5","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":150,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"blood4","volume":0.5,"file":"SE_ld1_00083.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	カッツォ！　あの野郎、どこだ！？
+
+@@message{"target":"message"}
+	俺は、突っ込んできた迂闊なマヌケを吹き飛ばし、だ
+	が――
+	別の銃口が俺を狙っているのに気づき、
+
+@@soundfade{"volume":0,"target":"ruga5"}
+@@soundfade{"volume":0,"target":"blood4"}
+@@message{"faceFile":"01_fa_gian_bad1_1_4_6_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1034.mp3","target":"message"}
+	「チィ！！　――ば……！！」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":100,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG02_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":100,"pattern":"amf02_horizontal01.png"}
+	叫ぼうとした、その時だった。
+	――視界の隅で、何かが……動いていた。
+	真っ黒い影が、フッと現れ、消えたような。
+
+//;SE:バクシー疾走
+
+@@se{"playCount":0,"ambient":true,"id":"step2","volume":1,"file":"SE_S181-18.mp3"}
+	最初、でかい猫かヘビが走ってきたのかと思った。
+	スクラップの影から飛び出したそいつは――
+	駆け抜けざまに、俺を狙っていたヤクザを、
+
+//;SE:バクシーのピストル　１発
+
+@@se{"playCount":0,"ambient":false,"id":"pis","volume":0.75,"file":"SE_Weapon_0001.mp3"}
+	背後から両耳を撃ちぬくようにして撃ち倒して。
+	そのまま走り、そして。
+
+//;SE:トラックが揺れる　飛び乗る
+@@soundfade{"volume":0,"target":"pis"}
+@@soundfade{"volume":0,"target":"step2"}
+@@se{"playCount":0,"ambient":false,"id":"nori","volume":1,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@message{"faceFile":"02_fa_baxy_bad2_3_10_1_1_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_0647.mp3","target":"message"}
+	「ハ、ハァ！！　いい子だぜドギィ！！
+	　――助かった！」
+
+@@soundfade{"volume":0,"target":"nori"}
+@@message{"faceFile":"01_fa_gian_bad1_1_6_0_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1035.mp3","target":"message"}
+	「うるせえこの電柱野郎！
+	　……クッソ、生きてやがったな」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_8_1_1_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_0648.mp3","target":"message"}
+	「ハハァ、まさかオメーが来るとはなあ。
+	　どういう風の吹き回しだよコレ」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_5_0_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1036.mp3","target":"message"}
+	「風なんざそのへん吹かせとけ！
+	　まだ、てめーには用事があるんだよ……！」
+
+@@message{"target":"message"}
+	俺は、ヘソのあたりから息と声が漏れて。
+	それを吐ききる前に、叫んでいた。
+
+@@message{"faceFile":"01_fa_gian_bad1_1_5_1_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1037.mp3","target":"message"}
+	「マックス、出せ！　突っ走れ！」
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0120.mp3","target":"message"}
+	「だ、出すって！？　ここ、行き止まり――」
+
+//;SE:トラックを殴る
+@@se{"playCount":0,"ambient":false,"id":"naguri","volume":1,"file":"SE_Facilities_0022.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@message{"faceFile":"01_fa_gian_bad1_1_5_1_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1038.mp3","target":"message"}
+	「いま来たところを引き返すんだよ！　簡単だろ」
+
+@@soundfade{"volume":0,"target":"naguri"}
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0121.mp3","target":"message"}
+	「おうっ、って……。
+	　んなっ、無茶苦茶だあ！
+	　今度こそビンゴカードにされちまうよお！！」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_5_0_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1039.mp3","target":"message"}
+	「じゃあここで先にど真ん中の穴開けてやろうか？
+	　――とっとと出せ！　早く！」
+
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0122.mp3","target":"message"}
+	「うわあああ！　ちくしょー！
+	　てめーーー、おぼえてろーーー！」
+
+//;SE:トラックギア　アクセルふかして急発進
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"tra","volume":1,"file":"SE_Vehicle_0036.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG02_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+	トラックは、がくんと揺れると――
+	タイヤに悲鳴をあげさせながらバック、そしてまたエ
+	ンストしたかのように揺れると……走りだす。
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_8_1_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0649.mp3","target":"message"}
+	「ハハァーッ、こいつはゴキゲンだ！
+	　ヘイ運ちゃん、１メーターで行けるとこまでな！」
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0123.mp3","target":"message"}
+	「うるせえ！　だったら……！
+	　ひゃ、う、撃ってキタア！！」
+
+//;SE:マシンガン
+@@se{"playCount":0,"ambient":false,"id":"machi3","volume":0.45,"file":"SE_Weapon_0036.mp3"}
+@@message{"faceFile":"","label":"シカゴマフィア12","voiceFile":"","target":"message"}
+	「クソッ、逃げるぞ！　撃て、ぶっ殺せ！！」
+
+@@soundfade{"volume":0,"target":"machi3"}
+//;SE:ルガー発射
+//;2→1
+
+@@se{"playCount":0,"ambient":false,"id":"ruga6","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"sibu","volume":0.55,"file":"SE_A5_13403.mp3"}
+	トラックの周囲を、マシンガンの弾が切り裂いてゆく。
+	その弾雨の中――
+	俺は、狙いをつけていたシカゴ野郎を撃ち倒し、
+
+@@soundfade{"volume":0,"target":"sibu"}
+@@soundfade{"volume":0,"target":"ruga6"}
+//;SE:ルガー発射
+//;1→0
+
+@@se{"playCount":0,"ambient":false,"id":"ruga7","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"glass2","volume":0.35,"file":"SE_A5_09287.mp3"}
+	もう１発で、運転席に野郎どもが駆け込んでいた
+	セダンを撃って、フロントガラスをコナゴナにする。
+	だが――クソッ、また弾切れか！
+
+@@soundfade{"volume":0,"target":"ruga7"}
+@@se{"playCount":0,"ambient":false,"id":"maga2","volume":1,"file":"SE_Weapon_0043.mp3"}
+//;SE:トラック疾走　
+//;SE:ルガーマガジンチェンジ
+//;再装填
+//;6
+@@message{"faceFile":"01_fa_gian_bad1_1_3_3_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1040.mp3","target":"message"}
+	「ストロンツォ、こいつが最後のタマか――」
+
+@@soundfade{"volume":0,"target":"glass2"}
+	その間も、背後からマシンガンの弾が襲ってくる。
+	トラックが進む前には……
+	動き出したセダンが、道を塞ごうと車体を回す。
+
+@@soundfade{"volume":0,"target":"maga2"}
+@@se{"playCount":0,"ambient":false,"id":"ruga8","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"chou","volume":0.3,"file":"SE_Weapon_0047.mp3"}
+//;SE:ルガー発射
+//;6→5
+
+@@message{"target":"message"}
+	俺はそのセダンを撃つが……クソ、遠すぎた、外れた
+	上に――
+	そのセダンは、ゆっくり、遮断機のように動き出す。
+
+@@soundfade{"volume":0,"target":"ruga8"}
+@@soundfade{"volume":0,"target":"chou"}
+@@message{"faceFile":"02_fa_baxy_bad2_3_4_2_3_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_0650.mp3","target":"message"}
+	「俺のチャカもあと１発……ってか。
+	　クソぁ、撃ちすぎてスライド焼き付いた」
+
+@@sestop{"id":"ruga"}
+@@sestop{"id":"machi"}
+@@sestop{"id":"maga"}
+@@sestop{"id":"bre"}
+@@sestop{"id":"hane"}
+@@sestop{"id":"hane2"}
+@@sestop{"id":"ruga2"}
+@@sestop{"id":"blood"}
+@@sestop{"id":"ruga3"}
+@@sestop{"id":"meat"}
+@@sestop{"id":"blood2"}
+@@sestop{"id":"down"}
+@@sestop{"id":"down2"}
+@@sestop{"id":"machi2"}
+@@sestop{"id":"shot"}
+@@sestop{"id":"ruga4"}
+@@sestop{"id":"meat2"}
+@@sestop{"id":"blood3"}
+@@sestop{"id":"ruga5"}
+@@sestop{"id":"blood4"}
+@@sestop{"id":"step2"}
+@@sestop{"id":"pis"}
+@@sestop{"id":"nori"}
+@@sestop{"id":"naguri"}
+@@sestop{"id":"machi3"}
+@@sestop{"id":"ruga6"}
+@@sestop{"id":"sibu"}
+@@sestop{"id":"ruga7"}
+@@sestop{"id":"glass2"}
+@@sestop{"id":"maga2"}
+@@sestop{"id":"ruga8"}
+@@sestop{"id":"chou"}
+//;SE:ガチャガチャ
+
+@@se{"playCount":0,"ambient":false,"id":"maga3","volume":1,"file":"SE_Weapon_0043.mp3"}
+	バクシーは持っていたピストルをガチャガチャ動かし
+	入っていた弾をはじき出してそれを口にくわえ、ガラ
+	クタになったピストルを投げ捨てた。
+
+@@soundfade{"volume":0,"target":"maga3"}
+// →[rockwell05_02baksi04:]
+// END

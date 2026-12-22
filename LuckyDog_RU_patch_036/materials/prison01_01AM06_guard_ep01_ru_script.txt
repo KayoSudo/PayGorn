@@ -1,0 +1,336 @@
+//シーンID[ prison01_01AM06_guard_ep01 ]
+//;知り合いの看守を探してみる
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Всего за несколько дней
+	мой любимый Мэдисон
+	изменился до неузнаваемости.
+
+@@message{"target":"message"}
+	Признаться, тюрем
+	я повидал немало.
+	Но нынешний Мэдисон
+
+@@message{"target":"message"}
+	уверенно рвётся
+	в тройку худших.
+
+@@message{"target":"message"}
+	Дело дрянь.
+	На воле CR:5 тоже
+	на грани гибели,
+
+@@message{"target":"message"}
+	да ещё всех капо
+	разом арестовали…
+
+@@message{"target":"message"}
+	Но переполненная тюрьма,
+	где никто толком
+	ни за чем не следит, — ещё хуже.
+
+@@message{"target":"message"}
+	Это моё личное мнение.
+	Но я в нём уверен.
+
+@@message{"target":"message"}
+	Пока удавалось жить без забот.
+	Выручали тюремные хитрости
+	да редкое напоминание:
+
+@@message{"target":"message"}
+	я, вообще-то, тоже из мафии.
+
+@@message{"target":"message"}
+	Теперь так не получится.
+	Знаю — как бывает с предчувствием,
+	которое всегда сбывается.
+
+@@message{"target":"message"}
+	Но дрожать в углу и молиться
+	тоже бесполезно.
+
+@@message{"target":"message"}
+	Пока я холлман
+	и могу хоть немного
+	свободно передвигаться…
+
+@@message{"target":"message"}
+	Надо прежде всего
+	раздобыть сведения.
+
+@@message{"target":"message"}
+	Говорю одному из отдыхающих
+	холлманов, что отойду в сортир,
+	и выбираюсь из столовой.
+
+//;背景:刑務所/１階通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	Чёрт…
+	Были бы здесь Джошуа или Ллойд…
+
+@@message{"target":"message"}
+	Они не из тех сволочей,
+	которые вымещают злобу на зэках.
+	У них можно было бы разузнать…
+
+@@message{"target":"message"}
+	И вообще: как таких приличных
+	молодых людей занесло
+	в надзиратели на гроши?
+
+@@message{"target":"message"}
+	Ллойд-то ладно, с его…
+	особенностями. Но Джошуа?
+
+@@message{"target":"message"}
+	Кстати…
+	В последние дни
+	ни того, ни другого не видно.
+
+@@message{"target":"message"}
+	Кругом только
+	безликие сволочи в форме.
+
+@@message{"target":"message"}
+	Что творится?
+	Неужели и их перевели?
+	Ох, какую карту ни вытяни — пусто.
+
+@@message{"target":"message"}
+	Похоже, и у господ чиновников
+	сейчас сплошная суета…
+
+@@message{"target":"message"}
+	Попробую закинуть удочку.
+	Беру ведро со шваброй
+	и неторопливо иду по коридору.
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":250}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical03_hrz.png"}
+	К лестнице на второй этаж,
+	в укромный уголок за ней.
+
+@@message{"target":"message"}
+	Там надзирателям удобно
+	перекурить после обхода
+	или просто побездельничать.
+
+@@soundfade{"time":1000,"volume":0,"target":"GianStep1"}
+	О, есть один!
+	Незнакомый.
+	Очень кстати.
+
+@@message{"faceFile":"01_fa_gian_2_0_4_4_3_0_0.png","label":"Джан","voiceFile":"gian_0104.mp3","target":"message"}
+	«Здра-а-сьте! Разрешите пройти.
+	Давненько не виделись, начальник! Моё почтение».
+
+@@message{"faceFile":"","label":"Надзиратель 12","voiceFile":"","target":"message"}
+	«А? Ты кто такой?»
+
+@@message{"target":"message"}
+	Лицо незнакомое.
+	Наверняка новый надзиратель,
+	прибывший вместе с этим бардаком.
+
+@@message{"target":"message"}
+	Красная рожа,
+	заботливо взращенное на пиве
+	отвислое брюхо.
+
+@@message{"target":"message"}
+	Кланяюсь ему,
+	заискиваю и вру напропалую.
+
+@@message{"faceFile":"01_fa_gian_2_0_12_3_3_0_0.png","label":"Джан","voiceFile":"gian_0105.mp3","target":"message"}
+	«Я Джан, новый холлман.
+	А вы, начальник, прямо цветёте!
+	В Буффало вы меня так выручали… Да-да!»
+
+@@message{"label":"Надзиратель 12","target":"message"}
+	«Чего? Что ты несёшь, деревня?
+	Буффало? Меня позавчера
+	из Иллинойса в эту глушь прислали.
+
+@@message{"label":"Надзиратель 12","target":"message"}
+	Ты обознался, шпана».
+
+@@message{"target":"message"}
+	Бинго. Надзиратель из Иллинойса.
+	Значит, сюда точно
+	сгоняют не только зэков,
+
+@@message{"target":"message"}
+	но и охрану.
+
+@@message{"faceFile":"01_fa_gian_2_0_12_3_4_0_0.png","label":"Джан","voiceFile":"gian_0106.mp3","target":"message"}
+	«Ой! Извиняйте…
+	Уж больно вы похожи на одного из Буффало.
+	Тоже красавец. Вот я и перепутал!»
+
+@@message{"faceFile":"","label":"Надзиратель 12","voiceFile":"","target":"message"}
+	«Хм. Пустобрёх».
+
+@@message{"target":"message"}
+	Он сплёвывает.
+	Но уже не такой колючий.
+	Легко же тебя…
+
+@@message{"faceFile":"01_fa_gian_3_0_3_3_3_0_0.png","label":"Джан","voiceFile":"gian_0107.mp3","target":"message"}
+	«Ну раз уж познакомились,
+	позвольте засвидетельствовать почтение…»
+
+@@se{"playCount":0,"ambient":false,"id":"sasidasu1","volume":1,"file":"SE_Apparel_0006.mp3"}
+	Достаю из щели в ботинке
+	серебряную двухдолларовую монету.
+	Она вся чёрная:
+
+@@message{"target":"message"}
+	нарочно испачкал табачным пеплом.
+	Обтираю об штаны
+	и незаметно протягиваю ему.
+
+@@soundfade{"time":500,"volume":0,"target":"sasidasu1"}
+@@message{"faceFile":"","label":"Надзиратель 12","voiceFile":"","target":"message"}
+	«А?.. Ну ты…»
+
+@@message{"faceFile":"01_fa_gian_3_0_3_0_3_0_0.png","label":"Джан","voiceFile":"gian_0108.mp3","target":"message"}
+	«Уж чем богаты…
+	Буду надеяться на вашу благосклонность. Да».
+
+@@message{"faceFile":"","label":"Надзиратель 12","voiceFile":"","target":"message"}
+	«Тьфу. Мелко плаваешь».
+
+@@se{"playCount":0,"ambient":false,"id":"toru1","volume":0.6,"file":"SE_A6_17469.mp3"}
+@@screeneffect{"y":4,"type":"star","time":250,"x":4}
+@@soundfade{"time":500,"volume":0,"target":"toru1"}
+	Монета, однако,
+	исчезла мгновенно.
+	Много ли платят надзирателям?
+
+@@message{"target":"message"}
+	Для тюрьмы расход ощутимый.
+	Но необходимый.
+
+@@message{"faceFile":"","label":"Надзиратель 12","voiceFile":"","target":"message"}
+	«Ну? Торговать хочешь?»
+
+@@message{"target":"message"}
+	Мамочка любит
+	понятливых дяденек.
+
+@@message{"faceFile":"01_fa_gian_1_0_10_1_1_0_0.png","label":"Джан","voiceFile":"gian_0109.mp3","target":"message"}
+	«Хе-хе. За этим ещё обращусь.
+	А сейчас-то, сами понимаете…»
+
+@@message{"faceFile":"","label":"Надзиратель 12","voiceFile":"","target":"message"}
+	«Не дурак.
+	Я и сам только-только
+	из тюрьмы округа Кук.
+
+@@message{"faceFile":"","label":"Надзиратель 12","voiceFile":"","target":"message"}
+	Ладно, со временем разберёмся».
+
+@@message{"faceFile":"01_fa_gian_4_0_0_1_3_0_0_0.png","label":"Джан","voiceFile":"gian_0110.mp3","target":"message"}
+	«Ох, нелегко вам…
+	А тут тоже вверх дном всё.
+	Народу понаехало — не знаем, куда бежать».
+
+@@message{"target":"message"}
+	На мою ухмылку и слова
+	он отвечает подозрительным взглядом.
+
+@@message{"target":"message"}
+	Не смущаясь,
+	протягиваю ему сигарету с воли.
+
+@@message{"target":"message"}
+	Раз взял взятку —
+	считай, уже у меня на крючке.
+
+@@message{"faceFile":"","label":"Надзиратель 12","voiceFile":"","target":"message"}
+	«Хм… Я и сам не всё знаю.
+	Но ладно. Новеньких ещё навезут.
+	Готовься».
+
+@@message{"target":"message"}
+	Серьёзно?..
+	Изображать удивление не пришлось.
+	Я и вправду обомлел.
+
+@@message{"faceFile":"","label":"Надзиратель 12","voiceFile":"","target":"message"}
+	«Вам же выгодно:
+	больше народу — бойчее торговля.
+	Радуйся, эй!»
+
+@@message{"faceFile":"","label":"Надзиратель 12","voiceFile":"","target":"message"}
+	«И на налоги для нас заработай.
+	Зажмёшь — вылетишь из холлманов
+	и отправишься в карцер, деревня!»
+
+@@se{"playCount":0,"ambient":false,"id":"KansyuStep1","volume":1,"file":"SE_Footstep_0027.mp3"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":1500,"volume":0,"target":"KansyuStep1"}
+@@message{"target":"message"}
+	Грязный надзиратель
+	осклабился, обругал меня
+	и ушёл.
+
+@@message{"target":"message"}
+	Я остался среди вони
+	табачной смолы и плевков…
+
+@@soundfade{"volume":0,"time":3000}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Сведения добыл.
+	Только хуже их не придумаешь.
+	И сделать ничего не могу.
+
+@@message{"target":"message"}
+	Остаётся ждать,
+	пока это худшее
+	тихо подкрадётся ко мне.
+
+@@message{"target":"message"}
+	Но что, чёрт возьми, случилось?
+	Зачем сюда напихали
+	столько зэков?
+
+@@message{"target":"message"}
+	Ни черта не понимаю…
+
+@@message{"target":"message"}
+	Как бы то ни было,
+	лучше знать даже самое плохое,
+	чем угодить в сточную канаву
+
+@@message{"target":"message"}
+	и утонуть,
+	не понимая, что происходит.
+
+@@message{"target":"message"}
+	Ведь в такой передряге
+	жизнь может спасти
+	даже жалкая дощечка…
+
+//;ここまで
+// →[prison01_02PM01_intro:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

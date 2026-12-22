@@ -1,0 +1,565 @@
+//シーンID[ rockwell01_01ambush06 ]
+
+@@sound{"volume":1,"file":"BGM_22.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:森林（早朝、曇）
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"volume":0,"time":500}
+	──……!!
+
+@@message{"target":"message"}
+	──Злой дух. Показался. Промелькнул.
+
+@@message{"target":"message"}
+	Он………….
+
+//;※立ち上がるバクシー　立ち絵？
+//;↓静かに息を吐く、ゆっくり漏れる感じ
+@@se{"playCount":0,"ambient":false,"id":"Tatsu1","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"02_st_baxy_prison2_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+@@message{"faceFile":"02_fa_baxy_bad2_0_4_5_3_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0267.mp3","target":"message"}
+	«──………………»
+
+@@soundfade{"time":500,"volume":0,"target":"Tatsu1"}
+@@message{"faceFile":"01_fa_gian_2_6_1_1_1_2_0.png","label":"Джан","voiceFile":"gian_0718.mp3","target":"message"}
+	«У-у, у-ваа…… у-у……»
+
+@@message{"faceFile":"","label":"Гангстер из Чикаго 2","voiceFile":"","target":"message"}
+	«Н? Что с пацаном. Чего бормочет»
+
+@@message{"faceFile":"","label":"Гангстер из Чикаго 3","voiceFile":"","target":"message"}
+	«Ха-а? Куда это он смотрит ── ……Фун,
+	за спину, за спину, мол? Такой
+	манговый трюк пройдёт ли ──»
+
+@@soundfade{"volume":0,"time":1500}
+	Один бандит рассмеялся ── прежде чем
+	голос его угас,
+
+//;SE:ヒュンヒュン　腕が伸びる
+@@se{"playCount":0,"ambient":false,"id":"Ude1","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@soundfade{"time":1000,"volume":0,"target":"Ude1"}
+@@sound{"volume":1,"file":"BGM_bad23.mp3"}
+@@message{"faceFile":"","label":"Гангстер из Чикаго 3","voiceFile":"","target":"message"}
+	«……Ги!! Ги-гуа……!!»
+
+@@message{"faceFile":"","label":"Гангстер из Чикаго 2","voiceFile":"","target":"message"}
+	«Гуэ! Э-э-э……!!»
+
+@@message{"target":"message"}
+	……!! Ч-что ──
+
+//;SE:グキボキ　骨がきしむ
+
+@@se{"playCount":0,"ambient":false,"id":"Boki1","volume":1,"file":"SE_ld1_00258.mp3"}
+@@colorflush{"color":4060086271,"time":50,"postTime":50,"preTime":50}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Boki1"}
+	В моих глазах промелькнул злой дух ──
+	Беззвучно вставший Бакши ── своими
+	кнутообразными руками поймал
+
+@@message{"target":"message"}
+	подонков…….
+
+@@se{"playCount":0,"ambient":false,"id":"Boki2","volume":0.8,"file":"SE_ld1_00261.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Схватил их за шеи и, как котят, двух
+	бандитов подвесил в воздухе. Шейные
+	кости, хрящи горла хрустят, давятся ──
+
+@@message{"target":"message"}
+	звук
+
+@@soundfade{"time":500,"volume":0,"target":"Boki2"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"","label":"Гангстер из Чикаго 4","voiceFile":"","target":"message"}
+	«У-у-ва! Ува-а-а!! Т-ты!»
+
+@@message{"faceFile":"","label":"Гангстер из Чикаго 1","voiceFile":"","target":"message"}
+	«……Хи-ы!? Н-неужто ── почему……!»
+
+@@se{"playCount":0,"ambient":false,"id":"GangStep1","volume":1,"file":"SE_Footstep_0032.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"GangStep2","volume":1,"file":"SE_Footstep_0029.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"GangStep1"}
+@@soundfade{"time":1500,"volume":0,"target":"GangStep2"}
+@@message{"target":"message"}
+	Бандиты, забыв спасти товарищей,
+	разбегаются врассыпную, а перед ними
+	── Бакши, безмолвно, обеими руками,
+
+@@se{"playCount":0,"ambient":false,"id":"simeru1","volume":1,"file":"SE_A1_07139_c.mp3"}
+@@colorflush{"color":4110417919,"time":50,"postTime":50,"preTime":50}
+@@soundfade{"time":500,"volume":0,"target":"simeru1"}
+@@message{"faceFile":"","label":"Гангстер из Чикаго 2","voiceFile":"","target":"message"}
+	«Гу-гуа……! ……Хи, п-прекрати-и-и!»
+
+//;SE:ブゥン！　風斬り音
+//;SE:グシャ　顔面潰れる
+@@se{"playCount":0,"ambient":false,"id":"Hyu1","volume":1,"file":"SE_ld1_00084.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1000,"volume":0,"target":"Hyu1"}
+@@se{"playCount":0,"ambient":false,"id":"Gusya1","volume":1,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"butubutu.png"}
+@@message{"faceFile":"","label":"Гангстер из Чикаго 3","voiceFile":"","target":"message"}
+	«Губа-а! Ги!!»
+
+@@soundfade{"time":500,"volume":0,"target":"Gusya1"}
+//;SE:ブゥン！　風斬り音
+//;SE:グシャ　顔面潰れる
+//;２と３死亡
+
+@@se{"playCount":0,"ambient":false,"id":"Hyu2","volume":1,"file":"SE_ld1_00084.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1000,"volume":0,"target":"Hyu2"}
+@@se{"playCount":0,"ambient":false,"id":"Gusya2","volume":1,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Бакши, молча, как мертвец ── лёгко
+	болтающиеся тела подонков, схваченные
+	за шеи и лица, хлопнул друг о друга,
+
+@@message{"target":"message"}
+	как в ладоши, много раз……
+
+@@soundfade{"time":500,"volume":0,"target":"Gusya2"}
+//;SE:グシャ！！　さいごは頭蓋骨が砕ける
+
+@@se{"playCount":0,"ambient":false,"id":"Gusya3","volume":1,"file":"SE_ld1_00259.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Gusya4","volume":1,"file":"SE_ld1_00080.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+	……!! У-э……
+
+@@soundfade{"time":500,"volume":0,"target":"Gusya3"}
+@@soundfade{"time":500,"volume":0,"target":"Gusya4"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+	Мужчины, которым лица с огромной силой
+	хлопали друг о друга, ── на какой-то
+	раз этого насилия, лицевые кости и
+
+@@message{"target":"message"}
+	череп хрустнули ──
+
+@@message{"target":"message"}
+	……крики исчезли, и они перестали
+	двигаться.
+
+//;SE:マシンガンの遊底を引く
+
+@@se{"playCount":0,"ambient":false,"id":"Kamae1","volume":0.65,"file":"SE_Weapon_0043.mp3"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@message{"faceFile":"","label":"Гангстер из Чикаго 4","voiceFile":"","target":"message"}
+	«……Хи-хи!! ……Ч-чёртов! Монстр ты, ты!»
+
+@@message{"target":"message"}
+	Только тогда ── пришедший в себя от
+	паники бандит поднял пулемёт и
+	направил ствол на Бакши.
+
+@@soundfade{"time":500,"volume":0,"target":"Kamae1"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Гангстер из Чикаго 1","voiceFile":"","target":"message"}
+	«Б-бухни! Убивай! Чёрт, в ад катись!»
+
+@@message{"target":"message"}
+	Мужчина с чикагским акцентом тоже
+	хватает пистолет и наводит на Бакши.
+	Звуки взведения курков, несколько ──
+
+@@message{"target":"message"}
+	раздаются. ……Но Бакши молча ──
+
+@@message{"target":"message"}
+	Всё ещё болтая два трупа, сам как
+	труп, не двигаясь……. На того Бакши
+	обрушились выстрелы и алый огонь.
+
+//;SE:マシンガン　ピストル連打
+
+@@se{"playCount":0,"ambient":false,"id":"MachineGun1","volume":0.65,"file":"SE_Weapon_0004.mp3"}
+@@colorflush{"color":-251658241,"time":50,"postTime":250,"preTime":100}
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":0.65,"file":"SE_Weapon_0034.mp3"}
+@@colorflush{"color":-218103809,"time":50,"postTime":250,"preTime":100}
+@@message{"target":"message"}
+	……Тц, гу……! Чёрт ──
+
+@@message{"target":"message"}
+	Дождь свинца, выплюнутый пулемётом,
+	бесконечная смерть. И пистолеты
+	рассыпают примерно столько же пуль.
+
+@@message{"target":"message"}
+	Разрываемый тем разрушением Бакши ──
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_4_5_1_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0268.mp3","target":"message"}
+	«……Ну……!!»
+
+@@se{"playCount":0,"ambient":false,"id":"Ugoku1","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"Gusya5","volume":1,"file":"SE_ld1_00259.mp3"}
+@@colorflush{"color":-268435457,"time":50,"postTime":250,"preTime":100}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"butubutu.png"}
+@@soundfade{"time":500,"volume":0,"target":"MachineGun1"}
+@@soundfade{"time":500,"volume":0,"target":"Pistol1"}
+	……Но ── те пули поглотились трупами,
+	которые Бакши болтает, трупами их
+	товарищей, и их разорвали.
+
+@@soundfade{"time":500,"volume":0,"target":"Gusya5"}
+@@soundfade{"time":500,"volume":0,"target":"Ugoku1"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"Гангстер из Чикаго 1","voiceFile":"","target":"message"}
+	«А-а-а!! Что……»
+
+@@message{"target":"message"}
+	Изрешёченные, насквозь разорванные,
+	истекающие кровью и внутренностями
+	трупы товарищей…… бандиты на миг
+
+@@message{"target":"message"}
+	испугались. Там ──
+
+//;SE:重量物、死体を放り投げる
+@@se{"playCount":0,"ambient":false,"id":"Nageru1","volume":1,"file":"SE_A5_13415.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal05_nlp.png"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal05_nlp.png"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":14,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"Гангстер из Чикаго 4","voiceFile":"","target":"message"}
+	«Хи……! Гья-у-ва-а-а!!»
+
+@@soundfade{"time":500,"volume":0,"target":"Nageru1"}
+	Бакши, всё так же безмолвно, как
+	призрак ── метнул разорванные трупы в
+	сторону паникующих бандитов.
+
+//;SE:血まみれの死体、ぐしゃり
+
+@@se{"playCount":0,"ambient":false,"id":"Gusya6","volume":1,"file":"SE_ld1_00261.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Don1","volume":1,"file":"SE_A4_11169.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+@@message{"target":"message"}
+	Мужчина, оказавшийся под
+	окровавленными трупами, закричал, и
+	остальные, облитые кровью, забыв
+
+@@message{"target":"message"}
+	навести ружья, вопят от страха и
+	ненависти.
+
+@@soundfade{"time":500,"volume":0,"target":"Gusya6"}
+@@soundfade{"time":500,"volume":0,"target":"Don1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Там ──
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"02_st_baxy_prison2_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+//;↓ダメージでまともな声、笑い声が出ない感じで
+@@message{"faceFile":"02_fa_baxy_bad2_0_10_5_3_0_1_0_0.png","label":"Бакши","voiceFile":"baxy_0269.mp3","target":"message"}
+	«……Э. ── Кээ-э-э-э-э-э……!!»
+
+@@se{"playCount":0,"ambient":false,"id":"Jump1","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+	С воплем чудовища Бакши прыгает. В его
+	руке ── ржавое мачете ── железная
+	глыба, что собиралась разрезать меня,
+
+@@message{"target":"message"}
+	была схвачена.
+
+@@soundfade{"time":500,"volume":0,"target":"Jump1"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Гангстер из Чикаго 1","voiceFile":"","target":"message"}
+	«Чёрт, чёрт!! Монстр!!»
+
+//;SE:ピストル何発か
+//;SE:あんまり切れない刃物で惨殺
+
+@@se{"playCount":0,"ambient":false,"id":"Pistol2","volume":0.65,"file":"SE_Weapon_0034.mp3"}
+@@colorflush{"color":-301989889,"time":50,"postTime":250,"preTime":100}
+@@soundfade{"time":1000,"volume":0,"target":"Pistol2"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Gusya7","volume":1,"file":"SE_ld1_00080.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@message{"faceFile":"","label":"Гангстер из Чикаго 1","voiceFile":"","target":"message"}
+	«Ги-гиа-а-а!!»
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	К выстрелам присоединился звук, от
+	которого хочется закрыть уши ── жалкий
+	звук ── железная глыба крушит живое
+
+@@message{"target":"message"}
+	тело и кости, ── и там кровавый,
+	морозный по коже крик…….
+
+@@soundfade{"time":500,"volume":0,"target":"Gusya7"}
+//;１死亡
+@@message{"faceFile":"","label":"Гангстер из Чикаго 4","voiceFile":"","target":"message"}
+	«Ты-ы…… недомерок!!»
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Hanareru1","volume":1,"file":"SE_B3_03119.mp3"}
+@@screeneffect{"y":10,"type":"star","time":250,"x":10}
+@@image{"file":"02_st_baxy_prison2_006.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"chi1","volume":1,"file":"SE_A5_13416.mp3"}
+	Бакши отходит от мужчины, которому
+	мачете раскроил грудную клетку. С того
+	тела Бакши, из разорванного дробью
+
+@@message{"target":"message"}
+	бока, хлынула свежая кровь.
+
+@@soundfade{"time":500,"volume":0,"target":"Hanareru1"}
+@@soundfade{"time":500,"volume":0,"target":"chi1"}
+@@image{"file":"02_st_baxy_prison2_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;↓やっぱり無理……　
+@@message{"faceFile":"02_fa_baxy_bad2_0_4_2_1_0_2_0_0.png","label":"Бакши","voiceFile":"baxy_0270.mp3","target":"message"}
+	«……Гу-у…………»
+
+@@message{"target":"message"}
+	……!! ……Ку ──
+
+@@message{"target":"message"}
+	В моих глазах………….
+
+//;※画像？　地面に転がっているトンプソンマシンガン
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……Брошенный на земле пулемёт.
+	Отпечатался.
+
+@@message{"target":"message"}
+	И…………. Как в кино, стоп-кадр, мир.
+	Окровавленный клинок несущий Бакши,
+	шатающийся, как призрак.
+
+@@message{"target":"message"}
+	На того Бакши ── с очень далёкими
+	ругательствами, бандит ружьё,
+	пулемёт……
+
+@@message{"target":"message"}
+	Направив дула на Бакши, спустил крючок
+	──
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	──Я………………
+
+@@message{"target":"message"}
+	……Fanculo……!!
+
+@@se{"playCount":0,"ambient":false,"id":"Tsukamu1","volume":0.8,"file":"SE_LF_0014.mp3"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf05_circle02.png"}
+	Я ── никогда не держал и не
+	использовал ── чёртов тяжёлый кусок
+	стали, пулемёт ── руками, не
+
+@@message{"target":"message"}
+	двигающимися как следует из-за
+	наручников, схватил.
+
+@@soundfade{"time":500,"volume":0,"target":"Tsukamu1"}
+	Подонки ── меня, как камешек, ── даже
+	не смотрят.
+
+@@message{"target":"message"}
+	──Я……………… что делаю………………?
+
+@@message{"faceFile":"","label":"Гангстер из Чикаго 4","voiceFile":"","target":"message"}
+	«Сдохни! Монстр!!»
+
+@@message{"target":"message"}
+	…………!!
+
+@@soundfade{"volume":0,"time":500}
+//;SE:マシンガンの連射　大きめ、ショッキングな音
+//;さっきの襲撃後マガジンチェンジ、フルロードで20発
+//;４。バクシーのほう向いてたら予想外の方向から撃たれてわけがわからないまま死亡
+@@se{"playCount":0,"ambient":false,"id":"MachineGun2","volume":1,"file":"SE_Weapon_0002.mp3"}
+@@colorflush{"color":3976200191,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":3976200191,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":3976200191,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":3976200191,"time":50,"postTime":25,"preTime":25}
+@@se{"playCount":0,"ambient":false,"id":"bisya1","volume":1,"file":"SE_ld1_00083.mp3"}
+@@message{"faceFile":"","label":"Гангстер из Чикаго 4","voiceFile":"","target":"message"}
+	«Ага-а!?»
+
+@@soundfade{"time":500,"volume":0,"target":"bisya1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@soundfade{"time":1000,"volume":0,"target":"MachineGun2"}
+@@se{"playCount":0,"ambient":false,"id":"Utsu1","volume":0.7,"file":"SE_Action_0012.mp3"}
+@@colorflush{"color":-352321537,"time":50,"postTime":250,"preTime":100}
+@@message{"faceFile":"01_fa_gian_3_6_6_4_5_1_0.png","label":"Джан","voiceFile":"gian_0719.mp3","target":"message"}
+	«……Дзу!! Гуа ──»
+
+@@soundfade{"time":500,"volume":0,"target":"Utsu1"}
+//;あおむけ視界:空
+
+@@se{"playCount":0,"ambient":false,"id":"Korogaru1","volume":1,"file":"SE_B3_13453_a.mp3"}
+@@image{"file":"BG50_01_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+	Я……. не понимал, что такое отдача
+	пулемёта.
+
+@@soundfade{"time":500,"volume":0,"target":"Korogaru1"}
+@@message{"target":"message"}
+	Стоило спустить крючок ──
+	подпрыгнувшее ружьё ── тот кусок стали
+	прилетел ко мне…….
+
+@@message{"target":"message"}
+	Им я крепко получил по грудине,
+	опрокинулся навзничь ── дыхание
+	перехватило………….
+
+@@message{"faceFile":"01_fa_gian_2_6_2_3_7_2_0.png","label":"Джан","voiceFile":"gian_0720.mp3","target":"message"}
+	«……Гу!! Бу-ах! Ха-ах! Ха-а ──»
+
+@@message{"target":"message"}
+	Не было слышно ни криков гнева, ни
+	выстрелов. Подняв лицо и направив
+	взгляд за носки ног, в сторону, где
+
+@@message{"target":"message"}
+	были нападавшие, ──
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"gradation_01.png","y":-140,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+//;下半身剥かれてたの思い出した
+
+@@message{"target":"message"}
+	……Cazzo!
+
+@@message{"target":"message"}
+	Первым делом в поле зрения ── мой
+	член.
+
+@@se{"playCount":0,"ambient":false,"id":"Kigae1","volume":1,"file":"SE_LF_0009.mp3"}
+	Я осмотрел взглядом, сорванные и
+	брошенные штаны схватил и продел в них
+	ноги ──
+
+@@soundfade{"time":500,"volume":0,"target":"Kigae1"}
+	И затем, то ли расстреляв пули, то ли
+	спуская крючок, ни гу-гу пулемёт как
+	трость используя, руками в наручниках
+
+@@message{"target":"message"}
+	упираясь…… встаю.
+
+@@se{"playCount":0,"ambient":false,"id":"Tatsu2","volume":1,"file":"SE_Footstep_0033b.mp3"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	……Вокруг стоял дым, колючий глазам. В
+	едкий запах в носу постепенно
+	примешивался ещё горячая кровь и
+
+@@message{"target":"message"}
+	разорванных тел, внутрение смердящих
+	запахов.
+
+@@soundfade{"time":500,"volume":0,"target":"Tatsu2"}
+	……Движущегося ── кроме меня, не было.
+
+@@message{"target":"message"}
+	Нет ── не так.
+
+@@message{"target":"message"}
+	Передо мной…………. Медленно, как
+	большое дерево качается от ветра, тот
+	мужчина. Длинное тело Бакши беззвучно
+
+@@message{"target":"message"}
+	встало.
+
+@@image{"file":"02_st_baxy_prison2_006.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_5_2_1_0_2_0_0.png","label":"Бакши","voiceFile":"baxy_0271.mp3","target":"message"}
+	«──……. Фак. Этот пёсик ── что творит…………»
+
+@@message{"faceFile":"01_fa_gian_3_6_5_0_6_1_0.png","label":"Джан","voiceFile":"gian_0721.mp3","target":"message"}
+	«……Заткнись……! Ты……»
+
+@@message{"target":"message"}
+	Бакши, выплюнувший это
+	обескураженным голосом ── тело ── Из
+	разорванного дробью бока не
+
+@@message{"target":"message"}
+	удерживаемая рукой свежая кровь
+	беззвучно струилась.
+
+@@message{"target":"message"}
+	……Почему? Чёрт, я опять облажался?
+	……Опять ── облажался……!? ……Почему
+	этот псих ещё жив…….
+
+@@message{"target":"message"}
+	……Почему я Чикагских дураков
+	подстрелил?
+
+@@message{"target":"message"}
+	……Почему ──────────
+
+// →[rockwell01_01ambush07:]
+@@sestop{}
+// END

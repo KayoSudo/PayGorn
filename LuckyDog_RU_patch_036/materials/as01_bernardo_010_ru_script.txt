@@ -1,0 +1,332 @@
+//シーンID[ as01_bernardo_010 ]
+@@layervisible{"visible":false,"id":"message"}
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":750}
+//;キィサイド店内
+//;ＳＥ　グラスがガチャーン破壊音
+@@image{"file":"BG10_42_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"Glass1","volume":1,"file":"SE_Action_0004.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"Бандит 1","voiceFile":"","target":"message"}
+	Ха-ха, дерьмовое
+	заведение!
+	Принеси вина
+
+@@message{"faceFile":"","label":"Бандит 1","voiceFile":"","target":"message"}
+	дороже!!
+
+@@message{"target":"message"}
+	Мрачный мужик
+	вдруг швырнул на
+	сцену бокал с вином.
+
+@@message{"label":"Бандит 2","target":"message"}
+	Эй, красотка, хватит
+	нохать мрачные
+	песни —
+
+@@message{"label":"Бандит 2","target":"message"}
+	налей-ка!
+
+@@soundfade{"time":500,"volume":0,"target":"Glass1"}
+@@message{"target":"message"}
+	Гости, что
+	наслаждались
+	спокойной атмосферой,
+
+@@message{"target":"message"}
+	мгновенно
+	всполошились.
+
+@@message{"faceFile":"","label":"Бандит 1","voiceFile":"","target":"message"}
+	«Ну-ка, наливай,
+	старый!»
+
+@@message{"faceFile":"63_fa_nastassja_0_1_0_1_0.png","label":"Настасья","voiceFile":"nastassja_0011.mp3","target":"message"}
+	«Гость,
+	что вы—»
+
+@@message{"target":"message"}
+	Настасья,
+	в замешательстве,
+	сошла со сцены.
+
+@@message{"faceFile":"","label":"Мальчик","voiceFile":"","target":"message"}
+	«Постойте,
+	перестаньте…
+	А-а!!»
+
+@@se{"playCount":0,"ambient":false,"id":"Naguru1","volume":0.95,"file":"SE_Action_0007.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+	Официанта,
+	что остановил
+	парня, ударили.
+
+@@soundfade{"time":500,"volume":0,"target":"Naguru1"}
+@@message{"faceFile":"63_fa_nastassja_0_2_0_1_1.png","label":"Настасья","voiceFile":"nastassja_0012.mp3","target":"message"}
+	«Н-нет…
+	Стойте!»
+
+@@message{"faceFile":"","label":"Бандит 1","voiceFile":"","target":"message"}
+	«Не надоело!!
+	Га-га-га!»
+
+//;ＳＥ　テーブルひっくり返し
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"TableCrush_01","volume":1,"file":"SE_A5_07220_c.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"target":"message"}
+	Он опрокинул
+	соседний стол
+	с тарелками и бокалами.
+
+@@soundfade{"time":500,"volume":0,"target":"TableCrush_01"}
+@@message{"faceFile":"63_fa_nastassja_0_2_0_1_1.png","label":"Настасья","voiceFile":"nastassja_0013.mp3","target":"message"}
+	«…Пианино,
+	остановите
+	пианино!»
+
+@@message{"target":"message"}
+	Мужик поднял стул
+	над головой и с размаху
+
+@@message{"target":"message"}
+	обрушил его
+	на клавиши.
+
+@@se{"playCount":0,"ambient":false,"id":"Piano_Crush_A","volume":1,"file":"SE_A5_07219_short.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Piano_Crush_B","volume":1,"file":"SE_shock2.mp3"}
+@@colorflush{"color":2868903935,"time":100,"postTime":150,"preTime":50}
+@@message{"target":"message"}
+	Со звоном
+	разлетелись
+	клавиши.
+
+@@soundfade{"time":1000,"volume":0,"target":"Piano_Crush_A"}
+@@soundfade{"time":1000,"volume":0,"target":"Piano_Crush_B"}
+@@message{"faceFile":"63_fa_nastassja_0_1_1_1_1.png","label":"Настасья","voiceFile":"nastassja_0014.mp3","target":"message"}
+	«Какое
+	зверство…!»
+
+@@soundfade{"volume":0,"time":250}
+//;ＳＥ　扉バタン、ドタドタ入ってくる
+@@se{"playCount":0,"ambient":false,"id":"Ivan_DoorOpen_A","volume":1,"file":"SE_Facilities_0014.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Ivan_DoorOpen_B","volume":0.5,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG10_42_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"06_st_ivan_after_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_2_1_2_0_0_0_0_0.png","label":"Иван","voiceFile":"ivan_0470.mp3","target":"message"}
+	«— Чё вы творите-е!!
+	Кто такие-е?! Шевельнётесь
+	ещё — я вам не прощу!!»
+
+@@soundfade{"time":500,"volume":0,"target":"Ivan_DoorOpen_A"}
+@@soundfade{"time":500,"volume":0,"target":"Ivan_DoorOpen_B"}
+@@sound{"volume":1,"file":"BGM_gt18.mp3"}
+@@message{"target":"message"}
+	На этот
+	громкий гнев
+	руки бандитов
+
+@@message{"target":"message"}
+	остановились.
+
+@@message{"faceFile":"","label":"Бандит 1","voiceFile":"","target":"message"}
+	…Кто ты такой?
+	Не кичись, мелкая
+	сошка. Перед бабой
+
+@@message{"faceFile":"","label":"Бандит 1","voiceFile":"","target":"message"}
+	крашись — всё
+	равно без толку?
+
+@@message{"faceFile":"06_fa_ivan_2_1_3_2_0_0_0_0.png","label":"Иван","voiceFile":"ivan_0471.mp3","target":"message"}
+	«Заткнитесь, крысы последнего
+	сорта! Трогать мирных на чужой
+	земле — понимаете, что делаете?»
+
+@@message{"target":"message"}
+	Гостей выводили
+	мимо Ивана
+	на улицу.
+
+@@message{"faceFile":"","label":"Бандит 2","voiceFile":"","target":"message"}
+	«А? Ты из CR:5,
+	мелкая сошка?
+	Знаешь о нас.»
+
+@@message{"target":"message"}
+	Они не знали,
+	что Иван —
+	босс CR:5,
+
+@@message{"target":"message"}
+	и даже не
+	представляли.
+
+@@message{"faceFile":"","label":"Бандит 1","voiceFile":"","target":"message"}
+	Мы — Колледа
+	Нелло! В прошлом году
+
+@@message{"faceFile":"","label":"Бандит 1","voiceFile":"","target":"message"}
+	мы спасли вас,
+	деревенских! Нагните
+	головы!
+
+@@image{"file":"06_st_ivan_after_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_2_1_4_2_0_0_0_0.png","label":"Иван","voiceFile":"ivan_0472.mp3","target":"message"}
+	«…»
+
+@@message{"faceFile":"","label":"Бандит 2","voiceFile":"","target":"message"}
+	«А-а!? Что,
+	сражаться
+	хочешь?!»
+
+@@message{"target":"message"}
+	Иван перенёс вес
+	на правую ногу —
+
+@@message{"target":"message"}
+	и в последний миг
+	вернул обратно.
+
+@@message{"target":"message"}
+	Это был
+	верховный
+	приказ.
+
+@@image{"file":"06_st_ivan_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_1_1_0_0_1_0.png","label":"Иван","voiceFile":"ivan_0473.mp3","target":"message"}
+	«…Уходите, пока все
+	живы. Минуту жду.
+	Не выйдут —»
+
+@@message{"faceFile":"06_fa_ivan_1_1_0_0_1_0.png","label":"Иван","voiceFile":"ivan_0474.mp3","target":"message"}
+	«Иначе кровью
+	заплатите.»
+
+@@se{"playCount":0,"ambient":false,"id":"Kobushi1","volume":1,"file":"SE_A1_07139_c.mp3"}
+@@soundfade{"time":750,"volume":0,"target":"Kobushi1"}
+	Бандиты
+	почувствовали
+	странное давление
+
+@@message{"target":"message"}
+	от Ивана с кулаком
+	и переглянулись…
+
+@@message{"faceFile":"","label":"Бандит 1","voiceFile":"","target":"message"}
+	О, попробуй!
+	Навредишь нам —
+	знаешь, что будет?
+
+@@message{"faceFile":"","label":"Бандит 1","voiceFile":"","target":"message"}
+	Одно лечение в
+	больнице — и
+	навсегда нищий.
+
+@@message{"target":"message"}
+	Мужик выдал
+	классическую
+	провокацию.
+
+@@message{"target":"message"}
+	Один подошёл
+	к Ивану и —
+	плюх! — плюнул
+
+@@message{"target":"message"}
+	ему в лицо.
+
+@@se{"playCount":0,"ambient":false,"id":"Yokeru1","volume":1,"file":"SE_LF_0014.mp3"}
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG10_42_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@message{"target":"message"}
+	Иван мгновенно
+	уклонился
+	боксёрским шагом
+
+@@message{"target":"message"}
+	от грязной
+	жидкости —
+
+@@soundfade{"time":500,"volume":0,"target":"Yokeru1"}
+	И последняя
+	dамба
+	прорвалась.
+
+@@sound{"volume":1,"file":"BGM_18.mp3"}
+@@screeneffect{"y":20,"type":"star","time":150,"x":20}
+@@message{"faceFile":"06_fa_ivan_2_1_2_2_0_0_0_0.png","label":"Иван","voiceFile":"ivan_0475.mp3","target":"message"}
+	«Сдохни, Голуа-а-а!!»
+
+//;ＳＥ　ドカッ
+
+@@se{"playCount":0,"ambient":false,"id":"Ivan_Punch1","volume":1,"file":"SE_Action_0007.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+	Не дав
+	проговориться, —
+	кулак под челюсть.
+
+@@soundfade{"time":500,"volume":0,"target":"Ivan_Punch1"}
+@@message{"faceFile":"","label":"Бандит 1","voiceFile":"","target":"message"}
+	«Гья…?!»
+
+@@se{"playCount":0,"ambient":false,"id":"Crush_yak01","volume":1,"file":"SE_A5_07219_short.mp3"}
+@@message{"label":"Бандит 2","target":"message"}
+	«Чё ты
+	делаешь, этот—»
+
+@@se{"playCount":0,"ambient":false,"id":"Ivan_Punch2","volume":1,"file":"SE_Action_0007.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"label":"Бандит 2","target":"message"}
+	«Губо!!»
+
+@@message{"faceFile":"06_fa_ivan_3_1_1_2_3_0_0.png","label":"Иван","voiceFile":"ivan_0476.mp3","target":"message"}
+	«Рвите, рвите,
+	окрасьтесь в красный!!
+	Мусоры!!»
+
+@@soundfade{"time":500,"volume":0,"target":"Crush_yak01"}
+@@soundfade{"time":500,"volume":0,"target":"Ivan_Punch2"}
+@@se{"playCount":0,"ambient":false,"id":"Punch_kick1","volume":1,"file":"SE_Weapon_0031.mp3"}
+@@image{"file":"BG10_42_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"target":"message"}
+	Ого, драка…
+
+@@se{"playCount":0,"ambient":false,"id":"Crush_Yak02","volume":1,"file":"SE_A5_10317.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"Ivan_Action","volume":1,"file":"SE_B9_07110.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"target":"message"}
+	Точнее —
+	одностороннее насилие
+	Ивана
+
+@@message{"target":"message"}
+	пронеслось
+	по залу Кисайдо.
+
+@@soundfade{"time":500,"volume":0,"target":"Ivan_Action"}
+@@soundfade{"time":1000,"volume":0,"target":"Punch_kick1"}
+@@soundfade{"time":500,"volume":0,"target":"Crush_Yak02"}
+// →[as01_bernardo_011:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":750}
+@@sestop{}
+// END

@@ -1,0 +1,267 @@
+//シーンID[ rockwell04_01town ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":2500}
+//;背景:空（夜）
+// ▼BG：画像コマンド
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf03_slant02_rt.png"}
+@@wait{"force":false,"time":1000}
+//;昼間　どこか薄暗い　埃っぽい？
+
+@@message{"target":"message"}
+	Ржавчина сплошная, продувается,
+	освещение тоже нет. —— Сейчас рухнуть
+	готового гостиницы запасной лестницей
+
+@@message{"target":"message"}
+	мы тьме в, земле на встали.
+
+//;背景:ロックウェル/市街（夜）
+
+@@sound{"volume":0,"file":"BGM_bad04.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG02_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"pattern":"amf01_vertical01.png"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	GD босс, Итан и, кадры Бакши. И…… тех
+	пленника ставший, я…….
+
+@@message{"target":"message"}
+	Уже Лаки-Дог даже, Дайвана пискля даже
+	не ведь, бродячий пёс ниже я ——
+
+@@message{"target":"message"}
+	GD босс, Итан —— Бакши приготовил
+	группы машину сев, куда-то ушёл.
+
+@@message{"target":"message"}
+	……Этот сумасшедший, Бакши парень
+	только что, сюда до пешком пришёл
+	говорил но —— на деле, солдат и машину
+
+@@message{"target":"message"}
+	собрав, пришёл.
+
+@@message{"target":"message"}
+	……Этот, может быть —— ……Внешняя
+	сумасшедшесть, чего-то блеф？ ……На
+	деле, больше спокойный и хитрый
+
+@@message{"target":"message"}
+	мужчина что ли？
+
+@@message{"target":"message"}
+	Тот Бакши……
+
+@@image{"file":"02_st_baxy_rockwell.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0526.mp3","target":"message"}
+	«—— Ну и. Сначала сегодняшней ночи пристанище ведь. Немного
+	пешком идём ведь»
+
+@@se{"playCount":0,"ambient":true,"id":"step","volume":0.7,"file":"SE_S181-36.mp3"}
+@@message{"target":"message"}
+	Так сказал, меня к оглянувшись даже
+	без идёт. ……Связан даже не я, не
+	последует или, убежит совсем не думает
+
+@@message{"target":"message"}
+	вид был.
+
+@@message{"target":"message"}
+	……Я, та лёгкость к раздражался но ——
+
+@@message{"target":"message"}
+	……Без копейки, местности не знаю
+	враждебный Роквелл. Даже связан не
+	будучи, я полностью беспомощный. Побег
+
+@@message{"target":"message"}
+	тоже, капризы капризничать тоже не
+	могу.
+
+@@message{"target":"message"}
+	Рот пересох слишком слюну плюнуть не
+	могу. Вместо я проигравший пёс реплику
+	говорю, телеграфных столбов идущих
+
+@@message{"target":"message"}
+	будто Бакши следом продвигаюсь……
+
+@@message{"target":"message"}
+	……Сейчас, только это могу.
+
+//;SE:歩き出す
+@@se{"playCount":0,"ambient":true,"id":"step2","volume":0.75,"file":"SE_A4_04057.mp3"}
+@@message{"faceFile":"01_fa_gian_bad1_1_3_1_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0895.mp3","target":"message"}
+	«……Однако. —— Сколько дрянной город йо. Здесь горы рука
+	гостиница ведь, такси одной даже нет или, что значит йо……»
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_3_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0527.mp3","target":"message"}
+	«Хах, здесь Манхэттен не ведь а-а. Цука, такси даже давно не
+	видел ведь а-а. Уже этот город в нет ведь а»
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_6_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0528.mp3","target":"message"}
+	«Этого города самого большого гангстер кадры господин так
+	пешком идёт ведь йо, конец света ведь»
+
+@@message{"target":"message"}
+	Я возвращать слов без…… тот
+	сумасшедший парень следом, тёмного
+	Роквелла города улицы иду.
+
+@@soundfade{"time":1500,"volume":0.4,"target":"step2"}
+@@soundfade{"time":1500,"volume":0.4,"target":"step"}
+@@message{"target":"message"}
+	Уличные фонари стоят но…… нормально
+	светится ламп пять к одному даже нет.
+	Лампа разбита или провода перерезаны
+
+@@message{"target":"message"}
+	или…….
+
+@@message{"target":"message"}
+	Это смотря, Дайван ещё совсем лучше
+	был, спад мол говорили но живой
+	портовый город был. То, ощущается……
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_1_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0896.mp3","target":"message"}
+	«……Люди никого нет ведь а. Здесь, временно главная улица не
+	ведь а. Ещё вечер ведь, магазины везде не открыты ведь»
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_6_4_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0529.mp3","target":"message"}
+	«Закусочные открыты даже клиентов нет и. Девчонки тоже
+	сутенёры тоже наркоты продавцы тоже, мелочи монеты держащие
+	мальчишки даже нет ведь торговлю нечего ведь а»
+
+@@message{"target":"message"}
+	Как так, этот город……
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_3_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0530.mp3","target":"message"}
+	«Могущие двигаться парни, мужчины тоже женщины тоже все
+	Чикаго или Детройт на заработки ушли ведь. Осталась толпа,
+	деды с бабками и мальчишки только ведь ——»
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_7_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0531.mp3","target":"message"}
+	«Процветает неделя раз в бесплатный хлеб раздаёт Армия
+	Спасения только ведь. Правда, бедность не хочу ведь а
+	хахахахаха»
+
+@@message{"target":"message"}
+	Бакши смеха голос только,
+	неорганической до бедности пропитанной
+	ночной улицы по эхом раздался,
+
+@@message{"target":"message"}
+	пронёсся. ……Только что из почти
+	прохожих тоже, машин тоже не проходит.
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_3_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0897.mp3","target":"message"}
+	«……Такая обстановка при —— вы GD шиноги или как делаете йо»
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_6_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0532.mp3","target":"message"}
+	«Не шиноги. Потому другие города идти только ведь»
+
+@@message{"target":"message"}
+	…………
+
+@@image{"file":"BG02_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	……CR:5 Дайван и, Роквелла GD. ……Тот
+	конфликт корень, что ли. ……Сейчас мне,
+	обе стороны отношения нет разговор но
+
+@@message{"target":"message"}
+	——
+
+@@message{"target":"message"}
+	……Чёрт! В какую сторону ни глянь
+	дрянной разговор……!
+
+@@message{"target":"message"}
+	И……. Я, один раз кормёжку получивший
+	только собеседнику цепко следующим
+	бродячий пёс, того жалче обстановка в.
+
+@@message{"target":"message"}
+	Сумасшедший парень следом, немного
+	прошёл. ……Роквелл, города масштабе как
+	достаточно ведь. Центра районы и
+
+@@message{"target":"message"}
+	заводы, и обширные жилые кварталы ——
+
+@@message{"target":"message"}
+	Те Дайвана тех больше может быть.
+	Ночной тьме в, тот —— бетон и асфальт
+	затвердевшая города внешность, редкого
+
+@@message{"target":"message"}
+	освещения вместе тонула.
+
+@@soundfade{"time":500,"volume":0,"target":"step"}
+@@soundfade{"time":500,"volume":0,"target":"step2"}
+	Сколько, прошёл —— пригорода из город
+	входит главная дорога, тот
+	трёхсторонний перекрёсток площади
+
+@@message{"target":"message"}
+	будто ставшего угол в, Бакши ноги
+	остановил.
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_3_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0533.mp3","target":"message"}
+	«……Как поступим ведь а-а. Штаба вблизи дом, Дейва чёртов
+	парень когти грызя ждёт засаду может ведь и»
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_5_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0898.mp3","target":"message"}
+	«……. Фун, ладно живущие ведь»
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_7_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0534.mp3","target":"message"}
+	«Вы Италы настолько не ведь йо! Хя-хя-хя»
+
+@@message{"target":"message"}
+	Я…… желудка обратную сторону
+	ударённый будто стал ноги остановил
+	но, возвращать слова тоже причину тоже
+
+@@message{"target":"message"}
+	не нахожу. Жалкий, так следом идти
+	идти только ведь.
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0535.mp3","target":"message"}
+	«А-а. Здесь хорошо что ли. Эй, Лаки-Догги, пришли ведь а»
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_5_3_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0899.mp3","target":"message"}
+	«……То называние прекрати, чёртов. Ещё томат или макарони
+	лучше соображает ведь а»
+
+@@message{"target":"message"}
+	Бакши мой протест целиком
+	проигнорировал когда……. Едва живы
+	оставшиеся уличного фонаря рядом есть,
+
+@@message{"target":"message"}
+	что-то магазин или, заправки будто
+	здание вскинул взгляд.
+
+@@message{"target":"message"}
+	И, внутри освещение включено или
+	выключено не понять, сумрачную
+	стеклянную дверь открыв тот магазин
+
+@@message{"target":"message"}
+	внутрь дзукадзука зашёл.
+
+@@message{"target":"message"}
+	……Уже, колебаться тоже глупо. Я, ту
+	дверь пройдя…… стена думал если
+	грязная-начисто витринное стекло была
+
+@@message{"target":"message"}
+	вещь заметил.
+
+@@sestop{}
+// →[rockwell04_02casablanca01:]
+// END

@@ -1,0 +1,225 @@
+//シーンID[ rockwell01_01ambush05 ]
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+	……Посреди этой смерти я ──
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	К-ку……! Чёрт……!
+
+@@message{"target":"message"}
+	……Тело не слушается………….
+	……Усталость и боль не дают телу
+	двигаться. ……Даже ползти, как букашка
+
+@@message{"target":"message"}
+	──
+
+@@sound{"volume":0,"file":"BGM_22.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"Гангстер из Чикаго 3","voiceFile":"","target":"message"}
+	«Хех, что за неуязвимый,
+	дробовик-Бакши. А бил себя в грудь
+	попусту ──»
+
+//;SE:身体をけとばす
+@@se{"playCount":0,"ambient":false,"id":"kick1","volume":1,"file":"SE_Action_0011.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Гангстер из Чикаго 3","voiceFile":"","target":"message"}
+	«Помер так просто! Заслужил»
+
+@@soundfade{"time":500,"volume":0,"target":"kick1"}
+@@message{"faceFile":"","label":"Гангстер из Чикаго 4","voiceFile":"","target":"message"}
+	«Не киношный сшитый уродец. Хаха.
+	Выжить после свинца ── только в манге
+	бывает»
+
+@@message{"faceFile":"","label":"Гангстер из Чикаго 3","voiceFile":"","target":"message"}
+	«Если молния ударит ── снова оживёт,
+	что ли? ── Ну что ж, то……»
+
+@@message{"faceFile":"","label":"Гангстер из Чикаго 1","voiceFile":"","target":"message"}
+	«Этот труп ── тот самый Бакши, да?»
+
+@@message{"faceFile":"","label":"Гангстер из Чикаго 3","voiceFile":"","target":"message"}
+	«Ага. Без сомнений. ── Видимо,
+	бухгалтерию при нём держит»
+
+@@message{"faceFile":"","label":"Гангстер из Чикаго 2","voiceFile":"","target":"message"}
+	«Обыщи его. ── Так работа и
+	закончится. Завтра вечером в отеле
+	холодный мартини»
+
+@@message{"target":"message"}
+	Люди, закончившие резню, двинулись ──
+
+//;バクシーの死体を動かす
+@@se{"playCount":0,"ambient":false,"id":"ugokasu1","volume":1,"file":"SE_LF_0013.mp3"}
+@@message{"faceFile":"","label":"Гангстер из Чикаго 4","voiceFile":"","target":"message"}
+	«Чёрт…… тяжёлый же этот подонок»
+
+@@soundfade{"time":500,"volume":0,"target":"ugokasu1"}
+@@se{"playCount":0,"ambient":false,"id":"goso1","volume":1,"file":"SE_LF_0009.mp3"}
+@@message{"faceFile":"","label":"Гангстер из Чикаго 3","voiceFile":"","target":"message"}
+	«……. Эй, при нём ничего нет»
+
+@@soundfade{"time":500,"volume":0,"target":"goso1"}
+@@message{"faceFile":"","label":"Гангстер из Чикаго 2","voiceFile":"","target":"message"}
+	«Не может быть! Товар вот такого
+	размера! В жопу не спрячешь, правда? В
+	штанах? ……Чёрт, где же!?»
+
+@@message{"faceFile":"","label":"Гангстер из Чикаго 1","voiceFile":"","target":"message"}
+	«Эй, обыщите людей в кузове! Неужто
+	подчинённым отдал держать ──»
+
+@@message{"target":"message"}
+	Бандиты вдруг занервничали…….
+	Поспешно двинулись, забрались даже в
+	кузов, весь в крови залитый, и там
+
+@@message{"target":"message"}
+	какое-то время орали проклятия ──
+
+@@message{"faceFile":"","label":"Гангстер из Чикаго 3","voiceFile":"","target":"message"}
+	«Чёрт! Нет, ничего нет……!! К-как
+	так……? ……Неужто по пути где-то
+	спрятал ──»
+
+@@message{"faceFile":"","label":"Гангстер из Чикаго 1","voiceFile":"","target":"message"}
+	«„Нету“ не пройдёт, понял!! ……Ищите,
+	найдёте, чёрт……!! „Не было“ не сойдёт,
+	извини……!»
+
+@@message{"label":"Гангстер из Чикаго 2","target":"message"}
+	«Размером с длинную карманную книгу!
+	Где-то должен быть, ищите!!»
+
+@@message{"faceFile":"","label":"Гангстер из Чикаго 4","voiceFile":"","target":"message"}
+	«Этот, Гонсалеса прикончил ── и
+	бухгалтерию вытащил, вышел, что ли……?
+	……Чёрт, надо было оставить в
+
+@@message{"faceFile":"","label":"Гангстер из Чикаго 4","voiceFile":"","target":"message"}
+	живых……!!»
+
+@@message{"target":"message"}
+	……Тц……!
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Гангстер из Чикаго 3","voiceFile":"","target":"message"}
+	«……!? Ч-что ── эй, что за ты!? Эй,
+	живой нашёлся!!»
+
+@@se{"playCount":0,"ambient":false,"id":"nigeru1","volume":1,"file":"SE_LF_0009.mp3"}
+	……Чёрт, спалился. ……Я ── хотел сбежать
+	── ……Не получится……
+
+@@soundfade{"time":500,"volume":0,"target":"nigeru1"}
+@@se{"playCount":0,"ambient":false,"id":"humu1","volume":1,"file":"SE_A1_07139_b.mp3"}
+@@colorflush{"color":-67108865,"time":50,"postTime":250,"preTime":100}
+@@message{"target":"message"}
+	Тело моё, извивавшееся, как гусеница,
+	ботинок бандита вдавил ── как букашку.
+
+@@soundfade{"time":250,"volume":0,"target":"humu1"}
+//;流用:
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"Гангстер из Чикаго 3","voiceFile":"","target":"message"}
+	«Н? Ещё мальчишка, что такое?»
+
+@@message{"faceFile":"","label":"Гангстер из Чикаго 4","voiceFile":"","target":"message"}
+	«Этот……! Это подручный Бакши?»
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Гангстер из Чикаго 1","voiceFile":"","target":"message"}
+	«Погоди, не убивай!! Ещё не стреляй!
+	Он может бухгалтерию держать ──»
+
+@@message{"target":"message"}
+	Вокруг меня жестокие бандиты……. Не
+	пытаясь скрыть чикагский акцент, не
+	переставая извергать якудза, дула……
+
+@@message{"target":"message"}
+	окружают.
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……Кто-то был………… когда-то………….
+
+@@message{"target":"message"}
+	……У худшего нет дна. ……Действительно,
+	так и было.
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"Гангстер из Чикаго 3","voiceFile":"","target":"message"}
+	«Эй, ты! Где бухгалтерия?»
+
+@@message{"faceFile":"01_fa_gian_3_6_5_5_5_1_0.png","label":"Джан","voiceFile":"gian_0706.mp3","target":"message"}
+	«……? Ч-что за ── гуха!!»
+
+//;SE:殴る
+
+@@se{"playCount":0,"ambient":false,"id":"kick2","volume":1,"file":"SE_A4_11169.mp3"}
+@@colorflush{"color":-134217729,"time":50,"postTime":250,"preTime":100}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"target":"message"}
+	Прежде чем я договорил, носок кожаного
+	ботинка глубоко впился мне в бок и
+	отбросил меня. Я ……в муке, готовой
+
+@@message{"target":"message"}
+	выплюнуть внутренности,
+
+@@soundfade{"time":500,"volume":0,"target":"kick2"}
+@@message{"faceFile":"01_fa_gian_3_6_6_4_5_1_0.png","label":"Джан","voiceFile":"gian_0707.mp3","target":"message"}
+	«Гуа, хээ……! Гаха, ха……! Н-не знаю, бухгалтерия…………?»
+
+@@message{"faceFile":"","label":"Гангстер из Чикаго 4","voiceFile":"","target":"message"}
+	«Притворяешься, смешно же. ──
+	Ножичком поиграть ведь можно, пацан!»
+
+@@message{"faceFile":"","label":"Гангстер из Чикаго 1","voiceFile":"","target":"message"}
+	«Где Бакши чёртов бухгалтерию дел?
+	Ответишь как следует ── оставим в
+	живых живым. Ну, выкладывай»
+
+@@message{"faceFile":"","label":"Гангстер из Чикаго 2","voiceFile":"","target":"message"}
+	«Морока, раздень догола. А там нож всё
+	расскажет ──»
+
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_01_black.png"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……Худшее, дно, дно…………. ……Не только
+	у худшего нет дна…………. ……У злобы и
+	ненависти ──
+
+@@message{"target":"message"}
+	……Если так ── убьют…………. ……Чтобы
+	вырвать то, чего я не знаю……. ……В
+	таком захолустном лесу, с пытками ──
+
+@@message{"target":"message"}
+	…………Чёртовы…………!!
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	…………В конце концов…………
+
+//;選択肢
+//;バクシーの野郎のせいで
+//;帳簿って何のことだよ
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[rockwell01_01ambush05_a:＜バクシーの野郎のせいで＞]
+// →[rockwell01_01ambush05_b:＜帳簿って何のことだよ＞]
+@@sestop{}
+// END

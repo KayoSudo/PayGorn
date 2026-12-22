@@ -1,0 +1,254 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"target":"image1","flipX":false,"x":160}
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"target":"image2","flipX":false,"x":480}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image3","flipX":false,"x":1100}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"target":"image4","flipX":false,"x":800}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"target":"image1","flipX":false,"x":160}
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"target":"image2","flipX":false,"x":480}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image3","flipX":false,"x":1100}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"target":"image4","flipX":false,"x":800}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+@@sound{"volume":1,"file":"BGM_04.mp3"}
+@@message{"faceFile":"01_fa_gian_1_0_1_0_0_0_0.png","label":"Джан","voiceFile":"gian_0317.mp3","target":"message"}
+	«Значит, выгорит. Ага, точно выгорит».
+
+@@message{"target":"message"}
+	С беззаботным видом
+	киваю перед всеми.
+	Хотя на деле…
+
+@@message{"target":"message"}
+	Пусть я себя
+	кое-как и убедил…
+
+@@message{"target":"message"}
+	Мы одни, помощи нет.
+	Ставка, мягко говоря,
+	рискованная.
+
+@@message{"target":"message"}
+	Лукино обращается ко мне…
+
+@@message{"faceFile":"04_fa_luchino_4_0_0_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0085.mp3","target":"message"}
+	«Погоди. Ты это к чему?»
+
+@@message{"faceFile":"01_fa_gian_1_0_1_5_0_0_0.png","label":"Джан","voiceFile":"gian_0318.mp3","target":"message"}
+	«…Я отсюда ухожу».
+
+@@image{"file":"04_st_luchino_prison_004.png","y":-14,"target":"image1","flipX":false,"x":160}
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"target":"image2","flipX":false,"x":480}
+@@image{"file":"06_st_ivan_prison_004.png","y":-14,"target":"image3","flipX":false,"x":1100}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"target":"image4","flipX":false,"x":800}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	От моих слов
+	все четверо капо
+	прямо передо мной…
+
+@@message{"target":"message"}
+	Разом сглатывают.
+	Словно воздух
+	комом в горле встал.
+
+@@message{"target":"message"}
+	Даже со стороны видно.
+
+@@message{"target":"message"}
+	А я подливаю масла в огонь.
+
+@@message{"faceFile":"06_fa_ivan_3_0_0_1_5_0_0.png","label":"Иван","voiceFile":"ivan_0108.mp3","target":"message"}
+	«Уходишь?.. Ты серьёзно, щенок?
+	Не гони тут, бля…»
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_0319.mp3","target":"message"}
+	«Будь в Мэдисоне всё по-старому,
+	я бы тоже без приказа на рожон не лез.
+	Но сейчас-то…»
+
+@@message{"target":"message"}
+	Машу в сторону наших часовых.
+	Туда, где толпа
+	почти успокоилась…
+
+@@message{"target":"message"}
+	Вернее, её растоптали
+	дубинками и силой.
+
+@@message{"faceFile":"01_fa_gian_2_0_12_0_6_0_0.png","label":"Джан","voiceFile":"gian_0320.mp3","target":"message"}
+	«Тюрьма теперь битком набита врагами,
+	бандитами GD. Тут даже полгода отсидеть —
+	уже задачка не из лёгких».
+
+@@message{"target":"message"}
+	При слове «полгода»
+	Бернардо стонет сквозь зубы.
+	Наверное, примерил
+
+@@message{"target":"message"}
+	этот вполне осязаемый срок
+	к своему.
+
+@@message{"target":"message"}
+	Я нажимаю ещё…
+
+@@message{"faceFile":"01_fa_gian_1_0_0_1_0_0_0.png","label":"Джан","voiceFile":"gian_0321.mp3","target":"message"}
+	«А вы что будете делать?»
+
+@@message{"faceFile":"04_fa_luchino_4_0_0_0_4_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0086.mp3","target":"message"}
+	«…Ты на что намекаешь?»
+
+@@message{"faceFile":"01_fa_gian_2_0_12_0_6_0_0.png","label":"Джан","voiceFile":"gian_0322.mp3","target":"message"}
+	«Десять лет, говоришь?
+	Будешь тут весь срок сидеть, потупившись,
+	дрожать и ждать освобождения?..»
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_0323.mp3","target":"message"}
+	«Или стянешь ложку в столовой
+	и потихоньку прокопаешь ею туннель?
+	Поиграешь в Монте-Кристо?..»
+
+@@message{"faceFile":"01_fa_gian_3_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0324.mp3","target":"message"}
+	«Или… уйдёшь со мной?»
+
+@@message{"faceFile":"03_fa_bernardo_3_0_1_0_5_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0122.mp3","target":"message"}
+	«Джан, ты…»
+
+@@message{"faceFile":"04_fa_luchino_1_0_1_0_1.png","label":"Лукино","voiceFile":"luchino_0087.mp3","target":"message"}
+	«…Ну и мальчишка».
+
+@@message{"faceFile":"01_fa_gian_1_0_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_0325.mp3","target":"message"}
+	«Как вам? Не хотите поставить на меня?»
+
+@@message{"faceFile":"06_fa_ivan_3_0_6_1_3_1_0.png","label":"Иван","voiceFile":"ivan_0109.mp3","target":"message"}
+	«Эй, погоди, засранец. Побег с тобой?..
+	Чёрт, это тебе не твои обычные побеги!
+	Совсем другое дело!»
+
+@@message{"faceFile":"01_fa_gian_2_0_10_0_2_0_0.png","label":"Джан","voiceFile":"gian_0326.mp3","target":"message"}
+	«Само собой, понимаю.
+	Я и правда почти никогда не брал с собой
+	при побеге кого-то ещё».
+
+@@message{"faceFile":"01_fa_gian_2_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0327.mp3","target":"message"}
+	«Но я уйду. Возьму и сделаю.
+	Если вы пойдёте за мной —
+	мы все впятером выберемся из этой…»
+
+//;SE:コンクリの壁を手で殴る
+@@se{"playCount":0,"ambient":false,"id":"naguru1","volume":0.75,"file":"SE_Action_0005.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"target":"message"}
+	Бью ладонью
+	по бетонной стене тюрьмы.
+	Чёрной, мокрой от грязи
+
+@@message{"target":"message"}
+	и зэчьей мочи,
+	вонь которой не смыли
+	даже нескончаемые дожди.
+
+@@message{"faceFile":"01_fa_gian_3_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0328.mp3","target":"message"}
+	«Я вас вытащу.
+	За эту сраную, грязную стену».
+
+@@soundfade{"time":500,"volume":0,"target":"naguru1"}
+@@image{"file":"BG50_01_02.png","flipX":false,"target":"back","y":-14}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	Капо напряжённо молчат.
+	Переглядываются,
+	задирают головы
+
+@@message{"target":"message"}
+	к высоченной стене…
+
+//;EV▽▽▽
+//;bad_ev020
+@@image{"file":"BG00_00_white.png","flipX":false,"target":"back","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"bad_ev020_prison03_02PM01_intro06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	А я показываю в небо.
+
+@@message{"label":"Лукино","voiceFile":"luchino_0088.mp3","target":"message"}
+	«…Ты всерьёз?
+	Правда сможешь вытащить нас отсюда?»
+
+@@message{"label":"Иван","voiceFile":"ivan_0110.mp3","target":"message"}
+	«Надеюсь, ты хоть знаешь, на что ставишь.
+	Если это просто трёп, сука…»
+
+@@message{"label":"Джан","voiceFile":"gian_0329.mp3","target":"message"}
+	«Конечно. Не будь шанса выиграть,
+	я бы не стал заводить господ капо».
+
+@@message{"label":"Бернардо","voiceFile":"bernardo_0123.mp3","target":"message"}
+	«Но… Джан, риск слишком велик.
+	Будь ты один…»
+
+@@message{"label":"Джан","voiceFile":"gian_0330.mp3","target":"message"}
+	«Что ты такое говоришь, Бернардо?
+	Ты мне как старший брат. Брошу тебя в этой клоаке —
+	какой же я после этого мужик…»
+
+@@message{"label":"Джан","voiceFile":"gian_0331.mp3","target":"message"}
+	«…Ну, как-то так? Ха-ха!»
+
+@@message{"target":"message"}
+	Щурюсь от ослепительного солнца.
+	Медленно открываю рот…
+
+@@message{"label":"Джан","voiceFile":"gian_0332.mp3","target":"message"}
+	«Ну же, господа! Делайте ставки! Ставьте на меня!
+	Иначе вам ещё десять лет за этой сраной стеной?
+	Не дело это. Полное дерьмо».
+
+@@message{"label":"Бернардо","voiceFile":"bernardo_0124.mp3","target":"message"}
+	«…Джан!.. Я…»
+
+@@message{"target":"message"}
+	Чуть не добавил:
+	«Через десять лет
+	ни Дайвана, ни CR:5
+
+@@message{"target":"message"}
+	уже не останется».
+	Но всё-таки сдержался…
+
+@@message{"target":"message"}
+	Жду, что эти мужики
+	сделают с моей ставкой.
+	Я здесь банкую.
+
+@@message{"target":"message"}
+	За моим карточным столом
+	они примут игру
+	или встанут и уйдут?..
+
+//;EVここまで▲▲▲
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

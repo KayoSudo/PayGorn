@@ -1,0 +1,278 @@
+//シーンID[ prison06_03Night02_morgue08 ]
+
+@@sound{"volume":1,"file":"BGM_gt18.mp3"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+//;SE:看守の服を脱がす　ベルトを抜く
+
+@@se{"playCount":0,"ambient":false,"id":"Guard7_EQ_OFF","volume":1,"file":"SE_RBSE_0262.mp3"}
+	俺は、その看守の服を懐中電灯の灯りの中で脱がせる。
+	――バクチの流れは上々だ。
+	こいつは、背が俺より低いが制服は着られそうだ。
+
+@@soundfade{"time":500,"volume":0,"target":"Guard7_EQ_OFF"}
+//;SE:靴を履き、服を着る。
+
+@@message{"target":"message"}
+	制服を着ながら、俺は下着のあいだに隠しておいた刑
+	務所のブツや大切なピン、ピッキングの道具がちゃん
+	とそこにあるのを確認する。
+
+//;～看守服ジャン・帽子なし
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_EQ_ON","volume":1,"file":"SE_Apparel_0001.mp3"}
+	俺は、その看守の服を手早く身にまとい、靴を履き、
+	そして。手錠や警棒がセットされている革のベルトを
+	腰に巻き付けて――
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_EQ_ON"}
+//;↓時間は、シナリオの流れなどで調整
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF2"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	そいつの腕に巻かれていた腕時計も奪って、文字盤を
+	電灯で照らす。
+	――時間は……１１時
+
+@@message{"target":"message"}
+	時間がわかった。時計がずれている可能性もあったが、
+	あとで確認すればいい。
+
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	こいつが拳銃を持っていないのは惜しかったが――
+
+@@message{"target":"message"}
+	……天井までベットしてやるぜ、クソッタレ！
+
+@@message{"target":"message"}
+	俺の勝負札は、上々だった。
+	看守の服装を奪った俺は、そいつの帽子もかぶり、
+	それから――シモン爺の脇で倒れている男に、
+
+//;SE:やる気ない蹴り
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Kick1","volume":1,"file":"SE_Action_0011.mp3"}
+@@screeneffect{"y":6,"type":"shake","time":250,"x":6}
+	最初に潰した看守の、うつ伏せになった身体を蹴る。
+	ピクリともしないそいつの身体を起こして、俺はその
+	看守の服と靴、ベルト、装備を剥ぎ取る。
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Kick1"}
+//;SE:服を脱がし、装備を奪う
+@@se{"playCount":0,"ambient":false,"id":"Guard9_EQ_OFF","volume":1,"file":"SE_LF_0009.mp3"}
+	死体の腐臭が漂う中でも、その野郎の汗と安酒の臭い
+	が染み付いた制服の悪臭に、俺は歯をむいてベッとつ
+	ばを吐く。
+
+@@soundfade{"time":500,"volume":0,"target":"Guard9_EQ_OFF"}
+@@message{"target":"message"}
+	そして服を脱がしながら――
+	アタマのどこかで、無駄な思考を歯車のように動かす。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"kaiten.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"kaiten.png"}
+@@message{"target":"message"}
+	俺が、これからおっぱじめるシノギ、バクチに失敗
+	した場合の、未来予想。
+	――もう、俺はお気楽なラッキードッグでは、ない。
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_01_black.png"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	俺はこれまで、脱獄の時にほとんど荒事に手を染めた
+	ことはなかった。だから、また捕まっても、一般房で
+	普通のムショ暮らしを送れていた。
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_03_red_and_black.png"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	だが、もうそれは無い。
+	俺は、脱獄の時に看守を襲い、殺傷した凶悪犯だ。
+	公僕に牙を向いた脱獄囚の、罪は重い。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"frame.png"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_01_black.png"}
+@@image{"target":"EFF2","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_03_red_and_black.png"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	おそらく――
+	脱獄にミスったり、あるいはシャバに出て捕まったり
+	したら、俺はもう刑務所から出られないだろう。
+
+@@message{"target":"message"}
+	アルカトラズあたりで生き殺しか、どこかで看守にリ
+	ンチされて殺されるか……。手っ取り早く電気椅子の
+	上で小便を焦がしながら焼き殺されるか、だ。
+
+@@message{"target":"message"}
+	くだらねえ――
+
+@@message{"target":"message"}
+	どうでもいいことだった。
+	――バクチにスカった時のことを心配してどうなる。
+	怯えてブルってれば、いいカードが来る、ってか？
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;SE:服を集める
+
+@@se{"playCount":0,"ambient":false,"id":"Get_Item01","volume":1,"file":"SE_LF_0009.mp3"}
+@@message{"target":"message"}
+	剥ぎ取ったクソッタレ看守の服をまとめ――
+	脱いであった、俺の囚人服を敷布代わりにして、
+	奪った看守服と装備をそいつで包み込んだ。
+
+@@soundfade{"time":500,"volume":0,"target":"Get_Item01"}
+@@se{"playCount":0,"ambient":false,"id":"Get_Item02","volume":1,"file":"SE_RBSE_0257.mp3"}
+@@message{"target":"message"}
+	それから、下着をつけた豚の死体、にしか見えない
+	看守どもの薄汚く白い身体を、モルグの奥の方に引
+	きずって行って、隠す。
+
+@@soundfade{"time":1500,"volume":0,"target":"Get_Item02"}
+	これで、０時になって回収の連中が来ても少しは時間
+	が稼げるはずだ。
+	こいつらが看守だと明らかになるまで――
+
+@@message{"faceFile":"01_fa_gian_4_5_2_0_1_0_0_1.png","label":"ジャン","voiceFile":"gian_0621.mp3","target":"message"}
+	「……待ってろよ――俺のカワイコちゃんたち」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"target":"image1","flipX":false,"x":160}
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"target":"image2","flipX":false,"x":480}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image3","flipX":false,"x":1100}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"target":"image4","flipX":false,"x":800}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……ベルナルド。……ルキーノのオジキ。
+	……ナイフ使いのジュリオ。
+	……やかましいイヴァン。
+
+@@message{"target":"message"}
+	――あいつらも、そうだ。
+	――捨てるわけにはいかない、その気もない。
+	――あいつらは全員、俺の勝札だ。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……ハハハ。
+
+@@message{"target":"message"}
+	心配するなんていうのは、全く意味がなかった。
+	――どうせ……。
+	俺は、一度バクチに負けていたんだ。
+
+@@message{"target":"message"}
+	トンネルが見つかって、シモン爺を殺されて、ここに
+	閉じ込められて――
+	あのとき、俺は全部スカって無くして、死んでいた。
+
+@@message{"target":"message"}
+	――だったら。
+	このバクチを、勝札を通すことだけ考えればいい。
+	もしもスカって、全て失っても……。それは。
+
+@@message{"target":"message"}
+	……さっきのドツボに戻るだけだ。
+
+@@message{"target":"message"}
+	――だったら、今の俺の仕掛けるバクチは、全部が。
+	――そうだ。
+	――どの札も、ブタのスカから這い上がる勝札だ。
+
+@@message{"target":"message"}
+	――さあて
+
+@@se{"playCount":0,"ambient":false,"id":"Set_Cap","volume":1,"file":"SE_Apparel_0006.mp3"}
+	俺は、看守の帽子を目深にかぶって髪の毛をなるべく
+	押し込んで――ツバの下に、目を深く隠す。
+	そして、もう一度腕時計を見……。
+
+@@se{"playCount":0,"ambient":false,"id":"Switch04","volume":1,"file":"SE_Facilities_0011.mp3"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"target":"EFF2","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_01_black_filter.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":250,"volume":0,"target":"Switch04"}
+@@soundfade{"time":500,"volume":0,"target":"Set_Cap"}
+//;SE:スチールの扉、わずかに開く
+@@message{"target":"message"}
+	もう片方の手で、安置室の扉を少しだけ開く。
+	……廊下には――
+	薄暗い天井の照明の下には……誰も、いない。
+
+//;SE:スチールの扉、わずかに開く
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	俺は、するりと廊下に滑り出て……。
+	素早く視線を投げて、通路の奥と手前を調べる。
+	――よし。足音もしてこない。
+
+@@message{"target":"message"}
+	ふと、気づくと――
+	この死体安置所の扉、この廊下側にはさっきの看守が
+	突っ込んだ鍵が、鍵穴に刺さったままだった。
+
+//;SE:鍵を閉める
+
+@@se{"playCount":0,"ambient":false,"id":"Door_Lock","volume":1,"file":"SE_Misc_0020.mp3"}
+	俺は、鍵を閉めて――
+
+@@soundfade{"time":250,"volume":0,"target":"Door_Lock"}
+	その鍵をポケットに投げ込んで、廊下を進む。
+	最初はゆっくり、そして……。
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep2","volume":0.3,"file":"SE_Footstep_0026.mp3"}
+	次第に速く。急ぐ。
+	思考は恐いぐらいにクリアだ。
+	やることは頭の中ですでに組みあがってる。
+
+@@message{"faceFile":"01_fa_gian_3_5_0_0_6_0_0.png","label":"ジャン","voiceFile":"gian_0622.mp3","target":"message"}
+	「……おっぱじめようぜ」
+
+@@soundfade{"time":1000,"volume":0,"target":"GianStep2"}
+@@soundfade{"volume":0,"time":1000}
+//;暗転
+// →[prison06_03Night03_baksi:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

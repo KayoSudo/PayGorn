@@ -1,0 +1,140 @@
+//シーンID[ prison02_01AM01_intro ]
+
+@@params{"randomFlg":false,"parameter":{"DayPrison":"День 2 / "},"global":false}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+//;背景:刑務所/独房（早朝）
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	У холлманов
+	есть кое-какие привилегии.
+
+@@message{"target":"message"}
+	Например, можно довольно свободно
+	ходить по тюрьме.
+	На тяжёлые работы не гонят.
+
+@@message{"target":"message"}
+	А на продаже огонька
+	можно немного заработать.
+
+@@message{"target":"message"}
+	Но за всё это
+	приходится платить.
+
+@@message{"target":"message"}
+	Риском вылететь из холлманов.
+	Злобой и ненавистью
+	остальных зэков.
+
+@@message{"target":"message"}
+	И ещё…
+
+//;SE:遠くで鉄の扉　解錠　開く
+@@se{"playCount":0,"ambient":false,"id":"Morning_Unlock01","volume":0.5,"file":"SE_A5_07205.mp3"}
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+	Во тьме гремит железная дверь,
+	перекрывающая вход на наш этаж.
+	До звонка на подъём
+
+@@message{"target":"message"}
+	ещё минут десять…
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":250,"volume":0,"target":"Morning_Unlock01"}
+@@se{"playCount":0,"ambient":true,"id":"KansyuStep1","volume":0,"file":"SE_Footstep_0025.mp3"}
+@@soundfade{"time":1000,"volume":0.7,"target":"KansyuStep1"}
+@@se{"playCount":0,"ambient":false,"id":"okiru1","volume":1,"file":"SE_LF_0009.mp3"}
+	Остальные ещё храпят в темноте,
+	а я уже уловил этот звук.
+
+@@message{"target":"message"}
+	Сползаю с койки
+	и замираю смирно
+	перед решёткой.
+
+@@soundfade{"time":250,"volume":0,"target":"okiru1"}
+	Надзиратель подходит быстрым шагом,
+	сверлит меня взглядом
+	и отпирает камеру.
+
+@@message{"target":"message"}
+	Видно, разочарован:
+	я уже встал, как положено.
+
+@@soundfade{"time":250,"volume":0,"target":"KansyuStep1"}
+@@se{"playCount":0,"ambient":false,"id":"Morning_RoomUnlock01","volume":1,"file":"SE_Facilities_0034.mp3"}
+@@message{"target":"message"}
+	Проспишь — дело плохо.
+	Сочтут, что отлыниваешь от работы.
+	Мало того что лишишься
+
+@@message{"target":"message"}
+	места, которое с таким
+	трудом досталось…
+
+@@soundfade{"time":250,"volume":0,"target":"Morning_RoomUnlock01"}
+@@message{"target":"message"}
+	Ещё и зэки, завидовавшие холлманам
+	и терпевшие их издевательства,
+	отыграются на тебе по полной.
+
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+//;SE:足音急ぐ
+@@message{"target":"message"}
+	Остальных выпускает охрана.
+	А мы идём каждый к своему делу:
+	в столовую, к умывальникам
+
+@@message{"target":"message"}
+	или на наружную
+	рабочую площадку.
+
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":500}
+//;暗転
+//;背景:刑務所/食堂（朝）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+//;SE:ざわめき
+
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@message{"target":"message"}
+	Впрочем, с делами
+	управляемся быстро.
+
+@@sound{"volume":0,"file":"BGM_06.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@message{"target":"message"}
+	Потом опять целый день
+	свободы по праву холлмана.
+	Ну что, как действовать сегодня?..
+
+@@params{"randomFlg":false,"parameter":{"ActionPrison":"Ход 1 / "},"global":false}
+//;ここから移動選択肢　各幹部　看守と囚人
+//;※　ジュリオ２回目のイベント発生後は、ジュリオの選択肢に名前表示
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[prison02_01AM02_bernardo_ep03:＜ベルナルド＞]
+// →[prison02_01AM03_luchino_ep03:＜ルキーノ＞]
+// →[prison02_01AM04_giulio_ep03:＜ジュリオ面識あり＞]
+// →[prison02_01AM04_giulio_epxx:＜ジュリオ面識なし＞]
+// →[prison02_01AM05_ivan_ep03:＜イヴァン＞]
+// →[prison02_01AM06_guard_ep03:＜看守＞]
+@@sestop{}
+// END

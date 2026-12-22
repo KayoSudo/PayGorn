@@ -1,0 +1,329 @@
+//シーンID[ as03_giulio_027 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@wait{"time":1000,"force":false}
+//廊下の背景ないから黒バック、フェイス無しで
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@image{"y":-14,"file":"vignette_02.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+//;SE:歩くジャンとジュリオ　ふと止まる
+//　05_fa_giulio_3_1_1_0_1_0_0.png
+@@message{"label":"ジュリオ","voiceFile":"giulio_0655.mp3","target":"message"}
+	「……ここです。ジャンさん――
+	　その、もし……気分が悪いようでしたら。
+	　俺だけが、入ってきます……」
+
+//　01_fa_gian_4_1_2_0_4_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_3923.mp3","target":"message"}
+	「……いや。俺も行くさ。
+	　こんなんでも、カポだからネ。
+	　――最後まで見届けて処分をするのは、俺だ」
+
+//　05_fa_giulio_2_1_1_0_4_0_0_0.png
+@@message{"label":"ジュリオ","voiceFile":"giulio_0656.mp3","target":"message"}
+	「……わかり、ました。
+	　すみません、入りましょう――」
+
+@@se{"id":"Door_Open1","volume":0.6,"file":"SE_Facilities_0031.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf02_horizontal01.png","reverse":false}
+@@message{"target":"message"}
+	俺は、ジュリオが開いてくれたその病室のドア
+	をくぐって……広い、爽やかでほんのり冷えた
+	空気の中に進む。
+
+@@soundfade{"time":1500,"volume":0,"target":"Door_Open1"}
+//;背景　病室　日中
+//;SE:酸素ボンベ　シューーー……
+@@image{"y":-14,"file":"BG10_27_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	……この部屋に、あの男がいる――
+
+@@message{"target":"message"}
+	ボンドーネ財閥の、前総帥。ジュリオの、祖父。
+	そしてＣＲ：５の重鎮、役員会のボスだった男。
+	俺たちを裏切って破滅させようとしていた、男。
+
+@@message{"target":"message"}
+	俺たちの追跡を逃れ、何年もの間逃げ延びていた男。
+	逃亡先から、カネをばらまいて俺たちを攻撃し続けて
+	いた、最悪の敵――１９世紀の怪物。
+
+@@message{"target":"message"}
+	その男が……
+
+//;SE:カーテンレール　シャー……
+
+@@se{"id":"Curtain_1","volume":1,"file":"SE_Facilities_0009.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf02_horizontal02_blow.png","reverse":false}
+@@soundfade{"time":1500,"volume":0,"target":"Curtain_1"}
+	俺は、レースのようなカーテンを引いて――
+	ベッドの方へ進む。
+	純白の、大きなベッド。その上には……
+
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG10_27_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"01_fa_gian_2_1_9_2_2_2_0.png","label":"ジャン","voiceFile":"gian_3924.mp3","target":"message"}
+	「…………！」
+
+@@message{"faceFile":"05_fa_giulio_5_1_0_0_0_0_0_1_0.png","label":"ジュリオ","voiceFile":"giulio_0657.mp3","target":"message"}
+	「…………。……あ、ああ…………」
+
+@@message{"target":"message"}
+	……あの男は、こんなに小さかっただろうか。
+	……最初に見たとき、そう。俺がみんなと脱獄して。
+	……デイバンで、ジュリオを殴るこの男を見たとき。
+
+@@message{"target":"message"}
+	……あのときは、アレッサンドロ親父より大きく見えた。
+	……その男、ボンドーネ総帥だった、ドン・コージモ。
+	……その男は――ベッドの上で横たわり、
+
+@@sound{"file":"BGM_16.mp3","volume":1}
+//: フェイスなし
+//;↓コージモ、卒中で口が動かず、うめくだけ……　覚悟はしています
+@@message{"label":"ボンドーネ","voiceFile":"bondone_0176.mp3","target":"message"}
+	「――…………」
+
+@@message{"target":"message"}
+	白衣を着せられ、白髪まみれの髭が散らばった顔はミ
+	イラのように痩せこけ……顔の傍らには酸素を流すカッ
+	プが転がり――
+
+@@message{"target":"message"}
+	……その身体は、片手で持ち上げられそうなほど小さく。
+	……もう、死体のようだった。
+	……だが。その目、眼球だけが――動いて、いた。
+
+//;↓ジュリオ……　来たのか――
+@@message{"label":"ボンドーネ","voiceFile":"bondone_0177.mp3","target":"message"}
+	「…………」
+
+@@message{"target":"message"}
+	……乾いてツヤのない目が、俺たちを見ていた。
+	……まだ、意識はある。
+	……俺たちが誰だか、わかっている目だった。
+
+@@message{"faceFile":"01_fa_gian_1_1_9_3_4_1_0.png","label":"ジャン","voiceFile":"gian_3925.mp3","target":"message"}
+	「……！　っ、くそ……カッツォ……！
+	　なんて、なんてえ……　ザマだよ、くそ……」
+
+@@message{"faceFile":"05_fa_giulio_5_1_0_1_1_0_0_1_0.png","label":"ジュリオ","voiceFile":"giulio_0658.mp3","target":"message"}
+	「……祖父、です――間違いありません」
+
+@@message{"target":"message"}
+	……これが、老いる……ってことなのか――
+
+@@message{"faceFile":"01_fa_gian_1_1_6_3_4_1_0.png","label":"ジャン","voiceFile":"gian_3926.mp3","target":"message"}
+	「……なんてえ……ざまだよ、あんた……ええ……？
+	　俺たちを何度も、ぶっ殺そうとしたアンタが――
+	　ああ、何度も、もうダメだって思ったさ……！」
+
+@@message{"faceFile":"01_fa_gian_1_1_8_0_4_1_0.png","label":"ジャン","voiceFile":"gian_3927.mp3","target":"message"}
+	「その、あんたが……裏切り者が――くそ……」
+
+//;↓殺せ……
+@@message{"label":"ボンドーネ","voiceFile":"bondone_0178.mp3","target":"message"}
+	「…………」
+
+@@message{"target":"message"}
+	俺は、完全に無力な、世界で一番惨めな……
+	この死人のような老人に――
+	ぶつける罵倒すら、ハラの中からわいてこなかった。
+
+@@message{"target":"message"}
+	……ただ、ハラの中、アタマには――
+	……むなしさ？　悔しさ？　悲しさ、やるせなさ？
+	……完全に空振ったような、そんな感情だけがあった。
+
+@@message{"faceFile":"01_fa_gian_3_1_5_0_5_1_0.png","label":"ジャン","voiceFile":"gian_3928.mp3","target":"message"}
+	「……クソッ、くそ……！　なんだよ、こりゃあ！」
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_2_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0659.mp3","target":"message"}
+	「……ジャン、さん――
+	　……その、もう……あとは、俺が」
+
+@@message{"faceFile":"01_fa_gian_3_1_5_2_5_1_0.png","label":"ジャン","voiceFile":"gian_3929.mp3","target":"message"}
+	「く……！　ふっ、ふ……はあ、はあ……！」
+
+@@message{"target":"message"}
+	俺は、歯を食いしばって……
+	しばらく自分が呼吸すら忘れていたのに気付いて。
+	この哀れな老人と同じ空気を吸って、そして。
+
+@@image{"y":-14,"file":"05_st_giulio_after_003.png","flipX":false,"target":"image1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_0_0.png","label":"ジャン","voiceFile":"gian_3930.mp3","target":"message"}
+	「どうする、ジュリオ……
+	　やっと、このクソッタレを追い詰めた、ぜ――
+	　こいつを始末しちまえば……」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_4_0_0_0.png","label":"ジャン","voiceFile":"gian_3931.mp3","target":"message"}
+	「もう、おまえは自由だ……今度こそ、本当に」
+
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_2.png","label":"ジュリオ","voiceFile":"giulio_0660.mp3","target":"message"}
+	「……はい――」
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_1_0_0.png","label":"ジャン","voiceFile":"gian_3932.mp3","target":"message"}
+	「……ジュリオ、どうするよ――
+	　この野郎、おまえがここで始末してもいいんだぜ。
+	　それも嫌なら……俺が、やってやる……！」
+
+@@message{"faceFile":"05_fa_giulio_1_1_0_0_2.png","label":"ジュリオ","voiceFile":"giulio_0661.mp3","target":"message"}
+	「…………」
+
+@@message{"label":"ボンドーネ","voiceFile":"bondone_0179.mp3","target":"message"}
+	「…………」
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_3_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0662.mp3","target":"message"}
+	「…………。俺、は――」
+
+//;↓途中から、トラウマがくびをもたげ……
+@@message{"faceFile":"05_fa_giulio_2_1_1_2_2_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0663.mp3","target":"message"}
+	「ずっと、この男が恐ろしかった……
+	　この男が、唯一の肉親になってから、も……
+	　憎しみより、恐怖がずっと、おれを…………」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_5_0_0_0.png","label":"ジャン","voiceFile":"gian_3933.mp3","target":"message"}
+	「ジュリオ…………」
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_2_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0664.mp3","target":"message"}
+	「ずっと、ずっと……恐ろしかった……！
+	　でも――
+	　こいつは、この男は…………！」
+
+@@image{"y":-14,"file":"05_st_giulio_after_002.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"05_fa_giulio_5_1_1_1_1_0_0_1_0.png","label":"ジュリオ","voiceFile":"giulio_0665.mp3","target":"message"}
+	「あなたを、ジャンさんを殺そうと……！
+	　何度も、何度も殺そうと、した……！
+	　俺を、仲間たちを殺そうと、何度も――」
+
+@@message{"faceFile":"05_fa_giulio_5_1_1_0_1_0_0_1_0.png","label":"ジュリオ","voiceFile":"giulio_0666.mp3","target":"message"}
+	「父と、母を殺したのも……！
+	　先生を殺したのも、この男だ…………！
+	　――自分の、自分勝手な、この……男が――」
+
+@@message{"faceFile":"05_fa_giulio_5_1_0_0_1_0_0_1_0.png","label":"ジュリオ","voiceFile":"giulio_0667.mp3","target":"message"}
+	「……俺は、おれは――」
+
+@@se{"id":"GiuStep1","volume":1,"file":"SE_Footstep_0023.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_27_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"GiuStep1"}
+	ジュリオは、ぎこちなく足を動かし、一歩づつ……進み。
+	――ベッドに横たわる男に。
+	――その手を、小刻みに震える手を……伸ばす。
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_4_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0668.mp3","target":"message"}
+	「この男を……ころす、ただそれだけ……を――」
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_2_4_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0669.mp3","target":"message"}
+	「……ジャン、さん……　おれ、は――」
+
+@@se{"id":"te1","volume":1,"file":"SE_Apparel_0002.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"te1"}
+	ジュリオは、老人の顔に……
+	しなびた、毛をむしった鳥のそれのような皺首に手を、
+	伸ばしていた――
+
+@@message{"target":"message"}
+	……これで、終わる。
+	……ジュリオなら、指先に力を込めるだけで……
+	……それで、全てが終わる――
+
+@@message{"label":"ボンドーネ","voiceFile":"bondone_0180.mp3","target":"message"}
+	「…………」
+
+@@message{"target":"message"}
+	――老人は、いつの間にか。目を……閉じていた。
+
+@@message{"faceFile":"05_fa_giulio_4_0_0_0_0_0_1_0.png","label":"ジュリオ","voiceFile":"giulio_0670.mp3","target":"message"}
+	「……っ、く…………」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_5_0_0_0.png","label":"ジャン","voiceFile":"gian_3934.mp3","target":"message"}
+	「……ジュリオ――」
+
+@@message{"target":"message"}
+	ジュリオは、動かなかった。
+	その男に触れることも、ないまま――
+	時間が止まってしまったような、数秒後。
+
+//;呼吸が荒く
+@@message{"faceFile":"05_fa_giulio_4_0_2_2_0_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0671.mp3","target":"message"}
+	「……！　ッ、フ……は、はああ……はあ……」
+
+@@message{"label":"ボンドーネ","voiceFile":"bondone_0181.mp3","target":"message"}
+	「…………」
+
+@@message{"target":"message"}
+	――ジュリオは。
+
+@@se{"id":"GiuStep2","volume":1,"file":"SE_Footstep_0023.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"GiuStep2"}
+	よろめくように、その老人から離れると。
+	……俺のように、後ずさり。
+	俺は、ジュリオの体を抱きとめるように支える。
+
+@@se{"id":"Dakitome_1","volume":1,"file":"SE_Apparel_0006.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"05_st_giulio_after_003.png","flipX":false,"target":"image1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"Dakitome_1"}
+@@message{"faceFile":"01_fa_gian_3_1_4_2_1_0_0.png","label":"ジャン","voiceFile":"gian_3935.mp3","target":"message"}
+	「……すまねえ、すまねえ……ジュリオ――
+	　もう、いいんだ。
+	　あとは……俺が、俺たちがやる」
+
+@@message{"faceFile":"05_fa_giulio_5_1_0_1_4_0_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0672.mp3","target":"message"}
+	「……いえ――」
+
+@@message{"target":"message"}
+	呼吸を整えたジュリオは。
+	俺の手の中から離れると、もう一度、呼吸をし。
+	そして――
+
+@@image{"y":-14,"file":"05_st_giulio_after_002.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+//;↓覚悟完了　ファミリーとしての決着
+@@message{"faceFile":"05_fa_giulio_5_1_0_1_1_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0673.mp3","target":"message"}
+	「俺は……この男を、許せない――」
+
+@@message{"faceFile":"05_fa_giulio_5_1_1_1_1_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0674.mp3","target":"message"}
+	「らくになんか、してやるもんか……！
+	　――この男には、死すら生ぬるい……」
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_4_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0675.mp3","target":"message"}
+	「おまえに、は……
+	　生きてもらう、その身体で、その生命で……！
+	　最後に失敗した、その命で――」
+
+@@image{"y":-14,"file":"05_st_giulio_after_003.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_2.png","label":"ジュリオ","voiceFile":"giulio_0676.mp3","target":"message"}
+	「……最後のその時まで、苦しむが、いい……」
+
+@@image{"y":-14,"file":"BG10_27_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+	ジュリオはうめくように言って。そして……
+	その両の手で、うつむいた顔をおおった。
+	俺は――
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_1_0_0.png","label":"ジャン","voiceFile":"gian_3936.mp3","target":"message"}
+	「……わかった。ジュリオ――」
+
+@@message{"faceFile":"05_fa_giulio_4_0_0_0_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0677.mp3","target":"message"}
+	「すみ、ませ……ん……
+	　ジャンさん……ありがとう、ございます…………」
+
+//;シーン切り替え
+// →[as03_giulio_028:]
+@@soundfade{"time":1500,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+// END

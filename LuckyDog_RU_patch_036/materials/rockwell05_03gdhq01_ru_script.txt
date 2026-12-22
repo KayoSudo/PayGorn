@@ -1,0 +1,481 @@
+//シーンID[ rockwell05_03gdhq01 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG02_11_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":500}
+//;前のシーンからの続きになります
+//;背景:ロックウェル/運河付近（昼）
+
+@@message{"target":"message"}
+	Г а н г с т е р с к а я б а н д а , с
+	и л о й п р а в я щ а я Р о к в е л л
+	о м , — G D .
+
+@@message{"target":"message"}
+	С е й ч а с в о к р у г н е ё с о б и
+	р а ю т с я н е г а н г с т е р ы G D
+	, а м а ф и о з и , в ы з в а н н ы е
+
+@@message{"target":"message"}
+	и з Ч и к а г о . И … т е , к т о п р
+	е д а л и б о с с а G D И т а н а .
+
+@@message{"target":"message"}
+	Г а н г с т е р ы , о с т а в ш и е с
+	я в ш т а б - к в а р т и р е , б ы л
+	и п р е д а т е л я м и б ы с т р о п
+
+@@message{"target":"message"}
+	р е в р а щ е н ы в т р у п ы л и б о
+	р а с с е я л и с ь … Э т а ш т а б -
+	к в а р т и р а у ж е п а л а в р у к
+
+@@message{"target":"message"}
+	и п р е д а т е л е й .
+
+@@message{"target":"message"}
+	В е р х н и й э т а ж т о г о з д а н
+	и я . О ф и с н а ч е т в ё р т о м э
+	т а ж е —
+
+@@wait{"force":false,"time":500}
+//;背景:ロックウェル/GD本部/イーサンの部屋（昼）
+//;デイヴ、電話をしている
+@@sound{"volume":1,"file":"BGM_bad08.mp3"}
+@@image{"file":"BG02_15_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"bell","volume":1,"file":"SE_ld1_00116.mp3"}
+@@wait{"force":false,"time":3500}
+@@soundfade{"time":50,"volume":0,"target":"bell"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"Дейв","voiceFile":"dave_0206.mp3","target":"message"}
+	« А л л о — д а . У н а с в с ё п о п л а н у . »
+
+//;↓紳士ぶってますが最後に地金
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"Дейв","voiceFile":"dave_0207.mp3","target":"message"}
+	«Того подозреваемого, о котором вы говорите, мы взяли. Мужчина
+	он немногословный… но заговорит — лишь вопрос времени.»
+
+@@message{"target":"message"}
+	В т о м к а б и н е т е , в о ф и с е
+	б о с с а И т а н а , р а з г о в а р
+	и в а л п о т е л е ф о н у н е И т а
+
+@@message{"target":"message"}
+	н , а к а д р о в и к G D Д э в и д О
+	у э н .
+
+@@message{"target":"message"}
+	Д е й в с н е с к о л ь к и м и п о д
+	ч и н ё н н ы м и п о в ё л с е б я т
+	а к , б у д т о о н х о з я и н э т о
+
+@@message{"target":"message"}
+	й к о м н а т ы : т е л е ф о н н ы й
+	а п п а р а т в о д н о й р у к е , н
+	а т р у б к е — т о н к а я у л ы б к
+
+@@message{"target":"message"}
+	а , — и , п р о х а ж и в а я с ь , г
+	о в о р и т .
+
+@@message{"faceFile":"27_fa_dave_0_1_0_0_0_0.png","label":"Дейв","voiceFile":"dave_0208.mp3","target":"message"}
+	«Того товара у нас, увы, нет. Где мог быть — обыскали. …Да.
+	Видимо, у того парня он.»
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"Дейв","voiceFile":"dave_0209.mp3","target":"message"}
+	« Т о т т а р а к а н и й п а р е н ь , п о х о ж е , д а ж е
+	с в о е м у б о с с у н е д о в е р я л , х а х . Н у , а с а
+	м о н с е й ч а с , д о л ж н о б ы т ь , — »
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_2.png","label":"Итан","voiceFile":"ethan_0129.mp3","target":"message"}
+	« — Х м п ф … … … … »
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"Дейв","voiceFile":"dave_0210.mp3","target":"message"}
+	«Да, тогда… Поняли. Чикагским гостям известно — да. Он ведь
+	тоже записан в той книге.»
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"Дейв","voiceFile":"dave_0211.mp3","target":"message"}
+	« О с т а л ь н о е о с т а в л я е м в а м . … Т о г д а , е
+	щ ё с в я ж е м с я — »
+
+//;SE:受話器を下ろす
+
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"bell_down","volume":1,"file":"SE_Electric_0016.mp3"}
+	О т д а в т р у б к у п о д ч и н ё н
+	н о м у , Д е й в — б у д т о д е л а
+	е т п е р в ы й ш а г к с л а в н о й
+
+@@message{"target":"message"}
+	ж и з н и — в ы с т у п а е т в п е р
+	ё д п е р е д с в о и м п р е ж н и м
+	б о с с о м И т а н о м .
+
+//;SE:デイヴ足音　革靴
+
+@@soundfade{"volume":0,"target":"bell_down"}
+@@se{"playCount":0,"ambient":true,"id":"step","volume":1,"file":"SE_Footstep_0027.mp3"}
+	И т а н с и д е л з а с в о и м с т о
+	л о м . Н о е г о п р а в а я р у к а
+	— н а с т о л е … Р у к а э т а п р о
+
+@@message{"target":"message"}
+	н з е н а о с т р ы м в ы к и д н ы м
+	н о ж о м …
+
+@@message{"target":"message"}
+	Р у к а б ы л а п р и г в о ж д е н а
+	к т о л с т о м у т и к о в о м у с т
+	о л у . В ы т е к а в ш а я о т т у д
+
+@@message{"target":"message"}
+	а к р о в ь о б р а з о в а л а н а с
+	т о л е л у ж у … н о И т а н в ы р а
+	ж е н и я л и ц а н и ч у т ь н е и з
+
+@@message{"target":"message"}
+	м е н и л .
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"Дейв","voiceFile":"dave_0212.mp3","target":"message"}
+	« Н у ч т о ж . Н а с т р о е н и е п о г о в о р и т ь у в а
+	с у ж е п о я в и л о с ь ? »
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_2.png","label":"Итан","voiceFile":"ethan_0130.mp3","target":"message"}
+	« П р е д а т е л ю в р о д е т е б я м н е с к а з а т ь н е
+	ч е г о . »
+
+@@soundfade{"volume":0,"target":"step"}
+	И т а н у , т а к о т в е т и в ш е м
+	у с в о е м у п р е ж н е м у б о с с
+	у , н е с к о л ь к о п о д ч и н ё н
+
+@@message{"target":"message"}
+	н ы х Д е й в а , с т о я в ш и х с з
+	а д и с о р у ж и е м н а с т о р о ж
+	е , т р е в о ж н о с м о т р я т н а
+
+@@message{"target":"message"}
+	Д е й в а .
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"Дейв","voiceFile":"dave_0213.mp3","target":"message"}
+	« Х а - х а , в о т к а к . Н е х о т и т е р а з г о в а р и
+	в а т ь с п р е д а т е л е м в р о д е м е н я , д а ? Т о г
+	д а т а к и б ы т ь — »
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"Дейв","voiceFile":"dave_0214.mp3","target":"message"}
+	«Раздавим Бакши, вернём книгу — и ты нам не нужен. А дальше
+	ждёт место интереснее.»
+
+@@message{"faceFile":"12_fa_ethan_0_0_0_0.png","label":"Итан","voiceFile":"ethan_0131.mp3","target":"message"}
+	« О г о . И т ы с м о ж е ш ь у б и т ь Б а к ш и ? »
+
+@@message{"faceFile":"27_fa_dave_0_3_0_3_0_0.png","label":"Дейв","voiceFile":"dave_0215.mp3","target":"message"}
+	«А то, легко! Он уже сейчас — раньше тебя, папочки, — под
+	задницей сатаны! Без оружия, без подчинённых такой парень…!»
+
+@@message{"faceFile":"27_fa_dave_0_2_0_3_0_0.png","label":"Дейв","voiceFile":"dave_0216.mp3","target":"message"}
+	«Взбесили вы меня, этот псих! Вообще-то я бы прибил его сам,
+	но… ладно. Дальше чикагцы —»
+
+@@message{"target":"message"}
+	Т у т —
+
+//;SE:ドアをノック
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"knock","volume":1,"file":"SE_Facilities_0025.mp3"}
+@@wait{"force":false,"time":1000}
+@@message{"faceFile":"","label":"Подчинённый Дейва 1","voiceFile":"","target":"message"}
+	« … Б о с с . П р и ш ё л ч и к а г с
+	к и й г о с т ь . »
+
+@@soundfade{"volume":0,"target":"knock"}
+@@message{"faceFile":"27_fa_dave_0_1_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0217.mp3","target":"message"}
+	« Ч т о ? … Т ц , д е р е в е н щ и н а э т о т К о л о м б и
+	. — В п у с т и е г о . »
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"door","volume":1,"file":"SE_Facilities_0033.mp3"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	К о г д а п о д ч и н ё н н ы й д о л
+	о ж и л , с н е б о л ь ш и м о п о з
+	д а н и е м в к о м н а т у б е з в с
+
+@@message{"target":"message"}
+	я к и х ц е р е м о н и й в в а л и в
+	а е т с я т о л п а м у ж ч и н .
+
+@@message{"target":"message"}
+	К р у п н ы й ч и к а г с к и й д е я
+	т е л ь с п о д р у ч н ы м и . К а д
+	р а у т л а н д е р о в К о л о м б и
+
+@@message{"target":"message"}
+	н е п р и я з н е н н о о г л я д ы в
+	а е т к о м н а т у и …
+
+@@message{"target":"message"}
+	В з г л я н у в н а п о й м а н н о г
+	о И т а н а , в е г о г л а з а х — н
+	е н а в и с т ь и р у г а н ь , и … К
+
+@@message{"target":"message"}
+	о л о м б и , н е с к р ы в а я н е т
+	е р п е н и я н а л и ц е , н а п и р
+	а е т .
+
+@@soundfade{"volume":0,"target":"door"}
+@@message{"faceFile":"32_fa_colombi_0_1_0_1_0.png","label":"Коломби","voiceFile":"colombi_0053.mp3","target":"message"}
+	« И т а н , т ы … ! »
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"Итан","voiceFile":"ethan_0132.mp3","target":"message"}
+	«— Ого. Значит, вот как. Многовато для одних подчинённых Дейва
+	думал я. Значит, и ты замешан.»
+
+@@message{"target":"message"}
+	К о л о м б и , б у д т о с о б и р а
+	я с ь у д а р и т ь И т а н а , н а п
+	и р а е т , н о — з а м е т и в з а п
+
+@@message{"target":"message"}
+	а х к р о в и и … п р о н з ё н н у ю
+	н а с т о л е р у к у , о т с т у п а
+	е т .
+
+@@message{"faceFile":"32_fa_colombi_0_1_0_1_0.png","label":"Коломби","voiceFile":"colombi_0054.mp3","target":"message"}
+	«…Фун, хорош видок! Тогда бы отдал нам книгу спокойно — такого
+	бы не случилось, глупец.»
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"Итан","voiceFile":"ethan_0133.mp3","target":"message"}
+	« … … … … »
+
+@@message{"faceFile":"32_fa_colombi_0_1_0_1_0.png","label":"Коломби","voiceFile":"colombi_0055.mp3","target":"message"}
+	« С е й ч а с е щ ё н е п о з д н о , а ? О т д а й м н е т о
+	в а р … и я з а с т а в л ю е г о г о в о р и т ь . »
+
+@@message{"target":"message"}
+	Д е й в а , к о т о р о г о н а з ы в
+	а л и « э т о т » и т к н у л и п о д
+	б о р о д к о м , п е р е к о с и л о
+
+@@message{"target":"message"}
+	, н о К о л о м б и , н е о б р а щ а
+	я в н и м а н и я , п р о д о л ж а е
+	т .
+
+@@message{"faceFile":"32_fa_colombi_0_0_0_1_0.png","label":"Коломби","voiceFile":"colombi_0056.mp3","target":"message"}
+	«Трусливым Нитти да Бонгу отдашь товар — толку не будет? Отдай
+	книгу мне… а? Где она?»
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"Итан","voiceFile":"ethan_0134.mp3","target":"message"}
+	« В ч е р а я у ж е г о в о р и л т е б е , К о л о м б и . У
+	м е н я е ё н е т , и з д е с ь е ё … н е т . »
+
+@@message{"faceFile":"32_fa_colombi_0_2_0_1_0.png","label":"Коломби","voiceFile":"colombi_0057.mp3","target":"message"}
+	« К у … ! Т о г д а г д е ж е о н а , а ? ! »
+
+//;SE:木が軋む
+
+@@se{"playCount":0,"ambient":false,"id":"kisi","volume":1,"file":"SE_A5_07227.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"kisi"}
+	К о л о м б и х в а т а е т с я з а р
+	у к о я т к у н о ж а , п р о н з и в
+	ш е г о р у к у И т а н а , и у г р о
+
+@@message{"target":"message"}
+	ж а е т , н о — к р о в ь и з т о й р
+	у к и л ь ё т с я , а И т а н , д а ж
+	е в е к о н е д в и н у в , с к а з а
+
+@@message{"target":"message"}
+	л .
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"Итан","voiceFile":"ethan_0135.mp3","target":"message"}
+	«Это я уже говорил. Книгу забрал Бакши — она у него. Хочешь её
+	— отбери силой у него.»
+
+@@message{"faceFile":"32_fa_colombi_0_1_0_1_0.png","label":"Коломби","voiceFile":"colombi_0058.mp3","target":"message"}
+	« Г у … ! Э й , м и с т е р О у э н »
+
+@@message{"target":"message"}
+	Я в н о т р е т и р у я е г о к а к м
+	л а д ш е г о , н а л и ц е Д е й в а
+	в с п л ы в а е т н е с к р ы в а е м
+
+@@message{"target":"message"}
+	о е р а з д р а ж е н и е .
+
+@@message{"faceFile":"32_fa_colombi_0_1_0_1_0.png","label":"Коломби","voiceFile":"colombi_0059.mp3","target":"message"}
+	« Т о г о с а м о г о Б а к ш и , э т о г о ч ё р т о в о г о
+	, в ы д о с и х п о р н е п р и к о н ч и л и ? Д о с и х п о
+	р н и к а к и х и з в е с т и й ? ! »
+
+@@message{"faceFile":"27_fa_dave_0_1_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0218.mp3","target":"message"}
+	« Н у , э т о л и ш ь в о п р о с в р е м е н и . Е с л и в а
+	ш и с о л д а т ы с д е л а ю т р а б о т у к а к с л е д у е
+	т . »
+
+@@message{"faceFile":"32_fa_colombi_0_1_0_1_0.png","label":"Коломби","voiceFile":"colombi_0060.mp3","target":"message"}
+	« Ч ё р т … М ы ж е и з Ч и к а г о — с о р о к м о л о д ы х
+	р е б я т п р и в е л и , в с е х , с к о л ь к о е с т ь ! Ч
+	т о з а д е л а , ч ё р т п о б е р и ! »
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"Дейв","voiceFile":"dave_0219.mp3","target":"message"}
+	«Благодарим за сотрудничество. Подождите — как только достанем
+	книгу, сразу вам вручим, обещаю.»
+
+@@message{"faceFile":"32_fa_colombi_0_1_1_1_0.png","label":"Коломби","voiceFile":"colombi_0061.mp3","target":"message"}
+	« Ф у н … ! Ч ё р т , д о с а д н о … ! С т а к и м д е л о м
+	— б е д н я г а м ё р т в ы й Б а т т и , х о т ь б ы , х о т
+	ь б ы … Ч ё р т , Ф а к ! »
+
+@@message{"faceFile":"32_fa_colombi_0_1_1_1_0.png","label":"Коломби","voiceFile":"colombi_0062.mp3","target":"message"}
+	« Д р у г а я с т о р о н а , т о т ч ё р т о в м а л ь ч и ш
+	к а … ! Д а й в а н с к и й Л а к и - Д о г ! А о н … ! К а к
+	т а м ? Т ы е г о е щ ё н е п о й м а л ? ! »
+
+@@message{"faceFile":"27_fa_dave_0_1_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0220.mp3","target":"message"}
+	« Т о т — в а ш и п о д ч и н ё н н ы е л и ч н о , д а . П о
+	х о ж е , и з в е с т и й в с ё е щ ё н е т … »
+
+//;↓ポルカ～　売女、クソブタ、とかの最低スラングです
+@@message{"faceFile":"32_fa_colombi_0_3_1_1_0.png","label":"Коломби","voiceFile":"colombi_0063.mp3","target":"message"}
+	« P o r c a p u t t a n a ! Ч ё р т о в … ! Т а к о й г о р о
+	д … ! Н и ж е д е р ь м а н е к у д а , M e r d a … ! »
+
+@@message{"target":"message"}
+	Р а з д р а ж ё н н ы й К о л о м б и
+	п р о д о л ж а е т о с ы п а т ь п л
+	е н ё н н о г о И т а н а б р а н ь ю
+
+@@message{"target":"message"}
+	, а Д е й в , в ы с к о л ь з н у в и
+	з е г о п о л я з р е н и я … т и х о
+	п р и к а з ы в а е т с в о е м у п о
+
+@@message{"target":"message"}
+	д ч и н ё н н о м у .
+
+@@message{"faceFile":"27_fa_dave_0_1_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0221.mp3","target":"message"}
+	«…Эй, ты. Быстро сходи туда — логово Бакши. Странно, вести
+	запаздывают — неужели…»
+
+@@message{"faceFile":"","label":"Подчинённый Дейва 1","voiceFile":"","target":"message"}
+	« П - п о н я л . В с т о р о н у ф а
+	б р и к и , д а … »
+
+@@message{"target":"message"}
+	К о г д а п о д ч и н ё н н ы й у х о
+	д и т —
+
+@@message{"faceFile":"27_fa_dave_0_3_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0222.mp3","target":"message"}
+	« … Н е м о ж е т б ы т ь . Т у д а я о т п р а в и л д в а д
+	ц а т ь ч е л о в е к . Ж и в ы м о т т у д а в ы й т и н е в
+	о з м о ж н о . »
+
+@@message{"target":"message"}
+	Д е й в , б у д т о у с п о к а и в а
+	я с е б я , б о р м о ч е т и с м о т
+	р и т н а н а р у ч н ы е ч а с ы …
+
+@@message{"target":"message"}
+	— В с п о м и н а е т д о г о в о р с
+	т е м м у ж ч и н о й и з D O I .
+
+@@message{"target":"message"}
+	У б и т ь Б а к ш и и п е р е д а т ь
+	и х — б у х г а л т е р с к у ю к н и
+	г у и И т а н а … Т о г д а н и ч е г
+
+@@message{"target":"message"}
+	о н е п о д о з р е в а ю щ и й К о л
+	о м б и , я в и в ш и й с я в э т о т
+	г о р о д в д а л и о т с в о е й б а
+
+@@message{"target":"message"}
+	з ы , б у д е т а р е с т о в а н и и
+	с ч е з н е т и з о б щ е с т в е н н
+	о й ж и з н и .
+
+@@message{"target":"message"}
+	И т о г д а … я о т к р ы т о с т а н
+	у б о с с о м Р о к в е л л а … ! Э т
+	и м е ш а ю щ и е ч и к а г ц ы — в с
+
+@@message{"target":"message"}
+	е о т п р а в я т с я в т ю р ь м у !
+
+@@message{"faceFile":"27_fa_dave_0_2_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0223.mp3","target":"message"}
+	« Ч ё р т о в ы … ! Ж и в у ч и й п а р е н ь . »
+
+@@message{"target":"message"}
+	В г л у б и н е ж и в о т а Д е й в а
+	с о ч и т с я г о р ь к а я н а в к у
+	с ж е л ч ь . … Р а з в е я о ш и б с
+
+@@message{"target":"message"}
+	я в п о р я д к е д е й с т в и й … ?
+	Т о г о д а й в а н с к о г о м а л ь
+	ч и ш к у с л е д о в а л о с а м о м
+
+@@message{"target":"message"}
+	у п р и к о н ч и т ь … ?
+
+@@message{"target":"message"}
+	… Н е т — … Ч т о м о ж е т с д е л а
+	т ь т а к о й г р я з н ы й м а л ь ч
+	и ш к а . … Ч т о з а Л а к и - Д о г
+
+@@message{"target":"message"}
+	, ч ё р т о в …
+
+@@message{"target":"message"}
+	Д е й в с м о т р и т н а н а р у ч н
+	ы е ч а с ы , с т р е л к а к о т о р
+	ы х н е д в и н у л а с ь у ж е м и н
+
+@@message{"target":"message"}
+	у т у . — К о с т ь у ж е б р о ш е н
+	а . Е с л и и с п о л ь з о в а т ь т
+	о г о м у ж ч и н у и з D O I , о ш и
+
+@@message{"target":"message"}
+	б к и б ы т ь н е м о ж е т .
+
+@@message{"target":"message"}
+	О с т а л о с ь т о л ь к о , д о т о
+	г о к а к Х о н а с , д е й с т в у ю
+	щ и й в Д а й в а н е п а р е н ь , з
+
+@@message{"target":"message"}
+	а м е т и т н а ш и д в и ж е н и я и
+	в е р н ё т с я в э т о т г о р о д ,
+	— у к р е п и т ь о б о р о н у и л и
+
+@@message{"target":"message"}
+	п р е в е н т и в н о —
+
+@@message{"target":"message"}
+	Х о н а с а т о ж е т о м у м у ж ч и
+	н е и з D O I п р о д а т ь . И л и у
+	б и т ь . … Д е й в , р а з г л я д ы
+
+@@message{"target":"message"}
+	в а я с в о и к а р т ы , —
+
+@@message{"target":"message"}
+	… С м о т р и т н а п л е н ё н н о г
+	о И т а н а . В е р н о , я у ж е з д
+	е с ь б о с с . Э т а р е а л ь н о с
+
+@@message{"target":"message"}
+	т ь в ы п р я м л я л а с п и н у Д е
+	й в у .
+
+@@sestop{}
+// →[rockwell05_03gdhq02:]
+// END

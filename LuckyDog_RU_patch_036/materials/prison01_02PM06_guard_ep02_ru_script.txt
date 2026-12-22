@@ -1,0 +1,286 @@
+//シーンID[ prison01_02PM06_guard_ep02 ]
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Меня волнует, что там
+	за стенами, в Дайване и в Семье.
+	Но сейчас прежде всего
+
+@@message{"target":"message"}
+	хочется понять,
+	что творится
+	внутри этой сраной тюрьмы.
+
+@@message{"target":"message"}
+	Нужны сведения.
+	Добыть их можно у новеньких
+	или у господ надзирателей.
+
+@@message{"target":"message"}
+	Но надзирателя просто так
+	попросить рассказать — бесполезно.
+	Ещё и в карцер угодишь.
+
+@@message{"target":"message"}
+	Да и его самого уволят,
+	если застукают
+	за лишним общением с зэками.
+
+@@message{"target":"message"}
+	Значит, попробуем зайти сбоку…
+
+@@message{"target":"message"}
+	Ищу подходящего человека
+	среди надзирателей,
+	возвращающихся в свою комнату
+
+@@message{"target":"message"}
+	после обхода и запирания камер.
+	Надо поймать этот момент.
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0013.mp3"}
+//;背景:刑務所/中央通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_08_01.png","y":-28,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+	На обходах и дежурствах
+	они ходят группами.
+	Тут не заговоришь.
+
+@@message{"target":"message"}
+	Нужен кто-то один.
+	И вот…
+
+@@soundfade{"time":2000,"volume":0,"target":"GianStep1"}
+	Есть.
+	Неужели кто-то набедокурил?
+	С лестницы в подвал,
+
+@@message{"target":"message"}
+	где карцеры
+	и одиночки для больных,
+	поднимается надзиратель.
+
+@@message{"target":"message"}
+	Недовольная рожа знакома.
+	Давно уже служит в Мэдисоне.
+
+@@message{"target":"message"}
+	Из тех подонков,
+	которые издеваются над зэками
+	и отбирают их вещи.
+
+@@message{"target":"message"}
+	Но сейчас эта сволочь
+	мне как раз подходит.
+
+//;SE:コンクリの階段をあがる
+@@message{"faceFile":"01_fa_gian_2_0_4_0_0_0_0.png","label":"Джан","voiceFile":"gian_0162.mp3","target":"message"}
+	«А, господин надзиратель! Как удачно».
+
+@@message{"faceFile":"","label":"Надзиратель 13","voiceFile":"","target":"message"}
+	«М-м? А, это ты, томатная морда».
+
+@@message{"target":"message"}
+	Из-за моих побегов
+	он наверняка не только
+	объяснительные строчил,
+
+@@message{"target":"message"}
+	но и взыскания получал.
+	Увидев Счастливого пса,
+	презрительно сплёвывает.
+
+@@message{"faceFile":"01_fa_gian_2_0_0_3_6_0_0.png","label":"Джан","voiceFile":"gian_0163.mp3","target":"message"}
+	«Мне надзиратель с другого этажа
+	велел вам кое-что передать.
+	Говорит, сигареты занимал — вот, возвращает».
+
+@@message{"target":"message"}
+	Враньё от начала до конца.
+	Чуть не плача,
+	кладу на ладонь сокровище:
+
+@@message{"target":"message"}
+	целую пачку сигарет с воли.
+
+@@message{"faceFile":"","label":"Надзиратель 13","voiceFile":"","target":"message"}
+	«А? Ну да, ну да».
+
+@@se{"playCount":0,"ambient":false,"id":"sasidasu1","volume":1,"file":"SE_Apparel_0006.mp3"}
+	Протягиваю её этой сволочи.
+	Он кивает, будто что-то вспомнил,
+	берёт пачку и суёт в карман.
+
+@@soundfade{"time":500,"volume":0,"target":"sasidasu1"}
+	Наверняка решил,
+	что я перепутал надзирателей,
+	и молча прикарманил чужое.
+
+@@message{"target":"message"}
+	Что ж, всё по плану.
+
+@@se{"playCount":0,"ambient":false,"id":"hi","volume":1,"file":"SE_A5_09267.mp3"}
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1000,"volume":0,"target":"hi"}
+@@image{"file":"BG01_08_01.png","y":-28,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Даже драгоценную спичку извожу,
+	чтобы дать ему прикурить.
+	Он скучающе выпускает дым…
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_0164.mp3","target":"message"}
+	«Тут ведь ночью новеньких привезли.
+	В других камерах такой шум поднялся…»
+
+@@message{"faceFile":"","label":"Надзиратель 13","voiceFile":"","target":"message"}
+	«Хм. Обезьяны в зоопарке.
+	Вот вы кто».
+
+@@message{"target":"message"}
+	Не докурив даже до половины,
+	он бросает сигарету на пол…
+
+@@message{"faceFile":"","label":"Надзиратель 13","voiceFile":"","target":"message"}
+	«Подбирай. Чего встал?
+	Попрошайка окурочная».
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_down1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Gian_down1"}
+@@effect{"wait":true,"patterns":[{"time":500,"params":{"$y":-28,"$x":0},"pattern":"move"}],"id":"UC_GianDown","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"back"}
+@@message{"target":"message"}
+	Злость вспыхивает мгновенно.
+	Но я прячу её,
+	нагибаюсь к его ногам
+
+@@message{"target":"message"}
+	и тянусь за грязным окурком…
+
+@@sestop{"id":"Gian_down1"}
+@@se{"playCount":0,"ambient":false,"id":"Gurad_fumu1","volume":1,"file":"SE_Footstep_0047.mp3"}
+@@colorflush{"color":3137339391,"time":100,"postTime":150,"preTime":50}
+@@message{"target":"message"}
+	В тот же миг
+	он давит окурок ботинком.
+
+@@soundfade{"time":250,"volume":0,"target":"Gurad_fumu1"}
+@@message{"label":"Надзиратель 13","target":"message"}
+	«Ну и видок, а?
+	На воле-то мафия, важный такой…
+	Что, не нравится? Возражения есть?»
+
+@@message{"target":"message"}
+	Только и могу, что склонить голову,
+	чтобы не видеть его рожи.
+
+@@message{"target":"message"}
+	Чёрт. Шёл за сведениями,
+	а вытянул пустую карту.
+
+@@message{"faceFile":"","label":"Надзиратель 13","voiceFile":"","target":"message"}
+	«Вам в сточной канаве место,
+	макаронники. Раньше и здесь
+	зэками командовали, важничали.
+
+@@message{"faceFile":"","label":"Надзиратель 13","voiceFile":"","target":"message"}
+	Но это кончилось, пёсик».
+
+@@message{"target":"message"}
+	М-м?.. Кажется, у него
+	есть чем меня попрекнуть…
+	Что-то он знает.
+
+@@message{"target":"message"}
+	Решаюсь.
+	Придаю лицу и голосу
+	самый жалкий вид…
+
+@@message{"faceFile":"01_fa_gian_2_0_10_4_6_2_0.png","label":"Джан","voiceFile":"gian_0165.mp3","target":"message"}
+	«Кончилось?.. А что… вы имеете в виду?»
+
+@@message{"target":"message"}
+	Получилось сыграть
+	страх и мольбу?..
+
+@@message{"faceFile":"","label":"Надзиратель 13","voiceFile":"","target":"message"}
+	«А ты ещё не знаешь, дубина?
+	В ближайшие дни сюда
+	сотнями повезут твоих дружков.
+
+@@message{"faceFile":"","label":"Надзиратель 13","voiceFile":"","target":"message"}
+	Бандитов из этой… GD».
+
+@@message{"faceFile":"","label":"Надзиратель 13","voiceFile":"","target":"message"}
+	«И что тогда с вами будет,
+	макаронники, а?
+	Пусть они вас хорошенько приласкают».
+
+@@se{"playCount":0,"ambient":true,"id":"Guard_Step1","volume":1,"file":"SE_Footstep_0027.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"Guard_Step1"}
+@@message{"target":"message"}
+	Сотрясаясь от хохота, он уходит.
+	А я сижу на корточках,
+	будто раздавленный
+
+@@message{"target":"message"}
+	унижением и безнадёжностью.
+	И продолжаю сидеть.
+
+@@message{"target":"message"}
+	Чуть не попался.
+	Сволочь оглянулась
+	перед тем, как свернуть за угол.
+
+@@message{"target":"message"}
+	Правильно, что не вышел из роли.
+
+@@sestop{"id":"Gian_down1"}
+	Ну что ж…
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Up1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@effect{"wait":true,"patterns":[{"time":500,"params":{"$y":14,"$x":0},"pattern":"move"}],"id":"UC_GianUp","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"back"}
+	Не знаю, правда ли это.
+	Может, просто выдумал,
+	чтобы меня напугать. Но…
+
+@@message{"target":"message"}
+	Легко было бы
+	отмахнуться от его болтовни.
+	Но здешние порядки
+
+@@message{"target":"message"}
+	и сама атмосфера тюрьмы
+	совершенно изменились…
+
+@@soundfade{"time":250,"volume":0,"target":"Gian_Up1"}
+	Теперь даже самое худшее
+	не должно удивлять.
+
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	Ой, пора на работу в столовую.
+	Не знаю, какое худшее
+	нас ещё ждёт,
+
+@@message{"target":"message"}
+	но потерять место холлмана —
+	вот это точно катастрофа.
+
+//;SE:ジャンの足音
+//;ここまで
+// →[prison01_03Night:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

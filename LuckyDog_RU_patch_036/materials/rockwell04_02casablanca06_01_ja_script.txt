@@ -1,0 +1,154 @@
+//シーンID[ rockwell04_02casablanca06_01 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;背景:ロックウェル/市街（夜）
+//;昼間　どこか薄暗い　埃っぽい？
+
+@@image{"file":"BG02_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@wait{"force":false,"time":750}
+@@message{"target":"message"}
+	ロックウェル市街――
+
+@@wait{"force":false,"time":750}
+//;背景:ロックウェル/酒場（夜、照明）
+// ▼BG：画像コマンド
+@@image{"file":"BG02_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@wait{"force":false,"time":750}
+@@message{"target":"message"}
+	ＧＤの幹部クラスが会合などで使う、その店。
+	その、客払いをした店内で――
+	一人の男が、荒れていた。
+
+//;SE:酒をどくどく注ぐ
+@@layervisible{"visible":false,"id":"message"}
+@@sound{"volume":0,"file":"BGM_bad11.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"drink","volume":1,"file":"SE_Kitchen_0016.mp3"}
+@@wait{"force":false,"time":2500}
+@@soundfade{"volume":0,"target":"drink"}
+@@wait{"force":false,"time":3000}
+@@se{"playCount":0,"ambient":false,"id":"cup","volume":1,"file":"SE_ld1_00072.mp3"}
+@@soundfade{"volume":0,"target":"cup"}
+@@soundfade{"volume":0,"target":"cup2"}
+@@message{"faceFile":"27_fa_dave_0_4_1_3_0_0.png","label":"デイヴ","voiceFile":"dave_0173.mp3","target":"message"}
+	「……！　くそ、くそ、ジーザス、ファック！
+	　……ぷ、ぅ、うぐ……！　ハァ！」
+
+@@soundfade{"volume":0,"target":"drink"}
+	ギャング団、ＧＤの幹部――
+	デイヴィッド・オーウェンは荒れていた。
+	酒を無理やりに、胃袋に流し込んで……呻き、
+
+@@message{"faceFile":"27_fa_dave_0_4_1_3_0_0.png","label":"デイヴ","voiceFile":"dave_0174.mp3","target":"message"}
+	「クソッ、ふざけやがってバクシーの野郎……！
+	　それに！　クソ、クソッ、あのジジイも！
+	　クソ！　……ぶっころしてやる――！」
+
+@@message{"target":"message"}
+	憤怒と焦燥と、そして……恐怖。
+	デイヴは、ほんの半日前までは彼の目論見通りに動い
+	ていた、そのはずの世界が――
+
+@@message{"target":"message"}
+	それが、一瞬で瓦解してしまっていた。
+	世界のすべてが、彼を滅ぼす敵、毒になってしまって
+	いた……
+
+@@message{"faceFile":"27_fa_dave_0_5_1_3_0_0.png","label":"デイヴ","voiceFile":"dave_0175.mp3","target":"message"}
+	「……クソが！　バクシーの野郎！
+	　あの野郎……帳簿をどこに隠しやがった――」
+
+@@message{"faceFile":"","label":"デイヴの部下１","voiceFile":"","target":"message"}
+	「まさか……ボス。
+	　俺らが待ち伏せしていたのが、バレてたんじゃあ」
+
+@@message{"faceFile":"27_fa_dave_0_4_1_3_0_0.png","label":"デイヴ","voiceFile":"dave_0176.mp3","target":"message"}
+	「バカな……！
+	　あのマヌケが俺の計画に気づくはずが……ない！
+	　……クソッ、運のいい野郎だっ！」
+
+@@message{"target":"message"}
+	周りで、それとなく距離をとって控えているギャング
+	たちは、全員が……
+	うんざりした表情を眼の奥に隠していた。
+
+@@message{"target":"message"}
+	もしかしたら、負け側についてしまったのではないか、
+	そんな顔を、全員がしていた。
+
+@@message{"faceFile":"27_fa_dave_0_5_0_3_1_0.png","label":"デイヴ","voiceFile":"dave_0177.mp3","target":"message"}
+	「まずい、まずいぞ……！　このままだと――
+	　帳簿を、シカゴのヤツらに渡せないと……
+	　こっちが、俺が殺されちまう……」
+
+@@message{"faceFile":"","label":"デイヴの部下１","voiceFile":"","target":"message"}
+	「やばいですね、ボス……。
+	　コロンビの親分はシカゴから兵隊を呼び寄せるって
+	　息巻いてますし――」
+
+@@message{"faceFile":"","label":"デイヴの部下１","voiceFile":"","target":"message"}
+	「このままでは済まさないと……」
+
+@@message{"faceFile":"27_fa_dave_0_4_1_3_1_0.png","label":"デイヴ","voiceFile":"dave_0178.mp3","target":"message"}
+	「く……！　クソ、クソッ！
+	　全部、あのくそったれのジジイのせいだ！
+	　クソ！　俺の計画が全部、台無しだ！」
+
+//;SE:電話のベル。少し遠く
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG02_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"bell","volume":0.25,"file":"SE_ld1_00116.mp3"}
+@@wait{"force":false,"time":3500}
+@@soundfade{"time":50,"volume":0,"target":"bell"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	そのとき、電話のベルがどこかで鳴ったが――
+	デイヴはそれからも耳をふさぐようにして酒を呷る。
+	その彼のもとに、
+
+@@message{"faceFile":"","label":"デイヴの部下２","voiceFile":"","target":"message"}
+	「……あの、ボス。電話が――
+	　ボスに、ハナシがあるって……いってますが？」
+
+@@message{"faceFile":"27_fa_dave_0_4_0_3_0_0.png","label":"デイヴ","voiceFile":"dave_0179.mp3","target":"message"}
+	「なにっ？　どこのどいつだ！？
+	　まさかホーナスの野郎か、今さら……」
+
+@@message{"faceFile":"","label":"デイヴの部下２","voiceFile":"","target":"message"}
+	「いえ、違うみたいです。
+	　……その、相手が名乗らないんですけど――」
+
+@@message{"faceFile":"27_fa_dave_0_5_1_3_0_0.png","label":"デイヴ","voiceFile":"dave_0180.mp3","target":"message"}
+	「あ？　ふざけんな、そんな電話切っちまえ！」
+
+@@message{"faceFile":"","label":"デイヴの部下２","voiceFile":"","target":"message"}
+	「いえ、そ、それが……。あの――」
+
+@@message{"target":"message"}
+	電話をとった部下は、その受話器の向こうから伝えら
+	れた言葉を……ごくり、ツバを飲んで。
+	口にカミソリでも入ってるような口調で、言った。
+
+@@message{"label":"デイヴの部下２","target":"message"}
+	「コイツ……ボスに、ハナシが――
+	　帳簿の件で、ミスター・オーウェンに……って」
+
+@@soundfade{"volume":0,"time":500}
+@@message{"faceFile":"27_fa_dave_0_4_2_3_0_0.png","label":"デイヴ","voiceFile":"dave_0181.mp3","target":"message"}
+	「なん……だと？　なんだ、そいつは！？
+	　どうして帳簿のことを……
+	　……ええい、電話を持って来い！　早くしろ！」
+
+@@message{"target":"message"}
+	電話を取り次いだ部下は、その相手を他人に渡せるこ
+	とにホッとした顔で……
+	奥から、ケーブルを引きずって電話機を持ってくる。
+
+@@sestop{}
+// →[rockwell04_02casablanca06_02:]
+// END
