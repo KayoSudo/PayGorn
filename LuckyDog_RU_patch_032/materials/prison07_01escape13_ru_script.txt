@@ -1,0 +1,318 @@
+//シーンID[ prison07_01escape13 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;※　～ジャンが探していたはずのジュリオは別の場所で……なシーンです。
+//;画面・演出は　ジュリオを捜索するジャンなどから
+//;背景:刑務所/運動場（夜、消灯）
+//;演出は、刑務所の暴動
+@@se{"playCount":0,"ambient":false,"id":"Bom","volume":0.3,"file":"SE_DSSE0008.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Riot_Voice03","volume":0,"file":"SE_Ambient_0087.mp3"}
+@@soundfade{"time":1500,"volume":0.05,"target":"Riot_Voice03"}
+@@image{"file":"BG01_12_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"GiulioStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@message{"target":"message"}
+	Издалека — яростные крики заключённых
+	и звук разрушений…
+
+@@message{"target":"message"}
+	Джулио ди Бондоне, которого вели
+	в окружении надзирателей,
+	остановился. — И тогда.
+
+@@soundfade{"time":500,"volume":0,"target":"GiulioStep1"}
+@@message{"target":"message"}
+	Едва повернув голову, он устремил взгляд
+	на звук.
+
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_1_0_1_0_0.png","label":"Джулио","voiceFile":"giulio_0145.mp3","target":"message"}
+	«…Бунт… что ли?»
+
+@@message{"target":"message"}
+	Он пробормотал что-то, дрожащими
+	губами, еле слышно. И вдруг
+	остановился.
+
+//;↓かなりヤバゲな事態に焦り＆ビビリな弁護士と看守
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Э? Ч-что случилось?.. Что за...»
+
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@message{"faceFile":"","label":"Надзиратель G","voiceFile":"","target":"message"}
+	«Эй, не останавливайся вдруг!
+	Шагай, быстрее!»
+
+//;↓ジャンさん以外、仲間以外のことなので……
+@@message{"faceFile":"05_fa_giulio_1_0_1_0_0.png","label":"Джулио","voiceFile":"giulio_0146.mp3","target":"message"}
+	«—…Устраивают побег, что ли, они?»
+
+@@message{"faceFile":"","label":"Надзиратель G","voiceFile":"","target":"message"}
+	«Чего? Тебе… до этого дела нет!
+	Двигайся, а не то…»
+
+@@message{"label":"Адвокат","target":"message"}
+	«П-подождите, без насилия!
+	Мальчик... Здесь опасно. Быстрее
+	в то здание — быстрее, здесь...!»
+
+@@message{"faceFile":"05_fa_giulio_1_0_1_0_0.png","label":"Джулио","voiceFile":"giulio_0147.mp3","target":"message"}
+	«Со мной... о переводе —»
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Д-да?»
+
+@@message{"faceFile":"05_fa_giulio_1_0_1_0_0.png","label":"Джулио","voiceFile":"giulio_0148.mp3","target":"message"}
+	«Всё передано как следует, ведь?
+	Перевод мой...»
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Д-да, это... Но — при этом бунте,
+	ваш... э-э... найдут ли
+	господина дель Монте...»
+
+@@image{"file":"05_st_giulio_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_1_0_1_0_1.png","label":"Джулио","voiceFile":"giulio_0149.mp3","target":"message"}
+	«…Если это не передано —
+	я с этого места не сойду.
+	Я уже говорил.»
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Н-но это же приказ того... господина...»
+
+@@image{"file":"05_st_giulio_prison_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_1_0_1_0_2.png","label":"Джулио","voiceFile":"giulio_0150.mp3","target":"message"}
+	«…Гх—»
+
+@@message{"faceFile":"","label":"Надзиратель G","voiceFile":"","target":"message"}
+	«Эй, что вы тут всё время...!»
+
+@@message{"target":"message"}
+	И в этот самый миг.
+
+@@message{"target":"message"}
+	Не выдержавший надзиратель занёс
+	дубинку — ткнуть ею под высокий
+	подбородок Джулио. И в этот
+
+@@message{"target":"message"}
+	самый миг глаза Джулио
+	чуть сузились.
+
+//;SE:暴動のわめき声　怒声
+@@soundfade{"time":1000,"volume":0.2,"target":"Riot_Voice03"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Заключённый 77","voiceFile":"","target":"message"}
+	«…Давай, давай-й-й!»
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«О-ох, что это такое...!?»
+
+//;SE:車横転、爆発
+
+@@se{"playCount":0,"ambient":false,"id":"bomb1","volume":0.3,"file":"SE_Vehicle_0026.mp3"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"frame.png"}
+@@se{"playCount":0,"ambient":false,"id":"fire1","volume":0.5,"file":"SE_Ambient_0025.mp3"}
+	Туда, куда замечал один Джулио, —
+	вспышка во тьме. Взрыв, и
+	красно-чёрный огонь высветил…
+
+@@soundfade{"time":500,"volume":0,"target":"bomb1"}
+	Это был уголок тюремной
+	стоянки. Пламя поднялось от
+	перевёрнутого и подожжённого
+
+@@message{"target":"message"}
+	заключёнными грузовика —
+	и взрыва охранной машины.
+
+@@soundfade{"time":500,"volume":0,"target":"fire1"}
+@@message{"faceFile":"","label":"Заключённый 78","voiceFile":"","target":"message"}
+	«…Вот они-и-и!! Вали-и-х!»
+
+@@se{"playCount":0,"ambient":true,"id":"Pri_Step1","volume":0.5,"file":"SE_Footstep_0005.mp3"}
+@@soundfade{"time":1000,"volume":0.35,"target":"Riot_Voice03"}
+	Заключённые, разгромившие машины
+	и поднявшие костры из бензина,
+	рычали и кричали — и, завидев
+
+@@message{"target":"message"}
+	надзирателей и уводимого Джулио,
+	рванулись следом.
+
+@@soundfade{"time":1000,"volume":0,"target":"Pri_Step1"}
+@@image{"file":"BG01_12_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"star","time":250,"x":8}
+@@message{"faceFile":"","label":"Надзиратель G","voiceFile":"","target":"message"}
+	«О-ох...! А-а-а!»
+
+//;SE:逃げる看守
+@@se{"playCount":0,"ambient":true,"id":"Guard_RunAway1","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@soundfade{"time":3000,"volume":0,"target":"Guard_RunAway1"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Э-эй! Подождите...!
+	А-а... Мальчик...!»
+
+//;↓暴力と血の臭いに、じわっと狂気テンションＵＰ
+@@message{"faceFile":"05_fa_giulio_5_0_2_1_0_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0151.mp3","target":"message"}
+	«—…….……Ф-ф, ф…»
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Бе-бегите, уходите, пока не поздно!
+	И... и! Иии...!»
+
+@@sestop{"id":"Guard_RunAway1"}
+	Перед хлынувшей толпой
+	адвокат, что до последнего
+	держался на месте, —
+
+@@message{"target":"message"}
+	оставил молодого хозяина
+	и убежал.
+
+@@se{"playCount":0,"ambient":false,"id":"Bengo_RunAway1","volume":1,"file":"SE_Footstep_0046.mp3"}
+@@soundfade{"time":3000,"volume":0,"target":"Bengo_RunAway1"}
+	Но Джулио, в наручниках,
+	стоял неподвижно —
+	как из дерева или камня.
+
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«Помоги-и—»
+
+@@layervisible{"visible":false,"id":"message"}
+//;SE:離れた場所で、見張り台からのマシンガン掃射　弾がかすめる
+//;↓即死
+@@se{"playCount":0,"ambient":true,"id":"MachineGun1","volume":0.35,"file":"SE_Weapon_0004.mp3"}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@se{"playCount":0,"ambient":false,"id":"Bullet_path01","volume":1,"file":"SE_DSSE0013.mp3"}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"Bengo_Hit01","volume":1,"file":"SE_A5_13393.mp3"}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"Bullet_path02","volume":1,"file":"SE_DSSE0011.mp3"}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"Bengo_Hit02","volume":1,"file":"SE_A5_13410.mp3"}
+@@message{"faceFile":"","label":"Адвокат","voiceFile":"","target":"message"}
+	«…Г-глх…»
+
+@@soundfade{"time":250,"volume":0,"target":"Bengo_Hit"}
+@@se{"playCount":0,"ambient":false,"id":"Bullet_path03","volume":1,"file":"SE_DSSE0012.mp3"}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"Pri78_Hit","volume":1,"file":"SE_ld1_00083.mp3"}
+@@message{"faceFile":"","label":"Заключённый 78","voiceFile":"","target":"message"}
+	«Ч-чёрт-т-т! Кто-нибудь... гх!»
+
+@@soundfade{"time":250,"volume":0,"target":"Pri78_Hit"}
+//;SE:囚人たち　悲鳴、絶叫　マシンガン
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":250,"volume":0,"target":"MachineGun1"}
+@@se{"playCount":0,"ambient":false,"id":"Bullet_path04","volume":1,"file":"SE_DSSE0013.mp3"}
+@@message{"faceFile":"05_fa_giulio_5_0_0_1_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0152.mp3","target":"message"}
+	«…Стреляют.»
+
+@@message{"target":"message"}
+	Глаза Джулио скользнули
+	к далёкому тёмному небу,
+	затянутому дымом пожара.
+
+@@message{"target":"message"}
+	К тюремной стене —
+	к выступающей оттуда
+	наблюдательной вышке.
+
+@@soundfade{"time":250,"volume":0,"target":"Bullet_path01"}
+@@soundfade{"time":250,"volume":0,"target":"Bullet_path02"}
+@@soundfade{"time":250,"volume":0,"target":"Bullet_path03"}
+@@soundfade{"time":250,"volume":0,"target":"Bullet_path04"}
+//;SE:軍用マシンガン
+@@se{"playCount":0,"ambient":true,"id":"MachineGun2","volume":0.4,"file":"SE_Weapon_0004.mp3"}
+@@colorflush{"color":4093640703,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":4093640703,"time":50,"postTime":25,"preTime":25}
+@@message{"target":"message"}
+	С вышки вспыхивало ружейное
+	пламя. Гвардейцы без пощады
+	поливали из пулемётов
+
+@@message{"target":"message"}
+	бунтующую толпу
+	заключённых.
+
+@@se{"playCount":0,"ambient":false,"id":"Pri_death01","volume":0.75,"file":"SE_A5_13416.mp3"}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@message{"target":"message"}
+	Пулемётный ливень, как
+	невидимая гильотина,
+	сметал темноту ночи,
+
+@@message{"target":"message"}
+	сминал и рвал
+	заключённых. Крики
+	хлынули — и оборвались…
+
+@@soundfade{"time":250,"volume":0,"target":"Pri_death01"}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@message{"faceFile":"","label":"Надзиратель G","voiceFile":"","target":"message"}
+	«А-а...! Перестаньте, остановите...!
+	Все посраждаются! А-ва-ва!
+	Сюда летят...!»
+
+@@se{"playCount":0,"ambient":false,"id":"Guard_death01","volume":0.75,"file":"SE_Weapon_0047.mp3"}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@message{"target":"message"}
+	Неизвестно, по приказу ли они
+	так делали или по своей воле.
+	Гвардейцы, что не солдаты вовсе,
+
+@@message{"target":"message"}
+	наводили стволы на всё
+	шевельнувшееся во тьме —
+	и стреляли.
+
+@@layervisible{"visible":false,"id":"message"}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@colorflush{"color":4110417919,"time":50,"postTime":25,"preTime":25}
+@@soundfade{"time":250,"volume":0,"target":"Guard_death01"}
+@@soundfade{"time":250,"volume":0,"target":"MachineGun2"}
+@@wait{"force":false,"time":500}
+@@sestop{"id":"Bom"}
+@@sestop{"id":"GiulioStep1"}
+@@sestop{"id":"bomb1"}
+@@sestop{"id":"fire1"}
+@@sestop{"id":"Pri_Step1"}
+@@sestop{"id":"Guard_RunAway1"}
+@@sestop{"id":"Bengo_RunAway1"}
+@@sestop{"id":"MachineGun1"}
+@@sestop{"id":"Bullet_path01"}
+@@sestop{"id":"Bengo_Hit01"}
+@@sestop{"id":"Bullet_path02"}
+@@sestop{"id":"Bengo_Hit02"}
+@@sestop{"id":"Bengo_Hit"}
+@@sestop{"id":"Bullet_path03"}
+@@sestop{"id":"Pri78_Hit"}
+@@sestop{"id":"Bullet_path04"}
+@@sestop{"id":"MachineGun2"}
+@@sestop{"id":"Pri_death01"}
+@@sestop{"id":"Guard_death01"}
+// →[prison07_01escape14:]
+// END

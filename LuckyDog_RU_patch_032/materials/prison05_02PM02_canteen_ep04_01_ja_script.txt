@@ -1,0 +1,50 @@
+//シーンID[ prison05_02PM02_canteen_ep04_01 ]
+
+//;食堂の手前で、建物のホール前で見慣れぬスーツ姿の男を目撃
+//;画面・演出は共通ルートから引き続き
+//;背景:刑務所/中央通路（昼）
+// ▼BG：画像コマンド
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant02_rt.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@wait{"force":false,"time":500}
+//;背景:刑務所/中央通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:ざわめき静か　遠めの時報ベル
+
+@@message{"target":"message"}
+	……俺は、世界でも指折りクラスのクソッタレた場所。
+	そう。
+	ゴンザレス一味の巣穴、食堂の手前まで来ていた。
+
+@@message{"target":"message"}
+	……何かいい情報をゲットできればいいが……。
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	うん……？
+
+@@message{"target":"message"}
+	俺の目に……。奇妙なものが映った。
+	――なんというか……。
+	刑務所の中には、不似合いなもの。不似合いなスタイル。
+
+@@message{"target":"message"}
+	それは――
+	仕立てのいい、官僚か何かみたいなスーツを着た細身
+	の若い男の姿、だった。
+
+// →[prison05_02PM02_canteen_ep04_02:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":750}
+@@sestop{}
+// END

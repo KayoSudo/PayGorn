@@ -1,0 +1,162 @@
+//シーンID[ prison01_02PM04_giulio_ep02 ]
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;SE:男たちのざわめき　下品
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	……。
+
+@@message{"target":"message"}
+	何が出来るか、なにをすべきかわからない、が――
+
+@@message{"target":"message"}
+	とにかく最悪だらけのこのムショの中の有様だ、手に
+	入るほんのささいな情報やネタで、下手するとマジで
+	生死が分かれるようなことにもなりかねない。
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	看守やホールマンどもの注意を引かないように、なる
+	べくダラダラ、ゆっくりその場を離れた……。
+
+@@soundfade{"time":1500,"volume":0,"target":"GianStep1"}
+//;背景:刑務所/１階通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	たしか、こっちの棟は短期囚の連中――
+	俺も短期なんだが、素行不良というか脱獄の前科で
+	監視のきつい棟にブチ込まれている。
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep2","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"GianStep2"}
+	こっちで、誰かハナシが聞けそうなやつ……。
+	俺がアタマの中のリストをめくり、鉄格子の向こうの
+	野郎どもに目星をつけながら進んでいると、
+
+//;↓いきなりジャンさん登場、戸惑ってる雰囲気で
+@@message{"faceFile":"05_fa_giulio_5_0_1_0_0_0_0_1_0.png","label":"ジュリオ","voiceFile":"giulio_0014.mp3","target":"message"}
+	「……。……あ、ぁ……、じゃ……あ、のっ」
+
+@@message{"target":"message"}
+	とつぜん、俺が通り過ぎた鉄格子の方から、声が。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@message{"target":"message"}
+	えっ？　と数歩戻った俺の目に――
+	鉄格子の中だと、ひどく目立つ背の高い男の姿が映る。
+
+@@message{"target":"message"}
+	あれ……？　こいつ、誰だっけ……？？
+	なんか見覚えがあるような……カン違いか……？
+
+@@message{"faceFile":"05_fa_giulio_5_0_1_1_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0015.mp3","target":"message"}
+	「あ、その……。あの、どうして、ここに……」
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_3_0_0_0.png","label":"ジャン","voiceFile":"gian_0124.mp3","target":"message"}
+	「どう、して……って。俺ホールマンなんで……」
+
+@@message{"target":"message"}
+	あきらかに、俺のホールマンという言葉の意味が理解
+	できていない、その男の目と顔。
+	……なんというか、イケメンっつーかなんというか。
+
+@@message{"faceFile":"01_fa_gian_4_0_1_0_3_0_0_0.png","label":"ジャン","voiceFile":"gian_0125.mp3","target":"message"}
+	「て、いうか……アンタ、どなたさん？」
+
+@@image{"file":"05_st_giulio_prison_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_2_0_1_0_2_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0016.mp3","target":"message"}
+	「……。……っ、う…………」
+
+@@message{"target":"message"}
+	な……なんだなんだ、こいつは？
+	その男は、なぜか、俺の言葉に傷ついたような顔で、
+	なんだか叱られた犬みたいな顔になって――
+
+@@message{"faceFile":"05_fa_giulio_3_0_1_1_1_0_1.png","label":"ジュリオ","voiceFile":"giulio_0017.mp3","target":"message"}
+	「あの、俺――」
+
+@@se{"playCount":0,"ambient":false,"id":"mekuru1","volume":1,"file":"SE_RBSE_0262.mp3"}
+	鉄格子の向こうで、その男は着ていたシャツの裾を、
+	少し破れがあるそのシャツを……わずかに、めくる。
+	……？？　なにやってんだ、こいつ。
+
+@@soundfade{"time":1000,"volume":0,"target":"mekuru1"}
+@@message{"faceFile":"01_fa_gian_2_0_1_2_0_2_0.png","label":"ジャン","voiceFile":"gian_0126.mp3","target":"message"}
+	「おいおい、野郎のストリップはシュミじゃ……。
+	　……！　うお、っと」
+
+@@message{"target":"message"}
+	そのシャツの下からは、脇腹に刻まれたＣＲ：５の刺
+	青が――強靭な腹筋を包んだ白い肌に刻まれた、ひど
+	く荒っぽく見えるその文字が……あった。
+
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_2_0_1_0_0_2_0.png","label":"ジャン","voiceFile":"gian_0127.mp3","target":"message"}
+	「な、なんだ。お仲間かよ。
+	　あー……。おとついの、新入りさんかい」
+
+//;↓ジュリオはジャンを知っているのに、ジャンはジュリオに気づかない。しょんぼり
+@@message{"faceFile":"05_fa_giulio_5_0_0_1_4_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0018.mp3","target":"message"}
+	「……。その、来たばかり、で……」
+
+@@message{"target":"message"}
+	見ない顔だったが……あのタトゥーがあるということ
+	は間違い無くお仲間だった。ボーっとしてワケワカラ
+	ン感じの男だが、腕っ節は強そうだった。
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_3_0_0_0.png","label":"ジャン","voiceFile":"gian_0128.mp3","target":"message"}
+	「よりによって、こんな面倒くさいときにご苦労さん。
+	　まあ、俺っちもご同業なんだわ。よろしくな」
+
+@@message{"target":"message"}
+	こっちも、ちら、と服の襟をずらした。
+	俺は、サコツのあたりにＣＲ：５の刺青が、ある。
+
+@@message{"faceFile":"05_fa_giulio_2_0_0_0_3_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0019.mp3","target":"message"}
+	「……あ……。ああ……」
+
+@@message{"target":"message"}
+	そいつはそれを見て、なんか……。
+	こっちが恥ずかしくなるようなウレシそーな笑みを見
+	せていた。……この野郎。女にもてるだろーな。
+
+@@message{"faceFile":"01_fa_gian_2_0_0_0_3_0_0.png","label":"ジャン","voiceFile":"gian_0129.mp3","target":"message"}
+	「俺はジャンカルロだ。あんたは？
+	　見ない顔だが、俺がムショに入ってる頃に入った
+	　クチかい？　どの幹部サマのところで――」
+
+//;幹部＝コマンダンテ:イタリア語
+//;戦闘員＝ソルダート:イタリア語
+@@message{"faceFile":"05_fa_giulio_2_0_0_0_3_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0020.mp3","target":"message"}
+	「俺……。ジュリオ、です。
+	　幹部に昇格しました、戦闘員の……」
+
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@soundfade{"volume":0,"time":1500}
+@@message{"faceFile":"01_fa_gian_2_0_1_1_5_2_0.png","label":"ジャン","voiceFile":"gian_0130.mp3","target":"message"}
+	「へえ、幹部……ぶっ？
+	　な……？　な！　まさか……！？」
+
+@@message{"target":"message"}
+	俺は思わずギャッと大きな声を出しそうになったのを
+	ギリギリ抑えて、小さくした声を鉄格子の向こうに。
+	……まさか、このイケメンが……？？
+
+//;▽
+//;include::prison01_02PM04_giulio_ep02_and_epxx_commonpart
+//;△
+// →[prison01_03Night:]
+@@sestop{}
+// END

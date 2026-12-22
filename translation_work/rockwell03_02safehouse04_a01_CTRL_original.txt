@@ -1,0 +1,12 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"global":false,"randomFlg":false,"parameter":{"DebugIDView":"rockwell03_02safehouse04_a01"}}
+// ☆フラグ操作
+@@params{"global":false,"randomFlg":false,"parameter":{"Flag_P_Hotel_01":"=1"}}
+// ▼ラッキー値変動
+@@params{"global":false,"randomFlg":false,"parameter":{"LuckyPoint":"+10"}}
+@@call{"id":"__LuckyProcess","clearAfter":false}
+// ▼▼[rockwell03_02safehouse04_a01]のシーン呼び出し
+@@call{"id":"__rockwell03_02safehouse04_a01","clearAfter":false}
+// ▽次のシーン
+@@call{"id":"__rockwell03_02safehouse04_a02_CTRL","clearAfter":true}

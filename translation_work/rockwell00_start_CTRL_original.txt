@@ -1,0 +1,11 @@
+//// ---------------------------------------------------------------------------- ////
+//★★★ プレイ中のパート ★★★
+@@params{"parameter":{"PlayPart":"Rockwell"},"global":false}
+// セーブ時にタイトルに保存される名称
+@@params{"global":false,"randomFlg":false,"parameter":{"RouteName":"ロックウェル編"}}
+// デバッグ時に表示するシーンID
+@@params{"global":false,"randomFlg":false,"parameter":{"DebugIDView":"rockwell00_start"}}
+// ▼▼[rockwell00_start]のシーン呼び出し
+@@call{"id":"__rockwell00_start","clearAfter":false}
+// ▽次のシーン
+@@call{"id":"__rockwell01_01ambush01_CTRL","clearAfter":true}

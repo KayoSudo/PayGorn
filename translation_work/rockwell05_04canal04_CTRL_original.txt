@@ -1,0 +1,16 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"global":false,"randomFlg":false,"parameter":{"DebugIDView":"rockwell05_04canal04"}}
+// ▼▼[rockwell05_04canal04]のシーン呼び出し
+@@call{"id":"__rockwell05_04canal04","clearAfter":false}
+// ▼カウント条件分岐
+@@if{"query":[{"value":"6","exp":">=","name":"Count_Baxy"}],"type":"and"}
+@@call{"id":"__rockwell06_01casablanca01_CTRL","clearAfter":true}
+//OFF
+@@else
+@@call{"id":"__rockwell05_04canal04_normalend_CTRL","clearAfter":true}
+@@endif
+
+// ▽分岐
+// selectlabel{"label":"＜Count_Baxy 6以上＞","call":"__rockwell06_01casablanca01_CTRL"}
+// selectlabel{"label":"＜条件外＞","call":"__rockwell05_04canal04_normalend_CTRL"}

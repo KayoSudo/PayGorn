@@ -1,0 +1,219 @@
+//シーンID[ prison02_03Night02 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"Rain01","volume":0,"file":"SE_Rain_Loop1.mp3"}
+@@soundfade{"time":1500,"volume":0.8,"target":"Rain01"}
+@@wait{"force":false,"time":1500}
+//;黒画面　演出で行き交うヘッドライトなど
+//;SE:車の騒音　渋滞　遠くの罵声など
+//;背景:森の道路（夜、雨）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	――その日の深夜、日付が変わる頃から降りだした雨
+	はマジソン刑務所に続く州道を、そしてそこから枝分かれ
+	した未舗装の道路を深く、冷たく、重く濡らしていた。
+
+@@message{"target":"message"}
+	そのびしょ濡れの冷たい闇の中を、雨の中でギラギラ
+	と輝くヘッドライトの群れがうごめくように進んでいた。
+	何台も、何十台も連なって進む、トラックの車列。
+
+@@message{"target":"message"}
+	舗装された幹線道路を、そして市街を通ることを許可
+	されなかったこの輸送トラックの群れは、泥道と化し
+	た森の中の郡道を、進む。
+
+//;SE:トラック部隊の騒音　昔クラクション
+@@se{"playCount":0,"ambient":false,"id":"Klaxon01","volume":0.65,"file":"SE_Vehicle_0005.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"運転手１","voiceFile":"","target":"message"}
+	「くそったれ！　さっさと進みやがれ！
+	　いつまでこんな泥道で待たせんだ？」
+
+@@soundfade{"time":1500,"volume":0,"target":"Klaxon01"}
+@@message{"faceFile":"","label":"運転手２","voiceFile":"","target":"message"}
+	「うるせえぞ、前が詰まってんだどうしようもねえ！」
+
+@@message{"faceFile":"","label":"運転手１","voiceFile":"","target":"message"}
+	「なんで急に詰まるんだよ、クソが！？
+	　刑務所はもうすぐ目の前なんだろうが！？」
+
+@@message{"target":"message"}
+	州道を進んでいたときは、渋滞しながらものろのろと
+	進んでいたそのトラックの車列は、森の中の郡道のあ
+	たりで急に立ち往生させられてしまっていた。
+
+@@message{"faceFile":"","label":"運転手２","voiceFile":"","target":"message"}
+	「こりゃあ……明け方までかかりそうだな。
+	　日払いのゼニじゃわりにあわんぜ、クソッタレ」
+
+@@message{"target":"message"}
+	――そのトラックの車列。
+	そこらじゅうからかき集められたらしい、大きさも車
+	種もバラバラのそのトラックたちは、みな……。
+
+@@message{"target":"message"}
+	どの車両も一様に、幌を固く閉じて、荷台と幌のあい
+	だを鎖と錠で固く閉じた――そんな、異様な輸送隊だった。
+	――この輸送トラックの荷物は、そう。
+
+@@message{"target":"message"}
+	どの車両もが、幌で閉じられた荷台に移送中の囚人を
+	いっぱいに詰め込んでいた。
+	このトラックたちは、急造の囚人護送車だった。
+
+//;SE:トラックの騒音　泥　クラクション
+@@se{"playCount":0,"ambient":false,"id":"Klaxon02","volume":1,"file":"SE_Vehicle_0005.mp3"}
+	ようやく、のろのろとトラックが動き出したかと思え
+	ば……何台もの車両がぬかるんだ泥道や暗闇に紛れて
+	いた茂みにタイヤを取られ、動けなくなる。
+
+@@soundfade{"time":1500,"volume":0,"target":"Klaxon02"}
+	その車両を引っ張りだしたり迂回させるためにまた車
+	列は動かなくなってしまう。
+	そのびしょ濡れで凍えた、不機嫌な車列の合間、
+
+@@message{"faceFile":"","label":"州警察１","voiceFile":"","target":"message"}
+	「……誘導の看守はどうした！？
+	　こんなクソ雨の中じゃ前にも進めん！」
+
+@@message{"faceFile":"","label":"州警察２","voiceFile":"","target":"message"}
+	「州軍のボーイスカウトども、車をどけろ！
+	　てめえらの肥やし車が道を塞いでんだクソッタレ！」
+
+@@message{"faceFile":"","label":"州兵１","voiceFile":"","target":"message"}
+	「うるせえぞ田吾作が、こっちは護衛任務だ！
+	　鼻水舐めてるひまがあったらトラックを進めろ」
+
+@@message{"faceFile":"","label":"州警察１","voiceFile":"","target":"message"}
+	「ファック、いつまで待たされるんだ――」
+
+@@message{"target":"message"}
+	凶悪犯が詰め込まれたこのトラックの群れを護送する
+	州警察の警官たち、そして武装した州兵たちが罵声を
+	飛ばし合い、この混乱をさらにひどいものにする。
+
+//;SE:トラック動く
+
+@@se{"playCount":0,"ambient":false,"id":"Truck_Drive01","volume":1,"file":"SE_Vehicle_0037.mp3"}
+	ようやく、先頭の数台が動き出すが……。
+	車列の動きは、またすぐに止まってしまい――
+	警備の警官たちがずぶ濡れになりながら罵声を飛ばす。
+
+@@soundfade{"time":1000,"volume":0,"target":"Truck_Drive01"}
+@@message{"faceFile":"","label":"州警察１","voiceFile":"","target":"message"}
+	「汽車のほうはどうなってる、何か報告は？」
+
+@@message{"label":"州警察２","target":"message"}
+	「そっちはわからん！　先発の輸送車はもう、マジソン
+	　刑務所に入ってる頃だが――
+	　クソッ、誘導の看守どもはどこにいったんだ！？」
+
+@@message{"target":"message"}
+	今夜中にこの輸送を終わらせないと、幹線道路を担当
+	する州警察の面子がまずいことになる。
+	苛立っている彼らのもとに、
+
+@@message{"label":"保安官助手","target":"message"}
+	「ご苦労、諸君……！　先発隊は刑務所に囚人を下ろ
+	　したようだ、あと少しで誘導が来る、それまですまん
+	　が待機してくれ」
+
+@@message{"target":"message"}
+	冷たく湿った空気と雨粒、排気ガスが重苦しい霧に
+	なって立ち込める中、保安官が州兵たちにだみ声を
+	張り上げていた。
+
+@@message{"faceFile":"","label":"州警察１","voiceFile":"","target":"message"}
+	「保安官、こんなんじゃ夜が明けちまうぜ！？
+	　……くそ、まったく――
+	　こんな田舎の刑務所に、なんでまたこんな」
+
+@@message{"faceFile":"","label":"州警察２","voiceFile":"","target":"message"}
+	「先週ので終わりだって聞いてたんだぜ、こっちは。
+	　それがどうだ、今日のほうが多いじゃないか！」
+
+@@message{"faceFile":"","label":"州警察１","voiceFile":"","target":"message"}
+	「あんなハコにこれ以上詰め込んだら暴動が起きるぜ。
+	　そうなったらこっちの面倒に――」
+
+@@message{"faceFile":"","label":"保安官助手","voiceFile":"","target":"message"}
+	「俺だって今日はじめて聞いたさ！
+	　……移送自体は前から決まってたらしいが、警戒の
+	　ため、機密にしていたんだとさ」
+
+@@message{"faceFile":"","label":"州警察１","voiceFile":"","target":"message"}
+	「ウチのボスは何も聞かされていないってカンカンだ、
+	　こいつはどこの仕切りなんだ？」
+
+@@message{"faceFile":"","label":"保安官助手","voiceFile":"","target":"message"}
+	「おおかた、フーヴァーのところのホモ野郎どもが横
+	　車押したんだろうよ！　クソッタレ」
+
+@@message{"faceFile":"","label":"州警察２","voiceFile":"","target":"message"}
+	「捜査局が？　あいつらが、なんでまた」
+
+@@message{"faceFile":"","label":"保安官助手","voiceFile":"","target":"message"}
+	「知るもんかい。ただ……。ここに積んだ連中は、襲
+	　撃や脱走の可能性が高いため、警備を厳にせよ、と
+	　は聞いてる」
+
+@@message{"faceFile":"","label":"保安官助手","voiceFile":"","target":"message"}
+	「なんでも――この中にギャングの大物が混じってる、と。
+	　そいつを自分の獲物にしたいんじゃないか、捜査局
+	　の小僧どもは」
+
+@@message{"label":"州警察２","target":"message"}
+	「大物？　ハハ、このポンコツトラックに、アル・カポネ
+	　でも乗っけてるってのか？」
+
+@@message{"faceFile":"","label":"保安官助手","voiceFile":"","target":"message"}
+	「カポネはもうアルカトラズの檻の中だろ。
+	　もっと別の……もっと、でかいタマを上げたいんだ
+	　ろフーヴァーの小僧っ子どもは。迷惑なハナシだ」
+
+@@message{"faceFile":"","label":"州警察２","voiceFile":"","target":"message"}
+	「まったくだ、点数稼ぎならヨソでやりゃがれクソ」
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@message{"faceFile":"","label":"州警察１","voiceFile":"","target":"message"}
+	「……ん？　おい。誘導が来たようだぞ。
+	　合図をしてくれ、パトカーから先に動かそう」
+
+@@message{"target":"message"}
+	遠く、雨粒と暗闇の向こうで合図のランタンが揺れて
+	いるのがクサっていた男たちの目に入る。男たちは帽
+	子のつばの下で燃やしていた煙草を吐き捨て、
+
+@@se{"playCount":0,"ambient":true,"id":"Sherif_Step1","volume":1,"file":"SE_Footstep_0048.mp3"}
+@@message{"faceFile":"","label":"保安官助手","voiceFile":"","target":"message"}
+	「エンストしたり路肩に突っ込んだトラックは後だ、
+	　そいつらは州兵のボーイスカウトに見張らせる。
+	　まずはそっちの道を開けてくれ……！」
+
+@@message{"target":"message"}
+	男たちはトラックの騒音と雨音の中で吠えるように声
+	をかけながら、バラバラと動き、自分たちの持ち場へ
+	急いでいった――
+
+@@soundfade{"time":750,"volume":0,"target":"Sherif_Step1"}
+//;※↑↑　共通パートここまで
+// →[prison02_03Night03:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{"id":"Sherif_Step1"}
+@@sestop{"id":"Truck_Drive01"}
+@@sestop{"id":"Klaxon01"}
+@@sestop{"id":"Klaxon02"}
+// END

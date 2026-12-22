@@ -1,0 +1,424 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@sound{"volume":1,"file":"BGM_bad23.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad23.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+@@message{"target":"message"}
+	И вдруг ── в одно мгновение этот
+	обморок кончается. Острая боль трясёт
+	меня.
+
+//;EV▽▽▽
+//;bad_ev025
+
+@@image{"file":"bad_ev025_rockwell01_02baksi04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+@@message{"label":"Джан","voiceFile":"gian_0755.mp3","target":"message"}
+	«Ку…… чёртов-а-а! А, а-а-а……!!»
+
+@@message{"target":"message"}
+	Челюсть Бакши отделилась от меня…… На
+	его окровавленной морде, точно
+	звериной челюсти, ── болталось что-то
+
+@@message{"target":"message"}
+	красное, как тряпьё……
+
+@@message{"target":"message"}
+	……Откушенный кусок моего тела
+	болтался.
+
+//02_fa_baxy_bad2_0_0_1_1_0_1_0_0.png
+@@message{"label":"Бакши","voiceFile":"baxy_0333.mp3","target":"message"}
+	«Фу, фу-у……! Нг, фу-у, фу-у!»
+
+@@message{"target":"message"}
+	Бакши, не выпуская изо рта
+	окровавленное мясо…… Выдыхая изо рта
+	возбуждённо горячее дыхание, и вдруг.
+
+@@message{"target":"message"}
+	Гатч ── слышится звук, как зубы его
+	двигаются.
+
+//02_fa_baxy_bad2_0_9_2_1_0_1_0_0.png
+@@message{"label":"Бакши","voiceFile":"baxy_0334.mp3","target":"message"}
+	«Фу-у, фу-у……. Ха. Ха-ха-а»
+
+//;SE:ナマニク食べる
+
+@@se{"playCount":0,"ambient":false,"id":"bicya1","volume":0.6,"file":"SE_A5_13413.mp3"}
+	Бакши…… откушенный кусок моего
+	тела…… Часть моего тела, которую
+	больше всего надо было беречь, кожу с
+
+@@message{"target":"message"}
+	татуировкой организации, мясо ──
+
+@@soundfade{"time":500,"volume":0,"target":"bicya1"}
+	Зуру, зубы втягивают это в рот…… Я в
+	острой боли, от которой перед глазами
+	всё темнеет ──
+
+@@message{"target":"message"}
+	В пасти этого психа, кроме моей кожи,
+	есть ещё что-то ── заметив, я от боли,
+	в которой вот-вот потеряю сознание,
+
+@@message{"target":"message"}
+	дёрнулся всем телом.
+
+@@se{"playCount":0,"ambient":false,"id":"ring1","volume":1,"file":"SE_Misc_0025.mp3"}
+	В пасти Бакши, вместе с моей кожей,
+	болталось то, что он откусил и отнял,
+	── то золотое кольцо на шнурке.
+
+@@soundfade{"time":500,"volume":0,"target":"ring1"}
+	── Я никогда не расставался с ним. ──
+	Говорили, это память моей умершей
+	матери. ── Оно было всегда со мной, то
+
+@@message{"target":"message"}
+	кольцо…….
+
+//02_fa_baxy_bad2_0_9_2_0_0_1_0_0.png
+@@message{"label":"Бакши","voiceFile":"baxy_0335.mp3","target":"message"}
+	«Ха, ха-ха-а. ……Нме-э, ээ, ээ»
+
+@@message{"target":"message"}
+	Псих парень, в той челюсти
+	окровавленную кожу, и ещё……
+	болтающееся на шнурке кольцо жуя ──
+
+@@message{"target":"message"}
+	так и…… как змея, проглотил это.
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+//02_fa_baxy_bad2_0_6_7_1_0_1_0_0.png
+@@message{"label":"Бакши","voiceFile":"baxy_0336.mp3","target":"message"}
+	«Ге, гехе, гухо! ……Что, кость, что ли ──»
+
+//01_fa_gian_3_4_6_0_5_1_0.png
+@@message{"label":"Джан","voiceFile":"gian_0756.mp3","target":"message"}
+	«Ты…… ты……! Прибью тебя……!!»
+
+//02_fa_baxy_bad2_0_9_1_3_0_1_0_0.png
+@@message{"label":"Бакши","voiceFile":"baxy_0337.mp3","target":"message"}
+	«Хаха! Так ли, так ли. ── Попробуй! А, потерянный щенок, а!?
+	Ха…… хаха-ха-а!!»
+
+//02_fa_baxy_bad2_0_10_5_1_0_1_0_0.png
+@@message{"label":"Бакши","voiceFile":"baxy_0338.mp3","target":"message"}
+	«Теперь ты уже никакой не мафиози! Всё потерял до черноты!
+	Бездомный пёс! Больше ни товарищей, ни организации! Больше
+	ничего у тебя нет!»
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+//02_fa_baxy_bad2_0_10_2_3_0_1_0_0.png
+@@message{"label":"Бакши","voiceFile":"baxy_0339.mp3","target":"message"}
+	«Ха!! Хахья-а! Поделом тебе, хаха-а!»
+
+@@message{"target":"message"}
+	Бакши, испачканным моей кровью лицом
+	лаял, бесновался, смеялся.
+
+@@message{"target":"message"}
+	── И…… я…… Буквально всё потерявший
+	я…………
+
+//;EVここまで▲▲▲
+
+@@se{"playCount":0,"ambient":false,"id":"bicya2","volume":1,"file":"SE_A5_13418.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"butubutu.png"}
+	……Из раны груди переполняющая кровь
+	не останавливается……. ……Но я ──
+	……потерял опасную вещь, дороже
+
+@@message{"target":"message"}
+	которой была жизнь.
+
+@@soundfade{"time":500,"volume":0,"target":"bicya2"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+	……Меня организация, товарищи предали
+	и выбросили ──
+
+@@message{"target":"message"}
+	……Теперь даже доказательство
+	принадлежности к коза ностре отняли ──
+
+@@message{"target":"message"}
+	……Псих парень говорил правду.
+
+@@message{"target":"message"}
+	……Я ── просто стал бездомным псом, и
+	всё ещё падаю ──
+
+//;SE:服が引き裂ける　車がギシギシ
+
+@@se{"playCount":0,"ambient":false,"id":"Sakeru1","volume":1,"file":"SE_Apparel_0010.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"knife_R_a.png"}
+@@image{"file":"bad_ev025_rockwell01_02baksi04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……!! Ч-что……!!
+
+@@soundfade{"time":500,"volume":0,"target":"Sakeru1"}
+//;※　ジャンは手錠をつけられたまま
+
+@@message{"target":"message"}
+	Я, у которого перед глазами всё
+	потемнело, ── от новой нахлынувшей
+	острой боли и от той омерзительности,
+
+@@message{"target":"message"}
+	когда ощущение одежды исчезло с тела,
+	с содроганием открыл глаза.
+
+@@message{"target":"message"}
+	── Я……
+
+@@message{"label":"Бакши","voiceFile":"baxy_0340.mp3","target":"message"}
+	«Ха, хаха! О-о-у, хороший вид, а-а»
+
+@@message{"target":"message"}
+	Когти Бакши разорвали оставшиеся на
+	нижней половине тюремные штаны……
+	превратили в тряпьё. Обнажёнными стали
+
+@@message{"target":"message"}
+	мой член и ноги…….
+
+@@message{"target":"message"}
+	От острой боли и нежелательного страха
+	── мой член съёжился. На ноги обвились
+	разорванные штаны, ставшие одним лишь
+
+@@message{"target":"message"}
+	рукавом.
+
+@@message{"label":"Джан","voiceFile":"gian_0757.mp3","target":"message"}
+	«Этот псих……! Прекра…… прекрати, чёрт!»
+
+@@message{"label":"Бакши","voiceFile":"baxy_0341.mp3","target":"message"}
+	«А-а…… чёрт, больно. С этим я умру ── чёрт……»
+
+@@se{"playCount":0,"ambient":false,"id":"Nejiru1","volume":1,"file":"SE_A1_07139_c.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Nejiru1"}
+	Бакши, вывернув скованную наручниками
+	мою руку и, усевшись на меня сверху,
+	другой рукой принялся ослаблять
+
+@@message{"target":"message"}
+	область своих штанов.
+
+//;SE:ズボンおろし
+
+@@se{"playCount":0,"ambient":false,"id":"Nugasu1","volume":1,"file":"SE_LF_0013.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"bad_ev025_rockwell01_02baksi04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Тот омерзительный звук…… я заметил,
+	что он значит.
+
+@@soundfade{"time":500,"volume":0,"target":"Nugasu1"}
+@@se{"playCount":0,"ambient":false,"id":"Gabu1","volume":1,"file":"SE_A5_13410.mp3"}
+@@soundfade{"time":400,"volume":0,"target":"Gabu1"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":50}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	В руку Бакши, которой он вывернул мою
+	скованную наручниками руку, я, борясь,
+	дотянулся зубами и всей силой вцепился
+
+@@message{"target":"message"}
+	в неё. Рука Бакши была укушена ──
+
+@@message{"target":"message"}
+	Но ── сразу другая его рука рассекла
+	мой подбородок.
+
+@@se{"playCount":0,"ambient":false,"id":"ban1","volume":1,"file":"SE_Action_0009.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":150,"pattern":"amf02_horizontal02_blow.png"}
+@@image{"file":"bad_ev025_rockwell01_02baksi04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_0758.mp3","target":"message"}
+	«Гу, га……! ……Га ──»
+
+@@soundfade{"time":500,"volume":0,"target":"ban1"}
+@@message{"label":"Бакши","voiceFile":"baxy_0342.mp3","target":"message"}
+	«Хе, хехе, характер есть же, а. Без него, а. ── Изнасилование
+	дохлого тунца неинтересно»
+
+@@message{"label":"Бакши","voiceFile":"baxy_0343.mp3","target":"message"}
+	«……Хаха, чёрт…… не действует тот наркотик ──»
+
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……Меня трясут за подбородок, за голову
+	сильным джебом, перед глазами красно,
+	темно…… нервы замыкают, звёзды
+
+@@message{"target":"message"}
+	мерцают, обморок ── в нём,
+
+@@image{"file":"bad_ev025_rockwell01_02baksi04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;SE:アンプル折る
+
+@@se{"playCount":0,"ambient":false,"id":"poki","volume":1,"file":"SE_392.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"poki"}
+@@colorflush{"color":-87241524,"time":50,"postTime":250,"preTime":100}
+@@message{"target":"message"}
+	В углу разорванного в клочья поля
+	зрения я заметил, как Бакши ломает
+	ампулу того наркотика. Псих парень ту
+
+@@message{"target":"message"}
+	ампулу ──
+
+@@se{"playCount":0,"ambient":false,"id":"Kojiake1","volume":1,"file":"SE_A1_07139_b.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Kojiake1"}
+	Силой пальцев, такой мощи, что не
+	прожевать, насильно раскрытый мой рот,
+	содержимое вливает. Хия ── холодная
+
+@@message{"target":"message"}
+	ядовитая жидкость…
+
+@@se{"playCount":0,"ambient":false,"id":"eki","volume":1,"file":"SE_Eros_0030.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"eki"}
+@@colorflush{"color":-114084865,"time":50,"postTime":250,"preTime":100}
+@@message{"label":"Джан","voiceFile":"gian_0759.mp3","target":"message"}
+	«Бу……! Гу, гаха-а-а! Гаха, гохо!! Ге!»
+
+@@message{"target":"message"}
+	Всего несколько капель, одна чайная
+	ложка. Но ── неистовая горечь, от
+	которой язык скручивает, желудок
+
+@@message{"target":"message"}
+	поднимается и вот-вот выскочит изо
+	рта, атаковала меня.
+
+@@message{"target":"message"}
+	Захлёбываясь, слюну выплёвывая и
+	кашляя, меня сверху ── Бакши
+	оставшееся содержимое ампулы сам
+
+@@message{"target":"message"}
+	выпил.
+
+@@message{"label":"Бакши","voiceFile":"baxy_0344.mp3","target":"message"}
+	«……Га-а-а. Чёрт, собачьим дерьмом воняет. Ха, хахаха-а. Как
+	тебе, догги-тян. Хорошо?»
+
+@@message{"label":"Джан","voiceFile":"gian_0760.mp3","target":"message"}
+	«Ге, э…… гуэ, э……! Чёрт…… уб……убью тебя, чёрт ──»
+
+@@colorflush{"color":4177526783,"time":150,"postTime":500,"preTime":250}
+@@message{"target":"message"}
+	Я, в неустанной тошноте внутри……
+	ругаюсь. ……Перед глазами ── тяжело,
+	мерцает. ……Язык и полость рта немеют,
+
+@@message{"target":"message"}
+	и нормально разговаривать не могу.
+
+@@message{"target":"message"}
+	Я, с глазами, из которых сочились
+	слёзы ──
+
+@@message{"target":"message"}
+	……Вижу. ……Штаны спустивший Бакши
+	── ……Усевшись на меня, прижав так и ──
+
+//;SE:ズボンをずり下ろす　シコり音？
+@@se{"playCount":0,"ambient":false,"id":"Kosuru1","volume":1,"file":"SE_Eros_0009.mp3"}
+@@message{"label":"Бакши","voiceFile":"baxy_0345.mp3","target":"message"}
+	«Ха…… ха-а-а……. Чёрт, что за хрень. С недавнего времени ──
+	стояк совсем не утихает, чёрт……»
+
+@@message{"label":"Джан","voiceFile":"gian_0761.mp3","target":"message"}
+	«У……тц!? Я-я прекрати псих……!»
+
+@@soundfade{"time":500,"volume":0,"target":"Kosuru1"}
+	Бакши, убежать тоже, шевельнуться тоже
+	не могущего меня сверху……. Из
+	промежности выступ, свирепую мясную
+
+@@message{"target":"message"}
+	глыбу схватив ──
+
+@@message{"target":"message"}
+	……Набухший, кожаной дубинки размера
+	свирепый член мастурбируя, крови запах
+	дыхание выдыхал. ……Сама ядовитая
+
+@@message{"target":"message"}
+	змея, омерзительного размера стояк.
+
+@@se{"playCount":0,"ambient":false,"id":"Kosuru2","volume":1,"file":"SE_Eros_0009.mp3"}
+	То потирая, Бакши смотрит на меня…….
+	Мутным от жары, размытым наркотиком
+	взглядом, будто безумным глазом
+
+@@message{"target":"message"}
+	направив его на меня ── скрипя,
+	грязные зубы показывая, смеётся.
+
+@@message{"label":"Бакши","voiceFile":"baxy_0346.mp3","target":"message"}
+	«……Ну, здесь убить тоже можно ──»
+
+@@message{"target":"message"}
+	Я пытаюсь бороться, но……. ── Силы в
+	тело…… не входит……. Что…… перед
+	глазами качается и, тело…….
+
+@@soundfade{"time":500,"volume":0,"target":"Kosuru2"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"kaiten.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"kaiten.png"}
+	……Чёрт……! Только что наркотик ли……?
+	……Изо рта распространявшаяся
+	странность, голове пропитывалась.
+
+@@message{"target":"message"}
+	……Как-то, своему телу реальности……
+	нет…….
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+
+//;EVここまで▲▲▲

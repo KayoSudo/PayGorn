@@ -1,0 +1,29 @@
+//★カサブランカでクリスマス：エンディングNo.
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"divan99_01rockwellend02"},"global":false}
+// ▼ラッキー値変動
+@@params{"randomFlg":false,"parameter":{"LuckyPoint":"+10"},"global":false}
+@@call{"clearAfter":false,"id":"__LuckyProcess"}
+// ▼▼[divan99_01rockwellend02]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__divan99_01rockwellend02"}
+//▼条件分岐：複合条件
+@@if{"query":[{"value":"1","name":"Flag_P_BestEnd_01","exp":"=="},{"value":"1","name":"Flag_P_BestEnd_02","exp":"=="}],"type":"and"}
+//○複数の条件の全てに適合したとき
+//トゥルーエンドへ
+@@call{"clearAfter":true,"id":"__divan99_01rockwellend03_dg_CTRL"}
+@@endif
+//----
+
+@@if{"query":[{"value":"0","name":"Flag_P_BestEnd_01","exp":"=="},{"value":"0","name":"Flag_P_BestEnd_02","exp":"=="}],"type":"and"}
+//×複数の条件のどれにも適合しないとき
+//ゲーム終了
+@@call{"clearAfter":true,"id":"__divan99_01rockwellend02_End_CTRL"}
+@@else
+//どれか一つに適合したら抽選へ
+@@call{"clearAfter":true,"id":"__divan99_01rockwellend02_CTRL_SUB"}
+@@endif
+// ▽分岐
+// selectlabel{"label":"＜P_BestEnd_01 == ON and P_BestEnd_02 == ON＞","call":"__divan99_01rockwellend03_dg_CTRL"}
+// selectlabel{"label":"＜P_BestEnd_01 == OFF and P_BestEnd_02 == ON and 50%True＞","call":"__divan99_01rockwellend03_dg_CTRL"}
+// selectlabel{"label":"＜P_BestEnd_01 == OFF and P_BestEnd_02 == OFF＞","call":"__EndCredit"}

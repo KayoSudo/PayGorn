@@ -1,0 +1,10 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"global":false,"randomFlg":false,"parameter":{"DebugIDView":"rockwell01_02baksi04"}}
+// ▼▼[rockwell01_02baksi04]のシーン呼び出し
+@@call{"id":"__rockwell01_02baksi04","clearAfter":false}
+// ▼ラッキー値変動
+@@params{"global":false,"randomFlg":false,"parameter":{"LuckyPoint":"-25"}}
+@@call{"id":"__LuckyProcess","clearAfter":false}
+// ▽次のシーン
+@@call{"id":"__rockwell01_02baksi05_CTRL","clearAfter":true}

@@ -1,0 +1,159 @@
+//シーンID[ as01_bernardo_018 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;エレベーター
+
+@@se{"playCount":0,"ambient":false,"id":"Elevator_Close","volume":0.6,"file":"SE_ld1_00185.mp3"}
+@@image{"file":"BG10_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	ドアが閉まると、密室になる。
+	２人きりの狭い空間。
+
+@@soundfade{"time":500,"volume":0,"target":"Elevator_Close"}
+	──またセクハラか？　と、ちょっぴり身構える俺。
+	だが、ベルナルドは……。
+
+@@se{"playCount":0,"ambient":false,"id":"Ber_Wear","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@message{"target":"message"}
+	エレベーターのボタンを押すことなく、天を仰ぎ、
+	目を閉じ、ばたんと壁にもたれ──。
+
+@@soundfade{"time":500,"volume":0,"target":"Ber_Wear"}
+@@sound{"volume":0,"file":"BGM_gt17.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"03_st_bernardo_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"03_fa_bernardo_2_1_1_3_2_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0549.mp3","target":"message"}
+	「──ありがとう。助かるよ、ジャン」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_5_0_0_0.png","label":"ジャン","voiceFile":"gian_3008.mp3","target":"message"}
+	「どうしたんだよう……」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_0_2_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0550.mp3","target":"message"}
+	「これからハードで面倒な時間が始まると思うと、
+	　本気で、お前が居てくれて良かったと……俺は……」
+
+@@message{"faceFile":"01_fa_gian_1_1_0_1_1_0_0.png","label":"ジャン","voiceFile":"gian_3009.mp3","target":"message"}
+	「そうかよ……」
+
+@@message{"faceFile":"03_fa_bernardo_4_1_2_2_2_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0551.mp3","target":"message"}
+	「もしお前が居なかったら……
+	　想像するだけでもやばい、毛が抜ける」
+
+@@message{"faceFile":"01_fa_gian_1_1_1_1_1_0_0.png","label":"ジャン","voiceFile":"gian_3010.mp3","target":"message"}
+	「そりゃ大変だ──」
+
+@@message{"target":"message"}
+	ベルナルドは寂しげに笑うと、伺うように俺の顔を
+	見た。
+
+@@image{"file":"03_st_bernardo_after_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0552.mp3","target":"message"}
+	「……まだ、俺のことを信じていてくれるか」
+
+@@message{"target":"message"}
+	──何、改めて言ってんだよ。
+
+@@message{"faceFile":"01_fa_gian_1_1_0_5_0_0_0.png","label":"ジャン","voiceFile":"gian_3011.mp3","target":"message"}
+	「まだ言うか。……しつこくてクドいのはベッドの
+	　中だけにしとけ」
+
+@@image{"file":"03_st_bernardo_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"03_fa_bernardo_2_1_1_5_2_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0553.mp3","target":"message"}
+	「くどい、って……ソレはひどい。
+	　俺は精一杯サービスを……」
+
+@@message{"target":"message"}
+	ベルナルドは、いつもの笑顔を見せると、思い出した
+	ようにエレベーターの階数ボタンを押した。
+
+//;ＳＥ　エレベーターの動作音
+
+@@se{"playCount":0,"ambient":true,"id":"Elevator_Move","volume":0,"file":"SE_Facilities_0008_a.mp3"}
+@@soundfade{"time":500,"volume":0.3,"target":"Elevator_Move"}
+//▼move繰り返しのほうが繋ぎ目の目立たない揺れができる
+@@effect{"wait":false,"patterns":[{"time":100,"params":{"$y":5,"$x":0},"pattern":"move"},{"time":100,"params":{"$y":-5,"$x":0},"pattern":"move"},{"time":100,"params":{"$y":5,"$x":0},"pattern":"move"},{"time":100,"params":{"$y":-5,"$x":0},"pattern":"move"}],"id":"UC_MoveY_Loop","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@message{"target":"message"}
+	密室の箱が、ガタンと動き出す──。
+
+@@effectcommand{"command":"commandStop","id":"UC_MoveY_Loop"}
+@@message{"faceFile":"01_fa_gian_1_1_10_0_3_0_0.png","label":"ジャン","voiceFile":"gian_3012.mp3","target":"message"}
+	「……うるせー、しばらくエロいこと出来ねーだろう
+	　から、ひとりで妄想あっためてろ」
+
+@@message{"faceFile":"03_fa_bernardo_3_1_3_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0554.mp3","target":"message"}
+	「了解、じっくりコトコト煮込んでおきますよ」
+
+@@message{"target":"message"}
+	ああ、こいつ終わった後のベッドが恐いぜ、何をされ
+	るやら……。
+
+@@message{"faceFile":"01_fa_gian_1_1_7_1_2_0_0.png","label":"ジャン","voiceFile":"gian_3013.mp3","target":"message"}
+	「ばーか……」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_0_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0555.mp3","target":"message"}
+	「フフ……」
+
+@@message{"target":"message"}
+	密室の、あと５秒で終わる空間の中――
+	俺達は、恋人として笑いあった。
+
+@@soundfade{"time":500,"volume":0,"target":"Elevator_Move"}
+//;ＳＥ　エレベーター到着、チン
+
+@@se{"playCount":0,"ambient":false,"id":"Chin1","volume":0.6,"file":"SE_ld1_00186.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Elevator_Open","volume":0.6,"file":"SE_ld1_00185.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical04_hrz.png"}
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	小さな到着のベルの音、停止のＧ。
+	１階に着いたエレベーターの扉が自動で開く。
+
+@@soundfade{"time":500,"volume":0,"target":"Chin1"}
+@@soundfade{"time":500,"volume":0,"target":"Elevator_Open"}
+	ベルナルドは、俺に背中を向け──。
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_6_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0556.mp3","target":"message"}
+	「……これからかなり面倒な事態になると思うが――
+	　信じてくれ。俺はきっちり、糞どもをカタにはめて
+	　ドブに流してやる」
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0557.mp3","target":"message"}
+	「仕掛けはしてあるんだ。だから、ジャン……」
+
+@@message{"faceFile":"01_fa_gian_1_1_1_1_0_0_0.png","label":"ジャン","voiceFile":"gian_3014.mp3","target":"message"}
+	「わかってる。ベティ・グレイブルがエロいのも、
+	　朝飯のパン落っことしたらジャム塗った方が下に
+	　なるのも、お前の仕業だ」
+
+//;↓にっこり
+@@message{"faceFile":"03_fa_bernardo_3_1_3_2_5_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0558.mp3","target":"message"}
+	「それは言いがかりだよ」
+
+@@se{"playCount":0,"ambient":false,"id":"BeStep1","volume":1,"file":"SE_A4_04054.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"BeStep1"}
+	背中を向けたまま、ベルナルドは行ってしまった。
+
+@@soundfade{"volume":0,"time":1000}
+	さて――。
+
+@@message{"faceFile":"01_fa_gian_3_1_0_0_5_0_0.png","label":"ジャン","voiceFile":"gian_3015.mp3","target":"message"}
+	「ハードで、面倒な時間の始まりだ──」
+
+@@message{"target":"message"}
+	俺は、エルネスト出迎えの準備をしている爺様と
+	ルキーノに連絡をとるため、踵を返した。
+
+// →[as01_bernardo_019:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

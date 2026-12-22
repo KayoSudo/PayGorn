@@ -1,0 +1,12 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"global":false,"randomFlg":false,"parameter":{"DebugIDView":"rockwell01_01ambush07_b"}}
+// ☆パラメタ操作
+@@params{"global":false,"randomFlg":false,"parameter":{"Count_CR5":"+1"}}
+// ▼ラッキー値変動
+@@params{"global":false,"randomFlg":false,"parameter":{"LuckyPoint":"+1"}}
+@@call{"id":"__LuckyProcess","clearAfter":false}
+// ▼▼[rockwell01_01ambush07_b]のシーン呼び出し
+@@call{"id":"__rockwell01_01ambush07_b","clearAfter":false}
+// ▽次のシーン
+@@call{"id":"__rockwell01_02baksi01_CTRL","clearAfter":true}

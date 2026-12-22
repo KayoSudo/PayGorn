@@ -1,0 +1,18 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"global":false,"randomFlg":false,"parameter":{"DebugIDView":"rockwell03_03dianapalace12_badend01"}}
+// ▼▼[rockwell03_03dianapalace12_badend01]のシーン呼び出し
+@@call{"id":"__rockwell03_03dianapalace12_badend01","clearAfter":false}
+// ▼条件分岐
+
+//ON
+@@if{"query":[{"value":1,"exp":"==","name":"Flag_P_Dice_01"}],"type":"or"}
+@@call{"id":"__rockwell03_03dianapalace12_badend01_sub_CTRL","clearAfter":true}
+//OFF
+@@else
+@@call{"id":"__rockwell03_03dianapalace12_badend02_CTRL","clearAfter":true}
+@@endif
+
+// ▽分岐
+// selectlabel{"label":"＜P_Dice_01 == ON＞","call":"__rockwell03_03dianapalace12_badend01_sub_CTRL"}
+// selectlabel{"label":"＜P_Dice_01 == OFF＞","call":"__rockwell03_03dianapalace12_badend02_CTRL"}

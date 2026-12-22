@@ -1,0 +1,160 @@
+//シーンID[ as02_luchino_033 ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"id":"Door_Close1","volume":1,"file":"SE_ld1_00354.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_03_04.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Door_Close1"}
+	Один оставленный в комнате Джана──
+
+@@message{"target":"message"}
+	Лукино, «Дом мечты Энн» с начала
+
+@@message{"target":"message"}
+	читать продвинулся.
+
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"image1"}
+@@image{"y":-14,"file":"vignette_01.png","flipX":false,"target":"EFF1"}
+@@image{"y":-14,"file":"BG10_03_04.png","flipX":false,"target":"EFF2"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//▼wasのデフォルトの命令セットはアルファ値がないためunityだと不可視状態に処理される
+//SepiaとSepia_REVには同一のマトリクスを書くこと
+@@effect{"wait":true,"patterns":[{"time":50,"pattern":"colorMatrix","params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]}}],"id":"UC_Sepia","loop":false,"motionBlur":false,"blurAlpha":0.5,"target":"image1"}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF2"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@sound{"file":"BGM_bad06.mp3","volume":1}
+	──Детства друг замуж вышедшая Энн,
+
+@@message{"target":"message"}
+	в Фор Уиндз, портовом городе,
+
+@@message{"target":"message"}
+	врача женой новую жизнь начинает.
+
+@@message{"target":"message"}
+	Новый дом у моря, названный
+
+@@message{"target":"message"}
+	«Домом мечты», Энн окружённая
+
+@@message{"target":"message"}
+	добрыми соседями, счастливой
+
+@@message{"target":"message"}
+	брачной жизнью живёт──
+
+@@message{"target":"message"}
+	Однако долгожданный первый ребёнок
+
+@@message{"target":"message"}
+	сразу после рождения умер,
+
+@@message{"target":"message"}
+	Энн глубокую скорбь дав.
+
+//04_fa_luchino_5_1_3_1_4_0_0_0.png
+@@message{"label":"Лукино","voiceFile":"luchino_0662.mp3","target":"message"}
+	«Будто часть меня в той маленькой могиле
+	была закопана──»
+
+@@message{"target":"message"}
+	Но в тяжёлые дни Энн, семьёй
+
+@@message{"target":"message"}
+	и соседями поддержанная, ясность
+
+@@message{"target":"message"}
+	и счастье возвращала.
+
+//04_fa_luchino_5_1_2_1_4_0_0_0.png
+@@message{"label":"Лукино","voiceFile":"luchino_0663.mp3","target":"message"}
+	«――Её улыбке был цвет, прежде такой не было,
+	и он никогда не исчез»
+
+@@message{"target":"message"}
+	Лукино дальше читал историю,
+
+@@message{"target":"message"}
+	мимо отрывка, сильно схватившего
+
+@@message{"target":"message"}
+	только что его сердце.
+
+@@se{"id":"Mekuru1","volume":1,"file":"SE_Action_0016.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1000,"volume":0,"target":"Mekuru1"}
+@@image{"y":-14,"file":"BG10_03_04.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@effect{"wait":true,"patterns":[{"time":50,"pattern":"colorMatrix","params":{"reverse":true,"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]}}],"id":"UC_Sepia_REV","loop":false,"motionBlur":false,"blurAlpha":0.5,"target":"image1"}
+//
+@@message{"target":"message"}
+	В тихой комнате лишь звук
+
+@@message{"target":"message"}
+	перелистывания страниц тихо
+
+@@message{"target":"message"}
+	эхом продолжался.
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":1500,"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png","reverse":false}
+@@image{"y":-14,"file":"BG10_03_04.png","flipX":false,"target":"back"}
+@@alphafade{"time":1500,"systemAreaVisible":false}
+@@image{"file":"vignette_01.png","flipX":false,"target":"image1","y":-14}
+@@alphafade{"time":1500,"systemAreaVisible":false}
+@@se{"id":"Tojiru1","volume":1,"file":"SE_A6_17477.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":500,"volume":0,"target":"Tojiru1"}
+	──Вскоре Лукино, до конца не прочитав,
+
+@@message{"target":"message"}
+	на полпути книгу закрыл.
+
+@@message{"target":"message"}
+	Книгу на стол положив,
+
+@@message{"target":"message"}
+	взгляд поднял к потолку.
+
+@@message{"target":"message"}
+	Она, не забыв, жила дальше──
+
+@@message{"target":"message"}
+	Так, забываться она не может── нет.
+
+//;悲しげ。妻シャーリーン、娘アリーチェ
+@@message{"faceFile":"04_fa_luchino_5_1_3_2_6_0_0_0.png","label":"Лукино","voiceFile":"luchino_0664.mp3","target":"message"}
+	«Шарлин, Аличе……»
+
+@@message{"target":"message"}
+	Лукино имена покойных жены и дочери,
+
+@@message{"target":"message"}
+	давно не произносимые, назвал──
+
+@@message{"faceFile":"04_fa_luchino_5_1_3_1_6_0_0_0.png","label":"Лукино","voiceFile":"luchino_0665.mp3","target":"message"}
+	«Я, вас……»
+
+//;泣きが入る
+@@message{"faceFile":"04_fa_luchino_5_1_0_1_6_0_0_0.png","label":"Лукино","voiceFile":"luchino_0666.mp3","target":"message"}
+	«……А-а…… фу…… а-а…… тц…………!»
+
+//;慟哭
+@@message{"faceFile":"04_fa_luchino_5_1_0_2_6_0_0_0.png","label":"Лукино","voiceFile":"luchino_0667.mp3","target":"message"}
+	«……Фу,…… уа, а……!
+	…………А-а-а…………!»
+
+@@message{"target":"message"}
+	Обеими руками лицо закрыл, будто
+
+@@message{"target":"message"}
+	свет, голос свой и слёзы скрывая.
+
+// →[as02_luchino_034:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

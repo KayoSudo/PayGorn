@@ -1,0 +1,207 @@
+//シーンID[ as04_ivan_021 ]
+
+@@sound{"file":"BGM_08.mp3","volume":1}
+@@image{"y":-14,"file":"BG10_02_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":true}
+//;ＳＥ　呼び鈴
+@@se{"id":"nock","volume":1,"file":"SE_S051-5612.mp3","ambient":false,"playCount":0}
+@@soundfade{}
+@@message{"faceFile":"","label":"Подчинённый","voiceFile":"","target":"message"}
+	«Извините, капо. Гость. Член правления
+	Босконо и сопровождающие».
+
+@@message{"target":"message"}
+	Член правления Босконо…… опять тот
+	дядька.
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+//;応接室
+
+@@soundfade{"target":"nock","volume":0}
+@@image{"y":-14,"file":"BG10_09_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+	Когда я в приёмную── не «особую», а
+	обычную── выглянул…….
+
+@@sound{"file":"BGM_20.mp3","volume":1}
+@@message{"faceFile":"34_fa_cavalli_0_1_0_0_0_0.png","label":"Кавалли","voiceFile":"cavalli_0159.mp3","target":"message"}
+	«О-о, Джан── я тоже лицо покажу».
+
+@@message{"faceFile":"","label":"Босконо","voiceFile":"boscono_0016.mp3","target":"message"}
+	«Простите, второй. Сегодня от правления совета пришёл. Заново,
+	по предыдущему делу──».
+
+@@message{"target":"message"}
+	Кавалли-дедушке хотел сказать о
+	недавнем звонке отца, но атмосфера──
+	не до того.
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_0_0_0.png","label":"Джан","voiceFile":"gian_4153.mp3","target":"message"}
+	«Предыдущее дело какое? Работы уже столько».
+
+@@message{"faceFile":"","label":"Босконо","voiceFile":"boscono_0017.mp3","target":"message"}
+	«Дело Энрико Росси. Совет правления согласовал. Здесь выражает
+	протест. Что за дело── принимать бросившего вызов организации
+	человека?»
+
+@@message{"target":"message"}
+	Опять воскрешать собрался…….
+
+@@message{"faceFile":"","label":"Босконо","voiceFile":"boscono_0018.mp3","target":"message"}
+	«Ответственность капо понимаете? Росси, хоть предшественник и
+	не осудил, убийца своих. К тому же в NY во времена наёмника
+	тёмное прошлое тащит».
+
+@@message{"faceFile":"","label":"Босконо","voiceFile":"boscono_0019.mp3","target":"message"}
+	«Только прибыл и в порту Локфорта устроил кровопролитие
+	человек── принимать гостем. Если что-то случится,
+	ответственность капо, знаете?»
+
+@@message{"target":"message"}
+	Назойливый…….
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_2_0_0_0.png","label":"Джан","voiceFile":"gian_4154.mp3","target":"message"}
+	«──Чего вы так боитесь, вы? Будто по Росси что-то тёмное
+	скрываете, выглядит ведь?»
+
+@@screeneffect{"type":"shake","y":8,"time":250,"x":8}
+@@message{"label":"Босконо","voiceFile":"boscono_0020.mp3","target":"message"}
+	«……! Ч-ч-ч-что, меня, члена правления, оскорбить собрался……!?»
+
+@@message{"target":"message"}
+	Эта потерявшая спокойствие
+	эмоциональная реакция явно
+	подозрительна.
+
+@@message{"faceFile":"34_fa_cavalli_0_1_0_5_0_0.png","label":"Кавалли","voiceFile":"cavalli_0160.mp3","target":"message"}
+	«Джанкарло, стоп. Член правления Босконо, успокойся. По делу
+	Росси я вынесу решение──».
+
+@@message{"faceFile":"","label":"Босконо","voiceFile":"boscono_0021.mp3","target":"message"}
+	«Не стоит. Отказываюсь, советник── скоро ведь в NY
+	переезжаете? Старику перед уходом на покой тяжёлую
+	проблему──».
+
+@@message{"faceFile":"34_fa_cavalli_0_4_1_1_1_0.png","label":"Кавалли","voiceFile":"cavalli_0161.mp3","target":"message"}
+	«Ты……».
+
+@@message{"target":"message"}
+	Кстати недавно на совете старейшин
+	присутствовал ведь, этот парень──
+	посмеивался, противно. Хуже, чем
+
+@@message{"target":"message"}
+	самому быть осмеянным.
+
+//;ＳＥ　電話
+
+@@se{"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3","ambient":true,"playCount":0}
+	Телефон в приёмной начал звонить.
+	Вероятно, внутренний вызов.
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"id":"Juwaki_1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+	Дедушка поспешно поднял трубку.
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_1"}
+@@message{"faceFile":"34_fa_cavalli_0_1_1_1_1_0.png","label":"Кавалли","voiceFile":"cavalli_0162.mp3","target":"message"}
+	«Кавалли. ……Что? Подожди-ка, здесь я. Джанкарло! От Ивана!»
+
+@@message{"target":"message"}
+	Я, прервав сверление взглядом членов
+	правления, встал и получил от дедушки
+	трубку.
+
+@@message{"faceFile":"01_fa_gian_1_1_4_3_0_0_0.png","label":"Джан","voiceFile":"gian_4155.mp3","target":"message"}
+	«Что случилось, Иван? Ты же в город выходил».
+
+//電話
+//06_fa_ivan_1_1_0_0_1_0.png
+@@message{"faceFile":"","label":"Иван","voiceFile":"ivan_0795_phone.mp3","target":"message"}
+	«А-а. Из Даунтауна. Росси двинулся. Из квартиры вышел, пешком
+	перемещается».
+
+@@message{"faceFile":"01_fa_gian_1_1_4_3_4_1_0.png","label":"Джан","voiceFile":"gian_4156.mp3","target":"message"}
+	«Понял, сейчас иду».
+
+@@se{"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@message{"target":"message"}
+	──Положив трубку, я сообщил членам
+	правления, что срочное дело появилось.
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_Oku1"}
+@@message{"faceFile":"34_fa_cavalli_0_1_1_1_1_0.png","label":"Кавалли","voiceFile":"cavalli_0163.mp3","target":"message"}
+	«Джан…… что случилось?»
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_2_0_0_0.png","label":"Джан","voiceFile":"gian_4157.mp3","target":"message"}
+	«……Ответственность за того мужчину на мне».
+
+//;応接室を出る
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf02_horizontal01.png","reverse":false}
+@@se{"id":"Door_Close1","volume":1,"file":"SE_A6_22583.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG10_12_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Door_Close1"}
+	Пока готовили машину, чтобы
+	направиться в город,
+
+@@image{"y":-14,"file":"05_st_giulio_after_001.png","flipX":false,"target":"image1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+//;気配を消しつつジャンさんに接近
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_0.png","label":"Джулио","voiceFile":"giulio_0704.mp3","target":"message"}
+	«Джан,…… куда……?»
+
+@@screeneffect{"type":"star","y":12,"time":150,"x":12}
+@@message{"faceFile":"01_fa_gian_2_1_1_1_3_2_0.png","label":"Джан","voiceFile":"gian_4158.mp3","target":"message"}
+	«Вау!! Ой, а-а. В Даунтаун. Росси, похоже, двинулся».
+
+@@message{"target":"message"}
+	Незаметно за спиной оказался Джулио.
+
+@@image{"y":-14,"file":"05_st_giulio_after_003.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_4_0_0_0.png","label":"Джулио","voiceFile":"giulio_0705.mp3","target":"message"}
+	«Я, ……в охрану, пойду».
+
+//;笑う
+@@message{"faceFile":"01_fa_gian_4_1_0_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_4159.mp3","target":"message"}
+	«Нет, не надо. Не на убийство сражаться иду ведь. Не
+	беспокойся так, Джулио. Дома побудь, прошу».
+
+@@message{"target":"message"}
+	Улыбаюсь ему, но Джулио строгого
+	выражения не меняет.
+
+@@message{"faceFile":"01_fa_gian_2_1_10_0_0_0_0.png","label":"Джан","voiceFile":"gian_4160.mp3","target":"message"}
+	«……Так, ну. Если с таким монстром, случись сражение, что
+	делать, ка-на?»
+
+@@message{"target":"message"}
+	Джулио с тяжёлым выражением покачал
+	головой. Вау.
+
+@@image{"y":-14,"file":"05_st_giulio_after_002.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_4_0_0_0.png","label":"Джулио","voiceFile":"giulio_0706.mp3","target":"message"}
+	«В то время, я сделаю──».
+
+@@message{"target":"message"}
+	Противостоять первому бешеному псу
+	может лишь второй бешеный пёс. Только
+	то, и──.
+
+@@message{"target":"message"}
+	……Что не шутка выглядит, страшно мне.
+
+// →[as04_ivan_022:]
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@sestop{}
+// END

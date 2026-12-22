@@ -1,0 +1,16 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"global":false,"randomFlg":false,"parameter":{"DebugIDView":"rockwell03_03dianapalace08"}}
+// ▼▼[rockwell03_03dianapalace08]のシーン呼び出し
+@@call{"id":"__rockwell03_03dianapalace08","clearAfter":false}
+// ▼カウント条件分岐
+@@if{"query":[{"value":"5","exp":">=","name":"Count_CR5"}],"type":"and"}
+@@call{"id":"__rockwell03_03dianapalace08_sub_CTRL","clearAfter":true}
+//OFF
+@@else
+@@call{"id":"__rockwell03_03dianapalace09_CTRL","clearAfter":true}
+@@endif
+
+// ▽分岐
+// selectlabel{"label":"＜Count_CR5 5未満＞","call":"__rockwell03_03dianapalace09_CTRL"}
+// selectlabel{"label":"＜Count_CR5 5以上＞","call":"__rockwell03_03dianapalace08_sub_CTRL"}

@@ -1,0 +1,114 @@
+//シーンID[ rockwell03_02safehouse04_a02 ]
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"BG02_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+	…………。
+
+@@message{"target":"message"}
+	……カッツォ、クソ……！　くそ……。
+	そんなの――どうだっていいんだ、クソ！
+
+@@message{"target":"message"}
+	あんな街……あんな連中のことなんてどうだっていい。
+	今は――
+	このクソッタレた穴蔵から、早く逃げ出さないと……
+
+@@message{"target":"message"}
+	……ヤバイ。
+	いつ、キチガイ野郎がここに戻ってくるかわからない。
+	今は、生かされている俺だが――
+
+@@message{"target":"message"}
+	次はどうなるかわからない。
+	……ここから、出ないと。逃げないと……！
+	…………だが。
+
+//;SE:部屋をウロウロ
+
+@@message{"target":"message"}
+	……この部屋は……使えないドアしかない。
+
+@@message{"target":"message"}
+	この、独房程度の狭っ苦しい部屋の中には――
+	俺が転がっていた、安っぽいベッド。
+	そして奇妙な四角いでっぱりがあるだけ……。
+
+@@message{"target":"message"}
+	唯一のドアも、内側からは開けられない構造……。
+
+@@message{"target":"message"}
+	ベッドの上の方にある小窓は――駄目だ、クソ。
+	そこから出るには小さすぎる……
+
+@@se{"playCount":0,"ambient":false,"id":"bed","volume":1,"file":"SE_bed.mp3"}
+@@message{"target":"message"}
+	だが、俺は外界との唯一の接点であるその窓に駆け寄る。
+	ベッドに駆け上がって――
+	伸び上がるようにして、その窓に顔をこじ当てた。
+
+@@message{"target":"message"}
+	そこからは……
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"circle.png"}
+	……。チクショウ、やっぱり――
+	窓から見えたのは、別のアパートか何かの屋根。
+	飛び移れる距離じゃあ、ない。
+
+@@message{"target":"message"}
+	しかも、そのアパートは３～４階くらいはありそうだ。
+	つまり……この窓から出たとしても……落ちるだけ、
+	助かる見込みは、ない。
+
+@@soundfade{"volume":0,"target":"bed"}
+//;SE:ベッド　きしむ
+
+@@message{"target":"message"}
+	……クソ！？　他は……
+
+@@message{"target":"message"}
+	そのとき、
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"volume":0.25,"time":1000}
+	俺の目に、何かが動いたのが……映った。
+	それは最初、マクラがいくつも転がっているのかと。
+	だが、のんびり動いたそいつらは……猫、だった。
+
+@@message{"target":"message"}
+	ふてぶてしい野良猫どもが、何匹も――
+	どうやって登ったのか、そのボロ家の屋根の上で
+	陽射しを楽しみ、転がっていた猫たちが……
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0806.mp3","target":"message"}
+	「……。なんだ、おまえら……」
+
+@@message{"target":"message"}
+	その野良猫どもは、窓に張り付いた俺に気付いたのか
+	――気だるそうに目を開け、起き上がって。
+	こちらの方に、数歩進んできた。
+
+@@message{"target":"message"}
+	そして――
+
+@@message{"target":"message"}
+	猫どもは、俺の顔を見ると――
+	急に、世界全てに興味を失ったようなツラになって、
+	またふてぶてしくひなたぼっこに、戻る。
+
+@@message{"target":"message"}
+	おまえじゃない、お呼びじゃないよ。
+	……とでも言いたそうな、ふてぶてしい猫ども。
+	……なんだ、あいつら？　飼猫なのか……？
+
+@@soundfade{"volume":1,"time":1000}
+@@params{"randomFlg":false,"parameter":{"Memo_Rockwell_Flag_P_Hotel_01_rockwell03_02safehouse04_a01":"‐猫溜まり"},"global":false}
+@@message{"target":"message"}
+	……。くそ、それどころじゃねえ
+
+@@sestop{}
+// →[rockwell03_02safehouse04_a03:]
+// END

@@ -1,0 +1,12 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"prison02_02PM01_intro"},"global":false}
+// ▼▼[prison02_02PM01_intro]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__prison02_02PM01_intro"}
+// ▽選択肢
+@@select{"leading":8}
+@@selectlabel{"label":"Старик Саймон","call":"__prison02_02PM02_simon_ep01_CTRL"}
+@@selectlabel{"label":"Заключённый","call":"__prison02_02PM03_prisoner_ep01_CTRL"}
+@@selectlabel{"label":"Заключённые CR:5","call":"__prison02_02PM04_cr5_ep01_CTRL"}
+@@selectlabel{"label":"Надзиратель","call":"__prison02_02PM05_guard_ep04_CTRL"}
+@@endselect
