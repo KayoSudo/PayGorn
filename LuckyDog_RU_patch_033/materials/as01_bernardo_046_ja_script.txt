@@ -1,0 +1,252 @@
+//シーンID[ as01_bernardo_046 ]
+
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG10_25_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+	扉の周囲に、それまでなかった人だかり。
+
+@@message{"target":"message"}
+	それは、中へ入ってこようとする一団と、それを制止
+	しようとする役員会の私兵達のぶつかり合いだった。
+
+@@se{"playCount":0,"ambient":false,"id":"Osinoke1","volume":0.6,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@soundfade{"time":1500,"volume":0,"target":"Osinoke1"}
+@@message{"target":"message"}
+	だが私兵達は、何故か強硬な態度に出ることなく、
+	入ってくる一団に押しのけられてしまう。
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0170.mp3","target":"message"}
+	「なんだ──誰も通すなと命じたというに」
+
+@@message{"target":"message"}
+	入り口から、私兵の一人が、慌ててボンドーネの元へ
+	と駆け寄って来た。
+
+//;ＤＯＩ＝ディーオーアイ
+@@soundfade{"volume":0,"time":1500}
+@@message{"faceFile":"","label":"ボンドーネの私兵","voiceFile":"","target":"message"}
+	「Ｇメンです、身分証は本物です──ＤＯＩと財務局
+	　の合同チームです！」
+
+@@message{"faceFile":"36_fa_bondone_0_4_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0171.mp3","target":"message"}
+	「馬鹿な──何のつもりだ、捜査部と財務局だと！？」
+
+@@se{"playCount":0,"ambient":true,"id":"Step1","volume":0.8,"file":"SE_S181-95.mp3"}
+@@message{"target":"message"}
+	背広姿の男達は、会場を見回すと、真っ直ぐに
+	ボンドーネとエルネストの元へやってきた。
+
+@@soundfade{"time":500,"volume":0,"target":"Step1"}
+@@message{"faceFile":"21_fa_homer_0_1_0_0_0.png","label":"ホーマー","voiceFile":"homer_0067.mp3","target":"message"}
+	「──ミスタ・ボンドーネ？
+	　夜会の最中に失礼する。
+	　私は連邦捜査部のホーマー捜査官だ」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0172.mp3","target":"message"}
+	「貴様──このボンドーネの屋敷に、客人の歓待中に
+	　ずかずかと踏み込んで来るとは──」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0173.mp3","target":"message"}
+	「私には、上院にも多数の友人がいるのだぞ。
+	　また明日、出直して来い。
+	　──正式な捜査令状が取れるものならば、な」
+
+@@message{"faceFile":"21_fa_homer_0_0_0_0_0.png","label":"ホーマー","voiceFile":"homer_0068.mp3","target":"message"}
+	「フ、私達が用があるのは、その客人だ。
+	　──貴様だ、これが捜査令状だ、
+	　エルネスト・ボング！」
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"Kami1","volume":1,"file":"SE_A6_17469.mp3"}
+@@wait{"force":false,"time":500}
+@@sound{"volume":1,"file":"BGM_gt09.mp3"}
+	ホーマー捜査官は、背後の部下が差し出す書類を受け
+	取り、エルネストに突き付けた。
+
+@@soundfade{"time":250,"volume":0,"target":"Kami1"}
+@@message{"faceFile":"","label":"ＣＲ：５役員１","voiceFile":"","target":"message"}
+	「ボ、ボング氏──！？」
+
+@@message{"target":"message"}
+	その事態に、誰よりも驚愕していたのは、エルネスト
+	本人だった。
+	動揺のまま、目の前の捜査令状に視線を走らせる。
+
+@@message{"target":"message"}
+	脱税容疑──。
+
+@@message{"faceFile":"30_fa_ernest_0_2_1_1_1.png","label":"エルネスト","voiceFile":"ernest_0102.mp3","target":"message"}
+	「だ、脱税だと！？　私がいつ……」
+
+@@message{"faceFile":"21_fa_homer_0_0_0_0_0.png","label":"ホーマー","voiceFile":"homer_0069.mp3","target":"message"}
+	「これが、財務局の彼らと我々で調べ上げた、貴様の
+	　昨年の収支報告書だ。
+	　貴様の口座の金の動きは、全て追わせて貰った」
+
+@@message{"faceFile":"21_fa_homer_0_1_0_0_0.png","label":"ホーマー","voiceFile":"homer_0070.mp3","target":"message"}
+	「昨年、お前はデイバンのプロクター物産という会社
+	　から５万ドルの収入を得ている」
+
+@@message{"target":"message"}
+	その数字に、ハッと、エルネストは思い当たる。
+
+@@message{"target":"message"}
+	５万ドル──それは、ＣＲ：５とＧＤの手打ちの際に、
+	ＣＲ：５の幹部筆頭オルトラーニからユスリ取った
+	礼金、兼、手間賃。
+
+@@message{"faceFile":"21_fa_homer_0_1_0_0_0.png","label":"ホーマー","voiceFile":"homer_0071.mp3","target":"message"}
+	「プロクター物産は既に解散しているが、貴様の脱税
+	　容疑に、証拠は充分だ」
+
+@@message{"faceFile":"21_fa_homer_0_1_1_0_0.png","label":"ホーマー","voiceFile":"homer_0072.mp3","target":"message"}
+	「詳しくは、財務局の諸君に説明して貰おう」
+
+@@se{"playCount":0,"ambient":false,"id":"Step2","volume":1,"file":"SE_S181-95.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Step2"}
+	ホーマーに促され、財務局員が進み出た。
+	収支報告書の該当箇所を広げ、エルネストに見せる。
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"Kami2","volume":1,"file":"SE_A6_17468_a.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"","label":"財務局員","voiceFile":"","target":"message"}
+	「昨年、貴方の申告書に、５万ドルの収入記載はあり
+	　ませんでした。この５万ドルは何の収入ですか？
+	　貴方とプロクター物産の関係は？」
+
+@@soundfade{"time":500,"volume":0,"target":"Kami2"}
+@@message{"faceFile":"30_fa_ernest_0_0_1_0_1.png","label":"エルネスト","voiceFile":"ernest_0103.mp3","target":"message"}
+	「それは……そ、その……」
+
+@@message{"faceFile":"","label":"財務局員","voiceFile":"","target":"message"}
+	「更に、つい先日、もう５万ドルが、別の会社から貴
+	　方の口座に支払われています。
+	　こちらの説明もしてもらえますか？」
+
+@@message{"target":"message"}
+	エルネストは口を開けた。
+
+@@message{"faceFile":"30_fa_ernest_0_2_1_1_1.png","label":"エルネスト","voiceFile":"ernest_0104.mp3","target":"message"}
+	「そ、そんな筈はない、そんな５万ドルには
+	　覚えがない！　受け取ってなどおらん！」
+
+@@message{"faceFile":"","label":"財務局員","voiceFile":"","target":"message"}
+	「覚えがないと主張される……？
+	　巨額の申告漏れは、悪質な国税徴収法違反と
+	　みなされますねぇ」
+
+@@message{"faceFile":"21_fa_homer_0_1_1_0_0.png","label":"ホーマー","voiceFile":"homer_0073.mp3","target":"message"}
+	「それではボング、同行を。財務局の取調室で
+	　話を聞く。私の部下達が、更に詳しい資料を
+	　揃えて待っている」
+
+@@message{"faceFile":"30_fa_ernest_0_2_0_1_1.png","label":"エルネスト","voiceFile":"ernest_0105.mp3","target":"message"}
+	「待て、弁護士を──」
+
+@@message{"target":"message"}
+	エルネストは、途中で言葉に詰まった。
+	ここはシカゴではない。
+
+@@message{"target":"message"}
+	敏腕の担当弁護士は居ない。頼れる部下は到着前で、
+	当然ながら地元の警察にコネは効かない──。
+
+@@message{"faceFile":"30_fa_ernest_0_2_1_1_1.png","label":"エルネスト","voiceFile":"ernest_0106.mp3","target":"message"}
+	「う、うあぁぁ──！」
+
+@@se{"playCount":0,"ambient":false,"id":"Don1","volume":1,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":12,"type":"shake","time":150,"x":12}
+@@soundfade{"time":1500,"volume":0,"target":"Don1"}
+	エルネストは、彼を促そうとした捜査員を、突き飛ば
+	した。
+
+@@message{"faceFile":"21_fa_homer_0_2_1_0_0.png","label":"ホーマー","voiceFile":"homer_0074.mp3","target":"message"}
+	「──公務執行妨害だ。拘束しろ」
+
+@@se{"playCount":0,"ambient":false,"id":"Gashi1","volume":1,"file":"SE_LF_0013.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	ホーマーはニッコリ笑うと、咄嗟に抵抗した
+	エルネストを拘束させた。
+
+@@soundfade{"time":500,"volume":0,"target":"Gashi1"}
+@@se{"playCount":0,"ambient":false,"id":"Tejou1","volume":1,"file":"SE_Misc_0014.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Tejou1"}
+	手錠を受け、連行されながらエルネストは、
+	ボンドーネを振り返る。助けを求める表情で。
+
+@@message{"target":"message"}
+	しかし──。
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0174.mp3","target":"message"}
+	「フ、ム…………」
+
+@@message{"target":"message"}
+	機を見るに敏なボンドーネは、残念そうな表情を
+	浮かべて見せつつもＧメン達を止めはしなかった。
+
+@@message{"target":"message"}
+	──ボンドーネは気付いていた。
+	ボングは、罠に嵌められたのだ、と。
+
+@@message{"target":"message"}
+	もし今回、彼がさっさとシカゴに戻っていれば、捜査
+	官と財務局員には、令状を取るような時間はなかった
+	筈だ。
+
+@@message{"target":"message"}
+	シカゴに戻ってしまえば、ボングの防御は鉄壁だ。
+	弁護士も身代わりも、各種の強力なコネも使える。
+
+@@message{"target":"message"}
+	……彼は、デイバンに長居しすぎたのだ。
+
+@@message{"target":"message"}
+	彼を油断させ、調子に乗らせて長逗留させたのが、
+	あの軍隊上がりの若造の計略、罠だったと──
+	ボンドーネは舌打ちしつつ、理解していた。
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0175.mp3","target":"message"}
+	「フン、あの蛙に、これ以上のペトリュスを
+	　飲まさずに済んだわ──。
+	　次の誕生日は鉄格子の中だろう」
+
+@@message{"target":"message"}
+	その呟きを、取り巻きの役員達は、ぶるりと震えて
+	聞かなかったことにした。
+
+@@message{"target":"message"}
+	──やがて部屋の中、誰かが、不安気に呟いた。
+
+@@image{"file":"BG00_01_black_filter.png","alpha":0.5,"flipX":false,"target":"EFF1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	ボング氏が捕まったのは、幹部筆頭の逮捕に関連して
+	証拠が出てきたからだろう。
+
+@@message{"target":"message"}
+	幹部筆頭が捕まった際、当然のこと、役員会関連の
+	書類も押収されているのではないか……？
+
+@@message{"target":"message"}
+	ＤＯＩが、財務局が、次は自分達への礼状を取って
+	自宅へ踏み込んでくるのではないか……？
+
+@@message{"target":"message"}
+	不安はまたたくまに伝染する。
+
+@@message{"target":"message"}
+	……そして役員達はボンドーネを残し、蜘蛛の子を
+	散らすように、足早に外へ消えていった。
+
+// →[as01_bernardo_047:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

@@ -1,0 +1,432 @@
+//シーンID[ as03_giulio_019 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+//;＃シーン１４　ＣＲ：５本部　ベルナルド、外部のザネリと通信回廊接続
+//;背景　ＣＲ：５本部　ベルナルドの電話部屋　深夜
+//;演出　いつもの作業音、なし
+
+@@sound{"file":"BGM_20.mp3","volume":1}
+@@image{"y":-14,"file":"BG10_06_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+	……深夜の、その空間には――
+	普段ならば２４時間、深夜であろうと担当が交代で詰
+	め絶えることのない電話連絡を処理しているその部屋。
+
+@@message{"target":"message"}
+	ＣＲ：５本部の最奥、筆頭幹部ベルナルドの電話部屋。
+	その玉座についたベルナルドは……
+	この部屋では、異常事態である沈黙の中。
+
+@@message{"faceFile":"","label":"ベルナルドの部下","voiceFile":"","target":"message"}
+	「……隊長。本部を包囲していた車両のうち、捜査局
+	　の連中は退去しました。
+	　あとは、市警の車だけです」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_7_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0817.mp3","target":"message"}
+	「……わかった。市警の連中も災難だな。
+	　まさか、盗聴車両まで消えてはいないだろう、な。
+	　しばらくは――このままか」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_7_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0818.mp3","target":"message"}
+	「……ジャンたちからの連絡も、ないな？」
+
+@@message{"faceFile":"","label":"ベルナルドの部下","voiceFile":"","target":"message"}
+	「はい、公衆電話などからの通話は、何も。
+	　もしかしたら、外部の中継点に何か連絡がいってい
+	　るかもしれませんが、現状、確認は――」
+
+@@message{"target":"message"}
+	そうだな、と疲れた息をつき言ったベルナルドは。
+	暗い天井を見上げ、
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_2_7_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0819.mp3","target":"message"}
+	「いま外にいる、ジョバンニと――
+	　あとはザネリが、早く動いてくれることを祈るしか
+	　無い、ということか……」
+
+@@se{"id":"OKU_1","volume":1,"file":"SE_A6_17470.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":750,"volume":0,"target":"OKU_1"}
+	そこに――
+	資料室から戻った別の部下が、いくつかのファイルを
+	ベルナルドのデスクに置き、小さく敬礼した。
+
+@@message{"faceFile":"","label":"ベルナルドの部下Ｂ","voiceFile":"","target":"message"}
+	「隊長、例のＦＢＩ捜査官の身辺資料、です。
+	　ごく一部ですが、資料が残っていました」
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0820.mp3","target":"message"}
+	「でかした。
+	　……さて、あのデブ。
+	　豚らしくケツを、尻尾を見せろ――」
+
+//;SE　紙をパサリ、ばさり
+@@se{"id":"KAMI_1","volume":1,"file":"SE_A6_17468.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"KAMI_1"}
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0821.mp3","target":"message"}
+	「……ふん、１０年選手の捜査員か。
+	　なんだ？　課長ですら無いぞ、こいつ。
+	　どうやって手駒を集めたんだ――」
+
+@@message{"faceFile":"","label":"ベルナルドの部下Ｂ","voiceFile":"","target":"message"}
+	「申し訳ありません、少し古い資料なので……
+	　今はもう少し昇進しているのでは？」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_7_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0822.mp3","target":"message"}
+	「それはないな。今のＦＢＩはモデル事務所だ。
+	　あんな吊るしのスーツからハラを出しているような
+	　男ではな。……ＮＹ在住、か」
+
+@@message{"target":"message"}
+	彼ら、ＣＲ：５のリストには。
+	デイバン市警はもとより、沿岸警備隊、州の保安官。
+	そして連邦捜査官の個人情報が集められていた。
+
+@@message{"target":"message"}
+	それは、良い取引をするためでもあり、また……
+	最悪の場合には、最悪の取り引きをするため。
+	そこには彼らの家族や住所までも、記載されていた。
+
+@@message{"faceFile":"03_fa_bernardo_4_1_0_3_0_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0823.mp3","target":"message"}
+	「ハーヴェイ・フォレスト。独身。
+	　ニューアークの郊外に自宅、趣味は……賭博か。
+	　……くそっ。こんな木っ端にしてやられるとは」
+
+@@message{"target":"message"}
+	ベルナルドがめずらしく、汚い言葉を吐いて相手を痛
+	罵した、そこに――
+
+//;SE:電話のベル　少し高価　リンリン系
+@@se{"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0014.mp3","ambient":true,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@message{"faceFile":"03_fa_bernardo_3_1_1_1_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0824.mp3","target":"message"}
+	「……ん！？」
+
+@@message{"target":"message"}
+	電話のベルが、鳴った。
+	その音に――ベルナルドの、そして部屋に居た男たち
+	の目が一斉に、そちらに向く。そういう、ベルだった。
+
+@@message{"faceFile":"","label":"ベルナルドの部下","voiceFile":"","target":"message"}
+	「来ましたね、隊長」
+
+//;SE:受話器を取る
+
+@@soundfade{"time":250,"volume":0,"target":"Phone_Bell1"}
+@@se{"id":"Juwaki_1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki_1"}
+	部下の一人が、その電話機を取り――
+	数言、話してからその電話機ごとベルナルドのデスク
+	に運んできた。ベルナルドは受話器を取り、
+
+//;↓ここのザネリ、電話の向こうです
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0825.mp3","target":"message"}
+	「……俺だ。ザネリか？」
+
+//43_fa_zanni_0_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0057_phone.mp3","target":"message"}
+	「――はい。コマンダンテ。
+	　お待たせしてしまい、申し訳ありません。
+	　音声と、電波状態は良好なようですね」
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0826.mp3","target":"message"}
+	「ああ、ノイズもほとんど無い。
+	　おまえがちょうど外出していて助かった、ザネリ。
+	　その中継点は……どこだ？」
+
+//43_fa_zanni_0_0_1_0_0_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0058_phone.mp3","target":"message"}
+	「――２号中継点、です。
+	　デイバンホテルのある通りの、ビル――
+	　その最上階から、通話しています」
+
+@@message{"target":"message"}
+	盗聴の危惧など、全くしていないこの通話。
+	これが、ＣＲ：５の情報担当でもあるベルナルドが長
+	年苦心し、やっと実用化したシステム。
+
+@@message{"target":"message"}
+	無線通話システム、それだった。
+	通常の電話回線を経由せず、高出力の電波で通信を、
+	通話を行う装置だった。
+
+@@message{"target":"message"}
+	軍隊や航空機、船舶などでは当たり前の無線だったが
+	デイバンのような高層建築が入り組んだ市街では無線
+	通話の実用化には様々の障害が、あった。
+
+@@message{"target":"message"}
+	それを見事クリアした、ベルナルドとそのチーム。
+	彼らの声はどこか誇らしげで――
+
+@@message{"faceFile":"03_fa_bernardo_3_1_3_0_1_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0827.mp3","target":"message"}
+	「まぬけのＦＢＩども。リンとも鳴らない電話線を薄
+	　給の夜勤で見張って、ご苦労さんだ――
+	　……ザネリ、外の状況が知りたい」
+
+//43_fa_zanni_0_0_1_2_0_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0059_phone.mp3","target":"message"}
+	「――はい。おっしゃるとおり、本部は警察車両で包
+	　囲、全部の電話線と電柱には盗聴と思われる車両が
+	　へばりついています」
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0828.mp3","target":"message"}
+	「中継点の何処かに、ジャンからの連絡は？」
+
+//43_fa_zanni_0_0_0_2_0_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0060_phone.mp3","target":"message"}
+	「――それが……そちらは、なにも。
+	　ただ、カポたちが逮捕されたような動きは捜査局に
+	　もデイバン市警には見当たりません」
+
+//43_fa_zanni_0_0_1_2_0_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0061_phone.mp3","target":"message"}
+	「――あと、ジョバンニと合流しました。
+	　彼が面会してきた、拘置中のベレット氏の話ですと
+	　どうやら今度の攻撃、裏にドン・ボンドーネ……」
+
+//43_fa_zanni_0_0_0_2_0_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0062_phone.mp3","target":"message"}
+	「――……失礼しました。
+	　前総帥のドン・コージモが動いている、とのハナシ
+	　でした」
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0829.mp3","target":"message"}
+	「そいつはこちらも想定しているが――
+	　あのじじいの尻尾がつかめない限りは反撃もできん。
+	　ほかに、なにか動きは」
+
+//43_fa_zanni_0_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0063_phone.mp3","target":"message"}
+	「――はい。コンシリエーレ・デルサルトからも。
+	　ご無事のようです。先ほどＮＹからこちらに
+	　連絡が入りました」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_7_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0830.mp3","target":"message"}
+	「そうか……。ふう。
+	　肩の荷がひとつ下りたな、あとはジャンたちが……
+	　――ザネリ、大至急やってほしいことがある」
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_4_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0831.mp3","target":"message"}
+	「ＦＢＩ、連邦捜査局のハーヴェイ捜査官。
+	　こいつの身元を洗え。自宅の電話だ。
+	　過去１ヶ月、可能ならできるだけの通話記録を……」
+
+//43_fa_zanni_0_1_1_2_0_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0064_phone.mp3","target":"message"}
+	「――フフフ」
+
+@@message{"target":"message"}
+	上司からの指令の腰を、意味深な笑みで折ったザネリ
+	は。
+
+//43_fa_zanni_0_0_0_2_0_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0065_phone.mp3","target":"message"}
+	「――申し訳ありません、報告の途中でした。
+	　先代は、あちらで捜査局と取り引きをしていたようで。
+	　その、ハーヴェイという男の情報を頂きました」
+
+@@message{"faceFile":"03_fa_bernardo_3_1_1_1_1_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0832.mp3","target":"message"}
+	「なに？　捜査局と取り引き……？」
+
+@@message{"target":"message"}
+	ベルナルドの脳裏に、彼が苦手とする相手の顔が複数、
+	浮かんで……
+	その彼の顔と眼鏡の下の目にチラッと苦渋が走る。
+
+//43_fa_zanni_0_0_1_2_0_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0066_phone.mp3","target":"message"}
+	「いま、ジョバンニがＮＹの電話局、交換台に
+	　向かっています。
+	　あちらには“知り合い”がいますので――」
+
+//43_fa_zanni_0_0_0_2_0_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0067_phone.mp3","target":"message"}
+	「――ハーヴェイという男の通話記録、明日までには
+	　なんとか――向こう１ヶ月分くらいは手に入れます」
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0833.mp3","target":"message"}
+	「でかした。
+	　交換台の知り合いに、よろしく。
+	　必要ならプレゼントの経費はこちらに回してくれ」
+
+//43_fa_zanni_0_0_0_2_0_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0068_phone.mp3","target":"message"}
+	「――ありがとうございます。あと……。
+	　コマンダンテ。キューバのグアンタナモ――
+	　この港町に、何か聞き覚えや知り合いなどは？」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_2_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0834.mp3","target":"message"}
+	「グアンタナモ？
+	　……いや。名前を知っているだけだ」
+
+//43_fa_zanni_0_0_1_2_0_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0069_phone.mp3","target":"message"}
+	「――どうやら、ハーヴェイはそのグアンタナモにい
+	　る……えっと。メイヤーズと言う男からお小遣いを
+	　受け取っていたらしい、と、先代が」
+
+@@se{"id":"PEN_1","volume":0.5,"file":"SE_ld1_00058.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":2000,"volume":0,"target":"PEN_1"}
+	グアンタナモ、メイヤーズ……
+	手元のメモにそれを書き記したベルナルドが、額に手
+	をやって――その単語が意味するものを、探る。
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0835.mp3","target":"message"}
+	「わかった。ご苦労、ザネリ。
+	　何かあったら、すぐにここに通信を――」
+
+@@message{"target":"message"}
+	ベルナルドが、その通話を切ろうとしたとき、だった。
+
+//;SE:電話のベル　～ベルナルドの受話器から聞こえる
+
+@@se{"id":"Phone_Bell2","volume":0.4,"file":"SE_Electric_0013.mp3","ambient":true,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@message{"target":"message"}
+	ベルナルドの耳に――
+	通話先、無線装置ごしに電話のベルの音が響き、受話
+	機を置こうとした彼の腕が、止まった。
+
+@@message{"faceFile":"03_fa_bernardo_3_1_1_1_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0836.mp3","target":"message"}
+	「……ザネリ――」
+
+//43_fa_zanni_0_2_1_3_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0070_phone.mp3","target":"message"}
+	「――！！　おそらく、ジョバンニからです！
+	　すみません、そのままお待ちを……」
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell2"}
+	受話器の向こうで、ザネリの声が張り詰め――
+	そして、別の電話口に話している声が聞こえた。
+	少しして、
+
+//43_fa_zanni_0_1_0_2_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0071_phone.mp3","target":"message"}
+	「――ビンゴ、です。コマンダンテ。
+	　さっそく、ジョバンニがやってくれました」
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0837.mp3","target":"message"}
+	「俺は部下に恵まれて幸せものだよ。
+	　ハーヴェイの野郎、まさかＧＤとでもお話していや
+	　がったのか？」
+
+//43_fa_zanni_0_0_2_2_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0072_phone.mp3","target":"message"}
+	「――いま、話を聞いています……
+	　すみません、転送装置も必要ですね。
+	　……ええと。……えっ、またグアンタナモ？」
+
+//;↓キューバはマフィアがカジノ作ったりと何かと縁のある土地なので、距離がスっとでてくる筆頭
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_4_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0838.mp3","target":"message"}
+	「……ちっ、１３００マイル向こうか。
+	　だが、何かの手がかりではある……」
+
+//43_fa_zanni_0_0_0_2_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0073_phone.mp3","target":"message"}
+	「どうやら、しがない独身マイホーム男が頻繁に海外
+	　と、しかもコレクトコールで通話していたんで担当
+	　が覚えていた、それで話が早かったようです」
+
+//;↓最初は同僚のジョバンニと
+//43_fa_zanni_0_2_0_2_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0074_phone.mp3","target":"message"}
+	「――うん、うん……グアンタナモの、病院……？
+	　あー、ちょっと。すみません、コマンダンテ。
+	　聞いたのを、そのまま言います、メモを――」
+
+//43_fa_zanni_0_2_1_2_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0075_phone.mp3","target":"message"}
+	「――キューバ、グアンタナモの市街……
+	　聖クリストバル療養病院……
+	　だ、そうです！　ソコへ何度も通話を！」
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0839.mp3","target":"message"}
+	「キューバの、病院だと……？
+	　ハーヴェイのやつ、なんでそんなところと何度も」
+
+//43_fa_zanni_0_0_0_2_0_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0076_phone.mp3","target":"message"}
+	「――フロリダにあるような、富裕層向けの療養所か
+	　もしれません。
+	　ハーヴェイに封書を送ったのも、おそらくそこかと」
+
+//43_fa_zanni_0_0_1_2_0_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0077_phone.mp3","target":"message"}
+	「ただ、ヒラの公僕に支払える額ではありませんから、
+	　ヤツの親族とは、考えられません」
+
+@@message{"target":"message"}
+	そうだな……ベルナルドは電話口で２秒、考えてから。
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_4_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0840.mp3","target":"message"}
+	「切り札らしきものは何枚も回ってきたが――
+	　どんな手が組めるかは、まだわからん。
+	　……一番大切な、ジャンたちの安全も、まだだ」
+
+@@message{"faceFile":"03_fa_bernardo_1_1_2_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0841.mp3","target":"message"}
+	「キューバに俺の部下を向かわせるとしても、今から
+	　では何日も……１週間はかかる。
+	　クソ、この忌々しいポリスの包囲さえなければ――」
+
+@@message{"target":"message"}
+	ベルナルドは、またも似つかわしくない痛罵を吐いて
+	しまってから……
+	その単語が導火線になったかのように。
+
+@@soundfade{"time":500,"volume":0}
+@@se{"id":"GATA_1","volume":1,"file":"SE_LF_0013.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@screeneffect{"type":"star","y":15,"time":150,"x":15}
+@@soundfade{"time":1000,"volume":0,"target":"GATA_1"}
+@@message{"faceFile":"03_fa_bernardo_3_1_8_1_4_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0842.mp3","target":"message"}
+	「ザネリ、いいか！？
+	　今、俺に報告した内容をこれからそっくり――
+	　フロリダにいるルキーノとイヴァン、それと」
+
+@@message{"faceFile":"03_fa_bernardo_3_1_8_0_4_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0843.mp3","target":"message"}
+	「コンシリエーレ・ヴェスプッチに伝えろ！
+	　ヴェスプッチ殿なら、何かご存知かもしれん。
+	　――マイアミのホテル・サンセットだ、急げ！」
+
+//43_fa_zanni_0_0_0_3_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0078_phone.mp3","target":"message"}
+	「――了解です、ではいったん。失礼します」
+
+//;SE:通話が切れる　空電ノイズ　サーッ……
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@message{"faceFile":"03_fa_bernardo_4_1_3_3_4_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0844.mp3","target":"message"}
+	「ふう……！
+	　さあて。どう出る、この勝負――」
+
+@@message{"target":"message"}
+	……あからさまに動きが怪しい捜査官。
+	……キューバのグアンタナモ、療養病院。
+	……これらは今回の鍵となるのか、無関係か……
+
+@@message{"faceFile":"03_fa_bernardo_3_1_1_0_4_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0845.mp3","target":"message"}
+	「……ルキーノとイヴァンが、二人揃って南に行って
+	　いるのが幸運だとしたら――もしかしたら……」
+
+@@message{"faceFile":"03_fa_bernardo_3_1_6_0_4_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0846.mp3","target":"message"}
+	「……ジャン、ジュリオ……無事で居てくれ……」
+
+//;シーン切り替え
+// →[as03_giulio_020:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

@@ -1,0 +1,174 @@
+//シーンID[ rockwell03_02safehouse01 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":3500}
+//;SE:隣の部屋のドアの音
+@@se{"playCount":0,"ambient":false,"id":"door","volume":0.55,"file":"SE_A6_22582.mp3"}
+@@wait{"force":false,"time":750}
+@@image{"file":"BG02_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"entou.png"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"01_fa_gian_bad1_1_8_2_2_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_0803.mp3","target":"message"}
+	「……っ、ぅ……！　う、うわぁああ……！」
+
+@@soundfade{"time":500,"volume":0,"target":"door"}
+//;背景:ロックウェル/GDアジト/監禁部屋（昼）
+// ▼BG：画像コマンド
+@@message{"target":"message"}
+	どこかで物音が響いて――
+	たったそれだけで、俺はこの最悪の現実の中に、また。
+	浮かび上がって、引きずりあげられていた。
+
+@@message{"faceFile":"01_fa_gian_bad1_1_4_2_2_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_0804.mp3","target":"message"}
+	「……ひ……！　ぅ、う……いや、だ…………」
+
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"door_close","volume":0.55,"file":"SE_A6_22583.mp3"}
+	情けない声が、止められない。
+	……身体中が震え、歯がガチガチ鳴って息が詰まる。
+	……その恐怖の中、俺は目を――
+
+@@soundfade{"time":500,"volume":0,"target":"door_close"}
+	……？？　――ドアは、微動だにしていない。
+
+@@message{"target":"message"}
+	なのに、物音は――続いていた。
+
+//;SE:ドアが閉まる　バクシー足音　～隣の部屋
+
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":0.55,"file":"SE_A6_22582.mp3"}
+	――別の場所から、その音はして……続いていた。
+
+@@se{"playCount":0,"ambient":false,"id":"door_close2","volume":0.55,"file":"SE_A6_22583.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"step1","volume":0.5,"file":"SE_Footstep_0023.mp3"}
+	ドアを開けて、閉め。
+	そして、板張りの床の上を革靴が歩いていた。
+	なにか、男の声のようなものがしていた。
+
+@@soundfade{"time":500,"volume":0,"target":"door2"}
+@@soundfade{"time":500,"volume":0,"target":"door_close2"}
+	……俺は、バリバリに乾いた喉を鳴らし――
+	……迷った――
+	……またベッドの上で縮こまって、闇の中に逃げるか？
+
+@@message{"target":"message"}
+	……それとも――――
+
+//;SE:ベッドきしみ、床の音
+
+@@soundfade{"volume":0,"target":"step1"}
+@@se{"playCount":0,"ambient":false,"id":"bed","volume":0.65,"file":"SE_bed2.mp3"}
+	――俺は……たっぷり３回の呼吸ぶん、迷ってから。
+	擦り傷だらけの素足で、床の上に降りた。
+	そして――音のするほうへ、壁の方へゆっくり……。
+
+//;SE:床がきしむ
+
+@@se{"playCount":0,"ambient":false,"id":"kisimi","volume":0.35,"file":"SE_kisimi.mp3"}
+@@soundfade{"volume":0,"target":"bed"}
+	……クッソ、このオンボロ部屋……！！
+	一歩、進むごとに床がきしんで――
+	俺は、泣き出してあの汚いベッドに逃げたくなる。
+
+//;SE:床がきしむ
+
+@@soundfade{"volume":0,"target":"kisimi"}
+	だが、俺は進んで――
+	ボロボロの身体を、音のしてくる壁の方に這わせた。
+	そして……ボロボロの壁紙に、顔を近づける。
+
+@@message{"target":"message"}
+	……ひどいオンボロの、安い作りの部屋だ。
+	……向こうにあるであろう部屋――
+	……その中の様子が、そこにいる連中の物音が――
+
+@@message{"target":"message"}
+	……電話口のそれのように、聞こえてくる……。
+
+@@message{"label":"男の声","voiceFile":"dave_0001.mp3","target":"message"}
+	「――すまんな、わざわざ来てもらって。
+	　こっちもいろいろ面倒事があってな」
+
+@@message{"target":"message"}
+	ひどく、はっきり聞こえる男の声。
+	――壁の向こうは思ったより、近い。
+	俺は、思わず漏らしそうになった声を噛み殺す。
+
+@@se{"playCount":0,"ambient":true,"id":"step2","volume":0.5,"file":"SE_Footstep_0023.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"step3","volume":0.5,"file":"SE_Footstep_0027.mp3"}
+	その壁の向こうで……革靴の動く音。
+	それとは別に……床が、軋む音。
+	壁の向こうには、少なくとも二人いる――
+
+@@message{"target":"message"}
+	そして、ヤモリのように壁に張り付いていた俺は、壁
+	紙の裂け目に……そこの漆喰が、ナイフでえぐった
+	ように１ヶ所、崩れているのに気付いた。
+
+@@message{"target":"message"}
+	……？　こいつ――
+
+@@soundfade{"volume":0,"target":"step2"}
+@@soundfade{"volume":0,"target":"step3"}
+	その裂け目は、こちらからえぐられていて――
+	アイスのコーンカップ型のその穴は、こちら側は１ド
+	ル硬貨くらいだが、むこうの部屋は恐らく針穴、
+
+@@message{"target":"message"}
+	……そんな――覗き穴、だった。
+
+@@message{"target":"message"}
+	俺は、また何秒か迷って――そこに、張り付いた。
+	……全てから逃げて闇の中に逃げこむ……
+	……その選択をしないなら……
+
+@@message{"target":"message"}
+	――出来ることをするしか無い……
+	――どうせ……どこに逃げたって…………
+	――絶望と現実に捕まって、引きずり出されるんだ……
+
+@@message{"target":"message"}
+	――俺は、その穴に顔を……
+
+@@message{"target":"message"}
+	……その穴の向こうから、鋭い針かナイフで眼球を刺
+	される恐怖、妄想に背筋をなぶられながら――
+	俺は、壁の向こうに意識を向ける……。
+
+//;画面切り替え　演出
+//;背景:ロックウェル/GDアジト（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG02_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"circle.png"}
+	――見えた…………
+	――ここと、あまり代り映えしない部屋だった。
+
+@@message{"target":"message"}
+	――その部屋にいるのは、二人……。
+	――片方は、見たことのないスーツ姿の男。
+	――そして……。そいつを見たとたん、
+
+//;背景:ロックウェル/GDアジト/監禁部屋（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG02_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"blow.png"}
+@@message{"faceFile":"01_fa_gian_bad1_1_4_6_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0805.mp3","target":"message"}
+	「……！！　……ぐ――」
+
+@@message{"target":"message"}
+	壁からすっ飛んで、悲鳴を上げそうになる。
+	……あのキチガイ野郎、バクシーだ。
+	……こんなすぐ近くに――
+
+@@message{"target":"message"}
+	恐怖、激怒、憎悪…………
+	アタマの中がぐちゃぐちゃの真っ黒な渦で巻かれて何
+	も考えられなくなりそうだった……。
+
+@@message{"target":"message"}
+	だが……俺は、またその穴に目を戻す――
+
+@@sestop{}
+// →[rockwell03_02safehouse02:]
+// END

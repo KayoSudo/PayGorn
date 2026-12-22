@@ -1,0 +1,299 @@
+//シーンID[ rockwell01_01ambush01 ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;ここからロックウェル編
+//;シカゴギャングの待ち伏せ
+//;背景:森林（早朝、曇）
+@@se{"playCount":0,"ambient":true,"id":"Ambient_Forest","volume":0,"file":"SE_S311-66.mp3"}
+@@soundfade{"time":1500,"volume":0.2,"target":"Ambient_Forest"}
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep1","volume":0,"file":"SE_Footstep_0054.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"FukusuStep1"}
+@@image{"file":"BG50_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	По времени уже перевалило за рассвет.
+	Но……
+
+@@image{"file":"BG04_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	В том лесу стояла гнетущая мгла.
+	Туда……
+
+//;SE:１０人ほど　むりくり木立の中を進む
+
+@@message{"target":"message"}
+	Пробираясь сквозь чащу, брели мужчины.
+	А именно ── заключённые в форме,
+	перемазанной копотью и чужой кровью.
+
+@@message{"target":"message"}
+	Во главе ── бандит в тюремной робе,
+	знавший дорогу. Беглецы с дробовиками
+	и пистолетами, отобранными у
+
+@@message{"target":"message"}
+	надзирателей, и с железными трубами.
+
+@@message{"target":"message"}
+	Бакши и его люди торопливо шли сквозь
+	бездорожную чащу ── но с явной целью.
+	Среди них………….
+
+//;SE:大勢の足音　踏みしだかれる木々
+@@se{"playCount":0,"ambient":false,"id":"Gian_Step_DMG","volume":0.75,"file":"SE_Footstep_0053_a.mp3"}
+@@message{"faceFile":"01_fa_gian_3_6_5_4_5_1_0.png","label":"Джан","voiceFile":"gian_dmg_0001.mp3","target":"message"}
+	«Тц…!»
+
+@@soundfade{"time":250,"volume":0,"target":"Gian_Step_DMG"}
+	……Меня вели прямо в середине их
+	марша, угрожая сзади и спереди
+	стволами дробовиков. ……Всё тело
+
+@@message{"target":"message"}
+	болело. Каждый шаг был пыткой…….
+
+@@message{"target":"message"}
+	……Обувь давно потеряна. ……Каждый шаг
+	── будто гвозди вбивают в ступни и оба
+	колена, ……такая пытка продолжалась…….
+
+@@message{"target":"message"}
+	──Только что…… я………….
+
+@@soundfade{"time":1500,"volume":0.3,"target":"FukusuStep1"}
+//;短い回想　トンネルの中　落盤
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG01_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.3,"y":-14,"flipX":false,"file":"vignette_01.png"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	──Так было……. В том туннеле ──
+	обрушилась стойка……. Я оказался под
+	завалом……. должен был.
+
+@@message{"target":"message"}
+	……Там я думал, что умер. ……Но.
+	……Сейчас я вот так ── пленник этих
+	подонков ──
+
+@@message{"target":"message"}
+	……Меня вытащили? ……Выволокли из-под
+	того завала ── ……и вот так ведут ──
+
+@@message{"target":"message"}
+	……Куда?
+
+@@soundfade{"time":1000,"volume":0.5,"target":"FukusuStep1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG04_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"Заключённый D","voiceFile":"","target":"message"}
+	«Не шатайся! Шагай, сказал!»
+
+//;SE:殴る
+@@se{"playCount":0,"ambient":false,"id":"naguru1","volume":1,"file":"SE_Action_0009.mp3"}
+@@screeneffect{"y":8,"type":"star","time":250,"x":8}
+	Чуть споткнулся ── остановился ── тут
+	же бьют крепко. ……Насилие на грани,
+	чтобы не свалился. ……Куда они меня……?
+
+@@soundfade{"time":500,"volume":0,"target":"naguru1"}
+	В глазах, искажённых болью, ── только
+	бандиты в тюремной форме и ──
+	……огромное тело того психа, словно
+
+@@message{"target":"message"}
+	столб……
+
+@@message{"target":"message"}
+	Только это и виделось. ……Сколько мы
+	шли ──
+
+@@soundfade{"time":1000,"volume":0,"target":"FukusuStep1"}
+@@message{"faceFile":"","label":"Заключённый E","voiceFile":"","target":"message"}
+	«……Погодите. Босс, стойте»
+
+@@soundfade{"time":1500,"volume":0,"target":"Ambient_Forest"}
+@@image{"file":"02_st_baxy_prison2_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_1_3_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0222.mp3","target":"message"}
+	«Нга. Что такое? Пункт рандеву ещё чуть дальше»
+
+@@message{"faceFile":"","label":"Заключённый E","voiceFile":"","target":"message"}
+	«Следы шин……. Там следы не наших
+	людей ── Вперёд посмотрю»
+
+//;保安官かな？　で、あ～、CR5のお迎えね、と察する
+@@message{"faceFile":"02_fa_baxy_bad2_0_1_0_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0223.mp3","target":"message"}
+	«Что-о? Шериф или ковбой? А-а»
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	…………! ……Неужели ──
+
+@@message{"target":"message"}
+	В голове, переставшей думать от боли.
+	── Что-то вроде вспышки пронеслось.
+	Неужто…… люди организации здесь……!?
+
+@@message{"target":"message"}
+	Я едва не закричал во весь голос. ──
+	Рано……. Если помощь уже
+	пришла………….
+
+@@message{"target":"message"}
+	Если спасательная группа организации,
+	о которой говорил Бернардо, уже
+	здесь……! Если они встретятся с
+
+@@message{"target":"message"}
+	этими……!!
+
+@@image{"file":"BG04_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"GangStep_IN01","volume":0,"file":"SE_Footstep_0032.mp3"}
+@@soundfade{"time":1000,"volume":0.65,"target":"GangStep_IN01"}
+	Передо мной ──
+
+@@message{"target":"message"}
+	Вернувшийся с разведки бандит быстро
+	прибежал назад.
+
+@@soundfade{"time":250,"volume":0,"target":"GangStep_IN01"}
+@@message{"faceFile":"","label":"Заключённый E","voiceFile":"","target":"message"}
+	«Машины нет, никого. Только……. Вокруг
+	следов шин это… одежда……»
+
+@@image{"file":"02_st_baxy_prison2_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_5_3_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0224.mp3","target":"message"}
+	«Нг, след того, кто быстро ушёл? Одежда. Что это. Место
+	изнасилования? Содержимое не выпало?»
+
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep2","volume":0.7,"file":"SE_Footstep_0054.mp3"}
+@@image{"file":"BG04_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	Бакши сказал так и, ведя людей вперёд,
+	туда, где было безопасно, зашагал.
+	Меня тоже волокли в их середине.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@layervisible{"visible":false,"id":"message"}
+//;幹部たちの囚人服
+@@soundfade{"time":500,"volume":0,"target":"FukusuStep2"}
+@@image{"file":"BG04_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":250}
+@@screeneffect{"y":10,"type":"shake","time":250,"x":10}
+	……!? Ч-что…………
+
+@@message{"faceFile":"","label":"Заключённый D","voiceFile":"","target":"message"}
+	«……Что это. Тюремные робы, что ли»
+
+//;↓ＣＲ：５幹部の服とわかっていながらトボける
+@@message{"faceFile":"02_fa_baxy_bad2_0_5_0_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0225.mp3","target":"message"}
+	«Нг. Нн, н-ны? Аре. Что это такое»
+
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«Один, два…… всего четыре комплекта ──
+	Кроме нас ещё кто-то сбежал. Плохо.
+	Может, погоня по пятам ──»
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_9_1_3_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0226.mp3","target":"message"}
+	«Чего, одежда этих парней? Если внутри что было ── пристрелим.
+	Вот чёрт. Да, лаки-догги, чмок»
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	……Неужели ── это……
+
+@@message{"target":"message"}
+	Брошены как попало, но……. ── Ошибиться
+	было невозможно. Это……. ── Особенно
+	обувь…… брошенная обувь…….
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image1","flipX":false,"x":250}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"target":"image2","flipX":false,"x":1050}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"image3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"image4"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"target":"image5","flipX":false,"x":780}
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"target":"image6","flipX":false,"x":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Обувь, в которой пришли прямиком с
+	воли. ……Не ошибиться, видел много
+	раз……. Это были ботинки Бернардо и
+
+@@message{"target":"message"}
+	Лукино………….
+
+// 追記処理
+@@message{"target":"message"}
+	Брошенная тюремная одежда…… тоже не
+	спутать.
+
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"image3"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"image4"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	Из-за того, что их собрали из разных
+	тюрем и изоляторов, все в разной
+	тюремной форме…… и эта роба ──
+
+//
+@@message{"target":"message"}
+	Была брошена, как сморщенный носовой
+	платок, как мусор. ……Четыре комплекта
+	── Бернардо, Лукино, Иван и Джулио.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"file":"BG04_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_2_6_4_0_5_2_0.png","label":"Джан","voiceFile":"gian_0701.mp3","target":"message"}
+	«А, они……!! Так вот ── они вчетвером сумели выйти……!!»
+
+@@image{"file":"02_st_baxy_prison2_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_0_2_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0227.mp3","target":"message"}
+	«А-а. Так и есть. Хе-е, фью. Понятно-о. Вот оно как было»
+
+@@message{"faceFile":"01_fa_gian_3_6_5_0_5_1_0.png","label":"Джан","voiceFile":"gian_0702.mp3","target":"message"}
+	«Ч-что ты хочешь сказать……!? Чёртов псих ──»
+
+@@message{"target":"message"}
+	От моей брани приклад дробовика едва
+	не опустился ── но Бакши остановил это
+	движением глаз и.
+
+@@image{"file":"02_st_baxy_prison2_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_0_1_3_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0228.mp3","target":"message"}
+	«Эй. Ты ──»
+
+@@message{"faceFile":"","label":"Заключённый D","voiceFile":"","target":"message"}
+	«Есть!»
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_5_3_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0229.mp3","target":"message"}
+	«Пройди ещё чуть вперёд и глянь, ждут ли там. Может,
+	столкнулись с этими нудистами»
+
+// →[rockwell01_01ambush02:]
+@@sestop{}
+// END

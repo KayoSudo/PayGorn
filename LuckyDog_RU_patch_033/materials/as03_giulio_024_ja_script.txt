@@ -1,0 +1,436 @@
+//シーンID[ as03_giulio_024 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;＃シーン１９　デイバンに向かって走るサイドカー。飛行機とのバトル
+//;背景　青空　日中
+//;SE:疾走するサイドカー　エンジン音　ロードノイズ　フェードイン
+//;背景　幹線道路　デイバン方向へ　日中
+//;SE:疾走するサイドカー
+@@se{"id":"BikeOP","volume":1,"file":"SE_bike_cruise.mp3","ambient":true,"playCount":0}
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+	ＣＲ：５に電話をして、走り出し――
+
+@@message{"target":"message"}
+	俺は、サイドカーのフネの中でチラと腕時計を見る。
+	……あれから３０分ほど経ち、走っている。
+	奴らが仕掛けてくるとしたら、そろそろ。
+
+@@message{"target":"message"}
+	俺が腕時計の手をフネの中に戻したとき――
+	真横にあったジュリオの腕、ハンドルの左側を握って
+	いたジュリオの手がそこを離れ、スッと動く。
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_4_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0631.mp3","target":"message"}
+	「……ジャンさん――」
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_4_0_0.png","label":"ジャン","voiceFile":"gian_3901.mp3","target":"message"}
+	「……！！　おいでなすったか！」
+
+@@soundfade{"time":500,"volume":0,"target":"BikeOP"}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@se{"id":"tra","volume":1,"file":"SE_Vehicle_0028.mp3","ambient":false,"playCount":0}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@image{"y":-14,"file":"BG03_64_05.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+	俺たちは風のなかで吼え――前方を見る。
+	……最初は、黒い粒、ゴミのような影。
+	それはみるみる大きくなってくる。
+
+@@message{"target":"message"}
+	対向車線、デイバン方向から走ってくる大型トラック。
+	見覚えのある、クソッタレたトラックだ。
+	そいつらは、反対車線にはみ出て道を塞ぎ……
+
+@@soundfade{"target":"tra","volume":0}
+@@sound{"file":"BGM_13.mp3","volume":1}
+@@message{"faceFile":"01_fa_gian_3_1_1_0_5_0_0.png","label":"ジャン","voiceFile":"gian_3902.mp3","target":"message"}
+	「来るぞ、２台だ……！！」
+
+@@se{"id":"Watasu_1","volume":1,"file":"SE_LF_0013.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"Watasu_1"}
+	俺は側車の横のケースから、切り詰めたライフルを抜
+	いて、そいつを装填――ジュリオが持ちやすいように
+	風の中へと突き出す。
+
+@@message{"target":"message"}
+	ジュリオは、まだライフルを取らない。
+	こっちのサイドカーと、向こうのトラック２台。
+	相対速度ってやつで、ぐんぐん距離が縮まる。
+
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf03_slant02_rt.png","reverse":false}
+	俺は、風の中で首を捻じ曲げて空を見る。
+	……あのクソッタレ飛行機は――まだ、いない。
+	……よっしゃ、連携失敗、ごくろーさん！
+
+@@image{"y":-14,"file":"BG03_64_05.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf01_vertical01.png","reverse":true}
+	そして……
+	トラックは、あきらかに速度を落としていた。
+	このまま突っ込んでくるかと思ったが――
+
+@@message{"target":"message"}
+	止まって道を塞ぎ、兵隊を下ろす気か。
+	俺がジュリオの方に顔を向けたとき――
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_4_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0632.mp3","target":"message"}
+	「…………！」
+
+@@se{"id":"Kasya1","volume":1,"file":"SE_Weapon_0043.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"Kasya1"}
+@@message{"target":"message"}
+	ジュリオは、左手で俺が持っていたライフルを、取る。
+	そして――
+	漫画か絵本で見た、昔の槍試合の騎士のように。
+
+@@message{"target":"message"}
+	ライフルを、真っ直ぐ、外道どもの方に向け。
+	そのまま、サイドカーを突っ込ませる。
+	……あと、１００ヤード！　……いやもっと近……！
+
+//;SE:ライフル発射
+@@se{"id":"Rifle1","volume":1,"file":"SE_Weapon_0039.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":100,"preTime":100,"color":-436207617}
+@@message{"target":"message"}
+	ジュリオのライフルが鋭く、吼えた。
+	オレンジ色の発砲炎が破裂し、一瞬で消え――
+	そして。
+
+@@soundfade{"time":1500,"volume":0,"target":"Rifle1"}
+//;SE:ガラス砕ける　タイヤの悲鳴、スリップ
+
+@@se{"id":"glass1","volume":0.5,"file":"SE_A5_09287.mp3","ambient":false,"playCount":0}
+@@se{"id":"Brake1","volume":0.5,"file":"SE_Vehicle_0017.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG03_64_05.png","flipX":false,"target":"back"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"glass1"}
+@@soundfade{"time":1500,"volume":0,"target":"Brake1"}
+	右側にいたトラック、そのフロントガラスの左側にポ
+	ツッと小さな穴があき……次の瞬間には、粉々になっ
+	たガラスをまき散らしながらトラックは揺らぎ、
+
+//;SE:車、クラッシュ
+
+@@se{"id":"Crush1","volume":0.5,"file":"SE_Vehicle_0026.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"Crush1"}
+	運転手を撃たれ、よろめいたトラックはそのまま酔っ
+	ぱらいのようによろめき、並走していたもう一台に横
+	から体当たりし……２台のトラックが悲鳴を上げる。
+
+//;SE:ライフル、ボルトアクション
+
+@@message{"target":"message"}
+	……そいつらまで、あと５０ヤード！
+	瞬間、ハンドルから手を離したジュリオがライフルに
+	装填し――その音が消えないうちに、
+
+//;SE:ライフル発射
+
+@@se{"id":"Rifle2","volume":1,"file":"SE_Weapon_0039.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":100,"preTime":100,"color":-402653185}
+@@soundfade{"time":1500,"volume":0,"target":"Rifle2"}
+	無事だったトラック、その助手席からマシンガンを突
+	き出しこちらを狙っていた男、その悪党の顔が――
+	一瞬で、スプーンでえぐったゆで卵のように吹き飛ぶ。
+
+@@message{"faceFile":"05_fa_giulio_5_1_4_1_1_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0633.mp3","target":"message"}
+	「……！　ジャンさん……！！」
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_4_0_0.png","label":"ジャン","voiceFile":"gian_3903.mp3","target":"message"}
+	「おう！」
+
+@@message{"target":"message"}
+	俺は、座席の下から――
+	例の麺棒みたいな手榴弾、その頭の爆弾のところにほ
+	かの手榴弾をくくりつけたスペシャルを取り出し、
+
+//;SE:発火コードを引く　シュバアアア！
+
+@@se{"id":"Syuba1","volume":1,"file":"SE_A5_09269.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":100,"systemAreaVisible":false}
+@@wait{"time":50,"force":false}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":150,"systemAreaVisible":false}
+@@soundfade{"time":2000,"volume":0,"target":"Syuba1"}
+	ケツの点火栓を引き抜き。
+	ジュリオの操縦で、クラッシュしながら転がる２台の
+	トラック、その横をサイドカーがすり抜ける瞬間。
+
+@@message{"faceFile":"01_fa_gian_2_1_4_4_1_0_0.png","label":"ジャン","voiceFile":"gian_3904.mp3","target":"message"}
+	「ほらよ！！」
+
+//;SE:投げる
+
+@@se{"id":"Nageru1","volume":1,"file":"SE_Action_0030.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@soundfade{"time":1000,"volume":0,"target":"Nageru1"}
+@@message{"target":"message"}
+	――トラックの荷台、幌の中には銃を持った野郎ども、
+	悪魔のような面で喚くその姿が、みっしり。
+	俺はそこに束ねた手榴弾を放り込み……
+
+//;SE:サイドカー、加速　１速落としてエンジン全開
+
+@@se{"id":"Bike1","volume":1,"file":"SE_Vehicle_0013.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG03_64_05.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@soundfade{"time":1500,"volume":0,"target":"Bike1"}
+@@message{"target":"message"}
+	サイドカーは、車体を左右に暴れさせながら加速。
+	１秒で２０ヤード以上すっ飛ぶその俺たちの背後
+	で――
+
+//;演出SE　収束手榴弾、大爆発
+
+@@se{"id":"bomb1","volume":1,"file":"SE_RBSE_0210.mp3","ambient":false,"playCount":0}
+@@se{"id":"bomb2","volume":1,"file":"SE_RBSE_0223.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@image{"y":-14,"file":"BG00_02_red.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"moonmask_inv.png","reverse":true}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"frame.png","reverse":false}
+	背後から、巨人に蹴飛ばされたような衝撃が来る。
+	サイドカーが、ケツをブレさせながら走る背後で……
+	手榴弾が炸裂、トラックが爆炎のハンマーで潰される。
+
+@@soundfade{"time":1500,"volume":0,"target":"bomb1"}
+@@soundfade{"time":1500,"volume":0,"target":"bomb2"}
+@@image{"y":-14,"file":"BG03_64_05.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"frame.png","reverse":false}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+@@message{"faceFile":"01_fa_gian_2_1_5_2_1_2_0.png","label":"ジャン","voiceFile":"gian_3905.mp3","target":"message"}
+	「っしゃあああ！！」
+
+@@message{"target":"message"}
+	バックミラーの中に、赤黒い炎と残骸になって転がる
+	真っ黒い元トラックが写り……
+	それも、あっという間に見えなくなる。
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0634.mp3","target":"message"}
+	「さすが、です。ジャンさん。……あとは――」
+
+@@message{"target":"message"}
+	俺はジュリオからライフルを受け取り、そのボルトを
+	開いてライフル弾を１発、再装填。
+	満タンにしたそれを、ケースにしまう。
+
+@@message{"faceFile":"01_fa_gian_4_1_4_2_1_1_0_0.png","label":"ジャン","voiceFile":"gian_3906.mp3","target":"message"}
+	「あのクソ飛行機……どこだ！？　来るンなら――」
+
+@@se{"id":"Bike2","volume":1,"file":"SE_Vehicle_0013.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@image{"y":-14,"file":"BG03_64_05.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@soundfade{"time":1500,"volume":0,"target":"Bike2"}
+	……このまま、デイバン市街に入ってしまえばあの飛
+	行機が現れても、撃ってこれないか？
+	俺がそんなことをちらっと考えたとき……だった。
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0635.mp3","target":"message"}
+	「……来ました。……北です――」
+
+@@message{"target":"message"}
+	突風の中、ジュリオの声。
+	俺は、北……ええと。
+	少し考えてから左の方、空を…………！！
+
+@@se{"id":"APEngine00","volume":0.3,"file":"SE_B9_17285.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_50_02.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf02_horizontal02_blow.png","reverse":false}
+	チクショウ！！　出るもんが出やがった！
+
+@@message{"target":"message"}
+	のんきなくらい青い、ちぎれ雲が遠く流れる空に――
+	シミのような灰色の機体が、浮いていた。
+	そいつのエンジン音が、低く遠く、聞こえてくる。
+
+@@soundfade{"time":1000,"volume":0,"target":"APEngine00"}
+@@message{"faceFile":"05_fa_giulio_5_1_1_1_1_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0636.mp3","target":"message"}
+	「……ニューアーク、から飛んできましたね。
+	　このままだと――
+	　デイバンに入る前に、捕捉されます……！」
+
+@@message{"faceFile":"01_fa_gian_3_1_0_0_5_0_0.png","label":"ジャン","voiceFile":"gian_3907.mp3","target":"message"}
+	「ケッ……！　――ジュリオ、やるか」
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0637.mp3","target":"message"}
+	「はい……！」
+
+@@message{"target":"message"}
+	ジュリオは、ライフルの挿さったケースを。そして。
+	……俺の方を、吹きすさぶ突風の中で……見る。
+	俺たちは、ニヤッと笑って。そして、
+
+@@message{"faceFile":"01_fa_gian_3_1_5_0_5_0_0.png","label":"ジャン","voiceFile":"gian_3908.mp3","target":"message"}
+	「さあ、来い……こい、こい……来い、きやがれ！」
+
+@@message{"target":"message"}
+	俺はフネの中、足を踏ん張って吠える。……る？
+
+//;SE:座席の中、カタカタ　転がってるガラス瓶
+@@se{"id":"Korogaru1","volume":1,"file":"SE_A5_09284.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG03_64_05.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf02_horizontal03_blow.png","reverse":false}
+	……なんか、さっきから足に当たってるなと思ったら。
+	昨日飲んで、そのまま乗っちまったときのアレ。
+	カラのコーラ瓶が、座席の中で転がっていた。
+
+@@soundfade{"time":1500,"volume":0,"target":"Korogaru1"}
+@@message{"faceFile":"01_fa_gian_1_1_4_5_0_1_0.png","label":"ジャン","voiceFile":"gian_3909.mp3","target":"message"}
+	「ポイすて、スマン」
+
+@@se{"id":"Nageru2","volume":0.45,"file":"SE_Action_0030.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+	万が一のとき、踏ん張り損なうとシャレにならねえ。
+	俺はその瓶を、後方にすっ飛んでく風の中に捨て――
+	そして、また北の空を……　……あれ？
+
+@@soundfade{"time":1500,"volume":0,"target":"Nageru2"}
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+	……あの飛行機、いねえ？　――と思ったとき。
+
+//;SE:周囲に着弾、マシンガン　～軍用軽機　音が大きい、鋭い
+@@se{"id":"Cyakudan1","volume":1,"file":"SE_Weapon_0046.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+@@message{"faceFile":"01_fa_gian_2_1_2_1_1_2_0.png","label":"ジャン","voiceFile":"gian_3910.mp3","target":"message"}
+	「うっ、うわわッ！？」
+
+@@soundfade{"time":1500,"volume":0,"target":"Cyakudan1"}
+	周囲の空気が、引き裂かれて……空気が、刺さる。
+	アスファルトで跳ねる銃弾の叫び、跳弾の悲鳴。
+	……撃たれた！？　……どこだ――
+
+@@message{"target":"message"}
+	俺が気づいたときには――
+	あの飛行機は、サイドカーの後方から右側に抜けるよ
+	うに旋回しながら……俺たちを狙っていた。
+
+@@message{"target":"message"}
+	その窓から突き出した触角みたいなものが……
+	マシンガンの銃身だ、俺たちが出入りに使うようなシ
+	ロモノじゃない、軍用のマシンガンだ……！
+
+@@message{"faceFile":"05_fa_giulio_4_0_2_1_0_0_1_0.png","label":"ジュリオ","voiceFile":"giulio_0638.mp3","target":"message"}
+	「ジャンさん……！　身を、低くしてください！
+	　……また……きます！！」
+
+@@se{"id":"Bike3","volume":1,"file":"SE_Vehicle_0013.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@image{"y":-14,"file":"BG03_64_05.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@soundfade{"time":1500,"volume":0,"target":"Bike3"}
+	ジュリオは、サイドカーを加速させ――
+	車体を右に、左右に振って狙いをつけさせないように
+	操縦する。
+
+@@message{"target":"message"}
+	……だが。上空の飛行機は、そんなものなどハナから
+	無視しているように旋回しながら。
+
+//;SE:軍用マシンガン発砲一斉射撃　周囲に跳弾
+@@se{"id":"Cyakudan2","volume":1,"file":"SE_Weapon_0047.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+@@message{"faceFile":"05_fa_giulio_4_0_0_0_0_0_1_0.png","label":"ジュリオ","voiceFile":"giulio_0639.mp3","target":"message"}
+	「くっ……！！」
+
+@@soundfade{"time":1500,"volume":0,"target":"Cyakudan2"}
+//;SE:サイドカー、タイヤのきしみ、ブレーキ
+
+@@se{"id":"Brake2","volume":1,"file":"SE_Vehicle_0017.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+	……撃たれた、近えええ！！
+	周囲に、ロードローラーの鉄輪か大鉈がすっ飛んでゆ
+	くような銃弾の嵐の中、ジュリオは――
+
+@@message{"target":"message"}
+	サイドカーを急減速させ、その射線をかわす、が。
+
+@@soundfade{"time":1500,"volume":0,"target":"Brake2"}
+//;SE:軍用マシンガン発砲一斉射撃　周囲に跳弾
+
+@@se{"id":"Cyakudan3","volume":1,"file":"SE_Weapon_0047.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+@@se{"id":"Cyakudan4","volume":1,"file":"SE_Weapon_0046.mp3","ambient":false,"playCount":0}
+	あのクソ飛行機からの射撃は、執拗だった。
+	……あのまま真っすぐ走っていたら、俺もジュリオも
+	バイクごと、芋刺しだった。が……
+
+@@soundfade{"time":1500,"volume":0,"target":"Cyakudan3"}
+	それを躱したサイドカーが再加速するその前に、また
+	上空からマシンガンの火線が襲ってくる。
+	その一発が側車のフネに穴を開ける。
+
+@@soundfade{"time":1500,"volume":0,"target":"Cyakudan4"}
+@@message{"faceFile":"05_fa_giulio_5_1_4_0_1_0_0_1_0.png","label":"ジュリオ","voiceFile":"giulio_0640.mp3","target":"message"}
+	「……！！　ジャンさん！？」
+
+@@message{"faceFile":"01_fa_gian_2_1_6_1_7_2_0.png","label":"ジャン","voiceFile":"gian_3911.mp3","target":"message"}
+	「……ッ、っとっとおお！！
+	　だ……大丈夫！　どっちの足も、真ん中も無傷！」
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_1_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0641.mp3","target":"message"}
+	「は、はい……！
+	　――カッツォ……！！」
+
+@@se{"id":"AirPlane_Pass00","volume":1,"file":"SE_DF-SD0110_30_short.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_50_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf02_horizontal02_blow.png","reverse":false}
+	……クソ、近え！！
+	あの飛行機は、ゆうゆうと俺たちのサイドカーの前方
+	で旋回しながら――
+
+@@soundfade{"time":750,"volume":0,"target":"AirPlane_Pass00"}
+	再び、横っ腹から突き出したマシンガンで俺たちを狙
+	う軌道へとゆったり、だがバイクとは比べ物にならな
+	い速度で飛んで……いた。
+
+@@message{"target":"message"}
+	ジュリオは、左手でライフルを抜き――
+	その、化け物、怪鳥じみた飛行機に狙いをつける、が。
+	――ジュリオは撃たないまま、銃を戻す。
+
+@@image{"y":-14,"file":"BG03_64_05.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@message{"faceFile":"01_fa_gian_4_1_2_0_1_1_0_0.png","label":"ジャン","voiceFile":"gian_3912.mp3","target":"message"}
+	「……！　ダメッぽ、か？」
+
+@@message{"faceFile":"05_fa_giulio_5_1_1_1_1_0_0_1_0.png","label":"ジュリオ","voiceFile":"giulio_0642.mp3","target":"message"}
+	「……すみ、ません……！！
+	　車体が揺れて、射線がブレて……しまいます――
+	　これでは、撃っても……」
+
+//;SE:軍用マシンガン発砲一斉射撃　周囲に跳弾
+
+@@se{"id":"Cyakudan5","volume":1,"file":"SE_DSSE0012.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+	そこに、また……空から撃ってきた。
+	銃弾で行き道を塞がれ――
+
+@@message{"faceFile":"05_fa_giulio_5_1_4_1_1_0_0_1_0.png","label":"ジュリオ","voiceFile":"giulio_0643.mp3","target":"message"}
+	「……！　つかまってください！」
+
+@@message{"faceFile":"01_fa_gian_2_1_6_1_1_2_0.png","label":"ジャン","voiceFile":"gian_3913.mp3","target":"message"}
+	「う、うわわ！？」
+
+@@soundfade{"time":1500,"volume":0,"target":"Cyakudan5"}
+@@se{"id":"Brake3","volume":1,"file":"SE_Vehicle_0017.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@soundfade{"time":1500,"volume":0,"target":"Brake3"}
+	ジュリオは、車体が側車の方にすっ飛んで転ぶような
+	急ブレーキとシフトダウン――
+	失速して転倒する瞬間、猛烈な勢いで加速し、
+
+//;SE:アクセルターン　エンジン音　タイヤ　ギャギャギャギャギャ！
+// →[as03_giulio_025:]
+@@sestop{}
+// END

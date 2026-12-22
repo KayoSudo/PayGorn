@@ -1,0 +1,506 @@
+//シーンID[ prison02_03Night01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:刑務所/食堂（夜）
+//;SE:男たちのざわめき　乱雑
+
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	Человек ко всему привыкает…
+	Кто это сказал?
+
+@@message{"target":"message"}
+	Вздыхаю.
+	Вокруг — живое подтверждение.
+	Мы, холлманы, раздаём ужин
+
+@@message{"target":"message"}
+	заключённым,
+	которыми набили столовую…
+
+@@message{"target":"message"}
+	Несколько дней назад
+	началась эта бестолковая каторга.
+	Измотанные зэки толпятся
+
+@@message{"target":"message"}
+	в ожидании пайки,
+	а получив жалкую еду,
+	бредут к столам.
+
+@@message{"target":"message"}
+	Да, теперь еда такая,
+	что даже о тюремной кормёжке
+	недельной давности тоскуешь.
+
+@@message{"target":"message"}
+	Народу резко прибавилось,
+	а выдачу пайков
+	всё никак не наладят.
+
+//;SE:刑務所のざわめき　少し活気
+
+@@message{"target":"message"}
+	На воле такое
+	только помоями и назовёшь.
+	Но над этими пайками
+
+@@message{"target":"message"}
+	теперь лишь тихо ворчат.
+	Громко возмущаться
+	уже никто не смеет.
+
+@@message{"target":"message"}
+	Первых смельчаков
+	надзиратели с холлманами
+	схватили, избили толпой
+
+@@message{"target":"message"}
+	и выволокли из столовой.
+	После этого
+	смельчаки вымерли.
+
+@@message{"target":"message"}
+	Говорят, в подвальных карцерах
+	тоже мест не осталось.
+	В каждую тесную нору
+
+@@message{"target":"message"}
+	набили по двое-трое…
+	Жуть.
+
+@@message{"target":"message"}
+	Эти страшные слухи.
+	Насилие, которое
+	может обрушиться когда угодно.
+
+@@message{"target":"message"}
+	Каждый день — тяжкий,
+	бестолковый труд.
+	Под таким гнётом…
+
+@@message{"target":"message"}
+	Мы, заключённые,
+	превратились в стадо
+	жалких, забитых животных.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+//;時間経過
+//;背景:刑務所/１階通路（夜）
+//;SE:男たちのざわめき　静か
+//;SE　鉄格子が閉められる
+
+@@image{"file":"BG01_10_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@message{"target":"message"}
+	Нас отпускают лишь тогда,
+	когда поела последняя группа
+	и закончена вся уборка.
+
+@@message{"target":"message"}
+	Перед самым отбоем
+	раздражённые надзиратели
+	загоняют холлманов в камеры.
+
+@@se{"playCount":0,"ambient":false,"id":"DoorClose","volume":1,"file":"SE_Facilities_0044.mp3"}
+//;背景:刑務所/独房（夜、照明）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	Меня запирают.
+	По коридору торопливо
+	проносятся шаги надзирателей.
+
+@@message{"target":"message"}
+	И почти сразу…
+
+@@soundfade{"time":250,"volume":0,"target":"DoorClose"}
+//;SE:ホイッスル　通廊のゲート閉鎖
+@@se{"playCount":0,"ambient":false,"id":"GateClose","volume":0.5,"file":"SE_A5_01023.mp3"}
+	Грохочут закрывающиеся
+	ворота коридора,
+	стальные двери…
+
+@@se{"playCount":0,"ambient":false,"id":"LightDown","volume":1,"file":"SE_Action_0031.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"LightDown"}
+@@soundfade{"volume":0,"time":250}
+//;背景:刑務所/独房（夜、消灯）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@message{"target":"message"}
+	Во всём корпусе,
+	с верхнего этажа до нижнего,
+	гаснет свет.
+
+@@message{"target":"message"}
+	В темноте тяжело
+	разносятся мужские голоса,
+	похожие на стоны.
+
+@@soundfade{"time":250,"volume":0,"target":"GateClose"}
+	Надвигается беда.
+	Дурное предзнаменование,
+	пророчество, которое сбудется.
+
+@@message{"target":"message"}
+	Этим чувством пропитан
+	весь коридор с камерами.
+	Безмолвный стон несчастных зэков.
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Down","volume":1,"file":"SE_Apparel_0002.mp3"}
+	Падаю на жёсткую койку,
+	заворачиваюсь в любимую простыню
+	и пытаюсь заснуть.
+
+@@message{"target":"message"}
+	Не получается.
+
+@@message{"target":"message"}
+	В голове наперегонки
+	носятся дурные предчувствия.
+	Набегался, насобирал…
+
+@@message{"target":"message"}
+	Куда ни загляни —
+	всюду прорастают
+	злоба и невезение.
+
+@@soundfade{"time":250,"volume":0,"target":"Gian_Down"}
+	Даже мой союзник Бернардо
+	будто что-то скрывает.
+	А насколько остальные капо
+
+@@message{"target":"message"}
+	готовы заступиться
+	за такую мелкую сошку, как я, —
+	вообще неясно.
+
+@@message{"target":"message"}
+	От любой из этих новостей
+	уже тошно.
+
+//;SE:ベッド寝返り　きしみ
+
+@@se{"playCount":0,"ambient":false,"id":"Bed_Strident","volume":0.65,"file":"SE_Fantasy_0029.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf04_cylindrical02_vrt.png"}
+	Хватит, хватит. Спать.
+	Полежу в темноте
+	с закрытыми глазами —
+
+@@message{"target":"message"}
+	и рано или поздно
+	вырублюсь,
+	будто пробки выбило…
+
+@@soundfade{"time":250,"volume":0,"target":"Bed_Strident"}
+	………………
+	…………
+
+@@sestop{}
+// 時間経過
+@@image{"file":"BG50_01_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.75,"y":-14,"flipX":false,"file":"BG00_01_black_filter.png"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@se{"playCount":0,"ambient":true,"id":"Rain01_Prison","volume":0,"file":"SE_Rain_Loop1.mp3"}
+@@soundfade{"time":1500,"volume":0.25,"target":"Rain01_Prison"}
+@@wait{"force":false,"time":1000}
+//;ウェイト　暗闇
+//;SE:遠くの機械騒音　ゲート開く　ホイッスル怒声
+//;少しのあいだ気づかないジャン
+@@se{"playCount":0,"ambient":false,"id":"Whistle01","volume":0.15,"file":"SE_B3_17588.mp3"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"Заключённый 8","voiceFile":"","target":"message"}
+	«О… эй… Вы это…
+	Ничего не слышите?
+	Эй?.. Эй!»
+
+@@soundfade{"time":250,"volume":0,"target":"Whistle01"}
+@@se{"playCount":0,"ambient":true,"id":"Maingate_Siren","volume":0.05,"file":"SE_siren_loop.mp3"}
+//;SE:ゲートなど
+@@se{"playCount":0,"ambient":false,"id":"MainGateOpen","volume":0.45,"file":"SE_Facilities_0004.mp3"}
+@@message{"faceFile":"","label":"Заключённый 7","voiceFile":"","target":"message"}
+	«За окном что-то светится…
+	О-опять кого-то…
+	Привезли?!»
+
+@@message{"faceFile":"","label":"Заключённый 3","voiceFile":"","target":"message"}
+	«Да вы издеваетесь!..
+	Куда ещё новеньких,
+	не влезут же…»
+
+@@soundfade{"time":500,"volume":0,"target":"MainGateOpen"}
+//;SE:大きくなる騒音
+@@message{"target":"message"}
+	Свистки.
+	Завывает сирена.
+
+@@message{"target":"message"}
+	Эту сирену включают,
+	когда открываются
+	главные ворота тюрьмы.
+
+@@message{"target":"message"}
+	Значит, снова
+	открывают их
+	посреди ночи.
+
+@@message{"target":"message"}
+	Свистки надзирателей.
+	Моторы грузовиков,
+	раздражённые гудки.
+
+@@message{"target":"message"}
+	Грохот огромных
+	ржавых ворот…
+
+@@message{"target":"message"}
+	Я проснулся.
+	Хотя, наверное,
+	так и не заснул.
+
+@@message{"target":"message"}
+	Пытался спрятаться
+	в темноте, но…
+
+@@soundfade{"time":1000,"volume":0,"target":"Maingate_Siren"}
+	Проклятая реальность
+	догнала меня
+	и пришла поздороваться.
+
+@@sound{"volume":1,"file":"BGM_gt18.mp3"}
+//;演出:刑務所/暗闇の中のサーチライト
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@message{"faceFile":"","label":"Заключённый 7","voiceFile":"","target":"message"}
+	«Что творится?!
+	Тут уже битком набито!
+	Ещё впихивать будут?!»
+
+@@sestop{"id":"Maingate_Siren"}
+	Соседи по этажу
+	поняли то же, что и я,
+	и зашумели.
+
+@@message{"target":"message"}
+	Кто успел заснуть,
+	просыпается.
+
+@@message{"target":"message"}
+	Для большинства это,
+	похоже, гром среди ясного неба.
+	Как в ту ночь…
+
+@@message{"target":"message"}
+	Когда Мэдисон
+	за одну ночь
+	стал совсем другим.
+
+@@message{"target":"message"}
+	Даже я, который
+	примерно представлял,
+	чем всё кончится…
+
+@@message{"target":"message"}
+	Хочу только скрючиться
+	под вонючей простынёй
+	и убедить себя, что это сон.
+
+@@message{"target":"message"}
+	Закрыть глаза
+	в клетке, из которой не сбежать.
+	Такая вот сраная реальность…
+
+@@message{"target":"message"}
+	Припёрлась-таки…
+
+@@message{"target":"message"}
+	Стоны и голоса,
+	полные тревоги,
+	просачиваются из камер.
+
+@@message{"target":"message"}
+	Заливают тёмный коридор,
+	как грязные волны — берег,
+	загубленный отработанным маслом.
+
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1500,"volume":0.25,"target":"AMB_ZAW01"}
+@@message{"faceFile":"","label":"Заключённый 23","voiceFile":"","target":"message"}
+	«Не хочу… не хочу…
+	Хватит!..»
+
+@@message{"faceFile":"","label":"Заключённый 7","voiceFile":"","target":"message"}
+	«Опять работы добавят?!
+	Смилуйтесь, я же сдохну!..»
+
+//;SE:ゲートの開放　独房のざわめき
+@@message{"faceFile":"","label":"Заключённый 8","voiceFile":"","target":"message"}
+	«Тише вы!..
+	Не шумите, не буяньте…»
+
+@@message{"faceFile":"","label":"Заключённый 5","voiceFile":"","target":"message"}
+	«Идиоты!.. Будете шуметь —
+	опять накажут,
+	как в прошлый раз…»
+
+@@message{"faceFile":"","label":"Заключённый 8","voiceFile":"","target":"message"}
+	«Опять воду перекроют!..»
+
+@@message{"faceFile":"","label":"Заключённый 7","voiceFile":"","target":"message"}
+	«У… у-у…»
+
+@@message{"faceFile":"","label":"Заключённый 23","voiceFile":"","target":"message"}
+	«Гх… Не хочу…
+	Не хочу…»
+
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW01"}
+	Вот так дела.
+	Это и есть то самое
+	«исправление через самовоспитание»,
+
+@@message{"target":"message"}
+	о котором разглагольствовал
+	жирдяй-начальник?
+
+@@message{"target":"message"}
+	В тюрьму снова
+	набивают лишних людей.
+	Но мы боимся уже не того,
+
+@@message{"target":"message"}
+	что лишимся покоя,
+	порядка и безопасности…
+
+@@message{"target":"message"}
+	Нас запирали без всякого срока,
+	даже воду в сортире отключали.
+	Воспоминания об этом
+
+@@message{"target":"message"}
+	скрутили нас
+	в бараний рог.
+	До смерти запугали.
+
+@@message{"target":"message"}
+	Страх — лучший учитель,
+	так, что ли?..
+
+//;SE:独房のざわめき　怯え　＋機関車の音
+@@se{"playCount":0,"ambient":false,"id":"SL_IN01","volume":0.65,"file":"SE_trainStop.mp3"}
+	Этот звук…
+	Чёрт, ещё и с той стороны…
+
+@@message{"target":"message"}
+	Дурные предчувствия
+	сбываются со всех сторон,
+	лезут в Мэдисонскую тюрьму.
+
+@@message{"target":"message"}
+	Из окна моей камеры
+	доносится…
+
+@@soundfade{"time":1500,"volume":0,"target":"SL_IN01"}
+	Открылись ржавые ворота.
+	Чудовищный паровоз
+	везёт сюда заключённых
+
+@@message{"target":"message"}
+	и тяжкую работу
+	для них же.
+
+@@se{"playCount":0,"ambient":false,"id":"SL_Stop","volume":0.35,"file":"SE_S291-70.mp3"}
+@@soundfade{"time":3000,"volume":0,"target":"SL_Stop"}
+@@sestop{"id":"SL_IN01"}
+	Почти занесённая землёй
+	одноколейка скрипит.
+	Паровоз злобно пыхтит паром
+
+@@message{"target":"message"}
+	и скрежещет тормозами.
+	Слышны крики охраны —
+	незнакомые голоса.
+
+@@message{"target":"message"}
+	Звук, от которого
+	будто дрожит земля.
+	Чёрт, чёрт!..
+
+@@message{"target":"message"}
+	Проклятая реальность,
+	от которой
+	никуда не деться!..
+
+@@soundfade{"time":250,"volume":0,"target":"SL_Stop"}
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	А-а!..
+	Надо было раньше
+	отсюда!..
+
+@@message{"target":"message"}
+	А-а!..
+	Будь я один,
+	уже придумал бы, как сбежать!
+
+@@message{"target":"message"}
+	Но теперь…
+
+@@message{"target":"message"}
+	Нельзя.
+	Одному мне не сбежать.
+
+@@sestop{"id":"SL_Stop"}
+@@se{"playCount":0,"ambient":false,"id":"Sheet1","volume":1,"file":"SE_Apparel_0002.mp3"}
+	Забиваюсь в крошечную темноту
+	под простынёй,
+	пока снаружи всё катится
+
+@@message{"target":"message"}
+	по худшему сценарию.
+	Всё равно…
+
+@@soundfade{"time":250,"volume":0,"target":"Sheet1"}
+	Всё равно завтра
+	придётся вылезать
+	в этот проклятый мир
+
+@@message{"target":"message"}
+	и что-то делать.
+	Хочешь ты того или нет.
+
+@@soundfade{"time":1500,"volume":0,"target":"Rain01_Prison"}
+@@soundfade{"volume":0,"time":1500}
+	Ничего не поделаешь…
+
+//;SE:騒音のSE
+//;画面　シーン切り替え
+//;ここまで
+// →[prison02_03Night02:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@layervisible{"visible":false,"id":"message"}
+@@sestop{}
+@@wait{"force":false,"time":1500}
+// END

@@ -1,0 +1,212 @@
+//シーンID[ as04_ivan_003 ]
+
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;ＳＥ　しゃかしゃか羽根ペンでサインを書く
+
+@@se{"playCount":0,"ambient":true,"id":"PEN_1","volume":0.65,"file":"SE_ld1_00058.mp3"}
+@@image{"file":"BG10_02_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	ジャンカルロ・ブルボン・デル・モンテ、ジャンカル
+	ロ・ブルボン・デル・モンテ、ジャンカルロ・ブルボ
+	ン・デル・モンテ、
+
+@@message{"target":"message"}
+	ジャンカルロ・ブルボン・デル・モンテ、ジャンカル
+	ロ・ブルボン・デル・モンテ……
+	誰だろうサインなんて考えたやつ。
+
+@@message{"target":"message"}
+	ジャンカルボンテとか書いても気づかれないんじゃな
+	かろうか。
+
+@@soundfade{"time":250,"volume":0,"target":"PEN_1"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	やべっ！　…………
+
+@@se{"playCount":2,"ambient":false,"id":"PEN_2","volume":0.65,"file":"SE_ld1_00058.mp3"}
+	ジャンカルロ・ブルボン・デル・モンテ
+	ジャンカルロ・ブルボン・デル・モンテ……
+
+@@soundfade{"time":250,"volume":0,"target":"PEN_2"}
+	あ、新しいクラブの計画通すのか、ふーん……。
+
+@@se{"playCount":0,"ambient":true,"id":"PEN_3","volume":0.65,"file":"SE_ld1_00058.mp3"}
+	完成したら遊びに行きてーなー、ジャンカルロ・ブル
+	ボン・デル・モンテ、ジャンカルロ・ブルボン・デル
+	・モンテ……。
+
+@@soundfade{"time":250,"volume":0,"target":"PEN_3"}
+//;ＳＥ　電話リンリン
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"PEN_2"}
+	──おっと。次は誰だ？
+	俺は羽根ペンをペン立てに戻してから、受話器に手を
+	伸ばす。
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_1","volume":1,"file":"SE_A6_14393.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+//;グリーン・ウッド:悪党の巣
+@@message{"faceFile":"01_fa_gian_3_1_3_2_0_0_0.png","label":"ジャン","voiceFile":"gian_3962.mp3","target":"message"}
+	「はい、ここはグリーン・ウッド」
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_1"}
+//05_fa_giulio_3_1_1_0_0_0_0.png
+@@message{"faceFile":"","label":"ジュリオ","voiceFile":"giulio_0684_phone.mp3","target":"message"}
+	「ジャン、さん……
+	　お疲れ様です、あの、俺、です……
+	　定時報告、を……」
+
+@@message{"faceFile":"01_fa_gian_2_1_1_4_5_2_0.png","label":"ジャン","voiceFile":"gian_3963.mp3","target":"message"}
+	「ジュリオ！　おお、もう、５時か。はやっ。
+	　お疲れちゃーん」
+
+//05_fa_giulio_2_1_1_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジュリオ","voiceFile":"giulio_0685_phone.mp3","target":"message"}
+	「は、はい。報告、します。
+	　今日は、アップルトン通り３番から５番までの、
+	　協力市民の店舗に、顔を出して回りました……」
+
+@@message{"target":"message"}
+	最近のジュリオは、じみーに忙しい。
+	俺が、新しいシノギを預けたからだ。
+
+@@message{"target":"message"}
+	ＧＤとの講和後、ジュリオのソルダートとしての仕事
+	は明らかに減った。更に、俺が出張に出る予定もない
+	から護衛任務もほとんどない――。
+
+@@message{"target":"message"}
+	役員会の連中が――
+	あらかたボンドーネのジジイの思惑なんだろうが――
+	ジュリオを役員に昇格させたがってる。
+
+@@message{"target":"message"}
+	ジジイの将来的な引退、それとボンドーネ家の
+	跡継ぎだから、ってハナシだけど……。
+
+@@message{"target":"message"}
+	実利としてはＣＲ：５幹部会の弱体化と役員会の
+	発言力の強化をいっぺんに、ってトコだろう。
+
+@@message{"target":"message"}
+	立場を知ってか、ジュリオは表立っては嫌とは
+	言わないが、それを厭っているのは、表情から
+	間違いなかった。
+
+@@message{"target":"message"}
+	で、カポの俺にできることといえば──。
+
+@@message{"target":"message"}
+	それは、ジュリオに“ふつーのヤクザ”のシノギを
+	回すことだった。
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_6_0_0.png","label":"ジャン","voiceFile":"gian_3964.mp3","target":"message"}
+	「慣れねー仕事で苦労かけるわね」
+
+//05_fa_giulio_2_1_0_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジュリオ","voiceFile":"giulio_0686_phone.mp3","target":"message"}
+	「いえ、俺、だいぶ……慣れてきました。
+	　ジャンさんの……お役に立ちたいです」
+
+@@message{"faceFile":"01_fa_gian_1_1_10_1_3_0_0.png","label":"ジャン","voiceFile":"gian_3965.mp3","target":"message"}
+	「オホホ。よくってよ。
+	　で、今日はどうだった？」
+
+//;塵代＝ちりだい
+//05_fa_giulio_3_1_1_0_0_0_0.png
+@@message{"faceFile":"","label":"ジュリオ","voiceFile":"giulio_0687_phone.mp3","target":"message"}
+	「あ、は、はい。どこの店舗も、快く、塵代を──
+	　支払ってくれました」
+
+@@message{"target":"message"}
+	ジュリオに預けたのは、イヴァンと相談して分けた、
+	ダウンタウンの一角だ。
+
+@@message{"target":"message"}
+	居住区に近い“まあまあ御上品”な地区。
+	ストリートの見回りと、塵代集めを、あの大金持ちの
+	ボンボンにやらせてみているワケだ。
+
+@@message{"target":"message"}
+	戸惑いながらもジュリオは、毎日必ずシマに出て、
+	貪欲にヤクザのシノギを覚えていっている。
+
+//05_fa_giulio_1_1_1_0_0.png
+@@message{"faceFile":"","label":"ジュリオ","voiceFile":"giulio_0688_phone.mp3","target":"message"}
+	「最近、変わったことはないか訊ねて回りましたが──
+	　特に、目立った情報はありませんでした。
+	　余所者の出入りなども」
+
+@@message{"faceFile":"01_fa_gian_2_1_12_0_0_0_0.png","label":"ジャン","voiceFile":"gian_3966.mp3","target":"message"}
+	「そっか。ケンカとか揉め事はなかったけ？」
+
+//05_fa_giulio_2_1_1_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジュリオ","voiceFile":"giulio_0689_phone.mp3","target":"message"}
+	「はい、先週水曜の夜の、酔っぱらい同士の喧嘩以降、
+	　特に目立った事件はありません──」
+
+@@message{"target":"message"}
+	あの地区の人間は、殆どの人間がジュリオを知らない
+	──知っている人間は、ジュリオがシマを持った５秒
+	後に逃げ出した──ので、たいへん平和だ。
+
+//05_fa_giulio_2_1_1_0_3_0_0_0.png
+@@message{"faceFile":"","label":"ジュリオ","voiceFile":"giulio_0690_phone.mp3","target":"message"}
+	「あ、あの──雑貨屋で、クッキーを……
+	　もらいました。持って、帰ります」
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_3_0_0.png","label":"ジャン","voiceFile":"gian_3967.mp3","target":"message"}
+	「え？　別に、その場で食っちゃって──そうだな。
+	　もらおっかな。
+	　でも、食いたくなったら、お前、食えよ？」
+
+//05_fa_giulio_2_1_0_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジュリオ","voiceFile":"giulio_0691_phone.mp3","target":"message"}
+	「はい──」
+
+@@message{"target":"message"}
+	ジュリオはまだ少し話し足りなそうだが、よーするに、
+	目立った問題はないってコトらしい。
+	これがイヴァンなら……
+
+//≪AC風味≫
+@@message{"target":"message"}
+	≪異常ねえ、クソみてえにふつー≫
+	≪そっか～≫
+	のやり取りで終わるトコだ。
+
+//05_fa_giulio_3_1_1_0_1_0_0.png
+@@message{"faceFile":"","label":"ジュリオ","voiceFile":"giulio_0692_phone.mp3","target":"message"}
+	「……あ、すみません、長々と──
+	　これで、今日の報告を、終わります」
+
+@@message{"faceFile":"01_fa_gian_1_1_1_5_0_0_0.png","label":"ジャン","voiceFile":"gian_3968.mp3","target":"message"}
+	「──ご苦労さん。そんじゃ、また明日な」
+
+//;ＳＥ　電話切る、チン
+
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	我らがＣＲ：５、幹部の人数はまだ定員割れの４人の
+	ままだが──。
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_Oku1"}
+	そしてみんなして、やけに忙しい日々だが──。
+
+@@message{"target":"message"}
+	新米カポの元、今日もデイバンの街と仕事をきちんと
+	回せている。
+	……んじゃないかな。自画自賛。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+// →[as04_ivan_004:]
+@@sestop{}
+// END

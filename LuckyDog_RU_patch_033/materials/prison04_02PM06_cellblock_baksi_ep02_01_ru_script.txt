@@ -1,0 +1,226 @@
+//シーンID[ prison04_02PM06_cellblock_baksi_ep02_01 ]
+
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+//;画面・演出は共通ルートから引き続き
+//;※＠↓　バクシー編
+//;～　一般囚人として潜入しているバクシーの手下とジャンが
+//;偶然遭遇し、追い払われるシーンです。
+//;～　この運び屋が、バクシー覚醒時に飲み込んでいた弾と部品を渡します
+//;運び屋は末期の胃がん患者、家族へのカネと引き換えに死の任務に。
+//;＠最初は、ジャンの移動先選択シーンから始まります。
+//;～フツーの移動で、ジャンが行き先を吟味するシーンから……
+//;背景:刑務所/運動場（昼）
+// ▼BG：画像コマンド
+@@message{"target":"message"}
+	Так-так…
+	Не стоит долго торчать
+	на одном месте —
+
+@@message{"target":"message"}
+	мигом привлечёшь к себе
+	внимание надзирателей,
+	стукачей и бандитов.
+
+@@se{"playCount":0,"ambient":true,"id":"Gian_Step","volume":0.8,"file":"SE_Footstep_0013.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@message{"target":"message"}
+	Делаю вид, будто мне
+	дали поручение,
+	и иду к тюремному корпусу…
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Step"}
+//;運び屋:胃がんと飲み込んだ銃弾による苦痛で、生気がない
+@@message{"faceFile":"","label":"Заключённый 53","voiceFile":"","target":"message"}
+	«…Ух… у-у… гх…
+	гх-х…»
+
+@@message{"target":"message"}
+	Какой-то мужик —
+	в грязной робе
+	незнакомого покроя…
+
+@@message{"target":"message"}
+	Один-одинёшенек.
+	Скорчился в конце
+	сырого коридора.
+
+@@message{"target":"message"}
+	Хм… Живот,
+	что ли, прихватило?
+
+@@message{"target":"message"}
+	После той заварухи
+	его, видать, припёрли
+	в Мэдисон из какой-то
+
+@@message{"target":"message"}
+	захудалой тюряги
+	или изолятора…
+	Грязный, забитый.
+
+@@message{"target":"message"}
+	На вид — не блатной,
+	просто штатский.
+
+@@message{"target":"message"}
+	Таких тут полным-полно.
+	И всё-таки…
+
+//;↓発作的な激痛
+@@message{"faceFile":"","label":"Заключённый 53","voiceFile":"","target":"message"}
+	«…гх…! Б-бхе…
+	гх, кха…»
+
+@@se{"playCount":0,"ambient":false,"id":"bicya1","volume":0.5,"file":"SE_A5_13418.mp3"}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"target":"message"}
+	…Нет, на отравление
+	тухлой едой
+	это не похоже.
+
+@@message{"target":"message"}
+	Он так и сидел,
+	скрючившись, —
+	его колотило
+
+@@message{"target":"message"}
+	мелкой дрожью,
+	и видно это было
+	даже сквозь робу.
+
+@@soundfade{"time":500,"volume":0,"target":"bicya1"}
+	Зажимает рот…
+	И сквозь грязные пальцы
+	сочится тягучая
+
+@@message{"target":"message"}
+	желудочная жижа,
+	а он только стонет.
+	…Ну и дела.
+
+@@message{"target":"message"}
+	Похоже на тяжёлое
+	пищевое отравление.
+
+@@message{"target":"message"}
+	…Умнее всего —
+	пройти мимо.
+
+@@message{"target":"message"}
+	…Если он тут помрёт,
+	выйдет морока: набегут
+	надзиратели, и этот
+
+@@message{"target":"message"}
+	коридор надолго
+	перекроют.
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_4_0_0_0.png","label":"Джан","voiceFile":"gian_0460.mp3","target":"message"}
+	«…Ладно, чёрт с тобой.
+	Эй, ты. Слышишь?»
+
+@@message{"target":"message"}
+	Обхожу его, чтобы
+	заглянуть в лицо,
+	и окликаю.
+
+@@message{"target":"message"}
+	…Связываться неохота.
+	Но если отправить его
+	в лазарет —
+
+@@message{"target":"message"}
+	и дело с концом:
+	больше смотреть
+	на это не придётся.
+
+@@message{"faceFile":"01_fa_gian_2_0_1_0_6_0_0.png","label":"Джан","voiceFile":"gian_0461.mp3","target":"message"}
+	«Ты чего? Живот прихватило?
+	Эй, да ты весь зелёный, если не синий…
+	Ты в порядке вообще?»
+
+@@message{"faceFile":"","label":"Заключённый 53","voiceFile":"","target":"message"}
+	«Гх… т-ты…? А, а…
+	Ты… ты…
+	…гх, кха-а-а…»
+
+@@message{"faceFile":"01_fa_gian_3_0_4_0_1_1_0.png","label":"Джан","voiceFile":"gian_0462.mp3","target":"message"}
+	«Может, медика позвать? Эй, слышишь?
+	У тебя рожа такая, будто вот-вот
+	дуба дашь, знаешь ли».
+
+//;↓ジャンが仲間（ＧＤ）ではないと気づいて
+@@message{"faceFile":"","label":"Заключённый 53","voiceFile":"","target":"message"}
+	«У… у-у…! Не под-ходи…
+	Не трогай меня…
+	Тебе-то какое дело… у-у…»
+
+@@message{"target":"message"}
+	Этот полуживой тип
+	простонал мне, в общем-то,
+	чистую правду —
+
+@@message{"target":"message"}
+	и, цепляясь за стену,
+	кое-как поднялся
+	на ноги.
+
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"taoreru1","volume":0.75,"file":"SE_B3_03119.mp3"}
+@@message{"faceFile":"","label":"Заключённый 53","voiceFile":"","target":"message"}
+	«У… гх, кха-а…!
+	А, а…!»
+
+@@soundfade{"time":500,"volume":0,"target":"taoreru1"}
+@@se{"playCount":0,"ambient":false,"id":"sasaeru1","volume":1,"file":"SE_LF_0013.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"01_fa_gian_2_0_1_2_1_2_0.png","label":"Джан","voiceFile":"gian_0463.mp3","target":"message"}
+	«Эй, осторожно, ты чего!
+	Да ты ж на ногах не стоишь!
+	Что ты вообще делаешь…»
+
+@@soundfade{"time":500,"volume":0,"target":"sasaeru1"}
+@@message{"target":"message"}
+	Он приподнялся —
+	и от боли в руках
+	у него свело мышцы.
+
+@@message{"target":"message"}
+	Тело сразу обмякло.
+
+@@message{"target":"message"}
+	Он едва не треснулся
+	подбородком о бетон —
+	я успел подхватить
+
+@@message{"target":"message"}
+	и потянуть вверх.
+	И в этот момент…
+
+@@soundfade{"volume":0,"time":1000}
+	…Проклятье, влип…
+	Я так таращился на этого
+	доходягу с его хворью,
+
+@@message{"target":"message"}
+	что проморгал их.
+	Тех, кто подошёл.
+
+@@message{"target":"message"}
+	А когда заметил,
+	было уже поздно.
+
+// →[prison04_02PM06_cellblock_baksi_ep02_02:]
+@@sestop{}
+// END

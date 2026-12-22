@@ -1,0 +1,15 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"global":false,"randomFlg":false,"parameter":{"DebugIDView":"rockwell03_03dianapalace09_b01"}}
+// ☆パラメタ操作
+@@params{"global":false,"randomFlg":false,"parameter":{"Count_CR5":"+1"}}
+// ▼ラッキー値変動
+@@params{"global":false,"randomFlg":false,"parameter":{"LuckyPoint":"+10"}}
+@@call{"id":"__LuckyProcess","clearAfter":false}
+// ▼▼[rockwell03_03dianapalace09_b01]のシーン呼び出し
+@@call{"id":"__rockwell03_03dianapalace09_b01","clearAfter":false}
+// ▽選択肢
+@@select{}
+@@selectlabel{"label":"Надоело ведь","call":"__rockwell03_03dianapalace09_b01_a01_CTRL"}
+@@selectlabel{"label":"Бросать","call":"__rockwell03_03dianapalace09_b01_b01_CTRL"}
+@@endselect

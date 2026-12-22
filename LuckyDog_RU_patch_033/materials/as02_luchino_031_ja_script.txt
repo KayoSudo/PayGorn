@@ -1,0 +1,215 @@
+//シーンID[ as02_luchino_031 ]
+
+//;ＳＥ　電話のベル
+
+@@se{"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3","ambient":true,"playCount":0}
+@@screeneffect{"type":"shake","y":8,"time":250,"x":8}
+@@image{"y":-14,"file":"BG10_03_04.png","flipX":false,"target":"back"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+	突然、鳴り響く電話のベル。
+
+@@message{"target":"message"}
+	そのけたたましさに、ルキーノが、ハッと目と意識を
+	盗まれ──。
+
+@@message{"target":"message"}
+	俺は、咄嗟にルキーノへと飛びついた。
+
+@@soundfade{"time":1500,"volume":0.3,"target":"Phone_Bell1"}
+@@se{"id":"Gaba1","volume":1,"file":"SE_LF_0015.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"Gaba1"}
+@@message{"faceFile":"01_fa_gian_2_1_2_1_1_2_0.png","label":"ジャン","voiceFile":"gian_3568.mp3","target":"message"}
+	「うあぁぁぁ！！」
+
+//;ＳＥ　拳銃を奪う
+
+@@se{"id":"Ubau1","volume":1,"file":"SE_LF_0014.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake","y":12,"time":250,"x":12}
+	全身の力で、ルキーノの拳銃をもぎ取る。
+
+@@soundfade{"time":250,"volume":0,"target":"Ubau1"}
+	虚を突かれ、銃を奪われたルキーノが、反射的に俺へ
+	と顔を向けた。
+
+//;ＳＥ　殴る
+
+@@se{"id":"Punch1","volume":1,"file":"SE_Action_0007.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":100,"preTime":100,"color":4076863487}
+@@soundfade{"time":1500,"volume":0,"target":"Punch1"}
+	その横っ面を、銃を持っていない方の拳で思い切り殴
+	り倒す──遠慮なんかしねえ！
+
+@@message{"faceFile":"04_fa_luchino_4_1_6_2_4_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0644.mp3","target":"message"}
+	「ぐっ！……」
+
+@@message{"faceFile":"01_fa_gian_2_1_6_1_7_2_0.png","label":"ジャン","voiceFile":"gian_3569.mp3","target":"message"}
+	「この、ばっかやろうが……
+	　自殺なんか、っ……！」
+
+@@message{"target":"message"}
+	奪い取った銃の重さに、震えが来る。
+	くそ！　もう泣きそうだってばよ！
+
+@@message{"target":"message"}
+	取り上げたブローニングを、自分のベルトの背中に差
+	し、ルキーノから遠ざけた。
+
+@@message{"faceFile":"01_fa_gian_3_1_6_0_5_1_0.png","label":"ジャン","voiceFile":"gian_3570.mp3","target":"message"}
+	「いつまで自分の殻ん中に閉じこもってんだ！
+	　しっかりしやがれ、バカライオン！！」
+
+@@message{"target":"message"}
+	怒鳴られたルキーノは、いま目が覚めたように、さっ
+	きとは違う動揺を顔に浮かべた。
+
+@@message{"faceFile":"04_fa_luchino_4_1_0_4_3_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0645.mp3","target":"message"}
+	「俺は……今……？」
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_1_0.png","label":"ジャン","voiceFile":"gian_3571.mp3","target":"message"}
+	「目ぇ覚ましたか！？」
+
+@@message{"target":"message"}
+	俺の顔と、己の手の間で視線を彷徨わせる様子からは、
+	もう自殺しそうな気配はない。
+
+@@soundfade{"time":1000,"volume":1,"target":"Phone_Bell1"}
+	──俺の吐く、荒い息の音を掻き消すようにまだ電話
+	のベルが鳴り続けている。
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"id":"Juwaki1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Juwaki1"}
+	──ルキーノから目を離さないまま、机の向こうに回
+	り込んで受話器を取る。
+
+@@message{"target":"message"}
+	こんな時間に、まさか何か緊急の──？
+
+@@sound{"file":"BGM_02.mp3","volume":1}
+//06_fa_ivan_2_1_2_0_0_1_0_0.png
+@@message{"faceFile":"","label":"イヴァン","voiceFile":"ivan_0572_phone.mp3","target":"message"}
+	「ファックファックファックファックファーック！！」
+
+//06_fa_ivan_3_1_1_0_3_1_0.png
+@@message{"faceFile":"","label":"イヴァン","voiceFile":"ivan_0573_phone.mp3","target":"message"}
+	「この野郎、さっさと出ねえかボケ！
+	　いつまで待たせんだこの駄眼鏡！」
+
+@@message{"faceFile":"01_fa_gian_2_1_3_1_5_2_0.png","label":"ジャン","voiceFile":"gian_3572.mp3","target":"message"}
+	「…………え？」
+
+//06_fa_ivan_1_1_2_0_1_0.png
+@@message{"faceFile":"","label":"イヴァン","voiceFile":"ivan_0574_phone.mp3","target":"message"}
+	「アァ？　どうしたベルナルド、なんか言えやファック！」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_3573.mp3","target":"message"}
+	「……俺の部屋なんだけど」
+
+//06_fa_ivan_1_1_2_1_0_1.png
+@@message{"faceFile":"","label":"イヴァン","voiceFile":"ivan_0575_phone.mp3","target":"message"}
+	「いっ、ジャン！？」
+
+@@message{"faceFile":"01_fa_gian_1_1_1_1_2_0_0.png","label":"ジャン","voiceFile":"gian_3574.mp3","target":"message"}
+	「……あなたのカポ、ジャンカルロです」
+
+@@message{"target":"message"}
+	ソファーで呆然としたままのルキーノから目を離さな
+	いまま、会話を続ける。
+
+//06_fa_ivan_1_1_0_0_1_1.png
+@@message{"faceFile":"","label":"イヴァン","voiceFile":"ivan_0576_phone.mp3","target":"message"}
+	「お、おう。……なんだよ、急に出てっちまって、
+	　いったい、いつ帰ったんだよ？」
+
+@@message{"faceFile":"01_fa_gian_1_1_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_3575.mp3","target":"message"}
+	「さっき」
+
+//06_fa_ivan_1_1_0_0_0_1.png
+@@message{"faceFile":"","label":"イヴァン","voiceFile":"ivan_0577_phone.mp3","target":"message"}
+	「…………おかえり」
+
+@@message{"faceFile":"01_fa_gian_1_1_4_5_2_0_0.png","label":"ジャン","voiceFile":"gian_3576.mp3","target":"message"}
+	「そんで？」
+
+//06_fa_ivan_4_1_3_1_3_1_0.png
+@@message{"faceFile":"","label":"イヴァン","voiceFile":"ivan_0578_phone.mp3","target":"message"}
+	「クソ、内線のダイアル間違えたクソ……。
+	　てめえんとこの番号紛らわしいんだよ、変えろボケ」
+
+@@message{"target":"message"}
+	間違い電話かよ！
+	なんて、なんてタイミングで、イヴァンの奴──。
+
+@@message{"faceFile":"01_fa_gian_3_1_0_4_1_0_0.png","label":"ジャン","voiceFile":"gian_3577.mp3","target":"message"}
+	「ハハ……ハハ……！
+	　グラーチェミリオーネ！　イヴァン！！」
+
+//06_fa_ivan_3_1_6_1_1_1_0.png
+@@message{"faceFile":"","label":"イヴァン","voiceFile":"ivan_0579_phone.mp3","target":"message"}
+	「ハアア！？」
+
+@@message{"faceFile":"01_fa_gian_2_1_7_4_3_0_0.png","label":"ジャン","voiceFile":"gian_3578.mp3","target":"message"}
+	「最高だぜ本当、お前。ハハハ……
+	　もう俺、何でもしてあげちゃいたい気分！
+	　ハハ……！」
+
+@@message{"target":"message"}
+	俺は盛大に笑いながら、ルキーノのブローニングを机
+	の引き出しに放り込み、鍵を掛けた。
+
+@@message{"target":"message"}
+	ルキーノはソファで、こっちを見てまばたきしてる。
+	潤んでた目を誤魔化すつもりで、ウィンクしてやる。
+
+@@message{"target":"message"}
+	ついでに、電話の向こうのイヴァンにも投げキッス。
+
+@@message{"faceFile":"01_fa_gian_1_1_1_5_0_0_0.png","label":"ジャン","voiceFile":"gian_3579.mp3","target":"message"}
+	「ステキよイヴァンちゃん、チュ」
+
+//06_fa_ivan_2_1_0_3_0_1_0_0.png
+@@message{"faceFile":"","label":"イヴァン","voiceFile":"ivan_0580_phone.mp3","target":"message"}
+	「んあ！？
+	　訳わからんわ、キモい！　ファッキン！」
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_3580.mp3","target":"message"}
+	「……いいから受け取れ、俺の感謝の気持ち」
+
+@@message{"target":"message"}
+	ルキーノから目を離さないまま言ったら、ルキーノは、
+	何か恥じるように、視線をゆらがせた。
+
+@@message{"target":"message"}
+	ああ、少しは、まともな意識が戻ってきてるみてえだ
+	な──アホライオン。
+
+//06_fa_ivan_2_1_3_0_2_1_0_0.png
+@@message{"faceFile":"","label":"イヴァン","voiceFile":"ivan_0581_phone.mp3","target":"message"}
+	「──……。まあいいや。だったらよ、帳簿の
+	　チェック手伝ってくれや。
+	　どうせヒマだろ。それとも忙しいか？」
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_1_0_0.png","label":"ジャン","voiceFile":"gian_3581.mp3","target":"message"}
+	「忙しくはねーけど……」
+
+//06_fa_ivan_3_1_1_1_2_0_0.png
+@@message{"faceFile":"","label":"イヴァン","voiceFile":"ivan_0582_phone.mp3","target":"message"}
+	「決まりだ。外にゃ出られねーし、書類仕事ばっかり
+	　溜まってよ……。あーもー、やってられっか！
+	　良いか、今から行くからな！？　寝てんなよ！？」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_3582.mp3","target":"message"}
+	「ああ、ウン……」
+
+// →[as02_luchino_032:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png","reverse":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

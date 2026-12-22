@@ -1,0 +1,211 @@
+//シーンID[ prison01_02PM06_guard_ep02 ]
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	塀の外、デイバンや組の様子も気になったが……。
+	とにかく今は、このクソッタレたムショの中の有様が
+	いったいどうなってるのかを知りたかった。
+
+@@message{"target":"message"}
+	とにかく、情報がほしい。
+	それを手に入れるには……新しくブチ込まれた新人か、
+	あるいは看守のセンセイ方か。
+
+@@message{"target":"message"}
+	後者の場合、オハナシ聞かせてくださいよ、とおねだ
+	りしても無駄。それどころか懲罰房行きだ。
+	看守の方もヘタに囚人と接触したのがバレるとクビ。
+
+@@message{"target":"message"}
+	変化球のひとつもなげてみせますか……。
+
+@@message{"target":"message"}
+	俺は、看守たちが定時の見回りや施錠などの仕事を終
+	えて控え室に戻る、そのスキを狙って……相手を探す。
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0013.mp3"}
+//;背景:刑務所/中央通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_08_01.png","y":-28,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+	見回りや施錠、監視の時は看守は数人で一組になって
+	行動するから話しかけたりするチャンスはない。
+	一人の相手を見つける必要がある……。と……。
+
+@@soundfade{"time":2000,"volume":0,"target":"GianStep1"}
+	……いた。
+	騒ぎを起こした囚人でもいたのか、地下の懲罰房や
+	病人を入れる独居房のある階段――
+
+@@message{"target":"message"}
+	そこを上がってきた、不機嫌そうなツラの看守には
+	見覚えがあった。
+	このマジソン刑務所ではそこそこ古株の看守――
+
+@@message{"target":"message"}
+	囚人をいじめたり持ち物を取り上げたりしている
+	ようなクズだったが……。
+	今は、このクソッタレが好都合だった。
+
+//;SE:コンクリの階段をあがる
+@@message{"faceFile":"01_fa_gian_2_0_4_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0162.mp3","target":"message"}
+	「ああ、看守さん。ちょうどよかった」
+
+@@message{"faceFile":"","label":"看守13","voiceFile":"","target":"message"}
+	「ん？　なんだ、てめえか。トマト野郎」
+
+@@message{"target":"message"}
+	俺が何度も脱獄したせいで、始末書どころか懲戒を
+	くらっていたであろう古株看守は、この俺――
+	ラッキードッグの顔を見るなり、ペッとツバを吐く。
+
+@@message{"faceFile":"01_fa_gian_2_0_0_3_6_0_0.png","label":"ジャン","voiceFile":"gian_0163.mp3","target":"message"}
+	「あのー、あっちの階にいた看守さんから預かりモン、
+	　してきまして。
+	　前に借りてた煙草、返すそうです」
+
+@@message{"target":"message"}
+	もちろん、真っ赤なウソ。
+	俺は、泣きたくなるような気分で貴重品の煙草、
+	シャバの煙草を一箱まるごと手のひらに乗せて――
+
+@@message{"faceFile":"","label":"看守13","voiceFile":"","target":"message"}
+	「ん？　ああ、そうかそうか」
+
+@@se{"playCount":0,"ambient":false,"id":"sasidasu1","volume":1,"file":"SE_Apparel_0006.mp3"}
+	……このクソッタレ看守に差し出す。
+	こいつは、なにか思い出したようにうなずくと煙草を
+	受け取り、そのままポケットへ。
+
+@@soundfade{"time":500,"volume":0,"target":"sasidasu1"}
+	たぶん、俺が別の看守と間違えてると思い込んだまま
+	誰かの煙草を素知らぬ顔でパクったワケだ。
+	まあ、こっちは計画通り。
+
+@@se{"playCount":0,"ambient":false,"id":"hi","volume":1,"file":"SE_A5_09267.mp3"}
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1000,"volume":0,"target":"hi"}
+@@image{"file":"BG01_08_01.png","y":-28,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	俺は貴重なマッチまで燃やして、このクソッタレに
+	火を。
+	そいつはつまらなそうにタバコをふかすと、
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_3_0_0_0.png","label":"ジャン","voiceFile":"gian_0164.mp3","target":"message"}
+	「なんか、新入りさんが夜中に来たじゃないですか。
+	　他の房のヤツらが騒いじゃって」
+
+@@message{"faceFile":"","label":"看守13","voiceFile":"","target":"message"}
+	「ふん、動物園の猿と変わらんな。貴様らなんぞ」
+
+@@message{"target":"message"}
+	そいつは、まだ半分も吸っていない煙草を床に捨てる
+	とそいつを……。
+
+@@message{"faceFile":"","label":"看守13","voiceFile":"","target":"message"}
+	「拾えよ。どうした、シケモク拾いの乞食野郎」
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_down1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Gian_down1"}
+@@effect{"wait":true,"patterns":[{"time":500,"params":{"$y":-28,"$x":0},"pattern":"move"}],"id":"UC_GianDown","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"back"}
+@@message{"target":"message"}
+	ムカッときたが、俺はそれを隠したままこの野郎の
+	足元に身をかがめ、汚え吸殻に手を……。
+
+@@sestop{"id":"Gian_down1"}
+@@se{"playCount":0,"ambient":false,"id":"Gurad_fumu1","volume":1,"file":"SE_Footstep_0047.mp3"}
+@@colorflush{"color":3137339391,"time":100,"postTime":150,"preTime":50}
+@@message{"target":"message"}
+	その途端、看守の靴が吸殻を踏みにじっていた。
+
+@@soundfade{"time":250,"volume":0,"target":"Gurad_fumu1"}
+@@message{"label":"看守13","target":"message"}
+	「ザマアねえなあ、おい？
+	　シャバじゃ肩で風切って偉そうにしてたマフィアがよ。
+	　ん？　なんだ文句でもあんのか？」
+
+@@message{"target":"message"}
+	俺はうつむいて……その看守のツラを見ないように
+	することくらいしかできなかった。
+	……くそ、ネタ拾いのつもりがとんだブタ札だ。
+
+@@message{"faceFile":"","label":"看守13","voiceFile":"","target":"message"}
+	「てめえらにはドブの中がお似合いだぜイタ公が。
+	　いままでは、この中でも囚人集めて偉そうにしてや
+	　がったが……それも終わりだな、ワンコロ」
+
+@@message{"target":"message"}
+	……？　なんか、この野郎。
+	俺をいびるネタを持ってる臭いがするな……。
+
+@@message{"target":"message"}
+	俺は――思い切って卑屈なツラと声を作って、
+
+@@message{"faceFile":"01_fa_gian_2_0_10_4_6_2_0.png","label":"ジャン","voiceFile":"gian_0165.mp3","target":"message"}
+	「おわり、って……そりゃ、どういう……」
+
+@@message{"target":"message"}
+	すがるような、恐怖の色の演技はできたか……？
+
+@@message{"faceFile":"","label":"看守13","voiceFile":"","target":"message"}
+	「なんだまだ知らねえのか。ぼんくらが。
+	　数日中にな、てめえらと仲良しのギャング、ＧＤと
+	　かいう組の囚人どもが何百人もここにブチ込まれる」
+
+@@message{"faceFile":"","label":"看守13","voiceFile":"","target":"message"}
+	「そうなりゃおまえらマカロニ野郎なんざ、なあ？
+	　まあ、せいぜいかわいがってもらえよ？」
+
+@@se{"playCount":0,"ambient":true,"id":"Guard_Step1","volume":1,"file":"SE_Footstep_0027.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"Guard_Step1"}
+@@message{"target":"message"}
+	その看守は肩を揺らせて笑うと……行ってしまう。
+	俺は、屈辱と絶望に押しつぶされた風で、その場で
+	うずくまって……うずくまったままで、いる。
+
+@@message{"target":"message"}
+	……あぶね。
+	あの野郎、角を曲がる瞬間、こっちをチラ見して
+	いきやがった。演技を続けて大正解。
+
+@@sestop{"id":"Gian_down1"}
+	…………さて。
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Up1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@effect{"wait":true,"patterns":[{"time":500,"params":{"$y":14,"$x":0},"pattern":"move"}],"id":"UC_GianUp","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"back"}
+	あの野郎の言っていたことが本当かどうかは、分から
+	ない。もしかしたら俺をビビらせるためのでっち上げ
+	の可能性もある、が……。
+
+@@message{"target":"message"}
+	あの看守のハナシを、でたらめだと笑い飛ばせれば楽だ。
+	だが……現状、ガラリと変わったムショの空気、そして
+	体制を見ると――
+
+@@soundfade{"time":250,"volume":0,"target":"Gian_Up1"}
+	……どんな最悪が起こっても不思議はない。
+
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	――おっと、まずい。そろそろ食堂の仕事に戻らないと。
+	どんな最悪が来るかはわからないが、ホールマンの仕事
+	を失ったりしたらそれこそサイアクだった。
+
+//;SE:ジャンの足音
+//;ここまで
+// →[prison01_03Night:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

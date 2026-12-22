@@ -1,0 +1,128 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@endif
+//△△△△△
+
+@@sound{"volume":0,"file":"BGM_bad14.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@message{"target":"message"}
+	…………。
+
+@@message{"target":"message"}
+	……ああ、これは――
+
+@@message{"target":"message"}
+	…………夢をみているな、そう思った。
+	……真っ暗闇の中で、遠く、野郎どもの怒声が聞こえる。
+	……これは――昔の……ああ、チョイ前のこと……。
+
+@@message{"target":"message"}
+	……組に、ＣＲ：５に入って刺青を入れたばかりの頃の
+	ことを――夢に、みていた。
+	……真っ暗な中で、音が……記憶を、揺さぶってる。
+
+@@message{"target":"message"}
+	……そう、あれはまだ俺が二十歳になったばかりのこと。
+	……俺が経験した、初めてのマフィアの抗争、いわゆる、
+	……出入り――その、夢だった。
+
+//;SE:遠い罵声、殴られる音
+
+@@message{"target":"message"}
+	……俺は――
+	ガキのケンカと、つまらないコミックのオチみたいな
+	殺ししか経験の無かった俺は――
+
+@@message{"target":"message"}
+	……ビビりまくってた、何がなんだかわからなくなる
+	くらい恐ろしくて、ただ、ブルってて……。
+	……夢だとわかっていても、恐ろしかった。
+
+@@message{"target":"message"}
+	……目覚められない程に、恐ろしい夢。
+	……いや、夢じゃない……ほぼ最悪の、記憶……だ。
+	……そいつが、暗闇の中で俺を捕まえていた。
+
+//;SE:罵声、車のトランク
+
+@@se{"playCount":0,"ambient":false,"id":"Trunk_Close01","volume":1,"file":"SE_Vehicle_0024.mp3"}
+	……相手はＧＤだったか、それともほかのギャングか、
+	もう今は覚えていない。
+	俺は、ぶっ殺される手前まで袋叩きにされて――
+
+@@soundfade{"time":250,"volume":0,"target":"Trunk_Close01"}
+//;SE:車のトランク　金属扉
+//;※　このあたりで　ジャンの悪夢ＥＶなの？
+//;↓フルボッコリンチのあと
+@@image{"file":"bad_ev012_prison00_prologue15.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……そこは狭くて、固くて、恐ろしくて――
+
+@@message{"target":"message"}
+	……俺は、ブチのめされて抗うこともできないまま
+	手足を縛られ、鉄錆と廃油の腐った臭いが充満した
+	車のトランクに放り込まれ、そして…………。
+
+@@message{"target":"message"}
+	……声を出せないよう口にボロ布を巻きつけられ、
+	縛られた手足は激痛と痺れでまともに動かせない。
+	目を開いても、何も変わらない……暗闇。
+
+@@message{"target":"message"}
+	俺は息もできず、身動きもできない暗闇の中で、ただ
+	うめいて、もがいて……暗くて、固くて、狭い――
+	最悪の棺桶の中で、ただ、恐怖だけを感じたまま。
+
+//;↓リンチ、監禁の恐怖
+
+@@se{"playCount":0,"ambient":false,"id":"GateOpen_prison00_prologue13","volume":0,"file":"SE_A6_28697.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"GateOpen_prison00_prologue13"}
+@@message{"target":"message"}
+	命乞いの声すら出せない苦痛、恐怖。最悪の現実。
+	このまま廃車ごと運河に突き落とされるのか、火を
+	着けられるのか、プレス機で潰されるのか――
+
+@@message{"target":"message"}
+	あるいは…………。
+
+@@message{"target":"message"}
+	………………ずっと、このまま――――
+
+//;↓このあたりから、悪夢でうなされている雰囲気でお願い致します
+@@message{"label":"ジャン","voiceFile":"gian_0050.mp3","target":"message"}
+	「……っ！　う、ぅ……くぅう…………！」
+
+@@message{"target":"message"}
+	……そうしたら、すんでのところで誰かが俺を――
+
+@@se{"playCount":0,"ambient":false,"id":"TrunkOpen","volume":0.5,"file":"SE_Vehicle_0021.mp3"}
+@@image{"file":"bad_ev012_prison00_prologue15.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+	……ああ、そうだった。
+	……確かあの時は、たまたま俺は――――
+
+@@soundfade{"time":500,"volume":0,"target":"TrunkOpen"}
+//;EVここまで▲▲▲
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

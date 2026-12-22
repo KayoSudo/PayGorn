@@ -1,0 +1,204 @@
+//シーンID[ rockwell03_03dianapalace03 ]
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"BG02_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+//;背景:ロックウェル/ダイアナパレス/最上階ラウンジ
+@@message{"faceFile":"32_fa_colombi_0_0_0_0_0.png","label":"コロンビ","voiceFile":"colombi_0007.mp3","target":"message"}
+	「こちらも小僧の使いではないのでね。
+	　帳簿はドコそこにあります、はいそうですか――
+	　で、シカゴに戻るわけにはいかんのだ」
+
+@@message{"faceFile":"32_fa_colombi_0_0_0_1_0.png","label":"コロンビ","voiceFile":"colombi_0008.mp3","target":"message"}
+	「信用の問題、なんだよ。
+	　本当に帳簿を回収したのか、どうか。
+	　それだけでも確かめさせてもらうぞ、いいな」
+
+@@message{"faceFile":"12_fa_ethan_0_0_0_0.png","label":"イーサン","voiceFile":"ethan_0010.mp3","target":"message"}
+	「……なるほど。
+	　俺たちの稼業に“信用”などという言葉は似合わん。
+	　現物は百の約束に勝るからな」
+
+@@message{"target":"message"}
+	イーサンは、深い息を吐きながらそう言うと……。
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0011.mp3","target":"message"}
+	「ゴンザレスを始末した男が、もう、ロックウェルに戻っ
+	　てくるはずだ。
+	　回収した帳簿は、そいつが持ってくる……」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0012.mp3","target":"message"}
+	「余計な手間で、少し時間かかった。
+	　予定外の邪魔が続いて、な――」
+
+//;↓うしろぐらい。脱獄後の襲撃を指示
+@@message{"faceFile":"32_fa_colombi_0_0_0_1_0.png","label":"コロンビ","voiceFile":"colombi_0009.mp3","target":"message"}
+	「そ、それは……そっちの……スケジュールの問題で、
+	　こちらには関係ないだろう」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0013.mp3","target":"message"}
+	「もちろん、これはうちの仕切りのハナシだ。
+	　――そいつは、戻ったら俺のところにすぐ来る、はずだ。
+	　もしかしたら。もう、すぐ……」
+
+//;SE:エレベーターのチャイム
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"ele","volume":1,"file":"SE_ld1_00186.mp3"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	ここ最上階ラウンジと、エレベーターホールの辺りに
+	いたシカゴの男たちが、ざわっと動く。
+
+@@soundfade{"volume":0,"target":"ele"}
+@@message{"faceFile":"12_fa_ethan_0_0_0_0.png","label":"イーサン","voiceFile":"ethan_0014.mp3","target":"message"}
+	「……噂をすれば、だ――な。俺の子飼いが戻ってきた
+	　ようだ」
+
+@@message{"faceFile":"30_fa_ernest_0_0_0_0_0.png","label":"エルネスト","voiceFile":"ernest_0015.mp3","target":"message"}
+	「そいつはいい。ハナシが早くて助かるぜ――」
+
+//;SE:ガラガラガラ、とシャッター扉が開く
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"ele_door","volume":1,"file":"SE_Facilities_0007.mp3"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	ひどい音を立ててドアを開いた、旧式のエレベーター。
+	その鋼鉄の檻の中から現れたのは……。
+
+@@soundfade{"volume":0,"target":"ele_door"}
+@@message{"faceFile":"12_fa_ethan_0_1_0_2.png","label":"イーサン","voiceFile":"ethan_0015.mp3","target":"message"}
+	「……ぬ？　どういうことだ――」
+
+@@message{"target":"message"}
+	そこに現れた男たちを見て――
+	集まっていた男たちの中で、唯一……。
+	イーサンの表情だけが、険しくなった。
+
+@@message{"target":"message"}
+	エレベーターから現れ、絨毯の上を颯爽とした足取り
+	で進んできた、キザな仕立てのスーツを着た男は――
+
+@@message{"target":"message"}
+	ＧＤ幹部、デイヴィッド・オーウェン。
+
+//;SE:デイヴ足音
+
+@@se{"playCount":0,"ambient":false,"id":"step1","volume":1,"file":"SE_Footstep_0023.mp3"}
+	背後に数人の、彼の部下を残したまま。
+	ラウンジの只中まで進み、蝟集しているシカゴの男た
+	ちにさわやかな笑みで会釈し、そして。
+
+@@soundfade{"volume":0,"target":"step1"}
+@@message{"faceFile":"27_fa_dave_0_6_0_0_0_0.png","label":"デイヴ","voiceFile":"dave_0116.mp3","target":"message"}
+	「これはこれは！　誉れ高きお歴々！
+	　シカゴから遠路はるばる、ようこそロックウェルへ！
+	　大変お待たせ致しました」
+
+@@message{"target":"message"}
+	デイヴは、何かのステージ司会者のように――
+	自らのボス、イーサンにするよりも先に、居並ぶ
+	シカゴの男たちにお辞儀をする。
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0016.mp3","target":"message"}
+	「なんだ、おまえか……」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0017.mp3","target":"message"}
+	「バクシーはどうした？　まだ着かないのか？」
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"デイヴ","voiceFile":"dave_0117.mp3","target":"message"}
+	「ああ、バクシーでしたら――」
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"デイヴ","voiceFile":"dave_0118.mp3","target":"message"}
+	「今、私の部下たちが出迎えに行っています。
+	　すぐにでもあいつから帳簿を受け取って――
+	　ここにお届けに上がる手はずになっております」
+
+@@message{"faceFile":"31_fa_magro_0_1_0_1_0.png","label":"マーグロ","voiceFile":"magro_0007.mp3","target":"message"}
+	「……フン。おしゃべり野郎が来たと思ったら。
+	　まだ待たせる気かよ、おい」
+
+//;表向きはビジネスライクを装い続けるものの、
+//;遊びで来ているわけでは～から下っ端のデイヴ相手に
+//;ヤクザの本性がちょろっと
+@@message{"faceFile":"32_fa_colombi_0_0_0_1_0.png","label":"コロンビ","voiceFile":"colombi_0010.mp3","target":"message"}
+	「その“すぐ”というのは、いつのことかね？
+	　言葉遊びで引き伸ばす腹積もりなら、諦めたまえ。
+	　我々は遊びで来ているわけではないんだ」
+
+@@message{"faceFile":"30_fa_ernest_0_1_0_0_0.png","label":"エルネスト","voiceFile":"ernest_0016.mp3","target":"message"}
+	「コロンビの言うとおりだ。
+	　もっとも……この街では遊ぼうと思っても――
+	　なあ、おまえたち」
+
+@@message{"faceFile":"","label":"シカゴマフィア１","voiceFile":"","target":"message"}
+	「全くです、ボス」
+
+@@message{"faceFile":"","label":"シカゴマフィア２","voiceFile":"","target":"message"}
+	「賭場はそっちにありますけどねえ。
+	　仲間内で差し合っても喧嘩になるだけですぜ。
+	　カタギのカモか、オンナでもいてくれねえと」
+
+//;読み書き：ニューヨーク：ＮＹ
+@@message{"faceFile":"","label":"シカゴマフィア３","voiceFile":"","target":"message"}
+	「ばーか、こんなシケた街にカモなんているかよ。
+	　オンナだって、ちっとでもマシなのはもうみんな
+	　シカゴかＮＹへ出稼ぎに行っちまってるさ」
+
+@@message{"target":"message"}
+	シカゴの男たちが、下品な卑語を混ぜた笑いを漏らす。
+	その男たちを前に――
+	デイヴは、また司会者のようにお辞儀をし、そして。
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"デイヴ","voiceFile":"dave_0119.mp3","target":"message"}
+	「返す言葉もございません。
+	　ですが、今しばらくの退屈しのぎに――
+	　余興を用意してございます」
+
+//;SE:指パッチン
+@@se{"playCount":0,"ambient":false,"id":"finger","volume":1,"file":"SE_B9_07101.mp3"}
+@@message{"faceFile":"27_fa_dave_0_3_0_0_0_0.png","label":"デイヴ","voiceFile":"dave_0120.mp3","target":"message"}
+	「――連れて来い」
+
+@@message{"faceFile":"","label":"シカゴマフィア２","voiceFile":"","target":"message"}
+	「おっ？　ストリップのネェちゃんか」
+
+@@soundfade{"volume":0,"target":"finger"}
+//;競り＝せり
+@@message{"faceFile":"31_fa_magro_0_1_0_1_0.png","label":"マーグロ","voiceFile":"magro_0008.mp3","target":"message"}
+	「ケッ、田舎女の締りのねえケツなんざ見たってなァ。
+	　牛の競りでも見てたほうがマシだぜ」
+
+@@message{"faceFile":"","label":"シカゴマフィア３","voiceFile":"","target":"message"}
+	「ハハハ、兄貴、違いねえ！」
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"デイヴ","voiceFile":"dave_0121.mp3","target":"message"}
+	「うまいことおっしゃる……ですが。
+	　バーレスクのダンサーや歌姫よりは面白い出し物、
+	　かと思います。こちらに――」
+
+//;背景:ロックウェル/ダイアナパレス/最上階ラウンジ
+//;デイヴに連れられてきたジャン。マフィアの会合に引っ張り出される
+
+@@soundfade{"volume":0,"time":1500}
+@@se{"playCount":0,"ambient":false,"id":"step2","volume":1,"file":"SE_S181-94.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"step3","volume":1,"file":"SE_S181-36.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"step4","volume":1,"file":"SE_Footstep_0023.mp3"}
+@@message{"target":"message"}
+	デイヴが背後を振り返り、手下たちが連れてきた
+	“もの”に……
+	両側から腕を捕まれ、引きずられてきた男に……。
+
+@@message{"target":"message"}
+	デイヴは嘲罵にひき歪んだ顔で、小さく吐き捨てた。
+
+@@soundfade{"time":500,"volume":0,"target":"step2"}
+@@soundfade{"time":500,"volume":0,"target":"step3"}
+@@soundfade{"time":500,"volume":0,"target":"step4"}
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"デイヴ","voiceFile":"dave_0122.mp3","target":"message"}
+	「ヘイ、パピー。
+	　――オンステージだぜ、しっかり楽しませろよ」
+
+@@sestop{}
+// →[rockwell03_03dianapalace04:]
+// END

@@ -1,0 +1,173 @@
+//回想パート
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+// ▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+；背景　デイバン港
+@@se{"playCount":0,"ambient":false,"id":"AMB_PORT","volume":0,"file":"SE_A3_05052.mp3"}
+@@soundfade{"time":1000,"volume":0.15,"target":"AMB_PORT"}
+@@image{"file":"BG03_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1500,"pattern":"amf03_slant01_lt.png"}
+	その日――
+	ボンドーネ家のフネ、高速貨客船『カラコルム』が
+	デイバンの埠頭からコロンビアへと旅立つ、その日。
+
+@@message{"target":"message"}
+	俺とジュリオは、俺たちの仕事を引き継いでくれる
+	“スタッフ”たちとの最終確認……
+	っていうか見送りのため、埠頭までやってきていた。
+
+@@message{"target":"message"}
+	その埠頭には。
+	カラコルムから伸びたタラップの先には……
+
+//;背景　デイバン港　停泊接岸しているカラコルム　日中　晴れ
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@sound{"volume":1,"file":"BGM_bad17.mp3"}
+@@message{"faceFile":"","label":"チエコ","voiceFile":"","target":"message"}
+	「――それでは、旦那様。
+	　行ってまいります。
+	　何かありましたら、商会支部までご指示を……」
+
+//;チッコ:チエコの愛称
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0678.mp3","target":"message"}
+	「――頼む、チッコ。
+	　すまない、あんな過酷な場所に……」
+
+@@message{"faceFile":"","label":"チエコ","voiceFile":"","target":"message"}
+	「いえ……もったいないお言葉――」
+
+@@message{"faceFile":"01_fa_gian_1_1_1_1_2_0_0.png","label":"ジャン","voiceFile":"gian_3937.mp3","target":"message"}
+	「まーまー。そんなに思いつめなくても。
+	　なー、ジュリオ。
+	　前と比べりゃ、ぬるいもんだしな」
+
+@@message{"faceFile":"05_fa_giulio_3_1_1_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0679.mp3","target":"message"}
+	「あちらの軍閥も、商会には楯突かないだろう。
+	　……２年、の予定だが――
+	　半年ごとに戻って、経過を報告してくれ」
+
+@@message{"faceFile":"","label":"チエコ","voiceFile":"","target":"message"}
+	「……はい。
+	　命にかえましても、使命を全ういたします。
+	　あと、こいつら……」
+
+@@message{"target":"message"}
+	チエコの後ろに居並ぶ、少年たち。
+	ＣＲ：５が小間使いでつかっていた、まだ組織にも
+	入っていない少年たち、四人。
+
+@@message{"faceFile":"","label":"チエコ","voiceFile":"","target":"message"}
+	「この坊やたちをあちらで仕込んで、まいります。
+	　仕事と、男の歩き方を覚えさせて――
+	　少しはお役に立てそうだったら、連れ戻します」
+
+//;↓本編の少年　いま、１５歳ほど
+//　成長後の絵は無い。61_fa_gianmarco_0_3_0_0_0.png / gianmarco_0027.mp3
+@@message{"label":"ジャンマルコ","target":"message"}
+	「……ジャンの旦那……あ、いえ、カポ……
+	　俺はもういっぱしの男だ。
+	　このねーちゃんに言ってやってくれよ――」
+
+@@message{"faceFile":"01_fa_gian_1_1_0_5_0_0_0.png","label":"ジャン","voiceFile":"gian_3938.mp3","target":"message"}
+	「あー。きこえんなー」
+
+@@message{"faceFile":"","label":"アメディオ","voiceFile":"","target":"message"}
+	「ハハハ、向こうでべそかいても知らねえぞ。
+	　……旦那サ、その。
+	　ありがとう、ございます。俺のこと、こんなに」
+
+@@message{"faceFile":"05_fa_giulio_2_1_0_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0680.mp3","target":"message"}
+	「コロンビアは、おまえのホームだ。
+	　あちらで、ほかの連中の面倒を見てやってくれ。
+	　あと……姉さんの墓参りもな――たのむ……」
+
+@@message{"target":"message"}
+	少年たちはうなずき、カポと、その腹心の幹部に敬礼
+	し……
+	女私兵が率いる少年たちは、船に乗り込んでゆく。
+
+//soundfade{"volume":0,"time":3500}
+@@message{"target":"message"}
+	そのあとを、アメディオ少年に付き従うように大型犬
+	の群れがぞろぞろとついて行く――
+	そして……
+
+@@message{"target":"message"}
+	埠頭には、俺とジュリオの二人だけが立ち……
+
+@@se{"playCount":0,"ambient":false,"id":"ShipWhistle","volume":1,"file":"SE_Ambient_0073.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@wait{"force":false,"time":750}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"moonmask.png"}
+@@image{"file":"bad_ev112_as03_giulio_028_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf06_uni03_lt.png"}
+//01_fa_gian_4_1_0_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_3939.mp3","target":"message"}
+	「……おつかれ。ジュリオ――
+	　これで、コロンビアはもうあいつらに丸投げだ」
+
+//05_fa_giulio_2_1_0_0_3_0_0_0.png
+@@message{"label":"ジュリオ","voiceFile":"giulio_0681.mp3","target":"message"}
+	「はい……これで――
+	　俺は、もうずっと……ジャンさん。
+	　あなたのお側に、います。ずっと……」
+
+//01_fa_gian_2_1_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_3940.mp3","target":"message"}
+	「……ああ。もう――ずっと、いっしょだ……」
+
+@@image{"file":"bad_ev112_as03_giulio_028_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//05_fa_giulio_2_1_1_0_2_0_0_0.png
+@@message{"label":"ジュリオ","voiceFile":"giulio_0682.mp3","target":"message"}
+	「でも、その……ジャンさん――俺……
+	　もう、あのときのような金持ちでは、なくなって。
+	　今では、鉱山主のジャンさんのほうがよほど――」
+
+@@image{"file":"bad_ev112_as03_giulio_028_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//01_fa_gian_1_1_1_5_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_3941.mp3","target":"message"}
+	「んー？　きこえんなー――俺の部下の……
+	　俺の幹部の、ソルダートの。
+	　……俺の可愛い……俺の、俺のジュリオ……」
+
+@@image{"file":"bad_ev112_as03_giulio_028_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//05_fa_giulio_2_1_2_3_3_0_0_0.png
+@@message{"label":"ジュリオ","voiceFile":"giulio_0683.mp3","target":"message"}
+	「……！　はい、ジャンさん…………！！」
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":1000,"volume":0,"target":"ShipWhistle"}
+@@soundfade{"time":1000,"volume":0,"target":"AMB_PORT"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1000}
+@@sestop{}
+// ▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

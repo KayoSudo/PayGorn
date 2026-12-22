@@ -1,0 +1,57 @@
+//シーンID[ rockwell03_01intro02 ]
+
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__rockwell03_01intro02_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+//;SE:ベッドが軋む
+@@image{"file":"BG02_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"bed","volume":1,"file":"SE_bed2.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	……俺は再びベッドに倒れ、沈んで――
+
+@@message{"target":"message"}
+	……目を閉じて――
+
+@@soundfade{"volume":0,"target":"bed"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"pattern":"entou.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	痛みと乾きと、胃袋の苦悶で考えがまとまらないまま
+	俺は、まぶたを閉じた暗闇の中に逃避する……。
+	……このまま――暗闇の中に消えてしまえたら……。
+
+@@message{"target":"message"}
+	……死んでしまえたら、どんなにいいか…………
+
+@@message{"target":"message"}
+	……このまま息を止められたら、死んでしまえたら……
+
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":2500}
+//;フェードアウト
+//;※演出インターバル　回想など？
+@@message{"target":"message"}
+	……俺の願いは、かなった――――
+
+@@message{"target":"message"}
+	……俺は闇の中に沈んで、そのまま深くへ、深く……
+	……最悪の絶望も……
+	……ギャングどもも、裏切りも追ってこない深くへ……
+
+@@message{"target":"message"}
+	……沈んで――――
+
+// →[rockwell03_02safehouse01:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

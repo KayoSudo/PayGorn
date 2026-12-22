@@ -1,0 +1,296 @@
+//シーンID[ prison01_02PM03_luchino_ep02 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+//;背景:刑務所/中央通路（昼）
+// ▼BG：画像コマンド
+@@message{"target":"message"}
+	…
+
+@@message{"target":"message"}
+	Навещу того капо,
+	на которого, похоже,
+	можно положиться в трудную минуту.
+
+@@message{"target":"message"}
+	При нынешних делах
+	примелькаться ему не повредит.
+
+@@message{"target":"message"}
+	Ухожу не спеша, вразвалочку,
+	чтобы ни охрана, ни холлманы
+	не обратили внимания.
+
+//;背景:刑務所/中央通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+//;SE:足音
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	Поднимаюсь туда,
+	где держат опасных преступников
+	и тех, у кого большие сроки.
+
+@@message{"target":"message"}
+	И принюхиваюсь к тюремному воздуху,
+	к смраду мужских тел
+	в коридоре.
+
+//▼１回めの行動で種火持ってきてるかどうかで、テキスト変化
+@@if{"query":[{"value":"1","name":"TextControl_Bernardo_EP01","exp":"=="},{"value":"1","name":"TextControl_Luchino_EP01","exp":"=="}],"type":"or"}
+//すでに持ってる
+@@message{"target":"message"}
+	Помахиваю бумажным жгутиком
+	с тлеющим огоньком
+	и иду по коридору.
+
+@@message{"target":"message"}
+	Табачным дымом не пахнет.
+@@else
+//本日はじめての種火
+@@message{"target":"message"}
+	Помахиваю тлеющим жгутиком,
+	который достал из тайника,
+	и иду по коридору.
+
+@@message{"target":"message"}
+	Табачным дымом не пахнет.
+@@endif
+//▲
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@message{"target":"message"}
+	Я новенький.
+	На чужой участок
+	со своей торговлей не сунусь.
+
+@@message{"target":"message"}
+	Но этот этаж — ничейная полоса.
+	Здесь никто не торгует.
+
+@@message{"target":"message"}
+	Вот и славно.
+	Почему тут пусто,
+	сразу догадываюсь.
+
+@@message{"target":"message"}
+	Холлманам вместо тяжёлых работ
+	дают лёгкие обязанности
+	и особые права.
+
+@@message{"target":"message"}
+	Остальные зэки
+	и ненавидят их, и завидуют.
+
+@@message{"target":"message"}
+	Здесь полно капо и отморозков.
+	Понимаю, почему никому не хочется
+	лишний раз светить перед ними рожей.
+
+@@message{"faceFile":"01_fa_gian_1_0_1_1_2_0_0.png","label":"Джан","voiceFile":"gian_0116.mp3","target":"message"}
+	«Приветствую, господа! Не желаете закурить?»
+
+@@message{"target":"message"}
+	Иду от камеры к камере,
+	продаю огонёк.
+
+@@message{"target":"message"}
+	По коридору расползается
+	дым паёчных сигарет —
+	будто тлеет сухая трава…
+
+@@message{"faceFile":"04_fa_luchino_1_0_1_0_0.png","label":"Лукино","voiceFile":"luchino_0030.mp3","target":"message"}
+	«А? Джан… Ты тут что делаешь?»
+
+@@message{"target":"message"}
+	Из одной камеры
+	доносится удивлённый голос.
+	А, вот он где. Нашёл Лукино.
+
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_2_0_12_0_4_0_0.png","label":"Джан","voiceFile":"gian_0117.mp3","target":"message"}
+	«Как что? Огонь продаю.
+	Я ж теперь холлман».
+
+@@image{"file":"04_st_luchino_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_4_0_1_0_2_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0031.mp3","target":"message"}
+	«Вот как. А ты неплохо устроился.
+	Что-нибудь узнал?»
+
+@@message{"target":"message"}
+	За тем и пришёл,
+	чтобы что-нибудь узнать.
+	Опять мимо…
+
+@@message{"target":"message"}
+	А господин капо
+	тем временем прикуривает
+	свою дорогущую сигариллу…
+
+//;SE:マッチで火
+@@se{"playCount":0,"ambient":false,"id":"hi","volume":1,"file":"SE_A5_09267.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1000,"volume":0,"target":"hi"}
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"04_st_luchino_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_2_0_1_2_4_0_0.png","label":"Джан","voiceFile":"gian_0118.mp3","target":"message"}
+	«Ой… А-а, жалко-то как!»
+
+@@sestop{"id":"hi"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;↓ふう、は煙草を一服した雰囲気で
+@@message{"faceFile":"04_fa_luchino_2_0_4_0_2_0_0_0.png","label":"Лукино","voiceFile":"luchino_0032.mp3","target":"message"}
+	«М-м? Ф-фух… Чего жалко?»
+
+@@message{"target":"message"}
+	Он прикурил
+	от собственной картонной спички
+	и запросто её задул.
+
+@@message{"target":"message"}
+	Спички ценнее сигарет…
+	Но объясняй не объясняй
+	этому роскошному льву —
+
+@@message{"target":"message"}
+	только недоумевать будет.
+	Да и вообще…
+
+@@message{"target":"message"}
+	Тюрьма ему
+	совершенно не подходит.
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_0119.mp3","target":"message"}
+	«Ничего, ничего…
+	С адвокатом сегодня увидеться не удалось?»
+
+@@image{"file":"04_st_luchino_prison_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_2_0_4_2_2_0_0_0.png","label":"Лукино","voiceFile":"luchino_0033.mp3","target":"message"}
+	«Удалось бы — тебе бы первому сказал.
+	Cavolo, весь день таскал грязные брёвна и бочки.
+	Ну и дрянь!»
+
+@@message{"target":"message"}
+	Хотя этот здоровяк
+	совсем не выглядит уставшим.
+	За пару затяжек полсигариллы
+
+@@message{"target":"message"}
+	превратилось в пепел.
+	Он зло вдавливает её
+	в решётку и гасит.
+
+@@message{"target":"message"}
+	По коридору плывёт
+	сладкий аромат,
+	от которого почти кружится голова.
+
+@@message{"target":"message"}
+	Несколько пар жадных глаз
+	впиваются в нас.
+
+@@message{"target":"message"}
+	Ох… Слишком уж
+	этот лев бросается в глаза.
+
+@@message{"faceFile":"01_fa_gian_1_0_0_5_5_0_0.png","label":"Джан","voiceFile":"gian_0120.mp3","target":"message"}
+	«Не стоит так дымить дорогими сигаретами…
+	Тебе… То есть вам, дядюшка.
+	Ещё толпой навалятся и отнимут».
+
+@@image{"file":"04_st_luchino_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_2_0_2_2_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0034.mp3","target":"message"}
+	«Ха! Навалятся на меня?
+	Эти жалкие дворняги — на меня?»
+
+@@message{"target":"message"}
+	Уверенности у здоровяка
+	хоть отбавляй. Понимаю, но…
+	Будь ты хоть король-герой Конан,
+
+@@message{"target":"message"}
+	в тюрьме на миг зазеваешься —
+	и тебя изобьют всем скопом.
+
+//;↓叔父貴、と呼び慣れてなく、ついあんた、と……。
+@@message{"faceFile":"01_fa_gian_3_0_3_0_3_0_0.png","label":"Джан","voiceFile":"gian_0121.mp3","target":"message"}
+	«Среди новеньких может быть полно шпаны из GD.
+	У тебя… у вас, дядюшка,
+	на затылке-то глаз нет».
+
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_4_0_1_0_3_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0035.mp3","target":"message"}
+	«Хм… Совет тюремного специалиста?
+	Хорошо, с благодарностью приму к сведению».
+
+@@message{"faceFile":"01_fa_gian_2_0_0_0_6_0_0.png","label":"Джан","voiceFile":"gian_0122.mp3","target":"message"}
+	«Вот спасибо, дядюшка.
+	Ох, я что-то задержался…»
+
+@@image{"file":"04_st_luchino_prison_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_1_0_1_0_0.png","label":"Лукино","voiceFile":"luchino_0036.mp3","target":"message"}
+	«Постой, ты… Cavolo.
+	Хватит звать меня дядюшкой.
+	От тебя это слышать как-то… противно».
+
+@@message{"faceFile":"01_fa_gian_1_0_1_5_0_0_0.png","label":"Джан","voiceFile":"gian_0123.mp3","target":"message"}
+	«Какая жестокость… Слушаюсь, Comandante».
+
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_5_0_3_2_3_0_0_0.png","label":"Лукино","voiceFile":"luchino_0037.mp3","target":"message"}
+	«Хм. Да и потом… Всему своё время».
+
+@@message{"target":"message"}
+	В ответ на моё недоумение
+	Лукино машет: кыш, мол.
+	Ещё и вид сонный делает.
+
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	Ну и наглец.
+	Хотя я-то мелкая сошка,
+	а он мне старший брат по Семье.
+
+@@message{"target":"message"}
+	Так что, по сути,
+	обходится со мной
+	очень даже ласково.
+
+@@message{"target":"message"}
+	И всё же…
+	До чего ему
+	не подходит тюрьма.
+
+@@soundfade{"volume":0,"time":1500}
+	Ой, пора возвращаться
+	к холлманским делам в столовую.
+	Обогнув коридор, спешу туда.
+
+//;ここまで
+// →[prison01_03Night:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

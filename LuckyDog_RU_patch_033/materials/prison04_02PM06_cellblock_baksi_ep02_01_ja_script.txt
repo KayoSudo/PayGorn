@@ -1,0 +1,145 @@
+//シーンID[ prison04_02PM06_cellblock_baksi_ep02_01 ]
+
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+//;画面・演出は共通ルートから引き続き
+//;※＠↓　バクシー編
+//;～　一般囚人として潜入しているバクシーの手下とジャンが
+//;偶然遭遇し、追い払われるシーンです。
+//;～　この運び屋が、バクシー覚醒時に飲み込んでいた弾と部品を渡します
+//;運び屋は末期の胃がん患者、家族へのカネと引き換えに死の任務に。
+//;＠最初は、ジャンの移動先選択シーンから始まります。
+//;～フツーの移動で、ジャンが行き先を吟味するシーンから……
+//;背景:刑務所/運動場（昼）
+// ▼BG：画像コマンド
+@@message{"target":"message"}
+	……さあて。
+	あんまり同じ場所、ヒトツところでボケッとしてると
+	看守やチクリ屋、ギャングどもの目を引いちまう。
+
+@@se{"playCount":0,"ambient":true,"id":"Gian_Step","volume":0.8,"file":"SE_Footstep_0013.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@message{"target":"message"}
+	俺は何かの用事を言いつけられた囚人のフリをして、
+	独房棟へ向かい――
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Step"}
+//;運び屋:胃がんと飲み込んだ銃弾による苦痛で、生気がない
+@@message{"faceFile":"","label":"囚人53","voiceFile":"","target":"message"}
+	「……。……うっ、うう……グ、ッぐぶ……」
+
+@@message{"target":"message"}
+	一人の男――薄汚れた見慣れないガラの囚人服を
+	着た野郎が、ひとり……。
+	湿った通廊の端に、うずくまっていた。
+
+@@message{"target":"message"}
+	ん……。ハライタかぁ。
+
+@@message{"target":"message"}
+	例のどさくさで、どこかの場末の刑務所か留置所から
+	このマジソンに詰め込まれに来た……。
+	見た目カタギの、薄汚れてしょぼくれた囚人だ。
+
+@@message{"target":"message"}
+	そんな奴はめずらしくもなんともない、が……。
+
+//;↓発作的な激痛
+@@message{"faceFile":"","label":"囚人53","voiceFile":"","target":"message"}
+	「……ぐ……！　ぶ、ブッ……ぐ、くぁ」
+
+@@se{"playCount":0,"ambient":false,"id":"bicya1","volume":0.5,"file":"SE_A5_13418.mp3"}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"target":"message"}
+	……なんか、腐ったメシに当たった感じじゃなかった。
+	そいつはうずくまったまま――
+	囚人服の上からわかるほど、ぶるぶる震えていた。
+
+@@soundfade{"time":500,"volume":0,"target":"bicya1"}
+	そして、口元を押さえ……その汚れた指のあいだから、
+	粘った胃液を漏らしながらうめいて、いた。
+	……おいおい。
+
+@@message{"target":"message"}
+	ひどい食中毒とか、そんな感じだった。
+	……このまま見ないふりをするのが得策、だが。
+
+@@message{"target":"message"}
+	……ここでこのまま死なれたりすると面倒だ。
+	そんなことになったら看守が出張ってきて、この
+	あたりがしばらく通れなくなる。
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_4_0_0_0.png","label":"ジャン","voiceFile":"gian_0460.mp3","target":"message"}
+	「……しゃあねえなあ。おい、あんた」
+
+@@message{"target":"message"}
+	俺は、そいつの正面に回ってから声をかけてみる。
+	……あんまり関わり合いになりたくはないが――
+	医務室送りにしちまえば、もうあとは見なくて済む。
+
+@@message{"faceFile":"01_fa_gian_2_0_1_0_6_0_0.png","label":"ジャン","voiceFile":"gian_0461.mp3","target":"message"}
+	「あんた、どうした？　ハライタか？
+	　……おいおい、顔が真っ青、っつーか……。
+	　大丈夫かよ、おい」
+
+@@message{"faceFile":"","label":"囚人53","voiceFile":"","target":"message"}
+	「ぐ……。っ、う……？　あ、あ……。
+	　あん、た……。……ぐ、くぅうう……」
+
+@@message{"faceFile":"01_fa_gian_3_0_4_0_1_1_0.png","label":"ジャン","voiceFile":"gian_0462.mp3","target":"message"}
+	「医務官、呼んでやろうか？　おい、って。
+	　……なんか死にそうなツラしてんぜ、あんた」
+
+//;↓ジャンが仲間（ＧＤ）ではないと気づいて
+@@message{"faceFile":"","label":"囚人53","voiceFile":"","target":"message"}
+	「……っ、う、ぐ……！　く、来る、な……。
+	　お、おれに……かまう、な……。
+	　あんたには、関係、ない……ふ、ぅう、う……」
+
+@@message{"target":"message"}
+	今にも死にそうな野郎は俺にある意味正論を呻く
+	ように言って、ヨロヨロと壁をつたい身を起こす。
+
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"taoreru1","volume":0.75,"file":"SE_B3_03119.mp3"}
+@@message{"faceFile":"","label":"囚人53","voiceFile":"","target":"message"}
+	「う……ぐ、くぅう……！　あ、あ……！」
+
+@@soundfade{"time":500,"volume":0,"target":"taoreru1"}
+@@se{"playCount":0,"ambient":false,"id":"sasaeru1","volume":1,"file":"SE_LF_0013.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"01_fa_gian_2_0_1_2_1_2_0.png","label":"ジャン","voiceFile":"gian_0463.mp3","target":"message"}
+	「っと、アブねえよ、あんた！
+	　自分で立てねえんじゃねえか、いったい何して――」
+
+@@soundfade{"time":500,"volume":0,"target":"sasaeru1"}
+@@message{"target":"message"}
+	その男は……起こした身体、それを支えていた腕の
+	力を痛みのケイレンで失い、そのままガクッと。
+
+@@message{"target":"message"}
+	あやうく、アゴをコンクリにぶつけそうになったのを
+	俺の腕が際どく押さえて引っ張りあげた。
+	その時――
+
+@@soundfade{"volume":0,"time":1000}
+	……マズった、しくじった――
+	……この病気だかなんだかの野郎の有様に気を取られ
+	ていて、そいつらに気づかなかった……。
+
+@@message{"target":"message"}
+	俺が気づいた時には、もう遅かった。
+
+// →[prison04_02PM06_cellblock_baksi_ep02_02:]
+@@sestop{}
+// END

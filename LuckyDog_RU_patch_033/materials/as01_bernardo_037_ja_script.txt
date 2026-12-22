@@ -1,0 +1,225 @@
+//シーンID[ as01_bernardo_037 ]
+
+@@sound{"volume":1,"file":"BGM_bad19.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;場面転換
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+	ジャンマルコは、せばまっていく包囲の中へ舞い戻る
+	と、仲間の怪我人と女の子を優先して逃がした。
+
+@@message{"target":"message"}
+	だがそこで、シカゴマフィア達の注意を引いてしまっ
+	た。
+
+@@message{"target":"message"}
+	浮浪児に襲撃されコケにされた怒りに湧き、男達は撤
+	退するジャンマルコ達を追いかけた。
+
+@@se{"playCount":0,"ambient":false,"id":"Step1","volume":1,"file":"SE_S181-18.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG03_50_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@soundfade{"time":1500,"volume":0,"target":"Step1"}
+@@message{"faceFile":"61_fa_gianmarco_0_3_0_2_0.png","label":"ジャンマルコ","voiceFile":"gianmarco_0013.mp3","target":"message"}
+	「豚さんこちら、トリュフはこっち！」
+
+@@message{"target":"message"}
+	ジャンマルコは自分をエサに、他の浮浪児達を逃がし、
+	マフィアの車列を別方向に誘いこむ。
+
+@@message{"faceFile":"61_fa_gianmarco_0_1_0_2_0.png","label":"ジャンマルコ","voiceFile":"gianmarco_0014.mp3","target":"message"}
+	「よし、この先の路地は車じゃ入れない──！」
+
+//;ＳＥ　機関銃の音（タイプライター）
+@@se{"playCount":0,"ambient":false,"id":"MachineGun1","volume":0.5,"file":"SE_Weapon_0005.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Cyodan1","volume":1,"file":"SE_Weapon_0046.mp3"}
+@@colorflush{"color":3841982463,"time":50,"postTime":150,"preTime":50}
+@@soundfade{"time":1500,"volume":0,"target":"Cyodan1"}
+@@message{"faceFile":"61_fa_gianmarco_0_2_1_0_1.png","label":"ジャンマルコ","voiceFile":"gianmarco_0015.mp3","target":"message"}
+	「うわぁっ──！」
+
+@@message{"target":"message"}
+	タイプライターのような音と共に、車の窓から機関銃
+	の弾がジャンマルコを襲った。
+
+@@message{"target":"message"}
+	すぐ傍を通り抜けていった銃弾に、ジャンマルコの足
+	はすくみ、そこで止まった。
+
+@@message{"target":"message"}
+	幸い、射撃は１０発にも満たず止んだ。
+
+@@soundfade{"time":500,"volume":0,"target":"MachineGun1"}
+@@message{"faceFile":"","label":"ヤクザ２","voiceFile":"","target":"message"}
+	「動くなクソガキ！
+	　てめーのハラワタ、野良犬に食わせてやる！
+	　楽には殺さねぇからな！！」
+
+@@message{"target":"message"}
+	短い残り寿命を思い、ジャンマルコは息を止めた。
+
+@@message{"target":"message"}
+	そんな、ジャンマルコの背後から──。
+
+//;ＳＥ　トラック近付いてきた
+
+@@se{"playCount":0,"ambient":false,"id":"Truck1","volume":0.6,"file":"SE_Vehicle_0027.mp3"}
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf05_circle01.png"}
+@@image{"file":"BG03_50_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG03_50_02.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	勢いよく近付いてきたエンジン音に、ジャンマルコは
+	振り向く。
+
+@@soundfade{"time":1500,"volume":0,"target":"Truck1"}
+	こちらへ向かって突然現れたのは、黒塗りのトラック
+	の車列だ。
+
+@@message{"faceFile":"61_fa_gianmarco_0_3_0_1_1.png","label":"ジャンマルコ","voiceFile":"gianmarco_0016.mp3","target":"message"}
+	「はは、挟み撃ちって、……絶体絶命。
+	　覚悟を決める時がきたか、オレにも──」
+
+@@se{"playCount":0,"ambient":false,"id":"Gasa1","volume":1,"file":"SE_LF_0009.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Gasa1"}
+	ジャンマルコは、決意と共に、ズタ袋に手を突っ込ん
+	だ。まず、マッチを取り出す。
+
+@@message{"target":"message"}
+	袋の底には、虎の子のダイナマイトが入っていた。
+	これで、敵を１人でも多く道連れにしてやる──。
+
+@@message{"faceFile":"","label":"ヤクザ２","voiceFile":"","target":"message"}
+	「なんだあのトラック、……味方か？」
+
+@@message{"target":"message"}
+	ボスのよこした増援かと、ヤクザ達が手を振る。
+
+@@message{"target":"message"}
+	横腹を見せて停車したトラックの幌が、音を立てず
+	上がると──。
+
+@@message{"target":"message"}
+	荷台に載っているのは、銃座に据え付けられた軍用の
+	重機関銃だった。
+	その背後に、それぞれ３人の、黒服の男達。
+
+@@soundfade{"volume":0,"time":1000}
+@@message{"faceFile":"61_fa_gianmarco_0_1_1_0_1.png","label":"ジャンマルコ","voiceFile":"gianmarco_0017.mp3","target":"message"}
+	「え……？」
+
+//▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//;ＳＥ　ダダダ（ブローニングM2あたり？）
+@@se{"playCount":0,"ambient":true,"id":"CAL50_1","volume":0.55,"file":"SE_Weapon_0010_infinity.mp3"}
+// 初期値に対する操作→操作後の色でreverseで初期値に戻す→で繰り返し
+@@effect{"wait":false,"patterns":[{"time":50,"params":{"matrix":[2.5,0,0,0,0,0,2.5,0,0,0,0,0,2.5,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"time":50,"params":{"reverse":true,"matrix":[2.5,0,0,0,0,0,2.5,0,0,0,0,0,2.5,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BrightUpDown","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"image1"}
+@@se{"playCount":0,"ambient":false,"id":"bulett_pass1","volume":1,"file":"SE_DSSE0010.mp3"}
+	長い５０口径ブルバレルが、火を噴いた。
+
+@@se{"playCount":0,"ambient":false,"id":"bulett_pass2","volume":1,"file":"SE_DSSE0011.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Chi_Bisya1","volume":1,"file":"SE_ld1_00083.mp3"}
+	銃弾の嵐が、スラムの暗闇とシカゴマフィア達をなぎ
+	払ってゆく。
+
+@@se{"playCount":0,"ambient":false,"id":"bulett_pass3","volume":1,"file":"SE_DSSE0012.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Chi_Bisya1"}
+@@se{"playCount":0,"ambient":false,"id":"Hakai1","volume":1,"file":"SE_A1_08143.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Hakai1"}
+@@se{"playCount":0,"ambient":false,"id":"bulett_pass4","volume":1,"file":"SE_DSSE0013.mp3"}
+	男達に逃げるヒマも、意味もない。
+	身を隠した木箱を、車を、レンガもコンクリートも、
+	過剰なまでの運動エネルギーが、砕き、貫く。
+
+@@se{"playCount":0,"ambient":true,"id":"Fire1","volume":0,"file":"SE_Ambient_0025.mp3"}
+@@soundfade{"time":2000,"volume":0.6,"target":"Fire1"}
+@@se{"playCount":0,"ambient":false,"id":"bulett_pass5","volume":1,"file":"SE_DSSE0014.mp3"}
+@@message{"target":"message"}
+	数瞬後、鉄板を紙のように打ち抜かれた車から
+	ガソリンが漏れ出し、引火してゆく。
+	だが、焼かれる人間の悲鳴は上がらない。
+
+@@wait{"force":false,"time":500}
+//;射撃やめ。
+@@soundfade{"time":250,"volume":0,"target":"CAL50_1"}
+@@effectcommand{"command":"commandStop","id":"UC_BrightUpDown"}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+//▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+@@image{"file":"BG03_50_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	掃射の後に、生き残った人間は皆無だった。
+	転がる死体の周囲に、黒い水たまりが広がっていく。
+
+@@message{"faceFile":"61_fa_gianmarco_0_1_1_1_1.png","label":"ジャンマルコ","voiceFile":"gianmarco_0018.mp3","target":"message"}
+	「……なんだよ、これ……」
+
+@@message{"target":"message"}
+	ジャンマルコは、自分の足がガクガク震えているのに
+	気付いた。
+
+//;ＳＥ　ザッ
+
+@@se{"playCount":0,"ambient":false,"id":"Step2","volume":1,"file":"SE_Footstep_0047.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"Step2"}
+	トラックの荷台から、黒服の男が一人、地面に下りた。
+
+@@message{"target":"message"}
+	長いコートのような独特の黒服に、白いシャツ。
+	整えたもみあげと顎髭を持った、精悍な顔立ちの
+	青年だった。
+
+@@message{"faceFile":"61_fa_gianmarco_0_1_1_1_1.png","label":"ジャンマルコ","voiceFile":"gianmarco_0019.mp3","target":"message"}
+	「あんた、誰……」
+
+@@message{"faceFile":"","label":"レヴィ","voiceFile":"","target":"message"}
+	「子どもは家に帰れ」
+
+@@message{"faceFile":"61_fa_gianmarco_0_1_0_2_1.png","label":"ジャンマルコ","voiceFile":"gianmarco_0020.mp3","target":"message"}
+	「……帰る家なんてねえ」
+
+@@message{"faceFile":"","label":"レヴィ","voiceFile":"","target":"message"}
+	「──なんだ、乞食か」
+
+@@message{"faceFile":"61_fa_gianmarco_0_2_1_2_1.png","label":"ジャンマルコ","voiceFile":"gianmarco_0021.mp3","target":"message"}
+	「ちげえよ！　ふざけんな、俺はＣＲ：５二代目の命令で
+	　仕事してんだ、ユダ公！！」
+
+@@message{"faceFile":"","label":"レヴィ","voiceFile":"","target":"message"}
+	「すまん――」
+
+@@message{"target":"message"}
+	生存者が居ないか見回して確かめ……
+	男は、ジャンマルコに向き直った。
+
+@@message{"faceFile":"","label":"レヴィ","voiceFile":"","target":"message"}
+	「私はレヴィ」
+
+@@message{"faceFile":"61_fa_gianmarco_0_1_0_1_1.png","label":"ジャンマルコ","voiceFile":"gianmarco_0022.mp3","target":"message"}
+	「お、──オレはジャンマルコ。
+	　すまねえ、さっきのは取り消させてくれ。
+	　感謝するぜ、友達」
+
+@@message{"faceFile":"","label":"レヴィ","voiceFile":"","target":"message"}
+	「いや、これは私の先生の命令なんだ。
+	　だが確かに……友達になるのに時間はいらないな、
+	　ジャンマルコ」
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":1000,"volume":0,"target":"Fire1"}
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+// →[as01_bernardo_038:]
+// END

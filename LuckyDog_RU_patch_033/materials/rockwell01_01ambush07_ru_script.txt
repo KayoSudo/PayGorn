@@ -1,0 +1,305 @@
+//シーンID[ rockwell01_01ambush07 ]
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"02_st_baxy_prison2_006.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+//;背景:森林（早朝、曇）
+//;↓激痛と出血で息するのがやっとなかんじで
+@@message{"faceFile":"02_fa_baxy_bad2_0_1_2_1_0_2_0_0.png","label":"Бакши","voiceFile":"baxy_0272.mp3","target":"message"}
+	«……Тц, ф-у……! У-у, ха-а…………»
+
+@@message{"target":"message"}
+	──Чёрт…………
+
+@@message{"target":"message"}
+	Несколько секунд назад буря выстрелов,
+	разрывавших мир в клочья, отчаянные
+	крики мужчин, вопли, омерзительный
+
+@@message{"target":"message"}
+	звук смерти, когда мясо и кости
+	крушатся и кровь брызжет…… всё исчезло
+	в безмолвие.
+
+@@se{"playCount":0,"ambient":false,"id":"chi1","volume":0.3,"file":"SE_A5_13416.mp3"}
+	……Нет, этот едва слышно
+	продолжающийся звук ──
+
+@@message{"target":"message"}
+	Из разорванного кузова грузовика, из
+	глубины трупов переполняя, продолжает
+	проливаться звук капающей крови. И ──
+
+@@soundfade{"time":500,"volume":0,"target":"chi1"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"02_st_baxy_prison2_006.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_3_6_6_2_5_1_0.png","label":"Джан","voiceFile":"gian_0722.mp3","target":"message"}
+	«……Тц, ха-а, ха…… ку……!»
+
+//;↓なんで俺の方を撃たなかった？
+@@message{"faceFile":"02_fa_baxy_bad2_0_6_2_1_0_2_0_0.png","label":"Бакши","voiceFile":"baxy_0273.mp3","target":"message"}
+	«……Ф-у, тц…… ф-у…… ку……! ── Т-ты…… почему……. ……! А,
+	ха-а…… ха-а…………»
+
+@@message{"target":"message"}
+	Наше с Бакши. Взаимное, совсем
+	высохшее дыхание. Как ветер сухие
+	ветки треплет, безжизненное это звук.
+
+@@message{"target":"message"}
+	……Я ── не мог двигаться. Я ──
+	расстрелявший пули пулемёт вместо
+	трости……. На земле, перед самым
+
+@@message{"target":"message"}
+	свирепым и худшим зверем стоял.
+
+@@message{"target":"message"}
+	……Чуть шевельнись ── в тот момент я
+	буду убит Бакши……. Так думалось, и не
+	мог двигаться.
+
+@@message{"target":"message"}
+	……Но ──
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_1_6_1_0_2_0_0.png","label":"Бакши","voiceFile":"baxy_0274.mp3","target":"message"}
+	«……. Ф-у……у……»
+
+//;バクシー歩く
+
+@@se{"playCount":0,"ambient":true,"id":"BaksiStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":2500,"volume":0,"target":"BaksiStep1"}
+	Бакши, без всякого предзнаменования.
+	Потеряв в миг интерес ко мне, всё
+	продолжавшему смотреть свирепыми
+
+@@message{"target":"message"}
+	глазами. Всё ещё шатаясь тем длинным
+	телом, двинулся.
+
+@@message{"target":"message"}
+	Бакши парень ── словно знает, что в
+	моём пулемёте больше нет пуль ──
+	движется так, будто уже потерял даже
+
+@@message{"target":"message"}
+	интерес ко мне позади.
+
+@@message{"target":"message"}
+	……Вокруг ── убитых бандитов ружья
+	повсюду валяются, а он ── ……что
+	задумал……!?
+
+@@soundfade{"time":500,"volume":0,"target":"BaksiStep1"}
+//;SE:ドサ　重い銃を捨てる
+@@se{"playCount":0,"ambient":false,"id":"dosa1","volume":0.55,"file":"SE_Weapon_0043.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"dosa1B","volume":0.95,"file":"SE_A5_10317.mp3"}
+	Ку……со……тц!
+
+@@soundfade{"time":500,"volume":0,"target":"dosa1"}
+@@soundfade{"time":500,"volume":0,"target":"dosa1B"}
+	Подбери другое ружьё и застрели Бакши
+	сзади. ……Так ── я, оставшись один,
+	смогу сбежать, ── а должно было.
+
+@@message{"target":"message"}
+	……Не понимал, почему. ……Что сам я
+	думаю. ……Как только что, почему я
+	бандитов первым подстрелил?
+
+@@message{"target":"message"}
+	──Чёрт побери……
+
+@@se{"playCount":0,"ambient":false,"id":"hirou1","volume":1,"file":"SE_Weapon_0042.mp3"}
+	Я ── руками, всё ещё скованными ──
+	упавший ── бандитский пистолет
+	поднимаю.
+
+@@soundfade{"time":500,"volume":0,"target":"hirou1"}
+	Но ── Бакши совсем не обращает на меня
+	внимания и движется. Тот псих парень……
+	к разорванному грузовику…….
+
+@@message{"target":"message"}
+	Там ── к изрешечённой кабине, к
+	кузову. ……Каждый движением острая
+	боль пробегает ли ── Бакши, словно
+
+@@message{"target":"message"}
+	стоная, выдыхая, смотрит на это и,
+
+@@image{"file":"02_st_baxy_prison2_006.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_4_5_1_0_2_0_0.png","label":"Бакши","voiceFile":"baxy_0275.mp3","target":"message"}
+	«……Ф-у-у……! ── Чёрт, чёртов……! ……Так просто…… сдохли……»
+
+@@message{"target":"message"}
+	Своих когда-то людей, ныне
+	превращённых в жалкий фарш бандитов,
+	на остатки ── Бакши, кашляющим
+
+@@message{"target":"message"}
+	голосом, ругался.
+
+@@image{"file":"02_st_baxy_prison2_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;失血やらいろいろで、普段のおふざけができない
+@@message{"faceFile":"02_fa_baxy_bad2_0_7_5_1_0_2_0_0.png","label":"Бакши","voiceFile":"baxy_0276.mp3","target":"message"}
+	«Чёрт, чёрт……! Среди бесполезных Роквелла…… собирал годных
+	задниц ── а чёрт его……!»
+
+//;SE:トラックをぶん殴る、何度も　かなりでかい音
+
+@@se{"playCount":0,"ambient":false,"id":"Naguru1","volume":1,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"Naguru1"}
+@@wait{"force":false,"time":250}
+@@soundfade{"time":500,"volume":0,"target":"Naguru1"}
+@@se{"playCount":0,"ambient":false,"id":"Naguru2","volume":1,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Naguru2"}
+	Бакши, той рукой несколько раз ── как
+	тёрку, исполосованный следами пуль
+	грузовик лупит и изо рта Фак
+
+@@message{"target":"message"}
+	разбрасывает.
+
+@@se{"playCount":0,"ambient":false,"id":"Naguru3","volume":1,"file":"SE_Action_0012.mp3"}
+@@colorflush{"color":-100663297,"time":50,"postTime":250,"preTime":100}
+@@se{"playCount":0,"ambient":false,"id":"chi3","volume":0.5,"file":"SE_RBSE_1320.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Между тем……. Каждый раз Бакши бьёт и
+	силу вкладывает ── у того психа парня
+	бок, дробью выеденная рана, оттуда
+
+@@message{"target":"message"}
+	тёмная кровь струилась.
+
+@@soundfade{"time":500,"volume":0,"target":"chi3"}
+@@soundfade{"time":500,"volume":0,"target":"Naguru3"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……Если кровь так и будет течь ── этот
+	бешеный зверь, как бы ни был живуч……
+	умрёт.
+
+@@message{"target":"message"}
+	Даже если я сейчас не застрелю ──
+
+@@message{"target":"message"}
+	Если так ничего не делать, я один,
+	спасусь…… да? Даже до крючка доводить
+	не надо……?
+
+@@message{"target":"message"}
+	──Но. Передо мной, так думавший и не
+	двигавшийся,
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	Бакши, от лупимого грузовика отойдя,
+	валявшиеся трупы ── трупы бандитов,
+	которым Бакши черепа раскрошил, глядя,
+
+@@image{"file":"02_st_baxy_prison2_006.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_6_4_1_0_2_0_0.png","label":"Бакши","voiceFile":"baxy_0277.mp3","target":"message"}
+	«……Чёрт, ошибся……. Всех, пристрелили, что ли ── болтать
+	некому. ……Чёрт, чёрт……. чёрт……»
+
+@@message{"target":"message"}
+	Тот Бакши ── в какой-то момент ──
+	смотрел на меня. ……Без всякого
+	чувства, змеиные такие два глазных
+
+@@message{"target":"message"}
+	яблока. ……Они смотрели на меня и.
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_6_1_1_0_2_0_0.png","label":"Бакши","voiceFile":"baxy_0278.mp3","target":"message"}
+	«Ты……. Почему этих подстрелил ── почему не меня……»
+
+@@message{"faceFile":"01_fa_gian_4_6_4_2_1_1_0_0.png","label":"Джан","voiceFile":"gian_0723.mp3","target":"message"}
+	«……! С-сом…… знать надо……!? У меня тут задницу чуть не
+	раскрыли! Для убийства причины нет ──»
+
+//;↓元気だったら“ケッ！”になってたかんじで
+@@message{"faceFile":"02_fa_baxy_bad2_0_1_4_1_0_2_0_0.png","label":"Бакши","voiceFile":"baxy_0279.mp3","target":"message"}
+	«……. Кэ…………»
+
+@@se{"playCount":0,"ambient":false,"id":"Step1","volume":0.7,"file":"SE_Footstep_0033b.mp3"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Step1"}
+	Так выплюнув ── ещё, Бакши двинулся. И
+	на этот раз ── будто я ему
+	безразличен……. Как змея, заметившая
+
+@@message{"target":"message"}
+	присутствие мыши, голову двигая.
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_5_2_1_0_2_0_0.png","label":"Бакши","voiceFile":"baxy_0280.mp3","target":"message"}
+	«……Эти ── видели, как я охрану организации…… вернул. Ждали,
+	были ──»
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_4_5_1_0_2_0_0.png","label":"Бакши","voiceFile":"baxy_0281.mp3","target":"message"}
+	«Чёрт……. Не просто засада, чёртовы…… ……Протекла
+	информация…… Подставили ──»
+
+//;SE:バクシー、ゆっくり歩く
+
+@@se{"playCount":0,"ambient":true,"id":"BaksiStep2","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……?
+
+@@soundfade{"time":1500,"volume":0,"target":"BaksiStep2"}
+	Бакши, будто что-то нашёл ── с той
+	стороны, будто учуяв чей-то запах
+	зверь, по разбитой тропинке шатаясь……
+
+@@message{"target":"message"}
+	идёт.
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"BaksiStep2"}
+	……Этот, уходит ── что ли……?
+	……Спасусь, смогу сбежать……?
+
+@@message{"target":"message"}
+	……Нет, если его рана не смертельна.
+
+@@message{"target":"message"}
+	Вес и холод пистолета в моей ладони
+	внезапно раздулся ──
+
+@@message{"target":"message"}
+	……Почему я, сейчас же, того, сзади,
+
+@@message{"target":"message"}
+	не пристрелю??
+
+@@message{"target":"message"}
+	…………. ── Чёрт, почему……!?
+
+@@message{"target":"message"}
+	……Почему я колеблюсь…….
+
+//;選択肢
+//;手錠をどうにかしないと
+//;この先、どうやって逃げる
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[rockwell01_01ambush07_a:＜手錠をどうにかしないと＞]
+// →[rockwell01_01ambush07_b:＜この先、どうやって逃げる＞]
+@@sestop{}
+// END

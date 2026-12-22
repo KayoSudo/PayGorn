@@ -1,0 +1,257 @@
+//シーンID[ prison00_prologue18 ]
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW01"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	……脱獄できた奴は、いなかった。
+
+@@message{"target":"message"}
+	……馬鹿が。
+
+@@message{"target":"message"}
+	警備がきつい状況で外に出たって、逃げきれるわけが
+	ないのに……アーメン。
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"GuardGun","volume":1,"file":"SE_Weapon_0039.mp3"}
+@@wait{"force":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_22.mp3"}
+@@message{"faceFile":"","label":"看守１","voiceFile":"","target":"message"}
+	「動くな！　おとなしくしろ、射殺するぞ！！
+	　……あいつらみたいになりたいか！？　動くな！」
+
+@@soundfade{"time":500,"volume":0,"target":"GuardGun"}
+@@message{"target":"message"}
+	威嚇らしき発砲音と看守の警告が聞こえたあたりで
+	俺の腕の力は限界になって――
+	そしてこれ以上、外の有様を見たくなくなって……。
+
+//;SE:カチャ　ガチ　（鉄パイプを外す
+
+@@se{"playCount":0,"ambient":false,"id":"GetPipe","volume":1,"file":"SE_LF_0010.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@soundfade{"time":1000,"volume":0,"target":"GetPipe"}
+@@message{"target":"message"}
+	窓の鉄格子から、つっかえになっていた鉄パイプと
+	シーツを外した俺は、それを回収して床に戻る。
+	そのころには――
+
+//;SE:刑務所、騒動
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	この階の囚人たちのほとんどが、鉄格子に捕まり、
+	檻の中のサルそのままに歯をむき出し、恐怖と怒り
+	でケモノに戻って騒いでいた。
+
+@@message{"faceFile":"","label":"囚人７","voiceFile":"","target":"message"}
+	「だ……だして、ここから出してくれえ……！
+	　看守さん、かんしゅさあああ……！」
+
+@@message{"faceFile":"","label":"囚人３","voiceFile":"","target":"message"}
+	「なんで鉄砲の音がしてんだよう、おい、誰か！
+	　クソ、ジーザス、アカが攻めてきたのかよ！？」
+
+@@message{"faceFile":"","label":"囚人２","voiceFile":"","target":"message"}
+	「ハーハッハハ！　ヒャッホー、いいぞクソ！
+	　やっちまえ、ぶっ殺せよおお！」
+
+@@message{"faceFile":"","label":"囚人６","voiceFile":"","target":"message"}
+	「聞こえるかイタ公、腐れマカロニ野郎ども！
+	　てめえらマフィアは、明日からベロで床掃除させて
+	　やるぜえ！　ハハーハ、来たぜきたぜえ！」
+
+@@se{"playCount":0,"ambient":true,"id":"Guard_Step1","volume":0,"file":"SE_Footstep_0005.mp3"}
+@@soundfade{"time":1000,"volume":1,"target":"Guard_Step1"}
+@@message{"target":"message"}
+	ひどい騒ぎだった、もう暴動寸前――
+
+@@message{"target":"message"}
+	ひとりの囚人の力じゃ、鉄格子は壊せないのは
+	わかっているが……
+	それでも、コッチが不安になってくる。
+
+@@message{"target":"message"}
+	そしてようやく、
+
+@@soundfade{"time":500,"volume":0,"target":"Guard_Step1"}
+//;SE:ホイッスル、警棒で鉄格子を殴る
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"","label":"看守３","voiceFile":"","target":"message"}
+	「貴様ら！　すぐに、鉄格子から離れろ！
+	　奥に戻れ、黙れ、黙れ、この！！」
+
+@@message{"faceFile":"","label":"看守４","voiceFile":"","target":"message"}
+	「黙れ！　静かにしろこのクズども！
+	　すぐに黙らないと――いいか！」
+
+//;SE:ショットガン装填
+@@se{"playCount":0,"ambient":false,"id":"Guard_Threaten","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@colorflush{"color":3003121663,"time":100,"postTime":150,"preTime":50}
+@@soundfade{"time":1000,"volume":0,"target":"Guard_Threaten"}
+@@message{"faceFile":"","label":"囚人６","voiceFile":"","target":"message"}
+	「げっ、ちょちょ、わかったよ……！」
+
+@@message{"target":"message"}
+	やっと、看守の一団がこの階に上がってきた。
+	警棒で鉄格子を殴る音、そしてそれより小さいが、
+	迫力満点のショットガンを装填する音が、響く。
+
+@@message{"target":"message"}
+	すぐに、銃だ、銃だ、というざわめきが独房のあいだ
+	を広がってゆき――檻の中のサルのようだった囚人た
+	ちはしだいに、ぶつぶつ言うだけのショボくれに戻る。
+
+@@message{"faceFile":"","label":"囚人２","voiceFile":"","target":"message"}
+	「あ、ああ……看守さん……！
+	　いったい何が起こってるんだ……？」
+
+//;SE:鉄格子を殴る
+@@message{"faceFile":"","label":"看守３","voiceFile":"","target":"message"}
+	「うるさい、騒ぐな！　声を出すな、動くんじゃない！
+	　いいか！　少しでも騒いだら……懲罰房だぞ！」
+
+@@message{"faceFile":"","label":"囚人３","voiceFile":"","target":"message"}
+	「へっ、俺たち全員をかぁ？
+	　懲罰房なんて、そんな数があったっけな――」
+
+//;SE:警棒で人体を強打　数発
+@@se{"playCount":0,"ambient":false,"id":"Guard_Attack01","volume":1,"file":"SE_Weapon_0051.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"faceFile":"","label":"囚人３","voiceFile":"","target":"message"}
+	「……ぎゃ！　ぐ、ぐえ！」
+
+@@soundfade{"time":500,"volume":0,"target":"Guard_Attack01"}
+@@message{"faceFile":"","label":"看守４","voiceFile":"","target":"message"}
+	「死体置場に行きたいか、このクズども！
+	　これ以上騒いだら……発砲するぞ！」
+
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW01"}
+	鉄格子から離れなかった馬鹿な男が、したたかに警棒
+	で殴られる音が響くと……ブツブツ言っていた囚人た
+	ちも水をかけられたように、静かになってゆく。
+
+@@soundfade{"volume":0,"time":3000}
+@@message{"target":"message"}
+	独房棟が、しだいにいつもの、深夜の静けさに戻る中。
+	――その闇の中……。
+	外の、門と広場のあたりの騒音がよみがえり響いてくる。
+
+@@message{"faceFile":"","label":"看守３","voiceFile":"","target":"message"}
+	「深夜に騒ぐことは禁止されている、このゴミどもが！
+	　全員、懲罰だ！　明日は一日、そこに居ろ！
+	　食事もなし、水も止める――おとなしくしろよ」
+
+@@message{"faceFile":"","label":"看守４","voiceFile":"","target":"message"}
+	「少しでも騒いだり逆らったりしたら――撃つからな。
+	　死体置場に行きたいやつは、どいつだ！？」
+
+//;SE:鉄格子を殴る
+
+@@message{"target":"message"}
+	すっかり、しんと静まり返ってしまった独房棟。
+	そこに、看守の罵声と靴音だけが響き、消え……。
+	外の、広場から聞こえるざわめきだけが、残った。
+
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	……どうやら――
+	日常が、終わってしまったのは俺たちだけではない、
+	そんな感じがあの看守たちからしていた。
+
+@@message{"target":"message"}
+	……そうか――
+	これが、シモン爺の鼻がかぎつけ、そしてジョシュア
+	がこっそり忠告してくれた、ことか…………。
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_BedIN","volume":1,"file":"SE_LF_0009.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"Gian_BedIN"}
+@@message{"target":"message"}
+	悪ガキの手でカゴの中に押し込まれた虫けらより無力
+	な、何の力も自由もない、俺は…………。
+	黙って固いベッドに戻り、シーツをハラの上で丸める。
+
+@@message{"target":"message"}
+	……こっそり、あの鉄パイプを解き、元の場所に戻す。
+	……オモテの騒がしさは続いていた。
+	……いったい、どれくらいの数の囚人が――
+
+@@message{"target":"message"}
+	このマジソン刑務所に、どれほどの囚人どもが
+	送りこまれてきたのか……想像もつかなかった。
+	ただ、わかっているのは――
+
+@@message{"target":"message"}
+	……こりゃあ、やべえぞ………
+
+@@message{"target":"message"}
+	俺は、極力物音を立てないように、ベッドと壁の隙間、
+	そして便器の裏側に隠してあった財産を――貯めて
+	おいたタバコ、マッチ、わずかのカネと、ガラクタ各種。
+
+@@message{"target":"message"}
+	それら、雑多なブツを回収し、いつでも持ち運べるよ
+	うこれも貴重なハンカチでくるんで、ちょうどズボン
+	の前、タマのあたりに紛れる位置に隠す。
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Pocket01","volume":1,"file":"SE_Apparel_0006.mp3"}
+	……これで、急に房を移動させられても無一文になら
+	ずに、なんとか――なる。
+
+@@soundfade{"time":250,"volume":0,"target":"Gian_Pocket01"}
+	……今までとは比べ物にならないぐらい最悪な状況で
+	はある、が。
+
+@@message{"faceFile":"01_fa_gian_3_0_3_2_0_0_0.png","label":"ジャン","voiceFile":"gian_0056.mp3","target":"message"}
+	「おっと――」
+
+@@message{"target":"message"}
+	忘れてた。
+	メシのとき食べずに隠しておいた、タマゴ。
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Pocket02","volume":1,"file":"SE_RBSE_0262.mp3"}
+	俺はタマゴを、マクラ代わりのマットの陰に隠す。
+	こいつは傷む前に……明日にでも食っちまおう。
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Pocket02"}
+	……あいつら、大丈夫かなあ。
+
+@@message{"target":"message"}
+	心配しても仕方ないが、仲間の……というか、上役の、
+	ＣＲ：５の幹部サマたちの顔が目に浮かんだ。
+
+@@message{"target":"message"}
+	あいつらも、キツイ状況にはなるかもしれない。
+	とくに、ベルナルドみたいなタイプには余計キツイだ
+	ろう。
+
+@@message{"target":"message"}
+	――しかし……現状、どうすることも出来ない。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical02_vrt.png"}
+@@message{"target":"message"}
+	俺は、固いベッドの上でわずかな財産を守るように
+	して丸まり……寝られっこないが、目を固く閉じる。
+
+@@message{"target":"message"}
+	……闇の中のほうが、まだ現実よりマシな逃げ場――
+
+@@message{"target":"message"}
+	……マジで、そんな気分になりつつあった…………。
+
+// →[prison00_prologue19:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

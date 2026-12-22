@@ -1,0 +1,113 @@
+//シーンID[ as04_ivan_013 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;ＣＲ：５本部　執務室
+@@image{"y":-14,"file":"BG10_02_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sound{"file":"BGM_22.mp3","volume":1}
+@@message{"faceFile":"01_fa_gian_1_1_3_3_0_0_0.png","label":"ジャン","voiceFile":"gian_4069.mp3","target":"message"}
+	「んー、こっちの路地が死角になりそーで、気になる
+	　んだけど」
+
+@@message{"faceFile":"05_fa_giulio_3_1_1_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0693.mp3","target":"message"}
+	「はい、そうならないよう、ここを見通せる位置と
+	　中間地点に１名ずつ、常時配置します――」
+
+@@message{"target":"message"}
+	俺はジュリオと顔を突き合わせ、今晩の夜会の警備内
+	容を確認していた。
+
+//;ＳＥ　電話リンリン
+
+@@se{"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3","ambient":true,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@message{"target":"message"}
+	電話の音に、ほとんど無意識に手を伸ばす。
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"id":"Juwaki_1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_1"}
+@@message{"faceFile":"01_fa_gian_1_1_4_3_1_0_0.png","label":"ジャン","voiceFile":"gian_4070.mp3","target":"message"}
+	「はい、……あれ、ベルナルド？」
+
+@@message{"target":"message"}
+	電話越しなのに、何か緊張の気配がして、いつもの軽
+	口が止まった。
+
+//電話越し
+//03_fa_bernardo_1_1_1_0_0.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0872_phone.mp3","target":"message"}
+	「イヴァンが、ピロータ氏と駅で接触した。
+	　けど、港で面倒が起こってね。いまイヴァンとカヴァッ
+	　リ顧問に急行して貰っている」
+
+//03_fa_bernardo_2_1_0_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0873_phone.mp3","target":"message"}
+	「ピロータ氏は、うちの役員会の歴々が確保した……
+	　というか、勝手に連れていったらしい。
+	　ので、歓待のスケジュールが若干、変更になる」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_4071.mp3","target":"message"}
+	「ア、ソウ。
+	　……港の面倒って……なんだ？
+	　イヴァンと爺様が直々に行くほどのか？」
+
+//03_fa_bernardo_1_1_1_0_1.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0874_phone.mp3","target":"message"}
+	「ロックフォートでちょっとした出入りが発生中でね。
+	　現場に駆け付けたルキーノの兵隊たちまで返り討ちだ。
+	　たった一人の男に」
+
+@@message{"faceFile":"01_fa_gian_2_1_10_1_2_2_0.png","label":"ジャン","voiceFile":"gian_4072.mp3","target":"message"}
+	「なんだって──？」
+
+//03_fa_bernardo_2_1_0_0_4_0_0_0.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0875_phone.mp3","target":"message"}
+	「市警が来る前に兵隊たちで囲みはしたんだが、ね。
+	　その男の言い分からすると、昔のウチの人間らしく
+	　て――」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_4_1_0_0.png","label":"ジャン","voiceFile":"gian_4073.mp3","target":"message"}
+	「マジ、か……」
+
+//03_fa_bernardo_2_1_0_1_4_0_0_0.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0876_phone.mp3","target":"message"}
+	「ヘタするとカヴァッリ顧問の知り合いかもしれない。
+	　ってことで、ハジくワケにもいかなくてね。
+	　それで、顧問に確認を願った次第だ――」
+
+@@message{"target":"message"}
+	ここ数日、すっかり忘れていたハナシが……
+	記憶の底から浮き上がる。
+
+//03_fa_bernardo_1_1_1_0_1.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0877_phone.mp3","target":"message"}
+	「俺も直接は知らない、古くにデイバンを離れた男、
+	　老人なんだが、ＣＲ：５に籍を置いていたことがあ
+	　るらしいんだ。名前は──」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_2_1_0_0.png","label":"ジャン","voiceFile":"gian_4074.mp3","target":"message"}
+	「ロッシ──だろ？」
+
+//03_fa_bernardo_3_1_1_1_0_1_0_0_0.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0878_phone.mp3","target":"message"}
+	「！？　知ってるのか？」
+
+@@message{"target":"message"}
+	デイバンにもう一人、台風の目になりそうな老人が
+	訪れたことを俺は悟った。
+
+@@message{"target":"message"}
+	いや、この場合は……戻ってきた、という方が
+	正しいのか……？
+
+// →[as04_ivan_014:]
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png","reverse":false}
+@@wait{"time":500,"force":false}
+@@sestop{}
+// END

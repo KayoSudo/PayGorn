@@ -1,0 +1,202 @@
+//シーンID[ as01_bernardo_030 ]
+
+@@sound{"volume":1,"file":"BGM_gt02.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;場面転換
+//;デイバン市街
+
+@@image{"file":"BG03_19_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"BG03_19_04.png","y":-14,"flipX":false,"target":"back"}
+@@message{"target":"message"}
+	シカゴの、余所者のヤクザに店を荒らされ、雑貨店の
+	店主は悔しさに歯噛みしていた。
+
+@@message{"target":"message"}
+	多額ではないにしろ、ずっと塵代を支払っている
+	ＣＲ：５は、今回に限って余所者の横暴を止めて
+	くれず、ただ見舞金を渡してなだめるだけ。
+
+@@message{"faceFile":"","label":"バンビ店主","voiceFile":"","target":"message"}
+	「いくら、こうして金を貰っても……
+	　誇りを踏みにじられ、大事な店を荒らされては……」
+
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell1","volume":0.7,"file":"SE_Electric_0013.mp3"}
+	ＣＲ：５も、もう駄目なのか──？
+	そう考え始めていた矢先に、電話が鳴った。
+
+@@soundfade{"time":250,"volume":0,"target":"Phone_Bell1"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki1","volume":1,"file":"SE_A6_14393.mp3"}
+@@message{"faceFile":"","label":"バンビ店主","voiceFile":"","target":"message"}
+	「──はい、こちらバンビ雑貨店」
+
+@@soundfade{"time":250,"volume":0,"target":"Juwaki1"}
+//01_fa_gian_3_2_0_0_1_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_3118_phone.mp3","target":"message"}
+	「おっちゃん。良かった、無事か。
+	　すまないな、店が大変な時に──。
+	　ややこしい事態になっててな、面倒掛けてる──」
+
+@@message{"faceFile":"","label":"バンビ店主","voiceFile":"","target":"message"}
+	「……へ？　その声は──ま、まさか！？」
+
+//01_fa_gian_2_2_3_2_3_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_3119_phone.mp3","target":"message"}
+	「おろ？　最近、アイス買いに行ってねーのに俺のこと
+	　憶えててくれた？」
+
+@@message{"faceFile":"","label":"バンビ店主","voiceFile":"","target":"message"}
+	「て、……ボス・ジャンカルロ！？
+	　な、なんでまた、ＣＲ：５の頭領が、こんな俺の店
+	　になんか直接電話して……！！」
+
+//01_fa_gian_3_2_4_0_1_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_3120_phone.mp3","target":"message"}
+	「謝らせてくれ、すまん。
+	　それと──もう少し踏ん張ってくれ、頼む。
+	　すぐに応援を送る」
+
+//01_fa_gian_3_2_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_3121_phone.mp3","target":"message"}
+	「今は我慢の時間だが、すぐに反撃に回る。
+	　ＣＲ：５は、デイバンの歩道一本も見捨てねぇよ」
+
+@@message{"target":"message"}
+	店主は、驚き覚めやらぬまま、電話を切った。
+
+@@se{"playCount":0,"ambient":false,"id":"Jjuwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3"}
+@@message{"target":"message"}
+	カポ自ら、それもあのラッキードッグが電話を寄越
+	し、すまんと謝って、協力を頼んできた。
+	それは店主の中に喜びと高揚、勇気を湧き起こし──。
+
+@@soundfade{"time":500,"volume":0,"target":"Jjuwaki_Oku1"}
+@@message{"faceFile":"","label":"バンビ店主","voiceFile":"","target":"message"}
+	「おお、デイバン魂、見せてやりますともさ……！」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+//;デイバンホテル　電話室
+
+@@image{"file":"BG03_18_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	俺はアドレス帳の番号に、片っ端から掛けまくりなが
+	らも──。
+
+@@message{"target":"message"}
+	この電話でも、兵隊を動かすわけにはいかないこと、
+	まだシカゴのヤクザへの対抗手段はないことを考え続
+	けていた。
+
+@@message{"target":"message"}
+	ふと苦笑が漏れる。
+
+@@message{"target":"message"}
+	……俺も、私兵を飼っておけばよかったカナ。
+
+//;ＳＥ　電話リンリン
+
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell2","volume":1,"file":"SE_Electric_0013.mp3"}
+	と──電話の一つが、鳴った。
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell2"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki3","volume":1,"file":"SE_A6_14393.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki3"}
+@@message{"faceFile":"01_fa_gian_2_2_10_2_0_0_0.png","label":"ジャン","voiceFile":"gian_3122.mp3","target":"message"}
+	「はい──え、フロント？」
+
+@@message{"faceFile":"","label":"支配人","voiceFile":"","target":"message"}
+	「ミスタ・デルモンテ。ただいまホテルの裏口で、
+	　浮浪児達が……ココに来ているラッキードッグに
+	　会わせろ、と騒いでいるのですが…」
+
+@@message{"faceFile":"01_fa_gian_2_1_2_2_5_2_0.png","label":"ジャン","voiceFile":"gian_3123.mp3","target":"message"}
+	「……？
+	　あ。──そいつら、ここに上げさせて！
+	　俺の客なんだ！！」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG03_18_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	金ぴか装飾の最上階に、汚いなりの浮浪児たちが上がっ
+	てきた。
+
+@@message{"target":"message"}
+	見覚えのあるそいつらのリーダーは……。
+
+@@message{"faceFile":"01_fa_gian_2_2_4_2_3_0_0.png","label":"ジャン","voiceFile":"gian_3124.mp3","target":"message"}
+	「元気にしてたか──ジャンマルコ！」
+
+@@message{"faceFile":"61_fa_gianmarco_0_0_0_0_0.png","label":"ジャンマルコ","voiceFile":"gianmarco_0001.mp3","target":"message"}
+	「あんたの背中は後ろなのか？　あったぼうよ！
+	　なんだ、しけた格好してんなァ。ラッキードッグ」
+
+@@message{"faceFile":"01_fa_gian_1_2_1_1_0_0_0.png","label":"ジャン","voiceFile":"gian_3125.mp3","target":"message"}
+	「似合うだろ？
+	　……どうして俺がここにいるとわかった？」
+
+@@message{"faceFile":"61_fa_gianmarco_0_3_0_0_0.png","label":"ジャンマルコ","voiceFile":"gianmarco_0002.mp3","target":"message"}
+	「ドン・オルトラーニから、このホテルの最上階、こ
+	　の部屋に電気がついたら、ここに来いって言われて
+	　た。――仕事だろ？」
+
+@@message{"target":"message"}
+	──俺は、溜息をついて天を仰ぐ。
+	……このＣＲ：５の危機すらも、ベルナルドの
+	仕掛けの中だ。
+
+//;悪態吐いて笑う
+@@message{"faceFile":"01_fa_gian_1_2_1_5_6_0_0.png","label":"ジャン","voiceFile":"gian_3126.mp3","target":"message"}
+	「あの親父、禿げろ変態、馬鹿！　……ははっ……」
+
+@@message{"target":"message"}
+	さあ、時間がないぞ。
+
+@@message{"faceFile":"01_fa_gian_4_2_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_3127.mp3","target":"message"}
+	「ジャンマルコ。動かせるお前の手下の数は？」
+
+@@message{"faceFile":"61_fa_gianmarco_0_3_0_0_0.png","label":"ジャンマルコ","voiceFile":"gianmarco_0003.mp3","target":"message"}
+	「トム・ソーヤーを１０人くらい集めてある。
+	　どんな命令でも任せとけ」
+
+@@message{"faceFile":"01_fa_gian_3_2_3_0_0_0_0.png","label":"ジャン","voiceFile":"gian_3128.mp3","target":"message"}
+	「よしきた。……これは、定時連絡用の公衆電話のリ
+	　ストだ、持ってけ。
+	　あとカネ、すまんが自力で両替頼む」
+
+@@message{"target":"message"}
+	リストを手渡し、反対の手で、彼の肩を軽く叩く。
+	前よりもジャンマルコは背が伸びていた。
+
+@@message{"faceFile":"01_fa_gian_2_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_3129.mp3","target":"message"}
+	「連絡には折り返し、ハックルベリーからの指示を伝
+	　える──」
+
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	わっと声を上げ、悪童どもが部屋を駆け出していく。
+	街へと放たれていく。
+
+@@soundfade{"time":500,"volume":0,"target":"FukusuStep1"}
+@@message{"faceFile":"01_fa_gian_3_2_0_0_5_0_0.png","label":"ジャン","voiceFile":"gian_3130.mp3","target":"message"}
+	「見てろベルナルド──反撃開始だ」
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+// →[as01_bernardo_031:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+// END

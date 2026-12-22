@@ -1,0 +1,218 @@
+//シーンID[ as02_luchino_042 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+@@sound{"file":"BGM_20.mp3","volume":1}
+//;場面転換、別カメラ演出
+//;ＳＥ　銃声
+
+@@se{"id":"MachineGun1","volume":0.75,"file":"SE_Weapon_0002.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":50,"preTime":50,"color":4073508044}
+@@colorflush{"time":50,"postTime":50,"preTime":50,"color":4123839692}
+@@message{"target":"message"}
+	マシンガンによる威嚇で、ストレイフの弾倉交換が数
+	秒遅れ──その場の趨勢が、決まった。
+
+@@soundfade{"time":250,"volume":0,"target":"MachineGun1"}
+@@image{"y":-14,"file":"BG10_17_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"","label":"ギャングＡ","voiceFile":"","target":"message"}
+	「動くな！　銃口を上に向けろ！
+	　立ち上がれ！
+	　……そうだ、ゆっくり、こっちを向け！」
+
+@@message{"faceFile":"","label":"ギャングＢ","voiceFile":"","target":"message"}
+	「くぅっ……！　痛ぇぇぇ……！
+	　やりやがったなぁ、マッポがぁ！」
+
+@@message{"faceFile":"24_fa_streiff_0_2_2_1_1_0.png","label":"ストレイフ","voiceFile":"streiff_0104.mp3","target":"message"}
+	「……く、…………」
+
+@@message{"target":"message"}
+	太股に傷を負いながらも、ストレイフは隠れていたロッ
+	カーの影から立ち上がると、無表情にギャング達を
+	見た。
+
+@@message{"target":"message"}
+	オフィスだったらしいこのフロアは、下の階と違って
+	部屋の壁がない。大半の家具が運び出された為、フロ
+	ア全体が見渡せる作りになっていた。
+
+@@message{"target":"message"}
+	その広い空間で、一つを除いて全ての銃口が、
+	ストレイフを狙っていた。
+
+@@message{"faceFile":"","label":"ギャングＡ","voiceFile":"","target":"message"}
+	「よし。銃を、下に落とせ。早くしろ」
+
+@@message{"faceFile":"24_fa_streiff_0_0_1_1_1_0.png","label":"ストレイフ","voiceFile":"streiff_0105.mp3","target":"message"}
+	「……断る……」
+
+@@message{"faceFile":"","label":"ギャングＢ","voiceFile":"","target":"message"}
+	「この野郎！」
+
+@@se{"id":"Pistol1","volume":1,"file":"SE_Weapon_0001.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake","y":12,"time":150,"x":12}
+@@soundfade{"time":1500,"volume":0,"target":"Pistol1"}
+	怒ったギャングの射った弾は、ストレイフの腕をかす
+	めたが、それでもストレイフは天井に向けた銃を離さ
+	なかった。
+
+@@message{"faceFile":"","label":"ギャングＡ","voiceFile":"","target":"message"}
+	「くそ、ジョナサンが殺られた……！
+	　下にいたゴードン、ニックは無事か？」
+
+@@message{"faceFile":"","label":"ギャングＣ","voiceFile":"","target":"message"}
+	「確認してくる！」
+
+@@se{"id":"NoStep1","volume":0.7,"file":"SE_S181-36.mp3","ambient":true,"playCount":0}
+	そこへ、かつかつと、複数の革靴の足音が響き渡った。
+
+@@soundfade{"time":500,"volume":0,"target":"NoStep1"}
+@@image{"y":-14,"file":"22_st_norman_002.png","flipX":false,"target":"image1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_1_0_0_0.png","label":"ノーマン","voiceFile":"norman_0286.mp3","target":"message"}
+	「──銃を捨てろ、くそったれの犬ころ。ストレイフ」
+
+@@message{"target":"message"}
+	出ていくギャングと入れ違いに、部下達を背後に従え
+	たノーマン捜査官がフロアへ足を踏み入れた。
+
+@@message{"target":"message"}
+	拳銃を手に現れたノーマンの姿に──ストレイフは初
+	めて、感情から目を見開いた。
+
+@@message{"faceFile":"24_fa_streiff_0_0_3_2_1_0.png","label":"ストレイフ","voiceFile":"streiff_0106.mp3","target":"message"}
+	「やはり、──黒幕は、お前か──」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_4_0_0_0.png","label":"ノーマン","voiceFile":"norman_0287.mp3","target":"message"}
+	「だったら？　もう、貴様には関係のないハナシだ。
+	　貴様は、ここで死ぬ。
+	　泣き言なら、墓場の蛆虫にでも言うがいい」
+
+@@message{"faceFile":"24_fa_streiff_0_0_0_2_1_0.png","label":"ストレイフ","voiceFile":"streiff_0107.mp3","target":"message"}
+	「……そうでなければ良いと、思っていた──」
+
+@@image{"y":-14,"file":"22_st_norman_001.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+//;↓最後は、つばを吐きかけ
+@@message{"faceFile":"22_fa_norman_bad1_0_6_0_4_0_0_0.png","label":"ノーマン","voiceFile":"norman_0288.mp3","target":"message"}
+	「フ……。ハハハ！　信じられない馬鹿だ、貴様は。
+	　本当に一人でのこのこやってくるとはな。
+	　そんなに、細君の仇を取りたかったのか？　ペッ」
+
+@@message{"faceFile":"24_fa_streiff_0_0_0_2_1_0.png","label":"ストレイフ","voiceFile":"streiff_0108.mp3","target":"message"}
+	「──こいつらに襲撃指示を出したのはお前か」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_2_1_0_0_0.png","label":"ノーマン","voiceFile":"norman_0289.mp3","target":"message"}
+	「ああ。そのとおり。名推理だよ、警部補。
+	　──貴様が我々に楯突くからだ。
+	　ハハア、もう銃を構える力もないか、ストレイフ」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_0_4_0_0_0.png","label":"ノーマン","voiceFile":"norman_0290.mp3","target":"message"}
+	「さっきはなかなかのヒーローぶりで。
+	　腐れアマのカタキを、少しばかりとれたようじゃないか。
+	　満足したろう？」
+
+@@image{"y":-14,"file":"22_st_norman_002.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_1_0_0_0.png","label":"ノーマン","voiceFile":"norman_0291.mp3","target":"message"}
+	「──次は貴様が、こいつらに仇を取られる番だがな」
+
+@@message{"target":"message"}
+	ストレイフを囲むギャング達の目は、一方的な虐殺の
+	予感に、逸っていた。
+
+@@image{"y":-14,"file":"22_st_norman_001.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"22_fa_norman_bad1_0_3_2_2_0_0_0.png","label":"ノーマン","voiceFile":"norman_0292.mp3","target":"message"}
+	「ああ、そうそう。そういえば。
+	　──お前の細君、あの腐れビッチ。笑えるハナシだ。
+	　死んでからガキを産み落としたぞ。新聞で見たよ」
+
+@@message{"faceFile":"24_fa_streiff_0_2_3_2_1_0.png","label":"ストレイフ","voiceFile":"streiff_0109.mp3","target":"message"}
+	「……く……！？　きさ、ま……！！」
+
+@@image{"y":-14,"file":"22_st_norman_002.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"22_fa_norman_bad1_0_4_2_1_0_0_0.png","label":"ノーマン","voiceFile":"norman_0293.mp3","target":"message"}
+	「貴様ら害虫は、そうやって合衆国にはびこった。
+	　その、虫けらじみたしぶとさでな。
+	　だが……そいつも、ここまでだ。死ねよ、クソが！」
+
+@@soundfade{"time":1000,"volume":0}
+@@se{"id":"Kamae1","volume":1,"file":"SE_Weapon_0043.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_17_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Kamae1"}
+@@message{"target":"message"}
+	言って、ノーマンが銃口を向ける。撃つフリのみだった
+	が、しかし、それが合図となり──。
+
+//;ＳＥ　連続して発砲音
+
+@@se{"id":"Pistol2","volume":1,"file":"SE_Weapon_0034.mp3","ambient":false,"playCount":0}
+@@se{"id":"MachineGun2","volume":0.75,"file":"SE_Weapon_0002.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":50,"preTime":50,"color":-36909876}
+@@wait{"time":250,"force":false}
+@@colorflush{"time":50,"postTime":100,"preTime":100,"color":-36909876}
+@@soundfade{"time":1000,"volume":0,"target":"Pistol2"}
+	ギャング達の銃口が、一斉に火を吹いた。
+
+@@soundfade{"time":500,"volume":0,"target":"MachineGun2"}
+	ストレイフは素早く反応し、己の銃をノーマンに向け
+	ようとしたが──。
+
+@@se{"id":"Pistol3","volume":1,"file":"SE_Weapon_0034.mp3","ambient":false,"playCount":0}
+@@se{"id":"Chi_Bisya1","volume":1,"file":"SE_A5_13403.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":50,"systemAreaVisible":false}
+@@wait{"time":50,"force":false}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":50,"systemAreaVisible":false}
+@@se{"id":"Chi_Bisya2","volume":0.7,"file":"SE_ld1_00083.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":50,"systemAreaVisible":false}
+@@wait{"time":50,"force":false}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":50,"systemAreaVisible":false}
+@@se{"id":"Chi_Bisya3","volume":1,"file":"SE_A5_13403.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"butubutu.png","reverse":false}
+@@image{"y":-14,"file":"BG10_17_01.png","flipX":false,"target":"back"}
+@@image{"y":-14,"file":"BG00_03_red_and_black_filter.png","flipX":false,"target":"EFF1"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf01_vertical03_blood.png","reverse":false}
+@@soundfade{"time":1000,"volume":0,"target":"Chi_Bisya1"}
+@@soundfade{"time":1500,"volume":0,"target":"Chi_Bisya2"}
+@@soundfade{"time":1000,"volume":0,"target":"Chi_Bisya3"}
+@@soundfade{"time":500,"volume":0,"target":"Pistol3"}
+	釘打ち機にかかった板のように、ストレイフの全身に
+	は穴が穿たれ──。
+
+@@message{"faceFile":"24_fa_streiff_0_1_3_2_1_0.png","label":"ストレイフ","voiceFile":"streiff_0110.mp3","target":"message"}
+	「ぐあぁぁっ……！」
+
+@@se{"id":"Taoreru1","volume":0.75,"file":"SE_ld1_00083.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":12,"time":250,"x":12}
+@@soundfade{"time":1000,"volume":0,"target":"Taoreru1"}
+	ストレイフは、全身の傷から血を吹き出し、床へ倒れ
+	た。
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_0_1_0_0_0.png","label":"ノーマン","voiceFile":"norman_0294.mp3","target":"message"}
+	「……ふん、いいざまだな！　虫けらが。
+	　ご苦労、諸君。いい仕事だったよ。
+	　ボーナスは期待してくれ給えよ」
+
+@@message{"target":"message"}
+	ギャング達の哄笑が、辺りに響く──。
+
+// →[as02_luchino_043:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

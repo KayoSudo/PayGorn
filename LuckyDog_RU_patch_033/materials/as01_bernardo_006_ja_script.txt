@@ -1,0 +1,320 @@
+//シーンID[ as01_bernardo_006 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;ジャンの部屋
+@@sound{"volume":0,"file":"BGM_17.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG10_03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"01_fa_gian_1_1_8_3_6_1_0.png","label":"ジャン","voiceFile":"gian_2941.mp3","target":"message"}
+	「くっそ……俺、甘すぎだろ……」
+
+@@message{"target":"message"}
+	部屋に戻った俺は、椅子に腰掛けると、頭を抱えた。
+
+@@message{"target":"message"}
+	アマちゃんだった……。俺は、暴力と汚穢と悪行に
+	生きるヤクザ、そのボスだ。
+
+@@message{"target":"message"}
+	それを忘れかけてたなんて……ガキか。
+	自己嫌悪でウッとくる。
+
+@@message{"faceFile":"01_fa_gian_1_1_4_0_6_1_0.png","label":"ジャン","voiceFile":"gian_2942.mp3","target":"message"}
+	「……最近、堅気の企業みたいに稼げてたんで緩んで
+	　たな……」
+
+@@layervisible{"visible":false,"id":"message"}
+//;ＳＥ　電話リンリン
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell1","volume":0.8,"file":"SE_Electric_0013.mp3"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	掛かってきた電話に、微かな怖れを抱きながら
+	腕を伸ばす。
+
+@@layervisible{"visible":false,"id":"message"}
+//;ＳＥ　電話取る
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki1","volume":0.5,"file":"SE_A6_14393.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Juwaki1"}
+@@wait{"force":false,"time":750}
+//03_fa_bernardo_2_1_0_0_1_0_0_0.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0470_phone.mp3","target":"message"}
+	「……ジャン、俺だ。
+	　……これから、そちらに行っても良いか？」
+
+@@message{"faceFile":"01_fa_gian_2_1_10_2_0_0_0.png","label":"ジャン","voiceFile":"gian_2943.mp3","target":"message"}
+	「ベルナルド。ああ──」
+
+//;ＳＥ　電話切る
+
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_Oku1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG10_03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@se{"playCount":0,"ambient":false,"id":"Knock1","volume":1,"file":"SE_Facilities_0018.mp3"}
+@@message{"target":"message"}
+	何の用なのか、何も思い付かない内に、部屋の扉が
+	ノックされた。
+
+@@soundfade{"time":500,"volume":0,"target":"Knock1"}
+@@message{"faceFile":"01_fa_gian_1_1_4_1_1_0_0.png","label":"ジャン","voiceFile":"gian_2944.mp3","target":"message"}
+	「──入ってくれ」
+
+//;ＳＥ　扉開く
+@@se{"playCount":0,"ambient":false,"id":"Door_Open1","volume":1,"file":"SE_A6_22582.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@image{"file":"03_st_bernardo_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Door_Open1"}
+@@message{"faceFile":"03_fa_bernardo_2_1_1_0_7_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0471.mp3","target":"message"}
+	「すまない、夜分に。
+	　少し、今後のことを話せたら、と思ってね」
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_3_0_0_0.png","label":"ジャン","voiceFile":"gian_2945.mp3","target":"message"}
+	「座れよ。ウィスキーで良いか？」
+
+@@se{"playCount":0,"ambient":false,"id":"Suwaru1","volume":1,"file":"SE_Action_0008.mp3"}
+@@image{"file":"BG10_03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Suwaru1"}
+@@message{"target":"message"}
+	夕食会の前、俺は──こうして夜中にベルナルドが
+	訪れるのを期待して、勃起したりとかして──。
+
+@@message{"target":"message"}
+	ああもう、本当にユルんでた……。
+
+//;ＳＥ　グラスにウヰスキーを注ぐ（氷無し）
+@@se{"playCount":0,"ambient":false,"id":"Sosogu1","volume":1,"file":"SE_Kitchen_0016.mp3"}
+@@message{"target":"message"}
+	ＧＤが、シカゴの組織に突かれてるって話は、
+	雑談のような報告の中で聞いていた。
+	それをデイバンに当てはめることもなく、俺は……。
+
+@@soundfade{"time":1000,"volume":0,"target":"Sosogu1"}
+@@message{"target":"message"}
+	くそ、自分の情けなさに、ネガになる……
+	そんな暇も余裕も、これから無くなるかも知れ
+	ないってのに……！
+
+@@message{"faceFile":"01_fa_gian_1_1_8_3_6_1_0.png","label":"ジャン","voiceFile":"gian_2946.mp3","target":"message"}
+	「くっそっ……」
+
+@@message{"target":"message"}
+	ベルナルドは、俺の出したウィスキーを呷りながら、
+	ソファに深々と身を沈めている。
+
+//;ウィスキーを呷ってから
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_7_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0472.mp3","target":"message"}
+	「…………ジャン？　どうした？」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_5_0_0_0.png","label":"ジャン","voiceFile":"gian_2947.mp3","target":"message"}
+	「いや、こっちのこと……。
+	　それより、どうするんだ……？」
+
+@@message{"target":"message"}
+	俺の曖昧な問いに、ベルナルドは小さく口元を横に
+	引いた。
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_3_7_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0473.mp3","target":"message"}
+	「シカゴのヤクザが因縁をつけてくるのは、最初から
+	　分かっていたさ」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_7_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0474.mp3","target":"message"}
+	「あの時、１年前――ＣＲ：５がＧＤと講和する為に
+	　はその２つよりも強い組織に、仲介をして貰う必要
+	　があった。どうしても必要だった」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_4_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0475.mp3","target":"message"}
+	「そしてそれは、外患を呼び込んでしまうことだと
+	　分かっていたが……あのとき生き残る為には、他
+	　に手段がなかった」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_3_7_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0476.mp3","target":"message"}
+	「どんな最悪の行為でも……
+	　死ぬよりはましだと、思った。いまでも――」
+
+@@message{"target":"message"}
+	ベルナルドは、疲れた顔で笑うと、俺を見つめる。
+
+@@message{"faceFile":"03_fa_bernardo_4_1_2_4_2_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0477.mp3","target":"message"}
+	「――いや、今は違うな。
+	　お前を、ジャンカルロを失うよりは、マシだ」
+
+@@message{"faceFile":"03_fa_bernardo_4_1_3_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0478.mp3","target":"message"}
+	「──お前を失わない為なら、どんな事だってしてみ
+	　せるさ」
+
+@@message{"target":"message"}
+	その言葉に、俺は──あの一年前の講和会議のこと
+	――ベルナルドが自分のオンナを餌に、犠牲にして
+	仇敵を始末し、争いを終わらせたことを……。
+
+@@message{"target":"message"}
+	絶対に忘れることの出来ない、忘れてはいけない、
+	カタギを巻き込んでしまったあのことを、改めて
+	思い出していた。
+
+@@message{"target":"message"}
+	俺の為に、かつて愛した女を失ったベルナルド。
+
+@@message{"target":"message"}
+	また、他にも……ベルナルドが、色んなものを失って
+	しまうような気がして、俺は──。
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2948.mp3","target":"message"}
+	「あんた、それでいいのかよ……」
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0479.mp3","target":"message"}
+	「言ったろう。俺は、お前さえいれば――
+	　全部、捨ててやるさ」
+
+@@message{"faceFile":"01_fa_gian_3_1_4_1_1_0_0.png","label":"ジャン","voiceFile":"gian_2949.mp3","target":"message"}
+	「………………」
+
+@@message{"target":"message"}
+	くそ。……笑えねえ。いつもの軽口が叩けねえ……。
+
+@@message{"target":"message"}
+	ふと気付けば、ベルナルドは、グラスのウィスキーを
+	半分しか舐めていない。
+
+@@message{"faceFile":"01_fa_gian_2_1_10_0_4_0_0.png","label":"ジャン","voiceFile":"gian_2950.mp3","target":"message"}
+	「……あんま飲まねえな。疲れてるのか？」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_0_7_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0480.mp3","target":"message"}
+	「これは──これから、ＧＤの交渉窓口と連絡を
+	　とらなきゃならないんでね――」
+
+@@message{"faceFile":"01_fa_gian_2_1_9_0_4_0_0.png","label":"ジャン","voiceFile":"gian_2951.mp3","target":"message"}
+	「そっか……」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_1_5_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0481.mp3","target":"message"}
+	「お前は、早くお休み。睡眠は大事だ。
+	　……最近、ゆっくりできなくてすまない」
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_5_0_0.png","label":"ジャン","voiceFile":"gian_2952.mp3","target":"message"}
+	「謝るの早ぇーよ、ぼけ……
+	　当分、ゆっくりできないんだろ」
+
+@@se{"playCount":0,"ambient":false,"id":"Dakisime1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Dakisime1"}
+	ベルナルドが、すっと俺に身を寄せた。
+	両腕を広げ、俺の身体に巻き付け──。
+
+@@message{"faceFile":"03_fa_bernardo_3_1_1_3_2_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0482.mp3","target":"message"}
+	「今日は、これだけで──」
+
+@@message{"target":"message"}
+	軽く、優しく俺を抱きしめると、髪にキスをした。
+
+@@message{"target":"message"}
+	そして、ふと思い付いたように、
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0483.mp3","target":"message"}
+	「大丈夫。
+	　……お前の誕生日までには、終わらせてみせるさ」
+
+@@message{"target":"message"}
+	俺は一瞬、その言葉の理解が遅れる。
+
+@@message{"faceFile":"01_fa_gian_3_1_4_2_7_0_0.png","label":"ジャン","voiceFile":"gian_2953.mp3","target":"message"}
+	「誕生日……。……ああ、忘れてたわ」
+
+@@message{"target":"message"}
+	二代目の誕生日となれば、組織の公式行事。
+	パーティやら会議やら、正直、誕生日という単語から
+	ときめきが失せていた。うんざり、つーか。
+
+@@se{"playCount":0,"ambient":false,"id":"Tatsu1","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"03_st_bernardo_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	身を離したベルナルドが、立ち上がる。
+
+@@soundfade{"time":500,"volume":0,"target":"Tatsu1"}
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0484.mp3","target":"message"}
+	「おやすみ、マイスイート」
+
+//;ＳＥ　扉バタン（出ていく示唆）
+
+@@image{"file":"BG10_03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@se{"playCount":0,"ambient":false,"id":"Door_Close1","volume":1,"file":"SE_ld1_00354.mp3"}
+	微笑んで、行ってしまった。
+
+@@soundfade{"time":500,"volume":0,"target":"Door_Close1"}
+	──これから、厄介ごとの津波が来る予感がする。
+
+@@message{"target":"message"}
+	俺は、自分のグラスを空にすると、ベルナルドが
+	残したグラスの中身も、胃袋に流し込んだ。
+
+@@message{"target":"message"}
+	味がしない──。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf04_cylindrical01_vrt.png"}
+@@message{"target":"message"}
+	じゃあ寝よう、と思っても──。
+
+@@message{"target":"message"}
+	ＧＤと連絡を取っているベルナルド、役員会のジジイ
+	に無理難題ねちねち言われているだろうルキーノ、そ
+	してナイフと弾薬の用意をしているジュリオ……。
+
+@@message{"target":"message"}
+	そして、今頃は歓楽街で、あっさり潰すわけにはいか
+	ない相手の暴力と罵倒、悪意を前に──それを見てい
+	るしかないだろうイヴァン……。
+
+@@message{"target":"message"}
+	仲間達の姿が、頭の中でぐるぐるして寝られそうもな
+	い……。
+
+@@soundfade{"volume":0,"time":250}
+@@image{"file":"BG10_03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf04_cylindrical01_vrt.png"}
+@@message{"faceFile":"01_fa_gian_4_1_2_2_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2954.mp3","target":"message"}
+	「って、あれ……？」
+
+@@message{"target":"message"}
+	俺は、微かな引っかかりに気付く。
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_3_0_0_0.png","label":"ジャン","voiceFile":"gian_2955.mp3","target":"message"}
+	「イヴァン、大丈夫かよ……。
+	　ていうか、ベルナルド、なんで一番やばいヤツに
+	　任せたんだ……」
+
+@@message{"target":"message"}
+	歓楽街の仕切りは、少し範囲が違ってはいるが、
+	イヴァンとルキーノの二人のシノギだ。
+
+@@message{"target":"message"}
+	いざこざを起こしているシカゴの連中を包囲するなら
+	ルキーノと部下でも構わない、いや、むしろそっちの
+	が適任だった筈だ。
+
+@@message{"target":"message"}
+	ベルナルドは、どうして短気で導火線の短いイヴァン
+	に──？
+
+@@message{"target":"message"}
+	……考え過ぎ、か──？
+
+// →[as01_bernardo_007:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

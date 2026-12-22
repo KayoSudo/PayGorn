@@ -1,0 +1,253 @@
+//シーンID[ as04_ivan_032 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;ボンドーネの屋敷
+
+@@image{"y":-14,"file":"BG03_40_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sound{"file":"BGM_gt18.mp3","volume":1}
+	州有数の資産家、ボンドーネ家の邸宅は、デイバンの
+	郊外にある高級住宅地の中でも更に一等地に位置して
+	いた。
+
+@@message{"target":"message"}
+	その邸宅の中も、惨劇に見舞われていた──。
+
+@@message{"target":"message"}
+	選び抜かれたボンドーネの私兵達、当主直属の護衛の
+	一隊が、たった一人の男にその命を果てさせていた。
+
+@@image{"y":-14,"file":"BG03_38_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+//;最後、撃たれる
+@@message{"faceFile":"","label":"警護隊長","voiceFile":"","target":"message"}
+	「旦那様、お逃げください、ここは──」
+
+@@se{"id":"Pistol1","volume":1,"file":"SE_Weapon_0001.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":100,"preTime":100,"color":-285212673}
+@@se{"id":"CHI_1","volume":1,"file":"SE_ld1_00083.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1000,"volume":0,"target":"CHI_1"}
+@@screeneffect{"type":"shake","y":12,"time":250,"x":12}
+@@message{"faceFile":"","label":"警護隊長","voiceFile":"","target":"message"}
+	「うばぁっ！」
+
+@@soundfade{"time":500,"volume":0,"target":"Pistol1"}
+@@se{"id":"Taoreru_1","volume":1,"file":"SE_Action_0021.mp3","ambient":false,"playCount":0}
+	ある者は驚く間もなく、ある者は必死に交戦した末、
+	ある者は当主コージモを守ろうと身を呈し──ロッシ
+	の銃弾に血を撒き散らして床に伏した。
+
+@@soundfade{"time":500,"volume":0,"target":"Taoreru_1"}
+	ロッシの身体は、無駄な動きをしなかった。
+	老人らしい緩慢さも、逸る血気や激情の欠片も、そこ
+	にはない。
+
+@@message{"target":"message"}
+	彼はただ正確に動き、引き金を引き続けた。
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf02_horizontal03_blow.png","reverse":false}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG03_39_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@message{"faceFile":"41_fa_rossi_0_0_0_1_0.png","label":"ロッシ","voiceFile":"rossi_0067.mp3","target":"message"}
+	「……動くな、コージモ……。
+	　逃げても無駄だ。お前の護衛はもう残っていない」
+
+@@message{"target":"message"}
+	ボンドーネが逃げ込み、追い詰められた先は、応接室
+	の一つだった。
+
+@@message{"target":"message"}
+	ゴブラン織りのソファにすがり、姿勢を立て直すボン
+	ドーネ。老人の手は、彼をかばって殺された部下の血
+	で染まっていたが、彼は気付いていなかった。
+
+//;後半、蹴られて血を吹く
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0186.mp3","target":"message"}
+	「何故お前がわしを――」
+
+@@se{"id":"Kick_1","volume":1,"file":"SE_Action_0009.mp3","ambient":false,"playCount":0}
+@@se{"id":"Mishi_1","volume":0.75,"file":"SE_ld1_00261.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":750,"volume":0,"target":"Mishi_1"}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+@@soundfade{"time":500,"volume":0,"target":"Kick_1"}
+@@message{"faceFile":"36_fa_bondone_0_2_0_1_1.png","label":"ボンドーネ","voiceFile":"bondone_0187.mp3","target":"message"}
+	「るッ……はぁッ……！！」
+
+@@message{"target":"message"}
+	棒のようなロッシの長い脚が、前触れ無く動いて、ボ
+	ンドーネの胸を蹴り上げた。
+	みしり、と骨の軋む音がした。
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_1_0.png","label":"ロッシ","voiceFile":"rossi_0068.mp3","target":"message"}
+	「金勘定のしすぎで、ヤクザの流儀も忘れたか――
+	　ああ、そういう奴だったな……お前は。
+	　昔から」
+
+@@se{"id":"Kick_2","volume":1,"file":"SE_Action_0009.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":10,"time":250,"x":10}
+@@soundfade{"time":500,"volume":0,"target":"Kick_2"}
+@@message{"faceFile":"36_fa_bondone_0_4_0_1_1.png","label":"ボンドーネ","voiceFile":"bondone_0188.mp3","target":"message"}
+	「ごぶぉ、……な、何の言いがかりを……。
+	　身内殺し、コーサ・ノストラの誇りも捨てた傭兵風
+	　情がっ……」
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_1_0.png","label":"ロッシ","voiceFile":"rossi_0069.mp3","target":"message"}
+	「それはお前のことだろう。俺がデイバンを出た後……
+	　お前は、コーサ・ノストラの掟を破って……
+	　俺の女房に手を出したな……？」
+
+@@message{"faceFile":"41_fa_rossi_0_2_1_1_0.png","label":"ロッシ","voiceFile":"rossi_0070.mp3","target":"message"}
+	「俺への追及代わりに、あれを暴行したのだろう？
+	　──俺が帰ってこないと、隠し通せると、思ってい
+	　たのか？」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_1.png","label":"ボンドーネ","voiceFile":"bondone_0189.mp3","target":"message"}
+	「わしは…………
+	　わしではない、あれは──」
+
+@@message{"faceFile":"41_fa_rossi_0_0_1_1_0.png","label":"ロッシ","voiceFile":"rossi_0071.mp3","target":"message"}
+	「ボルトロッティはもう、始末したさ……」
+
+@@se{"id":"Kamae_1","volume":1,"file":"SE_Weapon_0043.mp3","ambient":false,"playCount":0}
+	古びた回転式拳銃の銃口が、ボンドーネの額を正確に
+	狙っていた。
+
+@@soundfade{"time":500,"volume":0,"target":"Kamae_1"}
+@@message{"faceFile":"36_fa_bondone_0_4_0_1_1.png","label":"ボンドーネ","voiceFile":"bondone_0190.mp3","target":"message"}
+	「待て！　嘘だ！　待つんだ！
+	　ワシを殺すのは間違いだ、誤解──」
+
+@@se{"id":"Ugoku_1","volume":1,"file":"SE_LF_0015.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_01_black_filter.png","flipX":false,"target":"EFF1"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf02_horizontal03_blow.png","reverse":false}
+@@image{"y":-14,"file":"BG03_39_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf02_horizontal03_blow.png","reverse":false}
+@@soundfade{"volume":0}
+	突如ロッシは身を翻し、部屋の奥にあったもう一つの
+	扉に向け、トリガーを操作する。
+
+@@soundfade{"time":500,"volume":0,"target":"Ugoku_1"}
+//;バレットタイム
+//;ＳＥ　リボルバー
+
+@@se{"id":"Revolver1","volume":1,"file":"SE_Weapon_0033.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":100,"preTime":100,"color":-100663297}
+@@message{"target":"message"}
+	木材を砕く拳銃弾とすれ違うように侵入したライフル
+	弾はロッシの袖をかすめ、コットンの繊維が舞い――
+
+@@soundfade{"time":500,"volume":0,"target":"Revolver1"}
+//;ＳＥ　ライフルの銃声。
+//;ＳＥ　リボルバー（３発）
+
+@@se{"id":"Revolver2","volume":1,"file":"SE_Weapon_0033.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":100,"preTime":100,"color":-167772161}
+@@soundfade{"time":500,"volume":0,"target":"Revolver2"}
+@@wait{"time":250,"force":false}
+@@se{"id":"Revolver3","volume":1,"file":"SE_Weapon_0033.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":10,"time":250,"x":10}
+@@soundfade{"time":500,"volume":0,"target":"Revolver3"}
+@@wait{"time":250,"force":false}
+@@se{"id":"Revolver4","volume":1,"file":"SE_Weapon_0033.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake","y":10,"time":250,"x":10}
+	扉の向こうとこちら側、双方の発射音が干渉するより
+	先に、連なる銃弾が交叉し――
+
+@@soundfade{"time":500,"volume":0,"target":"Revolver4"}
+//;ＳＥ　ボルトライフル連射（ガコジャキ×２回）
+
+@@message{"target":"message"}
+	木製の扉に７つの孔が穿たれる。
+
+@@message{"target":"message"}
+	──ボンドーネは、目の前で起こった一瞬の攻防を、
+	全く理解できなかった。
+
+@@message{"target":"message"}
+	理解できたのは、ロッシが、上着を翻して入ってきた
+	扉へと姿を消したことだけだった。
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_1.png","label":"ボンドーネ","voiceFile":"bondone_0191.mp3","target":"message"}
+	「なに、………………」
+
+//;ＳＥ　奥の扉、開く
+@@se{"id":"Door_Open1","volume":0.55,"file":"SE_A6_22582.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@sound{"file":"BGM_05.mp3","volume":1}
+@@image{"y":-14,"file":"05_st_giulio_after_003.png","flipX":false,"target":"image1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Door_Open1"}
+@@message{"faceFile":"05_fa_giulio_5_1_0_1_1_0_0_1_0.png","label":"ジュリオ","voiceFile":"giulio_0716.mp3","target":"message"}
+	「くっ……おじい、さま……」
+
+@@message{"target":"message"}
+	奥の扉が開き、ボンドーネの次期当主、ジュリオが姿
+	を見せた。その左手には、先程きわどいところで祖父
+	の身を守った、ソウドオフされたライフル。
+
+@@message{"target":"message"}
+	ジュリオは右手で、左の二の腕を押さえていた。
+	そこから──ぼたぼたと、血液がしたたり落ちている。
+
+@@message{"target":"message"}
+	初代狂犬の放った何の変哲もない“ただの”銃弾。
+	だが、ジュリオに確かな手傷を負わせていた……。
+
+@@message{"faceFile":"36_fa_bondone_0_4_0_1_1.png","label":"ボンドーネ","voiceFile":"bondone_0192.mp3","target":"message"}
+	「……ジュリオ！　どこにいたのだ！
+	　何をしておったのだ……は、早く、奴を殺せ、あ、
+	　あのキチガイからわしを守れっ！！」
+
+@@message{"target":"message"}
+	狂乱しつつボンドーネは、普段よりの習いで、ジュリ
+	オに声高く命令する。
+
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_2.png","label":"ジュリオ","voiceFile":"giulio_0717.mp3","target":"message"}
+	「できません……」
+
+@@message{"faceFile":"36_fa_bondone_0_2_0_1_1.png","label":"ボンドーネ","voiceFile":"bondone_0193.mp3","target":"message"}
+	「な……なんだと……！？
+	　わしに逆らう気か！？」
+
+@@message{"target":"message"}
+	支配に慣れた声色に、だがジュリオは長年の怯えを見
+	せず──。
+
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0718.mp3","target":"message"}
+	「この状況下においては、ジャンさんを守るのが、俺
+	　の仕事です。
+	　──カポにそう命令されました」
+
+@@se{"id":"CHI_2","volume":1,"file":"SE_RBSE_1320.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf01_vertical03_blood.png","reverse":false}
+@@image{"y":-14,"file":"BG03_39_01.png","flipX":false,"target":"back"}
+@@image{"y":-14,"file":"05_st_giulio_after_003.png","flipX":false,"target":"image1"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"CHI_2"}
+	驚きの表情に続き、ボンドーネは肺に傷を負ったのか
+	明るい色の血を吐いた。
+
+@@message{"faceFile":"36_fa_bondone_0_2_0_1_1.png","label":"ボンドーネ","voiceFile":"bondone_0194.mp3","target":"message"}
+	「ば、かな……わしの命令を──、っはぁッ」
+
+@@se{"id":"RUN_1","volume":1,"file":"SE_LF_0015.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG03_39_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf02_horizontal03_blow.png","reverse":false}
+@@soundfade{"time":500,"volume":0,"target":"RUN_1"}
+	ジュリオは、重傷の祖父を置き去りに、彼の守るべき
+	男の元へと駆けだしていた──。
+
+// →[as04_ivan_033:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

@@ -1,0 +1,38 @@
+//シーンID[ rockwell03_03dianapalace09_b01_b01 ]
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@image{"file":"BG02_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"dice","volume":1,"file":"SE_B9_11169.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"dice2","volume":1,"file":"SE_B9_11169.mp3"}
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@params{"randomFlg":false,"parameter":{"Memo_Rockwell_Count_CR5_rockwell03_03dianapalace09_b01_b01":"‐“12”"},"global":false}
+@@soundfade{"volume":0,"target":"dice2"}
+@@soundfade{"volume":0,"target":"dice"}
+// ▼ラッキー値変動
+@@params{"randomFlg":false,"parameter":{"LuckyPoint":"+35"},"global":false}
+@@call{"clearAfter":false,"id":"__LuckyProcess"}
+@@message{"faceFile":"31_fa_magro_0_3_2_2_1.png","label":"マーグロ","voiceFile":"magro_0069.mp3","target":"message"}
+
+@@message{"faceFile":"","label":"シカゴマフィア１","voiceFile":"","target":"message"}
+
+@@message{"faceFile":"31_fa_magro_0_2_3_2_1.png","label":"マーグロ","voiceFile":"magro_0070.mp3","target":"message"}
+
+@@message{"faceFile":"","label":"シカゴマフィア４","voiceFile":"","target":"message"}
+
+@@message{"faceFile":"","label":"シカゴマフィア２","voiceFile":"","target":"message"}
+
+@@message{"faceFile":"31_fa_magro_0_2_1_2_1.png","label":"マーグロ","voiceFile":"magro_0071.mp3","target":"message"}
+
+@@sestop{}
+//;選択肢
+//;やめる
+//;投げる
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[rockwell03_03dianapalace09_b01_a01:＜やめる＞]
+// →[rockwell03_03dianapalace09_b01_b02:＜投げる＞]
+
+// END

@@ -1,0 +1,214 @@
+//回想パート
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_24.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+//;背景　星空など？
+@@se{"playCount":0,"ambient":true,"id":"Goso1","volume":0.55,"file":"SE_Footstep_0030.mp3"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+	発射台から電線ケーブルを引っ張り、アルファのとこ
+	ろまで持ってきて、俺達は二人、車の陰に隠れる。
+
+@@soundfade{"time":500,"volume":0,"target":"Goso1"}
+	ベルナルドが、ケーブルと発火装置の接続、腕時計を
+	確認する。
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_0_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0663.mp3","target":"message"}
+	「いかん、不安になってきた……。
+	　──不発だったらどうしよう」
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_5_0_0_0.png","label":"ジャン","voiceFile":"gian_3264.mp3","target":"message"}
+	「なに今更、深刻な顔してんだよ。
+	　あー、親のキモチってやつ？」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_2_2_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0664.mp3","target":"message"}
+	「……値段を思い出すと、ね」
+
+@@message{"faceFile":"01_fa_gian_1_1_7_1_1_0_0.png","label":"ジャン","voiceFile":"gian_3265.mp3","target":"message"}
+	「まぁ、アナタったら。この期に及んでお金の心配？
+	　一生分の笑い話と思えば安いもんさ」
+
+@@message{"target":"message"}
+	──間もなく、時刻は０時を指す。
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0665.mp3","target":"message"}
+	「なあ、ジャン。
+	　一緒にこいつのスイッチを押して、飛ばさないか？」
+
+@@message{"faceFile":"01_fa_gian_2_1_4_2_3_0_0.png","label":"ジャン","voiceFile":"gian_3266.mp3","target":"message"}
+	「いいのけ？　やるやる！」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_1_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0666.mp3","target":"message"}
+	「じゃあ、ここに手を置いて。──そう」
+
+@@se{"playCount":0,"ambient":false,"id":"Te1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Te1"}
+@@message{"target":"message"}
+	俺達は二人、発火装置のスイッチボタンの上に、
+	俺が下、ベルナルドが上で、手を重ねた。
+
+@@message{"target":"message"}
+	ベルナルドが、古い腕時計をのぞきこみ、
+	柔らかく微笑する。
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0667.mp3","target":"message"}
+	「……間に合ったな。
+	　そろそろ日付が変わる。
+	　０時ジャストで、発射しよう」
+
+@@message{"faceFile":"03_fa_bernardo_3_1_3_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0668.mp3","target":"message"}
+	「……発射１５秒前。０で押すよ。
+	　１０秒前」
+
+@@message{"faceFile":"01_fa_gian_2_1_0_4_3_0_0.png","label":"ジャン","voiceFile":"gian_3267.mp3","target":"message"}
+	「……７、６、５、４」
+
+@@soundfade{"volume":0,"time":3000}
+//;ここ、可能でしたらタイミング合わせて、音を重ねて下さい。
+//;難しいようでしたら、ジャンの台詞はカットでお願いします。
+//;台詞に対する、ゲーム中のキャラ名表記はナシで大丈夫です。
+//message{"faceFile":"01_fa_gian_2_1_4_4_3_0_0.png","label":"ジャン","voiceFile":"gian_3268.mp3","target":"message"}
+//「３、２、１」
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0669.mp3","target":"message"}
+	「３、２、１」
+
+@@soundfade{"volume":0,"time":0}
+@@message{"faceFile":"01_fa_gian_2_1_4_2_3_0_0.png","label":"ジャン","voiceFile":"gian_3269.mp3","target":"message"}
+	「発射！！」
+
+@@message{"faceFile":"03_fa_bernardo_3_1_0_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0670.mp3","target":"message"}
+	「発射！！」
+
+@@colorflush{"color":-305345332,"time":50,"postTime":250,"preTime":100}
+@@message{"target":"message"}
+	二人、一緒に力を込め──スイッチ・オン！
+
+//;ＳＥ　ちりちりパチパチ
+
+@@se{"playCount":0,"ambient":true,"id":"Pachi1","volume":1,"file":"SE_A5_09270.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	向こうの発射台から、何かが灼ける音が始まった。
+
+@@message{"target":"message"}
+	アセチレン溶接みたいなシューシューいう音が徐々に
+	高まりをみせ──。
+
+@@soundfade{"time":500,"volume":0,"target":"Pachi1"}
+//;画面フラッシュ
+//;ＳＥ　爆音
+
+@@colorflush{"color":4060086271,"time":50,"postTime":50,"preTime":50}
+@@message{"target":"message"}
+	一気に白い閃光が走った。そして爆音。
+
+@@se{"playCount":0,"ambient":false,"id":"Bomb1A","volume":0.9,"file":"SE_B9_06089.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Bomb1","volume":0.5,"file":"SE_DSSE0031.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"moonmask_inv.png"}
+@@soundfade{"time":3500,"volume":0,"target":"Bomb1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"bad_ev103_as01_bernardo_049.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_25.mp3"}
+@@message{"label":"ジャン","voiceFile":"gian_3270.mp3","target":"message"}
+	「うお！？」
+
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0671.mp3","target":"message"}
+	「やった！　行ったぞ！」
+
+@@message{"target":"message"}
+	首をすくめた俺達の頭上を、ロケットがカッ飛んで
+	行く──。
+
+@@message{"target":"message"}
+	恐ろしいほどの速度で、天へと真っ直ぐ上がっていく。
+
+@@message{"target":"message"}
+	細長かった姿が、みるみる棒に、点へと小さくなって
+	いく。
+
+@@message{"label":"ジャン","voiceFile":"gian_3271.mp3","target":"message"}
+	「……すっ……げぇ……！」
+
+@@message{"target":"message"}
+	白い爆炎の軌跡が、星空に残って――。
+
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0672.mp3","target":"message"}
+	「やった、発射成功だ！　俺達のロケットが飛んだぞ！
+	　──そしてジャン、今日はお前の誕生日だ。
+	　おめでとう！　愛してるぞジャン！」
+
+@@message{"label":"ジャン","voiceFile":"gian_3272.mp3","target":"message"}
+	「……サンキュー、最高の気分だ、なんだよこのヤロ、
+	　くっそ、好きだぜ、ベルナルドぉ！！」
+
+@@message{"target":"message"}
+	俺達は互いの身体に腕を回して叩き合いながら、
+	天を仰ぎロケットを追った。
+
+@@message{"label":"ジャン","voiceFile":"gian_3273.mp3","target":"message"}
+	「ああ、キレーだなぁ、あの白い光……。
+	　すっげぇな、どんどん上がってくぜ」
+
+@@message{"label":"ジャン","voiceFile":"gian_3274.mp3","target":"message"}
+	「なあ、ロケットって……男のコだよな！！」
+
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0673.mp3","target":"message"}
+	「ああ。あいつは、息子だ。
+	　そして、いつか……」
+
+@@message{"label":"ジャン","voiceFile":"gian_3275.mp3","target":"message"}
+	「宇宙まで──！」
+
+@@layervisible{"visible":false,"id":"message"}
+//▼wasのデフォルトの命令セットはアルファ値がないためunityだと不可視状態に処理される
+//SepiaとSepia_REVには同一のマトリクスを書くこと
+@@effect{"wait":true,"patterns":[{"time":1000,"params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_Sepia","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+//
+@@message{"target":"message"}
+	──それが当時、世界中で萌芽を見せていた、宇宙開
+	発へと繋がる種子の一つであることを彼らは知らない。
+
+@@message{"target":"message"}
+	近い未来、月面到達計画が、大国同士の対抗する国家
+	事業へと発展し、実際に成し遂げられるということも
+	──。
+
+@@message{"target":"message"}
+	デイバンの浜辺で、星空を見上げている二人の男。
+
+@@message{"target":"message"}
+	ＣＲ：５二代目カポ、ラッキードッグ・ジャンカルロ。
+	その右腕、幹部筆頭ベルナルド・オルトラーニ。
+
+@@message{"target":"message"}
+	二人の世界に、ゆっくりと銀色の幕が降りてゆく……。
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1500,"pattern":"moonmask.png"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@soundfade{"volume":0,"time":1500}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":2000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}

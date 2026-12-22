@@ -1,0 +1,205 @@
+//シーンID[ prison05_01AM01_intro ]
+
+@@params{"randomFlg":false,"parameter":{"DayPrison":"５日目／"},"global":false}
+//;※冒頭は共通シーンです
+//;最初は黒画面から
+//;SE:遠くで鉄の扉　解錠　開く
+//;ウエイト
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"MorningSIREN_1","volume":0,"file":"SE_A6_19546.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"MorningSIREN_1"}
+//;背景:刑務所/上階通路（朝）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":0,"file":"BGM_03.mp3"}
+@@soundfade{"volume":1,"time":1500}
+	――どんなクソッタレた世界にも、変わらず朝は来る。
+
+@@message{"target":"message"}
+	巣を突っつかれたハチみたいに、不機嫌で殺気立った
+	看守どもが銃を持ってやってくる。
+	そして俺たちはありがたいことに生きて独房の外へ。
+
+@@soundfade{"time":500,"volume":0,"target":"MorningSIREN_1"}
+@@message{"faceFile":"","label":"看守11","voiceFile":"","target":"message"}
+	「おとなしくしろよ、クソッタレども……！
+	　通廊に出て１列に並べ！
+	　命令するまで動くんじゃないぞ」
+
+@@message{"faceFile":"","label":"看守14","voiceFile":"","target":"message"}
+	「……あー。っと。
+	　雑務作業を志願する囚人はいないか！？
+	　作業に志願したいやつは挙手して名乗り出ろ」
+
+@@message{"target":"message"}
+	……結局、この日も作業志願の囚人が集められた。
+	……まあ、俺もちゃっかり志願して。
+
+@@message{"target":"message"}
+	俺のツラを見て、看守がツバをお吐きになりましたが、
+	それでも素人の新人にイチから指示するのは面倒く
+	さいらしく、俺はこの日も雑用で働くことになった。
+
+@@sestop{"id":"MorningSIREN_1"}
+	――これって、まんま、ホールマンの仕事じゃん……。
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	ムショ側が、なんでホールマン制度をいきなり捨てち
+	まったのか――そして、結局は同じような作業のため
+	に囚人を集めて、毎朝面倒を増やしているのか……。
+
+@@message{"target":"message"}
+	最初はワケワカランだったが……たぶん……。
+
+@@message{"target":"message"}
+	ムショの中でいきなり王様ゲームの主役になったＧＤ、
+	ギャング野郎ども――あいつらが、ただ単にそれまで
+	特権階級とはいえ自分たちをこき使った制度……。
+
+@@message{"target":"message"}
+	ホールマン制度と、その頂点に君臨していたあの野獣、
+	ホールマン長にお礼参りしてドブに蹴落としたかった
+	だけ……。
+
+@@message{"target":"message"}
+	……まあ、そのおかげで、このまずい状況のムショの
+	中でも、なんとか俺は動き回れているわけですが。
+	――世の中、どの目がいい方に転がるかわかりません。
+
+@@image{"file":"BG01_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"看守11","target":"message"}
+	「よし。志願した者はこっちへ整列！
+	　外の作業場で配給の手伝いだ、行くぞ」
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@message{"target":"message"}
+	こういうのが何日も続くと、俺のほうも――
+	なんというか、慣れちまったな。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"BG01_09_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	それは、周りで労役に志願した連中も同じカンジだ。
+	どいつもこいつも、独房に閉じ込められて干された
+	ときの恐怖がアタマの中にこびりついてる……。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	たとえこき使われるとしても、１秒でも速く独房の外
+	に出たい……そんな卑屈な恐怖と、そして安堵が男た
+	ちの顔にへばりついていた。
+
+@@message{"target":"message"}
+	……俺は――
+	そいつらの中に混ざり、なるべく表情を殺して……。
+	計画のための、一歩一歩を進んでゆく。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+//;画面切り替え
+//;背景:刑務所/運動場（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant02_rt.png"}
+	外では、業者がトラックでメシを搬入していた。
+	昨日作られた感じで、冷め切ったメシ。
+	食堂が使えなくなってからは毎度この有様……。
+
+@@message{"target":"message"}
+	この前の騒ぎの教訓があるのか配給場の周りにはショッ
+	トガンと警棒を持った看守と州兵までいた。
+	俺はこき使われながら、囚人たちの様子を見……
+
+@@message{"target":"message"}
+	どいつもこいつも、空腹と不味いメシの板挟みになっ
+	てうんざりげっそりしているようだった。
+	暴れる元気がありそうなやつはもう残っていない。
+
+@@message{"target":"message"}
+	そして……。
+	やっぱりＧＤのギャング野郎どもの姿はほとんどない。
+	たまにいても、何かから隠れているようで――
+
+@@message{"target":"message"}
+	俺たち劣勢のマフィアの囚人よりも威勢がない。
+	……どういうこったろうな……？
+	ＧＤのギャング野郎にも二種類いるってことか。
+
+@@message{"target":"message"}
+	それと……。
+	お仲間、うちの幹部たちの姿を囚人の白黒ジマの中に
+	俺は探してみる――
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	……すっごく目立つルキーノは一発で見つかった。
+	だが、ベルナルドたちは見当たらない。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@message{"target":"message"}
+	……まだ独房で順番待ちか、それとも先に作業に出され
+	たか。まあ、いい。
+	あんまりキョロキョロ探して看守の目を引くのもマズイ。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	あとで、別の作業場あたりを探してみるか。
+	もしかしたら所内の清掃に回されているのかも
+	しれない。
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@message{"target":"message"}
+	俺はクソ重たい鍋やパンのハコ、汚れ物の山を運ばさ
+	れ……。
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	さて――と。
+	ぐたぐたに疲れちまったが、そうも言っていられない。
+
+@@message{"target":"message"}
+	俺のシノギを始めるとしよう。
+
+@@params{"randomFlg":false,"parameter":{"ActionPrison":"行動１／"},"global":false}
+//;↑　共通シーンここまで
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[prison05_01AM02_canteen_ep03_01on:＜食堂:P_Tunnel = OFF_and_P_Gonzalez_02 == ON＞]
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[prison05_01AM02_canteen_ep03_02off:＜食堂:P_Tunnel = OFF_and_P_Gonzalez_02 = OFF＞]
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[prison05_01AM03_cellblock_baksi_ep03:＜独房棟:P_Tunnel = OFF＞]
+// →[prison05_01AM04_woodwork_ep03:＜木工作業場＞]
+@@sestop{}
+// END

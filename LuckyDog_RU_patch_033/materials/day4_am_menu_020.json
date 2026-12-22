@@ -1,0 +1,43 @@
+{
+  "section": "__prison04_01AM01_intro02_CTRL",
+  "choices": [
+    {
+      "section": "__prison04_01AM01_intro02_CTRL",
+      "ja": "食堂",
+      "ru": "Столовая",
+      "call": "__prison04_01AM02_canteen_ep01_01_CTRL",
+      "branch_translated_033": true
+    },
+    {
+      "section": "__prison04_01AM01_intro02_CTRL",
+      "ja": "独房棟",
+      "ru": "Камерный корпус",
+      "call": "__prison04_01AM01_intro02_CTRL_SUB",
+      "branch_translated_033": true
+    },
+    {
+      "section": "__prison04_01AM01_intro02_CTRL",
+      "ja": "スクラップ置場",
+      "ru": "Свалка металлолома",
+      "call": "__prison04_01AM05_scrapyard_ep02_CTRL",
+      "branch_translated_033": true
+    }
+  ],
+  "conditional_destination": {
+    "section": "__prison04_01AM01_intro02_CTRL_SUB",
+    "condition": {
+      "query": [
+        {
+          "value": 1,
+          "name": "Flag_P_Simon_01",
+          "exp": "=="
+        }
+      ],
+      "type": "or"
+    },
+    "then_call": "__prison04_01AM04_cellblock_baksi_ep01_CTRL",
+    "else_call": "__prison04_01AM03_cellblock_simon_ep02_CTRL",
+    "unchanged": true
+  },
+  "all_routes_translated": true
+}

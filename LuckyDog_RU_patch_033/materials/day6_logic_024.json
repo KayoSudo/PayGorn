@@ -1,0 +1,1855 @@
+{
+  "controllers": {
+    "__prison06_01AM01_intro_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_01AM01_intro"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_01AM01_intro"
+        }
+      },
+      {
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": 1,
+              "name": "Flag_P_Simon_02",
+              "exp": "=="
+            }
+          ],
+          "type": "or"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "id": "__prison06_01AM02_simon_ep03_01_CTRL",
+          "clearAfter": true
+        }
+      },
+      {
+        "command": "else",
+        "data": {}
+      },
+      {
+        "command": "call",
+        "data": {
+          "id": "__prison06_01AM03_checkpoint_CTRL",
+          "clearAfter": true
+        }
+      },
+      {
+        "command": "endif",
+        "data": {}
+      }
+    ],
+    "__prison06_01AM02_simon_ep03_01_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_01AM02_simon_ep03_01"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_01AM02_simon_ep03_01"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_01AM02_simon_ep03_02_CTRL"
+        }
+      }
+    ],
+    "__prison06_01AM02_simon_ep03_02_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_01AM02_simon_ep03_02"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_01AM02_simon_ep03_02"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_01AM02_simon_ep03_03_CTRL"
+        }
+      }
+    ],
+    "__prison06_01AM02_simon_ep03_03_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_01AM02_simon_ep03_03"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_01AM02_simon_ep03_03"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_01AM03_checkpoint_CTRL"
+        }
+      }
+    ],
+    "__prison06_01AM03_checkpoint_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_01AM03_checkpoint"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": "1",
+              "name": "Flag_P_Tool_01",
+              "exp": "=="
+            },
+            {
+              "value": "1",
+              "name": "Flag_P_Baxy_01",
+              "exp": "=="
+            }
+          ],
+          "type": "or"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "id": "__prison06_01AM03_checkpoint_CTRL_SUB",
+          "clearAfter": true
+        }
+      },
+      {
+        "command": "else",
+        "data": {}
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_01AM06_guard_timeover_CTRL"
+        }
+      },
+      {
+        "command": "endif",
+        "data": {}
+      }
+    ],
+    "__prison06_01AM03_checkpoint_CTRL_SUB_wood": [
+      {
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": 1,
+              "name": "Flag_P_Tool_01",
+              "exp": "=="
+            }
+          ],
+          "type": "or"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "id": "__prison06_01AM04_woodwork_ep04_pickingtool_CTRL",
+          "clearAfter": true
+        }
+      },
+      {
+        "command": "else",
+        "data": {}
+      },
+      {
+        "command": "call",
+        "data": {
+          "id": "__prison06_01AM04_woodwork_ep05_CTRL",
+          "clearAfter": true
+        }
+      },
+      {
+        "command": "endif",
+        "data": {}
+      }
+    ],
+    "__prison06_01AM03_checkpoint_CTRL_SUB_scrapyard": [
+      {
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": 1,
+              "name": "Flag_P_Baxy_01",
+              "exp": "=="
+            }
+          ],
+          "type": "or"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "id": "__prison06_01AM05_scrapyard_ep04_CTRL",
+          "clearAfter": true
+        }
+      },
+      {
+        "command": "else",
+        "data": {}
+      },
+      {
+        "command": "call",
+        "data": {
+          "id": "__prison06_01AM05_scrapyard_ep05_CTRL",
+          "clearAfter": true
+        }
+      },
+      {
+        "command": "endif",
+        "data": {}
+      }
+    ],
+    "__prison06_01AM04_woodwork_ep04_pickingtool_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_01AM04_woodwork_ep04_pickingtool"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "Flag_P_Tool_02": "=1"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_01AM04_woodwork_ep04_pickingtool"
+        }
+      },
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "LuckyPoint": "+10"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__LuckyProcess"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_02_checkpoint_CTRL"
+        }
+      }
+    ],
+    "__prison06_01AM04_woodwork_ep05_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_01AM04_woodwork_ep05"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_01AM04_woodwork_ep05"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_02_checkpoint_CTRL"
+        }
+      }
+    ],
+    "__prison06_01AM05_scrapyard_ep04_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_01AM05_scrapyard_ep04"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_01AM05_scrapyard_ep04"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_02_checkpoint_CTRL"
+        }
+      }
+    ],
+    "__prison06_01AM05_scrapyard_ep05_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_01AM05_scrapyard_ep05"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_01AM05_scrapyard_ep05"
+        }
+      },
+      {
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": 1,
+              "name": "Flag_P_Tool_01",
+              "exp": "=="
+            }
+          ],
+          "type": "or"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "id": "__prison06_01AM05_scrapyard_ep05_CTRL_SUB",
+          "clearAfter": true
+        }
+      },
+      {
+        "command": "else",
+        "data": {}
+      },
+      {
+        "command": "call",
+        "data": {
+          "id": "__prison06_02_checkpoint_CTRL",
+          "clearAfter": true
+        }
+      },
+      {
+        "command": "endif",
+        "data": {}
+      }
+    ],
+    "__prison06_01AM05_scrapyard_ep05_CTRL_SUB": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": true,
+          "parameter": {
+            "Xaicologic": "=8"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": "3",
+              "name": "Xaicologic",
+              "exp": "<="
+            }
+          ],
+          "type": "and"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "id": "__prison06_01AM04_woodwork_ep04_pickingtool_CTRL",
+          "clearAfter": true
+        }
+      },
+      {
+        "command": "else",
+        "data": {}
+      },
+      {
+        "command": "call",
+        "data": {
+          "id": "__prison06_02_checkpoint_CTRL",
+          "clearAfter": true
+        }
+      },
+      {
+        "command": "endif",
+        "data": {}
+      }
+    ],
+    "__prison06_01AM06_guard_timeover_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_01AM06_guard_timeover"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_01AM06_guard_timeover"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_01AM99_badend_timeover_CTRL"
+        }
+      }
+    ],
+    "__prison06_01AM99_badend_timeover_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_01AM99_badend_timeover"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_01AM99_badend_timeover"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__GameOver"
+        }
+      }
+    ],
+    "__prison06_02_checkpoint_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_02_checkpoint"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_02_checkpoint"
+        }
+      },
+      {
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": "1",
+              "name": "Flag_P_Tool_02",
+              "exp": "=="
+            },
+            {
+              "value": "1",
+              "name": "Flag_P_Simon_02",
+              "exp": "=="
+            },
+            {
+              "value": "1",
+              "name": "Flag_P_Tunnel",
+              "exp": "=="
+            }
+          ],
+          "type": "and"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night01_canteen_01_CTRL"
+        }
+      },
+      {
+        "command": "else",
+        "data": {}
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_01AM99_badend_timeover_CTRL"
+        }
+      },
+      {
+        "command": "endif",
+        "data": {}
+      }
+    ],
+    "__prison06_03Night01_canteen_01_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night01_canteen_01"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night01_canteen_01"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night01_canteen_02_CTRL"
+        }
+      }
+    ],
+    "__prison06_03Night01_canteen_02_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night01_canteen_02"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night01_canteen_02"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night01_canteen_03_CTRL"
+        }
+      }
+    ],
+    "__prison06_03Night01_canteen_03_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night01_canteen_03"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night01_canteen_03"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night01_canteen_04_CTRL"
+        }
+      }
+    ],
+    "__prison06_03Night01_canteen_04_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night01_canteen_04"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night01_canteen_04"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night01_canteen_05_CTRL"
+        }
+      }
+    ],
+    "__prison06_03Night01_canteen_05_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night01_canteen_05"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night01_canteen_05"
+        }
+      },
+      {
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": "0",
+              "name": "Flag_P_Bob",
+              "exp": "=="
+            },
+            {
+              "value": "0",
+              "name": "Flag_P_Gonzalez_01",
+              "exp": "=="
+            }
+          ],
+          "type": "and"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night01_canteen_07_simon_01_CTRL"
+        }
+      },
+      {
+        "command": "endif",
+        "data": {}
+      },
+      {
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": "0",
+              "name": "Flag_P_Bob",
+              "exp": "=="
+            },
+            {
+              "value": "1",
+              "name": "Flag_P_Gonzalez_01",
+              "exp": "=="
+            }
+          ],
+          "type": "and"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night01_canteen_06_bob_ep_CTRL"
+        }
+      },
+      {
+        "command": "else",
+        "data": {}
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night01_canteen_badend_bob_CTRL"
+        }
+      },
+      {
+        "command": "endif",
+        "data": {}
+      }
+    ],
+    "__prison06_03Night01_canteen_06_bob_ep_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night01_canteen_06_bob_ep"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night01_canteen_06_bob_ep"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night01_canteen_07_simon_01_CTRL"
+        }
+      }
+    ],
+    "__prison06_03Night01_canteen_badend_bob_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night01_canteen_badend_bob"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night01_canteen_badend_bob"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__GameOver"
+        }
+      }
+    ],
+    "__prison06_03Night01_canteen_07_simon_01_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night01_canteen_07_simon_01"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night01_canteen_07_simon_01"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night01_canteen_07_simon_02_CTRL"
+        }
+      }
+    ],
+    "__prison06_03Night01_canteen_07_simon_02_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night01_canteen_07_simon_02"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night01_canteen_07_simon_02"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night01_canteen_07_simon_03_CTRL"
+        }
+      }
+    ],
+    "__prison06_03Night01_canteen_07_simon_03_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night01_canteen_07_simon_03"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night01_canteen_07_simon_03"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night01_canteen_07_simon_04_CTRL"
+        }
+      }
+    ],
+    "__prison06_03Night01_canteen_07_simon_04_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night01_canteen_07_simon_04"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night01_canteen_07_simon_04"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night01_canteen_07_simon_05_CTRL"
+        }
+      }
+    ],
+    "__prison06_03Night01_canteen_07_simon_05_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night01_canteen_07_simon_05"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night01_canteen_07_simon_05"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night01_canteen_07_simon_06_CTRL"
+        }
+      }
+    ],
+    "__prison06_03Night01_canteen_07_simon_06_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night01_canteen_07_simon_06"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night01_canteen_07_simon_06"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night01_canteen_07_simon_07_CTRL"
+        }
+      }
+    ],
+    "__prison06_03Night01_canteen_07_simon_07_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night01_canteen_07_simon_07"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night01_canteen_07_simon_07"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night01_canteen_07_simon_08_CTRL"
+        }
+      }
+    ],
+    "__prison06_03Night01_canteen_07_simon_08_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night01_canteen_07_simon_08"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night01_canteen_07_simon_08"
+        }
+      },
+      {
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": "0",
+              "name": "Flag_P_Gonzalez_01",
+              "exp": "=="
+            },
+            {
+              "value": "0",
+              "name": "Flag_P_Gonzalez_02",
+              "exp": "=="
+            }
+          ],
+          "type": "and"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night02_morgue01_CTRL"
+        }
+      },
+      {
+        "command": "else",
+        "data": {}
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night01_canteen_07_simon_08_CTRL_SUB"
+        }
+      },
+      {
+        "command": "endif",
+        "data": {}
+      }
+    ],
+    "__prison06_03Night01_canteen_07_simon_08_CTRL_SUB": [
+      {
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": 1,
+              "name": "Flag_P_Lynch_01",
+              "exp": "=="
+            }
+          ],
+          "type": "or"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "id": "__prison06_03Night02_morgue01_CTRL",
+          "clearAfter": true
+        }
+      },
+      {
+        "command": "else",
+        "data": {}
+      },
+      {
+        "command": "call",
+        "data": {
+          "id": "__prison06_03Night99_badend_cr5rinchi_CTRL",
+          "clearAfter": true
+        }
+      },
+      {
+        "command": "endif",
+        "data": {}
+      }
+    ],
+    "__prison06_03Night02_morgue01_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night02_morgue01"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night02_morgue01"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night02_morgue02_CTRL"
+        }
+      }
+    ],
+    "__prison06_03Night02_morgue02_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night02_morgue02"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night02_morgue02"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night02_morgue03_CTRL"
+        }
+      }
+    ],
+    "__prison06_03Night02_morgue03_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night02_morgue03"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night02_morgue03"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night02_morgue04_CTRL"
+        }
+      }
+    ],
+    "__prison06_03Night02_morgue04_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night02_morgue04"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night02_morgue04"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night02_morgue05_CTRL"
+        }
+      }
+    ],
+    "__prison06_03Night02_morgue05_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night02_morgue05"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night02_morgue05"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night02_morgue06_CTRL"
+        }
+      }
+    ],
+    "__prison06_03Night02_morgue06_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night02_morgue06"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night02_morgue06"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night02_morgue07_CTRL"
+        }
+      }
+    ],
+    "__prison06_03Night02_morgue07_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night02_morgue07"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night02_morgue07"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night02_morgue08_CTRL"
+        }
+      }
+    ],
+    "__prison06_03Night02_morgue08_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night02_morgue08"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night02_morgue08"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison06_03Night03_baksi_CTRL"
+        }
+      }
+    ],
+    "__prison06_03Night03_baksi_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night03_baksi"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night03_baksi"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison07_01escape01_CTRL"
+        }
+      }
+    ],
+    "__prison06_03Night99_badend_cr5rinchi_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison06_03Night99_badend_cr5rinchi"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night99_badend_cr5rinchi"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__GameOver"
+        }
+      }
+    ]
+  },
+  "body_control_events": {
+    "__prison06_01AM01_intro": [
+      {
+        "after_source_block": 0,
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DayPrison": "６日目／"
+          },
+          "global": false
+        }
+      }
+    ],
+    "__prison06_01AM02_simon_ep03_01": [],
+    "__prison06_01AM02_simon_ep03_02": [],
+    "__prison06_01AM02_simon_ep03_03": [],
+    "__prison06_01AM03_checkpoint": [
+      {
+        "after_source_block": 1,
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "ActionPrison": "行動１／"
+          },
+          "global": false
+        }
+      }
+    ],
+    "__prison06_01AM04_woodwork_ep04_pickingtool": [
+      {
+        "after_source_block": 30,
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "Memo_Prison_Flag_P_Tool_02_prison06_01AM04_woodwork_ep04_pickingtool": "‐${DayPrison}${ActionPrison}木工作業場：針金を入手"
+          },
+          "global": false
+        }
+      }
+    ],
+    "__prison06_01AM04_woodwork_ep05": [],
+    "__prison06_01AM05_scrapyard_ep04": [
+      {
+        "after_source_block": 100,
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "StandardPlay": "=1"
+          },
+          "global": false
+        }
+      },
+      {
+        "after_source_block": 100,
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_01AM05_scrapyard_ep04_MemPart"
+        }
+      }
+    ],
+    "__prison06_01AM05_scrapyard_ep04_MemPart": [
+      {
+        "after_source_block": 0,
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": 1,
+              "name": "StandardPlay",
+              "exp": "=="
+            }
+          ],
+          "type": "and"
+        }
+      },
+      {
+        "after_source_block": 0,
+        "command": "else",
+        "data": {}
+      },
+      {
+        "after_source_block": 0,
+        "command": "endif",
+        "data": {}
+      },
+      {
+        "after_source_block": 21,
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": 1,
+              "name": "StandardPlay",
+              "exp": "=="
+            }
+          ],
+          "type": "and"
+        }
+      },
+      {
+        "after_source_block": 21,
+        "command": "else",
+        "data": {}
+      },
+      {
+        "after_source_block": 21,
+        "command": "endif",
+        "data": {}
+      }
+    ],
+    "__prison06_01AM05_scrapyard_ep05": [],
+    "__prison06_01AM06_guard_timeover": [],
+    "__prison06_01AM99_badend_timeover": [],
+    "__prison06_03Night01_canteen_01": [],
+    "__prison06_03Night01_canteen_02": [],
+    "__prison06_03Night01_canteen_03": [],
+    "__prison06_03Night01_canteen_04": [],
+    "__prison06_03Night01_canteen_05": [
+      {
+        "after_source_block": 0,
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "StandardPlay": "=1"
+          },
+          "global": false
+        }
+      },
+      {
+        "after_source_block": 0,
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night01_canteen_05_MemPart"
+        }
+      }
+    ],
+    "__prison06_03Night01_canteen_05_MemPart": [
+      {
+        "after_source_block": 0,
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": 1,
+              "name": "StandardPlay",
+              "exp": "=="
+            }
+          ],
+          "type": "and"
+        }
+      },
+      {
+        "after_source_block": 0,
+        "command": "else",
+        "data": {}
+      },
+      {
+        "after_source_block": 0,
+        "command": "endif",
+        "data": {}
+      },
+      {
+        "after_source_block": 14,
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": 1,
+              "name": "StandardPlay",
+              "exp": "=="
+            }
+          ],
+          "type": "and"
+        }
+      },
+      {
+        "after_source_block": 14,
+        "command": "else",
+        "data": {}
+      },
+      {
+        "after_source_block": 14,
+        "command": "endif",
+        "data": {}
+      }
+    ],
+    "__prison06_03Night01_canteen_06_bob_ep": [],
+    "__prison06_03Night01_canteen_07_simon_01": [],
+    "__prison06_03Night01_canteen_07_simon_02": [],
+    "__prison06_03Night01_canteen_07_simon_03": [],
+    "__prison06_03Night01_canteen_07_simon_04": [],
+    "__prison06_03Night01_canteen_07_simon_05": [],
+    "__prison06_03Night01_canteen_07_simon_06": [],
+    "__prison06_03Night01_canteen_07_simon_07": [
+      {
+        "after_source_block": 0,
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "StandardPlay": "=1"
+          },
+          "global": false
+        }
+      },
+      {
+        "after_source_block": 6,
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "StandardPlay": "=1"
+          },
+          "global": false
+        }
+      },
+      {
+        "after_source_block": 6,
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night01_canteen_07_simon_07_MemPart"
+        }
+      }
+    ],
+    "__prison06_03Night01_canteen_07_simon_07_MemPart": [
+      {
+        "after_source_block": 0,
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": 1,
+              "name": "StandardPlay",
+              "exp": "=="
+            }
+          ],
+          "type": "and"
+        }
+      },
+      {
+        "after_source_block": 0,
+        "command": "else",
+        "data": {}
+      },
+      {
+        "after_source_block": 0,
+        "command": "endif",
+        "data": {}
+      },
+      {
+        "after_source_block": 22,
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": 1,
+              "name": "StandardPlay",
+              "exp": "=="
+            }
+          ],
+          "type": "and"
+        }
+      },
+      {
+        "after_source_block": 22,
+        "command": "else",
+        "data": {}
+      },
+      {
+        "after_source_block": 22,
+        "command": "endif",
+        "data": {}
+      }
+    ],
+    "__prison06_03Night01_canteen_07_simon_08": [],
+    "__prison06_03Night01_canteen_badend_bob": [],
+    "__prison06_03Night02_morgue01": [],
+    "__prison06_03Night02_morgue02": [
+      {
+        "after_source_block": 0,
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "StandardPlay": "=1"
+          },
+          "global": false
+        }
+      },
+      {
+        "after_source_block": 0,
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night02_morgue02_MemPart"
+        }
+      }
+    ],
+    "__prison06_03Night02_morgue02_MemPart": [
+      {
+        "after_source_block": 34,
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": 1,
+              "name": "StandardPlay",
+              "exp": "=="
+            }
+          ],
+          "type": "and"
+        }
+      },
+      {
+        "after_source_block": 34,
+        "command": "else",
+        "data": {}
+      },
+      {
+        "after_source_block": 34,
+        "command": "endif",
+        "data": {}
+      }
+    ],
+    "__prison06_03Night02_morgue03": [],
+    "__prison06_03Night02_morgue04": [],
+    "__prison06_03Night02_morgue05": [],
+    "__prison06_03Night02_morgue06": [
+      {
+        "after_source_block": 0,
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "StandardPlay": "=1"
+          },
+          "global": false
+        }
+      },
+      {
+        "after_source_block": 0,
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison06_03Night02_morgue06_MemPart"
+        }
+      }
+    ],
+    "__prison06_03Night02_morgue06_MemPart": [
+      {
+        "after_source_block": 0,
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": 1,
+              "name": "StandardPlay",
+              "exp": "=="
+            }
+          ],
+          "type": "and"
+        }
+      },
+      {
+        "after_source_block": 0,
+        "command": "else",
+        "data": {}
+      },
+      {
+        "after_source_block": 0,
+        "command": "endif",
+        "data": {}
+      },
+      {
+        "after_source_block": 40,
+        "command": "if",
+        "data": {
+          "query": [
+            {
+              "value": 1,
+              "name": "StandardPlay",
+              "exp": "=="
+            }
+          ],
+          "type": "and"
+        }
+      },
+      {
+        "after_source_block": 40,
+        "command": "else",
+        "data": {}
+      },
+      {
+        "after_source_block": 40,
+        "command": "endif",
+        "data": {}
+      }
+    ],
+    "__prison06_03Night02_morgue07": [],
+    "__prison06_03Night02_morgue08": [],
+    "__prison06_03Night03_baksi": [],
+    "__prison06_03Night99_badend_cr5rinchi": []
+  },
+  "checkpoint_menu": {
+    "section": "__prison06_01AM03_checkpoint_CTRL_SUB",
+    "shown_only_when_tool_or_baxy_known": true,
+    "choices": [
+      {
+        "ja": "木工作業場",
+        "ru": "Столярная мастерская",
+        "call": "__prison06_01AM03_checkpoint_CTRL_SUB_wood",
+        "condition": {
+          "query": [
+            {
+              "value": 1,
+              "name": "Flag_P_Tool_01",
+              "exp": "=="
+            }
+          ],
+          "type": "or"
+        },
+        "variants": [
+          "__prison06_01AM04_woodwork_ep04_pickingtool",
+          "__prison06_01AM04_woodwork_ep05"
+        ]
+      },
+      {
+        "ja": "スクラップ置場",
+        "ru": "Свалка металлолома",
+        "call": "__prison06_01AM03_checkpoint_CTRL_SUB_scrapyard",
+        "condition": {
+          "query": [
+            {
+              "value": 1,
+              "name": "Flag_P_Baxy_01",
+              "exp": "=="
+            }
+          ],
+          "type": "or"
+        },
+        "variants": [
+          "__prison06_01AM05_scrapyard_ep04",
+          "__prison06_01AM05_scrapyard_ep05"
+        ]
+      }
+    ],
+    "both_choices_end_in_the_afternoon_checkpoint": true,
+    "tool_route_may_repeat_after_scrapyard": true
+  },
+  "journals": [
+    {
+      "section": "__prison06_01AM04_woodwork_ep04_pickingtool",
+      "after_source_block": 30,
+      "parameter": "Memo_Prison_Flag_P_Tool_02_prison06_01AM04_woodwork_ep04_pickingtool",
+      "japanese_value": "‐${DayPrison}${ActionPrison}木工作業場：針金を入手",
+      "russian_value": "‐${DayPrison}${ActionPrison}Столярная мастерская: проволока добыта",
+      "text_moved_into_russian": true
+    }
+  ],
+  "scrapyard_random_gate": {
+    "section": "__prison06_01AM05_scrapyard_ep05_CTRL_SUB",
+    "random_parameter": {
+      "Xaicologic": "=8"
+    },
+    "condition": {
+      "value": "3",
+      "name": "Xaicologic",
+      "exp": "<="
+    },
+    "then_call": "__prison06_01AM04_woodwork_ep04_pickingtool_CTRL",
+    "other_branch": "__prison06_02_checkpoint_CTRL",
+    "affects_text": false,
+    "rng_distribution_not_assumed": true,
+    "flag_set_only_in_the_tool_branch": "Flag_P_Tool_02",
+    "no_loop_without_the_gate": true
+  },
+  "day6_entry_control": "__prison06_01AM01_intro_CTRL",
+  "day7_entry_control": "__prison07_01escape01_CTRL",
+  "luck_helper_not_executed": true,
+  "luck_calls_not_combined": true,
+  "all_text_sections_translated": true
+}

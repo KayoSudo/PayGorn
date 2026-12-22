@@ -1,0 +1,116 @@
+//シーンID[ prison07_01escape08 ]
+@@sound{"volume":1,"file":"BGM_gt09.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;SE:走ってくる複数　革靴　看守たち
+//;↓最初は火災と暴動鎮圧任務、バクシーに気づいていません
+@@se{"playCount":0,"ambient":true,"id":"GuardTeam_Step1","volume":0,"file":"SE_Footstep_0005.mp3"}
+@@soundfade{"time":1000,"volume":1,"target":"GuardTeam_Step1"}
+@@image{"file":"BG01_08_03_blur_side.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal02_blow.png"}
+@@message{"target":"message"}
+	そのとき、通路の先の壁にけたたましい革靴の足音と
+	ともに何人もの看守の影が映り込み、すぐに銃で武装
+	したその姿が現れる。
+
+@@message{"faceFile":"","label":"看守６","voiceFile":"","target":"message"}
+	「クソッ、聞いてねえぞクソッタレ！
+	　なんで火事まで――」
+
+//;↓ガチ緊張
+@@message{"faceFile":"","label":"看守８","voiceFile":"","target":"message"}
+	「は……発砲許可が出ている！！　いいか！？
+	　抵抗したら、構わん……！　うて、撃つんだ！」
+
+//;↓気づいた
+@@message{"faceFile":"","label":"看守12","voiceFile":"","target":"message"}
+	「おい、待てよ俺たちだけじゃあ……。
+	　……！？　……っ、あ、あ！？」
+
+@@se{"playCount":0,"ambient":false,"id":"Guard12_Stop","volume":0.5,"file":"SE_LF_0014.mp3"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":250,"volume":0,"target":"GuardTeam_Step1"}
+@@message{"faceFile":"","label":"看守６","voiceFile":"","target":"message"}
+	「ッ、なんだ、止まる、な……う、うわ！？」
+
+@@soundfade{"time":250,"volume":0,"target":"Guard12_Stop"}
+	その看守たちは、通路のただ中で……気づいた。
+	通路の向こうから進んでくる、囚人服の集団――
+	バクシーが率いるギャングたちの姿に、
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"看守８","voiceFile":"","target":"message"}
+	「な、な！？　き、貴様らあああ！？」
+
+@@message{"target":"message"}
+	看守たちは、ギクっと固まって足を止める。
+	そして……。
+	そこで、全員が判断を迷ってしまい――
+
+@@message{"faceFile":"","label":"看守15","voiceFile":"","target":"message"}
+	「だ、脱走……か？」
+
+@@message{"faceFile":"","label":"看守６","voiceFile":"","target":"message"}
+	「まさか、ゴンザレスのクソッタレの……。
+	　おい、貴様ら！　動くな！
+	　なんで……そんなところにいる、おい！？」
+
+@@message{"target":"message"}
+	貴重な、彼らの優位の可能性があった数秒を無駄に
+	してしまっていた。
+	その看守たちの目の前で、
+
+@@image{"file":"BG01_09_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+//;SE:ジャキ　銃構え
+@@image{"file":"02_st_baxy_prison2_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_0_2_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0126.mp3","target":"message"}
+	「ホ、ホォウ。フン」
+
+@@message{"target":"message"}
+	ひときわ背の高い囚人、バクシーがつまらなさそうに
+	首を回し、ゴキンという音を鳴らす。
+	そして、その手は気だるそうに動き、
+
+//;SE:鉄パイプ　弾丸装填
+@@se{"playCount":0,"ambient":false,"id":"PipeGun_Open","volume":0.6,"file":"SE_Misc_0021.mp3"}
+@@message{"target":"message"}
+	手にしていた鉄パイプの得物を操作し――
+	そこに、手に持っていた玩具のような赤色の円筒を
+	……散弾の実包を突き刺す。
+
+@@soundfade{"time":500,"volume":0,"target":"PipeGun_Open"}
+@@se{"playCount":0,"ambient":false,"id":"PipeGun_Close","volume":0.6,"file":"SE_Misc_0020.mp3"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"看守12","voiceFile":"","target":"message"}
+	「……な！？　あ、あいつ……」
+
+@@soundfade{"time":500,"volume":0,"target":"PipeGun_Close"}
+//;SE:ジャキン　鉄パイプ銃閉じる
+@@message{"target":"message"}
+	看守たちは、目の前にいる凶悪な集団が――
+	そのリーダー格の巨漢が、手にしていた鉄パイプの
+	道具に、見覚えのある散弾を込めたのに気づく。
+
+@@message{"faceFile":"","label":"看守６","voiceFile":"","target":"message"}
+	「あ……！　あいつ！？　く！？
+	　じゅ、銃を持ってる！　う、うて、撃て！」
+
+@@message{"target":"message"}
+	バクシーの歯を剥いた口、顎がギュウと釣り上がり――
+	手の中の鉄パイプ、そのどす黒い銃口が看守たちを狙う。
+
+// →[prison07_01escape09:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

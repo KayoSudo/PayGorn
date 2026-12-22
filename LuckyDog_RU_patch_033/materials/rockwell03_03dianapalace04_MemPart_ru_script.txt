@@ -1,0 +1,162 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@image{"file":"BG02_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG02_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+@@message{"target":"message"}
+	—— …………
+
+@@message{"faceFile":"30_fa_ernest_0_0_0_1_0.png","label":"Эрнесто","voiceFile":"ernest_0017.mp3","target":"message"}
+	«Ун? Что это, он кто такой»
+
+@@message{"faceFile":"31_fa_magro_0_1_0_1_0.png","label":"Магро","voiceFile":"magro_0009.mp3","target":"message"}
+	«Что это, тот грязный мальчишка?»
+
+@@message{"target":"message"}
+	……Мужчины, бывшие там, на меня
+	смотрели голосом самого недовольства и
+	мордами…….
+
+@@message{"target":"message"}
+	Кондиционер хорошо не работает в этом
+	лаундже, у всякого парня лицо, жирный
+	пот всплывает…….
+
+@@message{"target":"message"}
+	Выстроившиеся, с чикагским акцентом
+	якудза ——
+
+@@message{"target":"message"}
+	……Меня перед ними, будто обезьяну,
+	вытащили…….
+
+//;EV▽▽▽
+//;bad_ev030
+@@sound{"volume":0,"file":"BGM_bad08.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"bad_ev030_rockwell03_03dianapalace04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf02_horizontal05_nlp.png"}
+@@message{"label":"Дейв","voiceFile":"dave_0123.mp3","target":"message"}
+	«Ну же, господа! Чикаго почтенной организации братья! Сюда
+	притащили, этого мужчину —— Господа, знакомы ведь?»
+
+//;ＣＲ：５＝シーアールファイブ
+@@message{"label":"Дейв","voiceFile":"dave_0124.mp3","target":"message"}
+	«Недавно, на Восточном побережье кичится мафия, CR:5. Этот —
+	её член»
+
+@@message{"target":"message"}
+	……Чёртов парень, этот противный голос
+	Дейва. На тот голос, и на меня,
+	вытащенного руками подчинённых,
+
+@@message{"target":"message"}
+	чикагские якудза смотрели.
+
+@@message{"label":"Эрнесто","voiceFile":"ernest_0018.mp3","target":"message"}
+	«……CR:5 что ли. Фун. Смена поколений и весьма красиво стало
+	слышал, но —— он-то, что такое?»
+
+@@message{"label":"Дейв","voiceFile":"dave_0125.mp3","target":"message"}
+	«Хорошо спросили. Этот мужчина……. CR:5 босс, Жнец Алессандро,
+	и кадр Грегоретти уровня большая фигура не, но ——»
+
+@@message{"label":"Дейв","voiceFile":"dave_0126.mp3","target":"message"}
+	«Всё же, господа. Это имя один раз услышать изволили ведь?»
+
+@@message{"label":"Дейв","voiceFile":"dave_0127.mp3","target":"message"}
+	«Лаки-Дог Джанкарло!»
+
+@@message{"target":"message"}
+	……Чёртов парень рот —— моё имя,
+	выплюнул.
+
+@@message{"label":"Коломби","voiceFile":"colombi_0011.mp3","target":"message"}
+	«Ого. Лаки-Дог?»
+
+@@message{"label":"Магро","voiceFile":"magro_0010.mp3","target":"message"}
+	«Ха-а, что там то. Дядя, знаешь ли того мальчишку дело»
+
+//;前段は甥っ子のマーグロに、後段はデイヴへの問いかけ
+//;コロンビ、ボングのおっさん連中は、若い衆の噂程度に聞いただけ
+@@message{"label":"Коломби","voiceFile":"colombi_0012.mp3","target":"message"}
+	«Ну, из разряда бессмысленных слухов —— но, он настоящий
+	Лаки-Дог…… говоришь так?»
+
+@@message{"label":"Эрнесто","voiceFile":"ernest_0019.mp3","target":"message"}
+	«Неужели такой убогий мальчишка, а-а…… Немного имя
+	проигрывает сверх меры не?»
+
+//;若い衆はリアルタイム世代
+@@se{"playCount":0,"ambient":true,"id":"gaya","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1000,"volume":0.25,"target":"gaya"}
+@@message{"faceFile":"","label":"Чикагская мафия 1","voiceFile":"","target":"message"}
+	«……Ой-ой-ой. Лаки-Дог пришёл что ли.
+	Этот удивил»
+
+//;シカゴマフィア:ダイアナパレス２は過去に刑務所でジャンを見たことがある
+@@message{"faceFile":"","label":"Чикагская мафия 4","voiceFile":"","target":"message"}
+	«Правда……. Он, Лаки-Джан ведь»
+
+//;SE:ガヤガヤとざわめき
+//;↓話は聞いていたけど……えっ、いまここで？
+@@message{"label":"Итан","voiceFile":"ethan_0018.mp3","target":"message"}
+	«——— Джан……. —— говоришь…………?»
+
+//;SE:ガヤガヤとざわめき。大きくなる
+@@soundfade{"time":1500,"volume":0.3,"target":"gaya"}
+@@message{"label":"Магро","voiceFile":"magro_0011.mp3","target":"message"}
+	«Оу, вы. Он, такая знаменитость что ли?»
+
+@@message{"faceFile":"","label":"Чикагская мафия 2","voiceFile":"","target":"message"}
+	«Из тюрьмы сидевшего парня слышал
+	дело……. Чрезвычайно везучий парень
+	есть мол —— Э-э, так, слышал»
+
+@@message{"faceFile":"","label":"Чикагская мафия 2","voiceFile":"","target":"message"}
+	«Мастер побегов —— из тюрьмы
+	Синг-Синг тоже легко вышел мол,
+	говорят……»
+
+@@message{"label":"Коломби","voiceFile":"colombi_0013.mp3","target":"message"}
+	«Врождённая удача, а удачу использовать не умеющий пискля. И
+	этим —— приклеилось прозвище Лаки-Дог, было ведь»
+
+@@message{"faceFile":"","label":"Чикагская мафия 1","voiceFile":"","target":"message"}
+	«Э-э, примерно. Такой парень»
+
+@@image{"file":"BG02_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	—— Шумно………
+
+@@message{"target":"message"}
+	—— К дерьму липнущих мух чем,
+	шумно………
+
+@@message{"target":"message"}
+	—— Легко моё имя звать не смей……
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@soundfade{"time":1000,"volume":0,"target":"gaya"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
