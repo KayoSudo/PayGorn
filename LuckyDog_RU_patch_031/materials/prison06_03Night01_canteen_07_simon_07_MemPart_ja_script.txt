@@ -1,0 +1,148 @@
+//回想パート
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@sound{"volume":0,"file":"BGM_bad21.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@endif
+//△△△△△
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	看守たちが動き、そしてざわめいていた囚人たちの
+	輪も風に吹かれた草のように、ゴミのように動く。
+	ほかの看守たちも食堂に集まり、警笛を鳴らし、
+
+@@se{"playCount":0,"ambient":false,"id":"Guard_Whistle","volume":1,"file":"SE_B3_17586.mp3"}
+@@message{"faceFile":"","label":"看守６","voiceFile":"","target":"message"}
+	「――時間だぞ、このクソッタレども！！
+	　いつまで乞食してやがる、ゴキブリどもが。
+	　さっさと整列しろ！　通廊ごとに並べ！」
+
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「グズグズしてやがると！
+	　骨叩き折って懲罰房に放り込むぞ、クソが。
+	　廊下に出て、並べ、急げ！」
+
+@@soundfade{"time":250,"volume":0,"target":"Guard_Whistle"}
+@@message{"target":"message"}
+	看守どもは、食堂に集まっていた物乞いの囚人たちを、
+	おこぼれ狙いの男たちを警棒で追い立てる。
+	看守連中は、床の死体をツバ吐くような目で見、
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「あー、３、４人、残れ！
+	　そのジジイの死体を、モルグに運ぶんだ。
+	　……あー、ちょうど今日は週末の搬出か」
+
+//;SE:ざわざわ
+@@message{"target":"message"}
+	食堂に集まっていた囚人たちが、追い散らされるよう
+	にして通路に出され、行列を組まされ、怒鳴られ、殴
+	られながら独房へと連行されてゆく。
+
+@@se{"playCount":0,"ambient":false,"id":"Simon_InPouch01","volume":1,"file":"SE_Apparel_0002.mp3"}
+	看守の一人が死体袋を持ってくると、それをシモン爺
+	の亡骸に放り投げてゆく。
+	……俺は、ぼんやりそれを見下ろし――
+
+@@soundfade{"time":500,"volume":0,"target":"Simon_InPouch01"}
+	ゴンザレスが、数人の手下を引き連れて食堂から出て
+	ゆくのを視界の端に映し……ぼんやりと、見る。
+	そこに、あのクソ野郎が紛れ込んでいるのを、見る。
+
+@@message{"target":"message"}
+	……だが、俺は動かない、動けない――
+	ほとんどの囚人が通路に追い出され、食堂にはマテを
+	されたゴンザレスの手下たちが固まっていた。
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「おまえ、さっさと……！
+	　ああ、死体運びをするのか？　おい、貴様！？」
+
+@@message{"target":"message"}
+	俺は、目の前に警棒をつきつけられて、ようやく……。
+	呆けたように首をがくがく振って、はいと答える。
+	……もう――死の危険は、去った。
+
+@@message{"target":"message"}
+	……俺は――
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「さっさと動け！
+	　お前と、あとそこのおまえ！　来い。
+	　そのジジイを袋に詰めて、運ぶんだ――」
+
+@@message{"target":"message"}
+	俺は、声になっていないような返事をして。
+	そして……。
+	湿ったボロ布のようなシモン爺の亡骸を、動かす。
+
+@@image{"file":"gradation_01_rev.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+//;SE:ズルズル引きずる　袋の布
+@@se{"playCount":0,"ambient":false,"id":"Simon_InPouch02","volume":1,"file":"SE_LF_0009.mp3"}
+	俺は、もう一人のカタギの囚人と一緒になって、
+	シモン爺の体を持ち上げ、袋に詰めて……。
+	凶器のガラスビンが刺さったままの、死体を――
+
+@@soundfade{"time":500,"volume":0,"target":"Simon_InPouch02"}
+	その破片を抜いてやることもできないまま、
+	いや、それすら思いつかないまま……。
+	知り合いの亡骸を、殺された男の死体を片付ける。
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「クソ……。安置所に運ぶぞ、持って来い」
+
+@@message{"target":"message"}
+	俺はもう一人の囚人と一緒に、袋詰にしたシモン爺の
+	ちっぽけな亡骸を……だが、グニャグニャで、今に
+	なって袋に血をにじませているそれを、仕方なく――
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;EV▽▽▽
+//;bad_ev007
+@@image{"file":"bad_ev007_prison06_03Night01_canteen_07_simon_07.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:コンクリの上を引きずる
+@@se{"playCount":0,"ambient":false,"id":"Trail_Pouch01","volume":0.7,"file":"SE_LF_0010.mp3"}
+	二人で袋を引きずって、運ぶ。
+	……食堂の、湿ったコンクリの上を引きずり……。
+
+@@soundfade{"time":500,"volume":0,"target":"Trail_Pouch01"}
+	俺は、考えることをやめてしまったアタマのまま――
+	不機嫌な看守のあとをついて、ハンパな重さの死体袋
+	を引いて、自分が死人のような足取りで、進む。
+
+@@message{"target":"message"}
+	ほかの囚人たちが、隊列を組まされて独房の通廊へと
+	行進させられている横を……。
+
+//;SE:ひきずる
+
+@@se{"playCount":0,"ambient":false,"id":"Trail_Pouch02","volume":0.7,"file":"SE_B3_03119.mp3"}
+	俺と、もう一人の囚人はシモン爺の入った死体袋を
+	引きずって、進んでゆく。
+	先導する看守は、貧乏クジをひいた溜め息をつく。
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

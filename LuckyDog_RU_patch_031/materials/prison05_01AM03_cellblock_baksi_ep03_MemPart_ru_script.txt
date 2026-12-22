@@ -1,0 +1,330 @@
+//回想パート
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@endif
+//△△△△△
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//;バクシー登場
+//;EV▽▽▽
+//;bad_ev023
+@@sound{"volume":1,"file":"BGM_bad11.mp3"}
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"label":"Бакши","voiceFile":"baxy_0027.mp3","target":"message"}
+	«Хе, хе… Кто… это?..
+	Что ты, делаешь,
+	тут?..»
+
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@message{"label":"Джан","voiceFile":"gian_0493.mp3","target":"message"}
+	«А-а… ты… тише,
+	громкий какой…
+	Не выходи туда…!»
+
+@@message{"label":"Бакши","voiceFile":"baxy_0028.mp3","target":"message"}
+	«Фуэ-э? Что, что?»
+
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	Тот псих… чокнутый
+	Бакши. …Когда он
+	только успел?..
+
+@@message{"target":"message"}
+	Он и правда взялся
+	из ниоткуда за спиной.
+
+@@message{"label":"Бакши","voiceFile":"baxy_0029.mp3","target":"message"}
+	«Что-о ты, де-ла-ешь?..»
+
+@@message{"target":"message"}
+	Он тянет шею, как кот
+	потягивается, —
+	длинную, бесконечную —
+
+@@message{"target":"message"}
+	и поворачивает лицо
+	к проходу с тоннелем…
+
+@@message{"target":"message"}
+	Я поспешно тяну Бакши
+	за одежду, усаживая.
+	Он, несмотря на тушу,
+
+@@message{"target":"message"}
+	плюхается рядом
+	и снова —
+
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"label":"Бакши","voiceFile":"baxy_0030.mp3","target":"message"}
+	«А что там?..
+	Ну что-о?..»
+
+@@message{"target":"message"}
+	Не то черепаха, не то
+	змея, не то щупальце.
+	Тянется шеей
+
+@@message{"target":"message"}
+	и пытается заглянуть
+	в восьмую камеру.
+
+@@message{"label":"Джан","voiceFile":"gian_0494.mp3","target":"message"}
+	«Дурак! Не пялься.
+	Заметят — изобьют
+	до полусмерти… На, держи».
+
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;SE:マッチ　煙草
+@@se{"playCount":0,"ambient":false,"id":"hi","volume":1,"file":"SE_A5_09267.mp3"}
+@@colorflush{"color":3221225471,"time":100,"postTime":250,"preTime":50}
+@@soundfade{"time":1000,"volume":0,"target":"hi"}
+	Я прикрываю…
+	да разве теперь
+	прикроешь?..
+
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"label":"Бакши","voiceFile":"baxy_0031.mp3","target":"message"}
+	«Хи, хи. Хи-а.
+	Сигарета, хи-ха».
+
+@@message{"target":"message"}
+	Как бы то ни было,
+	чтобы не привлекать
+	взгляды стражи,
+
+@@message{"target":"message"}
+	я делюсь сигаретами —
+	мол, сидим с зэком
+	на перекуре, и всё.
+
+@@message{"target":"message"}
+	…Там, напротив,
+	стражник сверлил меня
+	взглядом. И вдруг
+
+@@message{"target":"message"}
+	его взгляд стал
+	презрительным, и он
+	отвернулся со скукой.
+
+//;↓２段目は、ぷかぷかふかしながら風味で
+@@message{"label":"Бакши","voiceFile":"baxy_0032.mp3","target":"message"}
+	«Хи, хи… ухи, совсем
+	новая сигарета.
+	У… фу-у, вкусно. Спа-си-бо…»
+
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	Он смотрит на меня,
+	склоняет голову
+	и тычет пальцем…
+
+@@message{"label":"Джан","voiceFile":"gian_0495.mp3","target":"message"}
+	«А, ага… э-э…
+	Джан».
+
+@@message{"label":"Бакши","voiceFile":"baxy_0033.mp3","target":"message"}
+	«Джа… а-н?»
+
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	Я, прячась в дыму,
+	снова глянул
+	на восьмую.
+
+@@message{"target":"message"}
+	…Стража на меня
+	не смотрит. …Кажется.
+	Всё ли ладно…
+
+@@message{"target":"message"}
+	Но и дёргаться
+	сразу —
+
+//;EVここまで▲▲▲
+//;SE:足音　囚人複数　肩で風切って進む
+
+@@se{"playCount":0,"ambient":false,"id":"syujinStep1","volume":0.7,"file":"SE_Footstep_0058.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+	…Ой, плохо-плохо.
+
+@@message{"faceFile":"","label":"Заключённый 56","voiceFile":"","target":"message"}
+	«А? Наконец смена?
+	Чего так долго, чёрт».
+
+@@message{"target":"message"}
+	Едва успел. Сзади,
+	со стороны столовой,
+	как раз брёл
+
+@@message{"target":"message"}
+	другой гангстер,
+	лениво. …Дёрнулся бы —
+	и лоб в лоб.
+
+@@message{"faceFile":"","label":"Заключённый 57","voiceFile":"","target":"message"}
+	«У нас тоже беда:
+	босс не в духе.
+	Так что не попадайтесь».
+
+@@message{"faceFile":"","label":"Заключённый 56","voiceFile":"","target":"message"}
+	«Ух, жуть.
+	――Ладно, понял.
+	Буду осторожен. Спасибо».
+
+@@message{"target":"message"}
+	…Стражники болтают
+	о своём. Я выдыхаю…
+
+@@message{"target":"message"}
+	и делаю вид, что
+	отдыхаю после туалета.
+
+@@soundfade{"time":500,"volume":0,"target":"syujinStep1"}
+//;↓ひとりごと、考えモード
+//;EV▽▽▽
+//;bad_ev023
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_0496.mp3","target":"message"}
+	«Фу-ух… напугался…
+	Ах, чёрт, я же чуть
+	не обделался. Вот же…»
+
+@@message{"target":"message"}
+	А Бакши, который
+	всеми пальцами
+	и глазами вцепился
+
+@@message{"target":"message"}
+	в мою короткую
+	сигарету, меня будто
+	совсем не слышит…
+
+@@message{"label":"Бакши","voiceFile":"baxy_0034.mp3","target":"message"}
+	«Хе, хе-хе… ун, ме-е…
+	Джан, сигарета вкусная,
+	вкусная, хе-хе…»
+
+@@message{"target":"message"}
+	Обжёг палец
+	о бычок и слюнявит
+	его огромным ртом…
+
+@@message{"target":"message"}
+	Бакши ухмыляется,
+	как ребёнок.
+
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_08.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	У меня даже злость
+	пропала.
+
+@@message{"label":"Джан","voiceFile":"gian_0497.mp3","target":"message"}
+	«Бычки не теряй. Пять
+	штук наберёшь —
+	обменяю на новую».
+
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"label":"Бакши","voiceFile":"baxy_0035.mp3","target":"message"}
+	«А, у-у. Пя… пять…
+	Хи, фу, пять… у-у».
+
+@@message{"target":"message"}
+	Сгорбившись
+	и склонив голову,
+	он считает пальцы —
+
+@@message{"target":"message"}
+	огромный жалкий
+	мужик. Я вздыхаю
+	и снова кошусь на восьмую.
+
+//;↓埋まったりしてない　バッチリ聞きました
+@@message{"label":"Бакши","voiceFile":"baxy_0036.mp3","target":"message"}
+	«Вку-усно… вкусно…?
+	Чешется…? …Фу,
+	ффу-у, хе-хе. А что там, Джан?»
+
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_09.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"label":"Джан","voiceFile":"gian_0498.mp3","target":"message"}
+	«…Дурак, тебе-то
+	что. Туда, к гангстерам,
+	не подходи».
+
+@@message{"label":"Джан","voiceFile":"gian_0499.mp3","target":"message"}
+	«Они там прячут добро.
+	Не подходи. И в этот
+	проход больше не ходи».
+
+@@message{"label":"Бакши","voiceFile":"baxy_0037.mp3","target":"message"}
+	«У, у-у. По-нял…
+	Джан тоже больше
+	не придёт?.. Тогда и я — нет».
+
+//;↓でっかいフラグ立ててしまいました
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"label":"Джан","voiceFile":"gian_0500.mp3","target":"message"}
+	«…Ха-ха, верно —
+	я тоже больше
+	не приду. Вот так».
+
+@@message{"label":"Бакши","voiceFile":"baxy_0038.mp3","target":"message"}
+	«По-нял. …Эта доро-га…
+	Дыра, вкусно… тоннель.
+	…Страшно. И я не приду».
+
+@@image{"file":"bad_ev023_prison05_01AM03_cellblock_baksi_ep03_10.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	Я, щурясь, оглядываю
+	окрестности…
+	Встаю и выбираю миг,
+
+@@message{"target":"message"}
+	чтобы уйти.
+	…Трое только что
+	зашли в туалет —
+
+@@message{"target":"message"}
+	Подгадаю под их выход.
+	Прикуриваю ещё одну,
+	передав огонь от старой…
+
+@@message{"target":"message"}
+	Вместо себя — его.
+	Оставляю бедного
+	психа как приманку,
+
+@@message{"target":"message"}
+	а ему, как конфетку,
+	протягиваю сигарету.
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+//;EVここまで▲▲▲
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

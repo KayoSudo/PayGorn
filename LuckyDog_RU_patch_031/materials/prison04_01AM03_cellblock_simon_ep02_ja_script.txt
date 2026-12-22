@@ -1,0 +1,150 @@
+//シーンID[ prison04_01AM03_cellblock_simon_ep02 ]
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+//;背景:刑務所/一階通路（昼）
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+	シャバでヘマをしでかしたりセコい犯罪で捕まったり
+	した短期囚、そして牢屋の中の懲りない面々――
+	長期刑をくらったカタギのいる通廊に俺は進む。
+
+@@message{"target":"message"}
+	……狙い通り。
+	強制労働のため、外に引っ張りだされている囚人とは
+	別に、手際が悪くて房に入れられたままの連中もいる。
+
+@@message{"target":"message"}
+	この通廊の独房には、そんな囚人たちがいっぱい。
+
+//▽独房の様子を
+@@if{"query":[{"value":1,"name":"TextControl_CellBlockReview","exp":"=="}],"type":"or"}
+//すでに見ていたら
+@@else
+//初見
+@@message{"target":"message"}
+	ハナシにはちょろり聞いていたが……ひどいもんだ。
+	俺が入っているようなちっぽけな独房――
+	この階では、その独房に４人が詰め込まれていた。
+@@message{"target":"message"}
+	そのせいか、空気が人間の放つ悪臭と息で濁っている。
+	……なるほど。
+@@message{"target":"message"}
+	俺たちみたいなヤクザもん、凶悪犯とかにこんな待遇
+	をしたら間違いなく騒ぎになるし下手すりゃ暴動だ。
+	……カタギさんだから、こんな無茶苦茶されると……。
+//▽初見ならここでフラグ立てる
+@@params{"randomFlg":false,"global":false,"parameter":{"TextControl_CellBlockReview":"=1"}}
+//△
+@@endif
+//△
+
+
+@@message{"faceFile":"01_fa_gian_1_0_7_1_1_0_0.png","label":"ジャン","voiceFile":"gian_0419.mp3","target":"message"}
+	「ふう……。
+	　おぅい、ブラザー。おつかれ、イップクしたくねえ
+	　か」
+
+@@message{"target":"message"}
+	俺はちろちろ燃える種火を揺らしながら通廊を――
+	そして……探していたものを見つける。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0035.mp3","target":"message"}
+	「……おお、ジャンカルロか。
+	　そっちは上手いことやっとるようだな」
+
+@@message{"target":"message"}
+	何だか……いつもより爺さんが小さくしぼんでしまっ
+	ているみたいだった。
+	この雑居とか労役とか、あの歳じゃきつかろう……。
+
+@@message{"target":"message"}
+	そして、爺さんの房には――
+	爺さんのほかに、ぐったりした様子、そしてこの現状
+	に怒りをたぎらせている感じのカタギが、３人、いた。
+
+@@message{"target":"message"}
+	……４人いて、ベッドはひとつ。
+	毛布は支給されている感じだったが、このうち３人は
+	床でごろ寝か……。
+
+@@message{"target":"message"}
+	今はまだいいが……冬とか、どうすんだ……。
+	まさか、房の連中が年寄りのシモン爺さんにベッドを
+	譲ってやるほどお人好しとは思えない……。
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_3_0_0_0.png","label":"ジャン","voiceFile":"gian_0420.mp3","target":"message"}
+	「大変だな、爺さん……」
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0036.mp3","target":"message"}
+	「こんなところに押し込められとるよりは、まーだ、
+	　外でこき使われたほうがマシじゃったわい……。
+	　どれ、もらおうか」
+
+@@message{"target":"message"}
+	爺さんは、くたびれた息を吐きながら……。
+	それでも自分の煙草と、火の代金の煙草を１本持って
+	俺の方に手を差し出してくる。
+
+@@se{"playCount":0,"ambient":false,"id":"tabako1","volume":1,"file":"SE_Apparel_0006.mp3"}
+	俺は――その手に、自分の煙草を５、６本押しこむ。
+
+@@soundfade{"time":250,"volume":0,"target":"tabako1"}
+@@message{"faceFile":"01_fa_gian_1_0_1_5_1_0_0.png","label":"ジャン","voiceFile":"gian_0421.mp3","target":"message"}
+	「……こいつはサービスだ。とっておけよ」
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0037.mp3","target":"message"}
+	「……！　コイツは有難い、実は、あの騒ぎの時に
+	　何年もかけて貯めこんだブツも、カネもみーんな
+	　無くしてもうてな」
+
+@@message{"faceFile":"58_fa_simon_0_2_0_1_0.png","label":"シモン","voiceFile":"simon_0038.mp3","target":"message"}
+	「みーんな、くそったれの看守どもがポケットに
+	　いれてしもうたわい。
+	　今のわしは、ただの文無しのじじいじゃ」
+
+@@message{"target":"message"}
+	そう言って、しわくちゃの顔をよりしわくちゃに
+	して笑っていたが……
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"シモン","voiceFile":"simon_0039.mp3","target":"message"}
+	「まあ、時間は……少ないが、また貯めるとするわい」
+
+@@params{"randomFlg":false,"parameter":{"Memo_Prison_Flag_P_Simon_01_prison04_01AM03_cellblock_simon_ep02":"‐${DayPrison}${ActionPrison}独房棟：シモン爺の窮状"},"global":false}
+@@message{"target":"message"}
+	そのシモン爺の言葉に、俺は咄嗟に何も言う事が
+	できず……。
+
+@@message{"faceFile":"58_fa_simon_0_1_0_0_0.png","label":"シモン","voiceFile":"simon_0040.mp3","target":"message"}
+	「……長居しすぎじゃ。行け」
+
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"target":"message"}
+	……やばい。やばかった。
+	気づくと、看守が訝しげな目でこっちを見て今にも
+	近づいてきそうな気配だった。
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":0.6,"file":"SE_Footstep_0011.mp3"}
+@@message{"target":"message"}
+	俺は看守様にぺこぺこ頭を下げながら、そそくさと
+	その場を立ち去った。
+
+@@soundfade{"time":1000,"volume":0,"target":"GianStep1"}
+// →[prison04_02PM01_intro01:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

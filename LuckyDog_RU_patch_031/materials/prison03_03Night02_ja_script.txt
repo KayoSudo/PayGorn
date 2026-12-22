@@ -1,0 +1,304 @@
+//シーンID[ prison03_03Night02 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+//;背景:刑務所/事務室（夜、照明）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":false,"id":"Josh_Action01","volume":0.7,"file":"SE_Action_0040.mp3"}
+@@image{"file":"BG01_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"18_fa_josh_0_0_0_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0017.mp3","target":"message"}
+	「……待ってください、所長！
+	　説明をしてください、これはいったいどう言うこと
+	　なんですか？　あいつらはいったい――」
+
+@@soundfade{"time":250,"volume":0,"target":"Josh_Action01"}
+@@message{"faceFile":"20_fa_brooks_0_1_0_0_0.png","label":"ブルックス","voiceFile":"brooks_0011.mp3","target":"message"}
+	「説明ぃ……の必要はない！
+	　お前たちは黙って命令された仕事をしていればいい、
+	　これは、あー、そう！　機密事項だ！」
+
+@@message{"faceFile":"20_fa_brooks_0_1_0_0_0.png","label":"ブルックス","voiceFile":"brooks_0012.mp3","target":"message"}
+	「お前たちヒラの看守に説明するいわれはない！」
+
+//;↓最初から話にならないとわかってる＋独り言風にヤレヤレ
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0032.mp3","target":"message"}
+	「おーおー。言ってくれるねえ」
+
+@@message{"faceFile":"18_fa_josh_0_0_0_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0018.mp3","target":"message"}
+	「……しかし！　いまこの刑務所管内で行われている
+	　ことは、れっきとした違反、いえ……。
+	　囚人たちの人権を侵害する犯罪行為です……！」
+
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_0.png","label":"ブルックス","voiceFile":"brooks_0013.mp3","target":"message"}
+	「囚人どもに、人権だぁ？
+	　ふん……ばかばかしい！　そんなもの――」
+
+@@message{"faceFile":"18_fa_josh_0_0_0_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0019.mp3","target":"message"}
+	「く……話を聞いてください、所長！
+	　人権問題だけじゃない、このまま現状を放置すれば
+	　近いうちに暴動に、事件に発展する危険があります！」
+
+@@message{"faceFile":"18_fa_josh_0_0_0_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0020.mp3","target":"message"}
+	「一刻も早く、あの食堂を占拠している囚人たちを
+	　州法に従って拘禁、処分すべきです！」
+
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0033.mp3","target":"message"}
+	「暴動程度ですめばいいけどねえ」
+
+//;↓さいご、うっかり口を滑らした感じで
+@@message{"faceFile":"20_fa_brooks_0_1_0_0_1.png","label":"ブルックス","voiceFile":"brooks_0014.mp3","target":"message"}
+	「……ぐぬ、ええい！　やかましいわ若造が！
+	　あれは、貴様らには関係のない話だ！
+	　今度の一件は連邦政府から――！」
+
+@@message{"faceFile":"18_fa_josh_0_3_0_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0021.mp3","target":"message"}
+	「……政府？　ですって？」
+
+//;↓大体、何が起きているかは感づいてる雰囲気で
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0034.mp3","target":"message"}
+	「取り引き、デスカ？」
+
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_1.png","label":"ブルックス","voiceFile":"brooks_0015.mp3","target":"message"}
+	「……っ、ぐぬ……！」
+
+@@message{"faceFile":"18_fa_josh_0_0_0_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0022.mp3","target":"message"}
+	「どういうことです、ブルックス所長！？
+	　ここは、このマジソン刑務所はペンシルヴァニア州
+	　の州刑務所です――なぜそこに、政府の圧力が？」
+
+@@screeneffect{"y":12,"type":"shake2small","time":250,"x":12}
+@@message{"faceFile":"20_fa_brooks_0_1_0_0_1.png","label":"ブルックス","voiceFile":"brooks_0016.mp3","target":"message"}
+	「……う、う、ぐうぬ……！
+	　ええい、やかましい！　黙れ、黙れ！
+	　キサマらのような若造に説明するいわれなどないわ！」
+
+//;↓まだ独り言風味＆ヤレヤレ苦笑い
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0035.mp3","target":"message"}
+	「あーあ。逆ギレしちゃったー。
+	　まーこの場はいいですけどねえ。でも。
+	　……査問会とか、陪審員相手にそういうのは――」
+
+//;↓笑いながらもさりげなく凄み追加で
+@@message{"faceFile":"19_fa_roid_0_1_0_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0036.mp3","target":"message"}
+	「――ちょっとマズイことになるんじゃないかな」
+
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_1.png","label":"ブルックス","voiceFile":"brooks_0017.mp3","target":"message"}
+	「ぐ……！」
+
+@@message{"faceFile":"18_fa_josh_0_2_0_2_0_0.png","label":"ジョシュア","voiceFile":"josh_0023.mp3","target":"message"}
+	「……説明してください、所長。
+	　あのギャングどもはいったい、何者なんです？
+	　なぜあんな無法を野放しに――」
+
+//;SE:ドアが開く　事務室のドア
+
+@@se{"playCount":0,"ambient":false,"id":"Norman_IN","volume":0.75,"file":"SE_Facilities_0033.mp3"}
+@@message{"target":"message"}
+	――そのとき、だった。
+
+@@soundfade{"time":250,"volume":0,"target":"Norman_IN"}
+@@se{"playCount":0,"ambient":false,"id":"NormanStep1","volume":1,"file":"SE_Footstep_0027.mp3"}
+@@message{"target":"message"}
+	男たちの背後で、ノックもなしに所長室のドアが開き
+	無遠慮な足音がそれに続いた。
+
+@@message{"faceFile":"18_fa_josh_0_3_0_1_0_0.png","label":"ジョシュア","voiceFile":"josh_0024.mp3","target":"message"}
+	「――……」
+
+@@message{"target":"message"}
+	振り返ったジョシュアたちの目に映ったのは、
+
+@@soundfade{"time":250,"volume":0,"target":"NormanStep1"}
+//;ノーマン・エインズワース捜査官　登場
+//;↓相手が下っ端役人なので、にこやかに侮蔑
+@@image{"file":"22_st_norman_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"22_fa_norman_bad1_0_3_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0016.mp3","target":"message"}
+	「こんな時間に、わざわざ上司に報告とは――」
+
+@@message{"target":"message"}
+	仕立てのいいスーツ姿の、痩せ気味の男。
+	そしてその男に付き従う、襟付きのトレンチコート
+	を着た、ちびた背丈の男の二人だった。
+
+@@message{"faceFile":"22_fa_norman_bad1_0_0_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0017.mp3","target":"message"}
+	「勤勉かつ、融通の利かない部下をお持ちですな。
+	　ブルックス所長」
+
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_0.png","label":"ブルックス","voiceFile":"brooks_0018.mp3","target":"message"}
+	「お、おお。その、いいところに……」
+
+//;↓ハーヴェイ・フォレスト捜査官　登場
+@@message{"faceFile":"23_fa_harvey_0_0_0_0_0.png","label":"ハーヴェイ","voiceFile":"harvey_0001.mp3","target":"message"}
+	「さっさと持ち場に戻れよ、下っ端ども。ハッ」
+
+//;↓ジョシュアもロイドも、相手が何かうっすら気づきつつ
+@@message{"faceFile":"18_fa_josh_0_3_0_1_1_0.png","label":"ジョシュア","voiceFile":"josh_0025.mp3","target":"message"}
+	「――あんたたちは……」
+
+@@message{"faceFile":"19_fa_roid_0_2_0_0_0_1_0.png","label":"ロイド","voiceFile":"roid_0037.mp3","target":"message"}
+	「……所長。これって……」
+
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_1.png","label":"ブルックス","voiceFile":"brooks_0019.mp3","target":"message"}
+	「む……こ、これは、貴様らには――」
+
+@@image{"file":"22_st_norman_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0018.mp3","target":"message"}
+	「君たちには説明する理由は無いのだがね。
+	　まあ、話は手早く済ませるに限る。――おい」
+
+@@message{"target":"message"}
+	スーツの男に命令され、肥満した男はコートの隠し
+	から革の手帳のようなものを――
+	中に銀色のバッジが輝くそれを開き、見せつけた。
+
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0038.mp3","target":"message"}
+	「……。あー、そういうこと」
+
+//;ＢＯＩ＝ビーオーアイ
+@@message{"faceFile":"18_fa_josh_0_2_0_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0026.mp3","target":"message"}
+	「……ＢＯＩ？　連邦捜査局が、なぜ」
+
+@@message{"faceFile":"23_fa_harvey_0_1_1_1_0.png","label":"ハーヴェイ","voiceFile":"harvey_0002.mp3","target":"message"}
+	「ん、聞こえなかったのか、このガキども。
+	　説明する理由はねえって、課長が言っただろうが」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_5_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0019.mp3","target":"message"}
+	「そういうことだ。
+	　この施設、マジソン刑務所には何の問題も発生して
+	　はいない。囚人たちも連邦法の規定内で扱われている」
+
+//;↓相手がバッジ持ちでも、社会正義は貫きます
+@@message{"faceFile":"18_fa_josh_0_2_0_2_0_0.png","label":"ジョシュア","voiceFile":"josh_0027.mp3","target":"message"}
+	「連邦法？　なにを言ってるんだ。
+	　現に今も、所内では囚人たちの人権が侵害されて
+	　いる、強制労働それに劣悪で過密な監獄――」
+
+@@message{"faceFile":"19_fa_roid_0_2_0_0_0_1_0.png","label":"ロイド","voiceFile":"roid_0039.mp3","target":"message"}
+	「その上、食堂を勝手にしきって動物園にしちゃって
+	　るあのゴリラはいったい、なんだい？
+	　――好き放題してくれちゃってえ」
+
+@@message{"faceFile":"23_fa_harvey_0_2_0_1_0.png","label":"ハーヴェイ","voiceFile":"harvey_0003.mp3","target":"message"}
+	「ごちゃごちゃうるせえ坊ちゃんどもだな、ああ？
+	　なんなら、ここで……。
+	　捜査妨害でおまえらにワッパしてもいいんだぜえ」
+
+//;↓職権乱用とか大嫌いな人
+@@message{"faceFile":"18_fa_josh_0_2_0_2_0_0.png","label":"ジョシュア","voiceFile":"josh_0028.mp3","target":"message"}
+	「……。つまらない脅しはよせ」
+
+//;↓独り言で考える雰囲気で
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0040.mp3","target":"message"}
+	「……手錠プレイかー。いいんだけどなー。
+	　どうせなら相手はマッチョかイケメンじゃないと
+	　台無しだー、だいなしだー」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0020.mp3","target":"message"}
+	「まあ、待て――」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0021.mp3","target":"message"}
+	「この一件は、国家的捜査の一環だ。
+	　しかも、巨悪であるマフィアとギャングどもの組織
+	　を壊滅させるための重要な捜査を行なっている」
+
+@@image{"file":"22_st_norman_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"22_fa_norman_bad1_0_0_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0022.mp3","target":"message"}
+	「――君たち作業員風情には関わりのないことだ。
+	　所内の規則が変更になっているのも、その捜査の
+	　ためだからな。君たちはその規則に従えばいい」
+
+@@screeneffect{"y":12,"type":"shake2small","time":250,"x":12}
+//;↓やっと威張れる要因を思い出して
+@@message{"faceFile":"20_fa_brooks_0_1_0_0_1.png","label":"ブルックス","voiceFile":"brooks_0020.mp3","target":"message"}
+	「そ、そうだ！　しゅ、囚人の増加も、労役も！
+	　すべては州法にある緊急事態特例法……うん、うむ！
+	　その特例に基づいて行なっている、問題はない！」
+
+@@message{"faceFile":"18_fa_josh_0_0_0_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0029.mp3","target":"message"}
+	「たしかに……州内のいくつかの刑務所で、火災と暴
+	　動が起きてその機能をこのマジソンに移管したのは
+	　わかります、しかし……あまりにも環境がひどい！」
+
+@@message{"faceFile":"18_fa_josh_0_0_0_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0030.mp3","target":"message"}
+	「囚人たちも人間、みんなアメリカ市民です！
+	　彼らにも守られる人権がある、それを――」
+
+//;↓面倒になってきてイラッときつつ
+@@image{"file":"22_st_norman_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_3_0_0_0.png","label":"ノーマン","voiceFile":"norman_0023.mp3","target":"message"}
+	「フン。市民、人権だと？」
+
+//;↓イタリア、アイルランドは、汚い言葉の雰囲気で
+@@message{"faceFile":"22_fa_norman_bad1_0_2_1_1_0_0_0.png","label":"ノーマン","voiceFile":"norman_0024.mp3","target":"message"}
+	「いいか。ここにいるのは、薄汚い犯罪者だ。
+	　しかも、汚らしい色付きやイタリア、アイルランド
+	　の不法移民、虫ケラ以下の連中だ――」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_1_0_0_0.png","label":"ノーマン","voiceFile":"norman_0025.mp3","target":"message"}
+	「そんな連中が市民権などもっているとでも？
+	　しかも法を犯して監獄に繋がれた悪党どもだぞ。
+	　そんな連中の権利をなぜ、守ってやる必要がある？」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0026.mp3","target":"message"}
+	「もう一度だけ、言うぞ。お目出度い坊ちゃん方。
+	　これは、マフィアを潰すための犯罪捜査、その一環だ。
+	　これ以上駄々をこねると公務執行妨害とみなすぞ」
+
+@@message{"faceFile":"23_fa_harvey_0_4_1_1_0.png","label":"ハーヴェイ","voiceFile":"harvey_0004.mp3","target":"message"}
+	「ハハハ、看守じゃなくて囚人になってココに戻るか、
+	　あ？」
+
+@@message{"faceFile":"18_fa_josh_0_2_0_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0031.mp3","target":"message"}
+	「……ッ、囚人を野放しにすることが、捜査だって？
+	　あんたたち捜査局はいったい――」
+
+@@message{"faceFile":"19_fa_roid_0_2_0_0_0_1_0.png","label":"ロイド","voiceFile":"roid_0041.mp3","target":"message"}
+	「……ジョシュア、行こう」
+
+@@message{"faceFile":"18_fa_josh_0_3_0_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0032.mp3","target":"message"}
+	「……く――」
+
+@@image{"file":"BG01_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	義憤に駆られていた親友のシャツの袖を、ロイドは
+	指でつまんで引っ張り、そして……。
+	デスクについたままの所長に、ニヤと笑う。
+
+@@message{"faceFile":"19_fa_roid_0_1_0_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0042.mp3","target":"message"}
+	「逮捕されちゃかなわないんで、これで失礼しますよ。
+	　ああ、そうそう所長」
+
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_0.png","label":"ブルックス","voiceFile":"brooks_0021.mp3","target":"message"}
+	「……？　な、なんだ」
+
+@@message{"faceFile":"19_fa_roid_0_1_0_1_0_1_0.png","label":"ロイド","voiceFile":"roid_0043.mp3","target":"message"}
+	「さっきから、誰かオナラしたのかなあと思ったら。
+	　所長の口臭ですよこれ。腐った古ぞうきんの香り」
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"20_fa_brooks_0_1_0_0_1.png","label":"ブルックス","voiceFile":"brooks_0022.mp3","target":"message"}
+	「……づ！　で、出て失せろ！」
+
+@@message{"faceFile":"18_fa_josh_0_3_0_1_1_0.png","label":"ジョシュア","voiceFile":"josh_0033.mp3","target":"message"}
+	「失礼します――」
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Guards_OUT","volume":1,"file":"SE_ld1_00354.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":250,"volume":0,"target":"Guards_OUT"}
+@@wait{"force":false,"time":500}
+//;SE:扉が閉まる
+// →[prison03_03Night03:]
+@@sestop{}
+// END

@@ -1,0 +1,95 @@
+//シーンID[ as04_ivan_031 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":1,"file":"BGM_21.mp3"}
+//;本部
+//連絡室にしようか。
+//;ＳＥ　リンリンリンリン電話音
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3"}
+@@image{"file":"BG10_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_1","volume":1,"file":"SE_A6_14393.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_1"}
+@@message{"faceFile":"03_fa_bernardo_1_1_2_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0892.mp3","target":"message"}
+	「──ロッシが、銀行通りに現れた。
+	　今度はボルトロッティ役員の事務所がやられた」
+
+@@message{"faceFile":"01_fa_gian_2_1_1_2_1_2_0.png","label":"ジャン","voiceFile":"gian_4227.mp3","target":"message"}
+	「なっ！？　さっき郊外の住宅地にいたのにか」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_4_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0893.mp3","target":"message"}
+	「また、姿を消した──これで……６件目……」
+
+@@message{"target":"message"}
+	ベルナルドは、次々と入る、市街からの連絡や報告に
+	──かつてのＧＤとの戦争の時の忙しさを思い出しつ
+	つ──電話を取り回していた。
+
+@@message{"target":"message"}
+	ボスコーノの撲殺を皮切りに──デイバン市街の各所
+	から、ＣＲ：５役員達の死亡、重体の報が立て続けに
+	入っていた。
+
+@@message{"target":"message"}
+	犯人はロッシだ。
+	ロッシは、身元を隠す意志はないらしく、顔を晒して、
+	役員達を次々襲撃していた。
+
+@@message{"target":"message"}
+	移動中に、屋敷で、事務所で仕事をしているところ、
+	オンナと過ごしている最中──突然現れたロッシの暴
+	虐が、彼等の命を奪うか、再起不能へと陥らせた。
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_1_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0894.mp3","target":"message"}
+	「狙われているのは、役員会でもボスコーノ周辺……
+	　かつてフィレッリ幹部と近かった連中のようだ──」
+
+//;ＳＥ　電話を切る音
+
+@@message{"target":"message"}
+	俺とベルナルドは、懸命にロッシの現在位置と状況を
+	把握しようと、情報にまみれ──。
+
+@@message{"target":"message"}
+	増えていく惨劇と死体に、重くのし掛かられていた。
+
+@@message{"faceFile":"01_fa_gian_3_1_5_0_5_1_0.png","label":"ジャン","voiceFile":"gian_4228.mp3","target":"message"}
+	「くそッ！　ネズミみたいに、残したフンでしか足跡追え
+	　ないのかよッ……！　次は一体、どこへ──」
+
+@@message{"faceFile":"03_fa_bernardo_4_1_0_4_0_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0895.mp3","target":"message"}
+	「くそ……市警のパトロールが１人、死んだそうだ。
+	　襲撃現場から立ち去るロッシを、制止しようとして
+	　──」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_2_1_0_0.png","label":"ジャン","voiceFile":"gian_4229.mp3","target":"message"}
+	「……イヴァンの部下も、撃たれたらしい。
+	　病院に担ぎ込んで、こっちは多分、助かると……」
+
+//;読み:コマンダンテ、表記:隊長
+@@message{"faceFile":"","label":"ベルナルドの部下","voiceFile":"","target":"message"}
+	「コマンダンテ、こちらの対応をお願いします！」
+
+@@message{"faceFile":"03_fa_bernardo_1_1_2_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0896.mp3","target":"message"}
+	「わかった、貸せ！」
+
+@@message{"target":"message"}
+	本部内は、まさに蜂の巣をつついたようになっていた。
+
+@@message{"faceFile":"01_fa_gian_1_1_9_3_4_1_0.png","label":"ジャン","voiceFile":"gian_4230.mp3","target":"message"}
+	「……こんな……。
+	　ロッシ、あんた……何がしたいんだよ……！」
+
+// →[as04_ivan_032:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

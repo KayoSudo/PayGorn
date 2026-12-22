@@ -1,0 +1,309 @@
+//シーンID[ prison01_01AM05_ivan_ep01 ]
+
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	中はゆるゆる、外はガチガチ。
+	そんなどこかのレディみたいなマジソン刑務所は――
+
+@@message{"target":"message"}
+	キャパ以上に男どもを詰め込まれ、すっかり荒んで
+	しまっていた。
+
+@@message{"target":"message"}
+	荒んだだけならまだいい――いや、よくはないが、ヘ
+	タすると、ムショの中での力関係がひっくり返って、
+	ひどい地獄になってしまう可能性があった。
+
+@@message{"target":"message"}
+	これまでは、俺たちイタリア系マフィア、ＣＲ：５の
+	囚人たちはどっちかというとムショの中では勝ち組、
+	それなりの立場ってものがあったが――
+
+@@message{"target":"message"}
+	ヘタをすると、ＣＲ：５のスミを入れているというだ
+	けで最下層の負け犬に落とされてしまう……。
+	そんな状況になってしまうかも――
+
+@@message{"target":"message"}
+	いや、もうなっているのかもしれない……。
+
+@@message{"target":"message"}
+	一番の問題は、新入り囚人ども。
+	そいつらの中にどれくらいのヤクザもんが紛れているか
+	わからないが、ムショの中のバランスにとっては重大だ。
+
+@@message{"target":"message"}
+	ＣＲ：５の囚人が増えればいいんだが、幹部が揃って
+	逮捕された話は聞くけど、兵隊がごっそりパクられた
+	というハナシは聞かない。
+
+@@message{"target":"message"}
+	まあ、そもそも兵隊まで集団逮捕されたらシャバの
+	ほうがやばいんですけどねー。
+	……さて。
+
+@@message{"target":"message"}
+	前に会った時に、イヴァンの階と房のナンバーは聞い
+	てある。面倒だけど顔でも拝みに……。
+
+@@se{"playCount":0,"ambient":true,"id":"IvanStep1","volume":0.6,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"IvanStep1"}
+//;イヴァン立ち絵
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@wait{"force":false,"time":250}
+@@image{"file":"06_st_ivan_prison_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_3_0_6_1_5_0_0.png","label":"イヴァン","voiceFile":"ivan_0031.mp3","target":"message"}
+	「……ンぁ？　あれ、おめえ。なんで――」
+
+@@message{"target":"message"}
+	クソつまらなさそうな顔で、食事のトレイを持ってい
+	たイヴァンが俺を見つけて――
+	ケンカの時のオス猫みたいなツラになった。
+
+@@message{"faceFile":"01_fa_gian_1_0_1_1_1_0_0.png","label":"ジャン","voiceFile":"gian_0096.mp3","target":"message"}
+	「ラッキー、こっちから行く手間なくなった」
+
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@wait{"force":false,"time":500}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"target":"message"}
+	イヴァンは俺にトレイをぶつける寸前で――
+	俺の目配せの意味を察して、ブツクサ言いながらも
+	動き……あまり人の座ってないテーブルに座る。
+
+@@se{"playCount":0,"ambient":false,"id":"suwaru1","volume":1,"file":"SE_Action_0008.mp3"}
+@@image{"file":"eraser.png","flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+	わかってるじゃないか。
+	カンのいい子はママ好きよ。
+	……あ。いいなー。パンが冷凍じゃない。
+
+@@soundfade{"time":1000,"volume":0,"target":"suwaru1"}
+//;SE:食事
+
+@@message{"target":"message"}
+	俺も、そのテーブルに座って配給煙草に火を。
+	……俺たちを一瞬見た目も、すぐに興味を失って自分
+	の食事に戻る。
+
+@@message{"target":"message"}
+	俺は煙をふかしながら、食堂を見回してみると――
+
+@@message{"target":"message"}
+	食堂には、いくつかのグループが、見える。
+	……なんというか、険悪なスキマが、見えてくる。
+	振ったドレッシングの瓶を３０秒後に見た感じ。
+
+@@message{"target":"message"}
+	……これは。
+	一番デカイのが、ＧＤがらみのギャングのグループ。
+	漏れてくる会話や罵声も英語がメインだ。
+
+@@message{"target":"message"}
+	次に大きい塊は……見覚えのあるメンツの交じる、こ
+	れは俺たちイタリア系、ＣＲ：５の兵隊も含めたグルー
+	プ。
+
+@@message{"target":"message"}
+	そしてそれ以外の、運が悪かったりポカをやらかして
+	ムショ送りになったカタギさんや浮浪者たちのグループ。
+	……俺とイヴァンはそれらのスキマに、いた。
+
+@@se{"playCount":0,"ambient":false,"id":"kick1","volume":0.65,"file":"SE_Action_0009.mp3"}
+@@screeneffect{"y":6,"type":"star","time":250,"x":6}
+@@soundfade{"time":1000,"volume":0,"target":"kick1"}
+	俺は、テーブルの下のイヴァンの靴を軽く蹴る。
+	ギロッと、不機嫌そのものの目が俺を見た。
+
+@@message{"faceFile":"01_fa_gian_1_0_10_1_1_0_0.png","label":"ジャン","voiceFile":"gian_0097.mp3","target":"message"}
+	「ごくろうさんです。
+	　ここで――
+	　……何が起こってるか、なんか知らないかい」
+
+@@message{"faceFile":"06_fa_ivan_1_0_2_1_1_0.png","label":"イヴァン","voiceFile":"ivan_0032.mp3","target":"message"}
+	「ハァ！？
+	　タメ口聞いてんじゃねえぞこの、クソ！
+	　……くっ、めんどくせえ……」
+
+@@message{"target":"message"}
+	イヴァンは、声を潜めて――スープを一気にすする。
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"06_fa_ivan_2_0_3_3_0_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0033.mp3","target":"message"}
+	「……ッ、ぷはっ！　まじい！　死ねクソ！！
+	　――おとつい、囚人が２１４人。追加だ。
+	　そんなかには、うちの兵隊はほとんどいねえ」
+
+@@message{"target":"message"}
+	おお、さすがイヴァン。人数まで把握してる。
+	こいつはこいつで、俺とは違うムショの中でのパイプ
+	があるのか。使えるかもしれんね。
+
+@@message{"faceFile":"06_fa_ivan_2_0_5_3_0_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0034.mp3","target":"message"}
+	「……クソッタレめ、新入りどもの中にゃＧＤのケツ
+	　の穴どもがかなり、混ざってんぞ――」
+
+@@message{"faceFile":"01_fa_gian_2_0_3_0_6_0_0.png","label":"ジャン","voiceFile":"gian_0098.mp3","target":"message"}
+	「ＧＤ？　ああ、うちと戦争してるギャングの」
+
+@@message{"target":"message"}
+	イヴァンは、シミだらけのスプーンで背後をクイと。
+	そっちは、俺が目星をつけたＧＤの連中がグループを
+	作っているテーブルだった。
+
+@@message{"target":"message"}
+	……今ごろ気づいた。
+	そのギャングどものグループも、ふたつにわかれてい
+	るような……？　威勢の良い方と、どんよりのふたつ。
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_3_0_0_0.png","label":"ジャン","voiceFile":"gian_0099.mp3","target":"message"}
+	「あのどんよりしているほうが新入りか。
+	　キレーに二分されてるな。どんだけ来たんだ……」
+
+//;※↓　最初は威張ってニヤリ、そして声を潜めて……
+@@message{"faceFile":"06_fa_ivan_4_0_5_3_6_0_0.png","label":"イヴァン","voiceFile":"ivan_0035.mp3","target":"message"}
+	「ばーか。違えよ。
+	　……あの威勢のいいほうが、新入りだ……」
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_2_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0036.mp3","target":"message"}
+	「ムショにいた古株のＧＤのヤツらが、すっかり
+	　ブルっちまってよ、ナシもつけられねえ」
+
+@@message{"faceFile":"01_fa_gian_2_0_1_0_6_0_0.png","label":"ジャン","voiceFile":"gian_0100.mp3","target":"message"}
+	「なんだそりゃ、ＧＤの古株なんてここじゃ王様
+	　みたいなもんじゃねえか？
+	　ますますワケわかんねえぞオイ？」
+
+@@message{"faceFile":"06_fa_ivan_3_0_6_1_3_0_0.png","label":"イヴァン","voiceFile":"ivan_0037.mp3","target":"message"}
+	「俺に聞くなっつーのスカタン……！」
+
+@@message{"target":"message"}
+	俺は短くなった煙草を袖の黒いところで消して、隠し
+	にしまい――
+	新しい煙草に火をつけて、イヴァンに渡す。
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0038.mp3","target":"message"}
+	「クソ、こんな枯れ草みてーなモクしかねえのかよ」
+
+@@message{"faceFile":"01_fa_gian_1_0_1_5_1_0_0.png","label":"ジャン","voiceFile":"gian_0101.mp3","target":"message"}
+	「いいのが吸いたかったらベルナルドにどーぞ。
+	　でも、情報、助かった。マジ感謝ありがと」
+
+//;↓ちょっと照れました
+@@message{"faceFile":"06_fa_ivan_3_0_3_1_1_1_0.png","label":"イヴァン","voiceFile":"ivan_0039.mp3","target":"message"}
+	「……っ、この。
+	　“ありがとう、ございます”、だ！
+	　このタコが……！」
+
+@@message{"target":"message"}
+	イヴァンは、食い終わったトレイにスプーンを叩きつ
+	け、不機嫌そうに、俺の差し出した煙草をイップク。
+	胸いっぱいに吸い込み、そして、
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_3_5_0_0.png","label":"イヴァン","voiceFile":"ivan_0040.mp3","target":"message"}
+	「その新入り――レディングの留置場から送られてき
+	　た野郎だけどよ。そいつのハナシだと……」
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_4_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0041.mp3","target":"message"}
+	「そこの留置所にゃ、どこかのムショからか懲役囚が
+	　わんさか仮移送されてきて――
+	　ちょっとしたブラックホールだったらしいぜ」
+
+@@message{"faceFile":"01_fa_gian_2_0_10_0_4_0_0.png","label":"ジャン","voiceFile":"gian_0102.mp3","target":"message"}
+	「は……？　なんで、懲役くらった奴が拘置所に逆戻
+	　りしてんだよ？
+	　タイムマシンでも落ちてきたのか」
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_3_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0042.mp3","target":"message"}
+	「知るかボケ。
+	　もしかすると……どこかのムショで暴動か、火事で
+	　もあって収容ができなくなったのかもな」
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0103.mp3","target":"message"}
+	「……それで、そいつらがマジソンに詰め込まれたわ
+	　けか」
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_1_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0043.mp3","target":"message"}
+	「わからねぇが、だが、まだまだ来る――
+	　終わっちゃいねえぞ……」
+
+@@se{"playCount":0,"ambient":false,"id":"tatsu1","volume":1,"file":"SE_LF_0009.mp3"}
+	嫌な予感に、吐き気までしてきた俺の前で……。
+	何事もなかったように、イヴァンはトレイを置き去り
+	にしたまま立ち上がる。……ああ、俺に片付けろと。
+
+@@soundfade{"time":1000,"volume":0,"target":"tatsu1"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"06_st_ivan_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+@@message{"faceFile":"06_fa_ivan_3_0_2_1_2_0_0.png","label":"イヴァン","voiceFile":"ivan_0044.mp3","target":"message"}
+	「じゃあな。てめえもウカウカしてると……ハハッ。
+	　ホールマンだか何だか知らねえが、便所がわりの
+	　オンナノコにされちまうぜ？」
+
+@@message{"faceFile":"06_fa_ivan_1_0_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0045.mp3","target":"message"}
+	「ま、せいぜい気をつけな。ラッキードッグ！」
+
+@@se{"playCount":0,"ambient":true,"id":"IvanStep2","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":2500,"volume":0,"target":"IvanStep2"}
+@@message{"target":"message"}
+	嫌味たっぷりにお笑いになった幹部様を――
+	預言者のような言葉を残していったイヴァンを
+	ただ、見送ることしかできなかった。
+
+@@soundfade{"volume":0,"time":3000}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	聞きたくなかったが……知らないと、もっと最悪な
+	情報。イヴァンには感謝するしか無い。
+	しかし……ああ、くそ！
+
+@@message{"target":"message"}
+	逆に、アタマがこんがらがってきた。
+	……まだまだ来る新入り、だと……？
+	……ＧＤのギャングどもが、増えている……？
+
+@@message{"target":"message"}
+	ロクでもない情報ばかりが山積みになってゆく。
+	あと半年だと思っていたお気楽ムショライフは、とう
+	の昔に砕けて散っていた――。
+
+@@message{"target":"message"}
+	しかも、警備は前とは比べ物にならないほど厳重。
+	……今でも、あの夜の銃声と悲鳴が耳から離れない。
+	……今では、脱獄もかなり怪しい話になってきた。
+
+@@message{"target":"message"}
+	……先月のうちに脱獄しておくんだったぜ。
+
+@@image{"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	もう、どうにもならないことを俺はハラの中でつぶや
+	き、イヴァンのトレイを持って返却場へ向かった……。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;ここまで
+// →[prison01_02PM01_intro:]
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

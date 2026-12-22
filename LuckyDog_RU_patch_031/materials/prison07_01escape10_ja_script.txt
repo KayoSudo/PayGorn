@@ -1,0 +1,146 @@
+//シーンID[ prison07_01escape10 ]
+
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__prison07_01escape10_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+@@sound{"volume":1,"file":"BGM_bad19.mp3"}
+	そして……。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical03_blood.png"}
+@@message{"faceFile":"02_fa_baxy_bad2_0_5_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0133.mp3","target":"message"}
+	「……。フン。――おう、こっち来て銃、拾え」
+
+@@message{"target":"message"}
+	全ての悲鳴と、生命が叩き潰され引き裂かれたその
+	通路に、バクシーの声だけが、響く。
+
+//;↓さすがのギャングもこの殺戮にドン引き
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「……！　は、ハイッ……！　おう、行くぞ」
+
+@@message{"faceFile":"","label":"囚人Ｅ","voiceFile":"","target":"message"}
+	「あ、ああ……」
+
+@@se{"playCount":0,"ambient":true,"id":"EM_SIREN_ES10","volume":0,"file":"SE_siren_D.mp3"}
+@@soundfade{"time":500,"volume":0.25,"target":"EM_SIREN_ES10"}
+@@message{"target":"message"}
+	通路に伏せていたバクシーの部下、ギャングたちは
+	目の前で繰り広げられた一瞬、その殺戮に――
+	怯えていた自分たちに気づき、ギクッと動き出す。
+
+//;～　サイレンの音を再びフェードイン演出など？
+@@se{"playCount":0,"ambient":false,"id":"Bom","volume":0.7,"file":"SE_DSSE0008.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Riot_Voice01","volume":0,"file":"SE_Ambient_0087.mp3"}
+@@soundfade{"time":1000,"volume":0.05,"target":"Riot_Voice01"}
+	彼らの耳に、再び周囲で鳴り響くサイレンの音と遠く
+	で響く、自分たちのものとは別の騒動、叫び声と何か
+	の爆発音が聞こえてきていた。
+
+//;SE:走る足音　複数
+@@message{"faceFile":"","label":"囚人Ｃ","voiceFile":"","target":"message"}
+	「……アニキ！　へ、へへ、すげえ」
+
+@@se{"playCount":0,"ambient":false,"id":"GD_Step01","volume":0.6,"file":"SE_Footstep_0005.mp3"}
+	ギャングたちは、通路を泥沼のような血溜まりと吐瀉
+	物で汚している看守たちの死骸に、一瞬だけたじろぎ
+	――そして我先に動き出す。
+
+@@soundfade{"time":250,"volume":0,"target":"GD_Step01"}
+//;SE:銃を取り上げ、動かす　複数
+@@se{"playCount":0,"ambient":false,"id":"GD_GetGun01","volume":0.85,"file":"SE_Weapon_0042.mp3"}
+	男たちは、死体からショットガン、そしてピストルを
+	もぎ取って血を拭い、手慣れた操作で銃弾の装填を確
+	かめ、自分たちの凶器にして装備する――
+
+@@soundfade{"time":250,"volume":0,"target":"GD_GetGun01"}
+@@se{"playCount":0,"ambient":false,"id":"GD_GetGun02","volume":1,"file":"SE_Weapon_0041.mp3"}
+	１０人ほどのバクシーの手下は、これでほぼ全員が、
+	このマジソン刑務所の中で銃を手に入れていた。
+	――そして。
+
+@@soundfade{"time":1500,"volume":0,"target":"GD_GetGun02"}
+@@image{"file":"02_st_baxy_prison2_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_0_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0134.mp3","target":"message"}
+	「――よぉし。オウ、てめえとてめえと、テメエ。
+	　手はず通り、派手にぶちあげてこい」
+
+@@message{"faceFile":"","label":"囚人Ｄ","voiceFile":"","target":"message"}
+	「は、はい！　おう、行くぜ……！」
+
+@@soundfade{"time":250,"volume":0,"target":"Bom"}
+@@soundfade{"time":1000,"volume":0,"target":"Riot_Voice01"}
+@@se{"playCount":0,"ambient":false,"id":"GD_Step02","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"GD_Step02"}
+@@message{"target":"message"}
+	何人かの男たちが、バクシーに命じられて通路を、
+	この独房棟の外へと向かう通路を走りだす。
+	バクシーはそれを見もせず、手にした武器を、
+
+@@image{"file":"02_st_baxy_prison2_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_0_5_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0135.mp3","target":"message"}
+	「……いま、何時ぃ？」
+
+@@sestop{"id":"GD_Step02"}
+@@se{"playCount":0,"ambient":false,"id":"yakedo1","volume":0.4,"file":"SE_A5_09278.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"yakedo1"}
+@@message{"target":"message"}
+	気だるそうな声で言いながら、バクシーは手の中で
+	折れていた鉄パイプの散弾銃――その焼けて歪んだ
+	パイプの銃身を血に汚れた手でねじって、外す。
+
+@@sestop{"id":"yakedo1"}
+//;※↓　タイムライン調整でおねがいいたします
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「はい。……０時を、５分回りました」
+
+@@message{"target":"message"}
+	時計を見た部下の報告に、バクシーは鼻を鳴らし、
+
+//;SE:ジュッ　あたたかい……
+//;SE:カランカラーン　床に落ちる鉄パイプ
+@@se{"playCount":0,"ambient":false,"id":"Barrel_Change","volume":0.45,"file":"SE_B3_01039.mp3"}
+@@message{"target":"message"}
+	手が焼けるのも構わず、バクシーは鉄パイプの銃身を
+	部下が手渡した予備のものに交換――
+
+@@soundfade{"time":250,"volume":0,"target":"Barrel_Change"}
+@@message{"target":"message"}
+	そして新しい鹿撃ちの散弾を装填する。
+
+@@image{"file":"02_st_baxy_prison2_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;読み:ペイ・バック、表記:お礼参りだ
+@@message{"faceFile":"02_fa_baxy_bad2_0_10_5_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0136.mp3","target":"message"}
+	「さぁて。用事済まして、さっさとずらかるかァ。
+	　――あのハゲに。ハハァ。
+	　お礼参りだ！！　ヒャハーハ！」
+
+//;↓オラオラ、とウオオオオ、の合わせ味
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":1000,"volume":0,"target":"EM_SIREN_ES10"}
+@@message{"faceFile":"","label":"囚人たち","voiceFile":"","target":"message"}
+	「ウラァアアアアアア！」
+
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	――バクシーと、手下のギャングたちは血を味わった
+	野獣のように吠え、叫び……そして、行軍する。
+	通路を、独房棟の奥、ある場所に向かって。
+
+// →[prison07_01escape11:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

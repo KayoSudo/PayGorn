@@ -1,0 +1,321 @@
+//シーンID[ as01_bernardo_002 ]
+@@layervisible{"visible":false,"id":"message"}
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG10_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;ＳＥ　電話リンリン
+@@se{"playCount":0,"ambient":true,"id":"Bell_Ivan","volume":0.8,"file":"SE_Electric_0013.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	На
+	столе
+	Бернардо
+
+@@message{"target":"message"}
+	начал
+	звонить
+
+@@message{"target":"message"}
+	телефон,
+	на
+	который
+
+@@message{"target":"message"}
+	он
+	показал.
+
+@@se{"playCount":0,"ambient":false,"id":"Receiver_Ivan","volume":0.5,"file":"SE_A6_14393.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Bell_Ivan"}
+//;表記:もしもし、読み:アロー
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0448.mp3","target":"message"}
+	«Джан?
+	…Алло?»
+
+@@soundfade{"time":500,"volume":0,"target":"Receiver_Ivan"}
+//06_fa_ivan_1_1_2_1_0_0.png
+@@message{"label":"Иван","voiceFile":"ivan_0447_phone.mp3","target":"message"}
+	«А-а, Бернардо?
+	Что, чаепитие
+	у Джана?»
+
+@@message{"target":"message"}
+	Громкий
+	голос,
+	слышно
+
+@@message{"target":"message"}
+	всё,
+	Иванушка.
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0449.mp3","target":"message"}
+	«Иван. Плановый
+	звонок? Джан
+	отдыхает, подменить?»
+
+//06_fa_ivan_1_1_2_0_1_0.png
+@@message{"label":"Иван","voiceFile":"ivan_0448_phone.mp3","target":"message"}
+	«Лень. Ты
+	сойдёшь.
+	Особо ничего!»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0450.mp3","target":"message"}
+	«Совсем
+	ничего?»
+
+//06_fa_ivan_2_1_3_3_1_0_0_0.png
+@@message{"label":"Иван","voiceFile":"ivan_0449_phone.mp3","target":"message"}
+	«Ну, пьяницы
+	на дорогах, бары.
+	Отмена — ещё далеко!»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0451.mp3","target":"message"}
+	«Понятно. Нет
+	заметных ссор —
+	знак мира в районе.»
+
+//;ＳＥ　電話がまた鳴る
+
+@@se{"playCount":0,"ambient":true,"id":"Bell_Giulio","volume":0.8,"file":"SE_Electric_0014.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	И
+	второй
+	телефон
+
+@@message{"target":"message"}
+	зазвонил.
+	Этот
+
+@@message{"target":"message"}
+	отвечу
+	я —
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"Receiver_Giulio","volume":0.5,"file":"SE_A6_14393.mp3"}
+@@soundfade{"time":250,"volume":0,"target":"Bell_Giulio"}
+@@wait{"force":false,"time":1000}
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_2903.mp3","target":"message"}
+	«—Алло?»
+
+@@soundfade{"time":500,"volume":0,"target":"Receiver_Giulio"}
+//05_fa_giulio_5_1_0_0_0_0_0_0_0.png
+@@message{"label":"Джулио","voiceFile":"giulio_0385_phone.mp3","target":"message"}
+	«А...
+	Джан-сан...!»
+
+@@message{"faceFile":"01_fa_gian_2_1_0_4_3_0_0.png","label":"Джан","voiceFile":"gian_2904.mp3","target":"message"}
+	«Джулио?
+	Где ты?
+	Жив?»
+
+@@message{"target":"message"}
+	С
+	прошлой
+	недели
+
+@@message{"target":"message"}
+	Джулио
+	в
+	командировке
+
+@@message{"target":"message"}
+	в
+	Нью-Йорке:
+	охрана
+
+@@message{"target":"message"}
+	и
+	надзор
+	за
+
+@@message{"target":"message"}
+	папой
+	Алессандро.
+
+//05_fa_giulio_2_1_0_0_0_0_0_0.png
+@@message{"label":"Джулио","voiceFile":"giulio_0386_phone.mp3","target":"message"}
+	«Только прибыл
+	на станцию Дайван.
+	Вернулся... Здоров.»
+
+//05_fa_giulio_1_1_1_0_0.png
+@@message{"label":"Джулио","voiceFile":"giulio_0387_phone.mp3","target":"message"}
+	«Сейчас спешу
+	в штаб. А... передам
+	папе. —Папа.»
+
+//13_fa_alex_0_2_0_1_0.png
+@@message{"label":"Алессандро","voiceFile":"alex_0111_phone.mp3","target":"message"}
+	«О, Джанкарло.
+	Вернулись~. Дайван
+	не изменился?»
+
+@@message{"faceFile":"01_fa_gian_2_1_12_0_0_0_0.png","label":"Джан","voiceFile":"gian_2905.mp3","target":"message"}
+	«Здесь как обычно.
+	Как там?»
+
+//13_fa_alex_0_0_0_0_0.png
+@@message{"label":"Алессандро","voiceFile":"alex_0112_phone.mp3","target":"message"}
+	«Уладил проблемы.
+	Сказали прислать
+	представителя... Расскажу.»
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_3_0_0.png","label":"Джан","voiceFile":"gian_2906.mp3","target":"message"}
+	«Понял. Устал, папа.
+	А я — за сестрой
+	и играю...»
+
+//13_fa_alex_0_6_2_2_1.png
+@@message{"label":"Алессандро","voiceFile":"alex_0113_phone.mp3","target":"message"}
+	«Как было. Со мной
+	Джулио — никак.
+	Совсем не играл.»
+
+@@message{"faceFile":"01_fa_gian_3_1_0_0_4_0_0.png","label":"Джан","voiceFile":"gian_2907.mp3","target":"message"}
+	«Хм —
+	по
+	плану.»
+
+//13_fa_alex_0_3_0_2_0.png
+@@message{"label":"Алессандро","voiceFile":"alex_0114_phone.mp3","target":"message"}
+	«Что,
+	эй...»
+
+@@message{"faceFile":"01_fa_gian_4_1_0_1_0_0_0_0.png","label":"Джан","voiceFile":"gian_2908.mp3","target":"message"}
+	«Джулио, гориллу
+	веди и приходи.
+	Пока~»
+
+//;ＳＥ　チンと電話を切る（ジャン）
+//;ＳＥ　チンと電話を切る、もっかい（ベルナルド）
+@@se{"playCount":0,"ambient":false,"id":"PutReceiver01","volume":0.55,"file":"SE_Electric_0015.mp3"}
+	Когда
+	я
+	положил
+
+@@message{"target":"message"}
+	трубку,
+	Бернардо
+
+@@message{"target":"message"}
+	только
+	ставил
+	свою.
+
+@@soundfade{"time":500,"volume":0,"target":"PutReceiver01"}
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_2909.mp3","target":"message"}
+	«—У Ивана
+	без проблем?»
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0452.mp3","target":"message"}
+	«Да. А Алессандро-
+	советник и
+	Джулио?»
+
+@@message{"faceFile":"01_fa_gian_1_1_10_0_3_0_0.png","label":"Джан","voiceFile":"gian_2910.mp3","target":"message"}
+	«Живой выглядел.
+	На станции Дайван,
+	скоро. Сувениры?»
+
+@@layervisible{"visible":false,"id":"message"}
+//;ＳＥ　近付いてくる足音
+//;ＳＥ　扉開く
+//se{"playCount":0,"ambient":false,"id":"Step_Luchino","volume":0,"file":"SE_Footstep_0023.mp3"}
+//soundfade{"time":750,"volume":0.85,"target":"Step_Luchino"}
+//message{"target":"message"}
+//近付いてくる足音に、扉へと顔を向ける。
+//soundfade{"time":500,"volume":0,"target":"Step_Luchino"}
+//message{"target":"message"}
+//勢いよく開かれたそこから顔を出したのは──。
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Door_Luchino","volume":1,"file":"SE_Facilities_0033.mp3"}
+@@wait{"force":false,"time":750}
+@@image{"file":"04_st_luchino_after_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"04_fa_luchino_1_1_1_0_0.png","label":"Лукино","voiceFile":"luchino_0423.mp3","target":"message"}
+	«…О,
+	оба
+	здесь?»
+
+@@soundfade{"time":500,"volume":0,"target":"Door_Luchino"}
+@@message{"target":"message"}
+	Из
+	распахнутой
+
+@@message{"target":"message"}
+	двери
+	—
+	Лукино.
+
+@@message{"target":"message"}
+	Всегда
+	щеголь,
+
+@@message{"target":"message"}
+	а
+	в
+	наряде
+
+@@message{"target":"message"}
+	ещё
+	заметнее.
+
+@@message{"faceFile":"01_fa_gian_2_1_3_4_3_0_0.png","label":"Джан","voiceFile":"gian_2911.mp3","target":"message"}
+	«А? Лукино,
+	как нарядился.
+	Вечеринка где-то?»
+
+@@message{"faceFile":"04_fa_luchino_2_1_1_0_2_0_0_0.png","label":"Лукино","voiceFile":"luchino_0424.mp3","target":"message"}
+	«А? Что ты несёшь,
+	Cavolo. Сегодня
+	четверг: совет, ужин.»
+
+@@message{"faceFile":"01_fa_gian_2_1_1_2_5_0_0.png","label":"Джан","voiceFile":"gian_2912.mp3","target":"message"}
+	«…А-а!»
+
+@@message{"faceFile":"04_fa_luchino_4_1_4_0_1_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0425.mp3","target":"message"}
+	«Ты сам назначил,
+	не забывай. Так
+	занят был?»
+
+@@message{"faceFile":"01_fa_gian_1_1_11_1_3_1_0.png","label":"Джан","voiceFile":"gian_2913.mp3","target":"message"}
+	«Ну, на прошлой
+	неделе отменили:
+	Джулио и папа в командировке...»
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0453.mp3","target":"message"}
+	«Кстати, сегодня
+	четверг. Мне тоже
+	пора готовиться...»
+
+@@message{"target":"message"}
+	Джулио
+	говорил,
+
+@@message{"target":"message"}
+	спешит
+	обратно —
+
+@@message{"target":"message"}
+	да,
+	ужин.
+	Совсем
+
+@@message{"target":"message"}
+	забыл!
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"GianStdUP","volume":0.8,"file":"SE_A6_06172.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"01_fa_gian_4_1_0_0_3_1_0_0.png","label":"Джан","voiceFile":"gian_2914.mp3","target":"message"}
+	«Ладно, вернусь
+	в комнату, переоденусь.
+	Потом.»
+
+@@soundfade{"time":500,"volume":0,"target":"GianStdUP"}
+// →[as01_bernardo_003:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@sestop{}
+// END

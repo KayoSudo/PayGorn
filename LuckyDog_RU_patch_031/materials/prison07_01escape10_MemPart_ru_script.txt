@@ -1,0 +1,271 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@layervisible{"visible":false,"id":"message"}
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常
+@@else
+//回想
+@@endif
+//△△△△△
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"GuardGun01","volume":0.25,"file":"SE_Weapon_0034.mp3"}
+@@wait{"force":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_bad19.mp3"}
+//;画面切り替え
+//;背景:刑務所/１階通路（夜、消灯）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_09_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":250,"volume":0,"target":"GuardGun01"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"02_fa_baxy_bad2_0_10_5_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0127.mp3","target":"message"}
+	«Хаа! Ха-ха-хаа-а!!»
+
+@@message{"target":"message"}
+	Вопль, похожий на крик хищной птицы,
+	режет воздух коридора. Вслед за безумным
+	хохотом Бакши…
+
+//;SE:ドカッ　死体蹴り
+@@se{"playCount":0,"ambient":false,"id":"KickBobBody","volume":1,"file":"SE_A4_11169.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"FlightBobBody","volume":0.25,"file":"SE_RBSE_0244.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf03_slant02_rt.png"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"","label":"Надзиратель 12","voiceFile":"","target":"message"}
+	«А-а-а!!»
+
+@@soundfade{"time":250,"volume":0,"target":"KickBobBody"}
+@@soundfade{"time":250,"volume":0,"target":"FlightBobBody"}
+@@se{"playCount":0,"ambient":false,"id":"TouchDownBobBody","volume":1,"file":"SE_ld1_00083.mp3"}
+@@message{"target":"message"}
+	Изуродованный труп Боба, с лицом,
+	сорванным и растерзанным, — тот самый,
+	которого Бакши использовал как живой
+
+@@message{"target":"message"}
+	щит…
+
+@@message{"target":"message"}
+	Этот труп пинком отбрасывают — и он
+	летит прямо в надзирателей.
+
+@@soundfade{"time":500,"volume":0,"target":"TouchDownBobBody"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"","label":"Надзиратель 6","voiceFile":"","target":"message"}
+	«Х-ха, ааа!?»
+
+@@se{"playCount":0,"ambient":false,"id":"BaxyDash01","volume":1,"file":"SE_S181-18.mp3"}
+@@message{"target":"message"}
+	Придавленные телом, надзиратели,
+	прижавшиеся к одному углу, теряют
+	равновесие…
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_10_5_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0128.mp3","target":"message"}
+	«Пропустите, пропустите, эээй!!»
+
+@@soundfade{"time":250,"volume":0,"target":"BaxyDash01"}
+@@se{"playCount":0,"ambient":false,"id":"BaxyJump01","volume":1,"file":"SE_B2_09211_low.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"BaxyJump_plus","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical03_blood.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical03_blood.png"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+	Словно огромный чёрный ворон, мелькает
+	тень. Услышав рёв Бакши, надзиратели
+	каменеют, а кто-то тянется к пистолету
+
+@@message{"target":"message"}
+	из-под мёртвого тела.
+
+@@soundfade{"volume":0,"target":"BaxyJump01"}
+@@soundfade{"time":250,"volume":0,"target":"BaxyJump_plus"}
+//;※　バクシーカットイン演出など
+//;EV▽▽▽
+//;bad_ev021
+@@se{"playCount":0,"ambient":false,"id":"Shotgun1","volume":1,"file":"SE_Weapon_0045.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni06_rt.png"}
+@@image{"file":"bad_ev021_prison07_01escape10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni06_rt.png"}
+@@message{"label":"Бакши","voiceFile":"baxy_0129.mp3","target":"message"}
+	«Ха-а-а!!»
+
+//;SE:カチン　～鉄パイプ銃引き金
+//;SE:ショットガン　～大きめ、ぶちまけ演出
+@@message{"target":"message"}
+	Но прежде, чем стволы развернутся к
+	безумцу, его дробовик из водопроводной
+	трубы выплёвывает огонь и свинец.
+
+@@soundfade{"time":250,"volume":0,"target":"Shotgun1"}
+	Короткий ствол выбрасывает картечь на
+	оленя. Дробь разлетается, как жёлуди,
+	брошенные ребёнком, — но с чудовищной
+
+@@message{"target":"message"}
+	силой.
+
+@@sestop{}
+//;↓即死　
+@@se{"playCount":0,"ambient":false,"id":"bisya1","volume":1,"file":"SE_ld1_00083.mp3"}
+@@image{"file":"bad_ev021_prison07_01escape10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"Надзиратель 6","voiceFile":"","target":"message"}
+	«…Бу-ух!»
+
+@@soundfade{"time":250,"volume":0,"target":"bisya1"}
+	Двум надзирателям лица словно выжгло
+	горячим маслом, головы разнесло — оба
+	мертвы сразу. Выжившему, которого
+
+@@message{"target":"message"}
+	шатнуло, всё же удаётся поднять
+	пистолет…
+
+//;EVここまで▲▲▲
+//;SE:風切　棍棒　＋　肉を切り潰す
+@@se{"playCount":0,"ambient":false,"id":"MakanaSwing01","volume":1,"file":"SE_ld1_00084.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal06_nlp.png"}
+@@se{"playCount":0,"ambient":false,"id":"MakanaHit01","volume":0.7,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal06_nlp.png"}
+@@soundfade{"time":500,"volume":0,"target":"MakanaSwing01"}
+@@soundfade{"time":500,"volume":0,"target":"MakanaHit01"}
+@@message{"faceFile":"","label":"Надзиратель 12","voiceFile":"","target":"message"}
+	«Ги-ых… га-а!!»
+
+@@message{"target":"message"}
+	Не успев даже прицелиться, Бакши другой
+	рукой наносит удар; в воздухе свистит,
+	горло и подбородок надзирателя
+
+@@message{"target":"message"}
+	разрываются и ломаются.
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"BaxyTouchDown","volume":1,"file":"SE_B3_03118.mp3"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@image{"file":"02_st_baxy_prison2_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_10_5_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0130.mp3","target":"message"}
+	«Хо-хо! Хо-оо!»
+
+@@soundfade{"time":250,"volume":0,"target":"BaxyTouchDown"}
+	Людоед, которому после долгого перерыва
+	снова досталась кровь и мясо, смеётся
+	безумным смехом. Для всех вокруг это
+
+@@message{"target":"message"}
+	звучит уже не как голос человека.
+
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"gradation_01_rev.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Смех Бакши и изувеченные за несколько
+	секунд тела — выжившие надзиратели,
+	придавленные трупом Боба…
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Надзиратель 8","voiceFile":"","target":"message"}
+	«А-а-а!!»
+
+@@se{"playCount":0,"ambient":false,"id":"Guard8_Away","volume":0.7,"file":"SE_LF_0013.mp3"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+	С криком, бросая даже оружие,
+	надзиратели ползут прочь на четвереньках.
+
+@@soundfade{"time":250,"volume":0,"target":"Guard8_Away"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"02_st_baxy_prison2_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+//;↓先生、ねがいまーす、は囚人の挙手の時のアレ
+//;それを、笑いながらイヤミたっぷりでお願いいたします
+@@message{"faceFile":"02_fa_baxy_bad2_0_9_1_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0131.mp3","target":"message"}
+	«Ха-ха. Ну что, учитель? Загадаю желание»
+
+@@message{"target":"message"}
+	Бакши оборачивается, и надзиратели видят:
+	его дробовик из трубы с щелчком
+	переламывается, а в руке у него дубинка с
+
+@@message{"target":"message"}
+	окровавленными осколками стекла…
+
+@@image{"file":"02_st_baxy_prison2_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"02_fa_baxy_bad2_0_1_1_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0132.mp3","target":"message"}
+	«Сдохни»
+
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"Надзиратель 8","voiceFile":"","target":"message"}
+	«А-а-ааа!!»
+
+@@message{"faceFile":"","label":"Надзиратель 15","voiceFile":"","target":"message"}
+	«П-помо… помогите…!»
+
+//;SE:風切　棍棒　＋　肉を切り潰す
+
+@@se{"playCount":0,"ambient":false,"id":"MakanaSwing02","volume":1,"file":"SE_ld1_00084.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal05_nlp.png"}
+@@se{"playCount":0,"ambient":false,"id":"MakanaHit02","volume":0.7,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal05_nlp.png"}
+@@soundfade{"time":500,"volume":0,"target":"MakanaSwing02"}
+@@soundfade{"time":500,"volume":0,"target":"MakanaHit02"}
+	Бакши отмахивается, как от мухи, — и шея
+	ползущего прочь надзирателя рассекается у
+	затылка. Он падает, брызжа кровью.
+
+@@message{"faceFile":"","label":"Надзиратель 8","voiceFile":"","target":"message"}
+	«А-а… ы-ы… Кто… кто-нибудь…»
+
+//;SE:引き裂く　骨折つき
+
+@@se{"playCount":0,"ambient":false,"id":"Guard8_Down","volume":0.7,"file":"SE_A5_10317.mp3"}
+	Последний оставшийся надзиратель
+	получает удар по голове вместе с криком
+	и, захлёбываясь кровавой пеной, оседает
+
+@@message{"target":"message"}
+	на тела товарищей.
+
+@@soundfade{"time":1500,"volume":0,"target":"Guard8_Down"}
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常
+@@else
+//回想
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+

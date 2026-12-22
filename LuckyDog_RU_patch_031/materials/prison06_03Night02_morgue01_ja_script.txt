@@ -1,0 +1,101 @@
+//シーンID[ prison06_03Night02_morgue01 ]
+
+@@sound{"volume":1,"file":"BGM_bad21.mp3"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「ブッ、う……。０時に、回収の業者が来るんだ！
+	　……クソが。死体が多すぎるからな。
+	　人手が何人か要るんだが――」
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「……ハッ、貴様らを独房に戻すのも面倒だ」
+
+@@message{"faceFile":"","label":"囚人68","voiceFile":"","target":"message"}
+	「……え、っ……。……ひ！　い、いやだ、いやだ」
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「なあに、ここにいるのも……たった――」
+
+@@message{"target":"message"}
+	看守は、あざ笑うように腕時計を見、そして。
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「ああ、５時間くらい、だ。ハハッ。
+	　――ひとりで充分だな。よし、おまえだ」
+
+@@message{"target":"message"}
+	看守が、鋼鉄のドアに手をかけながら言った。
+	暗闇の向こうで、そいつのあざ笑うような目だけがキ
+	ラと光って俺の目に映る。
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「ここも、頑丈なロックがあるからな。
+	　独房より広いし、オトモダチがいていいだろう？
+	　――いいな、見張りの看守が来るまで……」
+
+@@message{"faceFile":"","label":"囚人68","voiceFile":"","target":"message"}
+	「す……すまねえ、すまねえ……」
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「ここで、おとなしくしてな！」
+
+@@message{"target":"message"}
+	俺は、抗議することも、慌てて扉に駆け寄ることもせ
+	ずに……ただ、床に置いた死体袋の横に――
+	そういう死体みたいに、ぼんやりと立っていた。
+
+@@se{"playCount":0,"ambient":true,"id":"hae1","volume":0,"file":"SE_A5_11358.mp3"}
+@@soundfade{"time":1500,"volume":0.1,"target":"hae1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……この腐った空気、吸っただけで肺が腐りそうな腐
+	臭と、平気で生きた人間にも食らいついてくるハエと
+	ウジ虫の中で、暗闇の中に置き去り――
+
+@@message{"target":"message"}
+	だが、俺はその最悪の現実の中で……。
+	何もせず、何も言わずに、その悪意と不幸と、最悪を
+	押し付けられるがまま……居た。
+
+@@message{"target":"message"}
+	そして。
+
+//;SE:鋼鉄の扉　閉まる　頑丈ロック
+
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_A5_07206.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF4"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	……。
+
+@@soundfade{"time":500,"volume":0,"target":"door1"}
+	…………。
+
+@@message{"target":"message"}
+	……俺は、何しているんだったかな。
+
+@@message{"target":"message"}
+	……ここで、腐った死体だらけの暗闇で打ち捨てられ、
+	生きたまま墓穴に押し込められたのと同じ有様で――
+	……その前は、何をしていたっけな。
+
+@@message{"target":"message"}
+	……真っ暗だ。
+
+@@message{"target":"message"}
+	……もう、鼻も喉も、何も感じない。
+	……ただ、息をするたびに胃液が込みあげてきて――
+	……目を開いていると、ハエがとびこんできて――
+
+@@soundfade{"time":1000,"volume":0,"target":"hae1"}
+@@soundfade{"volume":0,"time":1000}
+// →[prison06_03Night02_morgue02:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

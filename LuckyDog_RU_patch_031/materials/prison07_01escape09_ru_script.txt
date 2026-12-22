@@ -1,0 +1,331 @@
+//シーンID[ prison07_01escape09 ]
+@@layervisible{"visible":false,"id":"message"}
+@@sound{"volume":1,"file":"BGM_gt09.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"Gian_Step1","volume":0,"file":"SE_Footstep_0025.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Luchino_Step1","volume":0,"file":"SE_Footstep_0017.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Ivan_Step1","volume":0,"file":"SE_Footstep_0013.mp3"}
+@@soundfade{"time":1000,"volume":0.7,"target":"Gian_Step1"}
+@@soundfade{"time":1000,"volume":0.7,"target":"Luchino_Step1"}
+@@soundfade{"time":1000,"volume":0.7,"target":"Ivan_Step1"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"GuardGun","volume":0.25,"file":"SE_Weapon_0034.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@wait{"force":false,"time":250}
+@@message{"faceFile":"01_fa_gian_3_5_4_0_4_1_0.png","label":"Джан","voiceFile":"gian_0636.mp3","target":"message"}
+	«…! Началось»
+
+@@message{"faceFile":"04_fa_luchino_3_4_0_2_1_1_0_0_1.png","label":"Лукино","voiceFile":"luchino_0153.mp3","target":"message"}
+	«…!! Эй, это что —»
+
+@@message{"faceFile":"06_fa_ivan_4_0_2_2_1_0_0.png","label":"Иван","voiceFile":"ivan_0177.mp3","target":"message"}
+	«Это дробовик — точно. Ха…
+	Надзиратель, что ли, пальнул. Похоже,
+	тут не одним пожаром дело кончилось»
+
+@@message{"target":"message"}
+	Не только огнём. Всё, что копилось в
+	тюрьме Мэдисон, за эти несколько минут
+	начало взрываться.
+
+@@message{"target":"message"}
+	…Надо спешить. Моя схема в силе, но если
+	кто-то, кроме меня, тоже что-то
+	подстроил? Надо его перехитрить.
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Step1"}
+@@soundfade{"time":350,"volume":0,"target":"Luchino_Step1"}
+@@soundfade{"time":1000,"volume":0,"target":"Ivan_Step1"}
+@@message{"faceFile":"04_fa_luchino_5_4_6_0_0_1_0_1.png","label":"Лукино","voiceFile":"luchino_0154.mp3","target":"message"}
+	«…Стой. Вот здесь»
+
+//;足音停止
+
+@@sestop{"id":"Gian_Step1"}
+@@sestop{"id":"Luchino_Step1"}
+@@sestop{"id":"Ivan_Step1"}
+@@message{"target":"message"}
+	Камера Бернардо. Я перехватываю пин,
+	который зажимал в кулаке…
+
+@@message{"faceFile":"01_fa_gian_4_5_0_0_0_0_0_1.png","label":"Джан","voiceFile":"gian_0637.mp3","target":"message"}
+	«…Попал. Лукино, давай — отвлеки Ивана,
+	делай вид, что следишь за ним. А я пока
+	вытащу Бернардо»
+
+@@message{"faceFile":"04_fa_luchino_2_4_4_0_3_1_0_1.png","label":"Лукино","voiceFile":"luchino_0155.mp3","target":"message"}
+	«…Давай быстрее, везунчик. У меня плохое
+	предчувствие…»
+
+@@soundfade{"time":250,"volume":0,"target":"GuardGun"}
+//;SE:こんこんと鉄格子を叩く音
+//;脱獄指令を伝えて以降、ジャンと接触できず。のベルナルド。久々に登場。
+//;火事と暴動の気配に緊張、苛立ち。そこへ現れた看守の姿に警戒。
+@@se{"playCount":0,"ambient":false,"id":"LockPick01","volume":1,"file":"SE_Misc_0018.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"LockPick01"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@message{"faceFile":"03_fa_bernardo_1_0_1_0_1.png","label":"Бернардо","voiceFile":"bernardo_0138.mp3","target":"message"}
+	«Надзиратель…? Что? Я ведь ничего не сделал —»
+
+@@sestop{"id":"LockPick01"}
+//;SE:ピッキングのピン、ピキーン
+@@message{"faceFile":"01_fa_gian_3_5_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0638.mp3","target":"message"}
+	«…Чао, Бернардо…»
+
+@@message{"target":"message"}
+	Я подхожу к решётке. Бернардо чуть
+	отступил, и я, поправляя козырёк фуражки,
+	поднимаю лицо…
+
+//;↓意外すぎて、最初は　……。
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Bel_StdUP","volume":1,"file":"SE_LF_0014.mp3"}
+@@message{"faceFile":"03_fa_bernardo_3_0_8_1_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0139.mp3","target":"message"}
+	«…Что… Что за… Джан?!»
+
+@@soundfade{"time":250,"volume":0,"target":"Bel_StdUP"}
+	Под козырьком видны мои глаза. Бернардо
+	дёргается, бросается к решётке; он хочет
+	что-то сказать, втягивает воздух —
+
+@@message{"target":"message"}
+	…Но вовремя сдерживается, голос
+	понижен. А лицо вдруг словно помолодело,
+	глаза распахнуты, и он жадно вглядывается
+
+@@message{"target":"message"}
+	в меня.
+
+@@image{"file":"03_st_bernardo_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"03_fa_bernardo_3_0_3_0_5_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0140.mp3","target":"message"}
+	«…Джан…! Ах… ах, да… Ты жив…
+	Жив был… Господи… Джан…»
+
+@@message{"faceFile":"01_fa_gian_3_5_0_0_3_0_0.png","label":"Джан","voiceFile":"gian_0639.mp3","target":"message"}
+	«…Прости, заставил ждать.
+	Извиняться можно без конца. Потом всё
+	расскажу. Сейчас —»
+
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"03_fa_bernardo_3_0_1_0_5_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0141.mp3","target":"message"}
+	«…? А… Ладно. Хорошо»
+
+@@message{"target":"message"}
+	Я делаю вид, будто открываю дверь
+	ключом, а сам орудую отмычкой: одна
+	шпилька, вторая. И третью…
+
+//;SE:ピッキング
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@se{"playCount":0,"ambient":false,"id":"LockPick02","volume":1,"file":"SE_Misc_0018.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"LockPick02"}
+@@message{"faceFile":"01_fa_gian_3_5_0_0_4_1_0.png","label":"Джан","voiceFile":"gian_0640.mp3","target":"message"}
+	«Сейчас вытащу тебя, Бернардо»
+
+@@soundfade{"time":250,"volume":0,"target":"LockPick02"}
+@@message{"faceFile":"03_fa_bernardo_3_0_1_1_2_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0142.mp3","target":"message"}
+	«Что… значит? Так ты…»
+
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	…Чёрт, спокойно. Изображаю надзирателя.
+	Если прижаться к двери лицом, было бы
+	проще, но сейчас мне не нужны крики
+
+@@message{"target":"message"}
+	заключённых.
+
+@@message{"target":"message"}
+	Но зоркие из них уже заметили меня и…
+
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_gayagaya.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW01"}
+@@message{"faceFile":"","label":"Заключённый 74","voiceFile":"","target":"message"}
+	«Эй, эй… надзиратель! Если этого
+	выпускаешь, и нас выпускай,
+	слышишь?!»
+
+@@message{"faceFile":"","label":"Заключённый 75","voiceFile":"","target":"message"}
+	«Пожар, пожар!.. Это же пожар, да?!»
+
+@@message{"target":"message"}
+	Чёрт… этот ключ не от того ряда, что
+	наверху.
+
+@@message{"target":"message"}
+	Заключённые галдят, видя, что я выпускаю
+	только Бернардо. Пока просто орут, но…
+	чёрт, придушил бы их всех…
+
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+//;↓こわい看守モード
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW01"}
+@@message{"faceFile":"04_fa_luchino_4_4_5_4_4_0_0_0_1.png","label":"Лукино","voiceFile":"luchino_0156.mp3","target":"message"}
+	«…Заткнитесь, сволочи! Это просто возгорание!
+	Внизу уже потушили. Хватит орать!»
+
+@@message{"faceFile":"","label":"Заключённый 76","voiceFile":"","target":"message"}
+	«…Ик…»
+
+@@message{"target":"message"}
+	Лукино вдруг рявкнул так, как ни один
+	надзиратель здешней тюрьмы не смог бы —
+	куда серьёзнее и жёстче, — и заключённые
+
+@@message{"target":"message"}
+	осадили.
+
+//;SE:ざわざわ　消えてゆく
+
+@@message{"target":"message"}
+	…Молодец. Спасибо.
+
+@@message{"faceFile":"03_fa_bernardo_3_0_1_1_0_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0143.mp3","target":"message"}
+	«…Что… Этот голос —
+	Лукино тоже здесь…?!»
+
+@@message{"faceFile":"01_fa_gian_3_5_0_2_5_1_0.png","label":"Джан","voiceFile":"gian_0641.mp3","target":"message"}
+	«Ага. Ивана тоже прихватили. Тебя вытащим —
+	и останется только мастер ножа… Ха! Вот, готово!»
+
+//;SE:鍵が開く
+
+@@se{"playCount":0,"ambient":false,"id":"key1","volume":1,"file":"SE_Facilities_0034.mp3"}
+	Лукино ловко разыграл спектакль.
+	Заключённые, вспомнив карцерную жажду,
+	проглатывают крики, и я тоже доделываю
+
+@@message{"target":"message"}
+	дело.
+
+@@soundfade{"time":500,"volume":0,"target":"key1"}
+//;SE:鉄格子、開く。
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_Facilities_0043.mp3"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_2_5_7_4_1_2_0.png","label":"Джан","voiceFile":"gian_0642.mp3","target":"message"}
+	«Без лишних прелюдий.
+	Пошли, Бернардо. Сюда, за мной!»
+
+@@soundfade{"time":500,"volume":0,"target":"door1"}
+@@message{"faceFile":"03_fa_bernardo_3_0_7_0_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0144.mp3","target":"message"}
+	«…Ага. Джан, прости… Ладно…»
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@message{"target":"message"}
+	Бернардо, будто опасаясь и оглядываясь,
+	проходит через открытую решётку…
+
+@@message{"faceFile":"03_fa_bernardo_3_0_1_0_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0145.mp3","target":"message"}
+	«…Ч-чёрт… Удивительно…»
+
+@@message{"target":"message"}
+	Увидев Лукино и Ивана, он вздрагивает,
+	но сразу опускает плечи с вздохом и тихо
+	машет подчинённым, которые стоят в
+
+@@message{"target":"message"}
+	стороне.
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_1_0_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0146.mp3","target":"message"}
+	«Джан, ты… форму надзирателя раздобыл?
+	Или украл?»
+
+@@message{"faceFile":"01_fa_gian_4_5_0_0_3_1_0_1.png","label":"Джан","voiceFile":"gian_0643.mp3","target":"message"}
+	«Угу. Одна из тех “извинений”, что я тебе
+	должен. Только расчёты пошли прахом, сильно прахом»
+
+@@message{"faceFile":"01_fa_gian_3_5_4_0_5_1_0.png","label":"Джан","voiceFile":"gian_0644.mp3","target":"message"}
+	«Огонь начал я, это на мне.
+	Теперь выбираюсь. Дальше — Джулио»
+
+@@message{"faceFile":"04_fa_luchino_4_4_7_3_4_0_0_0_1.png","label":"Лукино","voiceFile":"luchino_0157.mp3","target":"message"}
+	«Фанкуро, безнадёжная ситуация — но сейчас
+	я ставлю всё на этого блондина!»
+
+@@message{"faceFile":"06_fa_ivan_3_0_1_1_3_1_0.png","label":"Иван","voiceFile":"ivan_0178.mp3","target":"message"}
+	«Фак, игра вслепую, чёрт… Ладно.
+	А где камера этого мерзкого барчука?»
+
+@@message{"faceFile":"03_fa_bernardo_3_0_7_0_4_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0147.mp3","target":"message"}
+	«…! Ах, да. Пошли. Тут, в конце коридора,
+	самая дальняя камера. Туда его и посадили»
+
+@@message{"faceFile":"01_fa_gian_3_5_0_0_5_0_0.png","label":"Джан","voiceFile":"gian_0645.mp3","target":"message"}
+	«Окей. Ну что — побежали»
+
+//;SE:ジャンが先行で走る　革靴
+
+@@se{"playCount":0,"ambient":true,"id":"CR4_RUN","volume":0.8,"file":"SE_Footstep_0005.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni01_center.png"}
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni01_center.png"}
+	Я перестаю изображать надзирателя и бегу.
+
+//;SE:ついて走る　複数
+
+@@message{"target":"message"}
+	Если хоть один из нас выпадет, моя ставка
+	пропала. Назад дороги нет. Я бегу туда,
+	куда сказал Бернардо, в конец коридора.
+
+@@message{"target":"message"}
+	Вот самый дальний… Вот он!
+
+@@message{"target":"message"}
+	Коридор огибает шахту блока буквой «U».
+	На повороте камера, куда я…
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Бегу дальше, туда, где сидит тот мастер
+	ножа…
+
+@@soundfade{"time":750,"volume":0,"target":"CR4_RUN"}
+@@soundfade{"volume":0,"time":500}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	Я останавливаюсь у двери — …нет. Ноги
+	сами встают, будто споткнулись.
+
+@@message{"target":"message"}
+	…Что?! Как так…
+
+//;画面　
+//;背景:刑務所/独房（夜、消灯）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	В камере никого не было. Никого.
+	Решётчатая дверь распахнута настежь…
+
+@@message{"target":"message"}
+	Постель заправлена аккуратно, камера
+	пуста, словно её никогда и не занимали.
+	Голо, безлико.
+
+// →[prison07_01escape10:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

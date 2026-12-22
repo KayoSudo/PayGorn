@@ -1,0 +1,205 @@
+//シーンID[ as04_ivan_004 ]
+
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;　じじいリスト……病院ヴェスプッチ、棺桶Ａ、ゴーレムＢ、つやつやＣ
+//;　長老会メンバーのＡＢＣ（他）の名前、お手数ですがつけていただければ幸いです
+//;背景　夜の執務室
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG10_02_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	書類仕事に舞い戻り、没頭している内、窓の外が
+	暗くなってきた。
+
+@@se{"playCount":0,"ambient":false,"id":"IvanStep1","volume":0,"file":"SE_Footstep_0024.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"IvanStep1"}
+@@message{"target":"message"}
+	ん、そろそろ──
+	と思っていたら、ジャスト、うるさい足音が
+	廊下から響き始める。
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":500,"volume":0,"target":"IvanStep1"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Door_Open1","volume":1,"file":"SE_Facilities_0047.mp3"}
+@@message{"target":"message"}
+	いつものように、騒がしく扉を開け放ち執務室へ
+	入ってくるバカ一人──。
+
+@@soundfade{"time":500,"volume":0,"target":"Door_Open1"}
+@@image{"file":"06_st_ivan_after_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_3_1_7_1_4_0_0.png","label":"イヴァン","voiceFile":"ivan_0676.mp3","target":"message"}
+	「おいジャン、戻ったぞ！」
+
+@@message{"target":"message"}
+	来た。忙しい幹部会メンバーのラスト１名。
+
+@@image{"file":"06_st_ivan_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"01_fa_gian_1_1_10_1_3_0_0.png","label":"ジャン","voiceFile":"gian_3969.mp3","target":"message"}
+	「見てわからいでか。
+	　お帰りイヴァンちゃん、お疲れ様？」
+
+@@message{"faceFile":"06_fa_ivan_2_1_3_3_0_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0677.mp3","target":"message"}
+	「ちゃん言うな。
+	　──ああ、疲れた……おめえはイイな、
+	　そうやって座ってればいーんだからよ？」
+
+@@se{"playCount":0,"ambient":false,"id":"Suwaru_1","volume":1,"file":"SE_Action_0008.mp3"}
+@@image{"file":"BG10_02_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+	ふー、とわざとらしい溜息をついてソファにふんぞり
+	かえり、きょろきょろと辺りを見回す。
+
+@@soundfade{"time":500,"volume":0,"target":"Suwaru_1"}
+@@message{"faceFile":"06_fa_ivan_3_1_0_1_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0678.mp3","target":"message"}
+	「……急な予定とか入ってねーだろな？
+	　俺はもう行けるぜ、次のシゴト。
+	　お前待ちだ」
+
+@@message{"target":"message"}
+	──ガキか。ソワソワしてんの丸わかりだっつの。
+
+@@message{"target":"message"}
+	この後は――予定通りなら、重要人物との定期会合だっ
+	た。
+
+@@message{"target":"message"}
+	二代目の俺と、運転手兼護衛役のイヴァンの二人で、
+	市街の某所へ密議に向かう。
+
+@@message{"faceFile":"01_fa_gian_4_1_4_0_3_1_0_0.png","label":"ジャン","voiceFile":"gian_3970.mp3","target":"message"}
+	「もうあと書類２通だけだっつの！
+	　先様にシツレーないよう、歯でも磨いて待っとけ」
+
+@@message{"target":"message"}
+	……て、俺も、テンション上がり気味か。
+	抑えて抑えて。
+
+@@message{"target":"message"}
+	俺は、出来る限り落ち着いて残りの書類を仕上げ──。
+
+@@se{"playCount":0,"ambient":false,"id":"KAMI_1","volume":1,"file":"SE_A6_17477.mp3"}
+	大変スッキリした気分で部下を呼ぶと、机に積み上がっ
+	た書類を引き渡した。
+
+@@soundfade{"time":500,"volume":0,"target":"KAMI_1"}
+@@message{"faceFile":"01_fa_gian_2_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_3971.mp3","target":"message"}
+	「全部終わった、後は頼む──。
+	　各担当のみんなにヨロシク」
+
+@@message{"faceFile":"","label":"部下","voiceFile":"","target":"message"}
+	「了解しました。
+	　お疲れ様です、カポ」
+
+//;まじめっぽく
+@@message{"faceFile":"01_fa_gian_1_1_6_1_2_0_0.png","label":"ジャン","voiceFile":"gian_3972.mp3","target":"message"}
+	「これから俺とイヴァンは、長老会の会合に向かう。
+	　戻りは何時になるか分からない。
+	　何か緊急の場合、ベルナルドに判断を仰いでくれ」
+
+//;夜
+//;ＳＥ　メルセデス発進
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"BenzStart","volume":1,"file":"SE_Vehicle_0018.mp3"}
+@@image{"file":"BG10_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf06_uni08_rd.png"}
+	イヴァンのメルセデスが、夕闇に点灯を始める照明の
+	下、発進した。
+
+@@soundfade{"time":500,"volume":0,"target":"BenzStart"}
+@@se{"playCount":0,"ambient":false,"id":"Engine_1","volume":0.5,"file":"SE_Vehicle_0037.mp3"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;伸びをしたりあくびしたりリラックス
+@@sound{"volume":1,"file":"BGM_08.mp3"}
+@@message{"faceFile":"01_fa_gian_2_1_1_3_6_0_0.png","label":"ジャン","voiceFile":"gian_3973.mp3","target":"message"}
+	「くわぁ～、うぉー……
+	　んあ、なんか首バキッっていった……」
+
+@@message{"faceFile":"06_fa_ivan_3_1_6_1_5_0_0.png","label":"イヴァン","voiceFile":"ivan_0679.mp3","target":"message"}
+	「こえーこと言うなよ。
+	　あー、おめーの誕生日前から、
+	　異様に忙しかったもんなぁ……」
+
+@@message{"target":"message"}
+	運転席でタバコを吹かすイヴァンの隣、コクコク頷く。
+
+@@message{"target":"message"}
+	最近ようやっと余裕出てきたけど、マジきつかった！
+
+@@soundfade{"time":500,"volume":0,"target":"Engine_1"}
+@@se{"playCount":0,"ambient":true,"id":"Engine_2","volume":0,"file":"SE_Vehicle_0030_loop.mp3"}
+@@soundfade{"time":1000,"volume":0.2,"target":"Engine_2"}
+@@message{"faceFile":"01_fa_gian_2_1_12_0_6_0_0.png","label":"ジャン","voiceFile":"gian_3974.mp3","target":"message"}
+	「こーやってドライブすんの、いつぶりだ……？」
+
+@@message{"faceFile":"06_fa_ivan_4_1_1_1_4_0_0.png","label":"イヴァン","voiceFile":"ivan_0680.mp3","target":"message"}
+	「おめーも俺も忙しくて、二人でゆっくりする時間も
+	　殆どなかったもんな……」
+
+@@message{"target":"message"}
+	そしてこの後は、感謝祭～クリスマス～年末～新年と、
+	怒涛の、誰も寝てはならぬ進行が確定済だったり。
+
+@@message{"target":"message"}
+	去年、俺はあれで、クリスマスプレゼントに欲しい物
+	の第一位が睡眠になった。
+
+//;伸びとかしつつ
+@@message{"faceFile":"01_fa_gian_1_1_7_0_3_0_0.png","label":"ジャン","voiceFile":"gian_3975.mp3","target":"message"}
+	「んー……。
+	　こーいう時間をくれる、あのじいちゃんたちに
+	　感謝だな～」
+
+@@message{"faceFile":"06_fa_ivan_3_1_2_1_2_0_0.png","label":"イヴァン","voiceFile":"ivan_0681.mp3","target":"message"}
+	「おう、早く死ねばいいのにとか――
+	　しゃあねぇ、今日だけは思うのやめてやんぜ」
+
+@@message{"target":"message"}
+	これから向かう、長老会の会合――
+	と呼ぶと、格好良いけど。なんのことはない。
+
+@@message{"target":"message"}
+	ＣＲ：５の前身──トスカニーニ一家の頃から、
+	この街デイバンでしのいできた年代物の男たち。
+
+@@message{"target":"message"}
+	──かつて薔薇の粛清を、アレッサンドロ親父、
+	カヴァッリ爺様らと共に生き延びた老人たち。
+
+@@message{"target":"message"}
+	その元幹部、元役員、元顧問などの大物が、
+	ボンドーネみたいな重役にもならず、隠居して――
+	自分の人生の残りを、自分として生きている。
+
+@@message{"target":"message"}
+	そんな爺様達の集まりが長老会と呼ばれてる。
+	ま、要はご隠居倶楽部だ。
+
+@@message{"target":"message"}
+	定期的に開かれるその会合には、ＣＲ：５から敬意を
+	表して、カポ直々に参加するという仕来りが……。
+
+@@message{"target":"message"}
+	シキタリっつっても、まあ──俺の代で出来た、
+	っつーか勝手に作ったんだけどさ。
+
+@@soundfade{"time":1000,"volume":0,"target":"Engine_2"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+// →[as04_ivan_005:]
+@@sestop{}
+// END

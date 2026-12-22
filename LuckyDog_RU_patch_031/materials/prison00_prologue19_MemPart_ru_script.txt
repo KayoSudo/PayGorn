@@ -1,0 +1,154 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"AMB","volume":0,"file":"SE_S061-0700.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;場面転換　ウェイト
+//;背景:刑務所/運動場（夜）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_12_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+//;SE:閉まるゲートの音
+
+@@se{"playCount":0,"ambient":false,"id":"gate1","volume":1,"file":"SE_Facilities_0005.mp3"}
+@@image{"file":"BG01_12_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Последний грузовик с заключёнными
+	въехал на территорию тюрьмы.
+	Главные ворота наглухо закрылись.
+
+@@message{"target":"message"}
+	Лучи прожекторов рассекали темноту…
+
+@@soundfade{"time":250,"volume":0,"target":"gate1"}
+	Высаженных из машин заключённых
+	выстраивали в темноте
+	под прицелами оружия.
+
+@@message{"target":"message"}
+	За ними следили надзиратели,
+	вызванные на подмогу шерифы
+	и солдаты национальной гвардии штата.
+
+@@message{"target":"message"}
+	Из грузовиков выводили
+	всё новых и новых заключённых.
+
+@@message{"target":"message"}
+	Некоторым приказали
+	разгружать привезённое оборудование.
+	Их тут же заставили работать.
+
+@@message{"target":"message"}
+	Всего несколько минут назад
+	они слышали выстрелы
+	и крики подстреленного человека.
+
+@@message{"target":"message"}
+	Теперь молчали, как испуганные овцы,
+	и пригибались каждый раз,
+	когда по ним скользил луч прожектора.
+
+@@message{"faceFile":"","label":"Надзиратель 5","voiceFile":"","target":"message"}
+	«Следующие, выходи!
+	Вы там! Живо!»
+
+@@message{"target":"message"}
+	Тем временем заключённые
+	покидали последний грузовик.
+
+@@message{"target":"message"}
+	С отчаянием и бессилием на лицах,
+	они ступали так,
+	словно шли по лезвию бритвы…
+
+//;↓ここか……と、一息。
+//message{"faceFile":"05_fa_giulio_1_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0001.mp3","target":"message"}
+//「――…………」
+@@message{"target":"message"}
+	Лишь один из сидевших в кузове
+	был в наручниках.
+
+@@message{"target":"message"}
+	Среди грязных заключённых —
+	высокий молодой человек
+	в совсем новой тюремной робе.
+
+@@message{"target":"message"}
+	С благородными чертами лица.
+
+@@message{"target":"message"}
+	Возможно, из-за наручников
+	остальные приняли его за смертника.
+
+@@message{"target":"message"}
+	Они не смотрели на него.
+	Делали вид, будто его вообще нет.
+	А он…
+
+//message{"faceFile":"05_fa_giulio_1_0_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0002.mp3","target":"message"}
+//「……ここ、だ――」
+@@message{"target":"message"}
+	Из-под брезентового тента
+	молодой человек смотрел на тюрьму.
+
+@@message{"target":"message"}
+	В его глазах была бездонная тьма,
+	чернее самой ночи.
+
+@@message{"target":"message"}
+	Он прошептал что-то так тихо,
+	что мог услышать лишь сам.
+
+//;↓ささやきですが、歓喜の匂いがする雰囲気で
+@@message{"target":"message"}
+	Его тоже вывели из кузова,
+	держа под прицелом
+	нескольких заряженных ружей.
+
+@@layervisible{"visible":false,"id":"message"}
+//;EV▽▽▽
+//;bad_ev015
+@@soundfade{"time":1500,"volume":0,"target":"AMB"}
+@@se{"playCount":0,"ambient":false,"id":"GiulioStep","volume":1,"file":"SE_Footstep_0047.mp3"}
+@@image{"file":"bad_ev015_prison00_prologue19.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant02_rt.png"}
+@@wait{"force":false,"time":500}
+@@message{"label":"Джулио","voiceFile":"giulio_0002.mp3","target":"message"}
+	«Здесь…»
+
+@@soundfade{"time":250,"volume":0,"target":"GiulioStep"}
+@@message{"target":"message"}
+	Он спустился и пошёл вперёд,
+	словно не замечая
+	направленных на него стволов…
+
+//;↓ささやきですが、歓喜の匂いがする雰囲気で
+@@message{"label":"Джулио","voiceFile":"giulio_0003.mp3","target":"message"}
+	«Он… здесь…»
+
+@@message{"target":"message"}
+	Выпрямился среди выхлопных газов
+	и тяжёлого запаха немытых тел.
+
+@@message{"label":"Джулио","voiceFile":"giulio_0004.mp3","target":"message"}
+	«Джан… Только бы вы были в порядке…»
+
+@@message{"target":"message"}
+	Его вели одного,
+	в окружении надзирателей и стволов.
+	В ночной тьме беззвучно шевелились губы.
+
+@@message{"label":"Джулио","voiceFile":"giulio_0005.mp3","target":"message"}
+	«Джан… Счастливый пёс…»
+
+//;EVここまで▲▲▲
+// →[prison00_prologue20:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":750}
+@@sestop{}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

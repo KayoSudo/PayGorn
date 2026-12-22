@@ -1,0 +1,393 @@
+//シーンID[ prison03_01AM04 ]
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"BG01_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"All_Step1","volume":0,"file":"SE_Footstep_0013.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"All_Step2","volume":0,"file":"SE_Footstep_0058.mp3"}
+@@soundfade{"time":1500,"volume":0.4,"target":"All_Step1"}
+@@soundfade{"time":1500,"volume":0.4,"target":"All_Step2"}
+	Опять гремит
+	надзирательская ругань,
+	и наша колонна трогается.
+
+@@message{"target":"message"}
+	Делаю вид,
+	что ничего не замечаю
+	и ни о чём не думаю…
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant02_rt.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	А сам прикидываю,
+	куда мы идём.
+	Наверное, прямо,
+
+@@message{"target":"message"}
+	а на развилке
+	в ту сторону…
+
+@@layervisible{"visible":false,"id":"message"}
+//;画面切り替え
+//;背景:刑務所/中央通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical03_hrz.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":1000}
+//;背景:刑務所/運動場（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"moonmask.png"}
+@@soundfade{"volume":0.05,"time":1000}
+@@soundfade{"time":1000,"volume":0,"target":"All_Step1"}
+@@soundfade{"time":1000,"volume":0,"target":"All_Step2"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf04_cylindrical01_vrt.png"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf04_cylindrical01_vrt.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf04_cylindrical01_vrt.png"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf04_cylindrical01_vrt.png"}
+//;SE:男たちのざわめき
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW01"}
+	Сперва голова
+	отказывается понимать
+	увиденное.
+
+@@message{"target":"message"}
+	Моргаю пару раз.
+	Наконец доходит:
+	весь двор забит заключёнными.
+
+@@soundfade{"volume":1,"time":1000}
+	Зэки в робах
+	наполняют двор, как попкорн.
+	Ни работы, ни строя.
+
+@@message{"target":"message"}
+	Просто стоят.
+
+@@message{"target":"message"}
+	Это те, кого вывели
+	перед нами?..
+	Стоп…
+
+@@message{"target":"message"}
+	В Мэдисоне теперь
+	столько народу?..
+
+@@message{"faceFile":"","label":"Заключённый 23","voiceFile":"","target":"message"}
+	«Ч… что это?..»
+
+@@message{"target":"message"}
+	Милостивый господин начальник
+	опять одарил нас
+	солнечным светом?..
+
+@@message{"target":"message"}
+	Нет, не похоже.
+
+@@message{"target":"message"}
+	От количества зэков
+	глаза разбегаются.
+	Но надзирателей я всё же
+
+@@message{"target":"message"}
+	сразу замечаю
+	и втягиваю голову в плечи.
+
+@@message{"target":"message"}
+	По краям двора —
+	группки по четыре надзирателя.
+	Все вооружены.
+
+@@message{"target":"message"}
+	Следят за толпой.
+
+@@soundfade{"time":1500,"volume":0.05,"target":"AMB_ZAW01"}
+@@image{"file":"BG01_17_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal02_blow.png"}
+	А ещё…
+	Ну конечно,
+	куда ж без них.
+
+@@message{"target":"message"}
+	В ту ночь
+	через окно да в темноте
+	я почти ничего не разглядел.
+
+@@message{"target":"message"}
+	Но звук не забуду.
+	На вышках внешней стены
+	и возле ворот…
+
+@@message{"target":"message"}
+	Гвардейцы в широкополых
+	островерхих шляпах
+	установили здоровенные пулемёты.
+
+@@message{"target":"message"}
+	Дула небрежно
+	направлены во двор.
+
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW01"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal02_blow.png"}
+	Сколько бы зэков ни собрали,
+	при таком раскладе
+	буянить никто не станет.
+
+@@message{"target":"message"}
+	Потихоньку иду,
+	не привлекая
+	внимания охраны…
+
+@@message{"faceFile":"","label":"Заключённый 23","voiceFile":"","target":"message"}
+	«Эй, ты… Куда?..»
+
+@@message{"target":"message"}
+	Зэки и здесь
+	сбились в кучки.
+	Кучки — в большие группы.
+
+@@message{"target":"message"}
+	Между группами —
+	промежутки, наполненные
+	молчаливой враждой.
+
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW01"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	Проскальзываю между ними.
+	М-м? Запах…
+	Это ведь…
+
+@@message{"target":"message"}
+	Точно.
+	В нескольких местах
+	людей набилось столько,
+
+@@message{"target":"message"}
+	что толпа кажется чёрной.
+
+@@message{"target":"message"}
+	Рядом вооружённая охрана
+	и работники кухни.
+	Сразу всё понятно.
+
+@@message{"target":"message"}
+	Куча ящиков с хлебом
+	и ещё…
+
+@@message{"target":"message"}
+	За толпой едва видны
+	знакомые огромные кастрюли
+	с супом
+
+@@message{"target":"message"}
+	и подносы,
+	заставленные посудой.
+
+@@message{"target":"message"}
+	Таких временных раздач
+	во дворе навскидку
+	пять с лишним.
+
+@@message{"target":"message"}
+	Вокруг каждой, словно мухи,
+	теснятся белые
+	и чёрные зэки.
+
+@@message{"target":"message"}
+	На улице кормят…
+
+@@message{"target":"message"}
+	Тут и там, стоя
+	или сидя на корточках,
+	зэки в своих группках
+
+@@message{"target":"message"}
+	грызут хлеб
+	и хлебают суп,
+	обхватив миски ладонями.
+
+//;SE:ざわめき　ケンカ風喧騒
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW02","volume":0,"file":"SE_Ambient_0017.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW02"}
+@@message{"faceFile":"","label":"Заключённый 24","voiceFile":"","target":"message"}
+	«Свали уже!
+	Давай быстрее!»
+
+@@message{"faceFile":"","label":"Заключённый 25","voiceFile":"","target":"message"}
+	«Заткнись!
+	Я ещё ем!»
+
+@@message{"target":"message"}
+	То ли мисок
+	и здесь не хватает,
+	то ли надзиратели строги…
+
+@@message{"target":"message"}
+	Но тех, кому достался суп,
+	явно меньше.
+
+@@message{"target":"message"}
+	Кто-то присел,
+	вцепившись в миску,
+	чтобы не отняли.
+
+@@message{"target":"message"}
+	Кто-то пускает её по кругу.
+	Кому не досталось —
+	идут к другой кастрюле.
+
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW02"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+	Но как же…
+	Как до такого дошло?
+	Встаю в очередь за хлебом
+
+@@message{"target":"message"}
+	и думаю.
+
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Сколько же мрази
+	набилось во двор.
+	Сколько зэков вчера ночью
+
+@@message{"target":"message"}
+	сюда навезли?..
+	И ведь часть
+	ещё в камерах сидит.
+
+@@message{"target":"message"}
+	Людей слишком много,
+	в столовой не разместить,
+	сменять группы хлопотно…
+
+@@message{"target":"message"}
+	Вот и устроили
+	пикник под открытым небом?
+
+@@message{"target":"message"}
+	Нет, не только.
+	Следить за ними
+	и за кражами посуды проще,
+
+@@message{"target":"message"}
+	если набить столовую
+	и быстрее менять едоков.
+
+@@message{"target":"message"}
+	А вместо этого…
+	У хлебных ящиков
+	мужики словно трущобные дети,
+
+@@message{"target":"message"}
+	клянчащие пять центов.
+	Я тоже беру хлеб.
+
+@@message{"target":"message"}
+	Никому нет дела,
+	что раньше хлеб раздавал я.
+	Держу уже шестой за сегодня
+
+@@message{"target":"message"}
+	кусок хлеба
+	и незаметно
+	осматриваюсь.
+
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+	У мисок столпотворение,
+	вот-вот начнётся драка.
+	Присматриваюсь к мужикам.
+
+@@message{"target":"message"}
+	Здешние старожилы.
+	Мы, заключённые-мафиози.
+	А вон там большой компанией
+
+@@message{"target":"message"}
+	стоят бандиты GD.
+
+@@message{"target":"message"}
+	Ещё одна большая группа —
+	без тюремных роб.
+	Похоже, мелкие преступники,
+
+@@message{"target":"message"}
+	которых привезли прямо
+	из суда или из-под стражи.
+
+@@message{"target":"message"}
+	Проштрафившиеся обыватели
+	и незадачливые бродяги.
+	С них уже содрали
+
+@@message{"target":"message"}
+	куртки и прочие пожитки,
+	с которыми они приехали.
+	Сбились, как испуганные зверьки.
+
+@@message{"target":"message"}
+	Ну и жуть.
+	Остальные тюрьмы,
+	кроме Мэдисона, что,
+
+@@message{"target":"message"}
+	с лица земли
+	стёрли?..
+
+@@message{"target":"message"}
+	Глядя на это, хочется
+	даже такую чушь бормотать.
+	Что же случилось?
+
+@@message{"target":"message"}
+	Зачем столовую закрыли?..
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"Заключённый 26","voiceFile":"","target":"message"}
+	«Эй! Доел —
+	проваливай уже!»
+
+@@layervisible{"visible":false,"id":"message"}
+//;SE:押し出される
+
+@@se{"playCount":0,"ambient":false,"id":"PushOut","volume":1,"file":"SE_LF_0013.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	Ой. Зазевался —
+	из хлебной очереди вытолкнули.
+	А суп…
+
+@@message{"target":"message"}
+	Да ну его,
+	этот суп.
+
+// →[prison03_01AM05:]
+@@sestop{}
+// END

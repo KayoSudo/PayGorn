@@ -1,0 +1,288 @@
+//シーンID[ as02_luchino_034 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@image{"y":-14,"file":"BG50_01_04.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG50_01_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	結局、それからイヴァンと、朝日が昇るまでやつの部
+	屋で帳簿をやっつけた。
+
+@@message{"target":"message"}
+	とても、一晩で終わる量じゃねー。
+
+@@message{"target":"message"}
+	なのでキリのいいとこで投げ、格闘中のイヴァンを放っ
+	て、気が付けばソファで落ちていた。
+
+//;目が覚める示唆、時間経過のエフェクトなど
+@@image{"y":-14,"file":"BG10_45_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":1000,"systemAreaVisible":false,"pattern":"amf01_vertical01.png","reverse":true}
+@@se{"id":"Okiru1","volume":1,"file":"SE_Apparel_0006.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Okiru1"}
+@@message{"faceFile":"01_fa_gian_1_2_3_2_1_1_0.png","label":"ジャン","voiceFile":"gian_3600.mp3","target":"message"}
+	「……おろ？
+	　あれ……そか、イヴァンの部屋で……
+	　もう８時じゃん……」
+
+@@message{"target":"message"}
+	もぞもぞ起き上がると、反対側の椅子でイヴァンがイ
+	ビキをかいていた。
+
+@@message{"faceFile":"06_fa_ivan_4_1_1_5_5_0_0.png","label":"イヴァン","voiceFile":"ivan_0599.mp3","target":"message"}
+	「……くかー、かー、……んかー」
+
+@@message{"faceFile":"01_fa_gian_4_1_1_0_3_0_0_0.png","label":"ジャン","voiceFile":"gian_3601.mp3","target":"message"}
+	「おいイヴァン、風邪ひくぞ……て、バカはひかねー
+	　か」
+
+@@se{"id":"Kakeru1","volume":1,"file":"SE_RBSE_0261.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":750,"volume":0,"target":"Kakeru1"}
+	その辺にあった上着をイヴァンの上にかけてやる。
+
+@@message{"target":"message"}
+	俺はなるべく音を立てないよう、部屋を出た。
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@se{"id":"Door_Close1","volume":1,"file":"SE_Facilities_0028.mp3","ambient":false,"playCount":0}
+@@wait{"time":1000,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Door_Close1"}
+@@image{"y":-14,"file":"BG10_12_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+//;場所移動
+//;ＳＥ　ノックする
+
+@@se{"id":"Knock1","volume":1,"file":"SE_Facilities_0016.mp3","ambient":false,"playCount":0}
+@@wait{"time":750,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"Knock1"}
+	……自分の部屋に入るのに、ノックするとか、緊張し
+	てるとか、どうよ？
+
+//;ＳＥ　ドア開ける
+
+@@message{"target":"message"}
+	中で物音がした気がして、ノブに手を伸ばす。
+	鍵は掛かっていなかった。
+
+@@se{"id":"Door_Open1","volume":1,"file":"SE_A6_22582.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf02_horizontal01.png","reverse":false}
+@@soundfade{"time":500,"volume":0,"target":"Door_Open1"}
+@@image{"y":-14,"file":"BG10_03_05.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0}
+@@message{"faceFile":"01_fa_gian_3_1_4_0_1_0_0.png","label":"ジャン","voiceFile":"gian_3602.mp3","target":"message"}
+	「──ルキーノ？」
+
+@@message{"target":"message"}
+	ルキーノは、部屋の空気を入れ換えていたのか、窓を
+	閉めているところだった。
+
+@@message{"target":"message"}
+	シャワーを浴びたようで、さっぱりとして見える。
+	シャツだけ、俺の部屋においてた予備に着替えたみた
+	いだ。
+
+@@sound{"file":"BGM_bad17.mp3","volume":1}
+@@message{"faceFile":"04_fa_luchino_2_1_4_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0668.mp3","target":"message"}
+	「ジャン。……おはよう」
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_6_0_0.png","label":"ジャン","voiceFile":"gian_3603.mp3","target":"message"}
+	「オハヨ……。
+	　なぁ、他に言うことねーのルキーノさん」
+
+@@message{"target":"message"}
+	言いながら、ルキーノの元に歩いていく。
+
+@@image{"y":-14,"file":"04_st_luchino_after_001.png","flipX":false,"target":"image1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"04_fa_luchino_2_1_2_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0669.mp3","target":"message"}
+	「ジャン……」
+
+@@message{"target":"message"}
+	余裕をたたえた微笑が、とても、らしくて。
+	──もう魔は消えたのだと、思った。
+
+@@message{"faceFile":"04_fa_luchino_5_1_3_2_5_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0670.mp3","target":"message"}
+	「すまなかった。……馬鹿をした」
+
+@@se{"id":"te1","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"te1"}
+	すぐそばまで近付くと、ぬっとルキーノの手が伸びて
+	くる。
+
+@@message{"target":"message"}
+	軽く肩を叩いてくる、大きな手の感触になんだか──
+	脱力しそうなくらい安心する。
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_5_0_0_0.png","label":"ジャン","voiceFile":"gian_3604.mp3","target":"message"}
+	「本当だよ。ばか。
+	　いーかげんにしろよぅ……」
+
+@@message{"faceFile":"04_fa_luchino_2_1_2_0_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0671.mp3","target":"message"}
+	「すまんな──相棒」
+
+@@message{"target":"message"}
+	ああ、もう大丈夫だ……。
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_0_0_0.png","label":"ジャン","voiceFile":"gian_3605.mp3","target":"message"}
+	「あやまんな。ただし反省しろ」
+
+@@message{"faceFile":"04_fa_luchino_5_1_4_2_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0672.mp3","target":"message"}
+	「ああ……」
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_3606.mp3","target":"message"}
+	「──落ち込んでるヒマは終了だな？」
+
+@@message{"faceFile":"04_fa_luchino_4_1_1_0_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0673.mp3","target":"message"}
+	「ああ──」
+
+@@se{"id":"Pan1","volume":1,"file":"SE_Action_0039.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":250,"preTime":100,"color":-16777217}
+@@soundfade{"time":1500,"volume":0,"target":"Pan1"}
+	俺達は、ぱん、と空中で手の平を打ち合わせた。
+	乾いた音と、心地の良い痛みに、自然と顔が笑う。
+
+@@se{"id":"Tsukamu1","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_03_05.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"Tsukamu1"}
+	と──。
+	打ち合わせたルキーノの手が、まだ上げていた俺の手
+	首を捕まえる。
+
+@@message{"faceFile":"01_fa_gian_2_1_3_2_5_0_0.png","label":"ジャン","voiceFile":"gian_3607.mp3","target":"message"}
+	「え、──……っ！？」
+
+@@message{"target":"message"}
+	ぐっと強く引き寄せられ──。
+
+@@message{"target":"message"}
+	気付けば唇が重なっていた。
+
+@@message{"target":"message"}
+	後頭部と背中に回されたルキーノの腕が、俺の自由を
+	奪う。
+
+@@message{"target":"message"}
+	熱い唇が開いて、俺の唇も一緒に開き、遠慮無しに舌
+	が入ってきた。
+
+@@message{"faceFile":"01_fa_gian_2_1_10_3_4_1_1.png","label":"ジャン","voiceFile":"gian_3608.mp3","target":"message"}
+	「……ふ、ルキ……や、……んふぅっ」
+
+@@message{"faceFile":"04_fa_luchino_2_1_4_2_2_0_1_0.png","label":"ルキーノ","voiceFile":"luchino_0674.mp3","target":"message"}
+	「んっ、ふく……ちゅ……ジャン、……」
+
+@@message{"target":"message"}
+	おしのけられない。
+
+@@message{"target":"message"}
+	ルキーノとの腕力の差は歴然としていた。
+	しかも、久し振りの接触で、体の力が抜ける。
+
+@@message{"target":"message"}
+	──ダメだ！
+	残ってる力を総動員して、相手の胸を押す。
+
+@@se{"id":"Osu1","volume":1,"file":"SE_LF_0013.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":8,"time":150,"x":8}
+@@soundfade{"time":500,"volume":0,"target":"Osu1"}
+@@message{"faceFile":"01_fa_gian_3_1_5_5_1_1_1.png","label":"ジャン","voiceFile":"gian_3609.mp3","target":"message"}
+	「っ……、はぁ、……俺ぁもう、こーゆーこと、あん
+	　たとはっ──！」
+
+//;最後、強引に口付ける
+@@message{"faceFile":"04_fa_luchino_4_1_1_0_2_0_0_1_0.png","label":"ルキーノ","voiceFile":"luchino_0675.mp3","target":"message"}
+	「俺とは──、なんだ？
+	　これは昨夜、お前からしてきたやつの続きだ。……」
+
+//;最後、強引に口付けられる
+@@message{"faceFile":"01_fa_gian_3_1_4_2_4_1_1.png","label":"ジャン","voiceFile":"gian_3610.mp3","target":"message"}
+	「あれ、は、……」
+
+@@message{"target":"message"}
+	また、唇に襲われる。
+
+@@message{"faceFile":"01_fa_gian_2_1_9_3_4_1_1.png","label":"ジャン","voiceFile":"gian_3611.mp3","target":"message"}
+	「んん、……むっ」
+
+@@message{"faceFile":"04_fa_luchino_5_1_3_2_3_0_1_0.png","label":"ルキーノ","voiceFile":"luchino_0676.mp3","target":"message"}
+	「んく……っ……」
+
+@@message{"target":"message"}
+	時折漏れるルキーノの息が、頬に掛かって熱かった。
+
+@@message{"target":"message"}
+	俺が抵抗を止めるまで、ルキーノはキスの激しさを抑
+	えようとしなかった。
+
+@@message{"faceFile":"01_fa_gian_3_1_4_2_7_1_1.png","label":"ジャン","voiceFile":"gian_3612.mp3","target":"message"}
+	「っ、…………」
+
+@@message{"target":"message"}
+	ぼーっとしちまった俺を、ようやく顔を離して、ルキー
+	ノが見下ろしてくる。
+
+@@message{"target":"message"}
+	親指で俺の唇をぬぐうと、愛しげに笑った。
+
+@@message{"faceFile":"04_fa_luchino_4_1_1_0_1_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0677.mp3","target":"message"}
+	「こういうことを、お前とずっとする……と。
+	　決めてたのに。俺は馬鹿だ」
+
+@@message{"faceFile":"01_fa_gian_4_1_4_0_3_1_1_0.png","label":"ジャン","voiceFile":"gian_3613.mp3","target":"message"}
+	「そんなん、……いつから……
+	　人の意志無視して、勝手に……
+	　決めてんじゃねえよ……」
+
+@@message{"faceFile":"04_fa_luchino_2_1_2_0_2_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0678.mp3","target":"message"}
+	「勝手に決めるのは、お前もだろうが」
+
+@@message{"faceFile":"01_fa_gian_1_1_7_5_1_0_0.png","label":"ジャン","voiceFile":"gian_3614.mp3","target":"message"}
+	「……俺もあんたも、馬鹿だからじゃね？」
+
+@@message{"faceFile":"04_fa_luchino_5_1_4_0_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0679.mp3","target":"message"}
+	「……昨夜は俺の方が馬鹿だったな」
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_7_0_0.png","label":"ジャン","voiceFile":"gian_3615.mp3","target":"message"}
+	「昨夜だけかよ？……っ……」
+
+@@message{"target":"message"}
+	ああ、もう、限界だ。
+
+@@message{"target":"message"}
+	俺は、抱えきれないほどのアレコレを棚に上げて──。
+
+@@message{"faceFile":"01_fa_gian_2_1_12_2_4_0_0.png","label":"ジャン","voiceFile":"gian_3616.mp3","target":"message"}
+	「ルキーノ……！……」
+
+@@se{"id":"Dakitsuku1","volume":1,"file":"SE_LF_0013.mp3","ambient":false,"playCount":0}
+	まるで兄貴とか父親のように大きい身体へ抱きつき、
+	すがりついて、自分からキスをした。
+
+@@soundfade{"time":250,"volume":0,"target":"Dakitsuku1"}
+	──たぶん俺の方が馬鹿だ、ルキーノ。
+	──ごめん。
+
+@@message{"target":"message"}
+	──俺は、あんたに未来をやれないのに。
+	──ごめん……。
+
+@@message{"target":"message"}
+	──でも、俺は……。
+	──俺は、あんたが……。
+
+// →[as02_luchino_035:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

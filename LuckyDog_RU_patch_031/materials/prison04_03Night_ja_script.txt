@@ -1,0 +1,108 @@
+//シーンID[ prison04_03Night ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:刑務所/中央通路（夕）
+//;SE:ざわめき静か　遠めの時報ベル
+
+@@se{"playCount":0,"ambient":false,"id":"EndBELL_1","volume":0.6,"file":"SE_A6_19546.mp3"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	まあ、こんなもんかな……。
+
+@@message{"target":"message"}
+	労役から戻ってくる囚人たちの群れにまぎれて、周囲
+	の様子をうかがっているところに――
+	夕刻を知らせる刑務所の終業ベルが鳴り響いた。
+
+@@soundfade{"time":500,"volume":0,"target":"EndBELL_1"}
+	……時間切れ、今日はカンバンだ。
+	これ以上は、好き放題うろつくわけにはいかない。
+	デク人形のふりをして、独房に戻るしか無い。
+
+//;SE:ざわめき　大人数の移動
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_gayagaya.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW01"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_04_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	俺は、一日こき使われてボロ布のようになった囚人
+	たちの列に紛れて、洗面所まで移動し……。
+	そこで、作業員の召集がかかるのを待つ。
+
+@@message{"faceFile":"","label":"看守11","voiceFile":"","target":"message"}
+	「……終わったらさっさと歩け、独房に戻るんだ！
+	　１列の縦隊になれ、はやくしろ！」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+//;↓こっちも疲れていて後半イライラな感じで
+@@message{"faceFile":"","label":"看守14","voiceFile":"","target":"message"}
+	「配膳作業を志願するものはいるか！？
+	　さっさと挙手しろ！」
+
+@@soundfade{"time":500,"volume":0,"target":"AMB_ZAW01"}
+	俺はそそくさと手を挙げ、志願してしまう。
+	これで、たった今ここに紛れ込んだことをごまかして
+	から、俺は民間業者の作業を手伝わされ……。
+
+@@message{"target":"message"}
+	でかいトラックで運び込まれたパンのケースやスープ
+	のつまったドラム缶みたいな鍋を、独房棟に運ぶ。
+	きつい一日のラストの、きっつい作業……。
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":true,"id":"daisya1","volume":0.55,"file":"SE_Vehicle_0038.mp3"}
+//;画面切り替え　
+//;背景:刑務所/１階通路（　）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+//;SE:鉄格子　開く　鍵の音
+@@wait{"force":false,"time":500}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	さあて……。
+	俺はクソ重たい食器入れのケースを運びながら
+	アタマの片隅で計算する。
+
+@@message{"target":"message"}
+	ＣＲ：５幹部たちを相手に“脱獄はまかせろ～”
+	なんてブチあげちまったが……。
+	正直、状況は……。
+
+@@message{"target":"message"}
+	幹部連中には絶対に言えないが、良くない流れだ。
+	とにかくイレギュラーな要素がここには多すぎる。
+
+//;SE:ガシャン　大量の金属を置く
+@@message{"target":"message"}
+	……ッ、う～。今度のは、きっついぜー……。
+
+@@message{"target":"message"}
+	……まあ、これまでも楽な脱獄なんて一度も無かった
+	んだけどさ。
+
+@@message{"target":"message"}
+	……もっと準備をしたいが、多分時間もそんなに無い。
+	……誰かが移送とか懲罰房食らったりする前に――
+	……誰かがＧＤ野郎に殺られて死体袋入りする前に――
+
+@@message{"target":"message"}
+	……五人まとめて、シャバに、デイバンに戻るんだ。
+
+@@soundfade{"time":500,"volume":0,"target":"daisya1"}
+//;SE:台車がゴロゴロ　重く
+// →[prison05_01AM01_intro:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

@@ -1,0 +1,111 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"BG01_03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"kaiten.png"}
+@@else
+//アルバムモード時の動作
+@@sound{"volume":0,"file":"BGM_20.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@endif
+//△△△△△
+//;EV▽▽▽
+//;bad_ev006
+
+@@image{"file":"bad_ev006_prison06_03Night01_canteen_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	……く……！　く、っそ……
+
+@@message{"target":"message"}
+	……最悪、だった――
+	見張りのギャングを殺した野郎、そいつのせいで……。
+	俺の積み上げてきた計画は、全部がここで崩れる……。
+
+@@message{"target":"message"}
+	……いや……。
+
+@@message{"target":"message"}
+	……検査されて、隠している懐中電灯が見つかったら、
+	……おそらく、この怒り狂った野獣どもには――
+	……どんな言い訳も通用しない……殺される……。
+
+@@message{"faceFile":"","label":"囚人43","voiceFile":"","target":"message"}
+	「おら！　てめえら、じたばたすんな！
+	　じっとしてろ、逃げたらぶっ殺すぞ！」
+
+//;SE:殴る　悲鳴とざわめき
+
+@@se{"playCount":0,"ambient":false,"id":"Pri43_Punch01","volume":1,"file":"SE_Action_0009.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@se{"playCount":0,"ambient":false,"id":"Pri43_Punch02","volume":0.8,"file":"SE_LF_0013.mp3"}
+	ゴンザレスの手下たちは、入り口辺りで固まって震え
+	ていた哀れな物乞いの囚人たちを、最初に手にかけた。
+	何人も殴り倒され、囚人服を脱がされ調べられる。
+
+@@soundfade{"time":500,"volume":0,"target":"Pri43_Punch01"}
+@@soundfade{"time":500,"volume":0,"target":"Pri43_Punch02"}
+	それを見た他の囚人達は、命乞いするように跪き身の
+	潔白を証明するために、自分で服を脱いだり囚人服の
+	前を開けたりして懇願する。
+
+@@message{"label":"ゴンザレス","voiceFile":"gonz_0062.mp3","target":"message"}
+	「どうだ、見つかったか！？
+	　ニシン一匹隠してんじゃねえんだ、酒瓶だぞ！
+	　さっさとほじくり出せ！」
+
+@@message{"faceFile":"","label":"囚人39","voiceFile":"","target":"message"}
+	「は、はい……！　つぎは、てめえだ！！」
+
+//;SE:殴る蹴る
+
+@@se{"playCount":0,"ambient":false,"id":"Pri39_Kick01","volume":0.75,"file":"SE_A5_04108.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Pri39_Punch01","volume":1,"file":"SE_Action_0009.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+	物乞いの囚人たちは、リンチする機械に放り込まれた
+	かのような有様で服をむしられ、殴り倒され、その身
+	体をさぐられて――また、打ち捨てられる。
+
+@@soundfade{"time":500,"volume":0,"target":"Pri39_Kick01"}
+@@soundfade{"time":500,"volume":0,"target":"Pri39_Punch01"}
+@@message{"target":"message"}
+	その荒っぽい身体検査が……。
+	しだいに、入り口の方からこちらへ、取り巻き連中の
+	方へと進んでくる……。
+
+@@message{"target":"message"}
+	……逃げても……無駄か。
+	……今、動いたら逆に目を引いて、捕まるまでの時間
+	が短くなるだけのことだ……。
+
+//;↓もう手下に命令とか、恐怖ですっ飛びました
+@@message{"label":"ボブ","voiceFile":"bob_0064.mp3","target":"message"}
+	「ひ、ひぅううう……！　た、たす、たすけ……」
+
+@@message{"target":"message"}
+	……俺のアタマの中は、破った雑誌が風で飛び散るみ
+	たいに、バラバラの光景、バラバラの記憶、バラバラ
+	の色んな顔が――ちぎれ飛んでいた。
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+//;EVここまで▲▲▲
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
