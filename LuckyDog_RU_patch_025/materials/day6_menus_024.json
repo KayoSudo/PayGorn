@@ -1,0 +1,48 @@
+{
+  "checkpoint": {
+    "section": "__prison06_01AM03_checkpoint_CTRL_SUB",
+    "shown_only_when_tool_or_baxy_known": true,
+    "choices": [
+      {
+        "ja": "木工作業場",
+        "ru": "Столярная мастерская",
+        "call": "__prison06_01AM03_checkpoint_CTRL_SUB_wood",
+        "condition": {
+          "query": [
+            {
+              "value": 1,
+              "name": "Flag_P_Tool_01",
+              "exp": "=="
+            }
+          ],
+          "type": "or"
+        },
+        "variants": [
+          "__prison06_01AM04_woodwork_ep04_pickingtool",
+          "__prison06_01AM04_woodwork_ep05"
+        ]
+      },
+      {
+        "ja": "スクラップ置場",
+        "ru": "Свалка металлолома",
+        "call": "__prison06_01AM03_checkpoint_CTRL_SUB_scrapyard",
+        "condition": {
+          "query": [
+            {
+              "value": 1,
+              "name": "Flag_P_Baxy_01",
+              "exp": "=="
+            }
+          ],
+          "type": "or"
+        },
+        "variants": [
+          "__prison06_01AM05_scrapyard_ep04",
+          "__prison06_01AM05_scrapyard_ep05"
+        ]
+      }
+    ],
+    "both_choices_end_in_the_afternoon_checkpoint": true,
+    "tool_route_may_repeat_after_scrapyard": true
+  }
+}

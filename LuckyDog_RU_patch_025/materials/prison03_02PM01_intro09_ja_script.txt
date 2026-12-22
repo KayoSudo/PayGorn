@@ -1,0 +1,133 @@
+//シーンID[ prison03_02PM01_intro09 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;画面・演出は共通ルートから引き続き
+//;背景:刑務所/木工作業場（昼）
+// ▼BG：画像コマンド
+@@sound{"volume":1,"file":"BGM_gt04.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//;SE:遠めの警笛　ざわめき
+@@se{"playCount":0,"ambient":false,"id":"Guard_Whistle01","volume":0.5,"file":"SE_B3_17586.mp3"}
+	枕木の山を抜けて、迷路の出口みたいな角から広場の
+	ほうを見てみる。
+	さっきの暴動一歩手前は、綺麗に押しつぶされていた。
+
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+	囚人たちは、泥溜まりの地面にしゃがんだり座ったり
+	させられ……立っているのは、手錠をつけられて連行
+	されてゆく、運の悪い囚人たちだけ。
+
+@@soundfade{"time":250,"volume":0,"target":"Guard_Whistle01"}
+	ショットガンを構えた看守たちは、血走った目つきで
+	泥まみれの囚人の群れを睨みつけ……。
+
+@@message{"target":"message"}
+	監視塔やゲートのところにいる州兵は、もう終わった、
+	とでもいうようにせせら笑いながらタバコを吹かして
+	いるのが――見えた。
+
+@@message{"target":"message"}
+	俺は隠れたまま、様子をうかがう。
+	……まだ、俺はここから顔を出さない。
+	……今出たら、看守に見つかってただじゃすまない。
+
+//;↓そもそもこんなに大勢外に出せ、という命令に立腹
+@@message{"faceFile":"","label":"看守11","voiceFile":"","target":"message"}
+	「動くなよこのクズども！
+	　……クソッ、なんでこんな――無茶苦茶だ」
+
+@@message{"target":"message"}
+	俺に背を向けている看守が、弾を呑んだままの銃を
+	囚人たちに向けながら毒づいていた。
+	……俺は様子を見……。
+
+@@message{"target":"message"}
+	看守たちが動き出して――
+	どうやら、囚人たちを動かす方法を話し合っている
+	らしき動きと、顔、手の動きが見て取れた。
+
+@@message{"faceFile":"","label":"看守14","voiceFile":"","target":"message"}
+	「よし、まずは……Ａ棟の囚人からだ！
+	　ゆっくり立ち上がれ、ゆっくりだぞ！？」
+
+@@message{"faceFile":"","label":"看守11","voiceFile":"","target":"message"}
+	「……作業班――。
+	　チッ、ホールマン経験者は挙手をしろ、立て！
+	　このクソッタレた残飯を片付けろ！」
+
+@@se{"playCount":0,"ambient":true,"id":"syujinStep1","volume":0.6,"file":"SE_Footstep_0033.mp3"}
+	看守たちの罵声が、のろのろ動き出した囚人たちに飛
+	んでいた。また独房に戻されるために、行列と行進を
+	させられる囚人たち――
+
+@@soundfade{"time":1500,"volume":0,"target":"syujinStep1"}
+@@se{"playCount":0,"ambient":true,"id":"syujinStep2","volume":0.4,"file":"SE_Footstep_0054.mp3"}
+	その大半は、この騒ぎでろくにメシも食えていないは
+	ずだった。俺は少々の罪悪感とともに……。
+	看守が怒鳴って集めているホールマンの数を、見て取る。
+
+@@soundfade{"time":1500,"volume":0,"target":"syujinStep2"}
+	……泥の中には、打ち捨てられた食器が転がっていた。
+	入江の貝殻みたいな、泥の中の皿とボウル。
+	そして、横になり泥まみれの悲惨なズンドウ鍋。
+
+@@message{"target":"message"}
+	それを片付けるために立ち上がらされたホールマンの
+	数は、あきらかに少ない。
+	バックレているヤツのほうが多い――
+
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	……今だ！
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+//;SE:泥の中を歩く
+//;SE:金属の食器カチャカチャ
+@@message{"target":"message"}
+	俺は、看守たちの目がこちらを向いていないのを見、
+	そのスキをついて泥の中に進み出る。
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@se{"playCount":0,"ambient":false,"id":"hirou1","volume":0.7,"file":"SE_Kitchen_0019.mp3"}
+@@message{"target":"message"}
+	そして、すぐさま泥だらけの食器を拾い集め……。
+
+@@soundfade{"time":500,"volume":0,"target":"hirou1"}
+@@se{"playCount":0,"ambient":false,"id":"Gian_StdUP01","volume":1,"file":"SE_LF_0013.mp3"}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"01_fa_gian_2_0_2_4_3_0_0.png","label":"ジャン","voiceFile":"gian_0356.mp3","target":"message"}
+	「えー、看守どの！　看守センセイ！
+	　片付けた食器はどこにやればいいでありますか！」
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_StdUP01"}
+	俺は、いかにも命令されてすぐに作業にとりかかりま
+	した！というツラを作って、集めた泥まみれの皿を両
+	手で抱えて直立。
+
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"看守11","voiceFile":"","target":"message"}
+	「食堂に決まってるだろ、バカ！
+	　そこの台車に、とっとと積み込め！」
+
+@@message{"target":"message"}
+	ういーす、と返事して俺は作業を続ける。
+	……哀れな囚人どもの群れへの帰還、成功。
+	ついでに食堂を使わなかった謎を探りに行ける。
+
+@@message{"target":"message"}
+	一石二鳥！！
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+//;時間経過
+// →[prison03_02PM01_intro10:]
+@@sestop{}
+// END

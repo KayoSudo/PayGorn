@@ -1,11 +1,13 @@
-# Day 7 IN PROGRESS (after build 024)
+# Day 7 + as01_001–004 COMPLETED — build 025 BUILT AND VERIFIED
 
-Day 7 (__prison07_*, escape route) — 69 sections, 1243 source blocks, ~688 voiced lines. Extracted with extract_batch_025.py (prison07_*_original/_blocks/_cmds.txt).
-Translated so far (translation_work/prison07_*_ru_025.json): escape01–escape12 incl. escape04_MemPart, escape10_MemPart (440 of 1243 blocks); check_layout_025.py: 0 issues. escape13 onward still untranslated.
-rewrap_025.py re-flows failing blocks (unvoiced: 570px/41 chars; voiced: 900/900/700 px, <=3 lines, one screen).
-Remaining: escape02–escape30, MemPart sections, escape99_badend_hit, escape22 subs; then build (make_build_025.py from build_patch_024.py), verify, journals/menus, ZIP. Not built yet; build_patch_025 does not exist.
-Pending label: 看守Ｃ (guard C) needs label_map → «Надзиратель C» in the 025 generator (not yet added). Check 看守Ｄ etc. when they appear.
-Terms used: メヒコ野郎 → «мексикашка»; ジャンカルロ/ジャン → Джан/Джанкарло (approved); ジョシュア → Джошуа; ロイド → Ллойд.
+Build 025 pipeline done: `make_build_025.py` → `build_patch_025.py` → `build_025_report.json`; `make_verify_025.py` → `verify_patch_025.py` → **All final regression checks passed.**; `LuckyDog_RU_patch_025.zip` written (sha256 recorded in README_HANDOVER_RU.md). `runtime_tested_025 = false` — not run in game.
+Scope of this pass: day 7 COMPLETE (36 text sections, 1243/1243 blocks, incl. five `_MemPart`, `99_badend_hit`, escape22 SUBs) + as01_bernardo 001–004 (186 blocks). New total for the pass: **1429 blocks / 2736 screens / 598 voiced** (day7 489, as01 109). Cumulative: **7914 / 12159 / 2549**; 224 modified sections, 1643 untouched, 212 scene_statistics.
+`check_layout_025.py` → 0 issues (SCENES glob covers `prison07_*` and `as01_bernardo_*`).
+Labels added (make_build_025/make_verify_025): 囚人69–82 → Заключённый 69–82; 囚人たち → Заключённые; 看守Ｃ–Ｈ → Надзиратель C–H (**full-width letters — keys built with `chr(0xFF23+i)`; ASCII keys silently miss**); トラック運転手 → Водитель; ジョバンニ → Джованни (N035); アレッサンドロ → Алессандро (N016); カヴァッリ → Кавалли (N019).
+Day-7 branch: escape22_CTRL — Flag_P_Baxy_01==1 → escape23; else SUB: Baxy_02==1 → random Xaicologic=8 <=3 → escape23 or badend; else badend. badend_hit reads right after escape22. escape30 → __prison99_clear_CTRL (unchanged, scene not translated). as01 RouteName «ベルナルド：アフター» left Japanese (standing rule); as01 controllers unchanged.
+MemPart call positions (after_source_block): escape04=16 (body ends at 16, MP after body), escape10=0 (MP before body), escape14=25 (body ends at 25), escape21=19 (mid, body 35), escape23=0 (body 37). Reading order follows call position; verify chain anchors handle MP-first/MP-last sections.
+Terms: Grave Digger → «Грейв Диггер» (was Latin, fixed); Cosa Nostra unified → «Коза Ностра» (escape12 had Latin, fixed); Стронцо Cyrillic; Cazzo/Cavolo Latin kept; «У-уugh» → «У-у, …» Cyrillic onomatopoeia fix.
+Remaining: as01_bernardo_005 → 049 (45 scenes, 1970 blocks), __prison99_clear_CTRL scene, everything after; then next build 026. Runtime testing of 020–025 still pending user feedback (only 004 wide profile approved).
 
 ---
 

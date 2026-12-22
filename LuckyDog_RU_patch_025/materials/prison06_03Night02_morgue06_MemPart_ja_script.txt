@@ -1,0 +1,266 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@sound{"volume":1,"file":"BGM_bad22.mp3"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@else
+//アルバムモード時の動作
+@@sound{"volume":0,"file":"BGM_bad22.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+@@message{"target":"message"}
+	俺はランタンの灯りから離れるように動き……。
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep_sway","volume":1,"file":"SE_Footstep_0047.mp3"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	靴の下で、蛆虫どもが潰されまいと固くうごめいてい
+	るのを感じながら、進み……。
+	台座の上の、小さな死体袋の傍らに立つ。
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep_sway"}
+	……シノギのおまけ、もらっとくぜ。
+	俺は、袋の中の老人の死体に心の中で声をかける。
+
+@@message{"target":"message"}
+	――頭の中が、ひどくクリアで涼しい。
+	さっきまで、俺を内側から潰して腐らせて、自滅させ
+	かけていたさまざまの恐怖の記憶が……。
+
+@@message{"target":"message"}
+	恐怖が、ひどくちっぽけなものに感じられる。
+	俺を潰しかけていたものが、今は手の中にまとめて握
+	れる紙切れ、カードか小銭か何かのように感じる。
+
+//;SE:バサリ
+
+@@se{"playCount":0,"ambient":false,"id":"porch_Open","volume":1,"file":"SE_Apparel_0002.mp3"}
+	俺は、シモン爺が入っていた死体袋の口を広げ――
+	それをめくって、この老人の命を奪ったガラスビンに
+	手を伸ばす。脇腹に刺さっていた、それは……。
+
+@@soundfade{"time":500,"volume":0,"target":"porch_Open"}
+//;SE:傷から凶器が抜ける　ズル、ズボッ
+
+@@se{"playCount":0,"ambient":false,"id":"Catch_Grass","volume":1,"file":"SE_Eros_0034.mp3"}
+	最初の手応えは軽かったが、少し捻ると……。
+	老人の死体のクチか、あるいは肺まで貫いた傷からか、
+	ため息のような音が漏れて――
+
+@@soundfade{"time":500,"volume":0,"target":"Catch_Grass"}
+@@se{"playCount":0,"ambient":false,"id":"Get_Grass","volume":1,"file":"SE_Eros_0029.mp3"}
+@@message{"target":"message"}
+	その凶器、底のほうが鋭く割れたガラスビンは、
+	粘った小さな音を立てて俺の手の中に収まった。
+	俺は、チラとあの墓荒らしの看守を見る。
+
+@@soundfade{"time":500,"volume":0,"target":"Get_Grass"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「……へへ、５本。もうちっと、ねえかなあ。
+	　おい、そっちはどうだ、おい！」
+
+@@se{"playCount":0,"ambient":false,"id":"Clean_Grass","volume":1,"file":"SE_Apparel_0006.mp3"}
+	……この男は、俺のしたことなど全く見てもいない。
+	俺は、割れたガラスビンを死体袋の裏側で拭って、そ
+	の鋭利な断面をあらわにさせる。
+
+@@soundfade{"time":500,"volume":0,"target":"Clean_Grass"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@message{"target":"message"}
+	ガラスビンを逆手にもって、手首の裏に隠し、
+	そして――
+	ランタンの位置を確かめ、腐った空気で声を作る。
+
+@@message{"faceFile":"01_fa_gian_1_0_6_3_1_0_0.png","label":"ジャン","voiceFile":"gian_0607.mp3","target":"message"}
+	「……えーと、ああ。これ、なあセンセイ。
+	　この爺さんのクチ。
+	　これ、奥歯全部、金歯じゃねえのかなあ」
+
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「お、うほっ。まじかよ、そりゃあ。
+	　こいつはラッキーだ、金持ちジジイがいやがったか」
+
+@@message{"target":"message"}
+	そいつは、ランタンとバールを手にして……。
+
+//;SE:足音
+
+@@se{"playCount":0,"ambient":false,"id":"kansyuStep1","volume":1,"file":"SE_Footstep_0027.mp3"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":2500,"volume":0,"target":"kansyuStep1"}
+	俺の方へ、ほろ酔い気分のような足取りでやってくる。
+	そして――台座の上の、シモン爺の顔を……。
+	そいつは、興奮した顔で覗きこんで舌なめずりする。
+
+@@sestop{"id":"kansyuStep1"}
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「どれ、おい、ランタンもってろ。
+	　俺の手元、照らすんだよはやくしろ、クソ野郎」
+
+@@se{"playCount":0,"ambient":false,"id":"Lanthan","volume":1,"file":"SE_445.mp3"}
+@@soundfade{"time":750,"volume":0,"target":"Lanthan"}
+	そいつは、ランタンを床において――
+	バールの曲がった釘抜きの先端を、半開きの老人の口
+	元に差し込もうとしていた。
+
+@@sestop{"id":"Lanthan"}
+	俺は……。
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":0.5,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":1500,"volume":0,"target":"GianStep1"}
+	ランタンを片手に、そいつの背後に回って――
+	そして、隠していたガラスビンを持ち直し――
+	その、どす黒く汚れた切っ先を――
+
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「……んー？　……クソ。
+	　おい、手元が暗いぞ、しっかり照ら……ッ！？」
+
+@@soundfade{"time":250,"volume":0,"target":"GianStep1"}
+@@layervisible{"visible":false,"id":"message"}
+//;SE:ザクリ　ナイフで少し切る
+//;EV▽▽▽
+//;bad_ev009
+@@se{"playCount":0,"ambient":false,"id":"Gian_Action99","volume":0.5,"file":"SE_LF_0015.mp3"}
+@@soundfade{"volume":0,"time":250}
+@@soundfade{"time":1500,"volume":0,"target":"Gian_Action99"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"bad_ev009_prison06_03Night02_morgue06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+@@message{"label":"ジャン","voiceFile":"gian_0608.mp3","target":"message"}
+	「――動くな。声を出したら、喉を掻っ切る」
+
+@@sound{"volume":1,"file":"BGM_gt18.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「……！？　っ、な、ぬ……？」
+
+@@sestop{"id":"Gian_Action99"}
+	俺は、背後からそのクソッタレ野郎のたるんだ首筋に
+	ガラスの切っ先を撫で付け、ビビらせるために皮を１
+	インチほど浅く切り裂いていた。
+
+@@message{"target":"message"}
+	看守は、その痛みと刃物の硬さ、冷たさに――
+	ビクッと飛び跳ねようとした身体を、背筋を硬直させ
+	て……後ろに顔をねじ曲げようとしていた。
+
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「て、て……てめ、な……なん、で……」
+
+@@message{"label":"ジャン","voiceFile":"gian_0609.mp3","target":"message"}
+	「しゃべんな。ブタみてえに血抜きすんぞ」
+
+//;SE:カタリ　ランタンを置く
+
+@@se{"playCount":0,"ambient":false,"id":"Lanthan2","volume":1,"file":"SE_445.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Lanthan2"}
+@@message{"target":"message"}
+	俺は、床にランタンをおいて――
+	そいつが、ガラスの刃と傷の痛み、そしてあまりに
+	突然襲って来た恐怖に気を取られているうちに、
+
+@@sestop{"id":"Lanthan2"}
+//;SE:ガチン　バールをもぎ取る、コンクリに当たる
+@@se{"playCount":0,"ambient":false,"id":"toru1","volume":1,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「……！　う、っ……」
+
+@@soundfade{"time":500,"volume":0,"target":"toru1"}
+	俺は、クソッタレが使っていたバールをもぎ取る。
+	１フィートほどの、そのサビだらけの工具は血膿でべっ
+	たり汚れていたが……サビのおかげで握りやすい。
+
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「て、てめ……まさか、あのギャングの――」
+
+@@message{"target":"message"}
+	その男は、何かに気づいたように……。
+	恐怖と、怒りに震えている唇で低く、うめいた。
+	俺は、わずかにガラスビンをそいつに押し込んで、
+
+@@se{"playCount":0,"ambient":false,"id":"glass","volume":0.5,"file":"SE_A5_13417.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「……ッ！　ひ、ぃ、やめ、やめて、くれ……」
+
+@@soundfade{"time":500,"volume":0,"target":"glass"}
+@@message{"label":"ジャン","voiceFile":"gian_0610.mp3","target":"message"}
+	「――大声出したら、殺す。
+	　いいな、聞かれたことだけに小さな声で答えろ」
+
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「……うっ、う……う、うう」
+
+@@message{"label":"ジャン","voiceFile":"gian_0611.mp3","target":"message"}
+	「――８番房の地下トンネル。わかるだろう。
+	　あそこは、お前たち看守が見張ってるのか？
+	　出口は、どうなってる」
+
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「わ……わ、わ、わからねえ……！
+	　い、入り口は、ほかの班のやつが警備を……。
+	　調査が終わるまで、埋められねえって……！」
+
+@@message{"target":"message"}
+	よし。俺の予想、新しい計画のカードは狙い通りだ。
+	俺は、チラと扉の向こうを見、あの片割れが時間を気
+	にして、こちらを覗いたりしていないのを確かめる。
+
+@@message{"label":"ジャン","voiceFile":"gian_0612.mp3","target":"message"}
+	「ＧＤギャングのヴァッファンクーロ――
+	　ゴンザレスの野郎は、今どこだ？
+	　まさかもう、ムショから出たんじゃあるまいな」
+
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「そ……そそ、それもしらねえ！
+	　ただ、ただ……今夜、警備命令が出てた！
+	　なんか、出入りがあるんだ、それしか知らねえ」
+
+@@message{"target":"message"}
+	……。なるほどな、今夜か――
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

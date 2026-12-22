@@ -1,0 +1,53 @@
+//シーンID[ prison05_03Night ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;画面・演出は共通ルートから引き続き
+//;背景:刑務所/中央通路（夕）
+@@se{"playCount":0,"ambient":false,"id":"EndBELL_1","volume":0.6,"file":"SE_A6_19546.mp3"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:ざわめき静か　遠めの時報ベル
+@@message{"target":"message"}
+	……時間切れ、か。クソ……
+
+@@message{"target":"message"}
+	そろそろ残された日数、時間がシビアになってきている。
+	状況は悪くなる一方、時間は俺たちに味方していない。
+
+@@soundfade{"time":500,"volume":0,"target":"EndBELL_1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"DoorClose","volume":1,"file":"SE_Facilities_0044.mp3"}
+@@image{"file":"BG01_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	あと……何日使えるか……。
+	いや――
+
+@@soundfade{"time":250,"volume":0,"target":"DoorClose"}
+@@message{"target":"message"}
+	もう勝負をかけないとマズイところまで来てる気がする。
+	いつまでもカードをめくって、他人のチップの山を気に
+	している時間は終わった。あとは……。
+
+@@message{"target":"message"}
+	俺の仕掛けで、俺のもってる全部をチャンスという名の
+	ディーラーに叩きつけるだけ。
+	そいつをやるのは……。
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"DayLast_LightDown","volume":1,"file":"SE_Action_0031.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"DayLast_LightDown"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.85,"y":-14,"flipX":false,"file":"BG00_01_black_filter.png"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	……早くて明日、だ。
+
+// →[prison06_01AM01_intro:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

@@ -1,0 +1,565 @@
+//シーンID[ prison02_01AM05_ivan_ep03 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Ну что ж…
+	Как там он справляется?
+
+@@message{"target":"message"}
+	С холлманскими делами
+	пока закончили.
+	Остальные тут же принялись
+
+@@message{"target":"message"}
+	бездельничать
+	и играть на мелочь.
+	Незаметно ускользаю от них…
+
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+	Время ещё есть.
+	Наверное, разумнее
+	связаться с нашими из CR:5,
+
+@@message{"target":"message"}
+	пока могу свободно ходить.
+
+@@message{"target":"message"}
+	Главное — сведения.
+	Тюрьма с каждым днём
+	катится всё глубже в дерьмо.
+
+@@message{"target":"message"}
+	И улучшений,
+	скорее всего, не предвидится.
+
+@@message{"target":"message"}
+	Но лучше знать,
+	какие беды выстроились в очередь,
+	чем оставаться в неведении.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+//;SE:足音　軽く走る
+//;背景:刑務所/スクラップ置場（昼）
+// ▼BG：画像コマンド
+@@message{"target":"message"}
+	Я уже начинаю киснуть,
+	как вдруг замечаю…
+
+//;イヴァン登場
+
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+	О, вот он!
+	Как ни крути,
+	а выделяется.
+
+@@message{"target":"message"}
+	Рабочая площадка.
+	Надзиратели с дробовиками
+	и холлманы следят за зэками…
+
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	За горами металлолома
+	те обступили разобранные остовы,
+	отдирают от железа
+
+@@message{"target":"message"}
+	деревянные части отделки
+	и резину…
+
+@@message{"target":"message"}
+	А ещё дальше,
+	перед кучей ржавого железа,
+	стоит Иван:
+
+@@message{"target":"message"}
+	небрежно кидает куски
+	по разным ящикам.
+	Замечаем друг друга одновременно.
+
+@@image{"file":"06_st_ivan_prison_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Только взглядами встретились —
+	а он уже фыркает.
+	Ну и ладно.
+
+@@message{"target":"message"}
+	Проверяю, кто на нас смотрит,
+	и направляюсь к нему.
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"01_fa_gian_2_0_8_0_0_0_0.png","label":"Джан","voiceFile":"gian_0220.mp3","target":"message"}
+	«Как делишки, уважаемый?»
+
+@@message{"faceFile":"06_fa_ivan_2_0_3_3_0_0_0_0.png","label":"Иван","voiceFile":"ivan_0060.mp3","target":"message"}
+	«Ты, говнюк, припёрся — вот и хреново».
+
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+@@se{"playCount":0,"ambient":false,"id":"houru1","volume":0.7,"file":"SE_B3_01040.mp3"}
+	Бурча, Иван продолжает
+	хватать разобранные железяки:
+	беглый взгляд —
+
+@@message{"target":"message"}
+	и очередная летит
+	в один из ящиков.
+
+@@soundfade{"time":250,"volume":0,"target":"houru1"}
+@@message{"faceFile":"01_fa_gian_4_0_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0221.mp3","target":"message"}
+	«Чем это вы тут изволите заниматься?»
+
+@@message{"faceFile":"06_fa_ivan_2_0_3_5_1_0_0_0.png","label":"Иван","voiceFile":"ivan_0061.mp3","target":"message"}
+	«Железо сортирую. Обычную сталь, легированную,
+	детали из мягкого железа —
+	не рассортируешь, хрен отправишь».
+
+@@se{"playCount":0,"ambient":false,"id":"houru2","volume":0.65,"file":"SE_Action_0034.mp3"}
+	Киваю и снова
+	смотрю на его работу.
+	Он, похоже,
+
+@@message{"target":"message"}
+	разницу между железками видит.
+	Я же — ни черта.
+
+@@soundfade{"time":500,"volume":0,"target":"houru2"}
+@@message{"faceFile":"01_fa_gian_1_0_0_1_3_0_0.png","label":"Джан","voiceFile":"gian_0222.mp3","target":"message"}
+	«Слушай, Ива… дядюшка-а…»
+
+@@image{"file":"06_st_ivan_prison_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical01.png"}
+@@screeneffect{"y":8,"type":"star","time":250,"x":8}
+@@message{"faceFile":"06_fa_ivan_2_0_2_0_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0062.mp3","target":"message"}
+	«А-а, бля!.. Завязывай с этим “дядюшкой”!
+	Из твоей пасти — будто издеваешься!
+	Бесит, сука! Сдохни!»
+
+@@message{"faceFile":"01_fa_gian_1_0_10_5_3_0_0.png","label":"Джан","voiceFile":"gian_0223.mp3","target":"message"}
+	«Извиняюсь… Слушай, но чтобы продать этот лом,
+	его же надо вывезти из тюрьмы, да?
+	Когда вывозят?.. Не знаешь, наверное?»
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_4_0_0_1_4_0_0.png","label":"Иван","voiceFile":"ivan_0063.mp3","target":"message"}
+	«Откуда мне знать, баран? Ну… тут весь лом
+	разобрать — примерно на неделю работы».
+
+//;SE:鉄のぶつかる音
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+	Иван, неожиданно
+	оказавшийся трудягой,
+	продолжает работать.
+
+@@message{"target":"message"}
+	А я прикидываю
+	названный им срок.
+	Если вдруг…
+
+@@message{"target":"message"}
+	Если придётся
+	что-нибудь предпринять.
+	Если Семье понадобится
+
+@@message{"target":"message"}
+	мой «талант»…
+
+@@message{"target":"message"}
+	Примерно неделя.
+	Откладываю этот срок
+	у себя в голове.
+
+@@message{"target":"message"}
+	И тут Иван вдруг…
+
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+@@message{"faceFile":"06_fa_ivan_3_0_0_1_0_0_0.png","label":"Иван","voiceFile":"ivan_0064.mp3","target":"message"}
+	«А, точно. Тут один чудак
+	зачем-то хотел с таким говнюком, как ты,
+	познакомиться».
+
+@@message{"faceFile":"01_fa_gian_2_0_3_2_0_0_0.png","label":"Джан","voiceFile":"gian_0224.mp3","target":"message"}
+	«А? Со мной?»
+
+@@message{"faceFile":"06_fa_ivan_4_0_0_2_4_0_0.png","label":"Иван","voiceFile":"ivan_0065.mp3","target":"message"}
+	«Эй, Энди! Вот тот пёс!»
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"syujinStep1","volume":0,"file":"SE_Footstep_0033.mp3"}
+@@soundfade{"time":1000,"volume":1,"target":"syujinStep1"}
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+@@message{"target":"message"}
+	Вспомнив что-то,
+	Иван кричит за гору лома.
+	Моё мнение никого не волнует.
+
+@@message{"target":"message"}
+	Оттуда выходит здоровенный тип
+	с огромным гаечным ключом…
+
+@@message{"faceFile":"","label":"Заключённый 15","voiceFile":"","target":"message"}
+	«Йоу. Спасибо, Иван.
+	Выручил».
+
+@@soundfade{"volume":0,"time":1500}
+@@soundfade{"time":500,"volume":0,"target":"syujinStep1"}
+	Парень чёрный, как мазут.
+	На тыльной стороне
+	его каменного кулачища
+
+@@message{"target":"message"}
+	глубоко набита татуировка GD.
+	Зэк из банды…
+
+@@message{"faceFile":"01_fa_gian_2_0_10_2_2_2_0.png","label":"Джан","voiceFile":"gian_0225.mp3","target":"message"}
+	«Э-эй, Иван, это ещё что за…»
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_3_5_0_0.png","label":"Иван","voiceFile":"ivan_0066.mp3","target":"message"}
+	«А я знаю? Меня попросили — я сделал».
+
+@@message{"target":"message"}
+	Будто потеряв всякий интерес
+	ко мне и этому чернокожему,
+	Иван отворачивается
+
+@@message{"target":"message"}
+	и возвращается
+	к сортировке лома.
+
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Неужели?..
+	У кое-кого из GD
+	на меня зуб.
+
+@@message{"target":"message"}
+	Дело дрянь…
+	Он меня сдал?..
+
+@@message{"target":"message"}
+	Кругом лом —
+	готовая полоса препятствий.
+	Передо мной — горилла-бандит:
+
+@@message{"target":"message"}
+	явно сильнее меня.
+	Плохо…
+
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"Заключённый 15","voiceFile":"","target":"message"}
+	«Эй, ты и есть
+	тот самый Счастливый пёс?»
+
+@@message{"faceFile":"01_fa_gian_2_0_10_4_0_2_0.png","label":"Джан","voiceFile":"gian_0226.mp3","target":"message"}
+	«Э… ну да?..»
+
+@@message{"faceFile":"","label":"Заключённый 15","voiceFile":"","target":"message"}
+	«Рад знакомству.
+	Счастливая звезда
+	тюремных побегов».
+
+@@sound{"volume":1,"file":"BGM_bad11.mp3"}
+	Что?..
+	А чёрный здоровяк
+	смотрит на меня
+
+@@message{"target":"message"}
+	с умной, спокойной улыбкой…
+
+@@message{"faceFile":"","label":"Заключённый 15","voiceFile":"","target":"message"}
+	«Ты тут всякими делами
+	промышляешь, да?
+	Почём рукопожатие на удачу?
+
+@@message{"faceFile":"","label":"Заключённый 15","voiceFile":"","target":"message"}
+	Давай, а?»
+
+@@message{"faceFile":"01_fa_gian_2_0_1_4_2_2_0.png","label":"Джан","voiceFile":"gian_0227.mp3","target":"message"}
+	«Э-э?.. А, понял. Рукопожатие на память…
+	которое у меня перед освобождением берут?»
+
+@@message{"target":"message"}
+	В ответ на моё замешательство
+	эта горилла усердно кивает.
+
+@@message{"target":"message"}
+	Рукопожатие на память
+	со Счастливым псом.
+	Кто выходит на волю,
+
+@@message{"target":"message"}
+	жмёт мне руку для бодрости:
+	мол, тогда и там
+	будет везти…
+
+@@message{"target":"message"}
+	Невинная байка,
+	ничего больше.
+	Руку-то пожать…
+
+@@message{"target":"message"}
+	Раз от Ивана,
+	можно и бесплатно.
+	Но…
+
+//;↓落ち着きを取り戻して
+@@message{"faceFile":"01_fa_gian_4_0_0_1_0_0_0_0.png","label":"Джан","voiceFile":"gian_0228.mp3","target":"message"}
+	«Другу Ивана — огромная скидка!
+	Всего три сигареты».
+
+@@se{"playCount":0,"ambient":false,"id":"kosuru1","volume":0.6,"file":"SE_Apparel_0006.mp3"}
+@@message{"target":"message"}
+	Чернокожий по имени Энди
+	достаёт из кармана
+	три мятые казённые сигареты.
+
+@@message{"target":"message"}
+	Принимаю их
+	и хорошенько тру
+	правую ладонь…
+
+@@soundfade{"time":500,"volume":0,"target":"kosuru1"}
+@@message{"faceFile":"","label":"Заключённый 15","voiceFile":"","target":"message"}
+	«Спасибо, Счастливый пёс».
+
+@@message{"target":"message"}
+	Огромная рука
+	с татуировкой GD пожимает мою.
+	Он облегчённо выдыхает.
+
+@@message{"target":"message"}
+	Будто отлегло от сердца.
+	А я… кое-что
+	обдумываю и…
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0229.mp3","target":"message"}
+	«Не за что. Пусть и тебе повезёт».
+
+@@message{"target":"message"}
+	Три сигареты,
+	полученные в оплату,
+	раздаю на троих — нам же.
+
+@@message{"target":"message"}
+	И даю прикурить от спички,
+	которая дороже
+	самих этих сигарет.
+
+@@se{"playCount":0,"ambient":false,"id":"hi","volume":1,"file":"SE_A5_09267.mp3"}
+@@colorflush{"color":3221225471,"time":100,"postTime":250,"preTime":50}
+@@soundfade{"time":1000,"volume":0,"target":"hi"}
+	И чернокожий, и Иван
+	смотрят на меня
+	с немым вопросом на лицах.
+
+@@message{"target":"message"}
+	Вьётся дым
+	дешёвого табака.
+	Я…
+
+@@sestop{"id":"hi"}
+@@message{"faceFile":"01_fa_gian_1_0_1_1_1_0_0.png","label":"Джан","voiceFile":"gian_0230.mp3","target":"message"}
+	«Так что, брат, на волю?
+	С отбытием срока!»
+
+@@message{"faceFile":"","label":"Заключённый 15","voiceFile":"","target":"message"}
+	«Да нет. За убийство
+	ещё пять лет сидеть, киска».
+
+@@message{"faceFile":"01_fa_gian_2_0_3_2_0_0_0.png","label":"Джан","voiceFile":"gian_0231.mp3","target":"message"}
+	«А?.. Тогда зачем тебе…»
+
+@@message{"target":"message"}
+	Чернокожий гасит
+	докуренную сигарету
+	о ладонь
+
+@@message{"target":"message"}
+	и протягивает мне окурок.
+
+@@message{"faceFile":"","label":"Заключённый 15","voiceFile":"","target":"message"}
+	«Иван не сказал, Счастливый пёс?
+	Ветер в этой тюрьме
+	что-то не туда подул.
+
+@@message{"faceFile":"","label":"Заключённый 15","voiceFile":"","target":"message"}
+	Ха-ха… Может,
+	и мой час скоро пробьёт».
+
+@@message{"target":"message"}
+	Что это значит?..
+	Про нехороший ветер
+	в тюрьме —
+
+@@message{"target":"message"}
+	это вроде бы нам,
+	мафиози, говорить впору.
+
+@@message{"faceFile":"","label":"Заключённый 15","voiceFile":"","target":"message"}
+	«Тут полно стало ребят,
+	которые с моим старшим
+	враждовали.
+
+@@message{"faceFile":"","label":"Заключённый 15","voiceFile":"","target":"message"}
+	Может, нам всем конец.
+	Вот поэтому…»
+
+@@soundfade{"volume":0,"time":1500}
+	Улыбаясь, он машет рукой,
+	которой пожимал мою.
+	Тут наконец
+
+@@message{"target":"message"}
+	открывает рот Иван.
+
+@@message{"faceFile":"06_fa_ivan_5_0_2_2_2_0_0.png","label":"Иван","voiceFile":"ivan_0067.mp3","target":"message"}
+	«GD сюда и правда всё больше суют, верно?
+	Раз уж такой старожил говорит, что дело дрянь,
+	значит, совсем хреново».
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Забываю даже
+	для вида поддакнуть.
+	Пытаюсь уложить в голове
+
+@@message{"target":"message"}
+	неожиданные сведения.
+
+@@message{"target":"message"}
+	Всё-таки новые зэки из GD
+	меняют здешнюю
+	расстановку сил.
+
+@@message{"target":"message"}
+	А нас, мафиози,
+	больше не становится.
+	То есть…
+
+@@message{"target":"message"}
+	Мы, CR:5,
+	в Мэдисонской тюрьме
+	попали в серьёзную передрягу.
+
+@@message{"target":"message"}
+	Но ведь
+	этот чернокожий из GD…
+
+@@message{"target":"message"}
+	Говорил,
+	что ему тоже грозит опасность.
+	Выходит, GD далеко
+
+@@message{"target":"message"}
+	не единое целое?
+	Внутри у них тоже
+	расколы и вражда?..
+
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"Заключённый 15","voiceFile":"","target":"message"}
+	«Мне и на воле места нет.
+	А поди ж ты —
+	помирать всё равно не хочется.
+
+@@message{"faceFile":"","label":"Заключённый 15","voiceFile":"","target":"message"}
+	Вот и надо
+	твоей удачей разжиться».
+
+@@message{"faceFile":"01_fa_gian_2_0_12_0_0_0_0.png","label":"Джан","voiceFile":"gian_0232.mp3","target":"message"}
+	«Понятно… Доверься мне.
+	Я в делах мужик надёжный».
+
+@@se{"playCount":0,"ambient":true,"id":"syujinStep2","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@message{"target":"message"}
+	Показываю правую ладонь
+	и машу ему.
+	На лице умной гориллы
+
+@@message{"target":"message"}
+	снова появляется
+	спокойная улыбка…
+	И он уходит.
+
+@@soundfade{"time":250,"volume":0,"target":"syujinStep2"}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_4_0_1_1_1_0_0.png","label":"Иван","voiceFile":"ivan_0068.mp3","target":"message"}
+	«Зато так доходчивее, чем через меня, а?
+	Хреново всё, по-настоящему.
+	И дальше будет…»
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_0233.mp3","target":"message"}
+	«Спасибо. Сразу передам Бернардо и остальным».
+
+@@image{"file":"06_st_ivan_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_1_0_1_0_0_0.png","label":"Иван","voiceFile":"ivan_0069.mp3","target":"message"}
+	«Ха-ха-ха! Узнают — и что?
+	Они хоть что-нибудь сделать-то смогут?»
+
+@@message{"target":"message"}
+	Злит он меня, конечно…
+	Но его слова
+	бьют прямо в больное место.
+
+@@message{"target":"message"}
+	До жути точно.
+	Возразить нечего.
+
+@@message{"target":"message"}
+	Швырнув здоровенную железяку,
+	Иван скалится
+	драчливым бродячим псом.
+
+@@message{"target":"message"}
+	Нет никакого желания
+	огрызаться дальше…
+
+@@message{"faceFile":"01_fa_gian_2_0_10_0_0_0_0.png","label":"Джан","voiceFile":"gian_0234.mp3","target":"message"}
+	«Спасибо. Будет ещё что — скажи».
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep_END","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	На этом поворачиваюсь к нему
+	спиной. Он как ни в чём
+	не бывало продолжает работу.
+
+@@message{"target":"message"}
+	Мне вслед грохочет
+	его барабанная дробь
+	железного лома.
+
+//;ここまで
+// →[prison02_02PM01_intro:]
+@@soundfade{"time":1000,"volume":0,"target":"GianStep_END"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

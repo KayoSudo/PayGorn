@@ -1,0 +1,69 @@
+//シーンID[ prison05_03Night ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;画面・演出は共通ルートから引き続き
+//;背景:刑務所/中央通路（夕）
+@@se{"playCount":0,"ambient":false,"id":"EndBELL_1","volume":0.6,"file":"SE_A6_19546.mp3"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:ざわめき静か　遠めの時報ベル
+@@message{"target":"message"}
+	……Время вышло,
+	что ли. Чёрт…
+
+@@message{"target":"message"}
+	Оставшиеся дни и часы
+	становятся жёстче.
+	Положение только хуже,
+
+@@message{"target":"message"}
+	а время не на нашей
+	стороне.
+
+@@soundfade{"time":500,"volume":0,"target":"EndBELL_1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"DoorClose","volume":1,"file":"SE_Facilities_0044.mp3"}
+@@image{"file":"BG01_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	…Сколько ещё дней
+	у нас есть…
+	Нет —
+
+@@soundfade{"time":250,"volume":0,"target":"DoorClose"}
+@@message{"target":"message"}
+	Кажется, уже пора
+	идти ва-банк.
+	Хватит переворачивать
+
+@@message{"target":"message"}
+	карты и считать
+	чужие фишки.
+	Дальше — только…
+
+@@message{"target":"message"}
+	…Только бросить всё,
+	что у меня есть,
+	на стол раздачи
+
+@@message{"target":"message"}
+	по имени «шанс».
+	И сделать это…
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"DayLast_LightDown","volume":1,"file":"SE_Action_0031.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"DayLast_LightDown"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.85,"y":-14,"flipX":false,"file":"BG00_01_black_filter.png"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	……Уже завтра.
+
+// →[prison06_01AM01_intro:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

@@ -1,0 +1,286 @@
+//シーンID[ prison05_02PM04_scrapyard_ep03 ]
+//;画面・演出は共通ルートから引き続き
+//;背景:刑務所/スクラップ置場（昼）
+// ▼BG：画像コマンド
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+//;SE:足音　ジャンの靴　ひとり
+
+@@message{"target":"message"}
+	スクラップ解体場……
+	危険物がゴロゴロしているそこは、看守の監視も厳重。
+
+@@message{"target":"message"}
+	だが……そこは、お得意の……
+	私、ただお使いに来ただけですから、のていで。
+
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@message{"faceFile":"01_fa_gian_2_0_1_3_6_0_0.png","label":"ジャン","voiceFile":"gian_0515.mp3","target":"message"}
+	「センセイ、いつもお疲れさまっす～。
+	　すんません、別のセンセイに救護備品の確認をして
+	　こいと言われましてー」
+
+@@message{"target":"message"}
+	その俺の声に面倒そうな顔をしながら、看守センセイ
+	にショットガンでとっとといけと追い払われ……
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	そそくさと、二人の幹部様の元へ……
+	簡単に見つかるといいにゃ～。
+
+//;SE:演出　アセチレンバーナーの音、閃光
+//;イヴァン登場
+//;ジュリオ登場
+@@se{"playCount":0,"ambient":false,"id":"Ivan_Burner01","volume":0.7,"file":"SE_A5_09270.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni01_center.png"}
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_5_0_3_1_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0107.mp3","target":"message"}
+	「あ……、ジャン、さん」
+
+@@soundfade{"time":1000,"volume":0,"target":"Ivan_Burner01"}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_2_0_4_0_2_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0144.mp3","target":"message"}
+	「んあ？　なんだ、犬っころかよ」
+
+@@message{"target":"message"}
+	なんと二人同時に発見ですわよ、奥さん。
+	俺の可愛い願いが届いたのかしらん。
+
+@@message{"target":"message"}
+	ジュリオは何かの点検を任されているのか、汗一つか
+	いてない顔で書類を手に何かを書き込んでいたところ
+	で……
+
+@@message{"target":"message"}
+	一方イヴァンは閃光と火花から顔を守るマスク片手に
+	不機嫌そうに口を歪ませながら俺を見る。
+	相変わらずな態度ですこと。
+
+@@message{"faceFile":"01_fa_gian_2_0_8_0_3_0_0.png","label":"ジャン","voiceFile":"gian_0516.mp3","target":"message"}
+	「やっほ～」
+
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_2_0_4_3_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0145.mp3","target":"message"}
+	「……ケっ、テメエは気楽なモンだぜ」
+
+@@message{"faceFile":"06_fa_ivan_2_0_3_0_0_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0146.mp3","target":"message"}
+	「んで――何か用か？
+	　今日は作業が多いからよー、手短にしろ」
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	ああ、だから不機嫌だったのね。
+	二人の顔を見た後、俺は少し屈みながら――
+
+@@message{"faceFile":"01_fa_gian_3_0_4_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0517.mp3","target":"message"}
+	「あんたたちに、頼みたい事がある。
+	　――すげえ、重要な……むしろ、コレがないと計画
+	　は動かせねえモンだ」
+
+@@image{"file":"06_st_ivan_prison_005.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"target":"message"}
+	俺の言葉に、気だるそうに腰掛けていたイヴァンの
+	腰がガタンと動いた。
+	ジュリオは、やはりマテをされた犬のよう。
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"01_fa_gian_3_0_0_0_7_0_0.png","label":"ジャン","voiceFile":"gian_0518.mp3","target":"message"}
+	「鍵開けの道具……わかるかなあ？
+	　長さこれくらい、頑丈なピンか針金――」
+
+@@message{"faceFile":"01_fa_gian_3_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0519.mp3","target":"message"}
+	「鍵穴に突っ込んでシコシコ出来る長さと硬さ、の。
+	　そいつが、５、６本もあればこのムショのどんな
+	　鍵だって開けられる」
+
+@@message{"faceFile":"01_fa_gian_3_0_4_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0520.mp3","target":"message"}
+	「ソレが、欲しい」
+
+@@message{"faceFile":"06_fa_ivan_2_0_5_3_2_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0147.mp3","target":"message"}
+	「……くそ、めんどくせえ。
+	　そんなピン、シャバだったらそこらに落ちてるの
+	　によ」
+
+@@message{"faceFile":"01_fa_gian_2_0_10_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0521.mp3","target":"message"}
+	「だが――
+	　ソレがないと、誰も助けらんねえ」
+
+@@message{"target":"message"}
+	俺の断定的な言葉にイヴァンは舌打ちしながらも、
+
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_4_0_3_4_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0148.mp3","target":"message"}
+	「チッ……！　ああ、わかった。
+	　探しゃいいんだろさがしゃ！」
+
+@@message{"faceFile":"05_fa_giulio_3_0_1_0_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0108.mp3","target":"message"}
+	「……差し入れ……で受け取るのは危険ですね。
+	　この刑務所の中で探す必要が――」
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_4_0_1_3_6_0_0.png","label":"イヴァン","voiceFile":"ivan_0149.mp3","target":"message"}
+	「ハッ、ンなもん。このスクラップ――
+	　そうさなあ。エンジンの、キャブあたりの部品
+	　バラしゃあ、中にスプリングがある」
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_2_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0150.mp3","target":"message"}
+	「ソイツを伸ばしたやつでも……いいんだろうが？」
+
+@@message{"faceFile":"01_fa_gian_2_0_0_0_5_0_0.png","label":"ジャン","voiceFile":"gian_0522.mp3","target":"message"}
+	「おー、なるほどなー。
+	　ああ、上出来上出来。頼めるか、イヴァン」
+
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_3_0_6_1_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0151.mp3","target":"message"}
+	「うっせえ、やるしかねえだろうが……！」
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_4_0_1_2_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0152.mp3","target":"message"}
+	「まあ……探すのはいいが、問題はどうやって
+	　このクソッタレた作業場から持ち出すか、だな」
+
+@@message{"target":"message"}
+	たしかに。
+	せっかく集めてもらっても看守や、ほかの囚人どもに
+	見つかったら意味ねえどころか、アウトだ。
+
+@@message{"faceFile":"05_fa_giulio_3_0_1_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0109.mp3","target":"message"}
+	「……それは、俺に任せてもらえますか」
+
+@@message{"faceFile":"01_fa_gian_4_0_5_0_3_0_0_0.png","label":"ジャン","voiceFile":"gian_0523.mp3","target":"message"}
+	「え？　あ。ああ。
+	　やってもらえるなら助かるけど……。
+	　なんか、手があるのか？」
+
+@@message{"faceFile":"05_fa_giulio_3_0_1_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0110.mp3","target":"message"}
+	「手の中に、ナイフを隠すのに比べれば針金くらいな
+	　ら簡単です。要は……」
+
+@@message{"faceFile":"05_fa_giulio_2_0_1_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0111.mp3","target":"message"}
+	「ここから、作業場から持ちだして、別の場所で、
+	　見つからないようジャンさんに手渡せばいい……
+	　んでしょうか？　ジャンさん……」
+
+@@message{"faceFile":"01_fa_gian_2_0_12_4_3_0_0.png","label":"ジャン","voiceFile":"gian_0524.mp3","target":"message"}
+	「イエス、イエス。イグザクトリー。
+	　じゃあ、頼む――くれぐれも、バレないようにな」
+
+@@if{"query":[{"value":1,"name":"Flag_P_Giulio_01","exp":"=="}],"type":"or"}
+//ジュリオON
+@@call{"id":"__prison05_02PM04_scrapyard_ep03_CTRL_SUB_Giulio_ON","clearAfter":false}
+@@else
+//ジュリオOFF
+@@call{"id":"__prison05_02PM04_scrapyard_ep03_CTRL_SUB_Giulio_OFF","clearAfter":false}
+@@endif
+@@message{"target":"message"}
+	ジュリオがぎこちなく、だがニッコリ笑う。
+	意外にもすんなりいきそうな予感に少しだけ、
+	慢性的に感じていた焦りが緩和される。
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_2_5_0_0.png","label":"イヴァン","voiceFile":"ivan_0153.mp3","target":"message"}
+	「用はそんだけか？」
+
+@@message{"faceFile":"01_fa_gian_2_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0525.mp3","target":"message"}
+	「大変スムーズだったっしょ？」
+
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_4_0_1_3_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0154.mp3","target":"message"}
+	「ケッ！　――ああ、今のうちにとっとと行け。
+	　そろそろ看守の交代の時間だ」
+
+@@message{"faceFile":"01_fa_gian_1_0_1_5_1_0_0.png","label":"ジャン","voiceFile":"gian_0526.mp3","target":"message"}
+	「お、ナイスタイミング。
+	　そんじゃ、お二人さんよろしくー」
+
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"GianStep2","volume":0.75,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	そしてスクラップ置場から……出る――
+	周囲を伺い、ここの警備でピリピリしている看守ども
+	の様子を見ながら……。
+
+@@soundfade{"time":250,"volume":0,"target":"GianStep2"}
+@@message{"target":"message"}
+	俺は、交代の時間を気にして時計を見ていた看守を
+	見つけ（さっきとは別の看守だ）――
+	面倒なことはしたくなさそうな、そいつの前で直立。
+
+@@message{"faceFile":"","label":"看守13","voiceFile":"","target":"message"}
+	「ん？　ああ、クソ。ちょっと待ってろ――
+	　その場で、前ならえだ。脚も広げろ」
+
+//;SE:服をバサバサ
+
+@@se{"playCount":0,"ambient":false,"id":"Guard_Check01","volume":1,"file":"SE_LF_0013.mp3"}
+	その看守は、警棒と、そして嫌そうな手つきで。
+	それでもしっかり、俺のボディチェック。
+	金物やゴム管など、服の下に隠してないか調べる。
+
+@@soundfade{"time":500,"volume":0,"target":"Guard_Check01"}
+@@message{"target":"message"}
+	……ひゅー、やばいやばい。
+	けっこう、念入りな検査だ。鉄パイプなんぞ隠して
+	たら間違いなく見つかってると思う。
+
+@@message{"faceFile":"","label":"看守13","voiceFile":"","target":"message"}
+	「……フン、さっさと戻れ」
+
+@@message{"target":"message"}
+	……ポケットの中のちんまい私物と、そして特許がと
+	れると自負している、パンツの下にある隠し袋の財産。
+	それには看守はノータッチで俺は解放される。
+
+//;SE:ジャンの足音
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep3","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@message{"target":"message"}
+	俺は、いったん食堂のある棟の方に向かい――
+
+@@message{"target":"message"}
+	次の一手を、考える。
+	別の作業を命じられるまでに、もう少し動いておくか、
+	いや、そろそろ点呼がかかって房に戻されるか……？
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep3"}
+@@soundfade{"volume":0,"time":1000}
+//;↓フラグ処理ちゅうい
+//;P_Giulio_01=ON なら P_Tool_01をON
+//;P_Giulio_01=OFF なら P_Tool_01をランダムでON/OFF
+// →[prison05_03Night:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END
