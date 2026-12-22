@@ -1,0 +1,338 @@
+//シーンID[ as03_giulio_018 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;＃シーン１３　森のなかに隠れ、身を潜めているジャンとジュリオ
+//;背景　郊外の森林　最初は小道？　夕刻
+
+@@image{"y":-14,"file":"BG50_01_07.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+	Вдали от Дайвана, через лес, идёт
+	просёлок. Вечерние сумерки окутали
+	деревья, а дальше, в самой глубине…
+
+//;背景　森の中　道がないくらい　夕刻暗め
+
+@@se{"id":"TAKIBI_1","volume":0,"file":"SE_B9_18300.mp3","ambient":true,"playCount":0}
+@@soundfade{"time":1500,"volume":0.3,"target":"TAKIBI_1"}
+@@image{"y":-14,"file":"BG04_05_03.png","flipX":false,"target":"back"}
+@@alphamask{"duration":1000,"systemAreaVisible":false,"pattern":"amf03_slant01_lt.png","reverse":true}
+	…в стороне от тропы, под большим
+	дубом, спрятано что-то вроде
+	маленького шалаша из веток.
+
+@@message{"target":"message"}
+	Рядом так же укрыт мотоцикл с коляской.
+	Из шалаша тянется тонкий дымок:
+	огонь горит в яме, вырытой в земле.
+
+//;SE:布を巻く　包帯
+@@se{"id":"MAKU_1","volume":1,"file":"SE_Apparel_0006.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"MAKU_1"}
+@@message{"faceFile":"01_fa_gian_3_1_4_0_7_0_0.png","label":"Джан","voiceFile":"gian_3844.mp3","target":"message"}
+	«Фух… Ну, вроде так. Ты как, Джулио?..»
+
+@@message{"faceFile":"05_fa_giulio_3_1_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0586.mp3","target":"message"}
+	«…Нормально. Кровь уже остановилась.
+	Спасибо вам, Джан…»
+
+@@message{"target":"message"}
+	Перевожу дух. Я наконец перевязал
+	Джулио левую руку, раненную
+	из того проклятого самолёта.
+
+@@message{"target":"message"}
+	Смотреть и то больно, и гадко, что больше
+	я ничем не могу помочь. А Джулио
+	улыбается безмятежно, как всегда.
+
+@@message{"faceFile":"05_fa_giulio_2_1_0_0_3_0_0_0.png","label":"Джулио","voiceFile":"giulio_0587.mp3","target":"message"}
+	«Хорошо, что вы со мной… Ещё на дюйм
+	глубже, и руку бы оторвало… Мне повезло…»
+
+@@message{"target":"message"}
+	«Хорошо, что попало в меня…» —
+	вот что слышится в его голосе.
+	И мне хочется плакать.
+
+@@message{"faceFile":"01_fa_gian_3_1_4_2_1_0_0.png","label":"Джан","voiceFile":"gian_3845.mp3","target":"message"}
+	«Даже за мной самолёт ещё ни разу не гонялся…
+	Вот уж не думал… что это так жутко».
+
+@@message{"faceFile":"05_fa_giulio_3_1_1_0_1_0_0.png","label":"Джулио","voiceFile":"giulio_0588.mp3","target":"message"}
+	«Не ожидал, что они так подготовились…
+	Видимо, как упустили нас в порту, так
+	всё время и следили с этого самолёта…»
+
+@@message{"faceFile":"05_fa_giulio_3_1_1_1_1_0_0.png","label":"Джулио","voiceFile":"giulio_0589.mp3","target":"message"}
+	«…и по радио наводили тех, кто на земле.
+	Но теперь я понял, что им нужно».
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_1_0_0_0.png","label":"Джулио","voiceFile":"giulio_0590.mp3","target":"message"}
+	«Они хотят… убить нас обоих».
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_4_0_0_0.png","label":"Джан","voiceFile":"gian_3846.mp3","target":"message"}
+	«Живыми мы им, значит, не нужны».
+
+@@message{"target":"message"}
+	А дворецкий у Джулио… Вот это дед.
+	Толковый. И до чего запасливый…
+
+@@message{"target":"message"}
+	На багажнике за коляской нашлись вещи:
+	еда, вода, горючее, брезент и одеяла.
+	Можно вот так прожить несколько дней.
+
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_0.png","label":"Джулио","voiceFile":"giulio_0591.mp3","target":"message"}
+	«По крайней мере ночью нас не тронут.
+	Я посторожу… Простите, Джан,
+	поешьте и ложитесь первым…»
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_5_0_0.png","label":"Джан","voiceFile":"gian_3847.mp3","target":"message"}
+	«Да, пожалуй… Побудем ночку бойскаутами.
+	А завтра поищем деревню с телефоном?»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_2_0_0_0.png","label":"Джулио","voiceFile":"giulio_0592.mp3","target":"message"}
+	«Да… Надо связаться с Дайваном. Главу алмазного
+	дома предупредили, но если всё так и останется…»
+
+@@message{"faceFile":"01_fa_gian_1_1_9_3_6_1_0.png","label":"Джан","voiceFile":"gian_3848.mp3","target":"message"}
+	«Нехорошо же вышло… Ты там
+	столько намучился, пока договорился.
+	И на тебе, чёрт… в такую минуту…»
+
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_2.png","label":"Джулио","voiceFile":"giulio_0593.mp3","target":"message"}
+	«Нет, я-то ничего… Но это бросает тень на вас.
+	И перед такими важными людьми… Больно».
+
+@@message{"faceFile":"01_fa_gian_3_1_4_2_1_0_0.png","label":"Джан","voiceFile":"gian_3849.mp3","target":"message"}
+	«И Бернардо сейчас, наверное, связан по рукам
+	и ногам… А Лукино с Иваном в отпуске…»
+
+@@message{"faceFile":"05_fa_giulio_5_1_1_1_4_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0594.mp3","target":"message"}
+	«…Простите… Это я… виноват…»
+
+@@message{"target":"message"}
+	Чем дольше мы говорим, тем хуже
+	Джулио. Пуля ранила его куда меньше…
+	Сидит, съёжившись, совсем поникший.
+
+@@message{"target":"message"}
+	Хлопаю его по плечу,
+	чтобы повернулся ко мне.
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_3850.mp3","target":"message"}
+	«Чего теперь вешать нос?
+	Давай-ка есть. Есть, Джулио!»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_3_0_0_0.png","label":"Джулио","voiceFile":"giulio_0595.mp3","target":"message"}
+	«А… Да…»
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@message{"target":"message"}
+	Поворачиваю Джулио к себе.
+
+@@message{"target":"message"}
+	Ай-яй, горячо! — вытаскиваю банку,
+	которая грелась у края костра,
+	и раскладываю на две тарелки.
+
+@@message{"target":"message"}
+	Думал, это свинина с фасолью.
+	А тут макароны с сыром в томатном соусе.
+	Отличный выбор, макаронникам в радость!
+
+@@message{"target":"message"}
+	Едим вдвоём. Потом целиком жарим на
+	маленькой сковородке консервированную
+	ветчину, режем ножом и таскаем кусочки.
+
+@@soundfade{"time":1500,"volume":0,"target":"TAKIBI_1"}
+@@sound{"file":"BGM_bad17.mp3","volume":1}
+@@message{"faceFile":"01_fa_gian_4_1_0_1_5_0_0_0.png","label":"Джан","voiceFile":"gian_3851.mp3","target":"message"}
+	«Ух, солёная! Вкуснотища!»
+
+@@message{"faceFile":"05_fa_giulio_2_1_0_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0596.mp3","target":"message"}
+	«Хе-хе… Да, вкусно».
+
+@@message{"faceFile":"01_fa_gian_1_1_1_5_1_0_0.png","label":"Джан","voiceFile":"gian_3852.mp3","target":"message"}
+	«Завтра, если попадётся ферма, заедем.
+	Купим яиц, овощей, а может, и хлеба.
+	В таких местах хлеб — объедение».
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0597.mp3","target":"message"}
+	«Да… Кто знает, сколько нам
+	ещё придётся прятаться…»
+
+@@message{"faceFile":"01_fa_gian_1_1_1_0_0_0_0.png","label":"Джан","voiceFile":"gian_3853.mp3","target":"message"}
+	«Перед Бернардо и дедом Бенджамином неудобно,
+	но… считай, отпуск продлили? После круиза
+	поиграем в бойскаутов, три дня и две ночи!»
+
+@@message{"faceFile":"01_fa_gian_1_1_7_1_1_0_0.png","label":"Джан","voiceFile":"gian_3854.mp3","target":"message"}
+	«Хотя… это я уже совсем обнаглел?»
+
+@@message{"faceFile":"05_fa_giulio_2_1_0_0_3_0_0_0.png","label":"Джулио","voiceFile":"giulio_0598.mp3","target":"message"}
+	«Хе… хе-хе… Нет, простите».
+
+@@message{"target":"message"}
+	Порядок. Джулио рассмеялся.
+
+@@message{"target":"message"}
+	Вижу, как он снова распрямляется,
+	собранный, подтянутый, как всегда…
+	И самому становится спокойнее.
+
+//;時間経過　すっかり夜　焚き火
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png","reverse":false}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG04_05_01.png","flipX":false,"target":"back"}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"alpha":0.3,"target":"EFF1"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+	Незаметно наступила глубокая ночь.
+	Пьём из бутылки воду,
+	подбрасываем в яму хворост…
+
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_0.png","label":"Джулио","voiceFile":"giulio_0599.mp3","target":"message"}
+	«Джан, ложитесь первым…
+	Простите, на всякий случай… потом
+	я вас разбужу, чтобы сменили меня…»
+
+//;男寝り＝おとこねり
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3855.mp3","target":"message"}
+	«Ага, положись на меня. Завалюсь спать
+	по-мужски, так что ты уж меня добудись».
+
+@@message{"target":"message"}
+	Да уж… Жизнь — такая штука,
+	крутится похлеще любых костей.
+
+@@message{"target":"message"}
+	Ещё сегодня утром я спал на пароходе,
+	от которого все отели кусают платочки…
+
+@@message{"target":"message"}
+	Трахался до одури,
+	ел такое, что голова кругом.
+
+@@message{"target":"message"}
+	А ночью… лежанка из веток под брезентом
+	да одно одеяло. Вокруг лес и дым костра.
+	Еда из банки, пить только вода… Но…
+
+@@message{"target":"message"}
+	Но…
+
+@@message{"target":"message"}
+	…одно со вчера не изменилось.
+	Протянешь руку, а рядом любимый… И так
+	мирно, будто дневная бойня приснилась.
+
+@@message{"faceFile":"01_fa_gian_1_1_1_0_2_0_0.png","label":"Джан","voiceFile":"gian_3856.mp3","target":"message"}
+	«…Ф, м-хм…»
+
+@@message{"target":"message"}
+	У меня вырывается то ли смешок,
+	то ли довольный вздох.
+
+@@message{"faceFile":"05_fa_giulio_3_1_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0600.mp3","target":"message"}
+	«…Что с вами?»
+
+@@message{"faceFile":"01_fa_gian_1_1_1_1_2_0_0.png","label":"Джан","voiceFile":"gian_3857.mp3","target":"message"}
+	«…Ничего… Слушай, Джулио…»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0601.mp3","target":"message"}
+	«Да?..»
+
+@@se{"id":"UGOKU_1","volume":1,"file":"SE_Apparel_0006.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":1000,"volume":0,"target":"UGOKU_1"}
+//;SE:毛布、衣擦れ
+//;↓軽めから始まって、それなりのキス
+@@message{"faceFile":"01_fa_gian_4_1_2_1_0_0_1_0.png","label":"Джан","voiceFile":"gian_3858.mp3","target":"message"}
+	«…М, ф… Ха-а…»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_3_0_0_0_1.png","label":"Джулио","voiceFile":"giulio_0602.mp3","target":"message"}
+	«…Ха… м… ф…»
+
+@@message{"target":"message"}
+	Мы целуемся, закрываем глаза…
+
+@@message{"target":"message"}
+	После поцелуя Джулио ещё
+	трётся о моё лицо носом, как пёс,
+	ласкается, а потом отстраняется.
+
+@@image{"y":-14,"file":"BG04_05_01.png","flipX":false,"target":"back"}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"alpha":0.3,"target":"EFF1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"01_fa_gian_2_1_0_4_0_0_0.png","label":"Джан","voiceFile":"gian_3859.mp3","target":"message"}
+	«…То-то я думал, что мне это напоминает…»
+
+//;SS:Night Riders
+@@message{"faceFile":"01_fa_gian_1_1_1_1_2_0_0.png","label":"Джан","voiceFile":"gian_3860.mp3","target":"message"}
+	«Сколько ж это лет назад?.. Мы с тобой вдвоём
+	сбежали с совета Союза в Нью-Йорке…»
+
+@@message{"faceFile":"05_fa_giulio_2_1_0_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0603.mp3","target":"message"}
+	«…Давно это было… Да, помню. В тот раз…»
+
+@@message{"faceFile":"01_fa_gian_1_1_1_3_1_0_0.png","label":"Джан","voiceFile":"gian_3861.mp3","target":"message"}
+	«Тогда ведь было точно так же. Вдвоём,
+	на мотоцикле… с коляской. Ушли от хвоста
+	и катили потихоньку по деревням…»
+
+@@message{"faceFile":"05_fa_giulio_2_1_0_0_2_0_0_0.png","label":"Джулио","voiceFile":"giulio_0604.mp3","target":"message"}
+	«Если бы только не погоня…
+	вот бы всегда так… всегда с вами вдвоём…»
+
+@@message{"faceFile":"01_fa_gian_1_1_7_5_1_0_0.png","label":"Джан","voiceFile":"gian_3862.mp3","target":"message"}
+	«Мы ведь и тогда об этом говорили…
+	Ха-ха, ничему я не учусь…»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_2_0_0_0.png","label":"Джулио","voiceFile":"giulio_0605.mp3","target":"message"}
+	«Нет… Если бы я был надёжнее…»
+
+@@message{"faceFile":"01_fa_gian_1_1_1_0_1_0_0.png","label":"Джан","voiceFile":"gian_3863.mp3","target":"message"}
+	«Ха-ха, и тогда ты говорил то же самое, слово
+	в слово… А хорошо ведь, правда?.. Вот так…»
+
+@@message{"faceFile":"05_fa_giulio_2_1_0_0_3_0_0_0.png","label":"Джулио","voiceFile":"giulio_0606.mp3","target":"message"}
+	«Да… Джан…»
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf04_cylindrical02_vrt.png","reverse":false}
+	…Ой. Кажется, я заснул, не договорив…
+	Но назад уже не вернуться.
+
+@@message{"target":"message"}
+	Мигом проваливаюсь
+	в мягкую темноту сна…
+
+//;眠りに落ちる　フェードアウト
+//;↓相手が眠って、つい本音
+05_fa_giulio_2_1_1_0_2_0_0_0.png
+@@message{"label":"Джулио","voiceFile":"giulio_0607.mp3","target":"message"}
+	«…Вот так… бросить бы всё и уехать
+	далеко-далеко… С вами, Джан…»
+
+//05_fa_giulio_2_1_1_2_3_0_0_0.png
+@@message{"label":"Джулио","voiceFile":"giulio_0608.mp3","target":"message"}
+	«…Вот так…»
+
+//;シーン切り替え
+// →[as03_giulio_019:]
+@@soundfade{"time":1500,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

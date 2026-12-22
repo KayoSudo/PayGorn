@@ -1,0 +1,277 @@
+//シーンID[ as04_ivan_022 ]
+
+@@sound{"file":"BGM_20.mp3","volume":1}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;背景　ダウンタウン
+//;ＳＥ　車、停車する
+//;ＳＥ　車の扉を開いて降りる
+@@se{"id":"Car_Door_Close1","volume":1,"file":"SE_Vehicle_0023.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG03_45_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Car_Door_Close1"}
+@@message{"faceFile":"01_fa_gian_3_1_1_0_5_0_0.png","label":"Джан","voiceFile":"gian_4161.mp3","target":"message"}
+	«Иван! Где Росси?»
+
+@@image{"y":-14,"file":"06_st_ivan_after_003.png","flipX":false,"target":"image1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"06_fa_ivan_1_1_2_0_1_0.png","label":"Иван","voiceFile":"ivan_0796.mp3","target":"message"}
+	«Джан! Сейчас на соседней улице.
+	Бродит в толпе туда-сюда. Пошли».
+
+@@se{"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0005.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG03_45_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep1"}
+	Вместе с Иваном идём к нашим,
+	которые следят за Росси.
+
+//;白画面とのトランジションなど
+//;小声でひそひそ
+@@message{"faceFile":"06_fa_ivan_2_1_4_0_2_1_0_0.png","label":"Иван","voiceFile":"ivan_0797.mp3","target":"message"}
+	«Я думал, громить кого идёт, но что-то
+	непохоже… Просто обошёл кругом весь район…»
+
+@@message{"target":"message"}
+	Выйдя из дома, Росси, говорят, всё время
+	шёл пешком. Средь бела дня рассеянно
+	разглядывал город, лавки и мастерские.
+
+@@message{"target":"message"}
+	А следом за ним клочком пыли —
+	ребёнок по имени Топо.
+
+@@message{"target":"message"}
+	Просто ходит и смотрит?.. Гуляет, что ли?
+
+@@soundfade{"time":1000,"volume":0}
+	И тут Росси вдруг
+	оборачивается в нашу сторону.
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"Росси","voiceFile":"rossi_0027.mp3","target":"message"}
+	«Капо Джанкарло».
+
+@@message{"target":"message"}
+	Как? Я же ни слова не сказал.
+	Как он меня заметил?
+
+@@se{"id":"Idou_1","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"Idou_1"}
+@@se{"id":"Foot_g","volume":1,"file":"SE_Footstep_0023.mp3","ambient":false,"playCount":0}
+	…Смиряюсь. Тут же поднимаю
+	руку и медленно подхожу к Росси.
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_4162.mp3","target":"message"}
+	«Здорово, Росси. Чем занят?..»
+
+@@message{"faceFile":"06_fa_ivan_1_1_2_1_1_1.png","label":"Иван","voiceFile":"ivan_0798.mp3","target":"message"}
+	«Эй, Джан… Я с тобой!»
+
+@@se{"id":"IvanStep1","volume":1,"file":"SE_Footstep_0026.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"IvanStep1"}
+	Иван спешит за мной. Охранять
+	собрался, видно… Спасибо ему.
+
+@@soundfade{"target":"Foot_g","volume":0}
+@@soundfade{"time":500,"volume":0,"target":"IvanStep1"}
+	Мы с Росси бок о бок идём
+	по тротуару даунтауна.
+
+@@se{"id":"huku","volume":0,"file":"SE_Footstep_0058.mp3","ambient":true,"playCount":0}
+@@soundfade{"time":1500,"volume":0.2,"target":"huku"}
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"Росси","voiceFile":"rossi_0028.mp3","target":"message"}
+	«Значит, Сандро всё-таки
+	сумел перестроить промысел…»
+
+@@message{"faceFile":"01_fa_gian_2_1_10_0_0_0_0.png","label":"Джан","voiceFile":"gian_4163.mp3","target":"message"}
+	«Ага. Как было раньше, я не застал.
+	Но теперь солдаты уже не обдирают
+	честный народ, чтобы платить семье дань».
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_4164.mp3","target":"message"}
+	«Солдаты получают жалованье — по должности
+	и по работе. Мусорный сбор остался, но так,
+	символический, чтоб помнили, кто тут хозяин…»
+
+@@message{"faceFile":"41_fa_rossi_0_0_2_0_0.png","label":"Росси","voiceFile":"rossi_0029.mp3","target":"message"}
+	«Вот как. Другие времена».
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_4_0_0_0.png","label":"Джан","voiceFile":"gian_4165.mp3","target":"message"}
+	«Непривычно?»
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"Росси","voiceFile":"rossi_0030.mp3","target":"message"}
+	«И в Нью-Йорке, и везде мафиози обирают
+	честных людей. Так было, так есть…
+	Только в Дайване всё по-другому».
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_1_0.png","label":"Росси","voiceFile":"rossi_0031.mp3","target":"message"}
+	«Может, потому у вас и кажется богаче.
+	А от этого со всех сторон ещё гуще
+	лезут чужие черви и бродячие псы».
+
+//;感心する
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_4166.mp3","target":"message"}
+	«А-а… Вот оно что».
+
+@@message{"target":"message"}
+	Росси с недоумением смотрит на меня.
+
+@@message{"faceFile":"01_fa_gian_1_1_7_1_1_0_0.png","label":"Джан","voiceFile":"gian_4167.mp3","target":"message"}
+	«Да просто очень точно сказано.
+	Так и есть: мы сейчас только и делаем,
+	что отбиваемся от чужих нахлебников».
+
+@@message{"target":"message"}
+	Идём дальше.
+
+@@message{"faceFile":"06_fa_ivan_3_1_6_1_4_0_0.png","label":"Иван","voiceFile":"ivan_0799.mp3","target":"message"}
+	«Так ведь и к твоей хате выйдем, Росси».
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"Росси","voiceFile":"rossi_0032.mp3","target":"message"}
+	«Хм. Помнишь, значит?»
+
+@@message{"faceFile":"06_fa_ivan_4_1_0_3_4_0_0.png","label":"Иван","voiceFile":"ivan_0800.mp3","target":"message"}
+	«А то! Это ж моя земля».
+
+@@message{"faceFile":"01_fa_gian_2_1_10_0_0_0_0.png","label":"Джан","voiceFile":"gian_4168.mp3","target":"message"}
+	«Слушай, Росси. Может, подыскать тебе
+	комнату получше? И какое-нибудь дело?»
+
+@@message{"target":"message"}
+	Росси качает головой.
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"Росси","voiceFile":"rossi_0033.mp3","target":"message"}
+	«Не надо. Но есть одна просьба…»
+
+//;最後、顔が笑っているイメージ
+@@message{"faceFile":"41_fa_rossi_0_3_0_0_0.png","label":"Росси","voiceFile":"rossi_0034.mp3","target":"message"}
+	«Когда я умру, позаботьтесь о ребёнке.
+	Имени не знаю, но раз уж я его накормил,
+	то, если брошу, спать не смогу спокойно…»
+
+@@message{"target":"message"}
+	О… Росси что, улыбается?
+
+@@message{"faceFile":"01_fa_gian_1_1_1_5_0_0_0.png","label":"Джан","voiceFile":"gian_4169.mp3","target":"message"}
+	«Хорошо, положись на меня. Есть у меня кое-кто
+	на примете. А ты, оказывается, добр к детям?»
+
+@@message{"target":"message"}
+	От моих слов Росси
+	как будто что-то вспоминает.
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"Росси","voiceFile":"rossi_0035.mp3","target":"message"}
+	«Нет, ещё одно. Просьба…»
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_4170.mp3","target":"message"}
+	«Какая? Говори».
+
+@@message{"faceFile":"41_fa_rossi_0_0_2_0_0.png","label":"Росси","voiceFile":"rossi_0036.mp3","target":"message"}
+	«Найдите женщину и ребёнка…»
+
+@@message{"faceFile":"01_fa_gian_2_1_3_2_0_0_0.png","label":"Джан","voiceFile":"gian_4171.mp3","target":"message"}
+	«Э?.. Какую женщину… и какого ребёнка?»
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"Росси","voiceFile":"rossi_0037.mp3","target":"message"}
+	«Четырнадцать лет назад, до отъезда
+	из Дайвана, у меня была семья…
+	Найдите мою жену Камиллу и дочь Марию».
+
+//;ファミーリア:あとで表記を家族に
+@@message{"faceFile":"01_fa_gian_2_1_10_2_3_2_0.png","label":"Джан","voiceFile":"gian_4172.mp3","target":"message"}
+	«Семья… У тебя были жена и дочь?»
+
+@@message{"target":"message"}
+	Впервые об этом слышу.
+
+@@message{"faceFile":"41_fa_rossi_0_0_2_0_0.png","label":"Росси","voiceFile":"rossi_0038.mp3","target":"message"}
+	«Мария была ещё грудная… Когда
+	меня взяли в Нью-Йорке, Алессандро
+	передал, что позаботится о них обеих».
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"Росси","voiceFile":"rossi_0039.mp3","target":"message"}
+	«Поэтому, наверное, по рукам
+	не пошли и в канаве не померли…»
+
+@@message{"target":"message"}
+	Росси вспоминает семью и чуть улыбается,
+	глядя куда-то вдаль. А у меня рядом
+	с ним потихоньку сводит желудок.
+
+@@message{"target":"message"}
+	Папаша, надеюсь, ты эту жену не…
+	того? Самого его сейчас нет,
+	а по телефону он и словом не обмолвился.
+
+@@message{"faceFile":"06_fa_ivan_3_1_2_1_2_0_0.png","label":"Иван","voiceFile":"ivan_0801.mp3","target":"message"}
+	«Положись на меня. Искать людей —
+	это по моей части. Камилла и Мария,
+	да? Четырнадцать лет назад».
+
+@@message{"target":"message"}
+	Росси кивает Ивану.
+
+@@message{"faceFile":"","label":"Топо","voiceFile":"","target":"message"}
+	«…»
+
+@@message{"target":"message"}
+	А ребёнок-то… всё молчит.
+	Может, говорить не умеет?
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png","reverse":false}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"huku"}
+	Росси останавливается.
+	Мы у обшарпанного жилого дома.
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"Росси","voiceFile":"rossi_0040.mp3","target":"message"}
+	«Ну… погуляли, и хватит. Домой, Топо».
+
+@@message{"target":"message"}
+	А, так это здесь.
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_4173.mp3","target":"message"}
+	«До встречи, Росси. Если что, дай знать».
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_1_0.png","label":"Росси","voiceFile":"rossi_0041.mp3","target":"message"}
+	«Слушай, второй. Те, кто раньше
+	были наверху… теперь это правление?
+	Они ведь знают, что я вернулся в Дайван?»
+
+@@message{"target":"message"}
+	На это я невольно ухмыляюсь.
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_4_0_0_0.png","label":"Джан","voiceFile":"gian_4174.mp3","target":"message"}
+	«О да. Они мне по этому
+	поводу всю плешь проели».
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"Росси","voiceFile":"rossi_0042.mp3","target":"message"}
+	«Извини».
+
+@@message{"faceFile":"01_fa_gian_1_1_7_5_0_0_0.png","label":"Джан","voiceFile":"gian_4175.mp3","target":"message"}
+	«Старики доставляют хлопоты молодым, как медведи
+	гадят в лесу. Дело житейское. Не бери в голову».
+
+@@message{"faceFile":"01_fa_gian_2_1_10_0_0_0_0.png","label":"Джан","voiceFile":"gian_4176.mp3","target":"message"}
+	«А-а… Хочешь взглянуть на кого-то
+	из правления, опознать?»
+
+@@message{"target":"message"}
+	Росси едва заметно улыбается.
+
+@@message{"faceFile":"41_fa_rossi_0_3_2_0_0.png","label":"Росси","voiceFile":"rossi_0043.mp3","target":"message"}
+	«Нет. Сами придут…»
+
+// →[as04_ivan_023:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

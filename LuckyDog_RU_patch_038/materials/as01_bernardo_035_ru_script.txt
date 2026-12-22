@@ -1,0 +1,177 @@
+//シーンID[ as01_bernardo_035 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;別カメラ
+//;背景　ダウンタウン
+//;ＳＥ　遠くで銃声
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@sound{"volume":1,"file":"BGM_12.mp3"}
+@@image{"file":"BG03_45_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@wait{"force":false,"time":250}
+@@image{"file":"BG10_18_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":0.5,"file":"SE_Weapon_0001.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"Pistol1"}
+@@message{"faceFile":"","label":"Мадам","voiceFile":"","target":"message"}
+	«Ай! Что это так грохнуло?
+	Страшно… Опять чикагские?»
+
+//;さわやかモード
+@@message{"faceFile":"06_fa_ivan_4_1_2_1_4_0_0.png","label":"Иван","voiceFile":"ivan_0524.mp3","target":"message"}
+	«Всё хорошо, не волнуйся. Мы рядом…»
+
+//;ちょっと退いてる
+@@message{"faceFile":"04_fa_luchino_4_1_0_3_1_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0480.mp3","target":"message"}
+	«… Иван…»
+
+//;最初小声、後半はマダム向け
+@@message{"faceFile":"06_fa_ivan_4_1_2_3_4_1_0.png","label":"Иван","voiceFile":"ivan_0525.mp3","target":"message"}
+	«Да отстань, Лукино, … Прости, у нас тут дела.
+	Пойди пока в ту комнату, хорошо?»
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"volume":0,"time":1000}
+//;ＳＥ　部屋の扉ばたん
+
+@@se{"playCount":0,"ambient":false,"id":"Door_Close1","volume":1,"file":"SE_ld1_00354.mp3"}
+@@image{"file":"BG10_18_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@image{"file":"04_st_luchino_after_002.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@image{"file":"06_st_ivan_after_001.png","y":-14,"target":"image2","flipX":false,"x":930}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":1500,"volume":0,"target":"Door_Close1"}
+	Иван и Лукино затаились
+	в одном из заведений Ивана,
+	недалеко от главной улицы.
+
+@@message{"target":"message"}
+	…Оба капо складывали вместе донесения
+	своих людей и всё чаще недоумевали.
+
+@@message{"target":"message"}
+	Беспорядки начались
+	сразу в нескольких местах.
+
+@@message{"target":"message"}
+	И притом… беспризорники
+	и бродяги нападают на чикагских
+	слаженно, будто ими командуют…
+
+@@message{"faceFile":"04_fa_luchino_2_1_4_0_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0481.mp3","target":"message"}
+	«Бернардо подкармливал беспризорников,
+	но он ведь сейчас под арестом…»
+
+@@message{"faceFile":"06_fa_ivan_1_1_0_0_1_1.png","label":"Иван","voiceFile":"ivan_0526.mp3","target":"message"}
+	«Ничё не понимаю…»
+
+@@layervisible{"visible":false,"id":"message"}
+//;ＳＥ　ノックコンコン
+@@se{"playCount":0,"ambient":false,"id":"Knock1","volume":1,"file":"SE_Facilities_0016.mp3"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG10_18_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"Мадам","voiceFile":"","target":"message"}
+	«Простите, мистер Фиоре.
+	Вас к телефону. Какой-то Джулио…»
+
+@@soundfade{"time":500,"volume":0,"target":"Knock1"}
+//;さわやか
+@@message{"faceFile":"06_fa_ivan_4_1_2_1_4_0_0.png","label":"Иван","voiceFile":"ivan_0527.mp3","target":"message"}
+	«А, спасибо».
+
+@@message{"target":"message"}
+	Иван взял трубку.
+
+//05_fa_giulio_3_1_1_0_1_0_0.png
+@@message{"faceFile":"","label":"Джулио","voiceFile":"giulio_0441_phone.mp3","target":"message"}
+	«…Я понял. …Беспризорники, похоже,
+	нападают по приказу Джана».
+
+@@message{"faceFile":"06_fa_ivan_3_1_1_0_1_1_0.png","label":"Иван","voiceFile":"ivan_0528.mp3","target":"message"}
+	«Чё-о?! Это как так, откуда ты узнал?!»
+
+//05_fa_giulio_1_1_1_0_0.png
+@@message{"faceFile":"","label":"Джулио","voiceFile":"giulio_0442_phone.mp3","target":"message"}
+	«Один убегал и так радостно крикнул:
+	доложу Счастливому псу…»
+
+@@message{"faceFile":"06_fa_ivan_4_1_3_1_0_1_0.png","label":"Иван","voiceFile":"ivan_0529.mp3","target":"message"}
+	«Но телефоны же в штабе занимать
+	нельзя!.. И Бернардо сидит…»
+
+//05_fa_giulio_2_1_1_1_1_0_0_0.png
+@@message{"faceFile":"","label":"Джулио","voiceFile":"giulio_0443_phone.mp3","target":"message"}
+	«…Да, поэтому звонить в штаб и уточнять нельзя.
+	Я и дальше буду собирать сведения».
+
+//;ＳＥ　電話切れる、チン
+
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki_Oku1"}
+	Иван положил трубку, и Лукино тут
+	же с широкой улыбкой щёлкнул пальцами.
+
+@@soundfade{"volume":0,"time":1500}
+//;ＳＥ　指を鳴らす、パチン
+@@se{"playCount":0,"ambient":false,"id":"yubi1","volume":1,"file":"SE_B9_07101.mp3"}
+@@image{"file":"04_st_luchino_after_001.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@image{"file":"06_st_ivan_after_005.png","y":-14,"target":"image2","flipX":false,"x":930}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"yubi1"}
+@@message{"faceFile":"04_fa_luchino_4_1_2_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0482.mp3","target":"message"}
+	«…Слушай, Иван, пока ты говорил,
+	меня осенило. Хочешь, расскажу?»
+
+@@image{"file":"06_st_ivan_after_001.png","y":-14,"target":"image2","flipX":false,"x":930}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_3_1_0_1_2_0_0.png","label":"Иван","voiceFile":"ivan_0530.mp3","target":"message"}
+	«Ну, выкладывай».
+
+@@message{"faceFile":"04_fa_luchino_1_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0483.mp3","target":"message"}
+	«Нападать на чикагских нам нельзя.
+	…А вот позаботиться о раненых братьях
+	из Коза Ностры можно… верно?»
+
+@@image{"file":"06_st_ivan_after_003.png","y":-14,"target":"image2","flipX":false,"x":930}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_2_1_5_0_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0531.mp3","target":"message"}
+	«С чего нам о них забо…»
+
+@@image{"file":"06_st_ivan_after_004.png","y":-14,"target":"image2","flipX":false,"x":930}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_3_1_4_0_4_1_0.png","label":"Иван","voiceFile":"ivan_0532.mp3","target":"message"}
+	«А… А?! Ты про это?!».
+
+@@sound{"volume":0,"file":"BGM_bad19.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@message{"faceFile":"04_fa_luchino_4_1_3_0_4_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0484.mp3","target":"message"}
+	«Именно. Пусть пригонят все грузовики,
+	какие есть! Каждого чикагского, хоть
+	с царапиной, в нашу больницу, и под замок!»
+
+@@image{"file":"06_st_ivan_after_002.png","y":-14,"target":"image2","flipX":false,"x":930}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	Иван просиял и позвал своих людей.
+
+@@screeneffect{"y":14,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"06_fa_ivan_3_1_5_2_1_0_0.png","label":"Иван","voiceFile":"ivan_0533.mp3","target":"message"}
+	«Слыхали, мужики?! Подгоняй машины!..»
+
+@@se{"playCount":0,"ambient":false,"id":"RUN_IvanTeam","volume":1,"file":"SE_Footstep_0005.mp3"}
+//;ＳＥ　トラックの走る音ごうごう
+// →[as01_bernardo_036:]
+@@soundfade{"time":1500,"volume":0,"target":"RUN_IvanTeam"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+// END

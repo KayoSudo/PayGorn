@@ -780,3 +780,9 @@ Deliverable LuckyDog_RU_patch_005.zip; reader LuckyDog_Prologue_01-06_RU_005.md.
 Width actual max voice827.20px61chars; narration567.55px. Same limits570 narration41chars, voice900/900/700, all<=3lines. New longest line simon_0001; useful other check targets ivan_0004/gian_0020.
 Names added to translated nameplates: Саймон, Иван, Бернардо, Заключённый 1. Italian Gian Ottimo/Viva retained; no Luchino dialogue yet.
 Next narrative scene: __prison00_prologue07 and __prison00_prologue07_MemPart (1+45 original blocks, 1+25 voices according to prior enumeration; not yet translated). Inspect both before translating; preserve wrapper/call order.
+
+## Сборка 038 (актуальное состояние)
+Послесловие четырёх веток переведено заново: 174 секции, 8442 блока. Источник русского текста — `translation_work/after_ru/*.txt`; `*_ru_038.json` генерируются из него, вручную их не править.
+Порядок сборки: `after_ru_build.py` → `build_patch_038.py` → `verify_patch_038.py` (запуск из корня; нужны UnityPy и Pillow).
+Не сделано: Роквелл (сборки 032–037, 6237 блоков) остался подстрочником; в `rockwell05_03gdhq*` и `rockwell05_04canal*` слова местами разбиты по буквам. Его нужно перевести тем же способом. После него — `__divan00_start` (не переведён).
+Сборка 038 в игре не запускалась.

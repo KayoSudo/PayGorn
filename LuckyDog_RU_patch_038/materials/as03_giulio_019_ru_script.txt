@@ -1,0 +1,441 @@
+//シーンID[ as03_giulio_019 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+//;＃シーン１４　ＣＲ：５本部　ベルナルド、外部のザネリと通信回廊接続
+//;背景　ＣＲ：５本部　ベルナルドの電話部屋　深夜
+//;演出　いつもの作業音、なし
+
+@@sound{"file":"BGM_20.mp3","volume":1}
+@@image{"y":-14,"file":"BG10_06_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+	Глубокая ночь. Обычно в этой комнате
+	круглые сутки дежурят посменно
+	и без конца отвечают на звонки.
+
+@@message{"target":"message"}
+	В самой глубине штаба CR:5 телефонная
+	комната первого капо Бернардо.
+
+@@message{"target":"message"}
+	Он сидит на своём троне, а вокруг стоит
+	тишина, для этого места небывалая…
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«Командир… Из машин, что нас
+	окружали, люди Бюро уехали.
+	Остались только городские».
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_7_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0817.mp3","target":"message"}
+	«Понял… Городской полиции тоже
+	не позавидуешь. Но машины с прослушкой
+	вряд ли убрали. Пока всё по-прежнему…»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_7_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0818.mp3","target":"message"}
+	«…От Джана тоже ничего?»
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«Из автоматов никто не звонил.
+	Возможно, что-то передали на внешние
+	узлы, но проверить это сейчас…»
+
+@@message{"target":"message"}
+	«Верно», — говорит Бернардо, устало
+	выдохнув. И смотрит в тёмный потолок.
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_2_7_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0819.mp3","target":"message"}
+	«Остаётся молиться, чтобы Джованни
+	и Занелли, которые сейчас снаружи,
+	поскорее что-нибудь предприняли…»
+
+@@se{"id":"OKU_1","volume":1,"file":"SE_A6_17470.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":750,"volume":0,"target":"OKU_1"}
+	Возвращается другой подчинённый,
+	из архива. Кладёт на стол Бернардо
+	несколько папок и коротко отдаёт честь.
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо B","voiceFile":"","target":"message"}
+	«Командир, вот данные на того
+	агента ФБР. Совсем немного,
+	но кое-что сохранилось».
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_1.png","label":"Бернардо","voiceFile":"bernardo_0820.mp3","target":"message"}
+	«Молодец… Ну-с, толстяк. Покажи-ка
+	свой поросячий зад и хвостик…»
+
+//;SE　紙をパサリ、ばさり
+@@se{"id":"KAMI_1","volume":1,"file":"SE_A6_17468.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"KAMI_1"}
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"Бернардо","voiceFile":"bernardo_0821.mp3","target":"message"}
+	«Хм, десять лет в агентах. И что? Даже
+	не начальник отдела. Как же он собрал людей?..»
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо B","voiceFile":"","target":"message"}
+	«Простите, данные староваты…
+	Может, с тех пор его повысили?»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_7_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0822.mp3","target":"message"}
+	«Исключено. ФБР сейчас как модельное
+	агентство. Какие там пуза из дешёвых
+	костюмов… Живёт в Нью-Йорке».
+
+@@message{"target":"message"}
+	В картотеке CR:5 собраны сведения
+	не только о дайванской полиции,
+
+@@message{"target":"message"}
+	но и о береговой охране, шерифах
+	штата и федеральных агентах.
+
+@@message{"target":"message"}
+	Чтобы заключать хорошие сделки…
+	а в худшем случае и самые скверные.
+	Там записаны даже их семьи и адреса.
+
+@@message{"faceFile":"03_fa_bernardo_4_1_0_3_0_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0823.mp3","target":"message"}
+	«Харви Форест. Холост. Дом на окраине
+	Ньюарка. Увлечения… азартные игры.
+	Чёрт!.. И такая мелочь нас провела».
+
+@@message{"target":"message"}
+	Бернардо, что с ним случается редко,
+	грубо бранится. И в эту минуту…
+
+//;SE:電話のベル　少し高価　リンリン系
+@@se{"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0014.mp3","ambient":true,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@message{"faceFile":"03_fa_bernardo_3_1_1_1_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0824.mp3","target":"message"}
+	«М?!»
+
+@@message{"target":"message"}
+	Звонит телефон. Все, и Бернардо,
+	и остальные, разом оборачиваются
+	на этот звук. Это особый звонок.
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«Есть, командир».
+
+//;SE:受話器を取る
+
+@@soundfade{"time":250,"volume":0,"target":"Phone_Bell1"}
+@@se{"id":"Juwaki_1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki_1"}
+	Один из людей снимает трубку,
+	обменивается парой слов и вместе с
+	аппаратом переносит её на стол Бернардо.
+
+@@message{"target":"message"}
+	Тот берёт трубку…
+
+//;↓ここのザネリ、電話の向こうです
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0825.mp3","target":"message"}
+	«Это я… Занелли?»
+
+//43_fa_zanni_0_0_0_0_0_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0057_phone.mp3","target":"message"}
+	«Да, команданте. Простите, что заставил
+	ждать. Слышно хорошо, сигнал чистый».
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0826.mp3","target":"message"}
+	«Да, почти без помех. Как удачно, что ты был
+	в городе, Занелли. На каком ты… узле?»
+
+//43_fa_zanni_0_0_1_0_0_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0058_phone.mp3","target":"message"}
+	«На втором. В здании на той же улице, что и
+	отель „Дайван“… Говорю с верхнего этажа».
+
+@@message{"target":"message"}
+	Они говорят, совершенно
+	не опасаясь прослушки.
+
+@@message{"target":"message"}
+	Бернардо, который ведает связью
+	CR:5, много лет бился над этой
+	системой и наконец довёл её до дела.
+
+@@message{"target":"message"}
+	Это беспроводной телефон.
+	Он передаёт разговор мощным
+	радиосигналом, в обход обычных линий.
+
+@@message{"target":"message"}
+	У военных, в авиации
+	и на судах радио дело обычное.
+
+@@message{"target":"message"}
+	Но в городе вроде Дайвана,
+	среди путаницы высоких зданий,
+	мешало слишком многое.
+
+@@message{"target":"message"}
+	Бернардо и его команда
+	блестяще с этим справились.
+	В их голосах слышна гордость…
+
+@@message{"faceFile":"03_fa_bernardo_3_1_3_0_1_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0827.mp3","target":"message"}
+	«Болваны из ФБР. За гроши караулят
+	ночами линию, которая и не звякнет…
+	Занелли, мне нужно знать, что снаружи».
+
+//43_fa_zanni_0_0_1_2_0_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0059_phone.mp3","target":"message"}
+	«Да. Штаб действительно окружён полицией.
+	У всех линий и столбов торчат
+	машины, похоже, с прослушкой».
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0828.mp3","target":"message"}
+	«На какой-нибудь из узлов Джан звонил?»
+
+//43_fa_zanni_0_0_0_2_0_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0060_phone.mp3","target":"message"}
+	«Нет… Там тоже ничего. Но ни в Бюро, ни в
+	полиции не похоже, чтобы капо арестовали».
+
+//43_fa_zanni_0_0_1_2_0_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0061_phone.mp3","target":"message"}
+	«И ещё: я встретился с Джованни.
+	Он был в камере у синьора Беретто. Тот говорит,
+	что за этим нападением стоит дон Бондоне…»
+
+//43_fa_zanni_0_0_0_2_0_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0062_phone.mp3","target":"message"}
+	«…Простите. Стоит прежний глава, дон Козимо».
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"Бернардо","voiceFile":"bernardo_0829.mp3","target":"message"}
+	«Мы и сами так полагаем.
+	Но пока не ухватим старика за хвост,
+	ответить не сможем. Ещё что-нибудь?»
+
+//43_fa_zanni_0_0_0_0_0_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0063_phone.mp3","target":"message"}
+	«Да. Есть вести от консильери Дель Сальто. Он
+	цел. Недавно связался со мной из Нью-Йорка».
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_7_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0830.mp3","target":"message"}
+	«Вот как… Фух. Одной заботой меньше. Остались
+	Джан и Джулио… Занелли, есть срочное дело».
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_4_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0831.mp3","target":"message"}
+	«Агент ФБР Харви. Проверь его.
+	Его домашний телефон, все звонки
+	за последний месяц, сколько сумеешь…»
+
+//43_fa_zanni_0_1_1_2_0_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0064_phone.mp3","target":"message"}
+	«Хе-хе-хе».
+
+@@message{"target":"message"}
+	Занелли со значением смеётся,
+	сбив начальника на полуслове.
+
+//43_fa_zanni_0_0_0_2_0_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0065_phone.mp3","target":"message"}
+	«Простите, я не договорил. Прежний
+	босс там, видимо, договорился с Бюро.
+	Он передал нам сведения об этом Харви».
+
+@@message{"faceFile":"03_fa_bernardo_3_1_1_1_1_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0832.mp3","target":"message"}
+	«Что? С Бюро?..»
+
+@@message{"target":"message"}
+	Перед глазами Бернардо проплывают
+	сразу несколько неприятных ему лиц…
+
+@@message{"target":"message"}
+	И по его собственному лицу
+	под очками пробегает тень страдания.
+
+//43_fa_zanni_0_0_1_2_0_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0066_phone.mp3","target":"message"}
+	«Джованни уже едет на телефонную станцию в
+	Нью-Йорке, на коммутатор. У него там „знакомая“…»
+
+//43_fa_zanni_0_0_0_2_0_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0067_phone.mp3","target":"message"}
+	«Записи звонков этого Харви постараемся
+	добыть к завтрашнему дню… хотя бы за месяц».
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0833.mp3","target":"message"}
+	«Молодец. Привет знакомой с коммутатора.
+	Понадобится подарок — расходы на меня».
+
+//43_fa_zanni_0_0_0_2_0_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0068_phone.mp3","target":"message"}
+	«Спасибо… И ещё, команданте.
+	Гуантанамо, на Кубе… Вам этот порт
+	о чём-нибудь говорит? Знакомых там нет?»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_2_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0834.mp3","target":"message"}
+	«Гуантанамо?.. Нет. Только название знаю».
+
+//43_fa_zanni_0_0_1_2_0_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0069_phone.mp3","target":"message"}
+	«Прежний босс говорит, что Харви получал
+	карманные деньги оттуда, из Гуантанамо…
+	от человека по фамилии… э-э, Майерс».
+
+@@se{"id":"PEN_1","volume":0.5,"file":"SE_ld1_00058.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":2000,"volume":0,"target":"PEN_1"}
+	Гуантанамо, Майерс…
+	Бернардо записывает это,
+	прикладывает руку ко лбу…
+
+@@message{"target":"message"}
+	и пытается понять,
+	что за этими словами стоит.
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0835.mp3","target":"message"}
+	«Понял. Спасибо, Занелли. Если что-то
+	случится, сразу вызывай меня здесь…»
+
+@@message{"target":"message"}
+	Бернардо уже собирается
+	закончить разговор, и тут…
+
+//;SE:電話のベル　～ベルナルドの受話器から聞こえる
+
+@@se{"id":"Phone_Bell2","volume":0.4,"file":"SE_Electric_0013.mp3","ambient":true,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@message{"target":"message"}
+	…в трубке, с того конца, через рацию
+	доносится телефонный звонок.
+	Рука Бернардо замирает на полпути.
+
+@@message{"faceFile":"03_fa_bernardo_3_1_1_1_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0836.mp3","target":"message"}
+	«…Занелли…»
+
+//43_fa_zanni_0_2_1_3_1_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0070_phone.mp3","target":"message"}
+	«…!! Наверное, это Джованни!
+	Простите, подождите минуту…»
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell2"}
+	Голос Занелли напрягается… Слышно, как
+	он говорит по другому телефону. Вскоре…
+
+//43_fa_zanni_0_1_0_2_1_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0071_phone.mp3","target":"message"}
+	«Есть, команданте. Джованни уже справился».
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0837.mp3","target":"message"}
+	«Счастлив я со своими людьми.
+	Ну и что Харви? Неужели с GD беседовал?»
+
+//43_fa_zanni_0_0_2_2_1_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0072_phone.mp3","target":"message"}
+	«Сейчас слушаю… Простите, нам бы и пересылку
+	звонков завести… Э-э… Что, опять Гуантанамо?»
+
+//;↓キューバはマフィアがカジノ作ったりと何かと縁のある土地なので、距離がスっとでてくる筆頭
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_4_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0838.mp3","target":"message"}
+	«Тьфу, за тысячу триста миль.
+	Но зацепка всё же есть…»
+
+//43_fa_zanni_0_0_0_2_1_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0073_phone.mp3","target":"message"}
+	«Скромный холостяк то и дело говорил с заграницей,
+	да ещё за счёт вызываемого. Телефонистка
+	его запомнила, потому и вышло так быстро».
+
+//;↓最初は同僚のジョバンニと
+//43_fa_zanni_0_2_0_2_1_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0074_phone.mp3","target":"message"}
+	«Угу, угу… Больница в Гуантанамо?..
+	А, минутку. Простите, команданте.
+	Говорю, как слышу, запишите…»
+
+//43_fa_zanni_0_2_1_2_1_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0075_phone.mp3","target":"message"}
+	«Куба, город Гуантанамо… лечебница Святого
+	Христофора… Вот! Он звонил туда много раз!»
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"Бернардо","voiceFile":"bernardo_0839.mp3","target":"message"}
+	«Больница на Кубе?.. Зачем Харви
+	раз за разом звонить в такое место?»
+
+//43_fa_zanni_0_0_0_2_0_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0076_phone.mp3","target":"message"}
+	«Может, лечебница для богатых, как во Флориде?
+	И конверт ему, видимо, послали оттуда же».
+
+//43_fa_zanni_0_0_1_2_0_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0077_phone.mp3","target":"message"}
+	«Только рядовому чиновнику такое
+	не по карману. Вряд ли там его родня».
+
+@@message{"target":"message"}
+	«Верно…» Бернардо думает две секунды.
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_4_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0840.mp3","target":"message"}
+	«Козырей на руки пришло много…
+	Но во что они сложатся, пока неясно.
+	И главное, неясно, цел ли Джан».
+
+@@message{"faceFile":"03_fa_bernardo_1_1_2_0_1.png","label":"Бернардо","voiceFile":"bernardo_0841.mp3","target":"message"}
+	«Послать на Кубу своих людей?
+	Уйдёт много дней… неделя. Чёрт, если
+	б не эта проклятая полиция вокруг…»
+
+@@message{"target":"message"}
+	Опять у него вырывается
+	непривычно грубое слово.
+	И оно словно поджигает фитиль…
+
+@@soundfade{"time":500,"volume":0}
+@@se{"id":"GATA_1","volume":1,"file":"SE_LF_0013.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@screeneffect{"type":"star","y":15,"time":150,"x":15}
+@@soundfade{"time":1000,"volume":0,"target":"GATA_1"}
+@@message{"faceFile":"03_fa_bernardo_3_1_8_1_4_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0842.mp3","target":"message"}
+	«Занелли, слушай! Всё, что ты мне
+	сейчас доложил, слово в слово передай
+	во Флориду, Лукино и Ивану. И ещё…»
+
+@@message{"faceFile":"03_fa_bernardo_3_1_8_0_4_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0843.mp3","target":"message"}
+	«…консильери Веспуччи! Он может что-то знать.
+	Отель „Сансет“ в Майами, быстро!»
+
+//43_fa_zanni_0_0_0_3_1_0.png
+@@message{"faceFile":"","label":"Занелли","voiceFile":"zanni_0078_phone.mp3","target":"message"}
+	«Понял. Тогда пока отключаюсь».
+
+//;SE:通話が切れる　空電ノイズ　サーッ……
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@message{"faceFile":"03_fa_bernardo_4_1_3_3_4_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0844.mp3","target":"message"}
+	«Фух!.. Ну-с… Как-то пойдёт эта партия?»
+
+@@message{"target":"message"}
+	Агент, который ведёт себя
+	откровенно подозрительно…
+
+@@message{"target":"message"}
+	Лечебница в Гуантанамо, на Кубе… Ключ
+	ли это ко всему или ничего не значит?..
+
+@@message{"faceFile":"03_fa_bernardo_3_1_1_0_4_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0845.mp3","target":"message"}
+	«Если то, что Лукино и Иван оба оказались
+	на юге, — везение… то, может быть…»
+
+@@message{"faceFile":"03_fa_bernardo_3_1_6_0_4_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0846.mp3","target":"message"}
+	«Джан, Джулио… только уцелейте…»
+
+//;シーン切り替え
+// →[as03_giulio_020:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

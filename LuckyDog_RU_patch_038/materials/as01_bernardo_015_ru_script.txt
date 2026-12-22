@@ -1,0 +1,118 @@
+//シーンID[ as01_bernardo_015 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+//;別カメラ演出
+@@image{"file":"BG10_33_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	Чикаго, салон некоего отеля…
+
+@@message{"target":"message"}
+	Здесь находился Алессандро Дель Сальто,
+	первый капо CR:5, а ныне советник.
+
+@@message{"target":"message"}
+	Его кресло обступали солдаты «Коррида
+	Нелло». Больше десяти человек.
+
+@@message{"target":"message"}
+	У каждого в руке пистолет.
+	Обычных гостей в салоне нет…
+
+@@sound{"volume":0,"file":"BGM_20.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG10_33_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"13_fa_alex_0_0_0_0_0.png","label":"Алессандро","voiceFile":"alex_0128.mp3","target":"message"}
+	«…Это у вас в „Коррида Нелло“,
+	в Чикаго, вежливость такая?»
+
+@@message{"target":"message"}
+	Предполагалась встреча главарей и капо
+	нескольких семей на открытом месте.
+
+@@message{"target":"message"}
+	Но в назначенном салоне появились
+	только солдаты «Коррида Нелло».
+
+@@message{"faceFile":"13_fa_alex_0_6_0_1_0.png","label":"Алессандро","voiceFile":"alex_0129.mp3","target":"message"}
+	«А ведь я к вам, между прочим,
+	из самого Дайвана ехал».
+
+@@message{"target":"message"}
+	Его окружили, отрезали от внешнего
+	мира, а он и бровью не повёл,
+	лишь лениво почёсывал шею.
+
+@@message{"target":"message"}
+	Подручные Эрнесто, слегка
+	опешив, насмехались над ним.
+
+@@message{"label":"Подчинённый Эрнесто 1","target":"message"}
+	«…Приказ такой: пока босс
+	не вернётся, вы погостите здесь».
+
+@@message{"faceFile":"","label":"Подчинённый Эрнесто 2","voiceFile":"","target":"message"}
+	«Наверху для вас номер готов… Или вам
+	не по вкусу чикагские женщины?»
+
+@@message{"faceFile":"13_fa_alex_0_2_0_2_0.png","label":"Алессандро","voiceFile":"alex_0130.mp3","target":"message"}
+	«К сожалению, организм у меня такой:
+	встаёт только на ту, кого сам уговорил».
+
+@@message{"faceFile":"","label":"Подчинённый Эрнесто 2","voiceFile":"","target":"message"}
+	«Ну, тогда придётся тихонько полежать…»
+
+@@message{"target":"message"}
+	Все стволы направляются на Алессандро.
+
+//;ＳＥ　どかっと殴る音
+
+@@se{"playCount":0,"ambient":false,"id":"Punch_1","volume":0.8,"file":"SE_Action_0007.mp3"}
+@@image{"file":"BG00_02_red_filter02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@screeneffect{"y":15,"type":"star","time":150,"x":15}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@message{"target":"message"}
+	И тут кто-то сзади бьёт его
+	рукоятью пистолета по затылку.
+
+@@soundfade{"time":500,"volume":0,"target":"Punch_1"}
+	Удар что надо… Но Алессандро не падает.
+
+@@message{"faceFile":"","label":"Подчинённый Эрнесто 3","voiceFile":"","target":"message"}
+	«Че… го?!».
+
+@@message{"faceFile":"13_fa_alex_0_6_0_3_0.png","label":"Алессандро","voiceFile":"alex_0131.mp3","target":"message"}
+	«…Ах ты, ты хоть знаешь, как это больно,
+	когда вот такой штукой по голове?!».
+
+@@message{"target":"message"}
+	Мало того что не упал, он ещё
+	и накинулся на них. Подручные Эрнесто
+	вздрогнули, такого они не ожидали.
+
+@@se{"playCount":0,"ambient":false,"id":"Alex_Down01","volume":1,"file":"SE_RBSE_0251.mp3"}
+	Тут тело Алессандро качнулось.
+
+@@soundfade{"time":500,"volume":0,"target":"Alex_Down01"}
+@@se{"playCount":0,"ambient":false,"id":"Alex_Down02","volume":1,"file":"SE_Action_0008.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@soundfade{"volume":0,"time":1000}
+@@message{"target":"message"}
+	Он медленно, грузно сполз со стула…
+	и наконец-то потерял сознание.
+
+@@soundfade{"time":500,"volume":0,"target":"Alex_Down02"}
+	Подручные Эрнесто ещё долго с опаской
+	глядели на упавшего великана…
+
+// →[as01_bernardo_016:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

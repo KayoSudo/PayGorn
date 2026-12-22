@@ -1,0 +1,221 @@
+//シーンID[ as02_luchino_031 ]
+
+//;ＳＥ　電話のベル
+
+@@se{"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3","ambient":true,"playCount":0}
+@@screeneffect{"type":"shake","y":8,"time":250,"x":8}
+@@image{"y":-14,"file":"BG10_03_04.png","flipX":false,"target":"back"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+	И вдруг звонит телефон.
+
+@@message{"target":"message"}
+	От этого оглушительного треска Лукино
+	вздрагивает и на миг отвлекается…
+
+@@message{"target":"message"}
+	Я бросаюсь на него.
+
+@@soundfade{"time":1500,"volume":0.3,"target":"Phone_Bell1"}
+@@se{"id":"Gaba1","volume":1,"file":"SE_LF_0015.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"Gaba1"}
+@@message{"faceFile":"01_fa_gian_2_1_2_1_1_2_0.png","label":"Джан","voiceFile":"gian_3568.mp3","target":"message"}
+	«А-а-а!!»
+
+//;ＳＥ　拳銃を奪う
+
+@@se{"id":"Ubau1","volume":1,"file":"SE_LF_0014.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake","y":12,"time":250,"x":12}
+	Изо всех сил вырываю у него пистолет.
+
+@@soundfade{"time":250,"volume":0,"target":"Ubau1"}
+	Застигнутый врасплох, Лукино
+	машинально поворачивается ко мне.
+
+//;ＳＥ　殴る
+
+@@se{"id":"Punch1","volume":1,"file":"SE_Action_0007.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":100,"preTime":100,"color":4076863487}
+@@soundfade{"time":1500,"volume":0,"target":"Punch1"}
+	И я со всего маху бью его
+	кулаком в скулу. Свободной
+	рукой, безо всякой жалости!
+
+@@message{"faceFile":"04_fa_luchino_4_1_6_2_4_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0644.mp3","target":"message"}
+	«Гх!..»
+
+@@message{"faceFile":"01_fa_gian_2_1_6_1_7_2_0.png","label":"Джан","voiceFile":"gian_3569.mp3","target":"message"}
+	«Ах ты, дурак чёртов… Застрелиться вздумал!..»
+
+@@message{"target":"message"}
+	Пистолет такой тяжёлый, что меня
+	трясёт. Чёрт! Щас разревусь!
+
+@@message{"target":"message"}
+	Сую отобранный браунинг себе за ремень,
+	на спину, подальше от Лукино.
+
+@@message{"faceFile":"01_fa_gian_3_1_6_0_5_1_0.png","label":"Джан","voiceFile":"gian_3570.mp3","target":"message"}
+	«Сколько ты будешь сидеть в своей
+	скорлупе?! Очнись, лев ты безмозглый!!»
+
+@@message{"target":"message"}
+	Лукино смотрит так, словно
+	только проснулся. В лице
+	опять смятение, но уже другое.
+
+@@message{"faceFile":"04_fa_luchino_4_1_0_4_3_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0645.mp3","target":"message"}
+	«Я… что я сейчас?..»
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_1_0.png","label":"Джан","voiceFile":"gian_3571.mp3","target":"message"}
+	«Проснулся?!»
+
+@@message{"target":"message"}
+	Взгляд у него мечется между моим лицом
+	и собственными руками. Но стреляться
+	он, похоже, больше не собирается.
+
+@@soundfade{"time":1000,"volume":1,"target":"Phone_Bell1"}
+	…Телефон всё звонит,
+	заглушая моё тяжёлое дыхание.
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"id":"Juwaki1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Juwaki1"}
+	…Не спуская с Лукино глаз,
+	обхожу стол и беру трубку.
+
+@@message{"target":"message"}
+	В такой час… Неужели
+	опять что-то стряслось?..
+
+@@sound{"file":"BGM_02.mp3","volume":1}
+//06_fa_ivan_2_1_2_0_0_1_0_0.png
+@@message{"faceFile":"","label":"Иван","voiceFile":"ivan_0572_phone.mp3","target":"message"}
+	«Фак, фак, фак, фак, фа-ак!!»
+
+//06_fa_ivan_3_1_1_0_3_1_0.png
+@@message{"faceFile":"","label":"Иван","voiceFile":"ivan_0573_phone.mp3","target":"message"}
+	«Ах ты сволочь, быстрее бери трубку, придурок!
+	Сколько тебя ждать, очкарик хренов!»
+
+@@message{"faceFile":"01_fa_gian_2_1_3_1_5_2_0.png","label":"Джан","voiceFile":"gian_3572.mp3","target":"message"}
+	«…А?»
+
+//06_fa_ivan_1_1_2_0_1_0.png
+@@message{"faceFile":"","label":"Иван","voiceFile":"ivan_0574_phone.mp3","target":"message"}
+	«А-а? Ты чего, Бернардо?
+	Скажи хоть что-нибудь, фак!»
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_1_0_0.png","label":"Джан","voiceFile":"gian_3573.mp3","target":"message"}
+	«…Это моя комната».
+
+//06_fa_ivan_1_1_2_1_0_1.png
+@@message{"faceFile":"","label":"Иван","voiceFile":"ivan_0575_phone.mp3","target":"message"}
+	«А?! Джан?!»
+
+@@message{"faceFile":"01_fa_gian_1_1_1_1_2_0_0.png","label":"Джан","voiceFile":"gian_3574.mp3","target":"message"}
+	«…Он самый, ваш капо Джанкарло».
+
+@@message{"target":"message"}
+	Продолжаю разговор, а сам
+	не спускаю глаз с Лукино, который
+	так и сидит на диване, оглушённый.
+
+//06_fa_ivan_1_1_0_0_1_1.png
+@@message{"faceFile":"","label":"Иван","voiceFile":"ivan_0576_phone.mp3","target":"message"}
+	«А, ага… Ты чего сорвался куда-то?
+	И когда вообще вернулся?»
+
+@@message{"faceFile":"01_fa_gian_1_1_0_1_0_0_0.png","label":"Джан","voiceFile":"gian_3575.mp3","target":"message"}
+	«Да только что».
+
+//06_fa_ivan_1_1_0_0_0_1.png
+@@message{"faceFile":"","label":"Иван","voiceFile":"ivan_0577_phone.mp3","target":"message"}
+	«…С возвращением».
+
+@@message{"faceFile":"01_fa_gian_1_1_4_5_2_0_0.png","label":"Джан","voiceFile":"gian_3576.mp3","target":"message"}
+	«И дальше что?»
+
+//06_fa_ivan_4_1_3_1_3_1_0.png
+@@message{"faceFile":"","label":"Иван","voiceFile":"ivan_0578_phone.mp3","target":"message"}
+	«Блин, внутренний не тот набрал… У тебя номер
+	на его похож, как специально! Поменяй, придурок!»
+
+@@message{"target":"message"}
+	Ошибся номером! Ну надо же,
+	ну надо же, как подгадал, Иван…
+
+@@message{"faceFile":"01_fa_gian_3_1_0_4_1_0_0.png","label":"Джан","voiceFile":"gian_3577.mp3","target":"message"}
+	«Ха-ха… Ха-ха!.. Grazie mille! Иван!!»
+
+//06_fa_ivan_3_1_6_1_1_1_0.png
+@@message{"faceFile":"","label":"Иван","voiceFile":"ivan_0579_phone.mp3","target":"message"}
+	«Чего-о-о?!»
+
+@@message{"faceFile":"01_fa_gian_2_1_7_4_3_0_0.png","label":"Джан","voiceFile":"gian_3578.mp3","target":"message"}
+	«Ты просто лучше всех, правда. Ха-ха-ха… Да я
+	для тебя сейчас что угодно готов сделать! Ха-ха!..»
+
+@@message{"target":"message"}
+	Хохочу во всё горло, а сам
+	швыряю браунинг Лукино
+	в ящик стола и запираю на ключ.
+
+@@message{"target":"message"}
+	Лукино смотрит на меня с дивана
+	и моргает. Подмигиваю ему, чтоб
+	не заметил, что глаза у меня мокрые.
+
+@@message{"target":"message"}
+	А заодно и Ивану посылаю
+	в трубку воздушный поцелуй.
+
+@@message{"faceFile":"01_fa_gian_1_1_1_5_0_0_0.png","label":"Джан","voiceFile":"gian_3579.mp3","target":"message"}
+	«Ты душка, Иванчик, чмок!»
+
+//06_fa_ivan_2_1_0_3_0_1_0_0.png
+@@message{"faceFile":"","label":"Иван","voiceFile":"ivan_0580_phone.mp3","target":"message"}
+	«А-а?! Ни хрена не понял,
+	фу, мерзость! Факинг!»
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3580.mp3","target":"message"}
+	«…Не спорь, прими мою благодарность».
+
+@@message{"target":"message"}
+	Говорю, не отрывая глаз от Лукино, и он,
+	словно устыдившись, отводит взгляд.
+
+@@message{"target":"message"}
+	Ага, понемногу приходит
+	в себя… Лев-балбес.
+
+//06_fa_ivan_2_1_3_0_2_1_0_0.png
+@@message{"faceFile":"","label":"Иван","voiceFile":"ivan_0581_phone.mp3","target":"message"}
+	«…Ну, ладно. Раз так, помоги мне
+	гроссбух проверить. Всё равно
+	небось дурью маешься. Или занят?»
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_1_0_0.png","label":"Джан","voiceFile":"gian_3581.mp3","target":"message"}
+	«Да не то чтобы занят…»
+
+//06_fa_ivan_3_1_1_1_2_0_0.png
+@@message{"faceFile":"","label":"Иван","voiceFile":"ivan_0582_phone.mp3","target":"message"}
+	«Решено. На улицу нельзя, бумажек
+	этих уже гора… А-а, достало! Короче,
+	я щас приду, понял?! Только не засни мне!»
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_1_0_0.png","label":"Джан","voiceFile":"gian_3582.mp3","target":"message"}
+	«А, угу…»
+
+// →[as02_luchino_032:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png","reverse":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

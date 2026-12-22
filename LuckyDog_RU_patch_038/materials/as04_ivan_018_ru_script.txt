@@ -1,0 +1,102 @@
+//シーンID[ as04_ivan_018 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;アパート
+
+@@image{"y":-14,"file":"BG50_01_04.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sound{"file":"BGM_17.mp3","volume":1}
+@@image{"y":-14,"file":"BG10_16_04.png","flipX":false,"target":"back"}
+@@alphamask{"duration":1000,"systemAreaVisible":false,"pattern":"amf03_slant01_lt.png","reverse":true}
+	Окраина даунтауна. Комната в дешёвом
+	доме, от которого рукой подать до трущоб.
+
+@@message{"target":"message"}
+	Это жильё Иван и нашёл
+	для Росси на первое время.
+
+@@message{"target":"message"}
+	Росси возится с куском металла,
+	лежащим у него на коленях.
+
+@@se{"id":"Kacya_1","volume":1,"file":"SE_Weapon_0041.mp3","ambient":false,"playCount":0}
+	Это старый револьвер.
+	Росси вкладывает в барабан один
+	патрон за другим. Чистка окончена.
+
+@@soundfade{"time":500,"volume":0,"target":"Kacya_1"}
+	Из угла за ним, сжавшись в комок,
+	неотрывно следит ребёнок по имени Топо.
+
+@@message{"target":"message"}
+	Между ними — простой деревянный стол.
+	На нём сложенные доллары,
+	остывшие хот-доги и пакет сока.
+
+@@message{"target":"message"}
+	Это по доброте душевной оставил человек
+	Ивана, который привёз сюда Росси.
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"Росси","voiceFile":"rossi_0024.mp3","target":"message"}
+	«Почему не ешь?»
+
+@@message{"target":"message"}
+	Топо не отвечает. Просто молча
+	смотрит, как стынут хот-доги.
+	А ведь наверняка хочет есть.
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_1_0.png","label":"Росси","voiceFile":"rossi_0025.mp3","target":"message"}
+	«Останешься здесь — зацепит и тебя,
+	умрёшь. Забирай еду и уходи».
+
+@@message{"target":"message"}
+	Топо не шевелится.
+	Только смотрит на Росси.
+
+@@se{"id":"Gasa_1","volume":1,"file":"SE_Kitchen_0007.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":500,"volume":0,"target":"Gasa_1"}
+	Росси вздыхает, садится к столу и тянется
+	к бумажному пакету с хот-догами.
+
+@@message{"target":"message"}
+	Горячим оно, может, и было вкусно,
+	но остывшая еда и есть остывшая еда.
+	Росси без всякого удовольствия жуёт.
+
+@@se{"id":"Ugoku_1","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+	И тут… Топо, шурша, начинает двигаться.
+
+@@soundfade{"time":500,"volume":0,"target":"Ugoku_1"}
+@@se{"id":"toStep1","volume":1,"file":"SE_Footstep_0013.mp3","ambient":false,"playCount":0}
+@@message{"faceFile":"","label":"Топо","voiceFile":"","target":"message"}
+	«…»
+
+@@soundfade{"time":1000,"volume":0,"target":"toStep1"}
+	Подходит ближе, к самому Росси.
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"Росси","voiceFile":"rossi_0026.mp3","target":"message"}
+	«Ну чего тебе?..»
+
+@@se{"id":"Gasa_2","volume":1,"file":"SE_Kitchen_0007.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":500,"volume":0,"target":"Gasa_2"}
+	Росси отдаёт Топо второй
+	остывший хот-дог.
+
+@@message{"target":"message"}
+	Ссутулившись, Топо принимается
+	потихоньку его жевать.
+
+@@message{"target":"message"}
+	В тёмной холодной комнате жмутся друг к
+	другу два одиноких существа. Время идёт.
+
+// →[as04_ivan_019:]
+@@soundfade{"time":1500,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1500,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

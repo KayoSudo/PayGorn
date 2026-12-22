@@ -1,0 +1,138 @@
+//シーンID[ as01_bernardo_032 ]
+
+@@sound{"volume":1,"file":"BGM_gt03.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;４日目　夜　反撃の狼煙
+//;別カメラ演出
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	Ночной Дайван…
+
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+	Подручные Эрнесто, мафия из «Коррида
+	Нелло», разгулялись вовсю и в весёлых
+	кварталах, и там, где живут честные люди.
+
+@@message{"target":"message"}
+	Им никто не мешал.
+
+@@message{"target":"message"}
+	Попадались среди них
+	и наёмники правления CR:5.
+
+@@message{"target":"message"}
+	Строгий порядок приказов от капо к боссу
+	их не касался. И раз совет капо связан по
+	рукам, для них с глаз долой исчез чирей.
+
+@@message{"target":"message"}
+	«Наша взяла, гуляй!» Две шайки
+	громили Дайван как хотели…
+
+@@message{"target":"message"}
+	И вот…
+
+@@message{"target":"message"}
+	…на них оскалился сам Дайван.
+
+//;下町
+
+@@message{"target":"message"}
+	Одна компания чикагских обобрала
+	бакалейную лавку, разнесла
+	её напоследок и вышла на улицу.
+
+@@message{"target":"message"}
+	Собираясь ехать дальше, они
+	уселись в машину. И тут подбежал
+	беспризорник с поднятой рукой…
+
+@@message{"faceFile":"61_fa_gianmarco_0_2_0_0_0.png","label":"Джанмарко","voiceFile":"gianmarco_0004.mp3","target":"message"}
+	«Слышь, слышь, купи сигареты, и выпивка есть!»
+
+//;ここのヤクザは、イヴァンに殴られた人と同じでお願いします
+//;唾を吐く
+@@message{"faceFile":"","label":"Бандит 3","voiceFile":"","target":"message"}
+	«Пошёл вон, щенок! Тьфу!»
+
+@@message{"target":"message"}
+	На него плюнули, а он всё
+	улыбался и не отставал…
+
+//;ＳＥ　車の扉、バタン
+
+@@se{"playCount":0,"ambient":false,"id":"Car_Door_Close","volume":1,"file":"SE_Vehicle_0023.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Car_Door_Close"}
+	Бандиты захлопнули дверцы.
+
+@@message{"faceFile":"61_fa_gianmarco_0_3_0_1_0.png","label":"Джанмарко","voiceFile":"gianmarco_0005.mp3","target":"message"}
+	«Да ладно вам. У меня и дурь есть,
+	со склада семьи Тосканини свистнул.
+	Им же всё равно каюк, а, братец?»
+
+@@message{"faceFile":"","label":"Бандит 3","voiceFile":"","target":"message"}
+	«…Дурь? Хо-хо…»
+
+@@message{"target":"message"}
+	В машине переглянулись. Кивнули
+	друг другу, и один опустил стекло.
+
+@@message{"faceFile":"","label":"Бандит 3","voiceFile":"","target":"message"}
+	«Эй. А ну покажь…»
+
+@@message{"faceFile":"61_fa_gianmarco_0_0_0_0_0.png","label":"Джанмарко","voiceFile":"gianmarco_0006.mp3","target":"message"}
+	«Щас!»
+
+@@se{"playCount":0,"ambient":false,"id":"Gasa1","volume":1,"file":"SE_LF_0009.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Pin1","volume":1,"file":"SE_S121-0612.mp3"}
+@@wait{"force":false,"time":250}
+@@soundfade{"time":1500,"volume":0,"target":"Pin1"}
+@@soundfade{"time":1500,"volume":0,"target":"Gasa1"}
+	Джанмарко сунул руку за пазуху драной
+	куртки. Внутри что-то негромко щёлкнуло.
+
+@@message{"faceFile":"61_fa_gianmarco_0_3_0_0_0.png","label":"Джанмарко","voiceFile":"gianmarco_0007.mp3","target":"message"}
+	«…Вот она!»
+
+@@se{"playCount":0,"ambient":false,"id":"Nageru1","volume":1,"file":"SE_LF_0013.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@soundfade{"time":1500,"volume":0,"target":"Nageru1"}
+@@message{"target":"message"}
+	Это было размером с женский кулачок,
+	и Джанмарко закинул его в щель окна.
+
+@@message{"target":"message"}
+	…Ручная граната. С выдернутой чекой.
+
+@@se{"playCount":0,"ambient":false,"id":"Step1","volume":1,"file":"SE_S181-18.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@soundfade{"time":1500,"volume":0,"target":"Step1"}
+	Джанмарко тотчас рванул прочь.
+
+@@message{"faceFile":"","label":"Бандит 3","voiceFile":"","target":"message"}
+	«Ч-что-о?!. Щенок… Сдохни… И-и-и-и!!».
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"Bomb1","volume":0.9,"file":"SE_RBSE_0206.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni08_rd.png"}
+//;ＳＥ　篭もった爆発音
+//;画面効果
+// →[as01_bernardo_033:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"Bomb1"}
+@@wait{"force":false,"time":1000}
+@@sestop{}
+// END

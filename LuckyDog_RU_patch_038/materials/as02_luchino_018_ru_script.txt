@@ -1,0 +1,395 @@
+//シーンID[ as02_luchino_018 ]
+
+
+@@sound{"volume":1,"file":"BGM_22.mp3"}
+@@image{"file":"BG10_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;ＳＥ　電話
+
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3"}
+	Звонит телефон, Бернардо
+	торопливо берёт трубку.
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki1","volume":1,"file":"SE_A6_14393.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki1"}
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"Бернардо","voiceFile":"bernardo_0694.mp3","target":"message"}
+	«Что? Ворвались? Не можете остановить? Что…»
+
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep1","volume":0.5,"file":"SE_Footstep_0005.mp3"}
+@@soundfade{"time":2000,"volume":0,"target":"FukusuStep1"}
+	Почти одновременно с его
+	голосом от входа доносится
+	тяжёлый топот множества ног…
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_4_0_0_0.png","label":"Джулио","voiceFile":"giulio_0455.mp3","target":"message"}
+	«Джан, встаньте за мной…»
+
+@@message{"faceFile":"34_fa_cavalli_0_1_1_4_1_0.png","label":"Кавалли","voiceFile":"cavalli_0123.mp3","target":"message"}
+	«Ворвались, говоришь? Это нападение?
+	Через парадный вход?»
+
+@@message{"faceFile":"06_fa_ivan_1_1_2_0_1_1.png","label":"Иван","voiceFile":"ivan_0554.mp3","target":"message"}
+	«Выстрелов не слыхать… Я гляну по-быстрому».
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+	Вслед за Иваном осторожно
+	выглядываем в коридор, чтобы
+	разобраться, что происходит.
+
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	От входа внутрь ломится целая толпа.
+	Дверь открыта, и теперь слышны и голоса.
+
+@@message{"faceFile":"","label":"Следователь 1","voiceFile":"","target":"message"}
+	«DOI! Не мешать расследованию!»
+
+@@message{"target":"message"}
+	Бюро расследований…
+	А, сейчас оно вроде Отдел?
+
+@@se{"playCount":0,"ambient":false,"id":"Doka1","volume":1,"file":"SE_Weapon_0051.mp3"}
+@@screeneffect{"y":15,"type":"star","time":150,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"Doka1"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Doka2","volume":1,"file":"SE_Weapon_0051.mp3"}
+@@screeneffect{"y":15,"type":"shake","time":150,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"Doka2"}
+	Солдат CR:5, который встал у них
+	на пути, избивают дубинками
+	и заковывают в наручники.
+
+@@se{"playCount":0,"ambient":false,"id":"Tejou1","volume":1,"file":"SE_Misc_0014.mp3"}
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"Tejou1"}
+@@message{"faceFile":"","label":"Следователь 2","voiceFile":"","target":"message"}
+	«Вы арестованы
+	за сопротивление властям!»
+
+@@message{"target":"message"}
+	Ведут себя так нагло и орут так,
+	что мы, бандиты, рядом с ними щенки…
+
+@@message{"target":"message"}
+	Впереди этой буйной оравы шагает
+	человек, уверенный в себе донельзя.
+
+@@message{"target":"message"}
+	Увидев меня, он громко хохочет…
+
+@@image{"file":"22_st_norman_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"22_fa_norman_bad1_0_6_0_1_0_0_0.png","label":"Норман","voiceFile":"norman_0253.mp3","target":"message"}
+	«Ха! Ха-ха-ха… Нашёл я тебя, навозный
+	жук. Счастливый пёс Джанкарло.
+	Сейчас вот прямо отсюда и в Алькатрас!..»
+
+@@message{"target":"message"}
+	Он взмахивает рукой, и вся эта
+	орава из DOI кидается ко мне…
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_4_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0695.mp3","target":"message"}
+	«Стоять!..»
+
+@@message{"target":"message"}
+	На пути у них встаёт Бернардо.
+
+@@message{"target":"message"}
+	Джулио и Иван, не теряя ни секунды,
+	выходят вперёд и заслоняют меня.
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"Бернардо","voiceFile":"bernardo_0696.mp3","target":"message"}
+	«Мне послышалось „DOI“. Странно… Агент, который
+	отвечает за Дайван, выглядит, помнится, иначе».
+
+@@image{"file":"22_st_norman_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0254.mp3","target":"message"}
+	«Это ещё кто?.. Вот как, ты знаешь
+	моего предшественника? Его перевели».
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_4_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0697.mp3","target":"message"}
+	«Чтобы убедиться, что вы действительно
+	из DOI… назовите вашу должность и имя.
+	А затем покажите ордер на обыск или на арест».
+
+@@message{"target":"message"}
+	Перестань, получишь дубинкой!
+	Я уже хочу его остановить…
+
+@@image{"file":"22_st_norman_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	Но главный, услышав это, усмехается
+	и взмахом руки осаживает своих людей.
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0255.mp3","target":"message"}
+	«Агент Норман, DOI. А ты кто?»
+
+//;デイバン・シェイディング・ピクチャーズ
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0698.mp3","target":"message"}
+	«Ортолани, исполнительный директор
+	„Дайван Шейдинг Пикчерс“».
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_5_4_0_0_0.png","label":"Норман","voiceFile":"norman_0256.mp3","target":"message"}
+	«А-а, так это ты… Вот как. Ха.
+	Только ведь это неправда, а?»
+
+@@message{"target":"message"}
+	Норман презрительно фыркает.
+
+@@image{"file":"22_st_norman_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0257.mp3","target":"message"}
+	«Первый капо CR:5 Бернардо Ортолани. Он же член
+	комитета Союза взаимопомощи итальянских
+	иммигрантов Восточного побережья?»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_2_1_0_0_0.png","label":"Норман","voiceFile":"norman_0258.mp3","target":"message"}
+	«Кассир грязной мафии. Крыса, которая
+	за бухгалтерскими книгами таскает мелочь.
+	Ах ты… вонючий макаронник!»
+
+@@message{"target":"message"}
+	Ругательство расхожее…
+	Но им Норман заявил, кто он такой.
+	Наш враг, без всяких сомнений.
+
+@@message{"target":"message"}
+	Воздух в коридоре натянулся и зазвенел.
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_1_0_0_0.png","label":"Норман","voiceFile":"norman_0259.mp3","target":"message"}
+	«Итальянцы… Ветреные, распутные, расхлябанные лентяи! Псы,
+	которые только и умеют, что воровать да нищенствовать. Паразиты,
+	двести лет разлагающие Соединённые Штаты!»
+
+@@message{"target":"message"}
+	…Бывают такие люди. Им облить другого
+	грязью проще, чем выдохнуть… Вот один
+	такой и скалится сейчас передо мной.
+
+@@message{"target":"message"}
+	…Но Бернардо, которому всё это
+	выплюнули в лицо, смотрит так, словно
+	у собеседника просто пахнет изо рта.
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"Бернардо","voiceFile":"bernardo_0699.mp3","target":"message"}
+	«Кажется, вы не ответили на мой вопрос.
+	Повторяю… у вас есть ордер на обыск или на арест?»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_2_4_0_0_0.png","label":"Норман","voiceFile":"norman_0260.mp3","target":"message"}
+	«Как запел! Ах ты дворняга.
+	Ордер на обыск? На арест? По-твоему,
+	для преступников, для мафии он нужен?»
+
+@@message{"target":"message"}
+	…Он держался так самоуверенно,
+	что мы чуть было не забыли разозлиться.
+
+@@message{"target":"message"}
+	А Норман, дурачась, хлопает в ладоши,
+	и лицо его кривится от смеха.
+
+@@image{"file":"22_st_norman_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"22_fa_norman_bad1_0_3_1_4_0_0_0.png","label":"Норман","voiceFile":"norman_0261.mp3","target":"message"}
+	«Ах да, вспомнил. Только что… поступил
+	сигнал от сознательного гражданина. Дескать,
+	здесь укрываются грязные мафиози. Вот так-то».
+
+@@message{"target":"message"}
+	Тут даже у Бернардо
+	вырывается глухой стон…
+
+@@message{"target":"message"}
+	Вот гады! Придут будто бы по сигналу,
+	а там уж найдут к чему прицепиться!..
+
+@@message{"target":"message"}
+	Люди из отдела озираются,
+	оглядывают высокий потолок.
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_0_4_0_0_0.png","label":"Норман","voiceFile":"norman_0262.mp3","target":"message"}
+	«…Ну-с, хватит играть в слова, итальяшки. …Хм.
+	Отродье нищих эмигрантов. Сидишь в этих картонных
+	декорациях и мнишь себя королём, а, второй босс?»
+
+@@message{"target":"message"}
+	Норман встречается со мной взглядом, а я
+	сверлю его глазами из-за плеча Бернардо,
+	и громогласно надо мной потешается.
+
+@@message{"target":"message"}
+	Но я не такой дурак,
+	чтобы на это клюнуть.
+
+@@message{"faceFile":"01_fa_gian_2_1_10_0_2_0_0.png","label":"Джан","voiceFile":"gian_3455.mp3","target":"message"}
+	«…Похоже, вышло недоразумение, господин
+	федерал. Мафия? Да это же просто киностудия.
+	DSP… Вы разве не видели вывеску?»
+
+@@image{"file":"22_st_norman_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"22_fa_norman_bad1_0_4_2_1_0_0_0.png","label":"Норман","voiceFile":"norman_0263.mp3","target":"message"}
+	«Ха, не смешите! Мы всё проверили.
+	Мафия под вывеской киностудии!
+	Впервые такое вижу, это из какого комикса?»
+
+@@message{"target":"message"}
+	Тут я с ним, пожалуй, согласен.
+
+//;↓途中から自信がなくなります……　そういえばダメ映画ばっかりだった……
+@@message{"faceFile":"01_fa_gian_1_1_4_1_0_0_0.png","label":"Джан","voiceFile":"gian_3456.mp3","target":"message"}
+	«Извинитесь перед нашими людьми, они честно
+	снимают кино… Пусть второго сорта, но…
+	хо… хорошее… более-менее хорошее!»
+
+@@message{"target":"message"}
+	А пока мы препираемся,
+	издалека слышно, как стонут
+	и отбиваются избитые солдаты…
+
+@@message{"target":"message"}
+	Изо всех сил держусь, чтобы не сорваться.
+
+@@message{"target":"message"}
+	Рядом уже вот-вот рванёт Иван,
+	у него фитиль ещё короче моего.
+	Он не выносит, когда бьют его людей.
+
+@@message{"faceFile":"06_fa_ivan_3_1_1_2_3_1_0.png","label":"Иван","voiceFile":"ivan_0555.mp3","target":"message"}
+	«Ах вы, с-суки!!. Я вас, гады, слушал, слушал!..»
+
+//;↓仲間にコソッと
+@@message{"faceFile":"01_fa_gian_4_1_4_0_2_1_0_0.png","label":"Джан","voiceFile":"gian_3457.mp3","target":"message"}
+	«…М, плохо. Эй-эй, только не лезь
+	в драку раньше меня… Иван!»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_4_0_0_0.png","label":"Джулио","voiceFile":"giulio_0456.mp3","target":"message"}
+	«Иван, перестань. Хочешь,
+	чтобы Джан попал в их ловушку?..»
+
+@@message{"faceFile":"06_fa_ivan_2_1_5_2_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0556.mp3","target":"message"}
+	«Гх!!. Да знаю я, знаю… М!..»
+
+@@message{"faceFile":"34_fa_cavalli_0_1_1_1_1_0.png","label":"Кавалли","voiceFile":"cavalli_0124.mp3","target":"message"}
+	«Верно, успокойтесь, вы оба…»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_2_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0700.mp3","target":"message"}
+	«…Кстати, агент Норман. У некоторых моих
+	сотрудников есть лицензия адвоката этого штата…
+	Вот, например, у этого молодого человека».
+
+//;※　すみません、セリフ数追加で……
+
+@@message{"target":"message"}
+	Ярость в его голосе проглочена
+	без остатка. А у агентов и у этой сволочи
+	Нормана дёргаются лица и плечи.
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0701.mp3","target":"message"}
+	«Весь наш разговор с самого начала шёл
+	в присутствии адвоката… Имейте это в виду.
+	…Итак? С чем вы пожаловали в нашу компанию?»
+
+@@message{"target":"message"}
+	…Ай да Бернардо! Дорогуша,
+	до чего ж ты коварен.
+
+@@message{"target":"message"}
+	Терпел, терпел и только теперь
+	выложил эту карту. Он косится
+	на меня, и очки его поблёскивают.
+
+@@soundfade{"volume":0,"time":1500}
+	А те, напротив… Норман прикидывает,
+	сколько агентов привёл с собой, сколько
+	капо и солдат стоит у нас за спиной…
+
+@@image{"file":"22_st_norman_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"22_fa_norman_bad1_0_0_0_4_0_0_0.png","label":"Норман","voiceFile":"norman_0264.mp3","target":"message"}
+	«…Хм. Ну, для начала сойдёт. Сегодня
+	мы просто зашли поздороваться. По-дружески».
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_4_1_0_0.png","label":"Джан","voiceFile":"gian_3458.mp3","target":"message"}
+	«Чего? Поздороваться?»
+
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Kami1","volume":1,"file":"SE_A6_17469.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Kami1"}
+	Норман достаёт из-за пазухи газету.
+	И бросает её под ноги Бернардо.
+
+@@message{"target":"message"}
+	Та самая, утренняя. «Дайван дейли ньюс».
+
+@@se{"playCount":0,"ambient":false,"id":"NoStep1","volume":1,"file":"SE_Footstep_0047.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Gusya1","volume":1,"file":"SE_424.mp3"}
+@@colorflush{"color":-90596967,"time":50,"postTime":250,"preTime":100}
+@@soundfade{"time":1500,"volume":0,"target":"NoStep1"}
+@@soundfade{"time":250,"volume":0,"target":"Gusya1"}
+	Он подступает к Бернардо вплотную.
+
+@@message{"target":"message"}
+	Ботинок с размаху опускается
+	на первую полосу, на снимок,
+	где Лукино, я и Штрайф…
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_0_1_0_0_0.png","label":"Норман","voiceFile":"norman_0265.mp3","target":"message"}
+	«Объяснять, думаю, не нужно, Счастливый пёс?..
+	Хе-хе, гнилая полиция Дайвана и мафия. Славная
+	парочка… Я вас всех разом отправлю в ад!»
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_1_0.png","label":"Джан","voiceFile":"gian_3459.mp3","target":"message"}
+	«Ты… что несёшь? На этом снимке
+	просто полицейский из убойного
+	отдела, он вёл расследование…»
+
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"22_st_norman_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"22_fa_norman_bad1_0_3_2_1_0_0_0.png","label":"Норман","voiceFile":"norman_0266.mp3","target":"message"}
+	«О пощаде молят в суде, преступники.
+	На сегодня всё, поздоровались! Запомните…
+	В следующий раз на первой полосе будете вы!»
+
+@@se{"playCount":0,"ambient":true,"id":"NoStep2","volume":1,"file":"SE_A4_04054.mp3"}
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":2000,"volume":0,"target":"NoStep2"}
+	Высказав всё, что хотел,
+	Норман вдруг поворачивается
+	к нам спиной и идёт прочь.
+
+@@message{"faceFile":"06_fa_ivan_1_1_2_1_1_1.png","label":"Иван","voiceFile":"ivan_0557.mp3","target":"message"}
+	«Ах ты урод тупорылый!..
+	Я тут терпел, терпел!..»
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"Бернардо","voiceFile":"bernardo_0702.mp3","target":"message"}
+	«Нельзя, Иван…»
+
+@@se{"playCount":0,"ambient":false,"id":"Step1","volume":1,"file":"SE_A4_04054.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep2","volume":1,"file":"SE_Footstep_0058.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Step1"}
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep2"}
+	Норман шагает к выходу, и вся
+	орава из DOI тянется за ним.
+
+@@message{"target":"message"}
+	Уводят солдат, арестованных
+	за сопротивление властям.
+	На лицах у них бессильная злость.
+
+@@se{"playCount":0,"ambient":false,"id":"Engine1","volume":0.45,"file":"SE_Vehicle_0029.mp3"}
+@@soundfade{"time":2000,"volume":0,"target":"Engine1"}
+	Потом доносится шум моторов.
+
+// →[as02_luchino_019:]
+@@sestop{}
+// END

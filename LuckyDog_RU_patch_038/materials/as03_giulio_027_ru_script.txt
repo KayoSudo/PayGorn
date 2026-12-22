@@ -1,0 +1,330 @@
+//シーンID[ as03_giulio_027 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@wait{"time":1000,"force":false}
+//廊下の背景ないから黒バック、フェイス無しで
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@image{"y":-14,"file":"vignette_02.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+//;SE:歩くジャンとジュリオ　ふと止まる
+//　05_fa_giulio_3_1_1_0_1_0_0.png
+@@message{"label":"Джулио","voiceFile":"giulio_0655.mp3","target":"message"}
+	«…Здесь. Джан… Если вам
+	неприятно… я зайду один…»
+
+//　01_fa_gian_4_1_2_0_4_0_0_0.png
+@@message{"label":"Джан","voiceFile":"gian_3923.mp3","target":"message"}
+	«Нет… Я тоже пойду. Какой ни есть, а капо.
+	Дойти до конца и решить должен я».
+
+//　05_fa_giulio_2_1_1_0_4_0_0_0.png
+@@message{"label":"Джулио","voiceFile":"giulio_0656.mp3","target":"message"}
+	«…Понял. Простите, тогда идёмте…»
+
+@@se{"id":"Door_Open1","volume":0.6,"file":"SE_Facilities_0031.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf02_horizontal01.png","reverse":false}
+@@message{"target":"message"}
+	Джулио открывает дверь,
+	и я вхожу в просторную палату.
+	Воздух свежий и чуть прохладный.
+
+@@soundfade{"time":1500,"volume":0,"target":"Door_Open1"}
+//;背景　病室　日中
+//;SE:酸素ボンベ　シューーー……
+@@image{"y":-14,"file":"BG10_27_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	Он здесь…
+
+@@message{"target":"message"}
+	Прежний глава дома Бондоне.
+
+@@message{"target":"message"}
+	Дед Джулио. Столп CR:5, хозяин
+	правления. Человек, который
+	предал нас и хотел погубить.
+
+@@message{"target":"message"}
+	Он столько лет уходил от погони.
+
+@@message{"target":"message"}
+	И всё это время сыпал деньгами,
+	чтобы бить по нам. Худший из врагов…
+	чудовище из девятнадцатого века.
+
+@@message{"target":"message"}
+	И вот он…
+
+//;SE:カーテンレール　シャー……
+
+@@se{"id":"Curtain_1","volume":1,"file":"SE_Facilities_0009.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf02_horizontal02_blow.png","reverse":false}
+@@soundfade{"time":1500,"volume":0,"target":"Curtain_1"}
+	Отвожу полог, похожий на кружево…
+	подхожу ближе. Большая
+	белоснежная кровать. А на ней…
+
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG10_27_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"01_fa_gian_2_1_9_2_2_2_0.png","label":"Джан","voiceFile":"gian_3924.mp3","target":"message"}
+	«…!»
+
+@@message{"faceFile":"05_fa_giulio_5_1_0_0_0_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0657.mp3","target":"message"}
+	«…А… а-ах…»
+
+@@message{"target":"message"}
+	Разве он был таким маленьким?..
+
+@@message{"target":"message"}
+	Помню, как увидел его впервые.
+	Мы сбежали из тюрьмы…
+	и в Дайване он при мне избивал Джулио.
+
+@@message{"target":"message"}
+	Тогда он показался мне больше папаши
+	Алессандро… Бывший глава Бондоне,
+	дон Козимо… лежит на кровати…
+
+@@sound{"file":"BGM_16.mp3","volume":1}
+//: フェイスなし
+//;↓コージモ、卒中で口が動かず、うめくだけ……　覚悟はしています
+@@message{"label":"Бондоне","voiceFile":"bondone_0176.mp3","target":"message"}
+	«…»
+
+@@message{"target":"message"}
+	…в белой рубахе. Лицо в седой щетине
+	высохло, как у мумии. У щеки валяется
+	маска, из которой идёт кислород…
+
+@@message{"target":"message"}
+	А тело такое маленькое, что его,
+	кажется, можно поднять одной рукой…
+
+@@message{"target":"message"}
+	Уже почти труп… Но глаза,
+	одни только глаза… движутся.
+
+//;↓ジュリオ……　来たのか――
+@@message{"label":"Бондоне","voiceFile":"bondone_0177.mp3","target":"message"}
+	«…»
+
+@@message{"target":"message"}
+	Сухие, без блеска, они смотрят
+	на нас… Он ещё в сознании.
+	И по глазам видно: он знает, кто мы.
+
+@@message{"faceFile":"01_fa_gian_1_1_9_3_4_1_0.png","label":"Джан","voiceFile":"gian_3925.mp3","target":"message"}
+	«…! Ч-чёрт… Cazzo!.. Да что ж это…
+	до чего ж ты докатился, чёрт…»
+
+@@message{"faceFile":"05_fa_giulio_5_1_0_1_1_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0658.mp3","target":"message"}
+	«…Это мой дед… Никаких сомнений».
+
+@@message{"target":"message"}
+	…Вот что это такое… стареть?..
+
+@@message{"faceFile":"01_fa_gian_1_1_6_3_4_1_0.png","label":"Джан","voiceFile":"gian_3926.mp3","target":"message"}
+	«До чего ж ты… докатился, а?..
+	Ты же столько раз хотел меня прикончить…
+	Да, столько раз я думал, что всё, конец!..»
+
+@@message{"faceFile":"01_fa_gian_1_1_8_0_4_1_0.png","label":"Джан","voiceFile":"gian_3927.mp3","target":"message"}
+	«И вот теперь ты… предатель… Чёрт…»
+
+//;↓殺せ……
+@@message{"label":"Бондоне","voiceFile":"bondone_0178.mp3","target":"message"}
+	«…»
+
+@@message{"target":"message"}
+	Перед этим совершенно
+	беспомощным стариком, самым
+	жалким на свете, почти мертвецом…
+
+@@message{"target":"message"}
+	у меня внутри не находится даже брани.
+
+@@message{"target":"message"}
+	Есть только… Пустота? Досада?
+	Грусть, безысходность?.. Будто
+	размахнулся изо всех сил и промазал.
+
+@@message{"faceFile":"01_fa_gian_3_1_5_0_5_1_0.png","label":"Джан","voiceFile":"gian_3928.mp3","target":"message"}
+	«…Чёрт, чёрт!.. Да что же это такое!»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_2_0_0_0.png","label":"Джулио","voiceFile":"giulio_0659.mp3","target":"message"}
+	«…Джан… Дальше… позвольте мне…»
+
+@@message{"faceFile":"01_fa_gian_3_1_5_2_5_1_0.png","label":"Джан","voiceFile":"gian_3929.mp3","target":"message"}
+	«К!.. Ф, ф… Ха, ха-а!..»
+
+@@message{"target":"message"}
+	Стискиваю зубы… и понимаю, что всё
+	это время забывал дышать. Вдыхаю тот
+	же воздух, что и этот несчастный старик.
+
+@@image{"y":-14,"file":"05_st_giulio_after_003.png","flipX":false,"target":"image1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_0_0.png","label":"Джан","voiceFile":"gian_3930.mp3","target":"message"}
+	«Что будем делать, Джулио?.. Наконец-то
+	мы его загнали. Прикончим эту сволочь, и…»
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_4_0_0_0.png","label":"Джан","voiceFile":"gian_3931.mp3","target":"message"}
+	«…и ты свободен. Теперь уже… по-настоящему».
+
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_2.png","label":"Джулио","voiceFile":"giulio_0660.mp3","target":"message"}
+	«…Да…»
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_1_0_0.png","label":"Джан","voiceFile":"gian_3932.mp3","target":"message"}
+	«Как решишь, Джулио?.. Можешь сам покончить
+	с ним, прямо здесь. А не хочешь… это сделаю я!..»
+
+@@message{"faceFile":"05_fa_giulio_1_1_0_0_2.png","label":"Джулио","voiceFile":"giulio_0661.mp3","target":"message"}
+	«…»
+
+@@message{"label":"Бондоне","voiceFile":"bondone_0179.mp3","target":"message"}
+	«…»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_3_0_0_0.png","label":"Джулио","voiceFile":"giulio_0662.mp3","target":"message"}
+	«…Я…»
+
+//;↓途中から、トラウマがくびをもたげ……
+@@message{"faceFile":"05_fa_giulio_2_1_1_2_2_0_0_0.png","label":"Джулио","voiceFile":"giulio_0663.mp3","target":"message"}
+	«Я всю жизнь его боялся… Он стал моим
+	единственным родным, но и тогда…
+	не ненависть, а страх, всегда только страх…»
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_3933.mp3","target":"message"}
+	«Джулио…»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_2_0_0_0.png","label":"Джулио","voiceFile":"giulio_0664.mp3","target":"message"}
+	«Всегда, всегда… я его боялся!..
+	Но… он, этот человек!..»
+
+@@image{"y":-14,"file":"05_st_giulio_after_002.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"05_fa_giulio_5_1_1_1_1_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0665.mp3","target":"message"}
+	«…хотел убить вас, Джан!.. Раз за разом!..
+	И меня, и всех наших, раз за разом…»
+
+@@message{"faceFile":"05_fa_giulio_5_1_1_0_1_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0666.mp3","target":"message"}
+	«И отца с матерью убил он!.. И учителя убил он!..
+	Только ради себя… этот… человек…»
+
+@@message{"faceFile":"05_fa_giulio_5_1_0_0_1_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0667.mp3","target":"message"}
+	«…Я… я…»
+
+@@se{"id":"GiuStep1","volume":1,"file":"SE_Footstep_0023.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_27_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"GiuStep1"}
+	Джулио неловко переставляет ноги,
+	шаг за шагом… подходит к лежащему.
+	И протягивает руку, а рука мелко дрожит.
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_4_1_0_0.png","label":"Джулио","voiceFile":"giulio_0668.mp3","target":"message"}
+	«Убить его… Только это, одно это…»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_2_4_1_0_0.png","label":"Джулио","voiceFile":"giulio_0669.mp3","target":"message"}
+	«…Джан… Я…»
+
+@@se{"id":"te1","volume":1,"file":"SE_Apparel_0002.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"te1"}
+	Рука Джулио тянется к лицу старика…
+	к его сморщенной шее, похожей
+	на шею ощипанной птицы.
+
+@@message{"target":"message"}
+	Вот и конец… Джулио стоит только
+	сжать пальцы… И всё кончится…
+
+@@message{"label":"Бондоне","voiceFile":"bondone_0180.mp3","target":"message"}
+	«…»
+
+@@message{"target":"message"}
+	Старик… уже закрыл глаза.
+
+@@message{"faceFile":"05_fa_giulio_4_0_0_0_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0670.mp3","target":"message"}
+	«…К…»
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_3934.mp3","target":"message"}
+	«…Джулио…»
+
+@@message{"target":"message"}
+	Джулио не двигается. Он так и не
+	прикасается к нему… Проходит несколько
+	секунд, будто само время остановилось.
+
+//;呼吸が荒く
+@@message{"faceFile":"05_fa_giulio_4_0_2_2_0_0_0_1.png","label":"Джулио","voiceFile":"giulio_0671.mp3","target":"message"}
+	«…! Ф… Ха, ха-а… ха…»
+
+@@message{"label":"Бондоне","voiceFile":"bondone_0181.mp3","target":"message"}
+	«…»
+
+@@message{"target":"message"}
+	Джулио…
+
+@@se{"id":"GiuStep2","volume":1,"file":"SE_Footstep_0023.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"GiuStep2"}
+	…отшатывается от старика.
+	И, как я недавно, пятится.
+	Подхватываю его, прижимаю к себе.
+
+@@se{"id":"Dakitome_1","volume":1,"file":"SE_Apparel_0006.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"05_st_giulio_after_003.png","flipX":false,"target":"image1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"Dakitome_1"}
+@@message{"faceFile":"01_fa_gian_3_1_4_2_1_0_0.png","label":"Джан","voiceFile":"gian_3935.mp3","target":"message"}
+	«Прости, прости… Джулио…
+	Хватит. Дальше… я сам, мы сами…»
+
+@@message{"faceFile":"05_fa_giulio_5_1_0_1_4_0_0_0_1.png","label":"Джулио","voiceFile":"giulio_0672.mp3","target":"message"}
+	«…Нет…»
+
+@@message{"target":"message"}
+	Джулио выравнивает дыхание,
+	высвобождается из моих рук,
+	вдыхает ещё раз… И затем…
+
+@@image{"y":-14,"file":"05_st_giulio_after_002.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+//;↓覚悟完了　ファミリーとしての決着
+@@message{"faceFile":"05_fa_giulio_5_1_0_1_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0673.mp3","target":"message"}
+	«Я… не прощу его…»
+
+@@message{"faceFile":"05_fa_giulio_5_1_1_1_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0674.mp3","target":"message"}
+	«Не дам ему лёгкого конца!..
+	Даже смерть… слишком для него мягка…»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_4_0_0_0.png","label":"Джулио","voiceFile":"giulio_0675.mp3","target":"message"}
+	«Ты… будешь жить. С этим телом, этой жизнью!..
+	Жизнью, которая под конец потерпела поражение…»
+
+@@image{"y":-14,"file":"05_st_giulio_after_003.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_2.png","label":"Джулио","voiceFile":"giulio_0676.mp3","target":"message"}
+	«…Мучайся до самого последнего часа…»
+
+@@image{"y":-14,"file":"BG10_27_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+	Джулио почти стонет… И закрывает
+	руками опущенное лицо. А я…
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_1_0_0.png","label":"Джан","voiceFile":"gian_3936.mp3","target":"message"}
+	«…Понял. Джулио…»
+
+@@message{"faceFile":"05_fa_giulio_4_0_0_0_1_0_0_0.png","label":"Джулио","voiceFile":"giulio_0677.mp3","target":"message"}
+	«Простите… Джан… Спасибо… вам…»
+
+//;シーン切り替え
+// →[as03_giulio_028:]
+@@soundfade{"time":1500,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+// END

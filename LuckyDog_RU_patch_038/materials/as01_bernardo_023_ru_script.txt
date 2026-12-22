@@ -1,0 +1,184 @@
+//シーンID[ as01_bernardo_023 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;ＳＥ　急ブレーキ
+
+@@se{"playCount":0,"ambient":false,"id":"Brake1","volume":1,"file":"SE_Vehicle_0016.mp3"}
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG03_28_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Brake1"}
+@@message{"target":"message"}
+	«Мерседес» всей своей тяжёлой тушей
+	встаёт чуть не доезжая «Кисайда».
+
+@@se{"playCount":0,"ambient":false,"id":"Merz_DoorOpen","volume":0.6,"file":"SE_Vehicle_0021.mp3"}
+	У входа вереница шикарных
+	машин, все стоят, где нельзя,
+	и загораживают двери. Напоказ.
+
+@@soundfade{"time":500,"volume":0,"target":"Merz_DoorOpen"}
+@@se{"playCount":0,"ambient":false,"id":"Merz_DoorClose","volume":0.45,"file":"SE_Vehicle_0024.mp3"}
+@@message{"target":"message"}
+	Выхожу из «Мерседеса»
+	и пробираюсь между ними к дверям.
+
+@@soundfade{"time":500,"volume":0,"target":"Merz_DoorClose"}
+	За мной Иван и его люди, которые
+	по звонку из штаба ждали поблизости.
+
+@@message{"target":"message"}
+	…У двери трутся мужики
+	в чёрных костюмах.
+
+@@message{"target":"message"}
+	Увидели меня и чуть заметно
+	ухмыляются. С виду итальянцы,
+	я подумал было, чикагские… Нет.
+
+@@message{"target":"message"}
+	Некоторых я уже видел. …Да это
+	ж наёмники нашего правления…
+
+@@message{"faceFile":"","label":"Наёмник правления 1","voiceFile":"","target":"message"}
+	«Стой, сегодня закрыто».
+
+@@message{"faceFile":"","label":"Наёмник правления 2","voiceFile":"","target":"message"}
+	«Без приглашения мы и самого
+	Иисуса сюда не пустим».
+
+@@image{"file":"06_st_ivan_after_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_3_1_6_1_5_0_0.png","label":"Иван","voiceFile":"ivan_0509.mp3","target":"message"}
+	«Вы, гады… Да вы хоть знаете, кто это?!».
+
+@@image{"file":"06_st_ivan_after_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"06_st_ivan_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Иван уже хотел оттолкнуть
+	меня и выйти вперёд, но осёкся
+	и с досадой остановился.
+
+@@message{"target":"message"}
+	…А. Точно, он же недавно
+	тут наломал дров…
+
+@@message{"target":"message"}
+	Пожимаю плечами…
+
+@@image{"file":"BG03_28_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_1_1_4_3_0_0_0.png","label":"Джан","voiceFile":"gian_3075.mp3","target":"message"}
+	«Ну да, что тут скажешь. Да я ведь
+	и не Иисус… Я просто бандит».
+
+@@se{"playCount":0,"ambient":false,"id":"Bin1","volume":1,"file":"SE_A6_05155.mp3"}
+@@message{"target":"message"}
+	Подбираю пивную бутылку. Я её ещё
+	раньше краем глаза приметил на земле.
+
+@@soundfade{"time":500,"volume":0,"target":"Bin1"}
+@@message{"target":"message"}
+	Замахиваюсь, будто хочу
+	хлопнуть себя по плечу…
+
+@@layervisible{"visible":false,"id":"message"}
+//;ＳＥ　ドガッ、ビール瓶ぱりーん
+@@se{"playCount":0,"ambient":false,"id":"Hyu1","volume":1,"file":"SE_Action_0030.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Hit1","volume":1,"file":"SE_Action_0007.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Glass1","volume":1,"file":"SE_A6_05159.mp3"}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"","label":"Наёмник правления 2","voiceFile":"","target":"message"}
+	«Гха!..»
+
+@@soundfade{"time":500,"volume":0,"target":"Hyu1"}
+@@soundfade{"time":500,"volume":0,"target":"Hit1"}
+@@soundfade{"time":500,"volume":0,"target":"Glass1"}
+@@message{"target":"message"}
+	…и с размаху разбиваю
+	её о башку того, что справа.
+
+@@se{"playCount":0,"ambient":false,"id":"Taoreru1","volume":1,"file":"SE_Action_0021.mp3"}
+@@message{"target":"message"}
+	Удар сбивает его с ног. Из головы течёт
+	кровь, он оседает на колени и падает.
+
+@@soundfade{"time":500,"volume":0,"target":"Taoreru1"}
+@@message{"target":"message"}
+	Пока никто не очухался, втыкаю отбитое
+	горлышко с зубцами прямо в лицо соседу…
+	не раздумывая, со всей силы.
+
+@@se{"playCount":0,"ambient":false,"id":"Sasu1","volume":1,"file":"SE_RBSE_1322.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"Sasu1"}
+@@screeneffect{"y":14,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"Наёмник правления 1","voiceFile":"","target":"message"}
+	«И-а-а-а-а!!».
+
+@@se{"playCount":0,"ambient":false,"id":"Taoreru2","volume":1,"file":"SE_B3_13452_a.mp3"}
+	Закрывая лицо, будто искусанное
+	акулой, он валится на землю.
+
+@@soundfade{"time":500,"volume":0,"target":"Taoreru2"}
+@@message{"target":"message"}
+	С бутылки, которую я сжимаю,
+	на землю капает чёрная жидкость.
+
+@@soundfade{"time":500,"volume":0,"target":"Chi_Picya1"}
+@@se{"playCount":0,"ambient":false,"id":"Bin_Kogaru","volume":1,"file":"SE_440.mp3"}
+	Отбрасываю её. Она звякает
+	и катится в темноту.
+
+@@soundfade{"time":500,"volume":0,"target":"Bin_Kogaru"}
+@@message{"faceFile":"01_fa_gian_1_1_6_1_6_0_0.png","label":"Джан","voiceFile":"gian_3076.mp3","target":"message"}
+	«Знаете ведь, что бывает, если наезжать
+	на бандита?.. Мелочь пузатая».
+
+@@message{"target":"message"}
+	Наёмники, оглушённые
+	такой расправой, замирают.
+
+@@message{"target":"message"}
+	Гляжу на Ивана сбоку и молча киваю ему.
+
+@@message{"faceFile":"06_fa_ivan_2_1_2_0_0_0_0_0.png","label":"Иван","voiceFile":"ivan_0510.mp3","target":"message"}
+	«А ну, взяли их!!».
+
+@@se{"playCount":0,"ambient":false,"id":"Punch1","volume":1,"file":"SE_Action_0009.mp3"}
+@@colorflush{"color":4227858431,"time":50,"postTime":50,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"Punch2","volume":1,"file":"SE_Weapon_0028.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+	Он ещё кричит, а его кулак уже
+	летит в ближайшего наёмника.
+
+@@se{"playCount":0,"ambient":false,"id":"Punch_Kick1","volume":1,"file":"SE_Weapon_0030.mp3"}
+@@colorflush{"color":4227858431,"time":50,"postTime":50,"preTime":50}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+	За ним разом бросаются его люди.
+
+@@soundfade{"time":1500,"volume":0,"target":"Punch_Kick1"}
+	Наёмники в панике, никто
+	и пистолета вытащить не успевает.
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_S181-43.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@soundfade{"time":1500,"volume":0,"target":"GianStep1"}
+	Под их вопли за спиной
+	вхожу в «Кисайд»…
+
+// →[as01_bernardo_024:]
+
+@@sestop{}
+// END

@@ -1,0 +1,420 @@
+//回想パート
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@image{"y":-14,"file":"BG10_14_04.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":true}
+@@else
+//アルバムモード時の動作
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG10_14_04.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@endif
+//△△△△△
+//;ソファに座ったイヴァン、横に掛けたジャンが上半身屈めてフェラしている感じ？
+@@message{"faceFile":"01_fa_gian_3_1_1_2_1_0_1.png","label":"Джан","voiceFile":"gian_4032.mp3","target":"message"}
+	«М-м… Мгм… Так и знал, что пахнет, дурак…»
+
+@@message{"target":"message"}
+	Целую самый кончик,
+	провожу языком до середины —
+	и Иван уже твёрдый как камень.
+
+@@message{"faceFile":"06_fa_ivan_4_2_3_3_1_1_1.png","label":"Иван","voiceFile":"ivan_0725.mp3","target":"message"}
+	«О… ох! Вот там… Джан…»
+
+@@message{"target":"message"}
+	Поглядываю вверх, на его ошалевшую
+	от удовольствия физиономию,
+	и продолжаю стараться.
+
+@@se{"playCount":0,"ambient":false,"id":"Nameru_1","volume":1,"file":"SE_Eros_0012.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"Nameru_1"}
+@@message{"target":"message"}
+	Губами и языком, не торопясь, —
+	по набухшим венам, по краю головки…
+	Беру сбоку и слегка прихватываю зубами.
+
+@@soundfade{"time":500,"volume":0,"target":"Nameru_1"}
+//;くわえたまま
+@@message{"faceFile":"01_fa_gian_3_1_3_5_1_0_1.png","label":"Джан","voiceFile":"gian_4033.mp3","target":"message"}
+	«М-м… Нравится, вижу.
+	Ну и рожа, совсем расплылась…»
+
+@@message{"target":"message"}
+	Поднимаю глаза: ему, похоже,
+	очень хорошо. Только кивает.
+
+@@message{"faceFile":"06_fa_ivan_4_2_1_1_1_1_1.png","label":"Иван","voiceFile":"ivan_0726.mp3","target":"message"}
+	«Джан, вот тут… ещё… Ох, проняло…»
+
+@@message{"faceFile":"01_fa_gian_3_1_3_2_1_0_1.png","label":"Джан","voiceFile":"gian_4034.mp3","target":"message"}
+	«Слушаюсь… М-м… Мгм…»
+
+@@se{"playCount":0,"ambient":false,"id":"Kuwaeru_1","volume":1,"file":"SE_Eros_0014.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"Kuwaeru_1"}
+@@message{"target":"message"}
+	Он ласково гладит меня по волосам.
+	От этого я добрею и беру
+	его в рот до половины.
+
+@@message{"target":"message"}
+	На языке — вкус Ивана. От него
+	и не по себе, и сам заводишься.
+
+@@soundfade{"time":500,"volume":0,"target":"Kuwaeru_1"}
+//;くわえたまま
+@@message{"faceFile":"01_fa_gian_3_2_1_2_4_1_1.png","label":"Джан","voiceFile":"gian_4035.mp3","target":"message"}
+	«Течёшь-то как… Хватит уже…»
+
+@@se{"playCount":0,"ambient":false,"id":"Kuwaeru_2","volume":1,"file":"SE_Eros_0015.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"Kuwaeru_2"}
+@@message{"target":"message"}
+	Останавливаюсь на самом широком месте.
+	До чего не достаю, помогаю рукой, а
+	языком в это время ласкаю самый кончик.
+
+@@message{"target":"message"}
+	Наверняка ведь приятно.
+	Как мужчина говорю, тут не ошибёшься.
+
+@@soundfade{"time":500,"volume":0,"target":"Kuwaeru_2"}
+//;くわえたまま
+@@message{"faceFile":"01_fa_gian_3_2_3_2_0_1_1.png","label":"Джан","voiceFile":"gian_4036.mp3","target":"message"}
+	«Ха-ха… Твёрдый какой… М-м…»
+
+@@message{"target":"message"}
+	Мне бы кто так сделал… Парней,
+	которым такое не нравится, не бывает.
+
+@@message{"faceFile":"06_fa_ivan_2_2_5_4_2_1_0_1.png","label":"Иван","voiceFile":"ivan_0727.mp3","target":"message"}
+	«Щас… кончу… Джан…»
+
+@@message{"target":"message"}
+	И опять быстрее, чем я думал.
+
+@@se{"playCount":0,"ambient":false,"id":"Kuwaeru_3","volume":1,"file":"SE_Eros_0017.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"Kuwaeru_3"}
+	«Раскрыто по горячим следам», —
+	говорю про себя и крепче сжимаю губы.
+	Втягиваю и дразню языком снизу.
+
+@@message{"faceFile":"06_fa_ivan_3_2_3_3_1_1_1.png","label":"Иван","voiceFile":"ivan_0728.mp3","target":"message"}
+	«Дж… Джан…
+	Не останавливайся… Щас… А-ах!..»
+
+@@colorflush{"color":3942645759,"time":100,"postTime":250,"preTime":150}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"DASU_1","volume":1,"file":"SE_Eros_0024.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	А, началось…
+
+@@message{"target":"message"}
+	Горькое, горячее бьёт мне в нёбо.
+	Рот быстро наполняется.
+
+@@message{"target":"message"}
+	Послушно жду, пока Иван закончит…
+
+@@soundfade{"time":500,"volume":0,"target":"DASU_1"}
+@@soundfade{"volume":0,"time":1500}
+@@message{"faceFile":"01_fa_gian_3_2_1_2_0_1_1.png","label":"Джан","voiceFile":"gian_4037.mp3","target":"message"}
+	«М-м… Пха… Уф…»
+
+@@message{"target":"message"}
+	Напоследок легонько прикусываю всё
+	ещё набухшую головку. Иван стонет.
+
+@@message{"faceFile":"06_fa_ivan_4_2_1_1_5_1_1.png","label":"Иван","voiceFile":"ivan_0729.mp3","target":"message"}
+	«А-ах… Обалдеть, как хорошо…»
+
+@@se{"playCount":0,"ambient":false,"id":"Fuku_1","volume":1,"file":"SE_RBSE_0264.mp3"}
+@@message{"target":"message"}
+	Беру у Ивана салфетку и сплёвываю
+	в неё всё, что осталось во рту.
+
+@@soundfade{"time":500,"volume":0,"target":"Fuku_1"}
+	Ого. Ну и количество. Куда столько-то?
+
+@@message{"faceFile":"01_fa_gian_3_2_4_1_0_1_1.png","label":"Джан","voiceFile":"gian_4038.mp3","target":"message"}
+	«Ох, челюсть устала…»
+
+@@message{"faceFile":"06_fa_ivan_3_2_3_0_2_1_1.png","label":"Иван","voiceFile":"ivan_0730.mp3","target":"message"}
+	«А… Ну, теперь ты… Мм-пф?!»
+
+@@se{"playCount":0,"ambient":false,"id":"KISS_1","volume":1,"file":"SE_Eros_0006.mp3"}
+	Получай! Поцелуй со вкусом тебя самого!
+
+@@soundfade{"time":250,"volume":0,"target":"KISS_1"}
+@@message{"faceFile":"01_fa_gian_4_2_0_0_4_1_1_0.png","label":"Джан","voiceFile":"gian_4039.mp3","target":"message"}
+	«Пха… Теперь, само собой, моя очередь, Иван.
+	Можешь, кстати, и ртом, я не против».
+
+@@se{"playCount":0,"ambient":false,"id":"NUGU_1","volume":1,"file":"SE_RBSE_0262.mp3"}
+	Встаю и сбрасываю с плеч рубашку:
+	пуговицы я расстегнул ещё в процессе.
+
+@@soundfade{"time":500,"volume":0,"target":"NUGU_1"}
+@@se{"playCount":0,"ambient":false,"id":"NUGU_2","volume":1,"file":"SE_LF_0014.mp3"}
+@@message{"target":"message"}
+	Следом стягиваю брюки вместе
+	с бельём и ногой отпихиваю на пол.
+
+@@soundfade{"time":500,"volume":0,"target":"NUGU_2"}
+@@message{"target":"message"}
+	Я стою в чём мать родила,
+	и у Ивана на миг пропадает дар речи.
+
+@@message{"target":"message"}
+	Даже на поцелуй не ругается, только
+	смотрит на меня совершенно голодными
+	глазами. Приятно, чёрт возьми.
+
+@@sound{"volume":1,"file":"BGM_bad10.mp3"}
+@@message{"faceFile":"06_fa_ivan_4_2_0_2_0_1_1.png","label":"Иван","voiceFile":"ivan_0731.mp3","target":"message"}
+	«Быстро иди сюда, говорю! Щас я тебе устрою!..»
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"bad_ev107_as04_ivan_009_03.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+//;体勢変わって、ちょっと時間空きます
+@@se{"playCount":0,"ambient":false,"id":"Sigoku_1","volume":1,"file":"SE_Eros_0032.mp3"}
+@@message{"target":"message"}
+	Он ласкает меня рукой, а потом
+	скользкими пальцами гладит сзади.
+
+@@soundfade{"time":500,"volume":0,"target":"Sigoku_1"}
+@@se{"playCount":0,"ambient":false,"id":"Gucyu_1","volume":1,"file":"SE_Eros_0028.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Gucyu_1"}
+	Вскоре внутрь проскальзывает
+	палец. Привычно, уверенно.
+
+@@image{"file":"bad_ev107_as04_ivan_009_01.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Сперва немного распирает, потом
+	внутри начинает ныть… Я уже знаю,
+	как от этого получать удовольствие.
+
+@@soundfade{"time":500,"volume":0,"target":"Gucyu_1"}
+@@message{"label":"Джан","voiceFile":"gian_4040.mp3","target":"message"}
+	«И это… хорошо, но… Слушай,
+	мог бы хоть разок и ртом, а?..»
+
+@@message{"target":"message"}
+	Надуваю губы. Иван проводит
+	языком по моему бедру.
+
+@@image{"file":"bad_ev107_as04_ivan_009_03.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_4041.mp3","target":"message"}
+	«А, не там… Щекотно же…
+	Иван, да не так, а-ах…»
+
+@@message{"label":"Иван","voiceFile":"ivan_0732.mp3","target":"message"}
+	«По роже вижу, что приятно.
+	Ты тут слабый, я ж знаю».
+
+@@se{"playCount":0,"ambient":false,"id":"KISS_2","volume":1,"file":"SE_Eros_0007.mp3"}
+@@soundfade{"time":750,"volume":0,"target":"KISS_2"}
+	Он крепко всасывает кожу на внутренней
+	стороне бедра. Щиплет. А, засос поставил…
+
+@@message{"label":"Джан","voiceFile":"gian_4042.mp3","target":"message"}
+	«Да не… не там же!..»
+
+@@message{"target":"message"}
+	Подаюсь бёдрами, стараюсь
+	подставиться ему под губы,
+	но он ловко уворачивается. Вот гад.
+
+@@message{"label":"Иван","voiceFile":"ivan_0733.mp3","target":"message"}
+	«Всего аж подёргивает, хорошо ведь, а? Тут, да?»
+
+@@message{"label":"Джан","voiceFile":"gian_4043.mp3","target":"message"}
+	«А, а-ах… Пальцем… А!..»
+
+@@se{"playCount":0,"ambient":false,"id":"Sigoku_2","volume":1,"file":"SE_Eros_0032.mp3"}
+@@soundfade{"time":2000,"volume":0,"target":"Sigoku_2"}
+	Язык на бедре, рука на члене, пальцы
+	внутри… Беда. Как надавит на слабое
+	место, я уже ничего не соображаю…
+
+@@message{"label":"Джан","voiceFile":"gian_4044.mp3","target":"message"}
+	«А, вот… Там… Ещё, Иван…»
+
+@@message{"label":"Иван","voiceFile":"ivan_0734.mp3","target":"message"}
+	«Хах, хах… Понял, щас я тебя…»
+
+@@message{"target":"message"}
+	Не успеваю подумать: «Э?..» —
+	а Иван уже прижимается ко мне.
+
+//;入れられる
+@@se{"playCount":0,"ambient":false,"id":"Ireru_1","volume":1,"file":"SE_Eros_0034.mp3"}
+@@screeneffect{"y":3,"type":"shake","time":250,"x":3}
+@@soundfade{"time":1500,"volume":0,"target":"Ireru_1"}
+@@image{"file":"bad_ev107_as04_ivan_009_02.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_4045.mp3","target":"message"}
+	«Погоди, Иван, погоди… А, а-ах!.. А!..»
+
+//;合体
+@@message{"target":"message"}
+	Туго, со скрипом он разом входит
+	туда, куда пальцы не доставали.
+
+@@message{"target":"message"}
+	Пальцы на ногах хватают воздух.
+	Там, где Иван, всё так и горит…
+
+@@message{"label":"Джан","voiceFile":"gian_4046.mp3","target":"message"}
+	«Больно… Грубиян… Хоть бы раз сперва
+	довёл меня до того, чтоб я весь растаял…»
+
+@@message{"target":"message"}
+	У Ивана это в порядке вещей. Привык я,
+	не привык — а больно всё равно больно.
+
+@@image{"file":"bad_ev107_as04_ivan_009_01.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Иван","voiceFile":"ivan_0735.mp3","target":"message"}
+	«Прости… Но щас же… станет хорошо».
+
+//;揺さぶられる
+@@se{"playCount":0,"ambient":false,"id":"Ugoku_1","volume":1,"file":"SE_Eros_0011.mp3"}
+@@screeneffect{"y":3,"type":"shake","time":250,"x":3}
+@@image{"file":"bad_ev107_as04_ivan_009_04.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_4047.mp3","target":"message"}
+	«Да что… Нет… А-ах! М-м! А!..»
+
+@@soundfade{"time":1000,"volume":0.5,"target":"Ugoku_1"}
+@@message{"target":"message"}
+	Первый заход уже позади, и теперь
+	Ивана хватает чуть подольше обычного.
+
+@@message{"target":"message"}
+	Меня трясёт под ним,
+	он без конца теребит мне соски,
+	а то вдруг вспомнит — и поцелует.
+
+@@message{"target":"message"}
+	Его вкус смешивается во рту
+	со свежей слюной, и меня накрывает:
+	заводимся оба, как звери.
+
+@@image{"file":"bad_ev107_as04_ivan_009_03.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Иван","voiceFile":"ivan_0736.mp3","target":"message"}
+	«Обалдеть, всё так… обхватывает…
+	Какой же ты пошляк…»
+
+@@message{"label":"Джан","voiceFile":"gian_4048.mp3","target":"message"}
+	«Не останавливайся… Я сейчас… уже почти!..»
+
+@@message{"target":"message"}
+	Двигаю бёдрами, трусь о его твёрдый
+	живот. А его стискиваю внутри
+	так, что ему не поздоровится.
+
+@@image{"file":"bad_ev107_as04_ivan_009_04.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Иван","voiceFile":"ivan_0736_1.mp3","target":"message"}
+	«А… Всё… Щас, щас кончу…»
+
+@@image{"file":"bad_ev107_as04_ivan_009_02.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_4050.mp3","target":"message"}
+	«И я, я тоже… А-а-ах!..»
+
+@@soundfade{"time":500,"volume":0,"target":"Ugoku_1"}
+@@colorflush{"color":4060086271,"time":100,"postTime":250,"preTime":150}
+@@image{"file":"bad_ev107_as04_ivan_009_05.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@wait{"force":false,"time":200}
+@@colorflush{"color":4060086271,"time":100,"postTime":500,"preTime":150}
+@@se{"playCount":0,"ambient":false,"id":"DASU_2","volume":1,"file":"SE_Eros_0024.mp3"}
+@@wait{"force":false,"time":250}
+@@message{"target":"message"}
+	Я успеваю чуть раньше. Сладкая дрожь
+	разом хлещет через край — живот,
+	бёдра, а с ними почему-то руки, грудь…
+
+@@soundfade{"time":1500,"volume":0,"target":"DASU_2"}
+	Всё поджимается, и меня накрывает.
+	Иван тоже вздрагивает внутри…
+
+@@message{"label":"Джан","voiceFile":"gian_4051.mp3","target":"message"}
+	«А-ах, хорошо… С ума сойти… Иван!..»
+
+@@message{"target":"message"}
+	Ох… Чёрт, до чего хорошо…
+
+@@message{"target":"message"}
+	Вцепляюсь в него, пережидая
+	невыразимую дрожь во всём теле.
+
+@@message{"target":"message"}
+	А-ах, просто нет слов…
+
+@@message{"label":"Иван","voiceFile":"ivan_0737.mp3","target":"message"}
+	«Джан, эй, не сжимай… А-ах… Хорошо…»
+
+@@message{"target":"message"}
+	Иван тоже крепко обнимает
+	меня — видно, и он весь растаял.
+
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	Мы оба взмокли с головы до ног.
+	Дыхание понемногу успокаивается.
+
+@@message{"target":"message"}
+	А-ах… Всё-таки секс — хорошая штука…
+
+@@message{"label":"Иван","voiceFile":"ivan_0738.mp3","target":"message"}
+	«Эй, слышь, не засыпай так!»
+
+@@message{"label":"Джан","voiceFile":"gian_4052.mp3","target":"message"}
+	«М-м… Осторожнее вынимай,
+	а-ах… М-м… Спать хочу…»
+
+@@message{"label":"Иван","voiceFile":"ivan_0739.mp3","target":"message"}
+	«Чего ты обмяк, эй?»
+
+@@message{"label":"Джан","voiceFile":"gian_4053.mp3","target":"message"}
+	«Угу, славно было… Дальше… ты сам…»
+
+@@message{"label":"Иван","voiceFile":"ivan_0740.mp3","target":"message"}
+	«Не спи, говорю, Джан… Джан!..»
+
+@@message{"target":"message"}
+	Кто бы говорил. У самого-то рука
+	так и лежит у меня на спине.
+
+@@message{"target":"message"}
+	Утром пожалеем и точно
+	поругаемся, кому первому в душ.
+	Чего доброго, ещё и живот прихватит.
+
+@@message{"target":"message"}
+	Всё это я знаю по опыту. Но перед таким
+	покоем и сладкой ленью ничто не устоит.
+
+@@message{"target":"message"}
+	Липкие с ног до головы,
+	мы сплетаемся руками и ногами…
+	и незаметно проваливаемся в вязкий сон.
+
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1500,"pattern":"amf05_circle01.png"}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}

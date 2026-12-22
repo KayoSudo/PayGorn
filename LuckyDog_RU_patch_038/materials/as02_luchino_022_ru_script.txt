@@ -1,0 +1,321 @@
+//シーンID[ as02_luchino_022 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+//;暗闇
+
+@@se{"id":"Phone_Bell1","volume":0.8,"file":"SE_Electric_0013.mp3","ambient":true,"playCount":0}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@message{"target":"message"}
+	В темноте… трещит телефон.
+
+//;ＳＥ　電話に出る
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"id":"Juwaki1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Juwaki1"}
+@@message{"faceFile":"01_fa_gian_1_2_3_5_5_0_0.png","label":"Джан","voiceFile":"gian_3482.mp3","target":"message"}
+	«…Что такое?..»
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@message{"faceFile":"01_fa_gian_4_2_2_0_5_1_0_0.png","label":"Джан","voiceFile":"gian_3483.mp3","target":"message"}
+	«Что? В вестибюле?.. Нет, погодите.
+	Сейчас спущусь, сам… с ним поговорю».
+
+@@se{"id":"kinu_g","volume":1,"file":"SE_LF_0013.mp3","ambient":false,"playCount":0}
+	Выслушав охрану, торопливо вылезаю из
+	постели. Поручить это другим не хочется.
+
+@@message{"target":"message"}
+	Подумать только, какое имя они назвали.
+	Лейтенант полиции Штрайф.
+
+@@soundfade{"target":"kinu_g","volume":0}
+//;ロビー
+
+@@image{"y":-14,"file":"BG03_15_03.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	Он стоит в углу вестибюля в своём
+	пальто, окружённый моей охраной.
+	И ничуть не волнуется.
+
+@@message{"target":"message"}
+	Подхожу к нему…
+
+@@message{"faceFile":"01_fa_gian_2_1_10_0_0_0_0.png","label":"Джан","voiceFile":"gian_3484.mp3","target":"message"}
+	«Лейтенант Штрайф? Что вам нужно?
+	Лукино сегодня здесь нет…»
+
+@@message{"faceFile":"24_fa_streiff_0_0_0_0_0_0.png","label":"Штрайф","voiceFile":"streiff_0063.mp3","target":"message"}
+	«…Да, я приехал поговорить с вами».
+
+@@message{"target":"message"}
+	Не с Лукино, а со мной? И он с самого
+	начала знал, что Лукино тут нет?..
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_4_0_0_0.png","label":"Джан","voiceFile":"gian_3485.mp3","target":"message"}
+	«Вы что, с Лукино уже…»
+
+@@message{"faceFile":"24_fa_streiff_0_0_0_1_0_0.png","label":"Штрайф","voiceFile":"streiff_0064.mp3","target":"message"}
+	«Уйдя из больницы, Грегоретти провёл
+	день на могиле жены и дочери».
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_5_0_0.png","label":"Джан","voiceFile":"gian_3486.mp3","target":"message"}
+	«А-а, вот… как…»
+
+@@message{"faceFile":"24_fa_streiff_0_0_2_1_0_0.png","label":"Штрайф","voiceFile":"streiff_0065.mp3","target":"message"}
+	«Да…»
+
+@@message{"target":"message"}
+	…Так я и знал. Эта мысль мелькает
+	в голове. Спрашивать, откуда ему это
+	известно, нет ни сил, ни желания.
+
+@@message{"target":"message"}
+	Ведь я сегодня и сам догадывался, где он.
+	Догадывался и нарочно туда не ехал…
+
+@@message{"target":"message"}
+	Просто надо было, чтобы
+	это сказал кто-то другой.
+
+@@message{"faceFile":"01_fa_gian_1_1_3_1_5_0_0.png","label":"Джан","voiceFile":"gian_3487.mp3","target":"message"}
+	«А Лукино… Нет, ничего».
+
+@@message{"target":"message"}
+	Он цел и делает то, что сам решил.
+	Мне сказать нечего. Разве что отчитать
+	его как капо: ушёл, не предупредив.
+
+@@message{"target":"message"}
+	Увидел он ту газету, ту мерзкую статью…
+	и, наверное, пошёл к жене и дочке.
+	О чём-то с ними поговорить.
+
+@@message{"faceFile":"24_fa_streiff_0_0_0_1_0_0.png","label":"Штрайф","voiceFile":"streiff_0066.mp3","target":"message"}
+	«Можете попросить… чтобы нас оставили?
+	Мне надо кое-что сказать».
+
+@@message{"faceFile":"01_fa_gian_2_1_10_2_0_0_0.png","label":"Джан","voiceFile":"gian_3488.mp3","target":"message"}
+	«А?.. Хорошо».
+
+//;　時間経過のエフェクト
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png","reverse":false}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG03_15_03.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	Отсылаю охрану, и Штрайф
+	спокойно заговаривает.
+
+@@sound{"file":"BGM_bad17.mp3","volume":1}
+@@message{"faceFile":"24_fa_streiff_0_0_1_1_0_0.png","label":"Штрайф","voiceFile":"streiff_0067.mp3","target":"message"}
+	«Я полицейский. И не собираюсь прощать
+	преступников вроде вас и смотреть,
+	как вы здесь хозяйничаете…»
+
+@@message{"faceFile":"24_fa_streiff_0_0_0_1_0_0.png","label":"Штрайф","voiceFile":"streiff_0068.mp3","target":"message"}
+	«Да, когда-то я убил ни в чём не повинных
+	женщину и ребёнка… Но это не значит,
+	что я закрою глаза на преступления».
+
+@@message{"target":"message"}
+	Молча киваю.
+
+@@message{"target":"message"}
+	Утром, пока меня не выпускали,
+	я попросил Бернардо ещё раз показать
+	мне список наших людей в полиции.
+
+@@message{"target":"message"}
+	Как я и думал, Штрайфа в нём не было.
+	Он не продажный легавый, который
+	тянет из Лукино деньги и девочек.
+
+@@message{"target":"message"}
+	…И от этого мне стало чуть легче.
+	Значит, хотя бы этим Лукино не мучается.
+
+@@message{"faceFile":"24_fa_streiff_0_0_2_2_0_0.png","label":"Штрайф","voiceFile":"streiff_0069.mp3","target":"message"}
+	«Вы, мафия, преступники и дерьмо.
+	Но и мы, легавые, тоже дерьмо».
+
+@@message{"faceFile":"01_fa_gian_1_1_6_1_2_0_0.png","label":"Джан","voiceFile":"gian_3489.mp3","target":"message"}
+	«Ишь, сам признаёт. Хотя вы-то,
+	насколько я знаю, легавый из порядочных».
+
+@@message{"faceFile":"24_fa_streiff_0_0_1_1_0_0.png","label":"Штрайф","voiceFile":"streiff_0070.mp3","target":"message"}
+	«Нет легавых, которые не дерьмо.
+	Как нет и мафиози, которые не дерьмо».
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3490.mp3","target":"message"}
+	«Вот оно как…»
+
+@@message{"faceFile":"24_fa_streiff_0_0_1_1_0_0.png","label":"Штрайф","voiceFile":"streiff_0071.mp3","target":"message"}
+	«В жизни выбираешь не между золотом и дерьмом.
+	Приходится выбирать, какое дерьмо получше».
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_4_0_0_0.png","label":"Джан","voiceFile":"gian_3491.mp3","target":"message"}
+	«Да, вот тут я с вами, пожалуй, согласен».
+
+@@message{"faceFile":"24_fa_streiff_0_0_1_1_0_0.png","label":"Штрайф","voiceFile":"streiff_0072.mp3","target":"message"}
+	«Чем смотреть, как в Дайван хлынут GD и чикагские
+	гангстеры… я предпочту присматривать за дерьмом
+	под названием CR:5 и держать его в узде».
+
+@@message{"faceFile":"24_fa_streiff_0_0_0_1_0_0.png","label":"Штрайф","voiceFile":"streiff_0073.mp3","target":"message"}
+	«Я считаю, что сейчас так лучше для Дайвана».
+
+@@message{"faceFile":"01_fa_gian_1_1_7_1_5_0_0.png","label":"Джан","voiceFile":"gian_3492.mp3","target":"message"}
+	«Может, и мы этого горячо желаем.
+	И не только сейчас. Пока CR:5 — это CR:5,
+	лучшего решения, по-моему, и не придумаешь».
+
+@@message{"target":"message"}
+	Мы хотим, чтобы Дайван процветал,
+	а не приходил в запустение.
+
+@@message{"target":"message"}
+	GD и чикагцам, которые думают
+	только о жатве, такое не под силу.
+
+//;ＤＯＩ＝ディーオーアイ
+@@message{"faceFile":"24_fa_streiff_0_2_2_1_0_0.png","label":"Штрайф","voiceFile":"streiff_0074.mp3","target":"message"}
+	«DOI намерен хватать всех подряд,
+	и чужих гангстеров, и CR:5. Им вообще
+	плевать, что станет с Дайваном».
+
+@@message{"faceFile":"01_fa_gian_2_1_10_2_0_0_0.png","label":"Джан","voiceFile":"gian_3493.mp3","target":"message"}
+	«DOI… Так вы приехали ко мне потому,
+	что они сегодня утром к нам вломились?..»
+
+@@message{"faceFile":"24_fa_streiff_0_0_1_1_0_0.png","label":"Штрайф","voiceFile":"streiff_0075.mp3","target":"message"}
+	«Дослушайте… Вы и сами знаете:
+	им нужны только громкие дела и почёт».
+
+@@message{"target":"message"}
+	Вспоминаю, как держался
+	сегодня утром Норман, этакий
+	избранный, и искренне киваю.
+
+@@message{"faceFile":"24_fa_streiff_0_0_0_1_0_0.png","label":"Штрайф","voiceFile":"streiff_0076.mp3","target":"message"}
+	«По крайней мере, я вилять перед DOI
+	хвостом не собираюсь. Я хочу одного:
+	чтобы Дайван стал хоть чуточку лучше».
+
+@@message{"faceFile":"01_fa_gian_1_1_1_1_0_0_0.png","label":"Джан","voiceFile":"gian_3494.mp3","target":"message"}
+	«А вот это… я приветствую от всей души,
+	господин полицейский. И как простой
+	житель Дайвана, и как капо CR:5…»
+
+@@message{"target":"message"}
+	Начинаю чувствовать к нему что-то
+	вроде… ну, пусть не во всём, но родства.
+
+@@message{"target":"message"}
+	Он тоже думает о Дайване…
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3495.mp3","target":"message"}
+	«И вы приехали сюда, только чтобы мне
+	это сказать?.. А сказать Лукино что, мало?»
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_5_0_0.png","label":"Джан","voiceFile":"gian_3496.mp3","target":"message"}
+	«А… он сегодня на кладбище…
+	ничего не говорил?»
+
+@@message{"faceFile":"24_fa_streiff_0_0_0_1_0_0.png","label":"Штрайф","voiceFile":"streiff_0077.mp3","target":"message"}
+	«Нет. Лично я с ним не встречался.
+	Только издалека убедился, что он там.
+	…Я приехал сюда, чтобы взглянуть на вас».
+
+@@message{"target":"message"}
+	То есть как это?..
+
+@@message{"faceFile":"24_fa_streiff_0_0_0_1_0_0.png","label":"Штрайф","voiceFile":"streiff_0078.mp3","target":"message"}
+	«Хотел ещё раз… как следует посмотреть
+	на второго босса, на Счастливого пса».
+
+@@message{"target":"message"}
+	Штрайф пристально вглядывается…
+	в меня, в Счастливого пса.
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_3497.mp3","target":"message"}
+	«На меня? Зачем?..»
+
+@@message{"faceFile":"24_fa_streiff_0_0_2_1_0_0.png","label":"Штрайф","voiceFile":"streiff_0079.mp3","target":"message"}
+	«После того случая, после моей
+	ошибки, четыре года назад…»
+
+@@message{"faceFile":"24_fa_streiff_0_0_2_1_0_0.png","label":"Штрайф","voiceFile":"streiff_0080.mp3","target":"message"}
+	«…я просил Грегоретти об одном.
+	Вину мне не искупить, я знаю, но пусть он хоть
+	раз позволит мне попросить прощения…»
+
+@@message{"target":"message"}
+	Попросить прощения за то,
+	что по ошибке убил его жену и дочь?..
+
+@@message{"faceFile":"24_fa_streiff_0_0_0_0_0_0.png","label":"Штрайф","voiceFile":"streiff_0081.mp3","target":"message"}
+	«А встречаться со мной он начал только
+	после того, как вторым боссом стали вы».
+
+@@message{"target":"message"}
+	А?..
+
+@@message{"faceFile":"24_fa_streiff_0_0_2_0_0_0.png","label":"Штрайф","voiceFile":"streiff_0082.mp3","target":"message"}
+	«Грегоретти изменился…»
+
+@@message{"target":"message"}
+	Он говорит это, а мне и ответить нечего.
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_2_0_0.png","label":"Джан","voiceFile":"gian_3498.mp3","target":"message"}
+	«Этого я… не знал…»
+
+//;ジャンが知っていたかどうかはどうでもいい、興味なさげ
+@@message{"faceFile":"24_fa_streiff_0_0_1_0_0_0.png","label":"Штрайф","voiceFile":"streiff_0083.mp3","target":"message"}
+	«Вот как».
+
+@@message{"target":"message"}
+	Штрайф безразлично кивает.
+
+@@message{"target":"message"}
+	Втайне Лукино человек ранимый,
+	но на людях он всегда
+	уверен в себе и невозмутим…
+
+@@message{"target":"message"}
+	В чём он изменился, я понять не мог.
+
+@@message{"target":"message"}
+	Неужели я, сам того не зная,
+	на него повлиял?..
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3499.mp3","target":"message"}
+	«И вы приехали только
+	за тем, чтобы это сказать?»
+
+@@message{"faceFile":"24_fa_streiff_0_0_1_0_0_0.png","label":"Штрайф","voiceFile":"streiff_0084.mp3","target":"message"}
+	«Я же сказал: приехал посмотреть на вас».
+
+@@message{"target":"message"}
+	Он переводит взгляд на выход,
+	давая понять, что уходит.
+
+@@message{"faceFile":"24_fa_streiff_0_0_2_1_0_0.png","label":"Штрайф","voiceFile":"streiff_0085.mp3","target":"message"}
+	«Впрочем, встречаться-то он встречается…
+	а попросить прощения так и не позволил».
+
+@@soundfade{"time":3000,"volume":0}
+@@se{"id":"Step1","volume":1,"file":"SE_S181-48.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":2000,"volume":0,"target":"Step1"}
+	Добавив это напоследок,
+	Штрайф исчезает из вестибюля.
+
+// →[as02_luchino_023:]
+@@sestop{}
+// END

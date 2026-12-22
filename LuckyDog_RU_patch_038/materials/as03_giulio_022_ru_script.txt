@@ -1,0 +1,282 @@
+//シーンID[ as03_giulio_022 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@wait{"time":750,"force":false}
+@@sound{"file":"BGM_22.mp3","volume":1}
+//;＃シーン１７　本部のベルナルドに直電話するジャン　勝負開始
+//;背景　デイバン　ＣＲ：５本部外観　正面ゲートなど　朝　日中
+@@image{"y":-14,"file":"BG10_01_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@message{"target":"message"}
+	Холмы к западу от Дайвана. Главная
+	контора DSP… штаб CR:5 всё ещё окружён.
+
+//;背景　本部内部　ベルナルドの電話部屋
+//;SE:電話のベル　汎用　～公衆電話からかかってくる部下連絡用
+
+@@se{"id":"Phone_Bell1","volume":0.7,"file":"SE_Electric_0013.mp3","ambient":true,"playCount":0}
+@@image{"y":-14,"file":"BG10_06_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	Звонит телефон…
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0847.mp3","target":"message"}
+	«…М?..»
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«Это же…»
+
+@@message{"target":"message"}
+	В самой глубине штаба,
+	в кабинете Бернардо, все
+	разом оборачиваются на звук…
+
+@@message{"target":"message"}
+	Звонит один из целого ряда аппаратов.
+
+@@message{"target":"message"}
+	Тот, на который звонят только
+	из телефонов-автоматов…
+
+@@message{"target":"message"}
+	Сейчас, посреди осады и прослушки,
+	он звонить не должен. А он звонит.
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«Кто-то из мелких, кто
+	не знает, что у нас творится?..
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	Заместитель звонил бы по радио… Да и
+	советники к автомату уж точно не пойдут».
+
+@@message{"target":"message"}
+	«Не отвечать?» — спрашивает
+	взгляд подчинённого.
+
+@@message{"target":"message"}
+	Телефон успевает позвонить ещё
+	дважды, пока Бернардо думает…
+	И доверяется чутью.
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0848.mp3","target":"message"}
+	«Дай сюда. Я отвечу».
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«Д-да… Только осторожнее.
+	Нас наверняка слушают…»
+
+@@message{"target":"message"}
+	«Знаю». Невыспавшийся,
+	хмурый Бернардо берёт трубку
+	надрывающегося телефона.
+
+@@soundfade{"time":250,"volume":0,"target":"Phone_Bell1"}
+@@se{"id":"JUWAKI_1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"JUWAKI_1"}
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_4_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0849.mp3","target":"message"}
+	«…»
+
+@@soundfade{"time":1500,"volume":0}
+	Сперва он молчит, только
+	прижимает трубку к уху. И слышит…
+
+//;↓ここのジャンさん、電話の向こう　ウェイウェイは中国語のもしもし
+//01_fa_gian_1_1_7_5_0_0_0.png
+@@message{"label":"Джан","voiceFile":"gian_3885_phone.mp3","target":"message"}
+	«А-а. Алло! Вэй, вэй?»
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_1_6_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0850.mp3","target":"message"}
+	«…!! Что?!».
+
+//;SE:ガタッ
+
+@@se{"id":"TATSU_1","volume":1,"file":"SE_LF_0015.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"03_st_bernardo_after_003.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@screeneffect{"type":"shake","y":8,"time":250,"x":8}
+@@soundfade{"time":500,"volume":0,"target":"TATSU_1"}
+	Первый капо вскакивает,
+	сжимая трубку. Все в комнате
+	вздрагивают и смотрят на него…
+
+@@message{"faceFile":"03_fa_bernardo_4_2_1_3_0_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0851.mp3","target":"message"}
+	«Джан?! Это ты, Джан?!».
+
+@@message{"label":"Джан","voiceFile":"gian_3886_phone.mp3","target":"message"}
+	«С добрым утром, дядюшка Бернардо…
+	Прости, что так долго не звонил.
+	Переживал, наверное? Мне правда стыдно».
+
+@@message{"faceFile":"03_fa_bernardo_3_1_8_0_5_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0852.mp3","target":"message"}
+	«Нет, что ты… Джан, главное, что ты цел… А!
+	Стой. Плохо, этот телефон!.. Штаб сейчас…»
+
+//;場面切り替え　ジャンさん視点へ
+//;背景　幹線道路のガソリンスタンド　公衆電話　日中
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@sound{"file":"BGM_13.mp3","volume":1}
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf03_slant01_lt.png","reverse":false}
+	Эх, Бернардо и впрямь
+	переполошился… Оно и понятно.
+	Прости, вечно я творю невесть что.
+
+@@image{"y":-14,"file":"BG03_64_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf01_vertical01.png","reverse":true}
+	Мы… мы с Джулио выехали
+	из леса и гоним на восток.
+	Прямиком в Дайван. И по дороге…
+
+@@message{"target":"message"}
+	…заправляемся. А я скармливаю
+	автомату пятицентовики
+	и звоню в Дайван, в штаб CR:5.
+
+@@message{"target":"message"}
+	По номеру, который звонит
+	прямо в комнате Бернардо.
+
+//;↓盗聴上等　敵に位置を教えています
+@@message{"faceFile":"01_fa_gian_1_1_1_1_0_0_0.png","label":"Джан","voiceFile":"gian_3887.mp3","target":"message"}
+	«Я-то? Да так, миль тридцать к западу от Дайвана, на
+	восемнадцатой дороге, что ли. Звоню тут с заправки».
+
+@@message{"faceFile":"01_fa_gian_1_1_1_5_0_0_0.png","label":"Джан","voiceFile":"gian_3888.mp3","target":"message"}
+	«А, да, Джулио тоже тут. Оба живы-здоровы…
+	Эх, давненько мы так не отдыхали».
+
+//03_fa_bernardo_3_1_8_1_4_1_0_0_0.png
+@@message{"label":"Бернардо","voiceFile":"bernardo_0853_phone.mp3","target":"message"}
+	«…!! А, а-а?!. Плохо, Джан… Сейчас
+	же клади трубку!.. Нас слушают, слушают…»
+
+@@message{"faceFile":"01_fa_gian_1_1_4_0_0_0_0.png","label":"Джан","voiceFile":"gian_3889.mp3","target":"message"}
+	«Знаю».
+
+@@message{"target":"message"}
+	Говорю это Бернардо. И так,
+	чтобы хорошенько расслышали и те,
+	другие, на том конце провода.
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3890.mp3","target":"message"}
+	«Мы с Джулио сейчас рванём по шоссе в Дайван.
+	Дорога номер восемнадцать… К полудню будем».
+
+//03_fa_bernardo_3_1_8_1_6_1_0_0_0.png
+@@message{"label":"Бернардо","voiceFile":"bernardo_0854_phone.mp3","target":"message"}
+	«Э-эй… Джан?..»
+
+@@message{"faceFile":"01_fa_gian_3_1_0_0_7_0_0.png","label":"Джан","voiceFile":"gian_3891.mp3","target":"message"}
+	«Вот было бы здорово, если б деды ещё не уехали.
+	Хотя я сам их продинамил, нечего капризничать».
+
+//;↓もう盗聴をすっ飛ばして、警報を……
+//03_fa_bernardo_3_1_6_0_4_1_0_0_0.png
+@@message{"label":"Бернардо","voiceFile":"bernardo_0855_phone.mp3","target":"message"}
+	«Джан!.. Нельзя, не вздумай!.. Штаб окружён!..
+	Мы не сможем вам помочь, это слишком опасно!..»
+
+//03_fa_bernardo_3_1_7_0_1_1_0_0_0.png
+@@message{"label":"Бернардо","voiceFile":"bernardo_0856_phone.mp3","target":"message"}
+	«А о сделке… не думай. С ними говорит
+	консильери Алессандро, их честь не задета…»
+
+@@message{"faceFile":"01_fa_gian_1_1_10_6_3_0_0.png","label":"Джан","voiceFile":"gian_3892.mp3","target":"message"}
+	«Йо-хо! Везучий я всё-таки. Деды, значит, ещё в
+	Дайване! Надо скорей ехать, вертеть ими, крутить…»
+
+//03_fa_bernardo_3_1_6_1_4_1_0_0_0.png
+@@message{"label":"Бернардо","voiceFile":"bernardo_0857_phone.mp3","target":"message"}
+	«Джан!.. Стой, беги оттуда!..»
+
+@@message{"faceFile":"01_fa_gian_3_1_0_2_5_0_0.png","label":"Джан","voiceFile":"gian_3893.mp3","target":"message"}
+	«Прости, Бернардо. Вечно со мной одни тревоги
+	да хлопоты. Но… я решил. Я больше не бегу».
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_3_0_0.png","label":"Джан","voiceFile":"gian_3894.mp3","target":"message"}
+	«Ты не бойся. Меня бережёт самый сильный на свете
+	ангел-хранитель… К полудню вернусь… До встречи».
+
+//03_fa_bernardo_3_1_1_1_1_1_0_0_0.png
+@@message{"label":"Бернардо","voiceFile":"bernardo_0858_phone.mp3","target":"message"}
+	«…Джан!.. Ты…»
+
+@@message{"faceFile":"01_fa_gian_1_1_6_0_0_0_0.png","label":"Джан","voiceFile":"gian_3895.mp3","target":"message"}
+	«А, и ещё. Кхм».
+
+@@se{"id":"coin1","volume":1,"file":"SE_A6_19528.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1000,"volume":0,"target":"coin1"}
+	Скармливаю телефону ещё пять центов.
+	Нарочито откашливаюсь и…
+
+@@screeneffect{"type":"shake","y":12,"time":150,"x":12}
+//;↓ここから盗聴相手に
+@@message{"faceFile":"01_fa_gian_3_1_6_2_5_0_0.png","label":"Джан","voiceFile":"gian_3896.mp3","target":"message"}
+	«Эй, вы!! Подслушиватели, извращенцы
+	чёртовы! Думаете, я не знаю, что вы там
+	засели и на нас наяриваете?! Козлы!»
+
+@@message{"faceFile":"01_fa_gian_3_1_6_2_5_0_0.png","label":"Джан","voiceFile":"gian_3897.mp3","target":"message"}
+	«Уж не знаю, Бюро вы или кто!
+	Без ордера так стараться, вот молодцы!
+	А вам нас не поймать! Просрались — и спать!»
+
+@@message{"faceFile":"01_fa_gian_2_1_8_0_7_0_0.png","label":"Джан","voiceFile":"gian_3898.mp3","target":"message"}
+	«А! Слышали, что я сейчас сказал?! Живо передайте
+	дружкам! И чмокните их там на прощание…»
+
+@@message{"faceFile":"01_fa_gian_1_1_11_6_0_0_0.png","label":"Джан","voiceFile":"gian_3899.mp3","target":"message"}
+	«У меня всё».
+
+//;SE:ガチャン
+
+@@se{"id":"JUWAKI_2","volume":1,"file":"SE_A6_14397.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"JUWAKI_2"}
+	Как раз. Ни одной монетки обратно
+	не выпало. Вешаю трубку… Подъезжает
+	Джулио на мотоцикле и кивает.
+
+@@image{"y":-14,"file":"05_st_giulio_after_001.png","flipX":false,"target":"image1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_4_0_0_0.png","label":"Джулио","voiceFile":"giulio_0629.mp3","target":"message"}
+	«Едем, Джан. День будний, в это время
+	на шоссе свободно, других машин мало».
+
+//;エッチェレンテ:エクセレント　に相当。
+@@message{"faceFile":"01_fa_gian_3_1_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_3900.mp3","target":"message"}
+	«Эччеленте… Ну, на тебя вся надежда, Джулио».
+
+@@message{"faceFile":"05_fa_giulio_2_1_0_0_4_0_0_0.png","label":"Джулио","voiceFile":"giulio_0630.mp3","target":"message"}
+	«Да!..»
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+//;SE:サイドカー発進
+
+@@se{"id":"BIKE_1","volume":1,"file":"SE_Vehicle_0013.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@soundfade{"time":2000,"volume":0,"target":"BIKE_1"}
+	И мы с Джулио мчимся по шоссе
+	на восток. Прямо туда, где нас
+	ждёт прекрасный Дайван.
+
+//;シーン切り替え
+// →[as03_giulio_023:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

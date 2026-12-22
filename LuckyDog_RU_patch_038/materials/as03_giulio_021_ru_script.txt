@@ -1,0 +1,374 @@
+//シーンID[ as03_giulio_021 ]
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+//;＃シーン１６　惨劇の場。デイバンへの帰還を決めるジャンとジュリオ
+//;背景　青空　白い雲　明るい日中
+//;SE:走っているサイドカー　エンジンブレーキ　ブレーキ　停車
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+	Дурное предчувствие появилось
+	ещё раньше, чем мы доехали.
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_4_1_0_0.png","label":"Джулио","voiceFile":"giulio_0609.mp3","target":"message"}
+	«…Джан…»
+
+@@message{"target":"message"}
+	Джулио останавливает мотоцикл.
+	Острый взгляд его прикован к тому,
+	что впереди… Тут уж и я заметил.
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_1_0.png","label":"Джан","voiceFile":"gian_3864.mp3","target":"message"}
+	«…Ага. Воняет…»
+
+@@message{"target":"message"}
+	Лес был светлый, мирный,
+	с широких полей тянул ветер,
+	от запаха которого клонило в сон…
+
+@@message{"target":"message"}
+	А теперь в этом воздухе такая
+	вонь, что вздрагиваешь.
+
+@@image{"y":-14,"file":"BG00_02_red.png","flipX":false,"target":"back"}
+@@alphamask{"duration":1000,"systemAreaVisible":false,"pattern":"frame.png","reverse":false}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"frame.png","reverse":false}
+	Это огонь… вернее, то, что остаётся после
+	его пира. Приглушив мотор, медленно
+	катим вперёд, и перед нами появляется…
+
+//;背景　焼け落ちている建物　～街の中の残骸などの一部でも
+@@se{"id":"Step1","volume":1,"file":"SE_Footstep_0047.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@se{"id":"hora-","volume":0.5,"file":"SE_DSSE0047.mp3","ambient":false,"playCount":0}
+@@image{"file":"BG00_03_red_and_black.png","flipX":false,"alpha":0.5,"target":"EFF1","y":-14}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"Step1"}
+@@message{"faceFile":"01_fa_gian_2_1_9_1_7_2_0.png","label":"Джан","voiceFile":"gian_3865.mp3","target":"message"}
+	«…! Что ж это такое…»
+
+@@message{"target":"message"}
+	…большой крестьянский дом. Точнее,
+	то, что осталось от него после пожара.
+
+@@message{"target":"message"}
+	Джулио достаёт из чехла
+	винтовку, оглядывается
+	несколько секунд… и убирает её.
+
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_2.png","label":"Джулио","voiceFile":"giulio_0610.mp3","target":"message"}
+	«…Никого. А там, на пепелище…
+	наверное, трупы, и не один».
+
+@@message{"target":"message"}
+	Вылезаю из коляски… на мягкую траву.
+
+@@message{"target":"message"}
+	Вчера мы удирали от того
+	проклятого самолёта по узким
+	лесным просёлкам и тропам…
+
+@@message{"target":"message"}
+	…и видели среди леса поляны,
+	широкие поля, луга, деревни и фермы.
+
+@@message{"target":"message"}
+	Думали, что там найдём припасы,
+	а повезёт, так и телефон.
+
+@@message{"target":"message"}
+	Вот мы и заехали на вчерашнюю ферму.
+	Купить воды и еды, а если найдётся,
+	то и бензина, и позвонить…
+
+@@message{"target":"message"}
+	И вот что оказалось перед нами: следы
+	бойни. Дом явно… кто-то разграбил,
+	а потом поджёг. Остались одни головешки.
+
+@@message{"faceFile":"05_fa_giulio_5_1_0_0_1_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0611.mp3","target":"message"}
+	«…Джан, смотрите…»
+
+@@message{"target":"message"}
+	Джулио тихо показывает рукой.
+	На скошенном лугу несколько
+	длинных полос взрытой земли.
+
+@@message{"target":"message"}
+	Они тянутся ярдов
+	на двести и обрываются.
+
+@@message{"target":"message"}
+	С краю валяются две брошенные
+	бочки… Секунды через три
+	я понимаю, что тут было.
+
+@@message{"faceFile":"01_fa_gian_3_1_5_0_5_1_0.png","label":"Джан","voiceFile":"gian_3866.mp3","target":"message"}
+	«Самолёт!.. К… Fanculo…»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_1_1_0_0.png","label":"Джулио","voiceFile":"giulio_0612.mp3","target":"message"}
+	«Видимо, сели на этот луг… Искали
+	нас и вломились в дом… А там нашли
+	бензин для трактора, забрали его…»
+
+@@message{"faceFile":"01_fa_gian_1_1_8_3_4_1_0.png","label":"Джан","voiceFile":"gian_3867.mp3","target":"message"}
+	«…С-сволочи!.. Много ли у крестьян того бензина?
+	Этой гадине в брюхо и то на один глоток!»
+
+@@message{"faceFile":"01_fa_gian_4_1_4_2_1_1_0_0.png","label":"Джан","voiceFile":"gian_3868.mp3","target":"message"}
+	«Мрази!.. Это вам не вестерн! Такое творить,
+	да от вас любой бандит отшатнётся!..»
+
+@@message{"target":"message"}
+	…Это из-за нас?..
+
+@@message{"target":"message"}
+	Меня будто придавило… Не сразу
+	замечаю на плече руку Джулио.
+
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_2.png","label":"Джулио","voiceFile":"giulio_0613.mp3","target":"message"}
+	«Джан… Вы в этом… не виноваты…»
+
+@@message{"target":"message"}
+	Чёрт. Его забота, его участие попадают
+	прямо в цель. И от этого всё во мне
+	путается, будто я ещё и злюсь.
+
+@@message{"faceFile":"01_fa_gian_1_1_9_3_4_1_0.png","label":"Джан","voiceFile":"gian_3869.mp3","target":"message"}
+	«Если бы я… тогда вернулся в Дайван…»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_4_1_0_0.png","label":"Джулио","voiceFile":"giulio_0614.mp3","target":"message"}
+	«Тогда они напали бы на нас… посреди
+	Дайвана. И было бы ещё страшнее…»
+
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_2.png","label":"Джулио","voiceFile":"giulio_0615.mp3","target":"message"}
+	«Вернёмся… в лес. Бензин и вода у нас ещё
+	есть… А здесь они опять могут прилететь…»
+
+@@message{"target":"message"}
+	Джулио прав на все сто. Но…
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_5_1_0.png","label":"Джан","voiceFile":"gian_3870.mp3","target":"message"}
+	«…Прости, Джулио. Отгони пока мотоцикл в лес.
+	А я… гляну, вдруг кто выжил или ранен».
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_2_0_0_0.png","label":"Джулио","voiceFile":"giulio_0616.mp3","target":"message"}
+	«…Джан…»
+
+@@se{"id":"GianStep1","volume":1,"file":"SE_Footstep_0033.mp3","ambient":true,"playCount":0}
+	Встревоженный голос Джулио летит
+	мне вслед, но я иду к пепелищу…
+
+@@message{"target":"message"}
+	Когда это случилось, вчера
+	вечером или нынче утром?
+
+@@soundfade{"time":2500,"volume":0,"target":"GianStep1"}
+	От углей ещё валит горячий дым,
+	и пахнет горелой человечиной,
+	ни с чем не спутаешь…
+
+@@message{"target":"message"}
+	Давлю тошноту и обхожу дом, к сараю.
+
+@@message{"target":"message"}
+	Сарай не сгорел, но и там ни души…
+	Только в глубине, за трактором и
+	инвентарём… там, где лежало сухое сено…
+
+@@message{"faceFile":"01_fa_gian_3_1_5_0_5_1_0.png","label":"Джан","voiceFile":"gian_3871.mp3","target":"message"}
+	«…! Господи… Чёрт! Stronzo!»
+
+@@image{"y":-14,"file":"BG00_03_red_and_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":1000,"systemAreaVisible":false,"pattern":"amf01_vertical03_blood.png","reverse":false}
+	…женские ноги, до жути белые,
+	а вокруг почерневшая кровь…
+	и рой мух. Вот и всё, что я нашёл.
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":1000,"systemAreaVisible":false,"pattern":"amf01_vertical03_blood.png","reverse":false}
+@@soundfade{"target":"hora-","volume":0}
+@@wait{"time":500,"force":false}
+//;背景　森の中　小道　少し暗め
+//;SE:歩いてくる足音
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@image{"y":-14,"file":"BG04_05_01.png","flipX":false,"target":"back"}
+@@image{"y":-14,"file":"05_st_giulio_after_003.png","flipX":false,"target":"image1"}
+@@alphamask{"duration":1000,"systemAreaVisible":false,"pattern":"amf03_slant01_lt.png","reverse":true}
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_2_0_0_0.png","label":"Джулио","voiceFile":"giulio_0617.mp3","target":"message"}
+	«…Джан…»
+
+@@message{"faceFile":"01_fa_gian_1_1_3_3_6_1_0.png","label":"Джан","voiceFile":"gian_3872.mp3","target":"message"}
+	«…Прости. Только время зря потратил…»
+
+@@se{"id":"NORU_1","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG04_05_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"NORU_1"}
+	Собственное тело тянет к земле, противно.
+
+@@message{"target":"message"}
+	Возвращаюсь в лес и заползаю
+	в коляску, как призрак, который
+	сам ложится обратно в могилу.
+
+@@message{"target":"message"}
+	Мы долго молчим оба…
+	Рядом Джулио поник, так ему
+	за меня тревожно. Я это чувствую.
+
+//;演出SE　森の中　木立が風に揺れ　小鳥　のどか
+
+@@se{"id":"WIND_1","volume":0.3,"file":"SE_A3_01006.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":1000,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"WIND_1"}
+	Наконец я выдавливаю из себя:
+
+@@message{"faceFile":"01_fa_gian_1_1_3_1_5_0_0.png","label":"Джан","voiceFile":"gian_3873.mp3","target":"message"}
+	«…Прости, Джулио. Сегодня… какой день?»
+
+@@message{"faceFile":"05_fa_giulio_3_1_1_0_1_0_0.png","label":"Джулио","voiceFile":"giulio_0618.mp3","target":"message"}
+	«…Да. Уже пятница, утро.
+	Времени ещё нет и восьми…»
+
+@@message{"target":"message"}
+	«Ясно», — отвечаю я. Время я мог бы
+	посмотреть и на своих часах. Но спросил у
+	него и, спрашивая, прислушивался к себе.
+
+@@message{"faceFile":"01_fa_gian_1_1_4_3_0_1_0.png","label":"Джан","voiceFile":"gian_3874.mp3","target":"message"}
+	«Еврейские господа с дедом Бенджамином…
+	небось разозлились до белого
+	каления и уехали уже из Дайвана?»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_3_0_0_0.png","label":"Джулио","voiceFile":"giulio_0619.mp3","target":"message"}
+	«Пока неизвестно… Беретто объяснил им,
+	что случилось. Может быть, несколько дней…
+	до сегодня они ещё подождут».
+
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_2.png","label":"Джулио","voiceFile":"giulio_0620.mp3","target":"message"}
+	«Но только до сегодня, до пятницы.
+	Завтра суббота, у них святой день… Мистер
+	Бенджамин — раввин, для него это нерушимо…»
+
+@@message{"faceFile":"01_fa_gian_1_1_3_0_5_0_0.png","label":"Джан","voiceFile":"gian_3875.mp3","target":"message"}
+	«Понятно…»
+
+@@message{"target":"message"}
+	Отвечаю, не поднимая головы… А потом…
+
+@@message{"faceFile":"01_fa_gian_1_1_3_1_5_0_0.png","label":"Джан","voiceFile":"gian_3876.mp3","target":"message"}
+	«Слушай, Джулио…»
+
+//;↓もうジャンさんのハラを察しつつ
+@@message{"faceFile":"05_fa_giulio_3_1_1_0_1_0_0.png","label":"Джулио","voiceFile":"giulio_0621.mp3","target":"message"}
+	«Да?»
+
+@@message{"faceFile":"01_fa_gian_1_1_3_3_0_0_0.png","label":"Джан","voiceFile":"gian_3877.mp3","target":"message"}
+	«До вчерашней ночи… я хотел днём прятаться,
+	а как стемнеет, уходить потихоньку на запад…»
+
+@@message{"faceFile":"01_fa_gian_1_1_4_3_0_0_0.png","label":"Джан","voiceFile":"gian_3878.mp3","target":"message"}
+	«Куда самолёт не достанет, хоть до самого
+	Иллинойса, и там переждать. А перед дедом
+	Бенджамином потом повиниться как положено…»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0622.mp3","target":"message"}
+	«Это… тоже неплохой ход. Такие европейские
+	машины далеко не летают… За Пенсильванию
+	они за нами, пожалуй, не сунутся».
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_0_0_0.png","label":"Джан","voiceFile":"gian_3879.mp3","target":"message"}
+	«Мы бы с тобой вдвоём ехали на запад,
+	ночевали у костра… А может, думаю,
+	взять да и бросить вообще всё…»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_2_0_0_0.png","label":"Джулио","voiceFile":"giulio_0623.mp3","target":"message"}
+	«…Джан…»
+
+//;SE:揺れるバイク
+
+@@se{"id":"OKIRU_1","volume":1,"file":"SE_LF_0013.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake","y":6,"time":250,"x":8}
+@@soundfade{"time":500,"volume":0,"target":"OKIRU_1"}
+	Рывком сажусь в коляске.
+
+@@sound{"file":"BGM_bad19.mp3","volume":1}
+@@message{"faceFile":"01_fa_gian_2_1_10_4_7_0_0.png","label":"Джан","voiceFile":"gian_3880.mp3","target":"message"}
+	«Но теперь передумал. Я возвращаюсь
+	в Дайван… После того, что я там увидел…»
+
+@@message{"faceFile":"01_fa_gian_3_1_5_0_5_0_0.png","label":"Джан","voiceFile":"gian_3881.mp3","target":"message"}
+	«Бегать от такой мрази?! Чтобы эти черви тасовали
+	карты моей жизни?! Да пошли они! Хрен им!»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_4_0_0_0.png","label":"Джулио","voiceFile":"giulio_0624.mp3","target":"message"}
+	«Понял».
+
+//;SE:サイドカー　エンジンかける　キック２回　そこから１発でかける
+
+@@message{"target":"message"}
+	Только это и говорит Джулио.
+	Несколько ударов по стартеру,
+	и большой мотор просыпается с рёвом.
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_0_0_0.png","label":"Джан","voiceFile":"gian_3882.mp3","target":"message"}
+	«…Прости, Джулио. Мечусь
+	туда-сюда, а ты за мной таскайся…»
+
+//;↓最後、想像したら怖くなった
+@@message{"faceFile":"05_fa_giulio_5_1_0_1_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0625.mp3","target":"message"}
+	«Куда вы, туда и я… Нет… Если
+	вы скажете мне не идти за вами, я…»
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_4_0_0_0.png","label":"Джан","voiceFile":"gian_3883.mp3","target":"message"}
+	«…Да не скажу я этого».
+
+@@message{"target":"message"}
+	Голос у меня чуть не срывается.
+	Чтобы скрыть слёзы, смеюсь.
+
+//;↓ストレート、ド直球　シリーズ締めくくり的な一言でお願いいたします
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3884.mp3","target":"message"}
+	«Джулио, я тебя люблю…»
+
+//;↓ステータス上昇
+@@message{"faceFile":"05_fa_giulio_2_1_0_0_2_0_0_0.png","label":"Джулио","voiceFile":"giulio_0626.mp3","target":"message"}
+	«…! Д… да! И я… вас!
+	Спасибо, Джан!.. Я… всегда…»
+
+//;↓最初、恥ずかしくて　愛　が言えなかった
+@@message{"faceFile":"05_fa_giulio_2_1_0_3_2_0_0_0.png","label":"Джулио","voiceFile":"giulio_0627.mp3","target":"message"}
+	«…любил вас!..»
+
+//;SE:クラッチ　１速　アクセルオン　走り出す
+
+@@se{"id":"bike1","volume":1,"file":"SE_Vehicle_0013.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@soundfade{"time":1500,"volume":0,"target":"bike1"}
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@message{"target":"message"}
+	Мотоцикл катит по лесной дороге и, роя
+	землю шинами, разворачивается… И мы
+	мчимся обратно, туда, откуда приехали.
+
+//;↓言った！言った（胸の中でずっと繰り返し）
+@@soundfade{"time":1500,"volume":0}
+@@message{"faceFile":"05_fa_giulio_2_1_2_0_3_0_0_0.png","label":"Джулио","voiceFile":"giulio_0628.mp3","target":"message"}
+	«…Я люблю вас!.. Всегда!!».
+
+//;SE:加速　走ってゆくサイドカー
+//;シーン切り替え
+// →[as03_giulio_022:]
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

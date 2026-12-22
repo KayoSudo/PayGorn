@@ -1,0 +1,327 @@
+//シーンID[ as01_bernardo_004 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;１日目の夜、幹部会議・夕食会にて……
+
+@@image{"file":"BG10_08_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@sound{"volume":1,"file":"BGM_08.mp3"}
+	Второй зал совещаний штаба.
+
+@@message{"target":"message"}
+	Каждый четверг вечером здесь ужин… он
+	же регулярная встреча капо и советников.
+
+//;ＳＥ　扉閉まる
+
+@@message{"target":"message"}
+	Последними входят папаша Алессандро
+	и Джулио. Прямо с Центрального вокзала.
+
+@@message{"faceFile":"34_fa_cavalli_0_1_0_0_0_0.png","label":"Кавалли","voiceFile":"cavalli_0045.mp3","target":"message"}
+	«Кажется, все в сборе».
+
+@@message{"target":"message"}
+	Жду, пока все сядут, и…
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_2920.mp3","target":"message"}
+	«Ну, тогда начинаем. Спасибо,
+	что пришли, хоть у всех дел по горло».
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_2921.mp3","target":"message"}
+	«И ещё… Папаша, Джулио, с возвращением
+	из Нью-Йорка. Хорошо, что всё обошлось
+	и вы целы. Сегодня отдыхайте».
+
+@@message{"target":"message"}
+	Вступительное слово капо,
+	как всегда, без церемоний.
+
+@@message{"faceFile":"13_fa_alex_0_1_0_0_0.png","label":"Алессандро","voiceFile":"alex_0115.mp3","target":"message"}
+	«О-о, ну, выпьем!»
+
+@@message{"faceFile":"05_fa_giulio_2_1_0_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0388.mp3","target":"message"}
+	«Да, Джан…»
+
+@@message{"target":"message"}
+	Официант быстро обходит всех и наливает
+	белое вино. В нём чуть-чуть пузырьков,
+	сегодня, наверное, фриццанте.
+
+//;表記:乾杯、読み:サルーテ
+@@message{"faceFile":"01_fa_gian_2_1_12_0_0_0_0.png","label":"Джан","voiceFile":"gian_2922.mp3","target":"message"}
+	«Ну что… будем здоровы!»
+
+@@layervisible{"visible":false,"id":"message"}
+//se{"playCount":0,"ambient":false,"id":"Salute_Ber","volume":1,"file":"bernardo_0454.mp3"}
+//se{"playCount":0,"ambient":false,"id":"Salute_Luchi","volume":1,"file":"luchino_0426.mp3"}
+//se{"playCount":0,"ambient":false,"id":"Salute_Ivan","volume":1,"file":"ivan_0450.mp3"}
+//se{"playCount":0,"ambient":false,"id":"Salute_Giulio","volume":1,"file":"giulio_0389.mp3"}
+//se{"playCount":0,"ambient":false,"id":"Salute_GiGi","volume":1,"file":"cavalli_0046.mp3"}
+//wait{"force":false,"time":500}
+//;表記:乾杯、読み:サルーテ
+@@message{"faceFile":"03_fa_bernardo_3_1_3_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0454.mp3","target":"message"}
+	«Будем здоровы!»
+
+@@message{"faceFile":"04_fa_luchino_3_1_2_2_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0426.mp3","target":"message"}
+	«Будем здоровы!»
+
+@@message{"faceFile":"06_fa_ivan_3_1_8_0_0_0_0.png","label":"Иван","voiceFile":"ivan_0450.mp3","target":"message"}
+	«Будем здоровы!»
+
+@@message{"faceFile":"05_fa_giulio_5_1_3_1_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0389.mp3","target":"message"}
+	«Будем здоровы!»
+
+@@message{"faceFile":"34_fa_cavalli_0_0_0_0_0_0.png","label":"Кавалли","voiceFile":"cavalli_0046.mp3","target":"message"}
+	«Будем здоровы!»
+
+@@message{"faceFile":"13_fa_alex_0_2_0_2_0.png","label":"Алессандро","voiceFile":"alex_0116.mp3","target":"message"}
+	«Будем здоровы! И поедим!»
+
+@@soundfade{"time":1000,"volume":0,"target":"Salute_Ber"}
+@@soundfade{"time":1000,"volume":0,"target":"Salute_Luchi"}
+@@soundfade{"time":1000,"volume":0,"target":"Salute_Ivan"}
+@@soundfade{"time":1000,"volume":0,"target":"Salute_Giulio"}
+@@soundfade{"time":1000,"volume":0,"target":"Salute_GiGi"}
+@@se{"playCount":0,"ambient":false,"id":"kacya1","volume":1,"file":"SE_Kitchen_0017.mp3"}
+	Солдаты за официантов одну
+	за другой вносят тарелки с закусками.
+
+@@soundfade{"time":500,"volume":0,"target":"kacya1"}
+//;読み:コンシリエーレ、表記:顧問
+@@message{"faceFile":"04_fa_luchino_4_1_1_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0427.mp3","target":"message"}
+	«…Советник, как там всё прошло?»
+
+@@message{"faceFile":"13_fa_alex_0_0_0_0_0.png","label":"Алессандро","voiceFile":"alex_0117.mp3","target":"message"}
+	«В Союзе Восточного побережья всё по-прежнему.
+	Кто к нам расположен, кто не очень.
+	Пока держимся, как держались…»
+
+@@message{"faceFile":"05_fa_giulio_3_1_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0390.mp3","target":"message"}
+	«Никто не напал, мы жили мирно».
+
+@@message{"faceFile":"13_fa_alex_0_6_0_1_0.png","label":"Алессандро","voiceFile":"alex_0118.mp3","target":"message"}
+	«Да-да… Но тамошние женщины, скажу
+	я вам, просто неприступны. Твёрдость
+	хороша только в одном месте у мужчины».
+
+@@message{"faceFile":"06_fa_ivan_3_1_6_1_5_0_0.png","label":"Иван","voiceFile":"ivan_0451.mp3","target":"message"}
+	«Опять девок клеил?»
+
+@@message{"faceFile":"13_fa_alex_0_6_0_2_0.png","label":"Алессандро","voiceFile":"alex_0119.mp3","target":"message"}
+	«К прекрасной женщине подходят, это,
+	знаешь ли, вежливость. А если не сошлись
+	характерами, что ж, очень жаль, но бывает».
+
+@@message{"faceFile":"01_fa_gian_1_1_0_5_1_0_0.png","label":"Джан","voiceFile":"gian_2923.mp3","target":"message"}
+	«А я ни разу не видел, чтоб хоть одна
+	согласилась… Ух ты, вкуснотища!»
+
+@@message{"target":"message"}
+	Маринованный осьминог с апельсином
+	под чуть игристое белое вино —
+	сочетание убийственное.
+
+@@message{"target":"message"}
+	Сочный осьминог с кислинкой,
+	петрушка, розовый перец,
+	и всё это наперебой пахнет во рту.
+
+@@message{"target":"message"}
+	А сверху сладкое,
+	с пузырьками фриццанте… Ммм!
+
+@@message{"target":"message"}
+	И не один осьминог хорош.
+	Капоната тоже изумительная.
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0455.mp3","target":"message"}
+	«Рецепты для сегодняшнего ужина прислал повар
+	из клуба советника Кавалли, из „Пиккола Сирена“».
+
+@@message{"faceFile":"34_fa_cavalli_0_0_0_0_0_0.png","label":"Кавалли","voiceFile":"cavalli_0047.mp3","target":"message"}
+	«Дежурные сегодня постарались на славу».
+
+@@message{"target":"message"}
+	Дедушка изящно орудует ножом
+	и вилкой и спокойно улыбается.
+
+@@message{"faceFile":"34_fa_cavalli_0_0_0_0_0_0.png","label":"Кавалли","voiceFile":"cavalli_0048.mp3","target":"message"}
+	«Кстати, следующего блюда…
+	на нашем ужине, кажется, ещё не бывало».
+
+@@message{"target":"message"}
+	О-о, и что это? Сгораю от любопытства,
+	а официант уже катит тележку. На ней…
+
+@@message{"faceFile":"01_fa_gian_2_1_4_2_3_0_0.png","label":"Джан","voiceFile":"gian_2924.mp3","target":"message"}
+	«Вау! Ростбиф!»
+
+@@message{"target":"message"}
+	Большой кусок мяса, ох и дело же.
+	Мечта любого мужика!
+
+@@message{"target":"message"}
+	Официант кланяется мне и ставит
+	серебряное блюдо с огромным куском мяса
+	и овощами перед папашей Алессандро.
+
+@@message{"target":"message"}
+	И почтительно подаёт ему
+	нож и вилку для разделки.
+
+@@message{"faceFile":"13_fa_alex_0_1_0_2_0.png","label":"Алессандро","voiceFile":"alex_0120.mp3","target":"message"}
+	«Хм. Запомните, в ростбифе есть свой смысл.
+	Глава семьи режет его собственноручно и тем
+	самым подтверждает свою власть. Это обряд».
+
+@@message{"faceFile":"13_fa_alex_0_6_0_1_0.png","label":"Алессандро","voiceFile":"alex_0121.mp3","target":"message"}
+	«А заодно глядит, у кого какой
+	аппетит и кто что любит…»
+
+@@message{"faceFile":"01_fa_gian_2_1_1_0_3_0_0.png","label":"Джан","voiceFile":"gian_2925.mp3","target":"message"}
+	«Да режьте уже!»
+
+@@message{"faceFile":"13_fa_alex_0_5_0_1_0.png","label":"Алессандро","voiceFile":"alex_0122.mp3","target":"message"}
+	«Мог бы и послушать. Обижусь. Вот… Хвать!»
+
+@@message{"target":"message"}
+	Я его тороплю, и папаша
+	нехотя вонзает нож.
+
+@@soundfade{"volume":0,"time":1500}
+@@message{"faceFile":"03_fa_bernardo_3_1_8_1_0_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0456a.mp3","target":"message"}
+	«А… Советник, вы как-то толстовато… О… А-а!»
+
+@@screeneffect{"y":6,"type":"shake","time":250,"x":6}
+@@sound{"volume":1,"file":"BGM_15.mp3"}
+@@message{"target":"message"}
+	Не обращая внимания на встревоженного
+	Бернардо, папаша небрежно
+	отхватывает толстенный ломоть.
+
+@@message{"target":"message"}
+	…Он что, резать не умеет?
+
+@@message{"target":"message"}
+	Ростбиф вроде как полагается
+	резать тонко, красиво.
+	А тут что ни кусок, то глыба…
+
+@@message{"faceFile":"04_fa_luchino_4_1_4_0_1_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0428.mp3","target":"message"}
+	«Крёстный… Ну это уж слишком…»
+
+@@message{"faceFile":"06_fa_ivan_3_1_0_1_4_1_0.png","label":"Иван","voiceFile":"ivan_0452.mp3","target":"message"}
+	«…И я так думаю».
+
+@@message{"faceFile":"34_fa_cavalli_0_1_0_0_1_0.png","label":"Кавалли","voiceFile":"cavalli_0049.mp3","target":"message"}
+	«Алессандро…»
+
+@@message{"target":"message"}
+	На него дружно накидываются. Даже
+	Джулио глядит из-под опущенных ресниц.
+
+@@message{"faceFile":"13_fa_alex_0_4_0_2_0.png","label":"Алессандро","voiceFile":"alex_0123.mp3","target":"message"}
+	«Да ну вас, неженки. …Джан, нарежь ты.
+	Ну что такое, в самом деле! Всё, ухожу
+	в отставку, больше я не глава семьи!»
+
+@@message{"faceFile":"01_fa_gian_3_1_1_0_0_0_0.png","label":"Джан","voiceFile":"gian_2926.mp3","target":"message"}
+	«Да вы давно уже в отставке!.. Давайте нож».
+
+@@message{"target":"message"}
+	Забираю нож и начинаю нарезать
+	ростбиф тонкими ломтиками.
+	Ну вот как можно было так не суметь?
+
+@@message{"target":"message"}
+	Срез ярко-красный, сок так
+	и бежит, даже смотреть вкусно.
+
+@@message{"target":"message"}
+	Нарежу всё одинаково тонко,
+	а сколько кому, решим числом кусков…
+
+@@message{"faceFile":"13_fa_alex_0_6_0_2_0.png","label":"Алессандро","voiceFile":"alex_0124.mp3","target":"message"}
+	«Джан, мне положи вот этот, с краешка».
+
+@@message{"faceFile":"01_fa_gian_1_1_10_1_3_0_0.png","label":"Джан","voiceFile":"gian_2927.mp3","target":"message"}
+	«Есть, есть».
+
+@@message{"target":"message"}
+	Сначала готовлю
+	и передаю тарелку папаше.
+
+@@message{"faceFile":"06_fa_ivan_3_1_0_2_2_0_0.png","label":"Иван","voiceFile":"ivan_0453.mp3","target":"message"}
+	«М… …»
+
+@@message{"target":"message"}
+	Иван почему-то таращится на неё
+	налитыми кровью глазами.
+
+@@message{"target":"message"}
+	Потом переводит взгляд
+	на остаток мяса и сжимает губы.
+
+@@message{"faceFile":"01_fa_gian_4_1_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_2928.mp3","target":"message"}
+	«Чего это он?..»
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0457.mp3","target":"message"}
+	«…Крайние куски ценятся на вес золота».
+
+@@message{"target":"message"}
+	Шёпотом объясняет мне Бернардо.
+
+@@message{"target":"message"}
+	Ну да, с краешку и правда вкуснее…
+	Я у французского батона
+	тоже люблю, где хрустит.
+
+@@message{"faceFile":"01_fa_gian_1_1_1_3_1_0_0.png","label":"Джан","voiceFile":"gian_2929.mp3","target":"message"}
+	«Тогда… этот пополам…»
+
+@@message{"target":"message"}
+	С другой стороны остался
+	ещё один крайний кусок.
+	Разрезаю его на две равные части.
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_2930.mp3","target":"message"}
+	«Раздаю! Дедушке два, Бернардо один,
+	Лукино четыре. А Джулио за труды
+	в поездке четыре и половинка с краешку».
+
+@@message{"faceFile":"05_fa_giulio_2_1_0_0_3_0_0_0.png","label":"Джулио","voiceFile":"giulio_0391.mp3","target":"message"}
+	«С-спасибо…»
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_2931.mp3","target":"message"}
+	«А Ивану вторая половинка
+	с краю и ещё четыре».
+
+//;超嬉しい
+@@message{"faceFile":"06_fa_ivan_3_1_1_0_4_1_0.png","label":"Иван","voiceFile":"ivan_0454.mp3","target":"message"}
+	«О-о-о?!. Ты что, серьёзно?!».
+
+@@message{"faceFile":"01_fa_gian_1_1_10_1_3_0_0.png","label":"Джан","voiceFile":"gian_2932.mp3","target":"message"}
+	«Да ты глядел, как мальчишка
+	из трущоб на трубу в витрине».
+
+@@message{"faceFile":"06_fa_ivan_3_1_3_0_2_1_0.png","label":"Иван","voiceFile":"ivan_0455.mp3","target":"message"}
+	«Чё-ё?!».
+
+@@message{"faceFile":"01_fa_gian_2_1_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_2933.mp3","target":"message"}
+	«Всё, всё, ешьте уже!»
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0458.mp3","target":"message"}
+	«Превосходная делёжка, Джан».
+
+@@message{"faceFile":"01_fa_gian_3_1_0_2_0_0_0.png","label":"Джан","voiceFile":"gian_2934.mp3","target":"message"}
+	«О, а это как раз под красное
+	вино… Вкуснотища…»
+
+// →[as01_bernardo_005:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf08_rotate01_clock.png"}
+@@sestop{}
+// END

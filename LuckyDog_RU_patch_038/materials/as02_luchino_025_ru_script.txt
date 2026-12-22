@@ -1,0 +1,323 @@
+//シーンID[ as02_luchino_025 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;ロビー
+
+@@image{"y":-14,"file":"BG03_15_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@se{"id":"g_foot","volume":1,"file":"SE_Footstep_0023_a.mp3","ambient":false,"playCount":3}
+	Спускаюсь в вестибюль, а там,
+	как я и думал, толпа солдат CR:5.
+
+@@message{"target":"message"}
+	…Только почему-то они сбились в кружок.
+
+@@soundfade{"target":"g_foot","volume":0}
+@@message{"faceFile":"01_fa_gian_2_1_10_2_0_0_0.png","label":"Джан","voiceFile":"gian_3514.mp3","target":"message"}
+	«Что такое? В чём дело?»
+
+@@message{"target":"message"}
+	Подхожу ближе. Кто-то из ребят замечает
+	меня и смотрит так, будто молит о помощи.
+
+@@message{"target":"message"}
+	Похоже, они с кем-то говорят. И как будто
+	не знают, что с этим кем-то делать…
+
+@@message{"target":"message"}
+	…Стоп. А в кружке-то
+	у них маленькая женщина!
+
+@@message{"target":"message"}
+	Торопливо подхожу ещё ближе…
+
+//;この時点では名前伏せる？（ストレイフ夫人→女性、などに）
+@@message{"label":"Женщина","target":"message"}
+	«Говорю же вам, мне нужно поговорить
+	с кем-нибудь из капо CR:5…»
+
+@@message{"target":"message"}
+	Чего-чего?
+
+@@message{"target":"message"}
+	Хлопаю ребят по плечам,
+	чтобы расступились,
+	и окликаю женщину со спины.
+
+@@soundfade{"time":1000,"volume":0}
+@@message{"faceFile":"01_fa_gian_2_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3515.mp3","target":"message"}
+	«Прошу прощения, мадам.
+	А по какому вопросу?..»
+
+@@se{"id":"Furimuku1","volume":1,"file":"SE_Apparel_0006.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"Furimuku1"}
+	Она оборачивается, и у меня
+	перехватывает дыхание.
+
+@@message{"target":"message"}
+	Живот у неё огромный…
+	Она беременна. И раз такой большой,
+	ей, наверное, вот-вот рожать.
+
+@@message{"target":"message"}
+	Что ей могло понадобиться от капо CR:5?..
+
+@@message{"label":"Женщина","target":"message"}
+	«А вы?..»
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3516.mp3","target":"message"}
+	«Джанкарло Бурбон дель Монте…
+	из CR:5. Глава семьи».
+
+@@message{"label":"Женщина","target":"message"}
+	«Что?.. Вы?..»
+
+@@message{"target":"message"}
+	Она смотрит на меня, не веря глазам…
+	И вдруг спохватывается,
+	будто что-то вспомнила.
+
+@@message{"target":"message"}
+	А?.. А, ну да, моя физиономия вчера
+	была в газете, да ещё какая крупная.
+
+@@sound{"file":"BGM_16.mp3","volume":1}
+@@message{"faceFile":"","label":"госпожа Штрайф","voiceFile":"","target":"message"}
+	«…Меня зовут Элизе Штрайф.
+	Я жена лейтенанта Штрайфа
+	из полиции Дайвана».
+
+@@message{"target":"message"}
+	Что?..
+
+@@message{"target":"message"}
+	Жена того самого полицейского?
+	Почему она здесь?..
+
+@@se{"id":"Suwaru1","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"Suwaru1"}
+	Для начала усаживаю её на ближайший
+	диван и решаю выслушать.
+
+//;時間経過
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3517.mp3","target":"message"}
+	«…А почему вы решили, что здесь
+	будет кто-то из капо CR:5?»
+
+@@message{"target":"message"}
+	В отеле «Дайван» мы сидели в прошлом
+	году, пока не достроили штаб.
+
+@@message{"faceFile":"","label":"госпожа Штрайф","voiceFile":"","target":"message"}
+	«Вчера… муж вернулся поздно,
+	и в пиджаке у него лежали
+	спички из этого отеля.
+
+@@message{"faceFile":"","label":"госпожа Штрайф","voiceFile":"","target":"message"}
+	Похоже было, что он с кем-то встречался».
+
+@@message{"faceFile":"01_fa_gian_1_1_1_1_2_0_0.png","label":"Джан","voiceFile":"gian_3518.mp3","target":"message"}
+	«Ха-ха… Вот это жена. Строгая проверочка.
+	Ой, жениться-то, оказывается, страшно».
+
+@@message{"target":"message"}
+	От моей болтовни госпожа Штрайф
+	чуть-чуть успокаивается и улыбается.
+
+@@message{"target":"message"}
+	Лицо у неё, хоть я и видел
+	это лишь миг, доброе.
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3519.mp3","target":"message"}
+	«Всё в порядке, это не измена. Встречался он со
+	мной, а говорили мы… ну, о порядке в Дайване».
+
+@@message{"faceFile":"","label":"госпожа Штрайф","voiceFile":"","target":"message"}
+	«С вами?..»
+
+@@message{"target":"message"}
+	Лицо у неё сразу становится
+	строгим, и она выпрямляется.
+
+@@message{"faceFile":"","label":"госпожа Штрайф","voiceFile":"","target":"message"}
+	«Господин дель Монте… простите мне это
+	вторжение. Но я хочу спросить у вас…
+	что вы сделали моему мужу?..»
+
+@@message{"faceFile":"01_fa_gian_2_1_3_2_0_0_0.png","label":"Джан","voiceFile":"gian_3520.mp3","target":"message"}
+	«Что сделали?..»
+
+@@message{"target":"message"}
+	Я теряюсь, а она смотрит на меня
+	в упор, с отчаянной решимостью.
+
+@@message{"faceFile":"","label":"госпожа Штрайф","voiceFile":"","target":"message"}
+	«Ведь это не он к вам пришёл, правда?..
+	Тогда прошу вас, оставьте его в покое».
+
+@@message{"faceFile":"","label":"госпожа Штрайф","voiceFile":"","target":"message"}
+	«Он всё время мучается из-за своей
+	ошибки. До сих пор вспоминает, что тогда
+	случилось, стонет и кричит по ночам!..»
+
+@@message{"target":"message"}
+	…Что тогда случилось? Неужели это она
+	о том, как он убил жену и дочь Лукино?..
+
+@@message{"faceFile":"","label":"госпожа Штрайф","voiceFile":"","target":"message"}
+	«Не надо, перестаньте… шантажировать
+	его этим!.. Не мучайте моего мужа!..»
+
+@@message{"target":"message"}
+	И тут до меня доходит… Газета.
+
+@@message{"target":"message"}
+	Та самая, что «разоблачила»
+	сговор Штрайфа с CR:5. Она прочла
+	её и поверила, что мы его шантажируем.
+
+@@message{"target":"message"}
+	В этой подтирке расписали,
+	будто Лукино держит Штрайфа
+	за горло той старой историей.
+
+@@message{"target":"message"}
+	Но вчера я слышал от Бернардо,
+	что Штрайф не из наших людей.
+
+@@message{"target":"message"}
+	Поверит ли она, если я скажу, что это
+	ошибка? Подбираю слова и мнусь…
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_3521.mp3","target":"message"}
+	«Понимаете, госпожа Штрайф…»
+
+@@soundfade{"time":1000,"volume":0}
+@@message{"faceFile":"04_fa_luchino_1_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0612.mp3","target":"message"}
+	«…Какая храбрая женщина!»
+
+@@message{"faceFile":"01_fa_gian_2_1_10_2_5_2_0.png","label":"Джан","voiceFile":"gian_3522.mp3","target":"message"}
+	«А?!»
+
+@@image{"y":-14,"file":"04_st_luchino_after_001.png","flipX":false,"target":"image1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+	В разговор вклинивается Лукино,
+	я и не заметил, как он подошёл.
+
+@@se{"id":"Suwaru2","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG03_15_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf01_vertical01.png","reverse":false}
+@@soundfade{"time":1500,"volume":0,"target":"Suwaru2"}
+	Взглядом он велит мне молчать и садится
+	рядом. Смотрит ей в глаза и улыбается.
+
+@@message{"faceFile":"04_fa_luchino_2_1_2_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0613.mp3","target":"message"}
+	«Прийти в такое бандитское гнездо одной, да ещё в
+	вашем положении… Какая отвага, какая выдержка!»
+
+//;ＳＥ　ゆびぱちん
+
+@@se{"id":"yubi1","volume":1,"file":"SE_B9_07101.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"yubi1"}
+	Говорит будто бы с интересом,
+	с восхищением. И, улыбаясь,
+	прищёлкивает пальцами.
+
+@@message{"faceFile":"","label":"госпожа Штрайф","voiceFile":"","target":"message"}
+	«Я только хочу, чтобы мой муж!..»
+
+@@message{"target":"message"}
+	Она смотрит на Лукино, и лицо
+	у неё вдруг застывает от изумления.
+
+@@message{"faceFile":"","label":"госпожа Штрайф","voiceFile":"","target":"message"}
+	«Вы… Грегоретти?!».
+
+@@message{"target":"message"}
+	Если она видела вчерашнюю
+	газету, то не узнать его не могла.
+
+@@message{"faceFile":"04_fa_luchino_4_1_1_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0614.mp3","target":"message"}
+	«…Вы меня знаете? Тем проще».
+
+@@message{"target":"message"}
+	Госпожа Штрайф бледнеет.
+	Перед ней рыжий красавец, чью
+	семью когда-то погубил её муж.
+
+@@message{"faceFile":"04_fa_luchino_5_1_3_2_3_0_0_0.png","label":"Лукино","voiceFile":"luchino_0615.mp3","target":"message"}
+	«Давайте с этим покончим».
+
+@@message{"faceFile":"","label":"госпожа Штрайф","voiceFile":"","target":"message"}
+	«…Что?»
+
+@@message{"faceFile":"04_fa_luchino_1_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0616.mp3","target":"message"}
+	«В знак восхищения вашей безрассудной
+	храбростью клянусь: мы больше не будем
+	иметь со Штрайфом никаких дел».
+
+@@message{"faceFile":"04_fa_luchino_4_1_0_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0617.mp3","target":"message"}
+	«Клянусь в этом… честью Коза Ностры».
+
+@@message{"faceFile":"01_fa_gian_4_1_5_2_0_1_0_0.png","label":"Джан","voiceFile":"gian_3523.mp3","target":"message"}
+	«…!..»
+
+@@message{"target":"message"}
+	Она такого не ожидала
+	и смотрит на нас во все глаза.
+
+@@message{"faceFile":"","label":"госпожа Штрайф","voiceFile":"","target":"message"}
+	«…Это… правда?..»
+
+@@message{"target":"message"}
+	Что значит клятва Коза Ностры,
+	знают даже обычные люди.
+
+@@message{"target":"message"}
+	Но в её глазах всё ещё сомнение и страх.
+	Она снова всматривается в Лукино…
+
+@@message{"faceFile":"04_fa_luchino_2_1_2_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0618.mp3","target":"message"}
+	«Да. Поверьте мне. Я и сам уже забыл ту давнюю
+	историю. Живу новой жизнью и радуюсь…»
+
+@@message{"faceFile":"","label":"госпожа Штрайф","voiceFile":"","target":"message"}
+	«Забы… ли?..»
+
+@@message{"faceFile":"04_fa_luchino_2_1_2_2_2_0_0_0.png","label":"Лукино","voiceFile":"luchino_0619.mp3","target":"message"}
+	«Да. Четыре года ведь прошло… Я уже
+	и лиц их не помню, ни жены, ни дочери».
+
+@@message{"target":"message"}
+	Лукино лучезарно ей улыбается…
+
+@@message{"target":"message"}
+	Лиц не помнит… Враньё,
+	быть этого не может. Но сказать
+	это сейчас вслух я не могу.
+
+@@message{"faceFile":"04_fa_luchino_4_1_0_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0620.mp3","target":"message"}
+	«Вы ведь не против, босс?
+	Штрайфа мы больше не трогаем».
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_4_0_0_0.png","label":"Джан","voiceFile":"gian_3524.mp3","target":"message"}
+	«А, д-да…»
+
+@@message{"target":"message"}
+	Госпожа Штрайф поднимается,
+	придерживая живот, и уходит,
+	а я просто смотрю ей вслед…
+
+@@message{"target":"message"}
+	И пока не доложили, что подали
+	машину, так и сижу рядом с Лукино,
+	не в силах сказать ему ни слова.
+
+// →[as02_luchino_026:]
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@sestop{}
+// END

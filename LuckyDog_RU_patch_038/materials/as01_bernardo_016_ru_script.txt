@@ -1,0 +1,146 @@
+//シーンID[ as01_bernardo_016 ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":750}
+@@se{"playCount":2,"ambient":false,"id":"Knock1","volume":1,"file":"SE_Facilities_0017_a.mp3"}
+@@image{"file":"BG50_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;３日目　シカゴからやってくるエルネストとその一味　ＣＲ：５に動揺
+//;ジャンの寝室
+//;ＳＥ　ノック
+@@message{"target":"message"}
+	Будит меня тяжёлый стук. По моим
+	внутренним часам, наверное, шесть утра.
+
+@@soundfade{"time":500,"volume":0,"target":"Knock1"}
+@@image{"file":"BG10_03_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@message{"faceFile":"01_fa_gian_1_4_3_6_1_0_0.png","label":"Джан","voiceFile":"gian_2990.mp3","target":"message"}
+	«М… …Что случилось?»
+
+//;扉の向こうから
+@@message{"label":"Иван","voiceFile":"ivan_0486.mp3","target":"message"}
+	«…Это я, Джан. Вставай».
+
+@@message{"target":"message"}
+	…Иван?
+
+//;ＳＥ　扉を開いてイヴァンを迎え入れる
+
+@@se{"playCount":0,"ambient":false,"id":"Door_Open1","volume":1,"file":"SE_Facilities_0042.mp3"}
+@@image{"file":"BG10_03_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Торопливо слезаю с кровати и впускаю его.
+
+@@soundfade{"time":500,"volume":0,"target":"Door_Open1"}
+@@image{"file":"06_st_ivan_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_4_1_1_1_4_0_0.png","label":"Иван","voiceFile":"ivan_0487.mp3","target":"message"}
+	«Извини, но я тут сам кое-чё предпринял».
+
+@@message{"faceFile":"01_fa_gian_4_4_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_2991.mp3","target":"message"}
+	«Что такое?»
+
+@@message{"faceFile":"06_fa_ivan_4_1_1_1_2_0_0.png","label":"Иван","voiceFile":"ivan_0488.mp3","target":"message"}
+	«Доложили мои люди в Чикаго. Эрнесто почему-то
+	едет сюда… в Дайван, скорым поездом».
+
+@@message{"faceFile":"01_fa_gian_2_4_1_2_1_2_0.png","label":"Джан","voiceFile":"gian_2992.mp3","target":"message"}
+	«Что-о?..»
+
+@@sound{"volume":1,"file":"BGM_gt18.mp3"}
+@@message{"faceFile":"06_fa_ivan_4_1_3_2_1_0_0.png","label":"Иван","voiceFile":"ivan_0489.mp3","target":"message"}
+	«Никто не знал. Вообще никто. Как узнали,
+	с четырёх утра весь штаб на ушах стоит».
+
+@@message{"faceFile":"06_fa_ivan_4_1_1_3_0_0_0.png","label":"Иван","voiceFile":"ivan_0490.mp3","target":"message"}
+	«До рассвета кое-как дозвонились
+	до человека, который у „Коррида Нелло“
+	остался за главного. Говорит, точно так».
+
+@@message{"faceFile":"06_fa_ivan_4_1_1_1_1_0_0.png","label":"Иван","voiceFile":"ivan_0491.mp3","target":"message"}
+	«…Джулио с группой убийц наготове сидит в
+	городе. Чтоб в любой момент шлёпнуть Эрнесто».
+
+@@message{"faceFile":"06_fa_ivan_4_1_1_3_1_0_0.png","label":"Иван","voiceFile":"ivan_0492.mp3","target":"message"}
+	«Лукино готовит отели и рестораны. „Мирные
+	переговоры“ тоже надо как-то обставить…»
+
+@@message{"faceFile":"01_fa_gian_2_4_10_0_7_2_0.png","label":"Джан","voiceFile":"gian_2993.mp3","target":"message"}
+	«А что папаша Алессандро в Чикаго?»
+
+@@message{"faceFile":"06_fa_ivan_3_1_6_1_8_0_0.png","label":"Иван","voiceFile":"ivan_0493.mp3","target":"message"}
+	«С папашей связи нет, говорят…
+	Бернардо с комнатой связи с утра мечутся,
+	выясняют, где Эрнесто и где папаша…»
+
+@@message{"faceFile":"06_fa_ivan_4_1_5_1_6_0_0.png","label":"Иван","voiceFile":"ivan_0494.mp3","target":"message"}
+	«Сказали дать тебе поспать, но Бернардо на нервах
+	весь. Сходи к нему. Как увидит тебя, успокоится».
+
+@@message{"faceFile":"01_fa_gian_3_4_0_0_3_0_0.png","label":"Джан","voiceFile":"gian_2994.mp3","target":"message"}
+	«…Спасибо, Иван. …Ну всё, хватит валяться».
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Wear","volume":1,"file":"SE_LF_0009.mp3"}
+	Благодарю Ивана и второпях одеваюсь.
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Wear"}
+@@se{"playCount":0,"ambient":false,"id":"Gian_Wear_2","volume":0.6,"file":"SE_RBSE_0258.mp3"}
+@@message{"faceFile":"06_fa_ivan_5_1_2_1_1_0_0.png","label":"Иван","voiceFile":"ivan_0495.mp3","target":"message"}
+	«Слышь, Джан… а мне чё делать?»
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Wear_2"}
+	Непривычно робкий голос,
+	и я даже моргаю.
+
+// ネクタイ問題▼▼▼▼▼▼▼▼▼▼▼▼
+//message{"faceFile":"01_fa_gian_2_2_12_0_4_0_0.png","label":"ジャン","voiceFile":"gian_2995.mp3","target":"message"}
+//「──じゃ、まずはお前のネクタイ貸してくれ。
+//　今日は気分を変える」
+//message{"faceFile":"06_fa_ivan_4_1_5_1_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0496.mp3","target":"message"}
+//「──おうよ」
+//;ＳＥ　ネクタイのシルクの衣擦れ
+//se{"playCount":0,"ambient":false,"id":"Gian_Wear_3","volume":1,"file":"SE_Apparel_0001.mp3"}
+//soundfade{"time":1000,"volume":0,"target":"Gian_Wear_3"}
+//俺はイヴァンが抜いたネクタイを受け取ると、普段と
+//同じノットに、でもきつめに締めた。
+//image{"file":"06_st_ivan_after_001.png","y":-14,"flipX":false,"target":"image1"}
+//alphafade{"systemAreaVisible":false,"time":500}
+//message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2996.mp3","target":"message"}
+//「ん──イイ感じだ。サンキュな。
+//　それからも一つ、命令がある」
+// ▲▲▲▲▲▲▲▲▲▲▲ネクタイ問題
+// ▼帳尻テキスト
+@@message{"target":"message"}
+	…Он что, себя виноватым чувствует?
+	Из-за ответственности и всего такого.
+
+@@message{"target":"message"}
+	Долг капо в такие минуты…
+	да нет, что я могу сделать для своего
+	товарища? Что должен сделать?..
+// ▲帳尻テキスト
+
+@@message{"faceFile":"01_fa_gian_2_2_12_0_2_0_0.png","label":"Джан","voiceFile":"gian_2997.mp3","target":"message"}
+	«…Разошли людей по городу и выясни,
+	где засели все чикагские бандюганы.
+	Чтоб ни одного не пропустил. Сделаешь?»
+
+// ▼帳尻テキスト
+@@message{"target":"message"}
+	Иван облизывает пересохшие
+	губы, переводит дыхание…
+// ▲帳尻テキスト
+
+@@image{"file":"06_st_ivan_after_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_3_1_2_1_1_0_0.png","label":"Иван","voiceFile":"ivan_0497.mp3","target":"message"}
+	«…Понял, положись на меня!»
+
+// →[as01_bernardo_017:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

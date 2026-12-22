@@ -1,0 +1,170 @@
+//回想パート
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+// ▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+；背景　デイバン港
+@@se{"playCount":0,"ambient":false,"id":"AMB_PORT","volume":0,"file":"SE_A3_05052.mp3"}
+@@soundfade{"time":1000,"volume":0.15,"target":"AMB_PORT"}
+@@image{"file":"BG03_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1500,"pattern":"amf03_slant01_lt.png"}
+	В тот день скоростной пароход
+	дома Бондоне «Каракорум»
+	уходил из Дайвана в Колумбию.
+
+@@message{"target":"message"}
+	Мы с Джулио пришли на причал ещё
+	раз всё обсудить с «персоналом»,
+	который берёт на себя нашу работу…
+
+@@message{"target":"message"}
+	ну, то есть проводить их.
+
+@@message{"target":"message"}
+	А на причале, у трапа «Каракорума»…
+
+//;背景　デイバン港　停泊接岸しているカラコルム　日中　晴れ
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@sound{"volume":1,"file":"BGM_bad17.mp3"}
+@@message{"faceFile":"","label":"Тиэко","voiceFile":"","target":"message"}
+	«Хозяин, я уезжаю. Если
+	что-то понадобится, передайте
+	в отделение торгового дома…»
+
+//;チッコ:チエコの愛称
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_0.png","label":"Джулио","voiceFile":"giulio_0678.mp3","target":"message"}
+	«Полагаюсь на тебя, Чикко. Прости,
+	что посылаю в такое гиблое место…»
+
+@@message{"faceFile":"","label":"Тиэко","voiceFile":"","target":"message"}
+	«Что вы… Я не заслужила таких слов…»
+
+@@message{"faceFile":"01_fa_gian_1_1_1_1_2_0_0.png","label":"Джан","voiceFile":"gian_3937.mp3","target":"message"}
+	«Ну-ну. Не принимай так близко к сердцу.
+	Правда, Джулио? По сравнению с тем,
+	что было, там сейчас курорт».
+
+@@message{"faceFile":"05_fa_giulio_3_1_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0679.mp3","target":"message"}
+	«Против торгового дома и военные
+	не пойдут… Поедешь на два года…
+	Каждые полгода возвращайся и докладывай».
+
+@@message{"faceFile":"","label":"Тиэко","voiceFile":"","target":"message"}
+	«…Да. Исполню всё, хоть
+	ценой жизни. И ещё вот эти…»
+
+@@message{"target":"message"}
+	За спиной у Тиэко выстроились
+	четверо мальчишек. Они бегали у CR:5
+	на посылках, в семью их пока не приняли.
+
+@@message{"faceFile":"","label":"Тиэко","voiceFile":"","target":"message"}
+	«Этих ребят я там натаскаю.
+	Научу работать и ходить по-мужски…
+	Если будет от них толк, привезу назад».
+
+//;↓本編の少年　いま、１５歳ほど
+//　成長後の絵は無い。61_fa_gianmarco_0_3_0_0_0.png / gianmarco_0027.mp3
+@@message{"label":"Джанмарко","target":"message"}
+	«…Джан, дядь… то есть капо… Я и так уже
+	мужик что надо. Скажите вы этой тётке…»
+
+@@message{"faceFile":"01_fa_gian_1_1_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_3938.mp3","target":"message"}
+	«А-а. Не слышу-у».
+
+@@message{"faceFile":"","label":"Амедио","voiceFile":"","target":"message"}
+	«Ха-ха-ха, смотри, не разревись там…
+	Дон, это… спасибо вам.
+	Вы для меня… столько…»
+
+@@message{"faceFile":"05_fa_giulio_2_1_0_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0680.mp3","target":"message"}
+	«Колумбия — твой дом.
+	Присмотри там за остальными. И…
+	навести могилу сестры… Прошу тебя…»
+
+@@message{"target":"message"}
+	Мальчишки кивают, отдают
+	честь капо и его правой руке…
+	И женщина-солдат ведёт их на судно.
+
+//soundfade{"volume":0,"time":3500}
+@@message{"target":"message"}
+	А следом за Амедио послушно
+	тянется стая больших собак… И вот…
+
+@@message{"target":"message"}
+	…на причале остаёмся
+	только мы с Джулио.
+
+@@se{"playCount":0,"ambient":false,"id":"ShipWhistle","volume":1,"file":"SE_Ambient_0073.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@wait{"force":false,"time":750}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"moonmask.png"}
+@@image{"file":"bad_ev112_as03_giulio_028_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf06_uni03_lt.png"}
+//01_fa_gian_4_1_0_0_0_0_0_0.png
+@@message{"label":"Джан","voiceFile":"gian_3939.mp3","target":"message"}
+	«…Устал, Джулио?.. Ну вот,
+	Колумбию мы на них спихнули».
+
+//05_fa_giulio_2_1_0_0_3_0_0_0.png
+@@message{"label":"Джулио","voiceFile":"giulio_0681.mp3","target":"message"}
+	«Да… Теперь я… всегда буду
+	рядом с вами, Джан. Всегда…»
+
+//01_fa_gian_2_1_0_0_0_0_0.png
+@@message{"label":"Джан","voiceFile":"gian_3940.mp3","target":"message"}
+	«…Да. Теперь… всегда вместе…»
+
+@@image{"file":"bad_ev112_as03_giulio_028_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//05_fa_giulio_2_1_1_0_2_0_0_0.png
+@@message{"label":"Джулио","voiceFile":"giulio_0682.mp3","target":"message"}
+	«Только… Джан… я уже не такой богатый, как
+	раньше. Теперь вы, хозяин рудника, куда богаче…»
+
+@@image{"file":"bad_ev112_as03_giulio_028_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//01_fa_gian_1_1_1_5_0_0_0.png
+@@message{"label":"Джан","voiceFile":"gian_3941.mp3","target":"message"}
+	«М-м? Не слышу-у… Мой подчинённый… Мой капо,
+	мой солдат… Мой милый… мой, мой Джулио…»
+
+@@image{"file":"bad_ev112_as03_giulio_028_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//05_fa_giulio_2_1_2_3_3_0_0_0.png
+@@message{"label":"Джулио","voiceFile":"giulio_0683.mp3","target":"message"}
+	«…! Да, Джан!..»
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":1000,"volume":0,"target":"ShipWhistle"}
+@@soundfade{"time":1000,"volume":0,"target":"AMB_PORT"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1000}
+@@sestop{}
+// ▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

@@ -1,0 +1,213 @@
+//シーンID[ as04_ivan_004 ]
+
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;　じじいリスト……病院ヴェスプッチ、棺桶Ａ、ゴーレムＢ、つやつやＣ
+//;　長老会メンバーのＡＢＣ（他）の名前、お手数ですがつけていただければ幸いです
+//;背景　夜の執務室
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG10_02_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	Снова ныряю в бумаги, а когда
+	выныриваю, за окном уже темнеет.
+
+@@se{"playCount":0,"ambient":false,"id":"IvanStep1","volume":0,"file":"SE_Footstep_0024.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"IvanStep1"}
+@@message{"target":"message"}
+	Так, вот-вот должен… И точно, минута
+	в минуту по коридору грохочут шаги.
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":500,"volume":0,"target":"IvanStep1"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Door_Open1","volume":1,"file":"SE_Facilities_0047.mp3"}
+@@message{"target":"message"}
+	Дверь, как всегда, с шумом распахивается,
+	и в кабинет вваливается один болван.
+
+@@soundfade{"time":500,"volume":0,"target":"Door_Open1"}
+@@image{"file":"06_st_ivan_after_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_3_1_7_1_4_0_0.png","label":"Иван","voiceFile":"ivan_0676.mp3","target":"message"}
+	«Эй, Джан, я вернулся!»
+
+@@message{"target":"message"}
+	Явился. Последний из вечно
+	занятого совета капо.
+
+@@image{"file":"06_st_ivan_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"01_fa_gian_1_1_10_1_3_0_0.png","label":"Джан","voiceFile":"gian_3969.mp3","target":"message"}
+	«Сам вижу, не слепой. С возвращением,
+	Иванчик. Устал небось?»
+
+@@message{"faceFile":"06_fa_ivan_2_1_3_3_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0677.mp3","target":"message"}
+	«Никаких Иванчиков! А-ах, вымотался…
+	Тебе-то хорошо, сидишь себе на жопе».
+
+@@se{"playCount":0,"ambient":false,"id":"Suwaru_1","volume":1,"file":"SE_Action_0008.mp3"}
+@@image{"file":"BG10_02_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+	С нарочитым вздохом разваливается
+	на диване и вертит головой по сторонам.
+
+@@soundfade{"time":500,"volume":0,"target":"Suwaru_1"}
+@@message{"faceFile":"06_fa_ivan_3_1_0_1_1_0_0.png","label":"Иван","voiceFile":"ivan_0678.mp3","target":"message"}
+	«Срочного ничего не навалилось? Я-то уже
+	готов ехать. Следующее дело только тебя ждёт».
+
+@@message{"target":"message"}
+	Ну точно ребёнок. Сидит
+	как на иголках, за версту видно.
+
+@@message{"target":"message"}
+	Если всё по плану, дальше у нас
+	очередная встреча с важными людьми.
+
+@@message{"target":"message"}
+	Мы вдвоём — я, второй босс, и Иван,
+	мой шофёр и охранник — едем на тайный
+	совет в одно местечко в городе.
+
+@@message{"faceFile":"01_fa_gian_4_1_4_0_3_1_0_0.png","label":"Джан","voiceFile":"gian_3970.mp3","target":"message"}
+	«Осталось всего две бумаги! Чтобы не опозориться
+	перед гостями, пойди хоть зубы почисть».
+
+@@message{"target":"message"}
+	Кажется, и меня уже разбирает.
+	Спокойно, спокойно.
+
+@@message{"target":"message"}
+	Стараясь не торопиться,
+	доделываю последние документы…
+
+@@se{"playCount":0,"ambient":false,"id":"KAMI_1","volume":1,"file":"SE_A6_17477.mp3"}
+	С лёгким сердцем зову подчинённого
+	и вручаю ему гору бумаг со стола.
+
+@@soundfade{"time":500,"volume":0,"target":"KAMI_1"}
+@@message{"faceFile":"01_fa_gian_2_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3971.mp3","target":"message"}
+	«Это всё, дальше сам. Передай
+	ответственным, и пусть действуют».
+
+@@message{"faceFile":"","label":"Подчинённый","voiceFile":"","target":"message"}
+	«Понял. Хорошо поработали, капо».
+
+//;まじめっぽく
+@@message{"faceFile":"01_fa_gian_1_1_6_1_2_0_0.png","label":"Джан","voiceFile":"gian_3972.mp3","target":"message"}
+	«Мы с Иваном едем на встречу совета
+	старейшин. Когда вернёмся, не знаю.
+	Если что срочное, решает Бернардо».
+
+//;夜
+//;ＳＥ　メルセデス発進
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"BenzStart","volume":1,"file":"SE_Vehicle_0018.mp3"}
+@@image{"file":"BG10_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf06_uni08_rd.png"}
+	«Мерседес» Ивана трогается в сумерках,
+	под загорающимися фонарями.
+
+@@soundfade{"time":500,"volume":0,"target":"BenzStart"}
+@@se{"playCount":0,"ambient":false,"id":"Engine_1","volume":0.5,"file":"SE_Vehicle_0037.mp3"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;伸びをしたりあくびしたりリラックス
+@@sound{"volume":1,"file":"BGM_08.mp3"}
+@@message{"faceFile":"01_fa_gian_2_1_1_3_6_0_0.png","label":"Джан","voiceFile":"gian_3973.mp3","target":"message"}
+	«Уа-а-а… У-ох… Ой, что-то шея хрустнула».
+
+@@message{"faceFile":"06_fa_ivan_3_1_6_1_5_0_0.png","label":"Иван","voiceFile":"ivan_0679.mp3","target":"message"}
+	«Не пугай. Да уж, с твоего дня
+	рождения мы как белки в колесе…»
+
+@@message{"target":"message"}
+	Сижу рядом с Иваном, который
+	курит за рулём, и усердно киваю.
+
+@@message{"target":"message"}
+	Только-только полегчало.
+	А так — просто караул!
+
+@@soundfade{"time":500,"volume":0,"target":"Engine_1"}
+@@se{"playCount":0,"ambient":true,"id":"Engine_2","volume":0,"file":"SE_Vehicle_0030_loop.mp3"}
+@@soundfade{"time":1000,"volume":0.2,"target":"Engine_2"}
+@@message{"faceFile":"01_fa_gian_2_1_12_0_6_0_0.png","label":"Джан","voiceFile":"gian_3974.mp3","target":"message"}
+	«Сколько же мы вот так не катались…»
+
+@@message{"faceFile":"06_fa_ivan_4_1_1_1_4_0_0.png","label":"Иван","voiceFile":"ivan_0680.mp3","target":"message"}
+	«Мы оба вечно заняты. Посидеть
+	вдвоём спокойно и то некогда было».
+
+@@message{"target":"message"}
+	А впереди День благодарения, Рождество,
+	конец года, Новый год… Гонка с девизом
+	«никто не спит» уже обеспечена.
+
+@@message{"target":"message"}
+	В прошлом году у меня из-за неё
+	в списке подарков на Рождество
+	первым номером стоял сон.
+
+//;伸びとかしつつ
+@@message{"faceFile":"01_fa_gian_1_1_7_0_3_0_0.png","label":"Джан","voiceFile":"gian_3975.mp3","target":"message"}
+	«М-м… Спасибо тем дедам,
+	что дают нам такие передышки».
+
+@@message{"faceFile":"06_fa_ivan_3_1_2_1_2_0_0.png","label":"Иван","voiceFile":"ivan_0681.mp3","target":"message"}
+	«Ага. Каждый раз думаю: да когда ж они
+	сдохнут… Ладно, сегодня, так и быть, не буду».
+
+@@message{"target":"message"}
+	Мы едем на встречу совета старейшин.
+	Звучит красиво, а на деле…
+
+@@message{"target":"message"}
+	Это матёрые мужики, которые
+	промышляют в Дайване ещё с тех времён,
+	когда CR:5 звалась семьёй Тосканини.
+
+@@message{"target":"message"}
+	Старики, которые вместе с папашей
+	Алессандро и дедом Кавалли
+	когда-то пережили Чистку роз.
+
+@@message{"target":"message"}
+	Бывшие капо, члены
+	правления, советники…
+
+@@message{"target":"message"}
+	В тузы вроде Бондоне они не полезли,
+	ушли на покой и доживают свою
+	жизнь так, как хочется им самим.
+
+@@message{"target":"message"}
+	Сборище таких вот дедов и зовётся советом
+	старейшин. Короче, клуб пенсионеров.
+
+@@message{"target":"message"}
+	И есть обычай: на их регулярные
+	встречи CR:5 из уважения
+	присылает самого босса…
+
+@@message{"target":"message"}
+	Ну, как обычай… Он появился при мне.
+	То есть я сам его и придумал.
+
+@@soundfade{"time":1000,"volume":0,"target":"Engine_2"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+// →[as04_ivan_005:]
+@@sestop{}
+// END

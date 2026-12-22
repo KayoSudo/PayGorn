@@ -1,0 +1,397 @@
+//シーンID[ as03_giulio_009 ]
+@@image{"y":-14,"file":"BG03_02_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":true}
+//;SE:遠くから爆音　サイドカーのエンジン音、接近
+
+@@se{"id":"Bellet_Bike01","volume":0,"file":"SE_bike_cruise.mp3","ambient":true,"playCount":0}
+@@soundfade{"time":1000,"volume":0.5,"target":"Bellet_Bike01"}
+	М?.. Мы с Джулио поворачиваем
+	головы одновременно.
+
+@@message{"target":"message"}
+	С берега доносится тяжёлый,
+	неровный грохот. Это не машина,
+	мотор совсем открытый…
+
+@@message{"faceFile":"05_fa_giulio_5_1_0_0_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0531.mp3","target":"message"}
+	«…Неужели…»
+
+@@message{"target":"message"}
+	Грохот несётся из щели
+	между горами контейнеров,
+	высокими, как небольшие дома…
+
+@@soundfade{"time":1000,"volume":0,"target":"Bellet_Bike01"}
+@@se{"id":"Bellet_Bike02","volume":1,"file":"SE_Vehicle_0014_a.mp3","ambient":false,"playCount":0}
+@@sound{"file":"BGM_gt09.mp3","volume":1}
+@@message{"label":"Нападавший 1","target":"message"}
+	«?!»
+
+//;SE:アクセル全開　ブババババ！
+@@image{"y":-14,"file":"BG00_01_black_filter.png","flipX":false,"target":"EFF1"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf02_horizontal03_blow.png","reverse":false}
+@@se{"id":"Gang01_HIT_A","volume":0.55,"file":"SE_Action_0012.mp3","ambient":false,"playCount":0}
+@@se{"id":"Gang01_HIT_B","volume":1,"file":"SE_A4_11169.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+@@image{"y":-14,"file":"BG03_02_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf02_horizontal04_blow.png","reverse":true}
+@@message{"label":"Нападавший 1","target":"message"}
+	«Гха!!»
+
+@@soundfade{"time":500,"volume":0,"target":"Gang01_HIT_A"}
+@@soundfade{"time":500,"volume":0,"target":"Gang01_HIT_B"}
+//;SE:グシャ　ひき逃げアタック
+//;※　側車のつく方向は、モデルや画像などに合わせて調整をお願いいたします
+@@message{"target":"message"}
+	Вылетает уродливый мотоцикл.
+	Здоровенный армейский, с коляской слева.
+	Чёрный блестящий борт сбивает одного…
+
+@@soundfade{"time":500,"volume":0,"target":"Bellet_Bike02"}
+@@se{"id":"Bellet_Bike03","volume":1,"file":"SE_Vehicle_0014_a.mp3","ambient":false,"playCount":0}
+@@message{"target":"message"}
+	Остальные судорожно лезут за оружием
+	в свёртки и сумки. А мотоцикл
+	мчится на них, как бык на арене.
+
+@@message{"target":"message"}
+	Верхом на нём… человек в чёрном.
+
+@@message{"target":"message"}
+	Невероятное зрелище: старик
+	во фраке, будто собрался на приём…
+	Стоп, это же тот старик…
+
+@@message{"faceFile":"01_fa_gian_2_1_1_1_1_1_0.png","label":"Джан","voiceFile":"gian_3795.mp3","target":"message"}
+	«Джулио, это!..»
+
+@@message{"faceFile":"05_fa_giulio_5_1_1_1_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0532.mp3","target":"message"}
+	«Да… Беретто. Если он здесь, то…»
+
+@@message{"target":"message"}
+	Рука, которой Джулио подталкивал
+	меня к кораблю, замирает…
+	Он как будто колеблется.
+
+@@message{"target":"message"}
+	А у нас на глазах…
+
+@@soundfade{"time":1000,"volume":0,"target":"Bellet_Bike03"}
+//;SE:マシンガン数丁　散発的
+@@se{"id":"Gang_MG01","volume":0.45,"file":"SE_Weapon_0005.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+	…засада открывает огонь. Палят
+	по мотоциклу, который легко мчится по
+	бетону между контейнерами и ящиками.
+
+@@se{"id":"Bellet_Bike04","volume":1,"file":"SE_Vehicle_0014_a.mp3","ambient":false,"playCount":0}
+//;SE:射撃　跳弾
+@@image{"y":-14,"file":"BG00_01_black_filter.png","flipX":false,"target":"EFF1"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf02_horizontal02_blow.png","reverse":false}
+@@image{"y":-14,"file":"BG03_02_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf02_horizontal02_blow.png","reverse":false}
+@@message{"target":"message"}
+	Но дед-то непрост!.. Мотоцикл здоровый,
+
+@@message{"target":"message"}
+	как лежащий телёнок, а он несётся
+	на нём по самому краю причала
+	с такой скоростью, что жуть берёт…
+
+@@soundfade{"time":500,"volume":0,"target":"Gang_MG01"}
+@@soundfade{"time":500,"volume":0,"target":"Bellet_Bike04"}
+@@se{"id":"Bellet_Bike05","volume":1,"file":"SE_Vehicle_0013.mp3","ambient":false,"playCount":0}
+@@se{"id":"Gang_MG02","volume":0.55,"file":"SE_Weapon_0006.mp3","ambient":false,"playCount":0}
+//;SE:ひき逃げ
+@@image{"y":-14,"file":"BG00_00_white_filter.png","flipX":false,"target":"EFF1"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf01_vertical02_blow.png","reverse":true}
+@@se{"id":"Gang02_HIT_A","volume":0.55,"file":"SE_Action_0012.mp3","ambient":false,"playCount":0}
+@@se{"id":"Gang02_HIT_B","volume":1,"file":"SE_A4_11169.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+@@image{"y":-14,"file":"BG03_02_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":150,"systemAreaVisible":false}
+@@message{"faceFile":"","label":"Нападавший 2","voiceFile":"","target":"message"}
+	«Гья-а!!. А, а-а-а?!»
+
+@@soundfade{"time":500,"volume":0,"target":"Gang02_HIT_A"}
+@@soundfade{"time":500,"volume":0,"target":"Gang02_HIT_B"}
+@@message{"target":"message"}
+	Коляской сшибает разом двоих душегубов
+	с дробовиками, и те летят в море…
+
+@@soundfade{"time":500,"volume":0,"target":"Gang_MG02"}
+@@soundfade{"time":500,"volume":0,"target":"Bellet_Bike05"}
+@@se{"id":"Bellet_Break","volume":1,"file":"SE_Vehicle_0017.mp3","ambient":false,"playCount":0}
+@@se{"id":"Bellet_Bike06_Idol","volume":1,"file":"SE_Vehicle_0011_loop.mp3","ambient":true,"playCount":0}
+@@message{"target":"message"}
+	Пули сыплются градом. Старик ныряет
+	за машины самих бандитов, прикрывается
+	ими, как щитом… И мотоцикл встаёт.
+
+@@soundfade{"time":500,"volume":0,"target":"Bellet_Break"}
+@@message{"faceFile":"47_bellett_0_2_0_1.png","label":"Беретто","voiceFile":"bellett_0025.mp3","target":"message"}
+	«Молодой господин, сюда!..»
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"id":"GiasnGiulio_Dash","volume":1,"file":"SE_Footstep_0005.mp3","ambient":false,"playCount":0}
+//;↓つい、昔の呼び方が
+@@se{"id":"Gang_MG03","volume":0.7,"file":"SE_Weapon_0005.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf02_horizontal03_blow.png","reverse":false}
+@@se{"id":"Ricochets01","volume":1,"file":"SE_DSSE0011.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG03_02_01.png","flipX":false,"target":"back","x":800}
+@@image{"y":-14,"file":"gradation_05_left.png","flipX":false,"target":"EFF1","x":480}
+@@image{"y":-300,"file":"gradation_01.png","flipX":false,"target":"EFF2"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf02_horizontal03_blow.png","reverse":true}
+@@se{"id":"Ricochets02","volume":1,"file":"SE_Weapon_0047.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":500,"volume":0,"target":"GiasnGiulio_Dash"}
+@@message{"target":"message"}
+	Мы с Джулио бежим… Старый
+	дворецкий легко соскакивает с седла
+	и достаёт из коляски саквояж.
+
+@@soundfade{"time":500,"volume":0,"target":"Gang_MG03"}
+@@soundfade{"time":250,"volume":0,"target":"Ricochets01"}
+@@soundfade{"time":250,"volume":0,"target":"Ricochets02"}
+@@message{"faceFile":"47_bellett_0_2_0_1.png","label":"Беретто","voiceFile":"bellett_0023.mp3","target":"message"}
+	«Молодой господин!! Бегите отсюда!
+	Скоро… сюда и полиция нагрянет!»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_1_1_0_0.png","label":"Джулио","voiceFile":"giulio_0533.mp3","target":"message"}
+	«Что… ты сказал?..»
+
+@@message{"faceFile":"01_fa_gian_2_1_1_1_7_2_0.png","label":"Джан","voiceFile":"gian_3796.mp3","target":"message"}
+	«Полиция? Э, это как же? Больно
+	быстро, если их только что вызвали!»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_1_1_0_0.png","label":"Джулио","voiceFile":"giulio_0534.mp3","target":"message"}
+	«К-кх… Простите, Джан. Похоже, нас
+	подставили. Но вас… вас я обязательно…»
+
+@@message{"faceFile":"47_bellett_0_0_0_1.png","label":"Беретто","voiceFile":"bellett_0024.mp3","target":"message"}
+	«Воздержитесь от убийств!..
+	Предоставьте всё старику… Сюда!!»
+
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_2.png","label":"Джулио","voiceFile":"giulio_0535.mp3","target":"message"}
+	«…! Джан! Простите!..»
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_1_0.png","label":"Джан","voiceFile":"gian_3797.mp3","target":"message"}
+	«А-ага! Короче… делаем ноги!»
+
+//;↓昔のくせの呼び方、バージョン２
+@@message{"faceFile":"47_bellett_0_0_0_0.png","label":"Беретто","voiceFile":"bellett_0026.mp3","target":"message"}
+	«Прошу прощения, молодой господин. Я прямо
+	с дороги… потому и на таком неудобном экипаже…»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_1_1_0_0.png","label":"Джулио","voiceFile":"giulio_0536.mp3","target":"message"}
+	«Нет. Так мне даже удобнее…
+	Ты нас спас… Джан, садитесь!»
+
+@@message{"faceFile":"01_fa_gian_2_1_1_1_1_2_0.png","label":"Джан","voiceFile":"gian_3798.mp3","target":"message"}
+	«А? В эту… А, в лодку сбоку. Ой… Ой-ой!!»
+
+//;SE:撃ちまくられ　車に着弾　跳弾
+@@se{"id":"Gang_MG04","volume":0.6,"file":"SE_Weapon_0006.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+	Бандиты перебежали и лупят
+	по нам как бешеные. Втягиваю
+	голову поглубже в коляску…
+
+@@soundfade{"time":500,"volume":0,"target":"Bellet_Bike06_Idol"}
+//;SE:アクセル開け　ミッション１速　アクセル大きく開け
+//;演出　バイクダッシュ発進
+@@se{"id":"Giulio_Bike01_Start","volume":1,"file":"SE_Vehicle_0014_a.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf06_uni01_center.png","reverse":false}
+@@image{"y":-14,"file":"BG03_02_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf06_uni01_center.png","reverse":false}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+@@message{"faceFile":"01_fa_gian_2_1_2_1_7_2_0.png","label":"Джан","voiceFile":"gian_3799.mp3","target":"message"}
+	«У, у-а!..»
+
+@@message{"target":"message"}
+	Меня вжимает в борт, будто я падаю вбок.
+	Мотоцикл виляет вправо и с бешеным
+	разгоном срывается с места.
+
+@@message{"target":"message"}
+	Когда мне наконец
+	удаётся высунуть голову…
+
+@@message{"target":"message"}
+	…мы уже летим в просветы
+	между контейнерами,
+
+@@message{"target":"message"}
+	легко, словно бабочка, пролетаем
+	между грузовиками и прицепами…
+
+@@soundfade{"time":1000,"volume":0,"target":"Giulio_Bike01_Start"}
+@@soundfade{"time":500,"volume":0,"target":"Gang_MG04"}
+@@message{"label":"Нападавший 3","target":"message"}
+	«К!! Вот сукины дети! Не дайте уйти!!»
+
+//;SE　投擲
+@@layervisible{"visible":false,"id":"message"}
+@@se{"id":"Bellet_Needle01","volume":1,"file":"SE_A1_07141_a.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@se{"id":"Bellet_Needle02","volume":1,"file":"SE_Action_0020.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+@@message{"label":"Нападавший 3","target":"message"}
+	«…Ай, больно!.. Э, э…»
+
+@@message{"label":"Нападавший 4","target":"message"}
+	«Старика оставь мне!
+	А вы кончайте молокососов… А… у-а…»
+
+@@soundfade{"time":1000,"volume":0}
+//;寒っ:ベレットが投げた針から毒が回ってしにます。
+@@se{"id":"Bellet_Needle03","volume":1,"file":"SE_Action_0020.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+@@message{"label":"Нападавший 5","target":"message"}
+	«Заводи! За ними… Х-холодно…»
+
+@@soundfade{"time":250,"volume":0,"target":"Bellet_Needle01"}
+@@soundfade{"time":250,"volume":0,"target":"Bellet_Needle02"}
+@@soundfade{"time":250,"volume":0,"target":"Bellet_Needle03"}
+//;SE:ばったり
+@@se{"id":"Gang05_Down","volume":1,"file":"SE_A5_10317.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+@@message{"faceFile":"47_bellett_0_0_0_1.png","label":"Беретто","voiceFile":"bellett_0027.mp3","target":"message"}
+	«Хозяин… Берегите себя. Боюсь,
+	что это… дело рук того человека…»
+
+@@soundfade{"time":500,"volume":0,"target":"Gang05_Down"}
+@@message{"target":"message"}
+	Дворецкий Беретто истратил все
+	отравленные иглы: на остриях снотворное,
+	выделенное из хлоралгидрата.
+
+@@message{"target":"message"}
+	Он кланяется вслед мотоциклу,
+	который вихрем уносится из порта.
+
+//;↓スペイン語　豚　クソ野郎
+@@message{"label":"Нападавший 6","target":"message"}
+	«Cerdo! Убью!»
+
+@@message{"target":"message"}
+	Дворецкий остался один. Те, кто ещё
+	на ногах, осыпают его испанской
+	бранью и наводят на него стволы.
+
+@@message{"target":"message"}
+	Но старик невозмутим
+	и не двигается с места.
+
+//;↓もちろんイヤミで
+@@message{"faceFile":"47_bellett_0_1_0_0.png","label":"Беретто","voiceFile":"bellett_0028.mp3","target":"message"}
+	«Какой изысканный испанский выговор…
+	Вас набрали где-нибудь на Кубе?»
+
+@@message{"target":"message"}
+	Стволы вот-вот выплюнут
+	огонь. И в этот миг…
+
+@@layervisible{"visible":false,"id":"message"}
+//;SE:少し離れたライフル
+//;SE:銃に着弾　ひしゃげる鉄と砕ける木
+@@se{"id":"Rifle_ShipSniper01","volume":0.65,"file":"SE_Weapon_0045.mp3","ambient":false,"playCount":0}
+@@wait{"time":250,"force":false}
+@@se{"id":"Gang06_GunBreak_A","volume":1,"file":"SE_Weapon_0046.mp3","ambient":false,"playCount":0}
+@@se{"id":"Gang06_GunBreak_B","volume":0.7,"file":"SE_B9_07108.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+@@message{"target":"message"}
+	…автомат в руках бандита
+	брызжет искрами у магазина,
+	сминается и вылетает у него из рук.
+
+@@soundfade{"time":500,"volume":0,"target":"Gang06_GunBreak_A"}
+@@soundfade{"time":500,"volume":0,"target":"Gang06_GunBreak_B"}
+@@message{"label":"Нападавший 7","target":"message"}
+	«У, у-а?!»
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":500,"volume":0,"target":"Rifle_ShipSniper01"}
+//;SE:ライフル　２発ほど　地面で跳弾
+@@se{"id":"Rifle_ShipSniper02","volume":0.65,"file":"SE_Weapon_0045.mp3","ambient":false,"playCount":0}
+@@wait{"time":250,"force":false}
+@@se{"id":"Rifle_ShipSniper02_Ricochets","volume":1,"file":"SE_Weapon_0046.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+@@wait{"time":500,"force":false}
+@@se{"id":"Rifle_ShipSniper03","volume":0.65,"file":"SE_Weapon_0045.mp3","ambient":false,"playCount":0}
+@@wait{"time":250,"force":false}
+@@se{"id":"Rifle_ShipSniper03_Ricochets","volume":1,"file":"SE_Weapon_0047.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+@@message{"target":"message"}
+	Все застывают. А пули одна за другой бьют
+	в бетон у самых ног, осколки летят во все
+	стороны, и бандиты пляшут, как чечётку.
+
+@@soundfade{"time":500,"volume":0,"target":"Rifle_ShipSniper01"}
+@@soundfade{"time":500,"volume":0,"target":"Rifle_ShipSniper02"}
+@@message{"faceFile":"","label":"Нападавший 7","voiceFile":"","target":"message"}
+	«А-а!.. Чт… Откуда?!»
+
+@@message{"target":"message"}
+	Они понимают: снайперы держат
+	их на мушке… Замирают на месте,
+	и руки с оружием бессильно опускаются.
+
+@@message{"faceFile":"47_bellett_0_1_0_0.png","label":"Беретто","voiceFile":"bellett_0029.mp3","target":"message"}
+	«Вот так. Будьте любезны, ручки вверх.
+	Скоро, полагаю, прибудут полицейские
+	машины. До тех пор стойте, как стоите».
+
+@@message{"target":"message"}
+	Старик достаёт из внутреннего
+	кармана часы, щёлкает
+	крышкой, смотрит на время…
+
+@@message{"target":"message"}
+	Мельком оборачивается и видит
+	хорошо знакомое судно…
+
+@@message{"target":"message"}
+	«Каракорум», стоящий у причала.
+
+@@message{"target":"message"}
+	И еле заметно кивает снайперам,
+	которые наверняка сейчас на палубе…
+	Начали поздновато, но в целом сносно.
+
+@@message{"target":"message"}
+	А тем временем…
+
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf03_slant02_rt.png","reverse":false}
+//;SE:遠くから走ってくるパトカー　サイレン　何台か
+@@se{"id":"PoliceCar_Siren","volume":0,"file":"SE_siren_B.mp3","ambient":true,"playCount":0}
+@@soundfade{"time":1500,"volume":0.15,"target":"PoliceCar_Siren"}
+@@message{"target":"message"}
+	…завывая сиренами, подъезжают
+	машины городской полиции,
+
+@@message{"target":"message"}
+	которые он обогнал по пути сюда,
+	и ещё несколько — Бюро, должно быть.
+
+@@message{"faceFile":"47_bellett_0_0_0_0.png","label":"Беретто","voiceFile":"bellett_0030.mp3","target":"message"}
+	«И всё же… не сходится. Для человека, который
+	столько лет плёл интриги в тени, это… грубовато…»
+
+@@message{"faceFile":"47_bellett_0_1_0_0.png","label":"Беретто","voiceFile":"bellett_0031.mp3","target":"message"}
+	«Хозяин… Второй босс. Если доведётся ещё
+	увидеться, старик… будет счастлив безмерно…»
+
+//;SE:パトカーのサイレン接近　急ブレーキ　ドアがたくさん開く
+//;シーン切り替え
+// →[as03_giulio_010:]
+@@soundfade{"time":1000,"volume":0,"target":"PoliceCar_Siren"}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

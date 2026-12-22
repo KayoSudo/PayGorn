@@ -1,0 +1,355 @@
+//回想パート
+
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;エピローグ　ジャンとイヴァン
+
+@@sound{"volume":0,"file":"BGM_08.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	Через две недели после истории
+	с Росси меня отправляют
+	в Нью-Йорк, на совет Союза.
+
+@@message{"target":"message"}
+	Там не только он: ещё надо показаться
+	на экономической конференции.
+	Со мной едет Иван, он же и охрана.
+
+@@message{"target":"message"}
+	Папаша Алессандро наконец вернулся
+	из Южной Америки, и я свалил на него
+	всё: и последствия, и прочую мороку.
+
+@@message{"target":"message"}
+	Благодаря этому мы выехали
+	с запасом по времени.
+
+@@message{"target":"message"}
+	Едем не самолётом, а на «Мерседесе»,
+	и за рулём Иван. Из Дайвана на запад
+	и в Нью-Йорк большим кругом.
+
+@@message{"target":"message"}
+	Дальняя дорога вдвоём.
+	Считай, наполовину отпуск.
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG50_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@wait{"force":false,"time":500}
+//;田舎の幹線道路
+
+@@se{"playCount":0,"ambient":true,"id":"Drive","volume":0,"file":"SE_Vehicle_0033_loop_b.mp3"}
+@@soundfade{"time":1500,"volume":0.25,"target":"Drive"}
+@@image{"file":"BG03_64_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	Едем себе по сельскому шоссе
+	и вдруг оба разом замечаем…
+
+@@message{"faceFile":"01_fa_gian_2_1_10_2_3_0_0.png","label":"Джан","voiceFile":"gian_4284.mp3","target":"message"}
+	«Стоп. Эта дорога… Слушай?..»
+
+@@message{"faceFile":"06_fa_ivan_4_1_1_0_4_0_0.png","label":"Иван","voiceFile":"ivan_0867.mp3","target":"message"}
+	«Ага… Точно ж? Эта дорога…»
+
+@@message{"target":"message"}
+	Знакомые места.
+
+@@message{"target":"message"}
+	Когда мы бежали из Мэдисона и впятером
+	катили в «Альфа-Ромео», нас сюда
+	случайно занесло. Рядом деревня Боуик.
+
+@@message{"faceFile":"01_fa_gian_2_1_4_2_3_0_0.png","label":"Джан","voiceFile":"gian_4285.mp3","target":"message"}
+	«Ух ты, сколько воспоминаний!
+	Та самая деревня!»
+
+@@message{"faceFile":"06_fa_ivan_1_1_1_0_0_0.png","label":"Иван","voiceFile":"ivan_0868.mp3","target":"message"}
+	«Заскочим? Времени-то у нас навалом».
+
+//;農道
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG10_48_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	«Мерседес» сворачивает
+	на просёлок и едет к домам впереди.
+
+@@soundfade{"time":1000,"volume":0,"target":"Drive"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@se{"playCount":0,"ambient":false,"id":"BenzStop","volume":0.6,"file":"SE_snow_brake.mp3"}
+@@image{"file":"BG04_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@message{"faceFile":"01_fa_gian_2_1_3_2_3_0_0.png","label":"Джан","voiceFile":"gian_4286.mp3","target":"message"}
+	«О… У них что, праздник?»
+
+@@soundfade{"time":500,"volume":0,"target":"BenzStop"}
+@@se{"playCount":0,"ambient":false,"id":"Car_Door_1","volume":1,"file":"SE_Vehicle_0021.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Car_Door_1"}
+	С площади посреди деревни
+	слышится шум, там людно и весело.
+
+@@message{"target":"message"}
+	Переглядываемся и, не доехав,
+	вылезаем из «Мерседеса».
+
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0054.mp3"}
+	К площади идём пешком…
+
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+//;村の中
+
+@@image{"file":"BG10_49_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":250,"volume":0,"target":"FukusuStep1"}
+	Надо же, угодили в самый разгар
+	праздника. Всё точь-в-точь как тогда…
+
+@@message{"faceFile":"","label":"Житель деревни 1","voiceFile":"","target":"message"}
+	«Ой… Э, э-э?! Да неужто?!»
+
+@@message{"faceFile":"","label":"Житель деревни 2","voiceFile":"","target":"message"}
+	«Да это ж вы!.. А ну! Староста,
+	эй, староста-а!! Подь-ка сюды!»
+
+@@message{"faceFile":"","label":"Староста деревни","voiceFile":"","target":"message"}
+	«Да чего там ещё…
+	Батюшки! Так это ж вы!!»
+
+@@message{"faceFile":"01_fa_gian_4_1_0_1_0_0_0_0.png","label":"Джан","voiceFile":"gian_4287.mp3","target":"message"}
+	«Ха-ха, здрасте-здрасте.
+	Мы тут случайно мимо ехали».
+
+@@message{"faceFile":"06_fa_ivan_4_1_2_2_4_0_0.png","label":"Иван","voiceFile":"ivan_0869.mp3","target":"message"}
+	«Давно не виделись… что ли. Мы это… в гости…»
+
+@@message{"faceFile":"","label":"Малыш","voiceFile":"","target":"message"}
+	«А-а! Дяденьки в полосочку!!»
+
+@@message{"label":"Жена старосты","target":"message"}
+	«Ой, глянь-ка, приоделись —
+	и сразу красавцы!
+
+@@message{"label":"Жена старосты","target":"message"}
+	Нынче-то, чай, не в бегах?
+	Праздник у нас, гуляйте на здоровье.
+	Поесть вам дать чего?»
+
+//;てらいなく
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_4288.mp3","target":"message"}
+	«Тогда для начала пива!»
+
+@@message{"faceFile":"06_fa_ivan_1_1_2_1_0_0.png","label":"Иван","voiceFile":"ivan_0870.mp3","target":"message"}
+	«Эй… То есть я ж не говорил, что не буду.
+	Мне тоже пива, пожалу… Давайте».
+
+@@message{"target":"message"}
+	Радушные жители встречают
+	нас как праздничных гостей,
+
+@@message{"target":"message"}
+	и мы никуда не спешим, гуляем
+	и лениво глазеем по сторонам…
+
+@@message{"faceFile":"06_fa_ivan_4_1_5_2_4_0_0.png","label":"Иван","voiceFile":"ivan_0871.mp3","target":"message"}
+	«А пиво у них всё такое же вкусное…»
+
+@@message{"faceFile":"01_fa_gian_2_1_12_4_0_0_0.png","label":"Джан","voiceFile":"gian_4289.mp3","target":"message"}
+	«Прямо как в тот раз…»
+
+@@message{"target":"message"}
+	Вспоминаю две последние недели,
+	такие плотные, и даже странно, что можно
+	вот так сидеть и никуда не торопиться.
+
+@@message{"target":"message"}
+	Рассеянно глядел вокруг,
+	а теперь перевожу взгляд на Ивана.
+
+// EV▼▼▼▼▼▼▼▼▼▼▼
+@@image{"file":"bad_ev109_as04_ivan_041_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+//01_fa_gian_4_1_0_0_0_0_0_0.png
+@@message{"label":"Джан","voiceFile":"gian_4290.mp3","target":"message"}
+	«Спасибо тебе, Иван».
+
+@@message{"target":"message"}
+	Слова ни к селу ни к городу,
+	и он теряется, это видно сразу.
+
+//06_fa_ivan_1_1_0_1_0_1.png
+@@message{"label":"Иван","voiceFile":"ivan_0872.mp3","target":"message"}
+	«З-за что? Чего это ты вдруг?»
+
+@@image{"file":"bad_ev109_as04_ivan_041_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//01_fa_gian_1_1_1_3_1_0_0.png
+@@message{"label":"Джан","voiceFile":"gian_4291.mp3","target":"message"}
+	«Да так… За то, что ты со мной. Знаешь, если б я
+	тогда и помер, то, наверное, смеясь… Везучий я, да?»
+
+//06_fa_ivan_2_1_0_3_0_1_0_0.png
+@@message{"label":"Иван","voiceFile":"ivan_0873.mp3","target":"message"}
+	«Опять ты со своим „помер“!..
+	Хорош сырость разводить! Я ж говорил:
+	сдохнешь раньше меня — убью!!»
+
+@@image{"file":"bad_ev109_as04_ivan_041_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//01_fa_gian_3_1_3_4_0_0_0.png
+@@message{"label":"Джан","voiceFile":"gian_4292.mp3","target":"message"}
+	«Ха-ха-ха…»
+
+// EV▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+//;場面転換
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG10_49_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@se{"playCount":0,"ambient":true,"id":"AMB_LAST","volume":0,"file":"SE_Ambient_0089.mp3"}
+@@soundfade{"time":1500,"volume":0.1,"target":"AMB_LAST"}
+	Сумерки густеют. Приходит
+	ночь и всё прячет в темноте.
+
+@@se{"playCount":0,"ambient":false,"id":"Ivan_STOP","volume":1,"file":"SE_Footstep_0053_a.mp3"}
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG10_49_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	Иван идёт сквозь праздничную толпу
+	и вдруг замечает, что рядом никого нет.
+
+@@soundfade{"time":500,"volume":0,"target":"Ivan_STOP"}
+@@message{"faceFile":"06_fa_ivan_1_1_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0874.mp3","target":"message"}
+	«А… Джан? Ты где?»
+
+@@message{"target":"message"}
+	Он останавливается, вертит
+	головой, но Джана не видно.
+
+@@message{"faceFile":"06_fa_ivan_3_1_7_2_2_0_0.png","label":"Иван","voiceFile":"ivan_0875.mp3","target":"message"}
+	«Джан? Джан!»
+
+@@se{"playCount":0,"ambient":true,"id":"IvanStep1","volume":0.85,"file":"SE_S181-43.mp3"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+	Иван зовёт в голос и бросается в толпу.
+
+@@image{"file":"BG10_49_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+	Нету. Светлую голову Джана,
+	а ростом он с Ивана, всегда видно
+	сразу. А сейчас её нет нигде.
+
+@@soundfade{"time":500,"volume":0,"target":"IvanStep1"}
+@@message{"faceFile":"06_fa_ivan_1_1_0_0_0_1.png","label":"Иван","voiceFile":"ivan_0876.mp3","target":"message"}
+	«С-слышьте, вы моего приятеля
+	не видали? Блондин такой!»
+
+@@message{"faceFile":"","label":"Житель деревни 1","voiceFile":"","target":"message"}
+	«Э?..»
+
+@@message{"target":"message"}
+	Иван цокает языком и снова…
+
+@@message{"faceFile":"06_fa_ivan_3_1_1_2_1_1_0.png","label":"Иван","voiceFile":"ivan_0877.mp3","target":"message"}
+	«Джан! Эй, отзовись! Ты куда делся, Джан?!»
+
+//;画面効果
+
+@@se{"playCount":0,"ambient":true,"id":"IvanStep2","volume":0.55,"file":"SE_Footstep_0053.mp3"}
+	Вокруг весело гомонят люди,
+	деревенские музыканты заводят мелодию,
+	а Иван всё ходит и ходит кругами.
+
+@@message{"faceFile":"06_fa_ivan_4_1_0_2_3_1_0.png","label":"Иван","voiceFile":"ivan_0878.mp3","target":"message"}
+	«Вот дурак, потерялся,
+	как маленький… Эй! Джан!..»
+
+//;画面効果
+
+@@soundfade{"time":1000,"volume":0.4,"target":"IvanStep2"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG10_49_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":1000,"volume":0.6,"target":"IvanStep2"}
+	Мимо Ивана проходят дети.
+	Уже поздно, и они идут домой.
+
+@@message{"faceFile":"06_fa_ivan_2_1_5_0_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0879.mp3","target":"message"}
+	«Где ты, Джан?.. Джан?!»
+
+//;画面効果
+
+@@soundfade{"time":1000,"volume":0.45,"target":"IvanStep2"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG10_49_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":1000,"volume":0.75,"target":"IvanStep2"}
+@@message{"target":"message"}
+	Взрослые остались на площади и тихо
+	греются у последних огней праздника.
+
+@@message{"faceFile":"06_fa_ivan_4_1_3_1_1_0_0.png","label":"Иван","voiceFile":"ivan_0880.mp3","target":"message"}
+	«Где же ты, Джан…»
+
+//;画面効果
+
+@@soundfade{"time":1000,"volume":0.45,"target":"IvanStep2"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@soundfade{"time":1000,"volume":0.7,"target":"IvanStep2"}
+	На деревенский праздник урожая
+	смотрит звёздное осеннее небо.
+
+@@message{"target":"message"}
+	Осенние звёзды мерцают так
+	красиво, будто и вправду вот-вот
+	осыплются золотыми монетами.
+
+@@message{"target":"message"}
+	Тихая осенняя ночь без ветра.
+	Воздух такой, что, кажется,
+	вбирает в себя все звуки.
+
+@@soundfade{"time":500,"volume":0,"target":"IvanStep2"}
+	И наконец Иван останавливается.
+
+//;ホッとした声
+//06_fa_ivan_3_1_8_1_8_0_0.png
+@@message{"label":"Иван","voiceFile":"ivan_0881.mp3","target":"message"}
+	«…А. Вот ты где…»
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":1500,"volume":0,"target":"AMB_LAST"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":1000}
+@@sestop{}
+//
