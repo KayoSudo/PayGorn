@@ -1,0 +1,215 @@
+//シーンID[ prison01_01AM02_bernardo_ep01 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	この数日間で、事態はサイコロの目どころかカードを
+	ぶちまけたように変化……というかワケが分からなく
+	なってしまっていた。
+
+@@message{"target":"message"}
+	幹部様たちがそろってパクられ、ここマジソン刑務所
+	に放り込まれたかと思ったら、今度は囚人の大量移送。
+	明らかに、この状況に対応できていないムショ側――
+
+@@message{"target":"message"}
+	一昨日、この食堂でダベったときは幹部様がたはみん
+	なまだまだ余裕、って感じだったが……今はどうだか。
+	とくにムショ慣れしてなさそうな、あいつ。
+
+@@message{"target":"message"}
+	とりあえず、現状を伝えて――
+
+@@message{"target":"message"}
+	あとは、ベルナルドのほうで得ている情報でも無いか
+	聞いてみるか。
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	仕事が一段落し、ダベりはじめたりしょぼい博打の輪
+	を囲み出したホールマンたちにおトイレと適当言って、
+	俺は独房の方へ。
+
+@@soundfade{"time":1000,"volume":0,"target":"GianStep1"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	どいつもこいつも、俺なんぞ気にもしていない。
+
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	俺はいったん自分の独房に戻って、だいぶ少なくなっ
+	てきた煙草と、種火のコヨリを隠し持った。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1000}
+//;背景:刑務所/上階通路（昼）
+// ▼BG：画像コマンド
+//;ジャンとは別の棟
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf08_rotate01_clock.png"}
+	ベルナルドたちが収監されている独房の方は……。
+	前に会った時に、階と房のナンバーは聞いてあった。
+	俺やイヴァンのような短期囚とは別の階――
+
+@@message{"target":"message"}
+	ベルナルドは４年、ルキーノは１１年。そういう長期
+	囚、そしてマフィアの幹部みたいな凶悪犯である彼ら
+	は、上の方の階に収監される。
+
+//;背景:刑務所/上階通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+//;SE:ジャンの足音、止まる　低いざわめき
+
+@@message{"target":"message"}
+	その階の通廊には、まだ整列させられたままの囚人
+	たちの列が残っていた。見覚えのない看守どもが、
+	それを罵声と棍棒で独房に押し込んで……いる。
+
+@@message{"target":"message"}
+	この階の連中が食堂に来たのは見ていない。
+	……もしかすると、俺たちと同じように飯抜きで労役
+	をさせられ、腹ペコで独房に戻されているのかもだった。
+
+@@message{"target":"message"}
+	俺は、何かの用事を済ませるふりをして通廊を進む。
+	白黒の行列の中には、ベルナルド、そしてルキーノの
+	長身も見えない。
+
+@@message{"target":"message"}
+	……ということは、二人はもう房の中か、ラッキー。
+	俺は、看守にペコペコしながら、もう房に戻された囚
+	人たちに向かって“商売”のフリをして、進む。
+
+@@message{"faceFile":"01_fa_gian_2_0_4_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0072.mp3","target":"message"}
+	「ほいほい。火ぃ、ほしい紳士はいねえかぁ？」
+
+@@message{"target":"message"}
+	俺は鉄格子の向こうの囚人たちに向かって声をかけな
+	がら歩く。
+
+@@message{"target":"message"}
+	火が使える食堂と休憩場以外で煙草を吸いたくなって
+	貴重品のマッチをもっていないやつは、俺のようなホー
+	ルマンからこうしてもらうしかない。
+
+@@message{"target":"message"}
+	もちろん、ただじゃない。１回でタバコ１本、あるい
+	はシケモク３～４個。監獄で火を持ち歩くことを黙認
+	されているのも、このホールマン特権の一つだ。
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"03_fa_bernardo_3_0_1_1_2_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0054.mp3","target":"message"}
+	「……ジャン……？？　おまえ、どうして――」
+
+@@message{"target":"message"}
+	何人かの囚人に煙草の火をやっていると、俺に気づい
+	たベルナルドが鉄格子の向こうで声と顔を向ける。
+	……俺は、それに気づかないふりをして――
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep2","volume":1,"file":"SE_Footstep_0013.mp3"}
+	……いきなりベルナルドのところに行くと怪しまれる。
+	俺は、ちっぽけな火のくすぶる種火をぶらぶらさせて
+	空気を食わせながら……。
+
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical03_hrz.png"}
+//;※↓　２行目から、声を潜めてシリアスに
+@@soundfade{"time":2500,"volume":0,"target":"GianStep2"}
+@@message{"faceFile":"01_fa_gian_1_0_1_5_3_0_0.png","label":"ジャン","voiceFile":"gian_0073.mp3","target":"message"}
+	「シニョーレ。煙草を一服、いかが？
+	　……すまんベルナルド、遅くなった――」
+
+@@message{"target":"message"}
+	ベルナルドは、まだ通廊に伸びている囚人の列、看守
+	に鋭い視線を一瞬、投げて……。
+	無言で、俺を眼鏡の奥の目で見上げ、笑う。
+
+@@image{"file":"03_st_bernardo_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"03_fa_bernardo_1_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0055.mp3","target":"message"}
+	「もらおうか。こっちの房に来られるということは……
+	　ホールマン……だったか？
+	　よくやったジャン、会いたかったよ」
+
+@@message{"target":"message"}
+	持っていた配給煙草に俺の種火で火をつけ、代金の
+	シケモクを俺に渡す。
+	俺は、そのシケモクの一本を口にくわえ、
+
+@@message{"faceFile":"01_fa_gian_3_0_4_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0074.mp3","target":"message"}
+	「……ご覧のとおり、新入りの囚人がポップコーンに
+	　出来るくらい押し込まれた。
+	　ムショの方も対応しきれてない、混乱してる」
+
+@@message{"faceFile":"01_fa_gian_3_0_4_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0075.mp3","target":"message"}
+	「ベルナルド、あんたの方でなんか……聞いてないか？
+	　この囚人どものブラックホールが何なのか――」
+
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"03_fa_bernardo_2_0_0_1_5_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0056.mp3","target":"message"}
+	「……すまない。俺もそれは気になったが……」
+
+@@message{"target":"message"}
+	ベルナルドは２本目の煙草の火を断ると、力なく肩を
+	落として、言った。
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_3_5_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0057.mp3","target":"message"}
+	「昨日、予定されていた弁護士との面会ができなかった。
+	　苦情は言ったんだが、とり合ってもらえなかったよ。
+	　――ふだんなら有り得ないんだがな……」
+
+@@message{"faceFile":"01_fa_gian_4_0_4_0_3_0_0_0.png","label":"ジャン","voiceFile":"gian_0076.mp3","target":"message"}
+	「マジかよ、だってあんたの弁護士だろ。
+	　裁判所や病院の前でタムロってるレベルのじゃねえ
+	　んだろ？　それが面会謝絶かよ」
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_3_5_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0058.mp3","target":"message"}
+	「……ああ、向こうからも苦情は入れているはずだが、
+	　今日になっても電話連絡さえさせてもらえない。
+	　――少々、マズイことになった」
+
+@@message{"faceFile":"01_fa_gian_3_0_4_5_0_0_0.png","label":"ジャン","voiceFile":"gian_0077.mp3","target":"message"}
+	「まあまあ。……っと、長居し過ぎたか」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	俺は、別の房の囚人が、火を欲しそうなツラを鉄格子
+	に張り付けているのを見つけ……そっちに手を振る。
+	……あんまり一ヶ所に張り付いてると、怪しまれる。
+
+@@message{"target":"message"}
+	……このワケのわからん現状で、あんまり目立ちたく
+	はない。……俺はしがない下っぱホールマン。
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_3_0_0_0.png","label":"ジャン","voiceFile":"gian_0078.mp3","target":"message"}
+	「……俺はこうやってホールマンを続けて、なるべく、
+	　他の連中と連絡とるよ」
+
+@@message{"faceFile":"03_fa_bernardo_2_0_1_1_5_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0059.mp3","target":"message"}
+	「助かるよ、ジャン――
+	　今はお前しか頼れない……」
+
+@@soundfade{"volume":0,"time":1500}
+	俺はうなずいて、長話しすぎた鉄格子の前から離れた。
+
+//;ここまで
+// →[prison01_02PM01_intro:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

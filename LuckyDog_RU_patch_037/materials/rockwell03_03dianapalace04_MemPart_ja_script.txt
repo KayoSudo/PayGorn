@@ -1,0 +1,159 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@image{"file":"BG02_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG02_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+@@message{"target":"message"}
+	――…………
+
+@@message{"faceFile":"30_fa_ernest_0_0_0_1_0.png","label":"エルネスト","voiceFile":"ernest_0017.mp3","target":"message"}
+	「うん？　なんだ、そいつはいったい」
+
+@@message{"faceFile":"31_fa_magro_0_1_0_1_0.png","label":"マーグロ","voiceFile":"magro_0009.mp3","target":"message"}
+	「なンだあ、その汚ねえガキは？」
+
+@@message{"target":"message"}
+	……その場にいた男たちが、不機嫌そのものの声と、
+	ツラを俺に向けて、いた……。
+
+@@message{"target":"message"}
+	エアコンがうまく効いていないこのラウンジで、どの
+	野郎の面にも、脂ぎった汗が浮かんでいる……。
+
+@@message{"target":"message"}
+	居並ぶ、シカゴ訛りのヤクザども――
+
+@@message{"target":"message"}
+	……俺は、そいつらの前にサルのように引き出され……。
+
+//;EV▽▽▽
+//;bad_ev030
+@@sound{"volume":0,"file":"BGM_bad08.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"bad_ev030_rockwell03_03dianapalace04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf02_horizontal05_nlp.png"}
+@@message{"label":"デイヴ","voiceFile":"dave_0123.mp3","target":"message"}
+	「さぁ、皆様！　シカゴの名誉ある組織の諸兄方！
+	　こちらに引っ立てました、この男――
+	　皆様、ご存知でしょう？」
+
+//;ＣＲ：５＝シーアールファイブ
+@@message{"label":"デイヴ","voiceFile":"dave_0124.mp3","target":"message"}
+	「近頃、東海岸で粋がっているマフィア、ＣＲ：５。
+	　こいつはその一員にございます」
+
+@@message{"target":"message"}
+	……クソッタレ野郎、デイヴの耳障りな声。
+	その声、そして手下どもの腕で引きずり出された俺に、
+	シカゴのヤクザどもが目を向けた。
+
+@@message{"label":"エルネスト","voiceFile":"ernest_0018.mp3","target":"message"}
+	「……ＣＲ：５か。ふん。
+	　代替わりしてずいぶんお綺麗になったとは聞いてい
+	　たが――そいつが、なんだってんだ？」
+
+@@message{"label":"デイヴ","voiceFile":"dave_0125.mp3","target":"message"}
+	「よくぞお尋ねくださいました。この男……。
+	　ＣＲ：５のボス、死神アレッサンドロ、そして幹部
+	　グレゴレッティほどの大物ではありませんが――」
+
+@@message{"label":"デイヴ","voiceFile":"dave_0126.mp3","target":"message"}
+	「それでも、皆さん。
+	　この名を一度は耳にしたことがお有りでしょう？」
+
+@@message{"label":"デイヴ","voiceFile":"dave_0127.mp3","target":"message"}
+	「ラッキードッグ・ジャンカルロ！」
+
+@@message{"target":"message"}
+	……クソッタレ野郎の口が――俺の名前を、吐いた。
+
+@@message{"label":"コロンビ","voiceFile":"colombi_0011.mp3","target":"message"}
+	「ほう。ラッキードッグ？」
+
+@@message{"label":"マーグロ","voiceFile":"magro_0010.mp3","target":"message"}
+	「はあ、なんだあそりゃあ。
+	　叔父貴、知ってんのかいそのガキのことをよ」
+
+//;前段は甥っ子のマーグロに、後段はデイヴへの問いかけ
+//;コロンビ、ボングのおっさん連中は、若い衆の噂程度に聞いただけ
+@@message{"label":"コロンビ","voiceFile":"colombi_0012.mp3","target":"message"}
+	「まあ、くだらん噂のたぐいだ――が、そいつが本物
+	　の、ラッキードッグ……だってのか？」
+
+@@message{"label":"エルネスト","voiceFile":"ernest_0019.mp3","target":"message"}
+	「まさか、こんな貧相なガキが、なぁ……
+	　ちょいと名前負けが過ぎやしねぇか？」
+
+//;若い衆はリアルタイム世代
+@@se{"playCount":0,"ambient":true,"id":"gaya","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1000,"volume":0.25,"target":"gaya"}
+@@message{"faceFile":"","label":"シカゴマフィア１","voiceFile":"","target":"message"}
+	「……おいおいおい。ラッキードッグと来たか。
+	　こいつは驚いた」
+
+//;シカゴマフィア:ダイアナパレス２は過去に刑務所でジャンを見たことがある
+@@message{"faceFile":"","label":"シカゴマフィア４","voiceFile":"","target":"message"}
+	「マジだ……。あいつ、ラッキー・ジャンだぜ」
+
+//;SE:ガヤガヤとざわめき
+//;↓話は聞いていたけど……えっ、いまここで？
+@@message{"label":"イーサン","voiceFile":"ethan_0018.mp3","target":"message"}
+	「―――ジャン……。――だと…………？」
+
+//;SE:ガヤガヤとざわめき。大きくなる
+@@soundfade{"time":1500,"volume":0.3,"target":"gaya"}
+@@message{"label":"マーグロ","voiceFile":"magro_0011.mp3","target":"message"}
+	「おぅ、てめえら。
+	　こいつァ、そんな有名人なのか？」
+
+@@message{"faceFile":"","label":"シカゴマフィア２","voiceFile":"","target":"message"}
+	「ムショに入ってたやつから聞いたことが……。
+	　やたらと運がいい野郎がいるって――
+	　ええ、そう、聞いています」
+
+@@message{"faceFile":"","label":"シカゴマフィア２","voiceFile":"","target":"message"}
+	「脱獄名人で――シンシン刑務所からもあっさり抜け
+	　たって、いう……」
+
+@@message{"label":"コロンビ","voiceFile":"colombi_0013.mp3","target":"message"}
+	「生まれ持った強運、なのに運を生かせないチンピラ。
+	　それで――
+	　ついたあだ名がラッキードッグ、だったか」
+
+@@message{"faceFile":"","label":"シカゴマフィア１","voiceFile":"","target":"message"}
+	「ええ、だいたい。そんな感じのヤツです」
+
+@@image{"file":"BG02_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	――うるせえ………
+
+@@message{"target":"message"}
+	――クソにたかるハエより、うるせえ………
+
+@@message{"target":"message"}
+	――気安く俺の名前を呼ぶんじゃねえ……
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@soundfade{"time":1000,"volume":0,"target":"gaya"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

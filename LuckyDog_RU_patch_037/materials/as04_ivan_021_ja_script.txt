@@ -1,0 +1,205 @@
+//シーンID[ as04_ivan_021 ]
+
+@@sound{"file":"BGM_08.mp3","volume":1}
+@@image{"y":-14,"file":"BG10_02_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":true}
+//;ＳＥ　呼び鈴
+@@se{"id":"nock","volume":1,"file":"SE_S051-5612.mp3","ambient":false,"playCount":0}
+@@soundfade{}
+@@message{"faceFile":"","label":"部下","voiceFile":"","target":"message"}
+	「失礼します、カポ。ご来客です。
+	　ボスコーノ役員とお連れの方が」
+
+@@message{"target":"message"}
+	ボスコーノ役員……また、あのおっさんか。
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+//;応接室
+
+@@soundfade{"target":"nock","volume":0}
+@@image{"y":-14,"file":"BG10_09_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+	俺が応接室──“特別”じゃない、普通のほうだ
+	──に顔を出すと……。
+
+@@sound{"file":"BGM_20.mp3","volume":1}
+@@message{"faceFile":"34_fa_cavalli_0_1_0_0_0_0.png","label":"カヴァッリ","voiceFile":"cavalli_0159.mp3","target":"message"}
+	「おお、ジャン──わしも顔を出させてもろうとる」
+
+@@message{"faceFile":"","label":"ボスコーノ","voiceFile":"boscono_0016.mp3","target":"message"}
+	「失礼、二代目。
+	　本日は、役員会を代表して参りました。
+	　改めて、先の件について──」
+
+@@message{"target":"message"}
+	カヴァッリ爺様に、さっきの親父からの連絡のことを
+	言いたかったが、後にしないといけねー空気だな。
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_0_0_0.png","label":"ジャン","voiceFile":"gian_4153.mp3","target":"message"}
+	「先の件って、どれ？　もう仕事が多くってさ」
+
+@@message{"faceFile":"","label":"ボスコーノ","voiceFile":"boscono_0017.mp3","target":"message"}
+	「エンリコ・ロッシの件です。役員会で合議しました。
+	　役員会は、ここに、抗議の意を伝えます。
+	　組織に楯突いた人間を迎え入れるとは何事か、と」
+
+@@message{"target":"message"}
+	蒸し返すのかよ……。
+
+@@message{"faceFile":"","label":"ボスコーノ","voiceFile":"boscono_0018.mp3","target":"message"}
+	「カポの責任、重々お分かりですか？
+	　ロッシは、先代が不問にしたとはいえ、身内殺し。
+	　更に、傭兵時代、ＮＹでの因縁も背負っています」
+
+@@message{"faceFile":"","label":"ボスコーノ","voiceFile":"boscono_0019.mp3","target":"message"}
+	「着いて早々、ロックフォート港で流血沙汰を起こし
+	　た人間を、客人に迎えるとは。
+	　もし何か起これば、カポの責任ですよ？」
+
+@@message{"target":"message"}
+	しつっこいな……。
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_2_0_0_0.png","label":"ジャン","voiceFile":"gian_4154.mp3","target":"message"}
+	「──何そんなにビビってるんだ、あんたら？
+	　まるで、ロッシに関して、後ろ暗いコトでも隠して
+	　るみたいだぜ？」
+
+@@screeneffect{"type":"shake","y":8,"time":250,"x":8}
+@@message{"label":"ボスコーノ","voiceFile":"boscono_0020.mp3","target":"message"}
+	「……！　な、なな、なにを、役員である私を侮辱する
+	　気かっ……！？」
+
+@@message{"target":"message"}
+	その冷静さを失った感情的な反応が、モロ怪しい。
+
+@@message{"faceFile":"34_fa_cavalli_0_1_0_5_0_0.png","label":"カヴァッリ","voiceFile":"cavalli_0160.mp3","target":"message"}
+	「ジャンカルロ、止めよ。
+	　ボスコーノ役員も落ち着かぬか。
+	　ロッシの件については、わしが裁定を下す──」
+
+@@message{"faceFile":"","label":"ボスコーノ","voiceFile":"boscono_0021.mp3","target":"message"}
+	「結構です。お断りいたします、顧問──もうすぐ
+	　ＮＹに移られるのでしょう？
+	　隠居を控えたご老人には荷の重い問題でしょう」
+
+@@message{"faceFile":"34_fa_cavalli_0_4_1_1_1_0.png","label":"カヴァッリ","voiceFile":"cavalli_0161.mp3","target":"message"}
+	「な……」
+
+@@message{"target":"message"}
+	そういやこないだの長老会に同席してたっけな、
+	コイツ──せせら笑いやがって、むかつく。
+	自分が馬鹿にされるより嫌だ。
+
+//;ＳＥ　電話
+
+@@se{"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3","ambient":true,"playCount":0}
+	応接室の電話機が鳴り出した。
+	多分、内線による呼び出しだ。
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"id":"Juwaki_1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+	爺様が、急ぎ、受話器を取り上げる。
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_1"}
+@@message{"faceFile":"34_fa_cavalli_0_1_1_1_1_0.png","label":"カヴァッリ","voiceFile":"cavalli_0162.mp3","target":"message"}
+	「カヴァッリじゃ。……なに？
+	　ちょっと待てぃ、ここにおる。
+	　ジャンカルロ！　イヴァンからじゃ！」
+
+@@message{"target":"message"}
+	俺は、役員達を睨み付けるのを中断して立ち上がると、
+	爺様から受話器を受け取った。
+
+@@message{"faceFile":"01_fa_gian_1_1_4_3_0_0_0.png","label":"ジャン","voiceFile":"gian_4155.mp3","target":"message"}
+	「どうした、イヴァン？
+	　お前、市街に出てたんじゃ」
+
+//電話
+//06_fa_ivan_1_1_0_0_1_0.png
+@@message{"faceFile":"","label":"イヴァン","voiceFile":"ivan_0795_phone.mp3","target":"message"}
+	「ああ。ダウンタウンからだ。
+	　ロッシが動き出した。
+	　アパートから出て、徒歩で移動してる」
+
+@@message{"faceFile":"01_fa_gian_1_1_4_3_4_1_0.png","label":"ジャン","voiceFile":"gian_4156.mp3","target":"message"}
+	「わかった、すぐ行く」
+
+@@se{"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@message{"target":"message"}
+	──電話を切り、俺は、急用が出来たと役員達に告げ
+	た。
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_Oku1"}
+@@message{"faceFile":"34_fa_cavalli_0_1_1_1_1_0.png","label":"カヴァッリ","voiceFile":"cavalli_0163.mp3","target":"message"}
+	「ジャン……どうしたのじゃ？」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_2_0_0_0.png","label":"ジャン","voiceFile":"gian_4157.mp3","target":"message"}
+	「……あの男の責任は、俺にあるから」
+
+//;応接室を出る
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf02_horizontal01.png","reverse":false}
+@@se{"id":"Door_Close1","volume":1,"file":"SE_A6_22583.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG10_12_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Door_Close1"}
+	市街に向かう為、車を準備させていると、
+
+@@image{"y":-14,"file":"05_st_giulio_after_001.png","flipX":false,"target":"image1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+//;気配を消しつつジャンさんに接近
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0704.mp3","target":"message"}
+	「ジャン、さん……どちらへ……？」
+
+@@screeneffect{"type":"star","y":12,"time":150,"x":12}
+@@message{"faceFile":"01_fa_gian_2_1_1_1_3_2_0.png","label":"ジャン","voiceFile":"gian_4158.mp3","target":"message"}
+	「うわぉ！！　って、ああ。ダウンタウンヘな。
+	　ロッシが、動き出したらしいんだ」
+
+@@message{"target":"message"}
+	いつの間にか背後にジュリオがいた。
+
+@@image{"y":-14,"file":"05_st_giulio_after_003.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_4_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0705.mp3","target":"message"}
+	「俺、……護衛に、ついていきます」
+
+//;笑う
+@@message{"faceFile":"01_fa_gian_4_1_0_0_5_0_0_0.png","label":"ジャン","voiceFile":"gian_4159.mp3","target":"message"}
+	「いや、いらね。殺し合いしに行くわけじゃないしな。
+	　そんな心配すんなヨ、ジュリオ。留守番頼むぜ」
+
+@@message{"target":"message"}
+	笑ってやるが、ジュリオは厳しい表情を変えない。
+
+@@message{"faceFile":"01_fa_gian_2_1_10_0_0_0_0.png","label":"ジャン","voiceFile":"gian_4160.mp3","target":"message"}
+	「……じゃあ、さ。
+	　ああいう化物と、もし殺り合うことになったらどう
+	　すればいいカナ？」
+
+@@message{"target":"message"}
+	ジュリオは、ツラそうな表情で首を振った。ワーオ。
+
+@@image{"y":-14,"file":"05_st_giulio_after_002.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_4_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0706.mp3","target":"message"}
+	「その時は、俺がやります――」
+
+@@message{"target":"message"}
+	初代狂犬に対抗できるは、二代目狂犬のみ。
+	それだけ、とは──。
+
+@@message{"target":"message"}
+	……冗談じゃなさそうなのが怖いぜ。
+
+// →[as04_ivan_022:]
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@sestop{}
+// END

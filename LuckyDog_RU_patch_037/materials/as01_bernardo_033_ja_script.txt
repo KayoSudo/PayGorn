@@ -1,0 +1,201 @@
+//シーンID[ as01_bernardo_033 ]
+
+@@sound{"volume":1,"file":"BGM_gt03.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;デイバン市街
+
+@@image{"file":"BG03_28_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	靴磨きの道具を持った浮浪児が、歩くシカゴマフィア
+	に声を掛ける。
+
+@@message{"faceFile":"","label":"浮浪児１","voiceFile":"","target":"message"}
+	「靴、靴磨き、させてくださいやぁ！　ねぇ！」
+
+@@message{"faceFile":"","label":"浮浪児１","voiceFile":"","target":"message"}
+	「──うわぁ、シカゴのお人は粋だね。
+	　サイコークールだ、デイバンのヤクザはこんないい
+	　靴履いてないよ！」
+
+@@message{"target":"message"}
+	ヤクザ達は笑って、足を止め──。
+
+@@message{"target":"message"}
+	浮浪児が、嬉しげに靴磨き台を置くのを眺めた。
+
+@@message{"faceFile":"","label":"浮浪児１","voiceFile":"","target":"message"}
+	「ちょいとお待ちを、ニィさん──」
+
+@@se{"playCount":0,"ambient":false,"id":"Gasa1","volume":1,"file":"SE_LF_0009.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"Gasa1"}
+	道具袋から、背の低い少年がガチャガチャと音を立て、
+	何かを取り出した。
+
+//;ＳＥ　手錠掛けるカチャカチャ、数回連続
+@@message{"faceFile":"","label":"浮浪児１","voiceFile":"","target":"message"}
+	「──えぇいっ！！」
+
+@@se{"playCount":0,"ambient":false,"id":"Tejou1","volume":1,"file":"SE_Misc_0014.mp3"}
+@@colorflush{"color":4056730828,"time":50,"postTime":250,"preTime":100}
+@@soundfade{"time":1500,"volume":0,"target":"Tejou1"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Tejou2","volume":1,"file":"SE_Misc_0014.mp3"}
+@@wait{"force":false,"time":250}
+@@soundfade{"time":1500,"volume":0,"target":"Tejou2"}
+	次いで、ヤクザ達は連続して驚きの声を上げた。
+
+@@message{"target":"message"}
+	自分達全員の足が、手錠で繋がれてしまったのだと、
+	その現実を理解するのに数秒。
+
+@@message{"faceFile":"","label":"浮浪児１","voiceFile":"","target":"message"}
+	「へんっ、フニャチンのナマコ野郎！
+	　だっせぇ靴でイキがってんじゃねえよ！」
+
+@@message{"faceFile":"","label":"ヤクザ４","voiceFile":"","target":"message"}
+	「このクソガキが──！」
+
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep1","volume":0.7,"file":"SE_Footstep_0005.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep1"}
+	罵声を上げたヤクザ達は、靴磨きが逃げ込んでいった
+	路地の角から、複数の別の浮浪児達が顔を出したのに
+	気付く。
+
+@@message{"target":"message"}
+	小鬼のような悪童たちの手には、燃える──コーラ瓶。
+
+@@message{"faceFile":"","label":"浮浪児１","voiceFile":"","target":"message"}
+	「今だぁ、てめーら！」
+
+@@se{"playCount":0,"ambient":false,"id":"Nageru1","volume":1,"file":"SE_Action_0030.mp3"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@soundfade{"time":1000,"volume":0,"target":"Nageru1"}
+@@se{"playCount":0,"ambient":false,"id":"Glass1","volume":1,"file":"SE_Action_0004.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Fire1","volume":1,"file":"SE_Ambient_0025.mp3"}
+@@colorflush{"color":4060086271,"time":50,"postTime":50,"preTime":50}
+@@soundfade{"time":1500,"volume":0,"target":"Glass1"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+	足を枷で連結されてて逃げられず、火炎瓶を立て続け
+	に投げつけられた男たちは、道端にして生きながら焼
+	かれた。
+
+//;↓こちら台本化用にキャラ名を入れていますが、
+//;ゲーム中にはテキストを出さず、ここ固有の悲鳴ＳＥとして扱っていただければ幸いです。
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"frame.png"}
+@@message{"faceFile":"","label":"ヤクザ４","voiceFile":"","target":"message"}
+	「ぎぃやぁぁぁぁーっ！！」
+
+@@message{"target":"message"}
+	辺りに響き渡り、消えていく絶叫──。
+
+@@soundfade{"time":1500,"volume":0,"target":"Fire1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+//;背景　酒場
+@@image{"file":"BG10_42_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"label":"ヤクザ２","target":"message"}
+	「もっと良い酒持ってこいよ！　おい！
+	　こっちだほら、逃げるなよネエちゃん、
+	　ん、ほら可愛がってやるから、な？」
+
+@@message{"target":"message"}
+	下着姿で酌をさせられていた娘が、耐えきれずに床に
+	崩れ落ちそうになった時──。
+
+//;ＳＥ　扉開く、ばたーん
+@@se{"playCount":0,"ambient":false,"id":"Door_Open1","volume":1,"file":"SE_Facilities_0023.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"Door_Open1"}
+@@message{"label":"浮浪児２","target":"message"}
+	「たいへんだ！　デイバンのヤクザどもがマシンガン
+	　持ってこっち来てる！！」
+
+@@message{"target":"message"}
+	突然、汚いなりの痩せた浮浪児が、裏口のドアから
+	飛び込んできた。
+
+@@message{"faceFile":"","label":"ヤクザ２","voiceFile":"","target":"message"}
+	「な、なんだと、あいつら、手出しはできねぇ筈──」
+
+@@message{"faceFile":"","label":"浮浪児２","voiceFile":"","target":"message"}
+	「こっちだよ、ニィさん達！　こっちこっち！」
+
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep2","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG03_60_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep2"}
+	慌てるシカゴマフィア達は、その子どもの誘導する
+	まま、裏口から外へ――。
+
+//;ＳＥ　裏道をドタドタ複数の足音
+@@message{"faceFile":"","label":"浮浪児２","voiceFile":"","target":"message"}
+	「こっちこっち──、ここを曲がって──、はい、こ
+	　こで上見て、上！」
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+	いきなり上を指差され、一団の男達は素直に顔を上げ
+	た。
+
+@@message{"faceFile":"","label":"ヤクザ２","voiceFile":"","target":"message"}
+	「って、何が──、ふギャッ！？」
+
+@@se{"playCount":0,"ambient":false,"id":"Gan1","volume":1,"file":"SE_Action_0040.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG03_60_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1500,"volume":0,"target":"Gan1"}
+@@se{"playCount":0,"ambient":false,"id":"Gan2","volume":1,"file":"SE_Action_0007.mp3"}
+@@colorflush{"color":-16777217,"time":50,"postTime":50,"preTime":50}
+@@soundfade{"time":1500,"volume":0,"target":"Gan2"}
+	上空から降ってくる、レンガや敷石。
+	慌てて、腕でかばっても遅い。
+
+@@se{"playCount":0,"ambient":false,"id":"Gan3","volume":1,"file":"SE_Action_0040.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1500,"volume":0,"target":"Gan3"}
+@@message{"faceFile":"","label":"ヤクザ２","voiceFile":"","target":"message"}
+	「く、くそァ！　ガハッ、や、止め──！」
+
+@@message{"target":"message"}
+	ケガを負ってうずくまる男達の前、暗がりから、のそ
+	りと浮浪者達が姿を見せる。
+	その腕には、廃材や棍棒が握られており──。
+
+//;ＳＥ　ぼこすか戦争、ドカバキ
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"","label":"ヤクザ５","voiceFile":"","target":"message"}
+	「て、てめぇら！　罠か、くっそぉぉぉー！！」
+
+@@se{"playCount":0,"ambient":false,"id":"Punch_Kick1","volume":1,"file":"SE_Weapon_0031.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG03_60_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	本来なら相手にもならない連中から受ける、一方的な
+	暴力。血を吐き、地面で動けなくなるまで、シカゴの
+	男達は殴り倒された……。
+
+@@soundfade{"time":1000,"volume":0,"target":"Punch_Kick1"}
+// →[as01_bernardo_034:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+// END

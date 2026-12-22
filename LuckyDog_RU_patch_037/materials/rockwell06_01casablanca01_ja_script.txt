@@ -1,0 +1,262 @@
+//シーンID[ rockwell06_01casablanca01 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":2000}
+//;最初は黒画面から
+//;背景:ロックウェル/カサブランカ/モーテル
+//;焚き火
+
+@@se{"playCount":0,"ambient":false,"id":"fire","volume":0,"file":"SE_B9_18300.mp3"}
+@@soundfade{"time":1000,"volume":0.25,"target":"fire"}
+@@image{"file":"BG02_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical01_vrt.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	……空気が乾いていて、埃っぽかった。
+	……息をするたびに喉と、口の中がひりつく。
+	……だが、目を開けて起き上がる気にもならず――
+
+//;SE:緩やかな焚き火の音
+
+@@message{"target":"message"}
+	……小さく、ゆっくりと火の燃える音がしていた。
+	……俺はその音と、渇いた空気の中で。
+	……久しぶりに飲んだアスピリンの余韻に浸っていた。
+
+@@message{"target":"message"}
+	……痛み止めはよく効いている。
+	……身体中が、ペンチで拗じられるように痛かったが。
+	……それを傍目に、俺はウトウトとろけて、眠る。
+
+@@soundfade{"time":1000,"volume":0,"target":"fire"}
+@@image{"file":"BG02_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical01_vrt.png"}
+@@wait{"force":false,"time":1000}
+//;ゆっくり眠りにおちる　フェードアウト演出
+//;※※　過去のフラッシュバック
+
+@@message{"target":"message"}
+	自分の喉、そして鼻から間抜けな寝息が漏れているの
+	がわかる。
+	……クソ、俺は何をのんきに寝こけている……。
+
+@@message{"target":"message"}
+	……どれくらい、ひさしぶりだろうか？
+	……何で俺は、こんなに安心しているんだろうか？
+	……こんな、廃屋みたいな汚い部屋のベッドで寝て――
+
+@@image{"file":"BG02_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical01_vrt.png"}
+@@wait{"force":false,"time":500}
+//;SE:部屋の中を歩くバクシー、ブーツ
+@@se{"playCount":0,"ambient":true,"id":"step","volume":1,"file":"SE_S182-16.mp3"}
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_6_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0763.mp3","target":"message"}
+	「アハハンハ～ン。
+	　……チョイと出ましたおサルのギャング～
+	　ぱんつガビガビ　ガービガビ、っとくら」
+
+@@message{"target":"message"}
+	……キチガイ野郎がアタマのおかしい鼻歌をうたう。
+	……やつが、バクシーのブーツが床板を軋ませる。
+	……あのアタマのおかしいギャングが、居て――
+
+@@message{"target":"message"}
+	……何で、俺はこんなにぐったりくつろいでる……。
+
+@@message{"target":"message"}
+	……身体中が痛くって、腹がねじれるように苦しくて。
+	……なのに。
+	……どれくらいぶりだろう、こんなに――
+
+//;SE:ベッド寝返り、軋む
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"bed","volume":1,"file":"SE_bed2.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"step"}
+@@sound{"volume":0,"file":"BGM_bad04.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0764.mp3","target":"message"}
+	「おーう。起きたかよ。
+	　――しっかしおめえもたいがい、タフだな。
+	　あれだけボコられて、そんで寝られるってよ」
+
+@@soundfade{"time":500,"volume":0,"target":"bed"}
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_4_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0765.mp3","target":"message"}
+	「ふつーは苦しくって横にもなってられねえや」
+
+@@se{"playCount":0,"ambient":false,"id":"bed2","volume":1,"file":"SE_bed.mp3"}
+	俺は、黄ばんだシーツの上で起き上がり――
+	軋むベッドから降りて、つま先に靴を引っ掛ける。
+	身体を起こすと、痛みがまたぶり返してくる。
+
+@@soundfade{"time":500,"volume":0,"target":"bed2"}
+	……だが。
+	ぶり返す痛みよりも、腹立ち、悔しさ、そして。
+	情けなさのほうが、はるかに俺を打ちのめす。
+
+@@message{"target":"message"}
+	……クソッ、あんなじじいに――負けた。
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0766.mp3","target":"message"}
+	「もうちっと、アスピリンいるけ？」
+
+@@message{"faceFile":"01_fa_gian_bad1_2_3_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1152.mp3","target":"message"}
+	「ん……。いや、いい。
+	　それより、水かなんか――」
+
+@@message{"target":"message"}
+	ベッドに腰掛けている俺に、コーラの瓶が渡される。
+	中身は、薄緑色のぬるい水。
+	俺はそいつをごくごくと飲んで……
+
+@@message{"target":"message"}
+	ミントというよりは、歯磨き粉を溶かしたような味。
+	そいつでイガイガしていた口の中と喉を洗うと、
+	アタマが少しはっきりして……
+
+@@message{"target":"message"}
+	俺は、カラになった瓶をバクシーに返し。
+	そして――
+	立ち上がろうとして、脇腹の痛みに呻き。
+
+@@message{"faceFile":"01_fa_gian_bad1_2_4_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1153.mp3","target":"message"}
+	「クッ……。うう……。
+	　結局、あのじじい１回も……膝もつかねぇ。
+	　俺のボロ負けだ、くそったれ……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_6_4_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0767.mp3","target":"message"}
+	「まあ、あの世代のパワーはバケモンだからな。
+	　俺だっておやじとは殴り合いしたことねえもん。おめー
+	　のガッツというか無茶はすげーわ」
+
+@@message{"faceFile":"01_fa_gian_bad1_2_4_1_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1154.mp3","target":"message"}
+	「うっせ……チクショウ、ストロンツォ。
+	　あのハゲ、手加減してやがった――
+	　顔もあんまり腫れてねえし歯も折れてねえ……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0768.mp3","target":"message"}
+	「はいはい。そんだけ喋れりゃ上出来だァ。
+	　つかよ、なんかおめー」
+
+@@message{"faceFile":"01_fa_gian_bad1_2_2_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1155.mp3","target":"message"}
+	「……ん？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_0_1_2_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0769.mp3","target":"message"}
+	「なんか、昨日よりいい顔になってンぜ」
+
+@@message{"faceFile":"01_fa_gian_bad1_2_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1156.mp3","target":"message"}
+	「うるせえよ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_4_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0770.mp3","target":"message"}
+	「おいおい、こっちはマジでいってんだぜ？
+	　――アレか。
+	　おやじとやりあってすっきりしたか」
+
+@@message{"faceFile":"01_fa_gian_bad1_2_2_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1157.mp3","target":"message"}
+	「……知るかよ」
+
+@@message{"target":"message"}
+	俺は、まだベッドに腰を降ろしたまま――
+	……埃っぽく、乾いた空気の中に目を動かす。
+	ここは……
+
+@@message{"target":"message"}
+	昨日の夜と、同じ場所。
+	……その昨日の夜が、ひどく昔のことに感じられる。
+	ここはクソッタレたロックウェルの、さらに……
+
+@@message{"target":"message"}
+	寂れた街の、その中でもとびきりにシケた場所。
+	廃屋みたいなモーテル、カサブランカの部屋。
+	……廃屋そのものの部屋の中では――
+
+//;SE:焚き火
+
+@@message{"target":"message"}
+	剥がされた床板、そこからのぞく剥き出しの地面に
+	掘られた穴の中では、焚き火がゆっくり燃えて。
+	そしてテーブルの上には、図太いロウソクの、火。
+
+@@message{"target":"message"}
+	……今の俺には、お似合いの場所か。
+
+@@message{"target":"message"}
+	その部屋の中で、バクシーはテーブルの上で鋼鉄の
+	部品を磨いていた手を止めて……
+	一息ついたように、肩を鳴らした。
+
+//;SE:テーブルの上、銃を置く
+@@se{"playCount":0,"ambient":false,"id":"reba","volume":1,"file":"SE_Weapon_0019.mp3"}
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0771.mp3","target":"message"}
+	「今夜は晩めしの支度はしねーぞ。
+	　その腹だ、どうせ食っても吐いちまわあ」
+
+@@soundfade{"volume":0,"target":"reba"}
+@@message{"faceFile":"01_fa_gian_bad1_2_3_5_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1158.mp3","target":"message"}
+	「……わかってら。くそ。
+	　というか、アゴが痛くって。メシとか冗談じゃねえ」
+
+@@message{"target":"message"}
+	俺の声に、バクシーは何が面白いのか愉快そうにヒャ
+	ヒャと笑い、そして――
+	油を塗った、図太い銃身をテーブルに置いた。
+
+@@message{"target":"message"}
+	それは――分解された、バクシーのショットガン。
+	水を拭きとって乾燥、機械油で拭かれたその銃身と、
+	組み立て直された機関部、そしてクルミ材の銃把。
+
+@@message{"target":"message"}
+	……キチガイかと思ったら、マメな野郎だ。
+	さっきびしょぬれになったショットガンを分解して
+	清掃し――その傍らには……
+
+@@message{"target":"message"}
+	その大砲と比べると、小鳥のように見える。
+	……クソ、あのじじいから渡された俺のルガーも
+	分解され、油を塗られて宝石のように光っていた。
+
+@@message{"faceFile":"01_fa_gian_bad1_2_2_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1159.mp3","target":"message"}
+	「……すまん。今度から自分でやる――」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0772.mp3","target":"message"}
+	「まーその前に、どっちもタマをなんとかしねーとな。
+	　このまんまじゃおめーも俺も撃つもんがねえ。
+	　キレイなだけのインポチンポじゃハエも殺せねえや」
+
+//;SE:テーブルから立つ
+
+@@soundfade{"volume":0,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"step2","volume":1,"file":"SE_Footstep_0009.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"step2"}
+	銃の部品でいっぱいのテーブルから立ったバクシーは、
+	床の穴で燃える焚き火の中に薪を食わせて――
+	そして。
+
+@@message{"target":"message"}
+	――謎の沈黙の後……言った。
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_0_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0773.mp3","target":"message"}
+	「んじゃ、そろそろおっぱじめっか」
+
+@@message{"faceFile":"01_fa_gian_bad1_2_3_5_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1160.mp3","target":"message"}
+	「……。ああ。くそったれ」
+
+//;SE:ベッドから立つ
+
+@@se{"playCount":0,"ambient":false,"id":"bed3","volume":1,"file":"SE_bed.mp3"}
+	俺はベッドから立ち上がって……
+	……無理にでも動いたほうが痛みが気にならない。
+	……しかし――クソッ、なんていう有様だ……。
+
+@@soundfade{"time":500,"volume":0,"target":"bed3"}
+	俺は、シミだらけのソファの方に向かって。
+	そこでヨレヨレになっていたシャツを脱ぎ捨てた。
+	肩のあたりが痛みでギクシャクする。
+
+@@sestop{}
+// →[rockwell06_01casablanca02:]
+// END

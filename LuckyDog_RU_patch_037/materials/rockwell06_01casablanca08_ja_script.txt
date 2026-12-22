@@ -1,0 +1,49 @@
+//シーンID[ rockwell06_01casablanca08 ]
+@@image{"y":-14,"file":"BG02_07_03.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;場面転換　黒画面から
+//;演出　シャワーの音
+//;背景:ロックウェル/カサブランカ/モーテル/シャワールーム
+//;さびれて汚れてる
+
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphamask{"duration":1500,"systemAreaVisible":false,"pattern":"amf02_horizontal01.png","reverse":false}
+@@wait{"time":2500,"force":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Water_0005_b.mp3","id":"sawa_hineri"}
+@@sound{"file":"BGM_bad20.mp3","volume":0}
+@@soundfade{"time":1000,"volume":1}
+@@wait{"time":1000,"force":false}
+@@se{"ambient":true,"playCount":0,"volume":0,"file":"SE_A5_14438_b.mp3","id":"sawa"}
+@@soundfade{"volume":0.5,"target":"sawa","time":1000}
+@@image{"y":-14,"file":"BG02_08_01.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@soundfade{"target":"sawa_hineri","volume":0}
+@@wait{"time":1500,"force":false}
+@@message{"target":"message"}
+	……そのシャワーにはハナっから水のバルブしか
+	ついていなかった。
+	そのシャワーから溢れる水は……
+
+@@message{"target":"message"}
+	勢いだけあるのは、救いだった。
+	そして、水がぬるいのも今はちょうどいい……。
+
+@@message{"target":"message"}
+	……身体を流すのは、どれくらいぶりだろうか。
+	ムショで、家畜小屋みたいな共同シャワー部屋を
+	使わされてから、どれくらい……？
+
+@@message{"target":"message"}
+	…………。あのムショのことも――
+	あのクソッタレたマジソン刑務所のことも――
+	ひどく、昔のことのように感じる。
+
+@@message{"target":"message"}
+	……俺は、強めの水流にアタマごと浸り。
+	……埃と汗と、汚れが消えていくのを感じていた。
+	……こういうフロなら、悪くない。
+
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[rockwell06_01casablanca08_sub:＜count_Baxy 8以上＞]
+// →[rockwell06_01casablanca09:＜条件外＞]
+// END

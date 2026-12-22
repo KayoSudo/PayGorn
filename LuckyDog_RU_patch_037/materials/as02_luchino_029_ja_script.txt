@@ -1,0 +1,269 @@
+//シーンID[ as02_luchino_029 ]
+
+@@sound{"file":"BGM_21.mp3","volume":1}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;街
+
+@@image{"y":-14,"file":"BG50_01_04.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	夜の闇に包まれたデイバン──。
+
+@@se{"id":"car_hassya","volume":1,"file":"SE_Ambient_0051.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG03_45_04.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@image{"y":-14,"file":"BG03_45_08.png","flipX":false,"alpha":0.52,"target":"image1"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+	俺とルキーノは、運転手に限界まで車を飛ばさせた。
+	西の丘陵にある住宅地、その一角を目指して。
+
+@@soundfade{"time":500,"volume":0,"target":"car_hassya"}
+@@message{"faceFile":"01_fa_gian_1_1_9_3_4_1_0.png","label":"ジャン","voiceFile":"gian_3545.mp3","target":"message"}
+	「悪い……予感が、すんだよ……」
+
+@@message{"faceFile":"04_fa_luchino_5_1_0_0_0_1_0_0.png","label":"ルキーノ","voiceFile":"luchino_0631.mp3","target":"message"}
+	「言うんじゃない──」
+
+@@message{"target":"message"}
+	フーディーニみたいに瞬間移動できたらという馬鹿な
+	考えを、頭の中で散らす。
+
+@@message{"target":"message"}
+	車が、いくつめかの角を曲がった時──その音が、俺
+	達の耳に届いた。
+
+//;ＳＥ　遠方でマシンガン
+
+@@se{"id":"MachineGun1","volume":0.3,"file":"SE_Weapon_0002.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":50,"preTime":50,"color":4090285260}
+@@message{"target":"message"}
+	吠えるマシンガンの銃声──。
+
+@@soundfade{"time":500,"volume":0,"target":"MachineGun1"}
+@@se{"id":"Kasoku1","volume":0.5,"file":"SE_Vehicle_0028.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake","y":10,"time":250,"x":10}
+@@soundfade{"time":2000,"volume":0,"target":"Kasoku1"}
+	そして急スピードで発進する車の音。
+	何者かが慌てて逃げ去るような──。
+
+//;ＳＥ　停車
+
+@@se{"id":"Brake1","volume":1,"file":"SE_Vehicle_0017.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Brake1"}
+	運転手が、物凄い勢いでストレイフの自宅前に車を横
+	付けした。
+
+@@se{"id":"Step1","volume":0.6,"file":"SE_S181-43.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG50_01_04.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"Step1"}
+	タイヤの焼ける臭いの中へと降りると、離れたところ
+	から、誰かが駆け寄ってくる。
+
+@@message{"faceFile":"","label":"ベルナルドの部下Ａ","voiceFile":"","target":"message"}
+	「カポ！
+	　さっき、男が３人、中に押し入って──」
+
+@@message{"target":"message"}
+	さっき本部に報告を寄越した、ベルナルド配下の監視
+	チームの一人だった。
+
+@@message{"faceFile":"","label":"ベルナルドの部下Ａ","voiceFile":"","target":"message"}
+	「中から銃声がした後、全員逃げ去っていきました。
+	　仲間が、連中の車を追っています。
+	　本部とは随時連絡を──」
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_1_0.png","label":"ジャン","voiceFile":"gian_3546.mp3","target":"message"}
+	「本部に俺達のこと、連絡を」
+
+@@se{"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0005.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_01_black_filter.png","flipX":false,"target":"EFF1"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf02_horizontal04_blow.png","reverse":false}
+@@image{"y":-14,"file":"BG50_01_04.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf02_horizontal04_blow.png","reverse":false}
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep1"}
+	俺とルキーノは、彼と、本部からついてきた護衛、運
+	転手を残して走り出す。
+
+@@message{"target":"message"}
+	俺達は前庭を抜け、ストレイフ宅の玄関へと駆けた。
+
+@@message{"target":"message"}
+	ぶち破られ、ぽっかりと穴を開けた玄関扉──。
+
+@@message{"target":"message"}
+	家の中は真っ暗だ。
+	慌てて追ってくる護衛に構わず、俺達は扉の中へため
+	らわず飛び込んだ。
+
+@@message{"faceFile":"01_fa_gian_3_1_5_0_5_1_0.png","label":"ジャン","voiceFile":"gian_3547.mp3","target":"message"}
+	「……ルキーノ、向こうの方から！」
+
+@@message{"target":"message"}
+	硝煙の臭いが、そちらに進むに従い、濃くなる。
+	この先で、結構な量の弾が撒き散らされた証拠だ。
+
+@@message{"faceFile":"04_fa_luchino_3_1_0_0_3_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0632.mp3","target":"message"}
+	「この中か！」
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0}
+@@message{"target":"message"}
+	半分開いていたドアを開き、飛び込んだ居間で俺は──。
+
+@@message{"target":"message"}
+	その中央に倒れた人の姿に、目を疑い──信じたくな
+	い気持ちで、絶句した。
+
+@@image{"y":-14,"file":"BG00_02_red.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf01_vertical03_blood.png","reverse":false}
+@@image{"y":-14,"file":"BG10_44_01.png","flipX":false,"target":"back"}
+@@image{"y":-14,"file":"BG00_03_red_and_black_filter.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	一面の鮮血の中、ストレイフ夫人が、床に倒れ伏して
+	いた──。
+
+@@message{"target":"message"}
+	死んでいる。
+	全身に空いた無惨な弾痕が、生命を真っ向から否定し
+	ている。
+
+@@message{"target":"message"}
+	俺達はしばし、立ち尽くしていた。
+
+@@message{"target":"message"}
+	声が出るようになったのは、数十秒が過ぎてからだっ
+	た。
+
+@@message{"faceFile":"01_fa_gian_2_1_1_1_7_1_0.png","label":"ジャン","voiceFile":"gian_3548.mp3","target":"message"}
+	「な、んで、こんな──」
+
+@@se{"id":"StreStep1","volume":0.8,"file":"SE_S181-18.mp3","ambient":true,"playCount":0}
+	どこか遠くで人が揉めるような物音、そして、俺とル
+	キーノの背後、廊下から足音が響いてきたのはそんな
+	時だった。
+
+@@soundfade{"time":500,"volume":0,"target":"StreStep1"}
+@@se{"id":"Gaba1","volume":1,"file":"SE_LF_0015.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":8,"time":150,"x":8}
+@@soundfade{"time":1500,"volume":0,"target":"Gaba1"}
+@@message{"faceFile":"24_fa_streiff_0_1_3_2_1_0.png","label":"ストレイフ","voiceFile":"streiff_0101.mp3","target":"message"}
+	「エリーゼ！？」
+
+@@sound{"file":"BGM_16.mp3","volume":1}
+	慌てて首だけ振り返ると、そこには──ストレイフが
+	立っていた。
+
+@@message{"target":"message"}
+	さっと変わった瞳の色に──彼が、俺達と同じく一目
+	で、妻の死を理解したのだと知った。
+
+@@message{"faceFile":"24_fa_streiff_0_0_3_1_1_0.png","label":"ストレイフ","voiceFile":"streiff_0102.mp3","target":"message"}
+	「エリーゼ、……」
+
+@@se{"id":"te1","volume":1,"file":"SE_Apparel_0006.mp3","ambient":false,"playCount":0}
+	ストレイフの手が、脇のホルスターへと伸びる。
+
+@@soundfade{"time":500,"volume":0,"target":"te1"}
+@@se{"id":"Kamae1","volume":1,"file":"SE_Weapon_0043.mp3","ambient":false,"playCount":0}
+	次の瞬間、掴み出された手の、拳銃の銃口が俺達に向
+	いていた。
+
+@@soundfade{"time":500,"volume":0,"target":"Kamae1"}
+	違う、俺たちじゃない、と言う間もない──。
+
+//;ＳＥ　おぎゃー
+
+@@se{"id":"naku1","volume":0.6,"file":"SE_A4_03041.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"naku1"}
+	その最悪の静寂を、予想外の音が破った。
+
+@@message{"target":"message"}
+	いきなり響き渡る赤ん坊の声──俺達はしばらく、そ
+	れを呆然と聴いていた。
+
+@@message{"target":"message"}
+	その泣き声は、どう考えても、ストレイフ夫人の遺体
+	の方から──。
+
+@@message{"faceFile":"01_fa_gian_2_1_10_1_1_2_0.png","label":"ジャン","voiceFile":"gian_3549.mp3","target":"message"}
+	「……まさか！？」
+
+@@message{"target":"message"}
+	小説かなにかで読んだことがある、母親が死んだ後に、
+	生き延びた胎児が産み落とされることがあると──。
+
+@@se{"id":"Gaba2","volume":1,"file":"SE_LF_0015.mp3","ambient":false,"playCount":0}
+@@message{"faceFile":"04_fa_luchino_3_1_1_0_3_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0633.mp3","target":"message"}
+	「電話だ！　病院に、電話を！」
+
+@@soundfade{"time":250,"volume":0,"target":"Gaba2"}
+	ハッとしてストレイフが、部屋の隅の電話へと顔を向
+	ける。
+	俺はストレイフより先に、そこに飛びついていた。
+
+@@se{"id":"Juwaki1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki1"}
+@@message{"faceFile":"01_fa_gian_3_1_6_0_5_1_0.png","label":"ジャン","voiceFile":"gian_3550.mp3","target":"message"}
+	「交換手──病院、病院を！　急いでくれッ！」
+
+@@message{"target":"message"}
+	送話器に叫ぶ俺の脇で、ストレイフが銃をホルスター
+	へと戻す。
+
+@@se{"id":"StreStep2","volume":1,"file":"SE_Footstep_0056.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":2000,"volume":0,"target":"StreStep2"}
+	──ストレイフが、血の海を歩き、死んだ妻へと歩み
+	寄る。
+
+@@se{"id":"Syagamu1","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"Syagamu1"}
+	しゃがみ込んだ彼の背中から、感情を押し殺した呟き
+	が──。
+
+//24_fa_streiff_0_2_2_1_0_0.png
+@@message{"label":"ストレイフ","voiceFile":"streiff_0103.mp3","target":"message"}
+	「あんたたちは、俺と同じで駆けつけただけだ。
+	　エリーゼを撃ったのはマシンガン、犯人は、丸腰の
+	　あんたたちじゃない──」
+
+@@se{"id":"te2","volume":1,"file":"SE_Apparel_0006.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"te2"}
+	言いながらストレイフは妻の死体を動かし、服に手を
+	掛けた。
+
+@@message{"target":"message"}
+	服の裾をまくり上げる仕草に、慌てて目を逸らす。
+
+@@message{"target":"message"}
+	しばらくしてまた視線を戻すと、そこには──。
+
+@@se{"id":"naku2","volume":0.6,"file":"SE_A4_03041.mp3","ambient":false,"playCount":0}
+	ストレイフの腕に、血まみれの、へその緒のついた赤
+	ん坊が助け上げられていた。
+
+@@soundfade{"time":1500,"volume":0,"target":"naku2"}
+	この場に相応しくない、生命力に溢れた泣き声が、死
+	んだ母親に聞かせるかのように部屋の中、響いている
+	──。
+
+@@message{"target":"message"}
+	いつまでも終わらぬかのように、父親を代弁するよう
+	に赤子は全力で泣き続ける──。
+
+// →[as02_luchino_030:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

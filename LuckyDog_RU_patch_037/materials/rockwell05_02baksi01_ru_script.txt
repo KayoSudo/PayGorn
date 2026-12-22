@@ -1,0 +1,306 @@
+//シーンID[ rockwell05_02baksi01 ]
+@@sound{"volume":1,"file":"BGM_bad07.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;前のシーンからの続きになります
+//;背景:ロックウェル/工場付近
+//;銃声連続　シカゴ側　マシンガンなど
+@@image{"file":"BG02_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf03_slant02_rt.png"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"ransha","volume":0.4,"file":"SE_Weapon_0034.mp3"}
+	Красная ржавчина, и пыль, и —
+	выстрелы.
+
+@@message{"target":"message"}
+	В заводской зоне внутри Роквелла,
+	всего несколько лет назад бывшей
+	символом процветания этого города, то
+
+@@message{"target":"message"}
+	место и сейчас тоже. Воздух пронзают,
+	не прекращаясь, выстрелы, и проклятия
+	—
+
+//;演出　マシンガンやショットガン銃声
+@@soundfade{"volume":0,"target":"ransha"}
+@@se{"playCount":0,"ambient":false,"id":"machine","volume":1,"file":"SE_Weapon_0003.mp3"}
+@@message{"faceFile":"","label":"Чикагская мафия 9","voiceFile":"","target":"message"}
+	«Туда!! Обойдите с запада!»
+
+@@se{"playCount":0,"ambient":false,"id":"shot","volume":1,"file":"SE_Weapon_0045.mp3"}
+@@message{"faceFile":"","label":"Чикагская мафия 10","voiceFile":"","target":"message"}
+	«Он уже не стреляет в ответ! У того
+	парня пуль нет! Доберите!»
+
+@@se{"playCount":0,"ambient":false,"id":"chou","volume":0.3,"file":"SE_Weapon_0046.mp3"}
+	Чикагские мужчины кричат из-за
+	автомобилей, брошенных контейнеров,
+	выставив дула, и стреляют без разбора.
+
+@@message{"target":"message"}
+	Пули атакуют одну заводскую руину.
+
+@@soundfade{"volume":0,"target":"machine"}
+@@soundfade{"volume":0,"target":"shot"}
+@@soundfade{"volume":0,"target":"chou"}
+	Мужчины окружают загнанную туда их
+	цель. — Уже здесь одних только четверо
+	товарищей убиты. Абсолютно, именно
+
+@@message{"target":"message"}
+	этого мужчину нужно убить.
+
+@@message{"target":"message"}
+	И — это было важнее. Отнять у того
+	мужчины „бухгалтерию“. Чикагским
+	мужчинам от босса так было приказано.
+
+@@message{"faceFile":"","label":"Чикагская мафия 9","voiceFile":"","target":"message"}
+	«Эй, тот парень…! Точно ли он Бакши?»
+
+@@message{"faceFile":"","label":"Подчинённый Дейва 3","voiceFile":"","target":"message"}
+	«Конечно! Мы этого парня морду до
+	тошноты видели, ошибиться не можем!»
+
+@@message{"faceFile":"","label":"Чикагская мафия 10","voiceFile":"","target":"message"}
+	«Уже врываемся, а! Медлим — полиция
+	заявится»
+
+@@message{"target":"message"}
+	Мужчины загнали добычу до заброшенной
+	фабрики.
+
+@@message{"target":"message"}
+	Добыча — гангстер GD, Бакши. Мужчины
+	всаживают пули в укрытие той фабрики —
+	контратаки от Бакши уже нет.
+
+@@message{"faceFile":"","label":"Чикагская мафия 10","voiceFile":"","target":"message"}
+	«Он уже пуль нахлебался, разве нет?
+	Поймаем и место вещи…»
+
+@@se{"playCount":0,"ambient":false,"id":"step","volume":1,"file":"SE_Footstep_0016.mp3"}
+	Разгорячённый кровью мужчина,
+	приготовив пулемёт, выскакивает. Тот
+	мужчина, не пробежав и нескольких
+
+@@message{"target":"message"}
+	шагов…
+
+//;SE:ピストル　４５口径
+
+@@soundfade{"volume":0,"target":"step"}
+@@se{"playCount":0,"ambient":false,"id":"45","volume":1,"file":"SE_Weapon_0001.mp3"}
+@@wait{"force":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"blood","volume":1,"file":"SE_ld1_00083.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@wait{"force":false,"time":10}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@wait{"force":false,"time":1500}
+@@se{"playCount":0,"ambient":false,"id":"down","volume":1,"file":"SE_A5_10317.mp3"}
+	Тот мужчина, вместе с мягкой шляпой
+	череп прошит сорок пятым калибром и,
+	не успев даже вскрикнуть, крутясь
+
+@@message{"target":"message"}
+	падает. Проклятия мужчин и стрельба.
+
+@@soundfade{"volume":0,"target":"45"}
+@@soundfade{"volume":0,"target":"blood"}
+@@soundfade{"volume":0,"target":"down"}
+@@se{"playCount":0,"ambient":false,"id":"rai","volume":1,"file":"SE_Weapon_0038.mp3"}
+@@wait{"force":false,"time":450}
+@@se{"playCount":0,"ambient":false,"id":"rai2","volume":1,"file":"SE_Weapon_0039.mp3"}
+@@message{"faceFile":"","label":"Чикагская мафия 9","voiceFile":"","target":"message"}
+	«Чии! Он ещё прыгает живо!»
+
+@@soundfade{"volume":0,"target":"rai"}
+@@soundfade{"volume":0,"target":"rai2"}
+@@message{"faceFile":"","label":"Подчинённый Дейва 3","voiceFile":"","target":"message"}
+	«В любом случае уже — крыса в мешке!
+	Чёрт! Не держи он вещь, я бы огонь
+	поджёг»
+
+@@message{"faceFile":"","label":"Чикагская мафия 11","voiceFile":"","target":"message"}
+	«С тыла трое обошли! Мы стреляем без
+	разбора, его приковываем — и хорошо!»
+
+//;SE:銃声　連続
+
+@@se{"playCount":0,"ambient":false,"id":"ju2","volume":1,"file":"SE_ld1_00340.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"ransha2","volume":0.4,"file":"SE_Weapon_0034.mp3"}
+	— Бакши постепенно загоняют.
+	Преследователей он уже пятерых уложил,
+	но… Огневая сила и люди — слишком
+
+@@message{"target":"message"}
+	разные.
+
+@@soundfade{"volume":0,"target":"ju2"}
+@@soundfade{"volume":0,"target":"ransha2"}
+//;場面切り替え
+//;背景:ロックウェル/工場/内部
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG02_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_3_4_1_1_0_1_0_0.png","label":"Бакши","voiceFile":"baxy_0637.mp3","target":"message"}
+	«Чёрт, невольно выстрелил. Пуль уже… Ха-а, осталось-то два
+	выстрела всего —»
+
+@@message{"target":"message"}
+	Бакши, спрятавшийся в пыльной свалке,
+	— в той руке ужасно маленьким
+	выглядящий магазин пистолета вынимает
+
+@@message{"target":"message"}
+	и снова вставляет… и выдыхает мутный
+	от жары вздох.
+
+@@message{"target":"message"}
+	Державшийся дробовик, выстрелив пули
+	раньше и кончившись, использовался
+	просто как дубина… уже в руках нет.
+
+@@message{"target":"message"}
+	Остался только пистолет с двумя пулями
+	и нож.
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_8_1_1_0_1_0_0.png","label":"Бакши","voiceFile":"baxy_0638.mp3","target":"message"}
+	«Хя-хя. Хорошо, что того пёсика там оставил»
+
+//;SE:バクシーダッシュ
+
+@@se{"playCount":0,"ambient":false,"id":"step2","volume":1,"file":"SE_S181-34.mp3"}
+	Из тени свалки Бакши выскочил и
+	побежал к другому зданию,
+
+@@message{"faceFile":"","label":"Чикагская мафия 9","voiceFile":"","target":"message"}
+	«Вот он, этот чёртов!!»
+
+@@se{"playCount":0,"ambient":false,"id":"pis","volume":0.45,"file":"SE_Weapon_0032.mp3"}
+@@wait{"force":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"chou2","volume":1,"file":"SE_Weapon_0047.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@wait{"force":false,"time":500}
+//;SE:銃撃
+//;SE:跳弾　近いヤバい
+@@soundfade{"volume":0,"target":"chou2"}
+@@soundfade{"volume":0,"target":"pis"}
+@@message{"faceFile":"02_fa_baxy_bad2_3_4_3_1_0_1_0_0.png","label":"Бакши","voiceFile":"baxy_0639.mp3","target":"message"}
+	«Чии-и-и!!»
+
+@@se{"playCount":0,"ambient":false,"id":"ransha3","volume":0.2,"file":"SE_Weapon_0034.mp3"}
+	Чикагская мафия вколачивает все
+	имеющиеся пули. Бакши впритык избежал
+	линии огня… но по земле нитью будто
+
+@@message{"target":"message"}
+	разбросана была красная свежая кровь.
+
+//;SE:撃たれる　物陰
+@@soundfade{"volume":0,"target":"ransha3"}
+@@soundfade{"volume":0,"target":"step2"}
+@@message{"faceFile":"02_fa_baxy_bad2_3_6_3_1_0_1_0_0.png","label":"Бакши","voiceFile":"baxy_0640.mp3","target":"message"}
+	«Чёрт…! Вот это я влип. Чёрт побери. Таким дерьмовым отбросам
+	парням, а-а…»
+
+@@message{"target":"message"}
+	…Из руки Бакши и в районе пояса по
+	капле свежая кровь сочится и
+	проливается. Рана не большая, но —
+
+@@message{"target":"message"}
+	кровь идёт, опасно.
+
+@@message{"target":"message"}
+	Потеряв кровь, не сможешь двигаться,
+	голова соображать перестанет. Так и в
+	конце… Быть убитым такими мусорными
+
+@@message{"target":"message"}
+	парнями, и конец.
+
+@@message{"faceFile":"","label":"Чикагская мафия 11","voiceFile":"","target":"message"}
+	«Хорошо, уже он оттуда не двинется!
+	Тыл тоже окружите! Внимательно, своих
+	не подстрелите!»
+
+@@message{"target":"message"}
+	…Врагов слишком много. Притом — среди
+	свежих войск, вызванных из Чикаго,
+	примешаны парни с опытом такого рода
+
+@@message{"target":"message"}
+	дела…
+
+@@message{"target":"message"}
+	…Плохо. Бакши перехватывает пистолет,
+	лижет пересохшие трещинами губы. Пыли
+	и крови вкус…
+
+@@message{"faceFile":"","label":"Подчинённый Дейва 3","voiceFile":"","target":"message"}
+	«Пригоним автомобиль и вытолкнем! Так
+	если, тот псих тоже конец ведь»
+
+@@message{"faceFile":"","label":"Подчинённый Дейва 4","voiceFile":"","target":"message"}
+	«А-а, побыстрее покончим! Пойду за
+	автомобилем»
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_6_4_1_0_1_0_0.png","label":"Бакши","voiceFile":"baxy_0641.mp3","target":"message"}
+	«…Чёрт, был бы динамит, а-а»
+
+@@message{"target":"message"}
+	…Было ошибкой. Когда ночёвку подожгли,
+	надо было вынести больше оружия и
+	ударить изнутри…
+
+@@message{"target":"message"}
+	Что подставные парни Дейва могут
+	подкрасться — это я предвидел, но… Что
+	всего за один день здесь столько
+
+@@message{"target":"message"}
+	солдат соберут — это…
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_6_3_1_0_1_0_0.png","label":"Бакши","voiceFile":"baxy_0642.mp3","target":"message"}
+	«Тот парень… Лизнул что ли пизду волшебницы-бабки? Откуда
+	вылезли эти ребята—»
+
+@@message{"target":"message"}
+	Вокруг того прячущегося и ругающегося
+	Бакши без пощады льются пули дождём.
+	Лопнувший бетон впивается в Бакши,
+
+@@message{"target":"message"}
+	съёживает его.
+
+@@se{"playCount":0,"ambient":false,"id":"pis2","volume":0.45,"file":"SE_Weapon_0032.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"chou3","volume":1,"file":"SE_B2_09201.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"chou4","volume":0.45,"file":"SE_A5_13393.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":150,"x":16}
+@@image{"file":"damage_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_3_6_2_1_0_1_0_0.png","label":"Бакши","voiceFile":"baxy_0643.mp3","target":"message"}
+	«Гуа…! Прости, старик — это… уже не годится, что ли…»
+
+@@soundfade{"volume":0,"target":"pis2"}
+@@soundfade{"volume":0,"target":"chou3"}
+@@soundfade{"volume":0,"target":"chou4"}
+	Когда Бакши стонет… В его ухо долетает
+	звук заработавшего грузовика, на
+	котором приехали нападающие…
+
+@@sestop{}
+// →[rockwell05_02baksi02:]
+// END

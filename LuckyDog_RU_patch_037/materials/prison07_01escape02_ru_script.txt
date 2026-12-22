@@ -1,0 +1,114 @@
+//シーンID[ prison07_01escape02 ]
+@@layervisible{"visible":false,"id":"message"}
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"bell1","volume":1,"file":"SE_Electric_0013.mp3"}
+//;※※　～ノーマンとハーヴェイ　０時イベント
+//;～　ノーマンとハーヴェイの別カメライベントです
+//;背景:刑務所/事務室（夜、照明）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":250,"volume":0,"target":"bell1"}
+@@se{"playCount":0,"ambient":false,"id":"juwaki1","volume":1,"file":"SE_Electric_0016.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":1000,"volume":0,"target":"juwaki1"}
+@@wait{"force":false,"time":1000}
+//;SE:最初は黒画面か夜から、自動車の車列、誘導の音など
+//;画面　～上記演出から
+//;～最初、電話で報告を受けているブルックス所長
+//;SE:電話がなる　２回くらいでとる
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_1.png","label":"Брукс","voiceFile":"brooks_0033.mp3","target":"message"}
+	«…Угу. Понял.
+	Сам передам. Спасибо за службу»
+
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_1.png","label":"Брукс","voiceFile":"brooks_0034.mp3","target":"message"}
+	«Эй, Эйнсуорт… Слушайте.
+	Нам только что звонили.
+	Спецконвой уже подъезжает»
+
+@@image{"file":"22_st_norman_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_4_0_0_0.png","label":"Норман","voiceFile":"norman_0068.mp3","target":"message"}
+	«…Наконец-то. Говорил же, не опаздывать.
+	Простите, дайте-ка трубку»
+
+@@message{"target":"message"}
+	С презрительным взглядом на стенные
+	часы, которые вот-вот покажут полночь,
+	следователь Эйнсуорт принимает трубку у
+
+@@message{"target":"message"}
+	начальника Брукса.
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_1_1_0_0_0.png","label":"Норман","voiceFile":"norman_0069.mp3","target":"message"}
+	«Слушаю. …Чёрт, что он там делает, Харви?
+	Опоздание больше получаса, что происходит?»
+
+//;↓電話機の向こう
+//23_fa_harvey_0_1_0_0_1.png
+@@message{"label":"Харви","voiceFile":"harvey_0023_phone.mp3","target":"message"}
+	«…Ну, э-э. Ребята из конвоя говорят,
+	что собрать охрану долго пришлось.
+	Что делаем?»
+
+//;↓苛立ってちょっと地金
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_1_0_0_0.png","label":"Норман","voiceFile":"norman_0070.mp3","target":"message"}
+	«Да что тут делать. Пусть гонят машины
+	к выходу из блока. Сколько их?»
+
+//;画面　切り替え
+//;背景:空（夜）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal05_nlp.png"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"target":"EFF2","alpha":0.5,"y":-14,"flipX":false,"file":"gradation_01_rev.png"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;↓電話の向こうとコチラ入れ替え
+@@message{"faceFile":"23_fa_harvey_0_1_0_0_1.png","label":"Харви","voiceFile":"harvey_0024.mp3","target":"message"}
+	«Э-э… Всего три. Конвой и один грузовик
+	охраны. Ещё наш кадиллак подъезжает»
+
+//22_fa_norman_bad1_0_2_0_1_0_0_0.png
+@@message{"label":"Норман","voiceFile":"norman_0071_phone.mp3","target":"message"}
+	«Пусть заводят конвой внутрь. Охрана
+	пусть заряжает боевые патроны, готовность —
+	полная. Быстро»
+
+//;↓護衛からすでにクレーム　報告しづらい中間管理職
+//23_fa_harvey_0_1_0_0_1.png
+@@message{"faceFile":"23_fa_harvey_0_1_1_2_1.png","label":"Харви","voiceFile":"harvey_0025.mp3","target":"message"}
+	«Да-да. Ну, э-э… Тут такое дело:
+	охрана говорит, что в тюрьму не входила
+	в их задачу, вне контракта»
+
+@@message{"label":"Норман","voiceFile":"norman_0072_phone.mp3","target":"message"}
+	«Что?! Эти ублюдки… Пусть берут,
+	что дают. Заставить. И пригрозите: кто
+	упрямится, пойдёт под дисциплинарное»
+
+@@message{"faceFile":"23_fa_harvey_0_1_1_2_1.png","label":"Харви","voiceFile":"harvey_0026.mp3","target":"message"}
+	«…Понял. Тогда открываем ворота —»
+
+@@message{"target":"message"}
+	Харви Форест прикрывает трубку ладонью,
+	чтобы не было слышно на том конце
+	провода.
+
+@@message{"faceFile":"23_fa_harvey_0_2_0_1_1.png","label":"Харви","voiceFile":"harvey_0027.mp3","target":"message"}
+	«…Ну и дела, нас самих ведь подвесят,
+	сукины дети. Эй, откройте ворота,
+	пропустите машину!»
+
+// →[prison07_01escape03:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

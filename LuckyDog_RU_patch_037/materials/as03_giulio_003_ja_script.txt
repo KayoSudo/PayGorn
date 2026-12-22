@@ -1,0 +1,333 @@
+//シーンID[ as03_giulio_003 ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"Beach01","volume":0,"file":"SE_Ambient_0080.mp3"}
+@@soundfade{"volume":0.35,"target":"Beach01"}
+//;シーン切り替え　～１０００キロ離れたフロリダのシーンへ
+＃シーン２　フロリダで休養中の顧問ヴェスプッチ、ルキーノとイヴァン
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.6,"y":-14,"flipX":false,"file":"BG50_01_03.png"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+//;背景/フロリダ観光地市街/夜景/（あんまり出ないので海岸でも）
+@@message{"target":"message"}
+	フロリダ州マイアミ、コーラルゲイブルズ。
+	合衆国の最南端でありながら、温暖な気候に恵まれ
+	冬はもちろん夏にも避暑地として賑わう観光地。
+
+@@message{"target":"message"}
+	ホテルやヨットハーバー、売店、レストランが立ち並ぶ
+	海岸沿い。マイアミを海岸沿いに縦断する国道１号線。
+	――それらの喧騒から離れた、コーラル通り。
+
+@@message{"target":"message"}
+	ヤシの木で飾られた水路が伸びるそのストリート沿い。
+	そこに、全盛期から営業をしている由緒あるホテル、
+	サンセットがあった。
+
+//;背景/ホテル・サンセット/ラウンジ・バー
+//;演出　しっとり系音楽
+
+@@image{"file":"BG10_35_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	ホテル・サンセットのラウンジバー、その窓からは
+	近年完成した庭園、ヴェネチアンプールが見渡せる。
+	もちろん、その官能的な夜景も――
+
+@@message{"target":"message"}
+	だが、とろけたようなガラス越しに見えるその庭園に
+	目をやっているのは……
+	ロマンティックとは少々距離をおいた、３人の男。
+
+@@soundfade{"time":500,"volume":0,"target":"Beach01"}
+@@sound{"volume":0,"file":"BGM_bad20.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@layervisible{"visible":false,"id":"message"}
+//;SE:グラスからから　氷
+//;コンシリエーレ:顧問。目上の階級。
+@@se{"playCount":0,"ambient":false,"id":"ice1","volume":0.7,"file":"SE_A6_04094.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_3_1_6_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0618.mp3","target":"message"}
+	「……えと。
+	　顧問、まだなんか飲むか？」
+
+@@soundfade{"time":750,"volume":0,"target":"ice1"}
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0025.mp3","target":"message"}
+	「あたりまえだ。まだ宵の口どころか夕暮れ時だぞ。
+	　それと、イヴァン。もう客は帰ったんだ。
+	　いつもみたいに呼べ、ケツがむずがゆい」
+
+@@message{"faceFile":"06_fa_ivan_4_1_2_3_6_0_0.png","label":"イヴァン","voiceFile":"ivan_0619.mp3","target":"message"}
+	「ハッ、気を遣ってやりゃあ、これだ。
+	　わかったよ、じじい。
+	　またダイキリでいいのか？」
+
+@@message{"faceFile":"35_fa_vesp_0_1_0_0_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0026.mp3","target":"message"}
+	「ああ、砂糖もグラスの底に残るくらい入れろよ。
+	　甘くないダイキリなんぞ飲んでたら立つもんも
+	　立たん」
+
+//;↓ルキーノはヴェスプッチの直属ではないので、敬称のまま
+//;コンシリエーレ、と呼ぶ形でお願いいたします
+@@message{"faceFile":"04_fa_luchino_1_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0772.mp3","target":"message"}
+	「ハハハ、お元気なようで何よりです。顧問。
+	　――イヴァン、俺にもおかわりだ。
+	　最近流行りのフローズンダイキリ、でな」
+
+@@message{"faceFile":"06_fa_ivan_2_1_3_3_3_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0620.mp3","target":"message"}
+	「ファック、オーダーこまけえよ。
+	　……グレープフルーツ味のやつだったか？
+	　例の売れっ子作家が笑ってるぜ、くそ」
+
+//;SE:氷からころ　シェイカーの音
+@@message{"target":"message"}
+	このラウンジバーでくつろぐ、三人の男。
+	一人は、ここの主のようにどっしりくつろぐ、屈強な
+	体格がそのままの老人。
+
+@@message{"target":"message"}
+	あとの若い二人のうち、一人は凛々しいコンプレート
+	姿で、恵まれた体格をスポーツで鍛え上げた大柄の、
+	赤毛の男。
+
+@@message{"target":"message"}
+	もう一人は、カッターシャツの袖をまくり……
+	時折英語のスラングを口にしながら、だが手慣れた
+	扱いでシェーカーとグラス、酒のボトルを扱う青年。
+
+@@message{"target":"message"}
+	全く似ていない、三人の男だったが――
+
+@@message{"target":"message"}
+	彼らは全員、ここから遠く離れたニュージャージー州、
+	デイバン市に巣食うマフィア、ＣＲ：５の重鎮たち。
+	老人は、顧問で長老会重鎮のドン・ヴェスプッチ。
+
+@@message{"target":"message"}
+	そしてＣＲ：５幹部のルキーノ・グレゴレッティと同
+	じく幹部の、イヴァン・フィオーレ。
+	その男たちは、冷房で心地よく冷えた空気の中……
+
+@@layervisible{"visible":false,"id":"message"}
+//;SE:乾杯のグラス　軽めお上品
+@@se{"playCount":0,"ambient":false,"id":"Kanpai1","volume":1,"file":"SE_Kitchen_0005.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"35_fa_vesp_0_1_0_0_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0027.mp3","target":"message"}
+	「お前たち、よく来てくれたな」
+
+@@soundfade{"time":500,"volume":0,"target":"Kanpai1"}
+@@message{"faceFile":"04_fa_luchino_2_1_2_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0773.mp3","target":"message"}
+	「いえ、おかげさまで。
+	　俺たちも久しぶりに羽を伸ばせそうですよ。
+	　しかも、フロリダの最高の海、最高のホテルだ」
+
+@@message{"faceFile":"06_fa_ivan_3_1_8_1_4_0_0.png","label":"イヴァン","voiceFile":"ivan_0621.mp3","target":"message"}
+	「ファック、ようやく俺も休暇らしい休暇だぜ。
+	　デイバンの本部でお留守番のベルナルドには悪いが。
+	　ハハ、南国か！　世話になるぜ、じじい」
+
+@@message{"target":"message"}
+	先ほどまでは、地元の人間が――
+	いわゆるイタリア系、マフィア、コーサ・ノストラで
+	はないが、暗がりの商売の男たちが挨拶に来ていた。
+
+@@message{"target":"message"}
+	その男たちが、イタリア系の大物ヴェスプッチがこの
+	マイアミに満足しているのを見て、同じように満足し、
+	安心を手土産に戻ったところだった。
+
+@@message{"target":"message"}
+	――先月。最初は、軽い風邪だと思っていた。
+	だが肺炎を併発しかけたヴェスプッチは、大事を取っ
+	てここ南国、マイアミまで療養に来ていた。
+
+@@message{"faceFile":"35_fa_vesp_0_1_0_1_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0028.mp3","target":"message"}
+	「このホテルの主人は俺の昔なじみだ。
+	　お前ら、くつろぐのはかまわんが……
+	　あんまり、ハメは外すなよ。遊びたいときは――」
+
+@@message{"faceFile":"04_fa_luchino_5_1_4_0_2_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0774.mp3","target":"message"}
+	「ハハハ、ご忠告肝に銘じます。
+	　ですが……俺のほうは、しばらく遊んでいるヒマは
+	　ないかと。明日には、例のヨットを見てきます」
+
+@@message{"faceFile":"06_fa_ivan_1_1_0_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0622.mp3","target":"message"}
+	「掘り出し物のフネが売ってるんだっけか？
+	　好きだなルキーノ、おまえも」
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0029.mp3","target":"message"}
+	「ヨットとかいくらするんだ、おい。
+	　ああ、ここで金の話はするな。
+	　眠ってる幽霊が目をさますとやかましい」
+
+@@message{"faceFile":"04_fa_luchino_1_1_1_0_0.png","label":"ルキーノ","voiceFile":"luchino_0775.mp3","target":"message"}
+	「大したことはありませんよ。
+	　お言葉ですが――車道楽のお二人には。
+	　とくにイヴァン、おまえには言われたくないな」
+
+@@message{"faceFile":"06_fa_ivan_4_1_1_1_4_0_0.png","label":"イヴァン","voiceFile":"ivan_0623.mp3","target":"message"}
+	「うっせえ。……あー、そうそう。じじい。
+	　例のベントレー。
+	　トレーラーから降ろして、ここの車庫に入れたがよ」
+
+//;右前＝みぎまえ
+@@message{"faceFile":"06_fa_ivan_4_1_3_2_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0624.mp3","target":"message"}
+	「右前ホイールのスポーク、張り直したほうがいいぜ。
+	　つか、なんだよあのクルマ……
+	　クラッチ滑りまくってんぞ、もう買い換えろよ」
+
+//;↓ここの　ハァ？　は年甲斐もなく、不良漫画風味でおねがいします
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0030.mp3","target":"message"}
+	「ハァ？　おまえは何を言ってるんだ。
+	　あれこそが、レーシング・クラッチというものだ。
+	　ご家庭用メルセデスとは訳が違うんでな」
+
+@@message{"faceFile":"35_fa_vesp_0_1_0_0_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0031.mp3","target":"message"}
+	「まあ、その不似合いなベントレー、俺の車をここま
+	　で運んできてくれた礼は言うけどなー。デュフフ。
+	　なんならここまで自走してきても良かったんじゃよ」
+
+//;因業＝いんごう
+@@message{"faceFile":"06_fa_ivan_3_1_6_1_2_0_0.png","label":"イヴァン","voiceFile":"ivan_0625.mp3","target":"message"}
+	「冗談は夜のマクラん中にささやいてろ、じじい。
+	　あんな因業グルマ、ニュージャージーどころかデイ
+	　バン出る前に故障してスクラップになるわい」
+
+@@message{"faceFile":"06_fa_ivan_4_1_4_4_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0626.mp3","target":"message"}
+	「だから、やさしーこの俺がわざわざトレーラーに乗っ
+	　けてここまで運んでやったんだ。
+	　クソ、なんで幹部にまでなって――ファック」
+
+@@message{"target":"message"}
+	イヴァンは、ここマイアミまでたどり着くまでの長旅
+	を思い出して……会心のファックを低くつぶやき。
+	ロンググラスのモヒートをいっきに飲み干した。
+
+@@message{"faceFile":"06_fa_ivan_2_1_5_3_0_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0627.mp3","target":"message"}
+	「デイバンからここまで１０００マイル以上は
+	　走ったぜクソ。
+	　おかげで左腕だけヘンに日焼けしちまったよ！」
+
+@@message{"faceFile":"04_fa_luchino_4_1_1_0_2_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0776.mp3","target":"message"}
+	「すまないな、俺だけ一足先に列車で来ちまって」
+
+@@message{"faceFile":"35_fa_vesp_0_1_0_0_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0032.mp3","target":"message"}
+	「俺のベントレーをそこらの運送業者に預けたりせん
+	　かったおまえの忠誠心は忘れんぞ、イヴァン。
+	　――ああ、おかわりはおまえと同じものよこせ」
+
+@@message{"faceFile":"04_fa_luchino_2_1_2_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0777.mp3","target":"message"}
+	「俺もそのモヒートをもらおうか。
+	　ああ、葉ッパはあまり潰さずに――」
+
+@@message{"faceFile":"06_fa_ivan_3_1_3_1_1_1_0.png","label":"イヴァン","voiceFile":"ivan_0628.mp3","target":"message"}
+	「こんなもん簡単なんだから自分で作れよ！
+	　ったく、しょーがねえ……」
+
+@@message{"target":"message"}
+	イヴァンは、ぶつくさ言いながらカクテルグラスを三
+	つ並べ、慣れた手つきでモヒートを作ってゆく。
+	ここのバーのバーテンダーは、本日は臨時休業だった。
+
+@@message{"target":"message"}
+	――ＣＲ：５幹部のルキーノとイヴァンは。
+	フロリダで休養中の重鎮、ドン・ヴェスプッチを見舞
+	うという名目で、久しぶりの長期休暇をとっていた。
+
+@@message{"target":"message"}
+	この休暇に、ルキーノはマイアミで売り出されていた
+	新型のヨットを購入する予定で、上機嫌。
+	そしてイヴァン、彼は……
+
+@@message{"target":"message"}
+	彼に幹部位を譲った恩人でもあるドン・ヴェスプッチ。
+	彼が長い休養でヒマを持て余したため、デイバンに置
+	き去りだった顧問の愛車、ベントレーを……
+
+@@message{"target":"message"}
+	貴重な高級英国車に万が一の無いよう、イヴァン直々に
+	トレーラーに積み込み、デイバンからニュージャージー、
+	いくつもの州をはるばる運転して運んできていた。
+
+@@message{"faceFile":"04_fa_luchino_1_1_1_0_0.png","label":"ルキーノ","voiceFile":"luchino_0778.mp3","target":"message"}
+	「……顧問。お言葉ですが――
+	　このマイアミでお車をとばすのは、控えられたほう
+	　がよろしいのでは？　不案内な道ですし……」
+
+@@message{"faceFile":"35_fa_vesp_0_0_1_0_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0033.mp3","target":"message"}
+	「余計な世話、だな。
+	　このへんの道はレンタカーで回って下見してある。
+	　フォードＡ型とか居眠り運転しそうだったわ」
+
+@@message{"target":"message"}
+	わざとらしい大アクビをしてみせた老人、そして
+	ルキーノの前にモヒートのグラスを置いたイヴァンは
+	３つ目を手で掲げて……小さく、乾杯。
+
+@@message{"faceFile":"06_fa_ivan_4_1_2_0_4_0_0.png","label":"イヴァン","voiceFile":"ivan_0629.mp3","target":"message"}
+	「最近のフォードは速いぜ。
+	　ちょい前に出た∨８の新型、あれはやべえ。
+	　車が軽いからな、出足は鉄砲玉並みだぜ」
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0034.mp3","target":"message"}
+	「国産車がイキってもなー。しょせんなー。
+	　それよりイヴァン、なんでおまえ自分のメルセデス
+	　も一緒にもってこんかったんだ？　そうすりゃなー」
+
+@@message{"faceFile":"06_fa_ivan_1_1_2_1_0_1.png","label":"イヴァン","voiceFile":"ivan_0630.mp3","target":"message"}
+	「……いっとくが公道でレースなんぞしねえからな！
+	　つか、トシ考えろよじじい」
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0035.mp3","target":"message"}
+	「若いくせこいてつまらんやつだなー」
+
+@@message{"faceFile":"04_fa_luchino_1_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0779.mp3","target":"message"}
+	「ハハハ、まあまあ。顧問。
+	　そうだ、こちらで釣りは試してみましたか？
+	　ちょうど今は最高のシーズンですよ」
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0036.mp3","target":"message"}
+	「ああ？　ああ、釣りかー。
+	　昔のダチに誘われて何回かやってみたがなー。
+	　一日中船を走らせてもシイラしか釣れんかったぞ」
+
+@@message{"faceFile":"35_fa_vesp_0_0_1_1_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0037.mp3","target":"message"}
+	「暑いわ船が揺れるわ気持ち悪くなってくるわで。
+	　――釣りはクソ」
+
+@@message{"faceFile":"04_fa_luchino_2_1_2_0_2_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0780.mp3","target":"message"}
+	「災難でしたね。でもそれは……
+	　エサのカツオが小さいか、船が悪いか、ですよ。
+	　明日あたり、俺が船を出しますから。どうです？」
+
+@@message{"faceFile":"04_fa_luchino_4_1_3_0_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0781.mp3","target":"message"}
+	「イヴァン、おまえもどうだ？
+	　トローリングで１０フィート以上あるマリーンを
+	　仕留めるのは最高だぞ？」
+
+@@message{"faceFile":"06_fa_ivan_3_1_6_1_2_1_0.png","label":"イヴァン","voiceFile":"ivan_0631.mp3","target":"message"}
+	「ったく、海のことになると早口になりゃがって」
+
+//;↓少し酒が回ってきてます
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0038.mp3","target":"message"}
+	「……カジキかー。本当に釣れるんだろうな？
+	　たまにハーバーでこれみよがしにぶら下げてるやつら
+	　がいてなー。まあ、釣れりゃ楽しいわなー」
+
+@@message{"faceFile":"04_fa_luchino_5_1_4_0_3_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0782.mp3","target":"message"}
+	「決まりですね。
+	　では、明日はこの俺におまかせを――
+	　イヴァン、こいつ美味いな。もうひとつだ」
+
+@@message{"faceFile":"06_fa_ivan_2_1_3_3_0_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0632.mp3","target":"message"}
+	「たまには自分で作れっての」
+
+@@sestop{}
+// →[as03_giulio_004:]
+// END

@@ -1,0 +1,379 @@
+//シーンID[ rockwell03_02safehouse05 ]
+@@image{"file":"BG02_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;SE:ガタッ　床板がきしんで割れる
+@@se{"playCount":0,"ambient":false,"id":"misi","volume":0.55,"file":"SE_392_a.mp3"}
+@@wait{"force":false,"time":850}
+@@soundfade{"volume":0,"time":0}
+@@message{"faceFile":"01_fa_gian_bad1_1_3_2_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_0808.mp3","target":"message"}
+	「……な……！　しまっ……」
+
+@@soundfade{"time":250,"volume":0,"target":"misi"}
+@@message{"label":"デイヴ","voiceFile":"dave_0045.mp3","target":"message"}
+	「――何だっ！？　今の音は、どこだ？
+	　……おい！？　だっ、誰かいるのかっ！？」
+
+@@sound{"volume":1,"file":"BGM_23.mp3"}
+	カーヴォロッ！　……やっちまった、ヤベえ……ッ！
+
+@@sestop{}
+//;クローゼットに誰かいると思ってあけたら
+@@message{"label":"デイヴ","voiceFile":"dave_0046.mp3","target":"message"}
+	「フン、クローゼットに……
+	　ネズミが隠れてるわけか……」
+
+//;SE:クローゼットのドアが開く
+
+@@se{"playCount":0,"ambient":false,"id":"door","volume":1,"file":"SE_Facilities_0022.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":0.35,"file":"SE_Action_0012.mp3"}
+	壁の向こうから――
+	バン！！と、何かのドアを蹴破るような音が響いた。
+	……？？　どうなってる、向こうは……？
+
+//;誰もいない。なんでだ？
+@@soundfade{"volume":0,"target":"door2"}
+@@soundfade{"volume":0,"target":"door"}
+@@message{"label":"デイヴ","voiceFile":"dave_0047.mp3","target":"message"}
+	「……ん？」
+
+//;SE:歩いて近づく
+//;SE:クローゼットの奥の板を触る音
+//;クローゼットの奥の板がなんかへん
+@@message{"label":"デイヴ","voiceFile":"dave_0048.mp3","target":"message"}
+	「なんだ？　まさか――」
+
+//;SE:乱暴に板をガタガタと取り外す音
+//;SE:板が
+@@se{"playCount":0,"ambient":false,"id":"gata","volume":1,"file":"SE_Facilities_0021.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"gata2","volume":1,"file":"SE_Facilities_0021.mp3"}
+@@wait{"force":false,"time":250}
+@@message{"label":"デイヴ","voiceFile":"dave_0049.mp3","target":"message"}
+	「！　二重扉……！？」
+
+@@soundfade{"volume":0,"target":"gata2"}
+@@soundfade{"volume":0,"target":"gata"}
+@@se{"playCount":0,"ambient":false,"id":"door3","volume":1,"file":"SE_Facilities_0014.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	声とともに、バン！　と……
+	乱暴にドアがこじ開けられた。
+
+@@message{"target":"message"}
+	俺には、逃げ出す出口も隠れる場所もなく――
+	その時間も、反撃する手段も何もなかった。
+
+@@soundfade{"volume":0,"target":"door3"}
+@@message{"faceFile":"27_fa_dave_0_4_1_3_0_0.png","label":"デイヴ","voiceFile":"dave_0050.mp3","target":"message"}
+	「なんだ、ここは……！
+	　……チッ、このドブネズミ野郎が……ッ！」
+
+@@message{"faceFile":"27_fa_dave_0_4_1_3_0_0.png","label":"デイヴ","voiceFile":"dave_0051.mp3","target":"message"}
+	「何モンだ、てめえ――なんでここに！」
+
+@@message{"target":"message"}
+	この部屋は――隠し部屋、だったのか？
+	ドアの向こうには、別の部屋とドアが覗いて見える。
+
+@@message{"target":"message"}
+	取っ手のないドアを開けて入ってきたのは……
+	さっきの覗き穴から見えていた、あのスーツ姿の男。
+	デイヴ、とか呼ばれていたＧＤギャングの、幹部。
+
+@@message{"target":"message"}
+	俺も、なんて間抜けなんだ……！
+	ムショでしくじって、その上……
+	こんなしけた穴蔵からも抜け出せない上に――
+
+@@message{"target":"message"}
+	あっさり見つかっちまうとは……！！
+
+@@message{"faceFile":"27_fa_dave_0_4_1_3_0_0.png","label":"デイヴ","voiceFile":"dave_0052.mp3","target":"message"}
+	「クソッ、こんな隠し部屋が……！
+	　――バクシーの野郎、こんな仕掛けを……クソ！」
+
+@@message{"target":"message"}
+	俺は、逃げ出す間もなく……。
+	手錠をされた腕を、その男に捉えられて引きずられ、
+	壁に身体をたたきつけられる。
+
+//;SE:ドカッ
+@@se{"playCount":0,"ambient":false,"id":"wall","volume":1,"file":"SE_Action_0040.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"01_fa_gian_bad1_1_4_4_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0809.mp3","target":"message"}
+	「ぐあ……！　てめ……」
+
+@@message{"faceFile":"27_fa_dave_0_4_1_3_0_0.png","label":"デイヴ","voiceFile":"dave_0053.mp3","target":"message"}
+	「何モンだ、このガキ……！
+	　バクシーのところの小僧か、それとも――」
+
+@@soundfade{"volume":0,"target":"wall"}
+	その、デイヴというギャング野郎のツラが――
+	人相の悪い、酷薄そうな面が、すぐ目の前に見えた。
+	唾を吐いたら確実に当てられる近さだ。
+
+@@se{"playCount":0,"ambient":false,"id":"step","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@message{"faceFile":"","label":"デイヴの部下１","voiceFile":"","target":"message"}
+	「……オーウェンさん！　どうかしましたか！？」
+
+@@message{"target":"message"}
+	……最悪なことに、やつの手下もこの場に戻ってきち
+	まった。
+	逃げ場どころか――もう……。
+
+@@soundfade{"volume":0,"target":"step"}
+	その俺に、デイヴというギャングは、
+
+@@message{"faceFile":"27_fa_dave_0_1_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0054.mp3","target":"message"}
+	「……うん？　もしかして、キサマ……」
+
+@@message{"target":"message"}
+	俺は、顔を、アゴを掴まれてねじ上げられ――
+	デイヴはジロっと、俺の顔を舐めるように見回し、そ
+	して。
+
+@@message{"faceFile":"27_fa_dave_0_6_1_2_0_0.png","label":"デイヴ","voiceFile":"dave_0055.mp3","target":"message"}
+	「……ああ！
+	　そうだ、間違いない。てめえ。
+	　ふふ……ハハハ！　そういうことか！」
+
+@@message{"faceFile":"27_fa_dave_0_6_1_2_0_0.png","label":"デイヴ","voiceFile":"dave_0056.mp3","target":"message"}
+	「あっはは！　コリャいい！　ちょうどいい！」
+
+@@message{"target":"message"}
+	デイヴが突然、嬉しそうに哄笑しだした。
+	その目には――俺を見下ろすその目には……。
+	さっきとは違う、邪悪そのものの笑みが浮かんでいた。
+
+@@message{"faceFile":"","label":"デイヴの部下１","voiceFile":"","target":"message"}
+	「なんですか、この汚えチンピラは？」
+
+@@message{"faceFile":"27_fa_dave_0_6_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0057.mp3","target":"message"}
+	「こいつは――失礼をした、フフ。
+	　デイバンの有名人とは気づかずに、なあ。
+	　……脱獄屋の、ジャンカルロ、だったよな、てめえ」
+
+@@message{"target":"message"}
+	コイツ……！
+	な、なんで……それを！
+
+@@message{"faceFile":"27_fa_dave_0_6_1_2_0_0.png","label":"デイヴ","voiceFile":"dave_0058.mp3","target":"message"}
+	「たしか、ラッキードッグとか呼ばれているチンピラ、
+	　ああ、そうだ！！　間違いない。
+	　は、ハハハ！　たしかに、たしかになあ！」
+
+@@message{"faceFile":"27_fa_dave_0_6_1_2_0_0.png","label":"デイヴ","voiceFile":"dave_0059.mp3","target":"message"}
+	「俺はツイてるぜ、ありがとよラッキードッグ！
+	　思いがけないオモチャが転がり込んできた！
+	　――ざまあみろ、バクシーの野郎」
+
+@@message{"target":"message"}
+	……もう、言い逃れもハッタリも効かない雰囲気だ。
+	……俺はそのギャングに――
+	……このまま、嘲笑され続けるしか無かった……。
+
+@@message{"target":"message"}
+	何で、俺のことをロックウェルの野郎が……
+
+@@message{"faceFile":"27_fa_dave_0_0_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0060.mp3","target":"message"}
+	「――仕事柄、取引相手はしっかり調べるもんでね、
+	　ハハァ！
+	　お前のようなイキってるだけのチンピラのこともな」
+
+@@message{"faceFile":"27_fa_dave_0_0_1_2_0_0.png","label":"デイヴ","voiceFile":"dave_0061.mp3","target":"message"}
+	「バクシーの野郎、シカゴの裏帳簿だけじゃなくこん
+	　な土産まで連れてきてくれるとはなァ！
+	　まったく、役に立つ野郎だぜ」
+
+@@message{"target":"message"}
+	何の事を言っているのか掴めないが、勝手にヒトを土
+	産物扱いしやがって……
+	こいつの口振りは、いちいちカンに障る。
+
+@@message{"target":"message"}
+	もちろん、それがこいつの手口で、俺を苛立たせて情
+	報を引き出そうとしているのかもしれないが……
+
+@@message{"faceFile":"27_fa_dave_0_0_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0062.mp3","target":"message"}
+	「おい、デイバンのチンピラ。
+	　――おまえ、あれか。
+	　バクシーに旨い話でもちらつかされて尻尾振ったか？」
+
+@@message{"faceFile":"27_fa_dave_0_0_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0063.mp3","target":"message"}
+	「マフィアを抜けて、あのゴキブリ野郎のケツでも舐
+	　めたら、ＧＤで餌がもらえるって唆されたか？」
+
+@@se{"playCount":0,"ambient":false,"id":"lock","volume":1,"file":"SE_Misc_0025.mp3"}
+@@message{"faceFile":"01_fa_gian_bad1_1_4_3_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0810.mp3","target":"message"}
+	「……！　言ってろ、このファンクーロ……！
+	　この手錠が見えねえのかよ……」
+
+@@message{"target":"message"}
+	……さっき、バクシーと話していた時は紳士ぶろうと
+	していたが――これが、今のが、このデイヴという野
+	郎の地金なのだろう。
+
+@@message{"faceFile":"","label":"デイヴの部下１","voiceFile":"","target":"message"}
+	「まずいですよオーウェンさん。
+	　さっきの話、こいつに聞かれたんじゃあ……」
+
+@@soundfade{"volume":0,"target":"lock"}
+@@message{"faceFile":"27_fa_dave_0_3_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0064.mp3","target":"message"}
+	「そんなことはわかってる。
+	　――お前は、ここに残れ。
+	　他のやつは、本部に急がせろよ、いけ！」
+
+@@message{"faceFile":"","label":"デイヴの部下１","voiceFile":"","target":"message"}
+	「は、はい！　……おい、急げ」
+
+//;SE:走って立ち去るギャングたち
+@@se{"playCount":0,"ambient":false,"id":"step2","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"step2"}
+@@message{"faceFile":"27_fa_dave_0_3_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0065.mp3","target":"message"}
+	「なあ、デイバンのマカロニ野郎。
+	　――おまえ、さっきの話聞いてたんだろ？
+	　そいつは……あのゴキブリ野郎の命令か？」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_8_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0811.mp3","target":"message"}
+	「ハッ……！　知る、かよ、あんな野郎――
+	　俺は、ここに押し込まれてただけだ。
+	　誰があんな奴の命令なんぞで……！」
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"デイヴ","voiceFile":"dave_0066.mp3","target":"message"}
+	「そうかいそうかい。
+	　それでも――やっぱり気になるんじゃないか？
+	　ン？　気になるんだろう」
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"デイヴ","voiceFile":"dave_0067.mp3","target":"message"}
+	「デイバンが、あの街が今どうなってるのか。
+	　お前の知り合いの能なしトマトどもが――
+	　今、どんな有様か知りたかったんだろう？」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_4_1_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0812.mp3","target":"message"}
+	「……知るか、俺にはもう関係ねえ……」
+
+@@soundfade{"time":500,"volume":0,"target":"step2"}
+	そうだ……今更デイバンに――
+	ＣＲ：５に義理立てしたところで、それが何になるっ
+	てんだ……。
+
+@@message{"target":"message"}
+	もう、あいつらと俺とは、何の関係もないってのに――
+
+@@message{"faceFile":"27_fa_dave_0_0_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0068.mp3","target":"message"}
+	「はっ、強がり言うだけの元気があるか。
+	　――でも、顔にかいてあるぜえ。犬っころ」
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"デイヴ","voiceFile":"dave_0069.mp3","target":"message"}
+	「教えてやるよ、ラッキードッグ。
+	　俺は優しい男だ――そうだろう？」
+
+@@message{"faceFile":"","label":"デイヴの部下１","voiceFile":"","target":"message"}
+	「そうですね、オーウェンさん」
+
+@@message{"target":"message"}
+	いちいち神経を逆なでする、その口調と言葉に……
+	俺は逃げるどころか、抵抗ひとつできない。
+
+@@message{"faceFile":"27_fa_dave_0_0_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0070.mp3","target":"message"}
+	「――さっきここで話していたホーナスはな、
+	　俺がデイバンに潜入させている手駒の一人だ」
+
+@@message{"target":"message"}
+	――……
+
+@@message{"target":"message"}
+	何がテメエの手駒だ。
+	さっきのホーナスって奴は先輩格の幹部か、いいとこ
+	同等だろうに……。
+
+@@message{"target":"message"}
+	ヤクザの上下関係は、小さな仕草ひとつひとつで分かる。
+	ホーナスとデイヴが同等格なのは――
+	ホーナスが断りなしに椅子に腰掛けたことで一目瞭然だ。
+
+@@message{"target":"message"}
+	こいつは、相手が弱いと見るとどこまでも付け上がって
+	つまらないボロを出す相手なのかもしれない、が……
+	今は、こいつにキンタマ握られてるのといっしょか……
+
+@@message{"faceFile":"27_fa_dave_0_0_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0071.mp3","target":"message"}
+	「つまり。デイバンの情報は、完全に筒抜けだ。
+	　ＣＲ：５の幹部連中が脱獄して戻ってきた事も、
+	　もう俺の耳には入っているのさ――」
+
+@@message{"target":"message"}
+	……あいつらが、全員、脱獄して…………
+	……全員、無事でデイバンに戻った…………
+
+@@message{"target":"message"}
+	……俺は――
+
+@@message{"target":"message"}
+	……俺の――ハラの中は、砂が詰まったように重く。
+
+@@message{"faceFile":"27_fa_dave_0_0_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0072.mp3","target":"message"}
+	「そうさ、全員揃ってデイバンにご帰還だとよ。
+	　計画通りうまくコトが運んで、ってな――
+	　見事なもんじゃあないか、ええ？」
+
+@@message{"faceFile":"27_fa_dave_0_6_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0073.mp3","target":"message"}
+	「粋がったチンピラ騙して脱獄に協力させて、塀から
+	　出たらその場にポイ、とは恐れ入る！
+	　頭のいい幹部サマは考えることが違うぜ、なぁ！？」
+
+@@message{"faceFile":"27_fa_dave_0_6_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0074.mp3","target":"message"}
+	「そのチンピラにカネも褒章も出さなくて済むからな。
+	　ハ、ハ、ハッ！
+	　感心したぜ、チンカスのマカロニ野郎ども！」
+
+@@message{"target":"message"}
+	わかりきったことをグチャグチャと……
+
+@@message{"faceFile":"27_fa_dave_0_0_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0075.mp3","target":"message"}
+	「……そんな目で俺をみるなよ、ン？
+	　俺はなぁ、使い捨てられた憐れな犬コロに同情して
+	　やってるんだぜ、お～ヨチヨチ、あははっ！」
+
+@@message{"target":"message"}
+	コイツの声を聞いてるだけで吐きそうだ。
+
+@@message{"target":"message"}
+	目の前の目障りな喉笛に噛み付いて、その声帯をくい
+	ちぎってやろうか――
+
+@@message{"faceFile":"27_fa_dave_0_6_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0076.mp3","target":"message"}
+	「はぁっはっは、悔しいか？　悔しいだろうよ。
+	　結局お前は――さんざん利用されただけで、奴らに
+	　とってはハナから捨て駒だったんだもんな！」
+
+@@message{"target":"message"}
+	俺の心を見透かしたかのように、デイヴは挑発を続け
+	た。
+
+@@message{"faceFile":"27_fa_dave_0_0_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0077.mp3","target":"message"}
+	「へっ、ＣＲ：５、コーサ・ノストラだったか？
+	　粋がったって、せいぜいその程度の田舎マフィア、
+	　血の掟だったか？　笑わせるなあ、おい？」
+
+@@message{"target":"message"}
+	――……
+
+@@message{"target":"message"}
+	もう、俺には関係ない――
+	……俺はそう、吐き捨ててやりたかったが。
+	……こいつを喜ばせるだけだ、俺は言葉を噛み殺す。
+
+@@message{"faceFile":"27_fa_dave_0_1_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0078.mp3","target":"message"}
+	「……フン、ジーザスファック。
+	　あのクソッタレの眼鏡野郎に幹部が務まるような
+	　組だ、ケツの穴よりくせえに決まってるからな」
+
+@@sestop{}
+//;選択肢
+//;知ったことじゃねぇ
+//;眼鏡野郎？
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[rockwell03_02safehouse05_a:＜知ったことじゃねぇ＞]
+// →[rockwell03_02safehouse05_b:＜眼鏡野郎？＞]
+
+// END

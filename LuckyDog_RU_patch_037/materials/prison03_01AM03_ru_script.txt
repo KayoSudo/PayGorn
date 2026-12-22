@@ -1,0 +1,184 @@
+//シーンID[ prison03_01AM03 ]
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"BG01_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+//;SE:別の行列　たくさんの足音
+@@se{"playCount":0,"ambient":true,"id":"Others_Step01","volume":0,"file":"SE_Footstep_0058.mp3"}
+@@soundfade{"volume":0.5,"target":"Others_Step01"}
+	Мимо головы нашей колонны
+	движется другая
+	вереница заключённых.
+
+@@message{"target":"message"}
+	Так же молча,
+	так же понуро
+	они тянутся мимо…
+
+@@message{"target":"message"}
+	Идёт длинная
+	череда зэков.
+
+@@message{"target":"message"}
+	Это, наверное,
+	из другого коридора.
+	Их тоже сопровождают
+
+@@message{"target":"message"}
+	несколько вооружённых
+	надзирателей.
+
+@@message{"faceFile":"","label":"Заключённый 7","voiceFile":"","target":"message"}
+	«Что?.. Их на улицу
+	выводят, что ли?»
+
+@@message{"target":"message"}
+	Рядом кто-то
+	тревожно шепчет.
+	Изображаю, что не слышу:
+
+@@message{"target":"message"}
+	не хватало ещё
+	получить вместе с ним
+	за разговоры.
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	Смотрю на поток
+	заключённых.
+
+@@message{"target":"message"}
+	Они всё спускаются
+	и спускаются по лестнице.
+	Судя по словам надзирателя,
+
+@@message{"target":"message"}
+	выводят весь корпус,
+	со всех этажей.
+
+@@message{"target":"message"}
+	Слежу за колонной.
+	Если я верно догадался
+	и не сбился со счёта,
+
+@@message{"target":"message"}
+	сейчас должен…
+
+@@image{"file":"BG01_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"target":"image1","flipX":false,"x":500}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf05_circle01.png"}
+	Есть!
+	Лукино, который
+	сидит на четвёртом этаже…
+
+@@image{"file":"BG01_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+	Возвышается над толпой
+	головы на две.
+
+@@message{"target":"message"}
+	Так и есть.
+	Выводят всех.
+
+@@message{"target":"message"}
+	А ещё…
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image1","flipX":false,"x":800}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf05_circle01.png"}
+	В колонне — тот вспыльчивый
+	дура… Нет-нет,
+	нельзя же дураком называть.
+
+@@message{"target":"message"}
+	Мой старший товарищ.
+	Мрачнее тучи.
+
+@@image{"file":"BG01_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal04_blow.png"}
+	И не просто знакомое —
+	родное уже лицо.
+
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf05_circle01.png"}
+	Бернардо замечает меня,
+	вскидывает глаза…
+	Тут же отворачивается
+
+@@message{"target":"message"}
+	и слегка кивает.
+
+@@image{"file":"BG01_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf05_circle01.png"}
+	Что-то он…
+	ужасно осунулся, нет?..
+
+@@message{"target":"message"}
+	Иван меня не замечает.
+	Идёт в колонне
+	с кислой физиономией.
+
+@@message{"target":"message"}
+	Всех господ капо
+	вывели на прогулку…
+
+@@if{"query":[{"value":"1","name":"Flag_P_Giulio_01","exp":"=="}],"type":"or"}
+//ジュリオと会った
+@@message{"target":"message"}
+	Нет, не всех.
+	Сюда же посадили
+	мастера ножа Джулио.
+
+@@message{"target":"message"}
+	А его что-то
+	не видно.
+@@message{"target":"message"}
+	Может, только его
+	держат в другом корпусе?
+@@else
+//ジュリオと会ってない
+@@message{"target":"message"}
+	Не всех, выходит.
+@@message{"target":"message"}
+	Ещё одного капо,
+	мастера ножа Джулио,
+	тоже вроде сюда посадили.
+
+@@message{"target":"message"}
+	Но я с ним не знаком
+	и как выглядит — не знаю.
+	Попробуй найди…
+@@endif
+//;SE:大勢の足音　だらしない行進
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	Слежу за проходящими,
+	шевелю только глазами,
+	чтобы надзиратели не заметили.
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	И тут колонна
+	наконец кончается.
+
+@@soundfade{"time":250,"volume":0,"target":"Others_Step01"}
+@@message{"faceFile":"","label":"Надзиратель 6","voiceFile":"","target":"message"}
+	«Суки, сколько ждать-то можно!
+	Заключённые, снова стройся!
+	Эй, там!
+
+@@message{"faceFile":"","label":"Надзиратель 6","voiceFile":"","target":"message"}
+	Медленно вперёд!
+	Сюда, понятно?!»
+
+// →[prison03_01AM04:]
+@@sestop{}
+// END

@@ -1,0 +1,132 @@
+//シーンID[ rockwell03_03dianapalace12_badend01 ]
+@@sound{"volume":1,"file":"BGM_23.mp3"}
+@@image{"file":"BG02_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"pokke","volume":1,"file":"SE_RBSE_0263.mp3"}
+	Я, стола сверху, бывшего владельца
+	кровью грязный крокодиловой кожи
+	кошелёк схватив —— кровь тоже так,
+
+@@message{"target":"message"}
+	брюк карман в засунул.
+
+@@message{"faceFile":"","label":"Чикагская мафия 2","voiceFile":"","target":"message"}
+	«Т……! Т-ты! Не дурачься, старшего
+	брата кровник…… да!!»
+
+@@soundfade{"volume":0,"target":"pokke"}
+//;SE:ドン　テーブル殴る
+
+@@se{"playCount":0,"ambient":false,"id":"wood","volume":0.9,"file":"SE_392.mp3"}
+@@soundfade{"time":750,"volume":0,"target":"wood"}
+@@se{"playCount":0,"ambient":false,"id":"table","volume":1,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	Один якудза, стола на Дон! и обе руки
+	хлопнув, меня к громко голос поднял.
+	Я, его всё равно глаза взглядом
+
+@@message{"target":"message"}
+	посмотрел.
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_6_3_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0837.mp3","target":"message"}
+	«—— Теперь, ты ли. Мой соперник»
+
+@@message{"faceFile":"","label":"Чикагская мафия 2","voiceFile":"","target":"message"}
+	«……! Скотина ——»
+
+@@soundfade{"volume":0,"target":"table"}
+	Он стола приклеенные руки оторвав,
+	меня —— ……Но. Он руки поднял миг ——
+
+@@message{"target":"message"}
+	До того терпевшая, карточная стола
+	ножка где-то —— изначально сгнившая
+	была может —— большой карточный стола
+
+@@message{"target":"message"}
+	ножка сломалась, наклонилась……
+
+//;SE:ミシミシ　バキバキ
+@@se{"playCount":0,"ambient":false,"id":"misi","volume":1,"file":"SE_A5_07226.mp3"}
+@@message{"faceFile":"","label":"Чикагская мафия 2","voiceFile":"","target":"message"}
+	«У, уа! В-в…… А-а-а-а-а-ц!!»
+
+@@soundfade{"time":1000,"volume":0,"target":"misi"}
+	Автомобиля размером гигантский стол ——
+	дерева ломающегося звук издав,
+	медленно и резко наклонилась…… под ней
+
+@@message{"target":"message"}
+	якудза крик поднял.
+
+@@message{"faceFile":"","label":"Чикагская мафия 2","voiceFile":"","target":"message"}
+	«Ги…… Гя-а-а-а!! Х-хигя-а!»
+
+//;SE:倒れる巨大なテーブル　砕ける骨
+@@image{"file":"BG02_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"table3","volume":1,"file":"SE_A1_08146.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"table2","volume":1,"file":"SE_Vehicle_0026.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"table"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"bone1","volume":1,"file":"SE_ld1_00259.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"bone2","volume":1,"file":"SE_A5_13410.mp3"}
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"$y":0,"$x":12},"pattern":"move"},{"time":50,"params":{"$y":0,"$x":-12},"pattern":"move"},{"time":50,"params":{"$y":0,"$x":12},"pattern":"move"},{"time":50,"params":{"$y":0,"$x":-12},"pattern":"move"},{"time":50,"params":{"$y":0,"$x":12},"pattern":"move"},{"time":50,"params":{"$y":0,"$x":-12},"pattern":"move"},{"time":50,"params":{"$y":0,"$x":12},"pattern":"move"},{"time":50,"params":{"$y":0,"$x":-12},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":-5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":-5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":-5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":-5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":-5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":-5},"pattern":"move"}],"id":"UC_TabelBreak","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allScreenLayer"}
+@@wait{"force":false,"time":1500}
+@@message{"target":"message"}
+	Той второй глупый парень —— косо
+	наклонившийся гигантский карточный
+	стол, гильотины будто тот угол и пол
+
+@@message{"target":"message"}
+	между зажался…… кости сломались,
+	давится звук.
+
+@@effectcommand{"command":"commandStop","id":"UC_TabelBreak"}
+@@soundfade{"volume":0,"target":"table3"}
+@@soundfade{"volume":0,"target":"table2"}
+@@soundfade{"volume":0,"target":"bone1"}
+@@soundfade{"volume":0,"target":"bone2"}
+@@message{"faceFile":"","label":"Чикагская мафия 4","voiceFile":"","target":"message"}
+	«У, уа-а-а!? Что а-а?»
+
+@@se{"playCount":0,"ambient":false,"id":"blood","volume":1,"file":"SE_RBSE_1320.mp3"}
+@@message{"faceFile":"","label":"Чикагская мафия 2","voiceFile":"","target":"message"}
+	«Гу…… бу……! Ц…… бушу……»
+
+@@message{"target":"message"}
+	Столом прижатый дурак, тот толстый
+	столешница грудная клетка раздавлена
+	—— рта из, пенная кровь фонтаном будто
+
+@@message{"target":"message"}
+	вырывается.
+
+@@soundfade{"volume":0,"target":"blood"}
+	И…… скоро, перестал двигаться.
+
+@@message{"faceFile":"","label":"Чикагская мафия 3","voiceFile":"","target":"message"}
+	«Хи…… хи-и!»
+
+@@message{"faceFile":"32_fa_colombi_0_1_1_2_1.png","label":"Коломби","voiceFile":"colombi_0020.mp3","target":"message"}
+	«А-а-а-а……! О бог……»
+
+@@message{"target":"message"}
+	Хан, жалкие якудза ведь. Обычно
+	насколько кичился, плечом ветер режа
+	идёт не знаю ведь но —— раз испугался,
+
+@@message{"target":"message"}
+	это что ли.
+
+@@image{"target":"EFF1","alpha":0.24,"y":-14,"flipX":false,"file":"BG00_03_red_and_black.png"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+	Я —— смотрю на кровь, что постепенно
+	окрашивает пол в красный, в совершенно
+	чёрный цвет.
+
+@@sestop{}
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[rockwell03_03dianapalace12_badend01_sub:＜P_Dice_01 == ON＞]
+// →[rockwell03_03dianapalace12_badend02:＜P_Dice_01 == OFF＞]
+// END

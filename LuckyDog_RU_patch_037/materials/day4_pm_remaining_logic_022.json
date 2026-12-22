@@ -1,0 +1,223 @@
+{
+  "controllers": {
+    "__prison04_02PM06_cellblock_baksi_ep02_01_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison04_02PM06_cellblock_baksi_ep02_01"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison04_02PM06_cellblock_baksi_ep02_01"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison04_02PM06_cellblock_baksi_ep02_02_CTRL"
+        }
+      }
+    ],
+    "__prison04_02PM06_cellblock_baksi_ep02_02_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison04_02PM06_cellblock_baksi_ep02_02"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison04_02PM06_cellblock_baksi_ep02_02"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison04_03Night_CTRL"
+        }
+      }
+    ],
+    "__prison04_02PM07_woodwork_ep02_01on_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison04_02PM07_woodwork_ep02_01on"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "Flag_P_Simon_02": "=1"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison04_02PM07_woodwork_ep02_01on"
+        }
+      },
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "LuckyPoint": "+10"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__LuckyProcess"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison04_03Night_CTRL"
+        }
+      }
+    ],
+    "__prison04_02PM07_woodwork_ep02_02off_01_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison04_02PM07_woodwork_ep02_02off_01"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison04_02PM07_woodwork_ep02_02off_01"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison04_02PM07_woodwork_ep02_02off_02_CTRL"
+        }
+      }
+    ],
+    "__prison04_02PM07_woodwork_ep02_02off_02_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison04_02PM07_woodwork_ep02_02off_02"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison04_02PM07_woodwork_ep02_02off_02"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison04_03Night_CTRL"
+        }
+      }
+    ],
+    "__prison04_03Night_CTRL": [
+      {
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "DebugIDView": "prison04_03Night"
+          },
+          "global": false
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": false,
+          "id": "__prison04_03Night"
+        }
+      },
+      {
+        "command": "call",
+        "data": {
+          "clearAfter": true,
+          "id": "__prison05_01AM01_intro_CTRL"
+        }
+      }
+    ]
+  },
+  "body_control_events": {
+    "__prison04_02PM06_cellblock_baksi_ep02_01": [],
+    "__prison04_02PM06_cellblock_baksi_ep02_02": [],
+    "__prison04_02PM07_woodwork_ep02_01on": [
+      {
+        "after_source_block": 35,
+        "command": "params",
+        "data": {
+          "randomFlg": false,
+          "parameter": {
+            "Memo_Prison_Flag_P_Simon_02_prison04_02PM07_woodwork_ep02_01on": "‐${DayPrison}${ActionPrison}木工作業場：シモン爺の移動を手配"
+          },
+          "global": false
+        }
+      }
+    ],
+    "__prison04_02PM07_woodwork_ep02_02off_01": [],
+    "__prison04_02PM07_woodwork_ep02_02off_02": [],
+    "__prison04_03Night": []
+  },
+  "woodwork_journal": {
+    "after_source_block": 35,
+    "command": "params",
+    "data": {
+      "randomFlg": false,
+      "parameter": {
+        "Memo_Prison_Flag_P_Simon_02_prison04_02PM07_woodwork_ep02_01on": "‐${DayPrison}${ActionPrison}木工作業場：シモン爺の移動を手配"
+      },
+      "global": false
+    }
+  },
+  "simon02_flag_before_body": true,
+  "luck_request_after_body": true,
+  "luck_helper_not_executed": true,
+  "woodwork_dispatcher_unchanged": true,
+  "day5_entry_control": "__prison05_01AM01_intro_CTRL"
+}

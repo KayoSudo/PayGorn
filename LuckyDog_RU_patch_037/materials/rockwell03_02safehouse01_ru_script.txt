@@ -1,0 +1,217 @@
+//シーンID[ rockwell03_02safehouse01 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":3500}
+//;SE:隣の部屋のドアの音
+@@se{"playCount":0,"ambient":false,"id":"door","volume":0.55,"file":"SE_A6_22582.mp3"}
+@@wait{"force":false,"time":750}
+@@image{"file":"BG02_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"entou.png"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"01_fa_gian_bad1_1_8_2_2_0_0_1_0_0.png","label":"Джан","voiceFile":"gian_0803.mp3","target":"message"}
+	«……Тц, у……! У, ува-а-а……!»
+
+@@soundfade{"time":500,"volume":0,"target":"door"}
+//;背景:ロックウェル/GDアジト/監禁部屋（昼）
+// ▼BG：画像コマンド
+@@message{"target":"message"}
+	Где-то эхом прозвучал звук ── и лишь
+	от этого я вновь всплыл в этой худшей
+	реальности, меня выволокло наверх.
+
+@@message{"faceFile":"01_fa_gian_bad1_1_4_2_2_0_0_1_0_0.png","label":"Джан","voiceFile":"gian_0804.mp3","target":"message"}
+	«……Хи……! У, у…… нет, не надо…………»
+
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"door_close","volume":0.55,"file":"SE_A6_22583.mp3"}
+	Жалобный голос не остановить. ……Всё
+	тело дрожит, зубы стучат гачигачи,
+	дыхание перехватывает. ……В том страхе
+
+@@message{"target":"message"}
+	я глаза ──
+
+@@soundfade{"time":500,"volume":0,"target":"door_close"}
+	……?? ── Дверь не шелохнулась ни на
+	волос.
+
+@@message{"target":"message"}
+	Но звук ── продолжался.
+
+//;SE:ドアが閉まる　バクシー足音　～隣の部屋
+
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":0.55,"file":"SE_A6_22582.mp3"}
+	── Из другого места тот звук шёл…… и
+	продолжался.
+
+@@se{"playCount":0,"ambient":false,"id":"door_close2","volume":0.55,"file":"SE_A6_22583.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"step1","volume":0.5,"file":"SE_Footstep_0023.mp3"}
+	Дверь открыли, закрыли. И по дощатому
+	полу ходили кожаные ботинки. Что-то
+	вроде мужского голоса звучало.
+
+@@soundfade{"time":500,"volume":0,"target":"door2"}
+@@soundfade{"time":500,"volume":0,"target":"door_close2"}
+	……Я, бесшумно сглотнув пересохшее
+	горло, ── ……поколебался ── ……снова
+	съёжиться на кровати и убежать в
+
+@@message{"target":"message"}
+	темноту?
+
+@@message{"target":"message"}
+	……Или же ────
+
+//;SE:ベッドきしみ、床の音
+
+@@soundfade{"volume":0,"target":"step1"}
+@@se{"playCount":0,"ambient":false,"id":"bed","volume":0.65,"file":"SE_bed2.mp3"}
+	── Я…… поколебавшись целых три вдоха.
+	Босыми, сплошь в ссадинах ногами,
+	спустился на пол. И ── медленно к
+
+@@message{"target":"message"}
+	звуку, к стене…….
+
+//;SE:床がきしむ
+
+@@se{"playCount":0,"ambient":false,"id":"kisimi","volume":0.35,"file":"SE_kisimi.mp3"}
+@@soundfade{"volume":0,"target":"bed"}
+	……Чёрт, эта развалюшная комната……!! С
+	каждым шагом пол скрипит ── я хочу
+	разреветься и убежать на ту грязную
+
+@@message{"target":"message"}
+	кровать.
+
+//;SE:床がきしむ
+
+@@soundfade{"volume":0,"target":"kisimi"}
+	Но я пошёл ── поволок истерзанное тело
+	к стене, откуда шёл звук. И……
+	приближаю лицо к ободранным обоям.
+
+@@message{"target":"message"}
+	……Ужасная развалюха, дёшево
+	построенная комната. ……Комната, что
+	должна быть по ту сторону ──
+
+@@message{"target":"message"}
+	……обстановка внутри, звуки тех, кто
+	там находится ──
+
+@@message{"target":"message"}
+	……Слышатся, словно из телефонной
+	трубки…….
+
+@@message{"label":"Мужской голос","voiceFile":"dave_0001.mp3","target":"message"}
+	«── Прости, что специально пришёл. У нас тут тоже всякие
+	хлопоты были»
+
+@@message{"target":"message"}
+	Ужасно чётко слышен мужской голос. ──
+	По ту сторону стены ближе, чем я
+	думал. Я подавляю голос, что вот-вот
+
+@@message{"target":"message"}
+	невольно вырвется.
+
+@@se{"playCount":0,"ambient":true,"id":"step2","volume":0.5,"file":"SE_Footstep_0023.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"step3","volume":0.5,"file":"SE_Footstep_0027.mp3"}
+	По ту сторону стены…… звук движения
+	кожаных ботинок. Отдельно от того……
+	звук скрипа пола. За стеной как
+
+@@message{"target":"message"}
+	минимум двое ──
+
+@@message{"target":"message"}
+	И я, прилипший к стене, как геккон,
+	замечаю в разрыве обоев, что
+	штукатурка там в одном месте обрушена,
+
+@@message{"target":"message"}
+	будто ножом выковыряна.
+
+@@message{"target":"message"}
+	……? Это ──
+
+@@soundfade{"volume":0,"target":"step2"}
+@@soundfade{"volume":0,"target":"step3"}
+	Тот разрыв выковырян с моей стороны ──
+	та дыра в форме стаканчика для
+	мороженого с этой стороны размером с
+
+@@message{"target":"message"}
+	долларовую монету, а в комнате по ту
+	сторону ── вероятно, булавочный
+	прокол,
+
+@@message{"target":"message"}
+	……такое ── смотровое отверстие, было.
+
+@@message{"target":"message"}
+	Я снова несколько секунд колебался ──
+	и прилип к нему. ……Убежать от всего и
+	спрятаться в темноте…… ……если не
+
+@@message{"target":"message"}
+	выбрать это……
+
+@@message{"target":"message"}
+	── Остаётся делать то, что могу…… ──
+	всё равно…… куда бы ни убежал………… ──
+	буду пойман отчаянием и реальностью и
+
+@@message{"target":"message"}
+	выволокнут……
+
+@@message{"target":"message"}
+	── Я, к той дыре лицо……
+
+@@message{"target":"message"}
+	……пока по спине ползает страх и бред,
+	что с той стороны дыры острой иглой
+	или ножом проткнут глазное яблоко, ──
+
+@@message{"target":"message"}
+	я направляю сознание за стену…….
+
+//;画面切り替え　演出
+//;背景:ロックウェル/GDアジト（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG02_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"circle.png"}
+	── Увидел………… ── Комната мало чем
+	отличалась от этой.
+
+@@message{"target":"message"}
+	── В комнате двое……. ── Один ──
+	мужчина в костюме, которого я не
+	видел. ── И……. Стоило увидеть его,
+
+//;背景:ロックウェル/GDアジト/監禁部屋（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG02_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"blow.png"}
+@@message{"faceFile":"01_fa_gian_bad1_1_4_6_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0805.mp3","target":"message"}
+	«……!! ……Гу ──»
+
+@@message{"target":"message"}
+	Чуть не отскочил от стены и не
+	закричал. ……Тот псих Бакши. ……Так
+	близко ──
+
+@@message{"target":"message"}
+	Страх, ярость, ненависть………… в голове
+	всё закрутило в чёрный водоворот каши,
+	и вот-вот не смогу ни о чём думать…….
+
+@@message{"target":"message"}
+	Но…… я снова возвращаю взгляд к той
+	дыре ──
+
+@@sestop{}
+// →[rockwell03_02safehouse02:]
+// END

@@ -1,0 +1,172 @@
+//シーンID[ as04_ivan_014 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;２日目　ロッシと対面するジャン　老兵は死に場所を探す
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_22.mp3"}
+	３０分もせずに、爺様とイヴァンがロッシを射殺する
+	ことなく投降させた──との連絡が入った。
+
+@@image{"file":"BG10_02_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+	そして更に３０分後、部下が報告にやってきた。
+
+@@message{"target":"message"}
+	ロッシを連れて、イヴァンと爺様が本部に到着
+	した、と。
+	客人を“特別”応接室に案内した、と。
+
+@@message{"faceFile":"01_fa_gian_1_1_1_2_0_0_0.png","label":"ジャン","voiceFile":"gian_4075.mp3","target":"message"}
+	「ああ、あっちのラウンジに通したのか、
+	　あぶないお客さん用の……」
+
+@@message{"target":"message"}
+	なんでも、急ぎの電話で、爺様は今、ロッシを残して
+	部屋に戻っているらしい。
+
+@@se{"playCount":0,"ambient":false,"id":"TATSU_1","volume":1,"file":"SE_LF_0013.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"TATSU_1"}
+	……ちょっち覗いてみっか、と立ち上がる。
+
+@@image{"file":"05_st_giulio_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_4_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0694.mp3","target":"message"}
+	「ジャンさん……俺も、一緒に」
+
+@@message{"target":"message"}
+	ジュリオに頷いてみせる。
+
+@@message{"target":"message"}
+	……特別応接室は、完全防音。
+	壁中にスリットと銃口が隠され、壁紙と絨毯は、
+	すぐ取り替えられるようになっている。
+
+@@message{"target":"message"}
+	そこは監禁室、そして、時に処刑室ともなる、文字通り
+	特別な部屋だった。
+
+//;場所移動を示唆するトランジションなど
+//;廊下
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@se{"playCount":0,"ambient":false,"id":"Door_Close1","volume":1,"file":"SE_ld1_00354.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Door_Close1"}
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@image{"file":"06_st_ivan_after_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	イヴァンの姿を見つけて、俺は片手を上げた。
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_4_0_0_0.png","label":"ジャン","voiceFile":"gian_4076.mp3","target":"message"}
+	「イヴァン、なんか大変だったらしーな」
+
+@@image{"file":"06_st_ivan_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_2_1_4_0_2_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0758.mp3","target":"message"}
+	「いや、俺はなんもしてねえ……」
+
+@@message{"target":"message"}
+	イヴァンはそこで言葉を切り、横の扉に目をやる。
+
+@@message{"target":"message"}
+	例の、特別応接室の入り口だ。
+	見張りの兵隊が俺達に一礼し、その前から離れた。
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_0_0_0.png","label":"ジャン","voiceFile":"gian_4077.mp3","target":"message"}
+	「──こん中に、長老会のジジイ達が言ってた、初代
+	　狂犬が？」
+
+@@message{"faceFile":"06_fa_ivan_2_1_5_0_0_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0759.mp3","target":"message"}
+	「……背が高けェだけで普通のじじいだったぜ？
+	　あんなのにまとめて潰されるなんざ、ルキーノの子
+	　分もだらしねえ」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_2_0_0_0.png","label":"ジャン","voiceFile":"gian_4078.mp3","target":"message"}
+	「港で一体、なにが……
+	　──ジュリオ？」
+
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	気付けばジュリオは、扉の横の隠しスリットを使い、
+	室内を確認していた。
+
+@@message{"target":"message"}
+	その表情が、纏う空気が──ピキピキ凍っていくの
+	が分かった。
+
+@@image{"file":"05_st_giulio_after_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_4_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0695.mp3","target":"message"}
+	「ジャンさん、部屋に、入らない方がいい、です……」
+
+@@message{"target":"message"}
+	振り返ったジュリオは、久しく見ていない戦闘モード
+	の顔をしていた。
+	──その雰囲気、まるでむき出しのカミソリだ。
+
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_1.png","label":"ジュリオ","voiceFile":"giulio_0696.mp3","target":"message"}
+	「……この中にいるのは、ばけもの、です。
+	　このまま撃つか、ガスで殺してしまった方が、
+	　良い……」
+
+@@message{"faceFile":"06_fa_ivan_1_1_0_1_1_1.png","label":"イヴァン","voiceFile":"ivan_0760.mp3","target":"message"}
+	「な、なんだよ、おい──？」
+
+@@message{"target":"message"}
+	ふつふつとした重いオーラを背負ったジュリオは、静
+	かに、部屋から俺を遠ざける身振りをした。
+
+@@message{"target":"message"}
+	て……。ジュリオが、じじい相手に、これ？
+
+@@message{"target":"message"}
+	不意に、背筋がゾワゾワ来た。
+	エンリコ・ロッシ、初代狂犬、この中にいる男は一体
+	どんな──？
+
+@@image{"file":"05_st_giulio_after_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_5_1_1_0_1_0_0_1_0.png","label":"ジュリオ","voiceFile":"giulio_0697.mp3","target":"message"}
+	「っ、ジャンさん……いけません！」
+
+@@se{"playCount":0,"ambient":false,"id":"Knock_1","volume":1,"file":"SE_Facilities_0016.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"Knock_1"}
+	俺は、構わずドアをノックしていた。
+	ドアノブを握り、回す。鍵は掛かっていない。
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_4_0_0_0.png","label":"ジャン","voiceFile":"gian_4079.mp3","target":"message"}
+	「いいからサ、ジュリオ。心配なら、お前も来い」
+
+@@message{"target":"message"}
+	――親父不在の今、親父やカヴァッリ爺様の世代の先
+	輩コーサ・ノストラを、無下にはできない。
+
+@@message{"target":"message"}
+	それに……聞かされたロッシの話は、俺とは全く違う
+	タイプのヤクザだったけれど――
+	どこか気になって仕方なく、放っておけなかった。
+
+@@soundfade{"volume":0,"time":1500}
+//;ＳＥ　ドアを開く
+
+@@se{"playCount":0,"ambient":false,"id":"Door_Open1","volume":1,"file":"SE_A6_22582.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":1500,"volume":0,"target":"Door_Open1"}
+	思い切ってドアを開き、中へと足を踏み入れた。
+
+//;室内
+
+@@message{"target":"message"}
+	俺に続いてイヴァンとジュリオも室内に入ってくる。
+
+// →[as04_ivan_015:]
+@@sestop{}
+// END

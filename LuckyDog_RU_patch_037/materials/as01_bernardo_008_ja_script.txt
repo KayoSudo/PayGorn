@@ -1,0 +1,111 @@
+//シーンID[ as01_bernardo_008 ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;場面転換　夜の市街
+//;ＳＥ　公衆電話に硬貨投入
+//;ＳＥ　ダイヤルをジーコロ
+@@se{"playCount":0,"ambient":false,"id":"Juwaki1","volume":1,"file":"SE_A6_14394.mp3"}
+@@wait{"force":false,"time":250}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"gradation_05_left.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"gradation_06_left.png","y":-14,"target":"EFF2","flipX":false,"x":1000}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0397.mp3","target":"message"}
+	「……ベルナルド、俺だ。
+	　現在位置は、アレッツォ通り２番」
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki1"}
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0398.mp3","target":"message"}
+	「目標を補足中。
+	　この近辺の店で、狼藉を行っては別の店に移動して
+	　いる──」
+
+//03_fa_bernardo_1_1_1_0_0.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0485_phone.mp3","target":"message"}
+	「了解。──イヴァン達の様子はわかるか？」
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_4_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0399.mp3","target":"message"}
+	「包囲はほぼ、完了したようだ。
+	　イヴァンの部下が被害を受けた店を回っているが、
+	　侵入者に手出しはしていない」
+
+@@message{"faceFile":"05_fa_giulio_3_1_1_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0400.mp3","target":"message"}
+	「イヴァンの姿は、ここからは見えない──
+	　少し離れた位置で指揮している」
+
+//03_fa_bernardo_1_1_1_0_0.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0486_phone.mp3","target":"message"}
+	「そうか。引き続き、目標を追ってくれ」
+
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0401.mp3","target":"message"}
+	「……まだ、やらなくて、良いのか？
+	　こちらはいつでも構わない」
+
+@@message{"target":"message"}
+	それは、命令一つで、侵入者達を惨殺する……
+	という意味だった。
+
+//03_fa_bernardo_1_1_1_0_1.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0487_phone.mp3","target":"message"}
+	「──駄目だ。殺すな、ジュリオ。
+	　シカゴとは交渉でケリをつける。
+	　だから手出しは絶対に駄目なんだ」
+
+@@image{"file":"05_st_giulio_after_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;少し苛立たしい＆心配
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_2.png","label":"ジュリオ","voiceFile":"giulio_0402.mp3","target":"message"}
+	「…………。
+	　あと少しでジャンさんの誕生日だ。
+	　ＣＲ：５の一大行事だ」
+
+@@image{"file":"05_st_giulio_after_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_4_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0403.mp3","target":"message"}
+	「もし、その時までに問題が片付いていなかったら、
+	　あんたの責任問題になるぞ」
+
+//;一応は心配されているのを理解している
+//03_fa_bernardo_1_1_1_0_0.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0488_phone.mp3","target":"message"}
+	「──分かってるさ。すまない、心配させて。
+	　とにかく、手出しせず、待機と監視を続けてくれ」
+
+@@image{"file":"05_st_giulio_after_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_4_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0404.mp3","target":"message"}
+	「……コリーダ・ネッロの連中を見張るのが、
+	　俺はともかく、イヴァンとか……まずいだろう。
+	　あんた、何を考えている？」
+
+//03_fa_bernardo_1_1_1_0_0.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0489_phone.mp3","target":"message"}
+	「…………」
+
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0405.mp3","target":"message"}
+	「今に、イヴァンは……キレるぞ」
+
+//;仕掛けです、とはバラせないので、もにょもにょ
+//03_fa_bernardo_2_1_0_6_0_0_0_0.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0490_phone.mp3","target":"message"}
+	「……その辺りの店は、イヴァンの仕切りが多い
+	　からな……」
+
+@@image{"file":"05_st_giulio_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0406.mp3","target":"message"}
+	「──わかった。何かあったら、報告する」
+
+@@message{"target":"message"}
+	それ以上の追求を諦め、ジュリオは疑問を抱いたまま
+	受話器を公衆電話のフックに掛けた。
+
+// →[as01_bernardo_009:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

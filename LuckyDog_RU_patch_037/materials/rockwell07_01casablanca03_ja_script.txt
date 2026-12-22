@@ -1,0 +1,180 @@
+//シーンID[ rockwell07_01casablanca03 ]
+// 着の身着のまま、文無しで出発。
+// デイバン編の服装は旅の途中で入手したことにする。
+@@image{"file":"02_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:ロックウェル/市街（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@se{"playCount":0,"ambient":true,"id":"step_twin","volume":0,"file":"SE_Footstep_0054.mp3"}
+@@soundfade{"time":1000,"volume":0.3,"target":"step_twin"}
+@@image{"file":"BG02_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@wait{"force":false,"time":500}
+//;SE:コンクリの上　足音ふたり
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0923.mp3","target":"message"}
+	「ジャン、それでな」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_6_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0924.mp3","target":"message"}
+	「組の車は、み～んな燃えちまってスクラップ。
+	　駅は先週から無期限ストライキ。
+	　長距離バスは先月から走ってるの見てねえ」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_5_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1325.mp3","target":"message"}
+	「……カッツォ。デイバンまで歩きか」
+
+//;SE:足音ふたり
+
+@@message{"target":"message"}
+	――時間は昼近く、太陽が眩しい。
+	俺とバクシーは、ボロボロになったストリートの看板
+	のＥ、東の記号のある方向に歩いてゆく。
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0925.mp3","target":"message"}
+	「なあ、ジャンよう。
+	　おま、デイバンまでの道筋とかわかるん？」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1326.mp3","target":"message"}
+	「ンなもん。東に歩いていきゃいいんだ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_5_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0926.mp3","target":"message"}
+	「こういう言いかたもアレだと思うけどさあ。
+	　浮浪者だってもうちっと明確な将来へのビジョン、
+	　ってもんを持ってると俺思うわけヨ」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1327.mp3","target":"message"}
+	「今の俺らはホーボーと変わらねえだろが。
+	　そのうち嫌でも州境と、あとデラウェア川にぶち当
+	　たって、それ越えなきゃいけねえんだ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_3_5_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0927.mp3","target":"message"}
+	「……俺、車社会のもやしっ子なんだけどなー」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_5_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1328.mp3","target":"message"}
+	「まずは……
+	　でかい鉄道の路線に出て、夜間の貨物列車かなんか
+	　に潜り込むか、あるいは……」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1329.mp3","target":"message"}
+	「長距離トラックの運ちゃんにかけあって荷降ろしの
+	　仕事手伝って乗せてってもらうかだな――
+	　まあ、なんとかなるだろ。まかせろ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0928.mp3","target":"message"}
+	「……ふんふん。それで。
+	　格好つけて出てきちゃったけどさ。
+	　歩いて行くにしたって、途中の食費と宿代は？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_0_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0929.mp3","target":"message"}
+	「どっかで強盗でもする？」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_5_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1330.mp3","target":"message"}
+	「アホか。
+	　そんなことして地元のオマワリに見つかったらそれ
+	　こそデイバンどころじゃねえ」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1331.mp3","target":"message"}
+	「メシは、途中の街で物乞いする――
+	　やり方は、最初だけ俺が教えてやるからな。
+	　宿はまあ……そのとき考えりゃいい」
+
+@@image{"file":"BG02_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	物乞い、という単語にバクシーが心底うんざりした顔
+	をして、歩く俺から半歩、遅れた――
+	そこに、
+
+@@se{"playCount":0,"ambient":true,"id":"MaxTruck","volume":0,"file":"SE_B9_17280.mp3"}
+@@soundfade{"time":1000,"volume":0.2,"target":"MaxTruck"}
+//;SE:後方からオンボロトラック
+@@message{"target":"message"}
+	後ろから、トラックの走ってくる音が近づいてきた。
+	……音だけでわかるオンボロ車。
+	俺も、バクシーも。振り返らずに歩く。
+
+@@soundfade{"time":500,"volume":0,"target":"MaxTruck"}
+@@se{"playCount":0,"ambient":true,"id":"MaxTruck2","volume":0,"file":"SE_bike_idle.mp3"}
+@@soundfade{"time":500,"volume":0.2,"target":"MaxTruck2"}
+//;SE:気の抜けるクラクション　２発
+@@se{"playCount":0,"ambient":false,"id":"cra","volume":1,"file":"SE_Vehicle_0006.mp3"}
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0173.mp3","target":"message"}
+	「おう。オウオウ、シカトしてんじゃねーよ！」
+
+@@message{"target":"message"}
+	背後から。どこで手に入れてきたのか……
+	トラックを転がしてきたマックスがクラクションを鳴
+	らしながらわめいていた。
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0930.mp3","target":"message"}
+	「なんだ、おめえ。
+	　おやじンところに残るんじゃなかったのかよ」
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0174.mp3","target":"message"}
+	「あ、ああ。ボスはひとりで大丈夫、だって……。
+	　だ、だからよ！
+	　てめーらだけだと車一台用意できねえだろ？」
+
+@@message{"target":"message"}
+	……
+
+@@message{"faceFile":"11_fa_max_bad1_0_3_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0175.mp3","target":"message"}
+	「おい、オイオイ！　だから、よ……。
+	　ジャン、おめーがどうしても、っていうんなら――
+	　コイツに乗せて行ってやってもいい、ぜ……」
+
+//;SE:エンスト、咳き込むエンジン
+@@soundfade{"time":500,"volume":0,"target":"MaxTruck2"}
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"enST","volume":1,"file":"SE_bike_idle.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"enST"}
+@@wait{"force":false,"time":1500}
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0176.mp3","target":"message"}
+	「……って。アレ？　あれ、れ」
+
+//;SE:エンジン、エンストというか壊れて停止
+//;SE:歩いてゆくジャンとバクシー
+//;SE:セルモーター不発
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0177.mp3","target":"message"}
+	「このっ、この……！　あ、あれえ？
+	　……って、おい、おい！
+	　ちょ、待ってくれよおおおお…………」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_1_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0931.mp3","target":"message"}
+	「……あー。これ。
+	　クリスマスまでにデイバンに着けるべかー」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1332.mp3","target":"message"}
+	「そんなノンビリしてたら――
+	　他の組にデイバンが潰されちまうだろーが。
+	　……あいつらは、俺が叩き潰すんだ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_2_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0932.mp3","target":"message"}
+	「おーおー。張り切っちゃってえ。
+	　……しっかし、マジかー。
+	　俺らだけで、デイバンのマフィアと戦争か～」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_1_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1333.mp3","target":"message"}
+	「なんとでもなる。任せろよ――」
+
+//;SE:歩いてゆく二人
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	空は青く、地平線は遠く。東海岸ははるか彼方。
+	そして荷物とフトコロは軽く。
+	――たった二人のデイバン侵攻が、はじまった。
+
+@@soundfade{"time":1500,"volume":0,"target":"step_twin"}
+// →[rockwell08_02bowick:]
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":2000}
+@@sestop{}
+// END

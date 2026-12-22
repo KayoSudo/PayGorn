@@ -1,0 +1,47 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"prison05_01AM01_intro"},"global":false}
+// ▼▼[prison05_01AM01_intro]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__prison05_01AM01_intro"}
+// ▼条件分岐
+
+//▽
+//トンネル確認済み：Flag_P_Tunnel==1
+//シモンの窮状知らない：Flag_P_Simon_01==0
+//→雑談 ep03_on
+@@if{"query":[{"value":1,"name":"Flag_P_Tunnel","exp":"=="},{"value":0,"name":"Flag_P_Simon_01","exp":"=="}],"type":"and"}
+@@call{"id":"__prison05_01AM04_woodwork_ep03_on_CTRL","clearAfter":true}
+@@endif
+
+//▽
+//トンネル確認済み：Flag_P_Tunnel==1
+//シモン移動手配済み：Flag_P_Simon_02==1
+//→雑談 ep03_on
+@@if{"query":[{"value":1,"name":"Flag_P_Tunnel","exp":"=="},{"value":1,"name":"Flag_P_Simon_02","exp":"=="}],"type":"and"}
+@@call{"id":"__prison05_01AM04_woodwork_ep03_on_CTRL","clearAfter":true}
+@@endif
+
+//▽
+//トンネル確認済み：Flag_P_Tunnel==1
+//シモン窮状：Flag_P_Simon_01==1
+//シモン移動未手配：Flag_P_Simon_02==0
+//→移動手配 ep03_off
+@@if{"query":[{"value":1,"name":"Flag_P_Tunnel","exp":"=="},{"value":0,"name":"Flag_P_Simon_02","exp":"=="},{"value":1,"name":"Flag_P_Simon_01","exp":"=="}],"type":"and"}
+@@call{"id":"__prison05_01AM04_woodwork_ep03_off_CTRL","clearAfter":true}
+@@endif
+
+
+//トンネル未確認Flag_P_Tunnel==0
+// ▽選択肢
+@@select{}
+@@selectlabel{"label":"Столовая","call":"__prison05_01AM01_intro_CTRL_SUB"}
+@@selectlabel{"label":"Камерный корпус","call":"__prison05_01AM03_cellblock_baksi_ep03_CTRL"}
+//シモン爺手配状況で選択肢内容変化
+@@if{"query":[{"value":0,"exp":"==","name":"Flag_P_Simon_02"},{"value":1,"exp":"==","name":"Flag_P_Simon_01"}],"type":"and"}
+//シモン窮状知ってて移動手配まだ：手配会話
+@@selectlabel{"label":"Столярная мастерская","call":"__prison05_01AM04_woodwork_ep03_off_CTRL"}
+@@else
+//シモン窮状知らない、もしくは、手配済み：雑談
+@@selectlabel{"label":"Столярная мастерская","call":"__prison05_01AM04_woodwork_ep03_on_CTRL"}
+@@endif
+@@endselect

@@ -1,0 +1,274 @@
+//シーンID[ prison03_01AM07 ]
+@@sound{"volume":1,"file":"BGM_02.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+	Осторожно трогаюсь с места.
+	Наверняка кто-то за мной следит.
+	Нельзя привлекать
+
+@@message{"target":"message"}
+	внимание соглядатаев…
+
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+	Подбираюсь к котлам с супом,
+	вокруг которых толпятся
+	грязные полосатые зэки.
+
+@@message{"target":"message"}
+	…Везёт.
+	Вон стоит один-одинёшенек
+	как раз подходящий мужик.
+
+@@message{"faceFile":"01_fa_gian_1_0_1_1_1_0_0.png","label":"Джан","voiceFile":"gian_0290.mp3","target":"message"}
+	«…Здорово, браток».
+
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@message{"label":"Заключённый 23","target":"message"}
+	«И-и!.. А… а-а.
+	Это ты».
+
+@@message{"target":"message"}
+	Этот бывший законопослушный
+	гражданин тоже хочет супа.
+	Но втиснуться в давку
+
+@@message{"target":"message"}
+	ему не хватает духу.
+
+@@message{"faceFile":"01_fa_gian_3_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0291.mp3","target":"message"}
+	«…Сделай-ка мне одолжение».
+
+@@message{"target":"message"}
+	Под конец добавляю
+	в голос немного
+	бандитского металла.
+
+@@message{"target":"message"}
+	Мужик пугается —
+	аж жалко.
+	Потом мнётся…
+
+@@message{"faceFile":"","label":"Заключённый 23","voiceFile":"","target":"message"}
+	«О-одолжение?..
+	Я… это…»
+
+@@message{"faceFile":"01_fa_gian_3_0_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_0292.mp3","target":"message"}
+	«Ничего особенного.
+	Чуть погодя громко повторишь то,
+	что я тебе сейчас скажу. И всё…»
+
+@@message{"faceFile":"","label":"Заключённый 23","voiceFile":"","target":"message"}
+	«П-повторю?..
+	А что?»
+
+@@message{"target":"message"}
+	Не дожидаясь согласия,
+	шепчу ему на ухо
+	волшебное заклинание.
+
+@@message{"target":"message"}
+	Мужик смотрит на меня
+	с полным недоумением.
+
+@@message{"faceFile":"","label":"Заключённый 23","voiceFile":"","target":"message"}
+	«Н-но зачем?..
+	Там же такого нет,
+	и так видно…»
+
+@@message{"faceFile":"01_fa_gian_1_0_1_5_1_0_0.png","label":"Джан","voiceFile":"gian_0293.mp3","target":"message"}
+	«Неважно.
+	Сосчитай до пяти — и погромче. Ciao».
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+	Хлопаю мужика по плечу
+	и отхожу.
+	Ну вот, бомба заложена.
+
+@@message{"target":"message"}
+	…Пошёл отсчёт.
+	Пять, четыре, три, два…
+	…
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;↓声を出すことに慣れてなくて、最初はうまく言えない感じで
+@@message{"faceFile":"","label":"Заключённый 23","voiceFile":"","target":"message"}
+	«Э-э… М-м… А… Кхм…
+	Вот это да!..
+	В этом-то котле мясо-о-о!»
+
+@@message{"target":"message"}
+	…Голос немного дал петуха,
+	но сойдёт.
+	По волшебному зову…
+
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+//;SE:ざわめき　いっきに大きくなる
+
+@@se{"playCount":0,"ambient":true,"id":"GayaGaya01","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1500,"volume":0.8,"target":"GayaGaya01"}
+	Зэки облепили котлы
+	точно чёрно-белые мухи.
+	И вдруг все разом
+
+@@message{"target":"message"}
+	заёрзали, завертели головами,
+	загомонили.
+
+//;SE:ざわめき
+@@message{"faceFile":"","label":"Заключённый 24","voiceFile":"","target":"message"}
+	«Эй, пошли к тому!
+	Там мясо, говорят!..»
+
+@@message{"faceFile":"","label":"Заключённый 25","voiceFile":"","target":"message"}
+	«Какого чёрта?
+	Чё, суп везде разный?!»
+
+@@message{"target":"message"}
+	…Отлично.
+	…Всё по плану.
+
+@@message{"target":"message"}
+	Мужики уже извелись
+	в очереди за супом:
+	даже миски не дождёшься…
+
+//;SE:ざわめき　喧騒レベル
+
+@@se{"playCount":0,"ambient":false,"id":"syujinStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"syujinStep2","volume":1,"file":"SE_Footstep_0031.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"syujinStep1"}
+@@soundfade{"time":2500,"volume":0,"target":"syujinStep2"}
+	Теперь все прут к котлу,
+	у которого мой гражданский
+	по команде выдал липу.
+
+@@message{"target":"message"}
+	Самого его уже
+	и след простыл.
+
+@@message{"target":"message"}
+	Надо ещё поднажать.
+	Приседаю, будто шнурок завязать,
+	чтобы не узнали, кто кричит.
+
+@@message{"target":"message"}
+	И, как цирюльник из сказки
+	про ослиные уши короля,
+	говорю прямо в землю…
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"01_fa_gian_3_0_3_0_0_0_0.png","label":"Джан","voiceFile":"gian_0294.mp3","target":"message"}
+	«Ох, мясцо-то какое!
+	Сочное, мя-а-ягкое! Вкуснятина!»
+
+//;SE:ざわっとどよめき、ワーワー
+@@colorflush{"color":3204448255,"time":100,"postTime":150,"preTime":50}
+@@message{"target":"message"}
+	Вот это подействовало.
+	Жестокая шутка с людьми,
+	которых давно кормят
+
+@@message{"target":"message"}
+	только ледяным хлебом
+	и супом, похожим
+	на вонючий кипяток.
+
+@@soundfade{"time":500,"volume":0,"target":"GayaGaya01"}
+@@se{"playCount":0,"ambient":true,"id":"GayaGaya78","volume":0.75,"file":"SE_Ambient_0087.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"boudou1","volume":1,"file":"SE_LF_0014.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Заключённый 26","voiceFile":"","target":"message"}
+	«Гх!.. Эй, отвали!
+	Шевелись давай!»
+
+@@soundfade{"time":250,"volume":0,"target":"boudou1"}
+@@message{"faceFile":"","label":"Заключённый 27","voiceFile":"","target":"message"}
+	«Ты, сука, уже пожрал!
+	Миску гони!..»
+
+@@se{"playCount":0,"ambient":false,"id":"boudou2","volume":1,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@message{"faceFile":"","label":"Заключённый 28","voiceFile":"","target":"message"}
+	«Э-эй, хватит!
+	Нет тут никакого мяса!..»
+
+@@soundfade{"time":500,"volume":0,"target":"boudou2"}
+//;SE:男たちのわめき声、ケンカ
+
+@@se{"playCount":0,"ambient":false,"id":"boudou3","volume":1,"file":"SE_LF_0014.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"boudou4","volume":1,"file":"SE_Action_0009.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":1500,"volume":0,"target":"boudou3"}
+	У котла уже маленький бунт.
+	Какая очередь, какой порядок?
+	Тут не люди —
+
+@@message{"target":"message"}
+	стадо голодных зверей.
+
+@@soundfade{"time":500,"volume":0,"target":"boudou4"}
+//;SE:スープ鍋がひっくり返る
+
+@@se{"playCount":0,"ambient":false,"id":"don1","volume":1,"file":"SE_Action_0009.mp3"}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@se{"playCount":0,"ambient":false,"id":"don2","volume":1,"file":"SE_Action_0011.mp3"}
+@@screeneffect{"y":6,"type":"shake2small","time":250,"x":6}
+@@se{"playCount":0,"ambient":false,"id":"nabe1","volume":0.6,"file":"SE_B2_09211.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"soup1","volume":0.5,"file":"SE_Water_0001.mp3"}
+@@colorflush{"color":3305111551,"time":100,"postTime":150,"preTime":50}
+@@message{"target":"message"}
+	Толкаются, пихаются, дерутся.
+	Где-то в этой свалке
+	опрокидывается бедный котёл.
+
+@@message{"target":"message"}
+	Зэк, обваривший ноги,
+	заходится криком.
+
+@@soundfade{"time":250,"volume":0,"target":"don1"}
+@@soundfade{"time":250,"volume":0,"target":"don2"}
+@@soundfade{"time":250,"volume":0,"target":"nabe1"}
+@@soundfade{"time":500,"volume":0,"target":"soup1"}
+@@se{"playCount":0,"ambient":false,"id":"Guard_Whistle01","volume":1,"file":"SE_B3_17588.mp3"}
+//;SE:看守のホイッスル　連発
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Надзиратель 11","voiceFile":"","target":"message"}
+	«А-а ну стоять, сволочи!
+	Хватит! Разойдись!
+	Разойдись, мрази!»
+
+@@message{"faceFile":"","label":"Надзиратель 14","voiceFile":"","target":"message"}
+	«Прекратить!
+	Не прекратите —
+	в карцер пойдёте!»
+
+@@soundfade{"time":500,"volume":0,"target":"Guard_Whistle01"}
+	Только теперь надзиратели,
+	наблюдавшие издалека,
+	бросаются разгонять зэков.
+
+@@message{"target":"message"}
+	Свистками, дубинками
+	и прикладами дробовиков.
+
+@@sestop{"id":"boudou1"}
+@@sestop{"id":"boudou2"}
+@@sestop{"id":"boudou3"}
+@@sestop{"id":"boudou4"}
+@@sestop{"id":"GianStep1"}
+@@sestop{"id":"GayaGaya01"}
+@@sestop{"id":"syujinStep1"}
+@@sestop{"id":"syujinStep2"}
+@@sestop{"id":"don1"}
+@@sestop{"id":"don2"}
+@@sestop{"id":"nabe1"}
+@@sestop{"id":"soup1"}
+@@sestop{"id":"Guard_Whistle01"}
+// →[prison03_01AM08:]
+// END

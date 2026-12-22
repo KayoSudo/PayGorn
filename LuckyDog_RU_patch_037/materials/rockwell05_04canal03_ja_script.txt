@@ -1,0 +1,198 @@
+//シーンID[ rockwell05_04canal03 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;SE:歩いてくるマックス
+
+@@se{"playCount":0,"ambient":true,"id":"AMB_Canal02","volume":0,"file":"SE_Ambient_0059.mp3"}
+@@soundfade{"time":1500,"volume":0.1,"target":"AMB_Canal02"}
+@@se{"playCount":0,"ambient":false,"id":"Step_Max","volume":1,"file":"SE_Footstep_0019.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0143.mp3","target":"message"}
+	「……ぶえーくしょ！
+	　ああクソ、風邪引いちまうじゃねえかクソ！」
+
+@@message{"target":"message"}
+	そこに、ぶつぶつと世界への不満を漏らしながら歩い
+	てきたのは――身体中、びしょぬれで。
+	そして服のところどころに焦げ穴をあけた大男。
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0144.mp3","target":"message"}
+	「あー、死ぬかと思った！
+	　もうちょっとで焼け死ぬかとおもったぜ！
+	　裏がドブ川じゃなきゃ死んでるトコだ！」
+
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0145.mp3","target":"message"}
+	「コレもアレも……！　ちくしょう！
+	　みーんな、あの野郎のせいだちくしょう！
+	　今度会ったら、一発ぶん殴って……ぇ、ええ？」
+
+@@soundfade{"volume":0,"target":"Step_Max"}
+//;SE演出　殴り合い
+@@image{"file":"BG02_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+@@image{"file":"02_st_baxy_rockwell.png","y":-14,"flipX":false,"target":"image2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0737.mp3","target":"message"}
+	「おう、生きてたのかよ」
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0146.mp3","target":"message"}
+	「あっバクシー！！　てめえこの野郎！！
+	　……って、それは置いといて。
+	　――なあ、あれ……ボス、おい。いいのかよ？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0738.mp3","target":"message"}
+	「いいもなにも。
+	　止めたいならお前がいけよ、俺ぁヤダぜ」
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0147.mp3","target":"message"}
+	「……俺だってごめんだよ！　って、か。よう。
+	　ボスが殴りあいしてんの、初めて見た……」
+
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0148.mp3","target":"message"}
+	「いつもは、一方的に殴るか殺して終わりだろ。
+	　……なんで――ボス……？
+	　ジャンの野郎と、殴り合いなんてしてんだ……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_6_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0739.mp3","target":"message"}
+	「さあ、なあ。
+	　お互いにいろいろ、溜まってんじゃねえのか。
+	　――やらせとけよ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0740.mp3","target":"message"}
+	「まあ、死ぬことはねえだろ」
+
+@@message{"target":"message"}
+	バクシーがさらりと言うと。
+	マックスは薄ら寒そうに腕を組み、身体を縮こまらせ。
+	そして……
+
+//;殴り合い演出
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG02_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"punch","volume":1,"file":"SE_Weapon_0029.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	目の前の、ヘビー級の体格の老人と――
+	それよりは小柄な、若い男の殴り合いを――
+	わけがわからない、という目で見ていた。
+
+@@soundfade{"volume":0,"target":"punch"}
+//;ジャン視点
+@@message{"faceFile":"01_fa_gian_bad1_1_4_0_1_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_1129.mp3","target":"message"}
+	「……いい、かげん……！
+	　しねや、このくそじじい……！」
+
+@@message{"faceFile":"12_fa_ethan_0_2_0_2.png","label":"イーサン","voiceFile":"ethan_0166.mp3","target":"message"}
+	「やってみろ……！　この坊主が――」
+
+@@message{"target":"message"}
+	イーサンも、さっき俺の肘がモロに入って――
+	左目の上が切れて、その出血で目が塞がれ、だいぶ身
+	体もヨタついていた。……だが――
+
+@@message{"target":"message"}
+	……このままだと、先にぶっ倒れるのは俺だ。
+	俺は――
+	ボロボロになっていたイーサンの服をつかんで、
+
+@@se{"playCount":0,"ambient":false,"id":"huku","volume":1,"file":"SE_RBSE_0261.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"huku"}
+	イーサンを引っ張り、よろめかせて――
+	その鼻の根元めがけ、ありったけの力を込めて拳を
+	ブチ込む。こいつで……終わり……！！
+
+//;SE:パンチ　固い
+@@se{"playCount":0,"ambient":false,"id":"binta2","volume":1,"file":"SE_Weapon_0028.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"12_fa_ethan_0_1_0_2.png","label":"イーサン","voiceFile":"ethan_0167.mp3","target":"message"}
+	「…………！！」
+
+@@soundfade{"volume":0,"target":"binta2"}
+@@message{"faceFile":"01_fa_gian_bad1_1_3_2_1_0_1_1_0_0.png","label":"ジャン","voiceFile":"gian_1130.mp3","target":"message"}
+	「ッ……！？　しま――」
+
+@@message{"target":"message"}
+	俺の、トドメのパンチは……
+	イーサンの鼻っ柱を叩き折って終わっているはずの
+	パンチは――
+
+@@message{"target":"message"}
+	首を動かし防御した、イーサンの額に刺さって、
+	そこで弾かれて――
+	……まずい、俺が痛む拳を引いたとき。
+
+//;SE:イーサンのパンチ　トドメ
+@@colorflush{"color":-134217729,"time":10,"postTime":50,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"binta3","volume":1,"file":"SE_Action_0007.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"01_fa_gian_bad1_1_5_4_1_0_1_2_0_0.png","label":"ジャン","voiceFile":"gian_1131.mp3","target":"message"}
+	「……がッ……！　あ…………」
+
+@@soundfade{"volume":0,"target":"binta3"}
+	俺の顔面に、でかい水瓶のようなイーサンの拳が
+	めり込んで――もろに、左から入って。
+	俺は、棒きれのように吹っ飛ばされ……
+
+//;SE:ジャン、倒れる
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"down","volume":1,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	俺は、コンクリの上をゴロゴロ転がって――
+	そして……
+	起き上がろうと、虫けらのようにもがいて……
+
+@@soundfade{"volume":0,"target":"down"}
+@@message{"faceFile":"01_fa_gian_bad1_1_4_4_1_0_1_2_0_0.png","label":"ジャン","voiceFile":"gian_1132.mp3","target":"message"}
+	「……ぐ……！　っ、う――あ…………」
+
+//;演出　倒れたジャンの見る、眩しい太陽の閃光
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf06_uni07_rt.png"}
+@@message{"target":"message"}
+	起き上がろうとした俺の目を、真っ白な太陽が刺して、
+	目をくらませて――
+
+@@image{"target":"image1","alpha":0.33,"y":-14,"flipX":false,"file":"BG00_02_red.png"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;演出　閃光から、気絶のブラックアウト
+@@message{"target":"message"}
+	まだ――死んではいない、気も失ってはいない。
+	だが――もう、目を開けられなかった……。
+
+@@message{"label":"ジャン","voiceFile":"gian_1133.mp3","target":"message"}
+	「……ぁ、ぅあ……は……　は…………」
+
+@@message{"target":"message"}
+	俺は、太陽にあぶられて死にかけの虫のように。
+	――固いコンクリの上でぶっ倒れたまま。
+	ただ、血の味のする呼吸だけを繰り返していた。
+
+@@message{"label":"イーサン","voiceFile":"ethan_0168.mp3","target":"message"}
+	「……。――馬鹿、が…………」
+
+@@message{"target":"message"}
+	イーサンの声が、聞こえていた。
+	……巨大な樹か何かのような、そのでかい影。
+	……俺は、コイツを倒せなかった――
+
+@@message{"target":"message"}
+	そのイーサンの声が、自分の呼吸の間にかすれ、ひど
+	く遠くに聞こえていた……。
+
+@@sestop{"id":"Step_Max"}
+@@sestop{"id":"punch"}
+@@sestop{"id":"huku"}
+@@sestop{"id":"binta2"}
+@@sestop{"id":"binta3"}
+@@sestop{"id":"down"}
+// →[rockwell05_04canal04:]
+// END

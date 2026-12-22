@@ -1,0 +1,222 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG01_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_06.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG01_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+@@message{"target":"message"}
+	Кто это «пожаловал»,
+	мне и без того ясно.
+	Даже смотреть не надо.
+
+@@message{"target":"message"}
+	Жую хлеб,
+	не скрывая своего восторга.
+	Вернее, полного его отсутствия.
+
+@@message{"target":"message"}
+	И тут…
+
+//;EV▽▽▽
+//;bad_ev016
+//;SE:テーブルを蹴る
+//;イヴァン囚人服　登場
+//;↓生意気なジャンにイラッ＆周りの下っぱに見せつける雰囲気で
+@@se{"playCount":0,"ambient":false,"id":"Ivan_Kick","volume":1,"file":"SE_Action_0012.mp3"}
+@@sound{"volume":1,"file":"BGM_02.mp3"}
+@@image{"file":"bad_ev016_prison00_prologue05.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"label":"Иван","voiceFile":"ivan_0001.mp3","target":"message"}
+	«Эй, ты, засранец…»
+
+@@soundfade{"time":250,"volume":0,"target":"Ivan_Kick"}
+	Наш добрый тюремный народ
+	этот тип разогнал одним своим видом.
+	Морда у него, конечно, устрашающая…
+
+@@sestop{"id":"Ivan_Kick"}
+	Подноса с завтраком у него нет.
+	В Мэдисоне он новичок,
+	зато в нашей семье, CR:5, выше меня.
+
+@@message{"target":"message"}
+	Ага, точно…
+
+@@message{"target":"message"}
+	Один из тех бедолаг,
+	которых повязали во время
+	того самого массового ареста.
+
+@@message{"target":"message"}
+	Самый молодой из капо CR:5,
+	и по рангу самый младший.
+	Но для рядового вроде меня — царь и бог.
+
+@@message{"target":"message"}
+	Капо Фиоре.
+	Из тех, кого полагается величать
+	старшим братом, командиром и так далее.
+
+@@message{"target":"message"}
+	Иван?.. Фиоре, кажется?
+	Ну да.
+	Вроде бы. Наверное.
+
+@@message{"label":"Джан","voiceFile":"gian_0013.mp3","target":"message"}
+	«Ты бы не шумел так.
+	Надзиратели заметят — потом хлопот не оберёшься».
+
+@@message{"label":"Иван","voiceFile":"ivan_0002.mp3","target":"message"}
+	«Ха! В тюрьме, значит, из себя старшего строишь, шавка?»
+
+@@message{"target":"message"}
+	Этот господин начальник… Иван…
+	вообще-то младше меня.
+
+@@message{"target":"message"}
+	Стоит надо мной и сверлит глазами,
+	оскалившись, как драчливый кот.
+
+//;EVここまで▲▲▲
+@@image{"file":"BG01_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image1","flipX":false,"x":680}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_1_0_0_0_0_0.png","label":"Иван","voiceFile":"ivan_0003.mp3","target":"message"}
+	«Эй, ты! Где приветствие? Я твой старший, между прочим!
+	Игнорировать меня вздумал? Ну и наглости у тебя».
+
+//;↓最初の挨拶は、キラッ☆という、元気な雰囲気でお願いいたします
+@@message{"faceFile":"01_fa_gian_2_0_8_0_0_0_0.png","label":"Джан","voiceFile":"gian_0014.mp3","target":"message"}
+	«До-о-оброе у-у-утро! ☆
+	Доброе слово — оазис для души. При поддержке
+	Комитета по правам человека».
+
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"target":"image1","flipX":false,"x":680}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"06_fa_ivan_1_0_2_1_1_0.png","label":"Иван","voiceFile":"ivan_0004.mp3","target":"message"}
+	«Ты охренел, говнюк?! Я же видел, как ты на меня косился,
+	когда я вошёл в столовую!
+	Какого чёрта тогда не поздоровался?!»
+
+@@message{"faceFile":"01_fa_gian_1_0_0_1_0_0_0.png","label":"Джан","voiceFile":"gian_0015.mp3","target":"message"}
+	«С какой стати мне вообще на вас смотреть?
+	Да сядь уже. Надзиратель на нас пялится, говорю».
+
+@@message{"faceFile":"06_fa_ivan_2_0_5_0_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0005.mp3","target":"message"}
+	«Сука, ещё и тыкаешь мне… Чёрт!»
+
+//;SE:座る。どかっ
+
+@@image{"file":"BG01_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"Ivan_SitDown","volume":0.3,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":3,"type":"shake2small","time":250,"x":3}
+@@message{"target":"message"}
+	Иван тяжело плюхается напротив меня
+	и подаётся вперёд.
+
+@@message{"target":"message"}
+	За его спиной остаётся молодой зэк
+	с непроницаемым лицом, подносом
+	и татуировкой CR:5.
+
+@@soundfade{"time":250,"volume":0,"target":"Ivan_SitDown"}
+@@message{"faceFile":"06_fa_ivan_2_0_3_0_0_0_0_0.png","label":"Иван","voiceFile":"ivan_0006.mp3","target":"message"}
+	«Ты, шавка, совсем охренел, чёрт тебя дери!
+	Сегодня я тебя как следует манерам научу!
+	Выйдем-ка, засранец».
+
+@@sestop{"id":"Ivan_SitDown"}
+@@message{"faceFile":"01_fa_gian_1_0_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_0016.mp3","target":"message"}
+	«Отойдём, не вопрос… Только, Иван,
+	ты уже знаешь, где в этой тюрьме можно
+	от надзирательских глаз спрятаться?»
+
+@@message{"faceFile":"06_fa_ivan_3_0_3_2_3_1_0.png","label":"Иван","voiceFile":"ivan_0007.mp3","target":"message"}
+	«Гх… Да это…»
+
+@@message{"target":"message"}
+	Читается как открытая книга.
+	С таким лицом в покер лучше не садиться.
+
+@@message{"target":"message"}
+	Набить мне морду охота.
+	Но здесь начнёт — накажут обоих.
+	А укромного местечка он ещё не знает.
+
+@@message{"target":"message"}
+	В мафии Иван мне, конечно,
+	безоговорочный начальник.
+	Но здесь он ещё зелёный новичок.
+
+@@message{"target":"message"}
+	Смотрю на него
+	и тихонько вздыхаю,
+	чтоб не заметил.
+
+@@message{"target":"message"}
+	И всё-таки… Иван, и вдруг капо.
+	Когда я ещё бегал рядовым по Дайвану…
+	Это года два-три назад было…
+
+@@message{"target":"message"}
+	Он ведь тогда тоже был
+	мелкой сошкой, насколько помню.
+
+@@message{"target":"message"}
+	Как ни странно, устраиваться
+	в жизни он умеет.
+	И старикам нравится.
+
+@@message{"target":"message"}
+	Прямо как про меня говорят.
+	Даже обидно как-то.
+	И на делах, слышал, неплохо зарабатывает.
+
+@@message{"target":"message"}
+	Но вот это его…
+	Как бы выразиться…
+
+@@message{"faceFile":"06_fa_ivan_4_0_0_1_2_0_0.png","label":"Иван","voiceFile":"ivan_0008.mp3","target":"message"}
+	«Чего?! Ты там что бормочешь, а?!»
+
+@@message{"faceFile":"01_fa_gian_1_0_0_0_3_0_0.png","label":"Джан","voiceFile":"gian_0017.mp3","target":"message"}
+	«А, нет, ничего. Что-то в ушах звенит…»
+
+@@message{"target":"message"}
+	А я-то собирался ещё полгода
+	тихо отсидеть на всём готовом
+	и вернуться в Дайван.
+
+@@message{"target":"message"}
+	Кто ж знал, что в Мэдисон
+	ещё и такая заноза угодит.
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

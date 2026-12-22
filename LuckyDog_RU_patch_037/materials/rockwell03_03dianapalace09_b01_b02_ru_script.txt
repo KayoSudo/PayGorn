@@ -1,0 +1,147 @@
+//シーンID[ rockwell03_03dianapalace09_b01_b02 ]
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@image{"file":"BG02_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"dice","volume":1,"file":"SE_B9_11169.mp3"}
+@@wait{"force":false,"time":400}
+@@se{"playCount":0,"ambient":false,"id":"dice2","volume":1,"file":"SE_B9_11169.mp3"}
+	Я красные игральные кости так, бросаю
+	когда —— Чикагский парень скупясь,
+	рукой щиплет будто держанные игральные
+
+@@message{"target":"message"}
+	кости стола на легко бросает.
+	……Мальчишечий будто фокус ведь.
+
+@@message{"target":"message"}
+	И ——
+
+@@soundfade{"volume":0,"target":"dice2"}
+@@soundfade{"volume":0,"target":"dice"}
+	Должны были просто упасть, а игральные
+	кости чикагского парня. —— Застряли в
+	грязной слюне, что он выплюнул там,
+
+@@message{"target":"message"}
+	куда упали…… Одна только, там
+	остановилась.
+
+@@message{"faceFile":"31_fa_magro_0_2_3_1_1.png","label":"Магро","voiceFile":"magro_0072.mp3","target":"message"}
+	«……! Ч……пло-……»
+
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_3_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0833.mp3","target":"message"}
+	«11. У тебя —— 5 что ли»
+
+@@params{"randomFlg":false,"parameter":{"Memo_Rockwell_Count_CR5_rockwell03_03dianapalace09_b01_b02":"‐“11”"},"global":false}
+// ▼ラッキー値変動
+@@params{"randomFlg":false,"parameter":{"LuckyPoint":"+55"},"global":false}
+@@call{"clearAfter":false,"id":"__LuckyProcess"}
+
+@@message{"faceFile":"31_fa_magro_0_2_2_2_1.png","label":"Магро","voiceFile":"magro_0073.mp3","target":"message"}
+	«Гу……!! Фу, дурак болтаешь а-а-а!»
+
+//;SE:テーブルをけとばす　木がボキリ
+
+@@se{"playCount":0,"ambient":false,"id":"wood","volume":1,"file":"SE_392.mp3"}
+@@soundfade{"time":750,"volume":0,"target":"wood"}
+@@se{"playCount":0,"ambient":false,"id":"keri","volume":1,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	Чикагский парень, стол сильно пнув
+	когда ——
+
+@@message{"faceFile":"31_fa_magro_0_2_3_2_1.png","label":"Магро","voiceFile":"magro_0074.mp3","target":"message"}
+	«Так что ли……! Так что ли этот парень! Что за Лаки-Дог это ——
+	сифилисный фокусник гнилый гомосексуальный парень! Ты!!»
+
+@@message{"target":"message"}
+	Чикагский парень, пришедшие на ум все
+	ругательства выплюнув —— тот лексикон
+	рано исчерпался когда, снова стол
+
+@@message{"target":"message"}
+	пинает. И……
+
+@@soundfade{"volume":0,"target":"keri"}
+@@message{"faceFile":"31_fa_magro_0_3_1_2_1.png","label":"Магро","voiceFile":"magro_0075.mp3","target":"message"}
+	«Фу, фу-у……! Чёрт…… Игра ведь, чёрт. Тогда ——»
+
+@@message{"target":"message"}
+	Он, стола сверху державшие игральные
+	кости ——
+
+@@se{"playCount":0,"ambient":false,"id":"don","volume":0.55,"file":"SE_ld1_00072.mp3"}
+	Дон! и выстроив, положил. —— То, он
+	видел выстроил как. 6 цифры две, пары
+	двенадцать стояло.
+
+@@message{"faceFile":"31_fa_magro_0_0_2_2_0.png","label":"Магро","voiceFile":"magro_0076.mp3","target":"message"}
+	«Хя…… ха! Хаха-а! Как ведь!? Это моё выпало ведь! Возражение
+	есть что ли, Лаки-Дог!?»
+
+
+@@soundfade{"volume":0,"target":"don"}
+	……
+
+@@message{"faceFile":"31_fa_magro_0_2_1_2_0.png","label":"Магро","voiceFile":"magro_0077.mp3","target":"message"}
+	«Игнорируешь? Сука делаешь не ведь, этот мальчишка! Так это
+	ведь! Ты, бросив больше этих цифр не выбросишь ведь!»
+
+@@message{"faceFile":"31_fa_magro_0_0_3_2_0.png","label":"Магро","voiceFile":"magro_0078.mp3","target":"message"}
+	«—— Поражение ведь, твоё поражение Лаки-Дог!!»
+
+@@params{"randomFlg":false,"parameter":{"Memo_Rockwell_Flag_P_Dice_01_rockwell03_03dianapalace09_b01_b02":"‐LUCKYDOG_1"},"global":false}
+
+@@message{"target":"message"}
+	Безмолвно, я вернул свои красные
+	игральные кости на стол и поставил ——
+	тому мне……
+
+//;SE:どすどす足音
+
+@@se{"playCount":0,"ambient":false,"id":"step","volume":1,"file":"SE_S181-36.mp3"}
+	Стол обойдя пришедший чикагский парень
+	—— мою рубашки воротник схватив,
+	ударяя будто меня поднял.
+
+@@soundfade{"volume":0,"target":"step"}
+@@se{"playCount":0,"ambient":false,"id":"hippari","volume":1,"file":"SE_LF_0013.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	……Надоедливый парень ведь…………
+
+@@message{"target":"message"}
+	……Сначала так сделай ведь…… Чёрт ——
+
+@@message{"faceFile":"","label":"Чикагская мафия 1","voiceFile":"","target":"message"}
+	«А, братан……?»
+
+@@soundfade{"volume":0,"target":"hippari"}
+@@message{"faceFile":"31_fa_magro_0_0_0_1_0.png","label":"Магро","voiceFile":"magro_0079.mp3","target":"message"}
+	«Твоё поражение ведь, дэвана гомосексуальная собака!! ——
+	Ну-ка. В конце, ещё одну игру позволю ведь!»
+
+//;SE:倒す
+//;流用:殴られる声
+
+@@image{"file":"gradation_01_rev.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"tataki","volume":1,"file":"SE_A1_07132.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	Я, чикагским парнем схваченный так ——
+	карточного стола сверху, лицо
+	швыряется. Нос и зубы сломаются
+
+@@message{"target":"message"}
+	впритык, лицо отвративший я……
+
+@@soundfade{"volume":0,"target":"tataki"}
+@@message{"faceFile":"01_fa_gian_bad1_1_2_3_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0834.mp3","target":"message"}
+	«Гу……. ……И, что делать то ——»
+
+@@message{"faceFile":"31_fa_magro_0_0_0_1_0.png","label":"Магро","voiceFile":"magro_0080.mp3","target":"message"}
+	«В конце это ведь, проклятый!»
+
+@@sestop{}
+//;※合流ここから
+// →[rockwell03_03dianapalace10:]
+// END

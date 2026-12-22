@@ -1,0 +1,115 @@
+//シーンID[ rockwell04_02casablanca06_sub_nightmare ]
+----
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;ロックウェルにて　ジャンの悪夢　そして孤独な目覚め
+//;最初は黒画面から
+//;※ジャンの夢からスタートします
+//;↓悪夢の中　息切れ風でお願いいたします
+@@sound{"volume":0,"file":"BGM_bad21.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@wait{"force":false,"time":1000}
+@@message{"label":"Джан","voiceFile":"gian_0953.mp3","target":"message"}
+	«……! Ха, а-а…… ха-а, а-а……! Ха……!»
+
+@@message{"target":"message"}
+	……Тяжело. Дыхание, не могу. ……Тяжело.
+	Всё тело болит, тело не двигается. ……Я
+	в итоге —— как так…………
+
+//;SE:苦しい呼吸
+
+@@message{"target":"message"}
+	Я совершенно тьме в…… барахтался был.
+	……Всё тело болит, и двигаться не могу
+	настолько тяжёлое. ……Дышу даже рта
+
+@@message{"target":"message"}
+	вокруг в ветер свистит только.
+
+@@message{"target":"message"}
+	……Тяжело…… здесь, что, я…………
+
+//;演出　画面フェードイン
+//;監獄の中から　トンネル　不気味な森の中
+
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf05_circle01.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Я………… бежал, бежать пытался было.
+	Но…… тело, узкой железной решётки
+	внутри будто.
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":750}
+@@image{"file":"BG01_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf05_circle01.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	……Тело, узкой дыре внутри заперты
+	будто.
+
+@@layervisible{"visible":false,"id":"message"}
+@@message{"target":"message"}
+	……Руки ноги, дерева ветвей и колючек
+	пронзены будто. ……Не двигается.
+	……Барахтаюсь даже, вперёд не
+
+@@message{"target":"message"}
+	продвигаюсь.
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf05_circle01.png"}
+	……Вперёд…… не продвигаюсь……! Не
+	могу……!!
+
+@@message{"target":"message"}
+	……Не успею!! Тот место в……!!
+
+@@message{"target":"message"}
+	……Те…… есть но —— двигаться не
+	могу……!!
+
+@@message{"label":"Джан","voiceFile":"gian_0954.mp3","target":"message"}
+	«Ха-ц……! А, а, ха-а, ха-а…… а……!»
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf05_circle01.png"}
+	—— Тьмы в…… далеко, туда.
+
+@@message{"target":"message"}
+	—— Нет, руку протяни если. Голос скажи
+	если, достанет.
+
+@@message{"target":"message"}
+	—— Но, я…… не могу двигаться, там в……
+
+@@message{"target":"message"}
+	—— Уже…………
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":750}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1500,"pattern":"amf05_circle01.png"}
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__rockwell04_02casablanca06_sub_nightmare_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+
+@@soundfade{"volume":0,"time":1500}
+//　BlackOutとBlackOut_REVには同一のマトリクスを書くこと
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+// →[rockwell04_02casablanca07:]
+@@wait{"force":false,"time":1000}
+@@sestop{}
+// END

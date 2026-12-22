@@ -1,0 +1,283 @@
+//シーンID[ as03_giulio_022 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@wait{"time":750,"force":false}
+@@sound{"file":"BGM_22.mp3","volume":1}
+//;＃シーン１７　本部のベルナルドに直電話するジャン　勝負開始
+//;背景　デイバン　ＣＲ：５本部外観　正面ゲートなど　朝　日中
+@@image{"y":-14,"file":"BG10_01_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@message{"target":"message"}
+	デイバンの西側、丘陵地帯。
+	そこにあるＤＳＰ本社――ＣＲ：５本部への包囲は
+	いまだ続いて、いた。
+
+//;背景　本部内部　ベルナルドの電話部屋
+//;SE:電話のベル　汎用　～公衆電話からかかってくる部下連絡用
+
+@@se{"id":"Phone_Bell1","volume":0.7,"file":"SE_Electric_0013.mp3","ambient":true,"playCount":0}
+@@image{"y":-14,"file":"BG10_06_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	――その電話のベルの音に。
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0847.mp3","target":"message"}
+	「……。ん……？」
+
+@@message{"faceFile":"","label":"ベルナルドの部下","voiceFile":"","target":"message"}
+	「これは……」
+
+@@message{"target":"message"}
+	本部の最奥、ベルナルドの執務室にいた男たちの耳と
+	顔が、いっせいにその音源の方を向いた。
+	……それは。複数ならぶ電話機の群れの、ひとつ。
+
+@@message{"target":"message"}
+	その電話機は、公衆電話からかかってくる通話専用。
+	……この包囲と盗聴の攻防戦の最中には、かかってく
+	るはずのない電話機、だった。それが鳴っていた。
+
+@@message{"faceFile":"","label":"ベルナルドの部下","voiceFile":"","target":"message"}
+	「……状況がわかっていない下っ端、でしょうか。
+	　副長たちなら無線を使いますし……
+	　顧問たちも、公衆電話は流石に使わないでしょう」
+
+@@message{"target":"message"}
+	無視しますか、という顔の部下に。
+	……ベルナルドは、ベルが２回、鳴るあいだ考え。
+	……そして。彼は、自分の直感に頼って動く。
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0848.mp3","target":"message"}
+	「そいつをよこせ。俺が出る」
+
+@@message{"faceFile":"","label":"ベルナルドの部下","voiceFile":"","target":"message"}
+	「は、はい。……お気をつけてください。
+	　間違いなく、盗聴されているかと――」
+
+@@message{"target":"message"}
+	わかっている、寝不足で不機嫌な顔のベルナルドがテー
+	ブルに置かれたその電話。
+	鳴り響いている電話の受話器を、とった。
+
+@@soundfade{"time":250,"volume":0,"target":"Phone_Bell1"}
+@@se{"id":"JUWAKI_1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"JUWAKI_1"}
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_4_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0849.mp3","target":"message"}
+	「…………」
+
+@@soundfade{"time":1500,"volume":0}
+	最初は何も応えず、受話器を耳に当てた。
+	そのベルナルドの耳に、
+
+//;↓ここのジャンさん、電話の向こう　ウェイウェイは中国語のもしもし
+//01_fa_gian_1_1_7_5_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_3885_phone.mp3","target":"message"}
+	「――あー。もしもし。ウェイウェイ？」
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_1_6_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0850.mp3","target":"message"}
+	「……！！　な……！？」
+
+//;SE:ガタッ
+
+@@se{"id":"TATSU_1","volume":1,"file":"SE_LF_0015.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"03_st_bernardo_after_003.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@screeneffect{"type":"shake","y":8,"time":250,"x":8}
+@@soundfade{"time":500,"volume":0,"target":"TATSU_1"}
+	受話器を握りしめたまま立ち上がった幹部筆頭。
+	彼らのボスの様子に、部屋にいた部下たちはギョッと
+	してそちらを見る――
+
+@@message{"faceFile":"03_fa_bernardo_4_2_1_3_0_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0851.mp3","target":"message"}
+	「……ジャン！？　ジャンなのか……！！」
+
+@@message{"label":"ジャン","voiceFile":"gian_3886_phone.mp3","target":"message"}
+	「おはよーベルナルドおじさん。
+	　……すまねえな、しばらく連絡もできなかった。
+	　心配かけちまったかな、まじ、ごめん」
+
+@@message{"faceFile":"03_fa_bernardo_3_1_8_0_5_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0852.mp3","target":"message"}
+	「いや、そんなことは――ジャン、おまえが
+	　無事なら……。あ。その。
+	　まずい、この電話は……！　今、本部は……」
+
+//;場面切り替え　ジャンさん視点へ
+//;背景　幹線道路のガソリンスタンド　公衆電話　日中
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@sound{"file":"BGM_13.mp3","volume":1}
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf03_slant01_lt.png","reverse":false}
+	……ああ。ベルナルド、まじ慌ててる。
+	……無理もねえ、というか。
+	……ホント、いつも無茶ばっかしてまじゴメン。
+
+@@image{"y":-14,"file":"BG03_64_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf01_vertical01.png","reverse":true}
+	俺は――俺と、ジュリオは。
+	森を抜け出て、東へ一路。
+	――デイバンに向けて、ひた走って、その道中。
+
+@@message{"target":"message"}
+	ガソリンを入れたスタンドで、俺は公衆電話に５セン
+	ト玉を食わせ続けながら――
+	デイバン、ＣＲ：５の本部に電話を。
+
+@@message{"target":"message"}
+	ベルナルドの部屋直通の番号を、回していた。
+
+//;↓盗聴上等　敵に位置を教えています
+@@message{"faceFile":"01_fa_gian_1_1_1_1_0_0_0.png","label":"ジャン","voiceFile":"gian_3887.mp3","target":"message"}
+	「ああ、俺？　今ねえ……
+	　デイバンから３０マイルくらい西の、１８号線かな。
+	　そこのスタンドから電話かけてるんだわさ」
+
+@@message{"faceFile":"01_fa_gian_1_1_1_5_0_0_0.png","label":"ジャン","voiceFile":"gian_3888.mp3","target":"message"}
+	「あ、そうそう。ジュリオもいるよ。
+	　ふたりともピンピンしてますわ。
+	　――いやあ、ひさしぶりにのんびりしましたわ」
+
+//03_fa_bernardo_3_1_8_1_4_1_0_0_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0853_phone.mp3","target":"message"}
+	「――……！！　あ、わ、わっ……！？
+	　まずい、ジャン……今すぐ、電話を切れ……！
+	　ここは、盗聴されてるんだ、盗聴……」
+
+@@message{"faceFile":"01_fa_gian_1_1_4_0_0_0_0.png","label":"ジャン","voiceFile":"gian_3889.mp3","target":"message"}
+	「――知ってるさ」
+
+@@message{"target":"message"}
+	俺は、電話機に、ベルナルドに言ってから。
+	電話線の向こうにいる、他の相手にもはっきり聞こえ
+	るように。
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_3890.mp3","target":"message"}
+	「俺とジュリオは、今から幹線道路すっ飛ばしてデイ
+	　バンに戻るよ。道路は１８号線。
+	　――昼までには着くから、さ」
+
+//03_fa_bernardo_3_1_8_1_6_1_0_0_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0854_phone.mp3","target":"message"}
+	「――お……おい、ジャン……？？」
+
+@@message{"faceFile":"01_fa_gian_3_1_0_0_7_0_0.png","label":"ジャン","voiceFile":"gian_3891.mp3","target":"message"}
+	「ユダヤのじっちゃんたちが、まだデイバンにいてく
+	　れっとラッキーなんだけどな。
+	　まあブッチしたのは俺だから贅沢言っちゃ駄目だな」
+
+//;↓もう盗聴をすっ飛ばして、警報を……
+//03_fa_bernardo_3_1_6_0_4_1_0_0_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0855_phone.mp3","target":"message"}
+	「――ジャン……！　まずい、だめだ……！
+	　本部は今、包囲されているんだ……！
+	　こちらから救援を出せない、危険すぎる……！」
+
+//03_fa_bernardo_3_1_7_0_1_1_0_0_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0856_phone.mp3","target":"message"}
+	「――商談のことなら……気にするな。
+	　そちらは、コンシリエーレ・アレッサンドロが話を
+	　してくれている、向こうの面子に傷は――」
+
+@@message{"faceFile":"01_fa_gian_1_1_10_6_3_0_0.png","label":"ジャン","voiceFile":"gian_3892.mp3","target":"message"}
+	「ひょう。やっぱり俺様、ラッキー。
+	　まだじーちゃんたち、デイバンに居るんだな。
+	　早く行って、コロコロころがしてやんなきゃ」
+
+//03_fa_bernardo_3_1_6_1_4_1_0_0_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0857_phone.mp3","target":"message"}
+	「――……ジャン！　待て、そこから逃げろ……！」
+
+@@message{"faceFile":"01_fa_gian_3_1_0_2_5_0_0.png","label":"ジャン","voiceFile":"gian_3893.mp3","target":"message"}
+	「……すまねえ、ベルナルド。
+	　いつも心配と迷惑しかかけてねえよな、俺。
+	　でも……決めちまった、もう俺は逃げねえ――」
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_3_0_0.png","label":"ジャン","voiceFile":"gian_3894.mp3","target":"message"}
+	「でも、大丈夫だ。
+	　俺には最強の守護天使がついてっからな。
+	　――昼までには、戻る。……また、あとでな」
+
+//03_fa_bernardo_3_1_1_1_1_1_0_0_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0858_phone.mp3","target":"message"}
+	「――……ジャン……！　おまえ……」
+
+@@message{"faceFile":"01_fa_gian_1_1_6_0_0_0_0.png","label":"ジャン","voiceFile":"gian_3895.mp3","target":"message"}
+	「あー、それと。おほん」
+
+@@se{"id":"coin1","volume":1,"file":"SE_A6_19528.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1000,"volume":0,"target":"coin1"}
+	追加の５セント玉を電話に食わせた俺は。
+	わざとらしい咳払いをひとつ、してから――
+
+@@screeneffect{"type":"shake","y":12,"time":150,"x":12}
+//;↓ここから盗聴相手に
+@@message{"faceFile":"01_fa_gian_3_1_6_2_5_0_0.png","label":"ジャン","voiceFile":"gian_3896.mp3","target":"message"}
+	「……やい！！　このデバガメ覗き見盗聴野郎！
+	　てめーらがそこに隠れてシコシコしてんのなんざ、
+	　こっちはまるっとお見通しだこの野郎馬鹿野郎！」
+
+@@message{"faceFile":"01_fa_gian_3_1_6_2_5_0_0.png","label":"ジャン","voiceFile":"gian_3897.mp3","target":"message"}
+	「捜査局だかなんだかしらねーが！
+	　令状もなしにご苦労さんなこった！
+	　お前らなんぞには捕まってやらねークソして寝ろ！」
+
+@@message{"faceFile":"01_fa_gian_2_1_8_0_7_0_0.png","label":"ジャン","voiceFile":"gian_3898.mp3","target":"message"}
+	「あー。さっきの聞いただろ！？
+	　おめーらのお仲間に、さっさと伝えろ！
+	　あー、あとついでにお別れのキスもチュってしとけ」
+
+@@message{"faceFile":"01_fa_gian_1_1_11_6_0_0_0.png","label":"ジャン","voiceFile":"gian_3899.mp3","target":"message"}
+	「――以上」
+
+//;SE:ガチャン
+
+@@se{"id":"JUWAKI_2","volume":1,"file":"SE_A6_14397.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"JUWAKI_2"}
+	ちょうど。５セント玉は１枚も戻ってこなかった。
+	俺が受話器を置くと――
+	サイドカーをこちらに進めてきたジュリオがうなずく。
+
+@@image{"y":-14,"file":"05_st_giulio_after_001.png","flipX":false,"target":"image1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_4_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0629.mp3","target":"message"}
+	「――行きましょう、ジャンさん。
+	　平日の、この時間なら幹線道路は混んでいない、他
+	　の車は少ない、はずです」
+
+//;エッチェレンテ:エクセレント　に相当。
+@@message{"faceFile":"01_fa_gian_3_1_0_5_0_0_0.png","label":"ジャン","voiceFile":"gian_3900.mp3","target":"message"}
+	「エッチェレンテ。
+	　……そんじゃあ。頼むぜ、ジュリオ」
+
+@@message{"faceFile":"05_fa_giulio_2_1_0_0_4_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0630.mp3","target":"message"}
+	「はい……！」
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+//;SE:サイドカー発進
+
+@@se{"id":"BIKE_1","volume":1,"file":"SE_Vehicle_0013.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@soundfade{"time":2000,"volume":0,"target":"BIKE_1"}
+	俺と、ジュリオを乗せたサイドカーは――
+	東へ、麗しのデイバンが待つ東の方向へと真っ直ぐ、
+	幹線道路をひた走っていった。
+
+//;シーン切り替え
+// →[as03_giulio_023:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

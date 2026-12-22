@@ -1,0 +1,355 @@
+//シーンID[ rockwell05_03gdhq02 ]
+@@sound{"volume":1,"file":"BGM_bad08.mp3"}
+@@image{"file":"BG02_15_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@wait{"force":false,"time":500}
+//;画面切り替え
+//;背景:ロックウェル/市街（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG02_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+//;SE:公衆電話　受話器を置く
+
+@@se{"playCount":0,"ambient":false,"id":"bell_down","volume":1,"file":"SE_Electric_0015.mp3"}
+	Н а у г л у у л и ц ы — е л е н а ш ё
+	л с я ж и в о й у л и ч н ы й т е л е
+	ф о н . О н ш в ы р н у л н а м е с т
+
+@@message{"target":"message"}
+	о т р у б к у , б у д т о с о с и л о
+	й , —
+
+@@soundfade{"volume":0,"target":"bell_down"}
+@@image{"file":"22_st_norman_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_1_1_0_0_0.png","label":"Норман","voiceFile":"norman_0146.mp3","target":"message"}
+	« … Ч ё р т п о б е р и . Б е с п о л е з н ы е р е б я т а .
+	Э т о … б ы л о о ш и б к о й , ч т о л и »
+
+@@message{"target":"message"}
+	С л е д о в а т е л ь Н о р м а н Э й
+	н с у о р т в ы п л ю н у л г о л о с
+	, б у д т о п л е в о к , в п ы л ь и
+
+@@message{"target":"message"}
+	г р я з ь . З а е г о с п и н о й в с
+	т р е в о ж е н н ы й т о л с т я к ,
+
+@@message{"faceFile":"23_fa_harvey_0_1_0_0_0.png","label":"Харви","voiceFile":"harvey_0047.mp3","target":"message"}
+	« … Б о с с , п о х о ж е , н а с е в е р е — з в у к и в р о
+	д е в ы с т р е л о в , у ж е д а в н о с л ы ш а т с я »
+
+@@image{"file":"22_st_norman_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"22_fa_norman_bad1_0_4_2_1_0_1_0.png","label":"Норман","voiceFile":"norman_0147.mp3","target":"message"}
+	« Н е у ж е л и — о н и н е с м о г л и п р и к о н ч и т ь т
+	у б а н д у ? … И и с у с Ф а к ! Ч ё р т о в ы с л и з н и !
+	»
+
+@@message{"faceFile":"23_fa_harvey_0_1_1_2_1.png","label":"Харви","voiceFile":"harvey_0048.mp3","target":"message"}
+	« П л о х о д е л о , е с л и з а т я н е т с я … П о й д у т
+	в е д ь з д е ш н и е п о л и ц е й с к и е … »
+
+@@image{"file":"22_st_norman_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"22_fa_norman_bad1_0_4_0_1_0_0_0.png","label":"Норман","voiceFile":"norman_0148.mp3","target":"message"}
+	« З н а ю … ! Э й , в ы в о д и м а ш и н у . Е д е м п р о в
+	е р я т ь — »
+
+@@message{"faceFile":"23_fa_harvey_0_1_2_0_1.png","label":"Харви","voiceFile":"harvey_0049.mp3","target":"message"}
+	« Э ? Т о е с т ь п р я м о в п е р е с т р е л к у ? »
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_2_1_0_0_0.png","label":"Норман","voiceFile":"norman_0149.mp3","target":"message"}
+	«Окружена она такой толпой — на всякий случай… Даже если
+	вырвется, Бакши невредимым не уйдёт: найдёшь — прикончи.»
+
+@@message{"faceFile":"23_fa_harvey_0_1_1_2_1.png","label":"Харви","voiceFile":"harvey_0050.mp3","target":"message"}
+	« Д - д а … Т о г д а м а ш и н у — »
+
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@wait{"force":false,"time":1000}
+//;画面切り替え
+//;ここからジャンの視点
+//;背景:ロックウェル/市街（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG02_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+//;SE:疾走するトラック
+
+@@se{"playCount":0,"ambient":false,"id":"tra","volume":0.5,"file":"SE_Vehicle_0037.mp3"}
+	Я н а н е с у щ е м с я г р у з о в и
+	к е , — в п о т о к е в е т р а Б а к
+	ш и , п р и я т н о в ы с т а в и в м
+
+@@message{"target":"message"}
+	о р д у и д а в в о л о с а м р а з в
+	е в а т ь с я ,
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_1_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1059.mp3","target":"message"}
+	« Э й , у т е б я т а м п а т р о н о в с к о л ь к о о с т а
+	л о с ь ? »
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_1_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0676.mp3","target":"message"}
+	« О - у , в к о б у р е ш е с т ь , ч т о л и »
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_3_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1060.mp3","target":"message"}
+	« У м е н я е щ ё о д и н - д в а . — В р е м е н и и с к а т
+	ь о р у ж и е н е т . »
+
+//;2発
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0677.mp3","target":"message"}
+	« Х а - х а - а ! В т а к о м в и д е в р ы в а т ь с я , ч т
+	о л и ? А э т о с т а н о в и т с я и н т е р е с н е е - е »
+
+@@soundfade{"volume":0,"time":1500}
+@@se{"playCount":0,"ambient":false,"id":"kasoku","volume":0.6,"file":"SE_Vehicle_0028.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG02_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+	О д и н б о л ь ш о й с е д а н , б л
+	е с т я щ и й П и р с - Э р р о у , п
+	о в е р н у в н а п е р е к р ё с т к
+
+@@message{"target":"message"}
+	е , п о я в и л с я и , н е з н а я н
+	и к а к и х н а р у ш е н и й с к о р
+	о с т и , н е с ё т с я с ю д а .
+
+@@soundfade{"time":1500,"volume":0,"target":"kasoku"}
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_3_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0678.mp3","target":"message"}
+	« О - о ? П о д к р е п л е н и е у н и х , ч т о л и ～ »
+
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0133.mp3","target":"message"}
+	« О - э ? О й - о й - о й ! Э т а м а ш и н а в р ы в а е т с
+	я , э й - ы ! ? »
+
+@@se{"playCount":0,"ambient":false,"id":"car","volume":0,"file":"SE_Vehicle_0027.mp3"}
+@@soundfade{"time":1000,"volume":1,"target":"car"}
+	… Э т а м а ш и н а —
+
+@@message{"target":"message"}
+	С е д а н у с к о р я е т с я п е р е
+	д н а ш и м г р у з о в и к о м . Б л
+	е с т я щ и й с е д а н и д ё т п о в
+
+@@message{"target":"message"}
+	с т р е ч н о й п о л о с е . М ы с м
+	о т р и м н а в о д и т е л ь с к о е
+	и п а с с а ж и р с к о е м е с т а …
+
+@@message{"target":"message"}
+	Т а м —
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_3_0_0_1_0.png","label":"Норман","voiceFile":"norman_0150.mp3","target":"message"}
+	« … Ч … ? ! »
+
+@@message{"target":"message"}
+	— … ? !
+
+@@message{"target":"message"}
+	В о д и т е л ь — т о л с т я ч о к в
+	г о т о в о м к о с т ю м е . Н а п а
+	с с а ж и р с к о м с и д е н ь е — м
+
+@@message{"target":"message"}
+	у ж ч и н а в д о р о г о м к о с т ю
+	м е и о ч к а х . Я в и ж у е г о м о
+	р д у —
+
+@@message{"target":"message"}
+	Б а к ш и , у в и д е в ш и й т о ж е
+	с а м о е , р я в к н у л с к в о з ь
+	п о р ы в ы в е т р а :
+
+@@soundfade{"time":1000,"volume":0,"target":"car"}
+@@message{"faceFile":"02_fa_baxy_bad2_3_10_5_3_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0679.mp3","target":"message"}
+	«Ха! Ха-ха-а, тот ящер! Давненько в Мэдисоне с лысым
+	Гонсалесом якшался — чиновничек ведь, не?!»
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_1_2_3_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0680.mp3","target":"message"}
+	« Т о т п а р е н ь , т у с а м у ю б у х г а л т е р с к у ю
+	к н и г у … Н е у ж е л и з а н е й г о н и т с я … »
+
+@@message{"target":"message"}
+	К о г д а Б а к ш и д о э т о г о д о
+	ш ё л ,
+
+//;SE:あっちから銃声（ノーマンの銃）　数発
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"pis","volume":0.7,"file":"SE_Weapon_0032.mp3"}
+@@screeneffect{"y":16,"type":"star","time":150,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"pis2","volume":0.5,"file":"SE_Weapon_0032.mp3"}
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0134.mp3","target":"message"}
+	« У , в а - а ! С т р е л я ю т , с т р е л я ю т п о н а м а
+	- а ! »
+
+@@message{"target":"message"}
+	Я — п р е ж д е ч е м п о д у м а т ь
+	.
+
+@@soundfade{"time":1000,"volume":0,"target":"pis"}
+@@soundfade{"time":1000,"volume":0,"target":"pis2"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal06_nlp.png"}
+@@image{"file":"BG02_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal06_nlp.png"}
+@@se{"playCount":0,"ambient":false,"id":"Luger","volume":1,"file":"SE_45luger.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"glass","volume":1,"file":"SE_A5_09287.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@soundfade{"time":1000,"volume":0,"target":"glass"}
+@@se{"playCount":0,"ambient":false,"id":"bre","volume":1,"file":"SE_Vehicle_0017.mp3"}
+//;SE:ルガー発射
+//;2→1
+//;ここでノーマン視点
+//;SE:ガラスに着弾
+//;SE:スリップする車
+@@message{"faceFile":"22_fa_norman_bad1_0_4_4_1_0_1_0.png","label":"Норман","voiceFile":"norman_0151.mp3","target":"message"}
+	« У , у в а х ! »
+
+@@soundfade{"time":1500,"volume":0,"target":"Luger"}
+@@message{"faceFile":"23_fa_harvey_0_3_2_2_1.png","label":"Харви","voiceFile":"harvey_0051.mp3","target":"message"}
+	« Х и ! Г а , с т е к л о , в п е р е д и … ! »
+
+@@soundfade{"time":500,"volume":0,"target":"bre"}
+//;ジャンさん視点
+
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG02_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+	Я п а л и л и з Л ю г е р а . Т а п у
+	л я л о б о в о е с т е к л о н е с у
+	щ е г о с я с е д а н а р а з н е с л
+
+@@message{"target":"message"}
+	а в к р о ш к у —
+
+@@se{"playCount":0,"ambient":false,"id":"crash","volume":0.4,"file":"SE_Vehicle_0025.mp3"}
+	П и р с - Э р р о у , в и з ж а ш и н
+	а м и о г л у ш и т е л ь н о , з а н
+	о с и т … и з а г р у з о в и к о м в
+
+@@message{"target":"message"}
+	р е з а е т с я в с т а в н и з д а н
+	и я .
+
+@@soundfade{"time":1000,"volume":0,"target":"crash"}
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0135.mp3","target":"message"}
+	« У , у в а - а ! Н а п у г а л а ! Н е с т р е л я й в д р у
+	г , о - о - о й »
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_1_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0681.mp3","target":"message"}
+	« С т а к о й м о р д о й о н ч т о , р а з в е н е п о м е р
+	? Ч т о д е л а т ь , в е р н ё м с я и п р и к о н ч и м , ч
+	т о л и ? »
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_3_3_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1061.mp3","target":"message"}
+	« — Н е т , о с т а в ь . С е й ч а с … т о т п а р е н ь И т
+	а н , и д ё м . »
+
+@@message{"target":"message"}
+	К о г д а я с т у ч у п о к р ы ш е г
+	р у з о в и к а в з н а к , М а к с ,
+	б у б н я с к в о з ь в е т е р , ж м
+
+@@message{"target":"message"}
+	ё т а к с е л е р а т о р и р а з г о
+	н я е т м а ш и н у .
+
+@@se{"playCount":0,"ambient":false,"id":"tra2","volume":1,"file":"SE_Vehicle_0028.mp3"}
+	… Д о т о г о з д а н и я ш т а б а о
+	с т а л о с ь с о в с е м н е м н о г
+	о … ! !
+
+@@soundfade{"volume":0,"time":1500}
+@@soundfade{"time":1500,"volume":0,"target":"tra2"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@wait{"force":false,"time":2000}
+@@sestop{}
+//;演出SE　走り去るトラック
+//;シーン切り替え　～ノーマンたちの視点
+//;背景/ロックウェルの市街
+//;SE:クラッシュした車　吹き出している蒸気
+@@image{"file":"BG02_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"jouki","volume":0,"file":"SE_A1_08153.mp3"}
+@@soundfade{"time":1000,"volume":0.7,"target":"jouki"}
+	П о к а и з д в и г а т е л я и р а д
+	и а т о р а в ы в е р н у в ш е г о с
+	я н а б о к П и р с - Э р р о у , в р
+
+@@message{"target":"message"}
+	е з а в ш е г о с я в с т а в н и з а
+	б р о ш е н н о г о з д а н и я , п а
+	р в а л и т , б у д т о и з з а б ы т
+
+@@message{"target":"message"}
+	о г о ч а й н и к а …
+
+@@soundfade{"time":1500,"volume":0,"target":"jouki"}
+@@message{"faceFile":"23_fa_harvey_0_3_3_1_1.png","label":"Харви","voiceFile":"harvey_0052.mp3","target":"message"}
+	« … У , у у - у … ! К у - с о , Ф а к ! К - к р о в ь … н о с
+	а - а … »
+
+@@message{"faceFile":"22_fa_norman_bad1_0_4_2_1_0_1_0.png","label":"Норман","voiceFile":"norman_0152.mp3","target":"message"}
+	«Ку… гуа-а!! Этот парень…! Выстрелили по мне! По мне
+	выстрелили! Тот блондин, а-а…!»
+
+@@message{"faceFile":"23_fa_harvey_0_2_1_1_1.png","label":"Харви","voiceFile":"harvey_0053.mp3","target":"message"}
+	« А , о н … т о ч н о — в т ю р ь м е с п а р н е м Б а к ш и
+	я к ш а л с я … т о ч н о , э - э … Л а к и - Д о г … »
+
+@@message{"faceFile":"22_fa_norman_bad1_0_4_3_1_0_1_0.png","label":"Норман","voiceFile":"norman_0153.mp3","target":"message"}
+	« Ч т о - о ! ? Ч ё р т , г о м о - с р а н ы й м а л ь ч и ш
+	к а … ! Н е п р о щ у , н и з а ч т о н е п р о щ у … … Т ц ,
+	х м ? »
+
+@@message{"target":"message"}
+	Л и ц о Н о р м а н а , п е р е к о ш
+	е н н о е н е н а в и с т ь ю , и е г
+	о г л а з а у с т а в и л и с ь н а п
+
+@@message{"target":"message"}
+	у л е в о е о т в е р с т и е в с и д
+	е н ь е м а ш и н ы , п р о б и т о е
+	о д н и м в ы с т р е л о м , и … г л
+
+@@message{"target":"message"}
+	а з а е г о п р и п о д н я л и с ь з
+	л о б н о й у х м ы л к о й .
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_2_1_0_0_0.png","label":"Норман","voiceFile":"norman_0154.mp3","target":"message"}
+	« Х а р в и , в ы н ь н о ж . — И з э т о й д ы р ы п у л ю в
+	ы к о в ы р я й . Р а н ы н е к а с а я с ь , о с т о р о ж н
+	о н а … »
+
+@@message{"faceFile":"23_fa_harvey_0_1_2_0_1.png","label":"Харви","voiceFile":"harvey_0054.mp3","target":"message"}
+	« Э ? Т о е с т ь , п о ч е м у — »
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_2_1_0_0_0.png","label":"Норман","voiceFile":"norman_0155.mp3","target":"message"}
+	« Д е л а й , ч т о с к а з а н о , ж и в о . … Ф у , ф у ф у
+	, х и х . Т о т п а р е н ь , в п о д х о д я щ и й е м у д е
+	р ь м о в ы й а д с к и н у в е г о — »
+
+@@message{"faceFile":"22_fa_norman_bad1_0_6_3_1_0_0_0.png","label":"Норман","voiceFile":"norman_0156.mp3","target":"message"}
+	« Н а э л е к т р и ч е с к о м с т у л е в С и н г - С и н г
+	е н е с п е ш а з а ж а р ю е г о н а с м е р т ь ! »
+
+// →[rockwell05_03gdhq03:]
+@@image{"file":"BG02_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":1000}
+@@soundfade{"volume":0,"time":1500}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":2000}
+@@sestop{}
+// END

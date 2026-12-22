@@ -1,0 +1,385 @@
+//シーンID[ as04_ivan_005 ]
+
+@@sound{"volume":1,"file":"BGM_08.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;夜の街
+
+@@image{"file":"BG03_28_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+@@message{"target":"message"}
+	ダウンタウン、聖リタ修道院を通り過ぎて、少し
+	お下品なストリートの方へと曲がった先──。
+
+@@message{"target":"message"}
+	旧世紀の遺物というほかない町並みに違和感なく
+	溶け込む、レンガ造りの３階建てアパート。
+
+@@message{"target":"message"}
+	その１階、坂道に半分めり込むようにして、クラブ・
+	ビアンカネーヴェはある。
+
+@@message{"target":"message"}
+	ランプとペンキ書きの看板しか出てない、小さい飲み
+	屋だ。ＣＲ：５のカポが、お辞儀をして扉をくぐる店
+	にはまず見えない。
+
+@@message{"target":"message"}
+	だけど店の周りには、実は、ＣＲ：５の兵隊たちが
+	目立たないよう張っていたりする。
+
+@@message{"target":"message"}
+	それにしても、この通りにメルセデス停めると、
+	なんか異次元的存在って感じで……。
+
+@@message{"faceFile":"01_fa_gian_2_1_10_4_0_0_0.png","label":"ジャン","voiceFile":"gian_3976.mp3","target":"message"}
+	「……そーでもねえな……。
+	　おいイヴァン、あれ見ろよ」
+
+@@message{"faceFile":"06_fa_ivan_1_1_0_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0682.mp3","target":"message"}
+	「なんだ？」
+
+@@message{"target":"message"}
+	奥まった路地に見えるは、ド高そうなキャデラック
+	やらロールスロイスやら……。
+
+@@message{"faceFile":"01_fa_gian_2_1_4_0_3_0_0.png","label":"ジャン","voiceFile":"gian_3977.mp3","target":"message"}
+	「うお、アルファのロードレーサーじゃん！
+	　すげ。あれベルナルド、好きそ～」
+
+@@message{"faceFile":"06_fa_ivan_3_1_6_1_5_0_0.png","label":"イヴァン","voiceFile":"ivan_0683.mp3","target":"message"}
+	「……ああ、ジジイどもの車だろ。
+	　老眼で、よくやるぜ」
+
+@@message{"target":"message"}
+	店の中に入っていくと……。
+
+//;背景　店の中
+//;ＳＥ　扉開く。カウベル、小さく鳴る？
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"Door_Open1","volume":1,"file":"SE_A6_22582.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Door_Bell1","volume":1,"file":"SE_A6_25663.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_white01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG10_19_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"Door_Open1"}
+@@soundfade{"time":500,"volume":0,"target":"Door_Bell1"}
+@@message{"faceFile":"","label":"棺桶じじい","voiceFile":"","target":"message"}
+	「おう、ようきたのう！」
+
+@@message{"faceFile":"01_fa_gian_2_1_0_4_3_0_0.png","label":"ジャン","voiceFile":"gian_3978.mp3","target":"message"}
+	「どーもー、おひさっす爺様がた。こんばんはー」
+
+//;↓反抗するとかとんでもない…目上のジジイ相手
+@@message{"faceFile":"06_fa_ivan_1_1_0_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0684.mp3","target":"message"}
+	「……し。失礼します。
+	　こん、ばんわ。長老会の大旦那がた――」
+
+@@message{"target":"message"}
+	……毎度のことながら、なんかもう借りてきた子犬。
+	そんな初々しいイヴァンと比べ、この店……
+
+@@message{"target":"message"}
+	……まあ、なんて、逆華やかな店の中！
+
+@@message{"target":"message"}
+	病院から抜け出してきたようなジジイ。
+	棺桶から以下同文のジジイ。
+	ルキーノくらいでかいゴーレムジジイ。
+
+@@message{"target":"message"}
+	つやつやして元気そうなジジイ。
+	──ジジイだらけ……。
+
+@@message{"faceFile":"35_fa_vesp_0_1_0_0_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0111.mp3","target":"message"}
+	「──遅いぞイヴァン。
+	　俺以外、老い先短いんだ。待たせるもんじゃない」
+
+@@message{"target":"message"}
+	カウンターの奥でニヤリ笑って唇を歪めたのは――
+
+@@message{"target":"message"}
+	いつお迎えが来てもおかしくないメンツが集う中、
+	迎えの天使をクロスカウンターで主の御許に返送
+	しそうな強面の、これまたジジイの店主。
+
+@@message{"target":"message"}
+	──かつてイヴァンに幹部位を譲って引退した、
+	ヴェスプッチ元幹部だ。
+
+//;チキンレース:寿命
+@@message{"faceFile":"","label":"棺桶じじい","voiceFile":"","target":"message"}
+	「聞き捨てならんのう。
+	　チキンレースで吠え面かくなよ、ふぇっふぇっふぇ」
+
+//;ヴェスプ爺に頭が上がらないイヴァン。ついクセで
+@@message{"faceFile":"06_fa_ivan_4_1_0_2_4_1_0.png","label":"イヴァン","voiceFile":"ivan_0685.mp3","target":"message"}
+	「あ、いや、そのスンマセン……」
+
+//;タメ口でええんやで。
+@@message{"faceFile":"35_fa_vesp_0_1_0_0_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0112.mp3","target":"message"}
+	「いつも通りでいいぞ、イヴァン――」
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0113.mp3","target":"message"}
+	「本題に戻ろう。あんなデカいだけの、品のないトロい
+	　車に乗っとるから間に合わんのだ。なぁイヴァン。
+	　お前もそういうことを考えなきゃならん年だ――」
+
+@@message{"faceFile":"06_fa_ivan_3_1_3_0_1_1_0.png","label":"イヴァン","voiceFile":"ivan_0686.mp3","target":"message"}
+	「な、なん、あの真っ白美人のどこが……！」
+
+@@message{"faceFile":"","label":"ゴーレムじじい","voiceFile":"","target":"message"}
+	「ヴェスプッチのベントレーは下品。
+	　イヴァンのメルセデスは品がない。
+	　本物の上質は――」
+
+@@message{"faceFile":"","label":"棺桶じじい","voiceFile":"","target":"message"}
+	「メルセデスはいい車だゾい。
+	　乗り手さえふさわしければ、のう」
+
+@@message{"faceFile":"","label":"つやつやじじい","voiceFile":"","target":"message"}
+	「ん？　ドイツ野郎に儲けさせてる馬鹿はどこだ？」
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0114.mp3","target":"message"}
+	「よく聞け、イヴァン。
+	　そもそもグランド・ツーリングってのは――」
+
+@@message{"faceFile":"01_fa_gian_2_1_12_3_4_0_0.png","label":"ジャン","voiceFile":"gian_3979.mp3","target":"message"}
+	「あははははは」
+
+@@message{"target":"message"}
+	じーさん達、言いたい放題ね。
+	イヴァンも青くなったり赤くなったり――
+
+@@message{"target":"message"}
+	でも、なんつか──この遠慮無さ、っていうのかな。
+	非日常？っていうのか。
+
+@@message{"target":"message"}
+	まあ、どっちでもいい。
+	気疲れしない空気が、なんつーか……心地良い。
+
+@@message{"faceFile":"01_fa_gian_1_1_1_1_0_0_0.png","label":"ジャン","voiceFile":"gian_3980.mp3","target":"message"}
+	「じっちゃん。俺、手早いの一杯お願い、なる早」
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0115.mp3","target":"message"}
+	「若者が年寄りを急かすもんじゃない。
+	　お前にもいつか……まぁいい」
+
+@@se{"playCount":0,"ambient":false,"id":"Suwaru_1","volume":1,"file":"SE_LF_0009.mp3"}
+	テーブルを囲んでいる一同に挨拶し、俺はシミだらけ
+	のカウンターへ陣取る。
+	イヴァンも隣に腰掛けた。
+
+@@soundfade{"time":500,"volume":0,"target":"Suwaru_1"}
+@@se{"playCount":0,"ambient":false,"id":"Glass_1","volume":1,"file":"SE_A6_05155.mp3"}
+@@message{"target":"message"}
+	すぐに、西部劇のテイストで、ウィスキーのソーダ
+	割りが２つ。並んで。
+	ツーっとカウンターを滑って来る。
+
+@@soundfade{"time":500,"volume":0,"target":"Glass_1"}
+@@message{"faceFile":"06_fa_ivan_4_1_0_0_4_1_0.png","label":"イヴァン","voiceFile":"ivan_0687.mp3","target":"message"}
+	「おいっ、ちょっ！
+	　俺、まだ頼んでねー、んですけど……」
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0116.mp3","target":"message"}
+	「何か不満か」
+
+@@message{"faceFile":"01_fa_gian_1_1_0_5_0_0_0.png","label":"ジャン","voiceFile":"gian_3981.mp3","target":"message"}
+	「なにワガママ言ってるのかしらイヴァンちゃん」
+
+@@message{"faceFile":"06_fa_ivan_2_1_5_3_0_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0688.mp3","target":"message"}
+	「……ファック！　ウィスキーソーダかよ。
+	　波止場の荷担ぎのおっさんじゃねーんだぞ……」
+
+@@message{"target":"message"}
+	イヴァンは俺の長老会出席においては、運転手兼護衛役
+	兼イジられ役という大変な任務を背負っている。
+
+@@message{"label":"棺桶じじい","target":"message"}
+	「ふう、おまえらが遅いんでこっちは飲みすぎた。
+	　──ジャンカルロ、イヴァン、なんぞ面白い話は
+	　ないか、聞かせんか」
+
+@@message{"faceFile":"01_fa_gian_1_1_7_1_1_0_0.png","label":"ジャン","voiceFile":"gian_3982.mp3","target":"message"}
+	「ちょっと待ってネおじいちゃん。
+	　これ飲んでクチ湿らせてから、ネ」
+
+//;ヴェスプッチ、の……爺さま:いちおうちょっと遠慮
+@@message{"faceFile":"06_fa_ivan_3_1_0_1_8_0_0.png","label":"イヴァン","voiceFile":"ivan_0689.mp3","target":"message"}
+	「ふう……まあ、最初の一杯には悪くねえ、か。
+	　──なあ。ヴェスプッチ、の……爺さま。
+	　つっか、最近？　心臓どうなんだ？　前に……」
+
+@@message{"faceFile":"35_fa_vesp_0_1_0_0_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0117.mp3","target":"message"}
+	「心臓？　知らんなあ。
+	　多少、アタマの毛が薄くなった程度だ。
+	　おかげで髪を流しやすくなって男ぶりが上がったわ」
+
+@@message{"faceFile":"06_fa_ivan_2_1_3_3_1_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0690.mp3","target":"message"}
+	「知らん……って。……心配して損した」
+
+@@message{"faceFile":"","label":"つやつやじじい","voiceFile":"","target":"message"}
+	「おい若いの、つまみ持ってきてくれ。
+	　わしはまだまだ飲む。底が抜けるまで飲む」
+
+@@message{"faceFile":"01_fa_gian_1_1_1_5_3_0_0.png","label":"ジャン","voiceFile":"gian_3983.mp3","target":"message"}
+	「んもー、ピチピチのカポ働かせるなんてーいけない
+	　お爺様方ねっ……と。
+	　はーい、カウンターで干からびてたお乾きでーす」
+
+@@soundfade{"volume":0,"time":2000}
+@@message{"target":"message"}
+	長老会の会談、つっても、こうやって酒をなめて
+	ダベるだけだ。
+
+@@message{"target":"message"}
+	──長老会の意向で、こういう場になっている。
+	ジジイたちが、静かに酒を楽しみ、トシを忘れて
+	下品に笑い罵倒しあう会合……飲み会。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_bad20.mp3"}
+@@image{"file":"BG10_19_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	じじいどもが、新参の俺とイヴァンの存在もゆったり
+	忘れて、放置してくれる時間が来ると。
+	俺はイヴァンから、火をつけた煙草をもらって。
+
+@@message{"faceFile":"01_fa_gian_1_1_1_2_1_0_0.png","label":"ジャン","voiceFile":"gian_3984.mp3","target":"message"}
+	「……あー……ここ来ると、ほっとするぅ」
+
+@@message{"target":"message"}
+	日頃の気疲れがどっかに吹っ飛ぶ。
+	はちみつ入りのレモネード飲んだような気分。
+
+@@message{"faceFile":"06_fa_ivan_4_1_1_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0691.mp3","target":"message"}
+	「あんまクニャっとすんな。
+	　ジジイどもの前でも、おまえはこの中じゃカポだぜ？
+	　……まあ、その気分。わかっケド、よ」
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_6_0_0.png","label":"ジャン","voiceFile":"gian_3985.mp3","target":"message"}
+	「あー。今日も元気だタバコがうめえ。
+	　こーいうクソじじいになるまで長生きしてみるのも
+	　悪くねーかもな、って思えるわ」
+
+@@message{"target":"message"}
+	ケタケタ笑ってグラスを傾ける俺に、つやつやと顔色
+	の良い爺様が声を掛けてくる。
+
+@@message{"faceFile":"","label":"つやつやじじい","voiceFile":"","target":"message"}
+	「で、最近、組織はどうだ。
+	　……ベルナルドはどうしてる？」
+
+@@message{"faceFile":"","label":"棺桶じじい","voiceFile":"","target":"message"}
+	「ルキーノは？」
+
+@@message{"faceFile":"01_fa_gian_2_1_8_4_0_0_0.png","label":"ジャン","voiceFile":"gian_3986.mp3","target":"message"}
+	「あ、えーっと……」
+
+@@message{"target":"message"}
+	俺は、今日の昼から夕方にかけての電話を思い出し
+	つつ、ＣＲ：５の現状を、爺様方に説明した。
+
+@@message{"target":"message"}
+	禁酒法の完全撤廃、ＤＯＩの暗躍、なかなか終わりの
+	見えない不況。
+	余所者の流入増加、ヤクの扱い──
+
+@@message{"target":"message"}
+	もしかするとそろそろ、次の戦争が起こるかもしれな
+	い気配……などなど。
+
+@@message{"target":"message"}
+	あらやだ俺、カポっぽい。
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"ヴェスプッチ","voiceFile":"vesp_0118.mp3","target":"message"}
+	「ジュリオが下町回りか……
+	　あの坊ちゃん育ちが、なあ」
+
+@@message{"faceFile":"06_fa_ivan_4_1_2_1_6_0_0.png","label":"イヴァン","voiceFile":"ivan_0692.mp3","target":"message"}
+	「ジュリオの野郎、それなりにやってやがるぜ？」
+
+@@message{"label":"ゴーレムじじい","target":"message"}
+	「孫を思うとおりに動かせなくなって、コージモが
+	　苛ついているだろう？」
+
+@@message{"faceFile":"","label":"棺桶じじい","voiceFile":"","target":"message"}
+	「あの小僧っ子、ようやく孫離れできるんじゃないか」
+
+@@message{"target":"message"}
+	ジジイ集団がそれを聞いて一斉に笑う。
+
+@@message{"target":"message"}
+	あのボンドーネのジジイをコゾウ扱いできるご隠居
+	倶楽部って……パネェ。
+
+@@message{"target":"message"}
+	引退して、資産や人脈をほとんど手放していても、
+	この爺様達の背負っているものは、とても──
+	とてつもなくデカい。
+
+@@message{"faceFile":"01_fa_gian_1_1_0_0_3_0_0.png","label":"ジャン","voiceFile":"gian_3987.mp3","target":"message"}
+	「アレッサンドロ顧問は、俺の誕生日絡みで疲れた体
+	　を癒すため、バハマに旅行――という名目で出張中。
+	　いやでもマジ半分は遊びだ、ありゃ」
+
+@@message{"faceFile":"","label":"ゴーレムじじい","voiceFile":"","target":"message"}
+	「カリブの独裁政権か……」
+
+@@message{"faceFile":"01_fa_gian_3_1_3_0_3_0_0.png","label":"ジャン","voiceFile":"gian_3988.mp3","target":"message"}
+	「ウン。今、東海岸連合が、あっちの軍人に
+	　色目使っててさ。その視察」
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_4_0_0.png","label":"ジャン","voiceFile":"gian_3989.mp3","target":"message"}
+	「最近はさ、南米から流れてくる悪党も増えちゃって
+	　ま～」
+
+@@message{"target":"message"}
+	ソーダ割りをロックに変更して、更にだらだら
+	飲みながらの現状報告。
+
+@@message{"target":"message"}
+	たまに猥談も入る。
+
+@@message{"target":"message"}
+	──まあ本日は
+	……本日“も”、特に重要な議題無し、ってトコね。
+
+@@message{"faceFile":"06_fa_ivan_1_1_0_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0693.mp3","target":"message"}
+	「ああ、そうだった。
+	　カヴァッリ顧問は今日、遅れてくるそうだ。
+	　──出掛けに連絡あったの、言うの忘れてたぜ」
+
+@@message{"faceFile":"","label":"つやつやじじい","voiceFile":"","target":"message"}
+	「トーニオは……ギックリ腰にでもなったのか？」
+
+@@message{"faceFile":"06_fa_ivan_4_1_2_4_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0694.mp3","target":"message"}
+	「って、嬉しそうに……
+	　ちげぇよ。なんでも市長との会合が長引いたとかで」
+
+@@message{"target":"message"}
+	あー、マジ、気楽。
+	この長老会メンバーは、俺がチンピラなりたての頃、
+	爺様の鞄持ちで、良く顔をあわせてた相手ばかり。
+
+@@message{"target":"message"}
+	──ジジイ転がしのジャンカルロは、この人達に
+	鍛えられたってなモンだったりする。
+
+@@message{"faceFile":"01_fa_gian_4_1_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_3990.mp3","target":"message"}
+	「……、と」
+
+// →[as04_ivan_006:]
+@@sestop{}
+// END

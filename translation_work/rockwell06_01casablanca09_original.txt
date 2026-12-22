@@ -1,0 +1,300 @@
+//シーンID[ rockwell06_01casablanca09 ]
+@@sound{"volume":1,"file":"BGM_bad20.mp3"}
+@@image{"file":"BG02_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@soundfade{"time":1500,"volume":0,"target":"sawa"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":2500}
+@@sestop{}
+//;画面切り替え　イベントシーン終わり　フェードアウト
+//;背景:ロックウェル/カサブランカ/モーテル
+//;SE:セロファン、ラップのような音（ピィー、パリパリ）
+
+@@image{"file":"BG02_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"bed","volume":1,"file":"SE_bed2.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@message{"target":"message"}
+	余っていたシーツで身体を乾かし――
+	俺は、さすがに身体も、そして勃起も半分くらい
+	ぐったりして……ベッドと、ソファーに倒れる。
+
+@@message{"target":"message"}
+	バクシーは、例のハッカの水で俺の腰のＧＤと、そし
+	て肩の食いちぎられた痕、そして身体中の傷を拭うと
+	そこにさっきのワセリンをなれた手つきで塗り――
+
+@@soundfade{"time":500,"volume":0,"target":"bed"}
+@@se{"playCount":0,"ambient":false,"id":"houtai","volume":1,"file":"SE_RBSE_0261.mp3"}
+	腰と肩の傷には、ワセリンの上にセロファンの紙を貼
+	り付けて、そこを布と包帯で巻いて……
+	荒っぽいが、なれた手つきの治療だった。
+
+@@message{"target":"message"}
+	それが済むと、バクシーは自分の脇腹の傷を消毒し、
+	そこにもセロファンを貼って布を巻きつける。
+	……あの弾傷も、もう塞がりかけていた。
+
+@@message{"target":"message"}
+	……タフな野郎だ――　……俺も、そうらしいが。
+
+@@soundfade{"time":500,"volume":0,"target":"houtai"}
+// ■□■□■□■□■□■□■□■□■□■□■□■□■□■□■□
+// 直前シーンが［ひとりシャワー｜ふたりシャワー］でバクシーのフェイス変化
+// ▼バクシーの着衣←→全裸変化
+@@if{"query":[{"value":8,"name":"Count_Baxy","exp":">="}],"type":"and"}
+//casablanca08_subを通ってたら：脱ぐ
+@@message{"faceFile":"02_fa_baxy_bad2_2_3_2_0_0_0_0_0.png","label":"バクシー","target":"message","voiceFile":"baxy_0894.mp3"}
+	「……おし。明日また、セロファン換えるべ」
+//OFF
+@@else
+//casablanca08_subを通ってないなら：ふるちんチョッキ
+@@message{"faceFile":"02_fa_baxy_bad2_3_3_2_0_0_0_0_0.png","label":"バクシー","target":"message","voiceFile":"baxy_0894.mp3"}
+	「……おし。明日また、セロファン換えるべ」
+@@endif
+
+@@message{"target":"message"}
+	……しばらく、どっちも、何も話さなかった。
+	なんとなく、腰にシーツの残骸を巻きつけて――
+	どっちも動かず、無言で。寝るとも、行くとも言わず。
+
+@@message{"target":"message"}
+	……しばらく――
+	俺とバクシーは無言で。同じものを見ていた。
+	しずかに、熾き火になってゆく焚き火を見ていた。
+
+@@message{"target":"message"}
+	そして。俺はその火の中に椅子の残骸らしきものを
+	食わせて――パチっと喜ぶ炎の声を聞いてから。
+	言った。
+
+@@message{"faceFile":"01_fa_gian_bad1_2_2_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1290.mp3","target":"message"}
+	「……で。明日からどーすんだ」
+
+// ▼バクシーの着衣←→全裸変化
+@@if{"query":[{"value":"8","name":"Count_Baxy","exp":">="}],"type":"and"}
+//casablanca08_subを通ってたら：脱ぐ
+@@message{"faceFile":"02_fa_baxy_bad2_2_5_3_0_0_0_0_0.png","label":"バクシー","target":"message","voiceFile":"baxy_0895.mp3"}
+	「んー。どうするんだろうな、どうなるンだろうな」
+//OFF
+@@else
+//casablanca08_subを通ってないなら：ふるちんチョッキ
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_3_0_0_0_0_0.png","label":"バクシー","target":"message","voiceFile":"baxy_0895.mp3"}
+	「んー。どうするんだろうな、どうなるンだろうな」
+@@endif
+
+// ▼バクシーの着衣←→全裸変化
+@@if{"query":[{"value":"8","name":"Count_Baxy","exp":">="}],"type":"and"}
+//casablanca08_subを通ってたら：脱ぐ
+@@message{"faceFile":"02_fa_baxy_bad2_2_5_6_4_0_0_0_0.png","label":"バクシー","target":"message","voiceFile":"baxy_0896.mp3"}
+	「本部は燃えて吹っ飛んじまったし。
+	　兵隊は死ぬか逃げるかして、ほぼカイメツだし。
+	　ＧＤは、正直いってもうカラっケツだわな」
+//OFF
+@@else
+//casablanca08_subを通ってないなら：ふるちんチョッキ
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_6_4_0_0_0_0.png","label":"バクシー","target":"message","voiceFile":"baxy_0896.mp3"}
+	「本部は燃えて吹っ飛んじまったし。
+	　兵隊は死ぬか逃げるかして、ほぼカイメツだし。
+	　ＧＤは、正直いってもうカラっケツだわな」
+@@endif
+
+// ▼バクシーの着衣←→全裸変化
+@@if{"query":[{"value":"8","name":"Count_Baxy","exp":">="}],"type":"and"}
+//casablanca08_subを通ってたら：脱ぐ
+@@message{"faceFile":"02_fa_baxy_bad2_2_9_1_2_0_0_0_0.png","label":"バクシー","target":"message","voiceFile":"baxy_0897.mp3"}
+	「まあ、それでもおやじは生き残ったし。
+	　裏切ったデイヴはシカゴのアホといっしょに消し炭。
+	　……それに――なあ」
+//OFF
+@@else
+//casablanca08_subを通ってないなら：ふるちんチョッキ
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_2_0_0_0_0.png","label":"バクシー","target":"message","voiceFile":"baxy_0897.mp3"}
+	「まあ、それでもおやじは生き残ったし。
+	　裏切ったデイヴはシカゴのアホといっしょに消し炭。
+	　……それに――なあ」
+@@endif
+
+@@message{"target":"message"}
+	……？
+
+// ▼バクシーの着衣←→全裸変化
+@@if{"query":[{"value":"8","name":"Count_Baxy","exp":">="}],"type":"and"}
+//casablanca08_subを通ってたら：脱ぐ
+@@message{"faceFile":"02_fa_baxy_bad2_2_0_7_0_0_0_0_0.png","label":"バクシー","target":"message","voiceFile":"baxy_0898.mp3"}
+	「俺と、おまえがいるし。
+	　まー、なんとかなるんじゃねーの」
+//OFF
+@@else
+//casablanca08_subを通ってないなら：ふるちんチョッキ
+@@message{"faceFile":"02_fa_baxy_bad2_3_0_7_0_0_0_0_0.png","label":"バクシー","target":"message","voiceFile":"baxy_0898.mp3"}
+	「俺と、おまえがいるし。
+	　まー、なんとかなるんじゃねーの」
+@@endif
+
+@@message{"faceFile":"01_fa_gian_bad1_2_2_5_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1291.mp3","target":"message"}
+	「ふたりだけのギャングかよ……。
+	　まいったな、スラムのガキのほうがまだ景気いいぜ」
+
+// ▼バクシーの着衣←→全裸変化
+@@if{"query":[{"value":"8","name":"Count_Baxy","exp":">="}],"type":"and"}
+//casablanca08_subを通ってたら：脱ぐ
+@@message{"faceFile":"02_fa_baxy_bad2_2_11_1_2_0_0_0_0.png","label":"バクシー","target":"message","voiceFile":"baxy_0899.mp3"}
+	「ボスひとり、鉄砲玉ふたり、か。
+	　ハハハ、シケたロックウェルにはお似合いじゃね。
+	　……ま。それより今日はもう……寝る、か……？」
+//OFF
+@@else
+//casablanca08_subを通ってないなら：ふるちんチョッキ
+@@message{"faceFile":"02_fa_baxy_bad2_3_11_1_2_0_0_0_0.png","label":"バクシー","target":"message","voiceFile":"baxy_0899.mp3"}
+	「ボスひとり、鉄砲玉ふたり、か。
+	　ハハハ、シケたロックウェルにはお似合いじゃね。
+	　……ま。それより今日はもう……寝る、か……？」
+@@endif
+
+@@message{"faceFile":"01_fa_gian_bad1_2_3_1_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1292.mp3","target":"message"}
+	「……。俺は寝るけどな――
+	　つーか。もうヤラねーぞ？
+	　さすがに、ケツがイテーわい。このアホ」
+
+// ▼バクシーの着衣←→全裸変化
+@@if{"query":[{"value":"8","name":"Count_Baxy","exp":">="}],"type":"and"}
+//casablanca08_subを通ってたら：脱ぐ
+@@message{"faceFile":"02_fa_baxy_bad2_2_2_2_2_0_0_0_0.png","label":"バクシー","target":"message","voiceFile":"baxy_0900.mp3"}
+	「……うん」
+//OFF
+@@else
+//casablanca08_subを通ってないなら：ふるちんチョッキ
+@@message{"faceFile":"02_fa_baxy_bad2_3_2_2_2_0_0_0_0.png","label":"バクシー","target":"message","voiceFile":"baxy_0900.mp3"}
+	「……うん」
+@@endif
+
+@@message{"faceFile":"01_fa_gian_bad1_2_3_0_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1293.mp3","target":"message"}
+	「ションボリしてンな、このスカタンが。
+	　……どんだけ溜まってんだよ。
+	　あとはひとりでシコって、ねろよ……もう」
+
+// ▼バクシーの着衣←→全裸変化
+@@if{"query":[{"value":"8","name":"Count_Baxy","exp":">="}],"type":"and"}
+//casablanca08_subを通ってたら：脱ぐ
+@@message{"faceFile":"02_fa_baxy_bad2_2_5_6_4_0_0_0_0.png","label":"バクシー","target":"message","voiceFile":"baxy_0901.mp3"}
+	「……そうする。……あー、くそ。
+	　でもさー。こういうことって。あるじゃん？」
+//OFF
+@@else
+//casablanca08_subを通ってないなら：ふるちんチョッキ
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_6_4_0_0_0_0.png","label":"バクシー","target":"message","voiceFile":"baxy_0901.mp3"}
+	「……そうする。……あー、くそ。
+	　でもさー。こういうことって。あるじゃん？」
+@@endif
+
+// ▼バクシーの着衣←→全裸変化
+@@if{"query":[{"value":"8","name":"Count_Baxy","exp":">="}],"type":"and"}
+//casablanca08_subを通ってたら：脱ぐ
+@@message{"faceFile":"02_fa_baxy_bad2_2_5_6_5_0_0_0_0.png","label":"バクシー","target":"message","voiceFile":"baxy_0902.mp3"}
+	「めっちゃハラ減ってる時にさー。
+	　サラミ一枚だけ、食っちゃった、みたいな？
+	　かえってハラが減って、つらいわー、っていう」
+//OFF
+@@else
+//casablanca08_subを通ってないなら：ふるちんチョッキ
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_6_5_0_0_0_0.png","label":"バクシー","target":"message","voiceFile":"baxy_0902.mp3"}
+	「めっちゃハラ減ってる時にさー。
+	　サラミ一枚だけ、食っちゃった、みたいな？
+	　かえってハラが減って、つらいわー、っていう」
+@@endif
+
+@@message{"faceFile":"01_fa_gian_bad1_2_4_0_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1294.mp3","target":"message"}
+	「しるか。……俺はもう寝るからな――
+	　……クッソ、なんかハラ減ってきた。
+	　…………カッツォ」
+
+// ▼バクシーの着衣←→全裸変化
+@@if{"query":[{"value":"8","name":"Count_Baxy","exp":">="}],"type":"and"}
+//casablanca08_subを通ってたら：脱ぐ
+@@message{"faceFile":"02_fa_baxy_bad2_2_5_3_0_0_0_0_0.png","label":"バクシー","target":"message","voiceFile":"baxy_0903.mp3"}
+	「……明日になったら、メシの算段もしねーとな。
+	　テッポの弾もいるし――
+	　それと、たぶん動く車……。……をい。おーい」
+//OFF
+@@else
+//casablanca08_subを通ってないなら：ふるちんチョッキ
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_3_0_0_0_0_0.png","label":"バクシー","target":"message","voiceFile":"baxy_0903.mp3"}
+	「……明日になったら、メシの算段もしねーとな。
+	　テッポの弾もいるし――
+	　それと、たぶん動く車……。……をい。おーい」
+@@endif
+
+@@image{"file":"BG02_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"volume":0.55,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical01_vrt.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	……バクシーの野郎がなにか言っていたが。
+	……俺は、すとんと眠りに落ちていた。
+	……自分の、イビキになりそこねた寝息を感じる。
+
+@@message{"label":"バクシー","voiceFile":"baxy_0904.mp3","target":"message"}
+	「……。……えーと」
+
+@@se{"playCount":0,"ambient":false,"id":"baku","volume":1,"file":"SE_RBSE_0258.mp3"}
+	……バクシーが動く気配がしていた。
+	……まさか――のしかかってはこない、よな……。
+	……うん、来ない。……どっか、いった――
+
+@@message{"target":"message"}
+	……いや、まだこの部屋にいる。
+	……バクシーは、この部屋で――動かなくなる。
+	……俺はなぜか、ひどくホッとして。
+
+@@soundfade{"time":500,"volume":0,"target":"baku"}
+	……そのはずみで、ガクッと真っ暗な眠りに……。
+	…………落ちた。
+
+@@soundfade{"volume":0,"time":1500}
+//;フェードアウト
+//;ウェイト演出
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":5000}
+@@image{"file":"BG02_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical01_vrt.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	……なんだ。……ふっと、目が動いていた。
+	……俺は寝ぼけたアタマ、そして目で――
+	……ぼんやり、部屋を見……そして。
+
+@@message{"label":"バクシー","voiceFile":"baxy_0905.mp3","target":"message"}
+	「……っ、ツ……！　く、う、う！　うあ……！
+	　……ジャ……ぁン……
+	　は、はあ……！　ウッ……！！　うぉ……」
+
+@@message{"target":"message"}
+	…………。
+	……あのドアホウ野郎。
+	――本当にシコってやがった………………
+
+@@message{"target":"message"}
+	………………
+	…………
+	……寝よ…………
+
+@@image{"file":"BG02_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":1000}
+//;フェードアウト
+// →[rockwell06_02book:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical01_vrt.png"}
+@@wait{"force":false,"time":2000}
+@@sestop{}
+// END
