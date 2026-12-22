@@ -1,0 +1,54 @@
+//シーンID[ rockwell03_03dianapalace09_b01_b01 ]
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@image{"file":"BG02_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"dice","volume":1,"file":"SE_B9_11169.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"dice2","volume":1,"file":"SE_B9_11169.mp3"}
+@@message{"target":"message"}
+	Чикагский парень коробки изнутри,
+	новые синие игральные кости вынул,
+	бросил. Я тоже, красные игральные
+
+@@message{"target":"message"}
+	кости заново взяв…… бросаю.
+
+@@message{"target":"message"}
+	Выпало —— У меня 6-6 двенадцать,
+	чикагский парень 7.
+
+@@params{"randomFlg":false,"parameter":{"Memo_Rockwell_Count_CR5_rockwell03_03dianapalace09_b01_b01":"‐“12”"},"global":false}
+@@soundfade{"volume":0,"target":"dice2"}
+@@soundfade{"volume":0,"target":"dice"}
+// ▼ラッキー値変動
+@@params{"randomFlg":false,"parameter":{"LuckyPoint":"+35"},"global":false}
+@@call{"clearAfter":false,"id":"__LuckyProcess"}
+@@message{"faceFile":"31_fa_magro_0_3_2_2_1.png","label":"Магро","voiceFile":"magro_0069.mp3","target":"message"}
+	«Ку……!! Чёрт, чёрт……!!»
+
+@@message{"faceFile":"","label":"Чикагская мафия 1","voiceFile":"","target":"message"}
+	«А-а, братан. То, сегодня на этом ——»
+
+@@message{"faceFile":"31_fa_magro_0_2_3_2_1.png","label":"Магро","voiceFile":"magro_0070.mp3","target":"message"}
+	«Шумный! Тебя самого пристрелю чёрт!»
+
+@@message{"faceFile":"","label":"Чикагская мафия 4","voiceFile":"","target":"message"}
+	«……Правда, что ли……. Правда был ведь
+	——»
+
+@@message{"faceFile":"","label":"Чикагская мафия 2","voiceFile":"","target":"message"}
+	«……Лаки-Дог, то……. Эй, эй……. Врёшь
+	ведь, уже такое…… Противно ведь, эй……»
+
+@@message{"faceFile":"31_fa_magro_0_2_1_2_1.png","label":"Магро","voiceFile":"magro_0071.mp3","target":"message"}
+	«Вошь парень, следующий да! Быстро бросай!!»
+
+@@sestop{}
+//;選択肢
+//;やめる
+//;投げる
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[rockwell03_03dianapalace09_b01_a01:＜やめる＞]
+// →[rockwell03_03dianapalace09_b01_b02:＜投げる＞]
+
+// END

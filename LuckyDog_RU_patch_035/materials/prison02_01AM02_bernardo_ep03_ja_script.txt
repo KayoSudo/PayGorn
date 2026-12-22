@@ -1,0 +1,375 @@
+//シーンID[ prison02_01AM02_bernardo_ep03 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	さあて。
+	俺の兄貴分は上手いことやってるかねえ……。
+
+@@message{"target":"message"}
+	俺は、ホールマンの仕事が一段落した頃を見計らい、
+	ベルナルドの班が労役に出ている広場に、向かった。
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+//;画面切り替え
+//;背景:刑務所/運動場（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+//;SE:ざわめき　ホイッスル　遠め
+
+@@message{"target":"message"}
+	屋外の作業場には、午前中の労役に駆り出された囚人
+	がとぼとぼゾロゾロと、何かの虫の群れのように集め
+	られていた。
+
+@@message{"target":"message"}
+	昨日とは違い……どうやら仕事は人数分、いや、それ
+	以上にこのムショに運び込まれたらしかった。
+	ぼーっとしていられるやつなんて、いない。
+
+//;SE:ホイッスル
+@@se{"playCount":0,"ambient":false,"id":"whistle01","volume":1,"file":"SE_B3_17587.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"看守６","voiceFile":"","target":"message"}
+	「ダラダラするな、このクズどもが！
+	　この作業を仕上げんと、メシも水もなしだ、サボる
+	　やつは懲罰食らわすぞ、いいな！」
+
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":500,"volume":0,"target":"whistle01"}
+	……囚人たちは、看守、そして監視役のホールマンの
+	棍棒と罵声、懲罰に脅かされながら――
+	素人目にもわかる、効率の悪い重労働を続ける。
+
+@@message{"target":"message"}
+	枕木の角材に、悪臭プンプンの煮えたタールを塗り、
+	そして別の班は……その枕木に、４人がかりで動かす
+	手回し式のドリルで穴を開ける。
+
+@@message{"target":"message"}
+	一番ひどいのは、コンクリで鉄道レールのスラブか
+	何かのブロックを作らされている連中だった。
+	車くらいの大きさがあるスラブの型に……。
+
+@@message{"target":"message"}
+	コンクリと砂をミキサーに人力で放り込むわけだが、
+	そこに入れる水を……囚人たちは、水の缶を担がされ
+	よろめき喘ぎながら大量の水を運ばされる。
+
+@@message{"target":"message"}
+	……ホース１本あれば不要な苦行、だった……。
+	俺は、それから目を背けながら――
+	監督のホールマンに、
+
+@@message{"faceFile":"01_fa_gian_2_0_4_4_4_0_0.png","label":"ジャン","voiceFile":"gian_0167.mp3","target":"message"}
+	「お疲れ様っす。食堂から、昼の時間は予定通りで
+	　いいか確認してこいって言われまして、ハイ」
+
+@@message{"faceFile":"","label":"囚人13","voiceFile":"","target":"message"}
+	「どうかな。ここの作業が終わるまで、このクズども
+	　はメシ抜きみたいだからな、ハハッ。
+	　ざまあねえ。――おいそこ、もっと気合入れろ！」
+
+@@message{"faceFile":"01_fa_gian_2_0_12_3_0_0_0.png","label":"ジャン","voiceFile":"gian_0168.mp3","target":"message"}
+	「わかりました、伝えてきますわー」
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+	俺はテキトーなウソを吐いて、ここにいる理由を作る。
+	そしてブラブラと……探す相手は、えーと。
+
+@@message{"target":"message"}
+	……いた。
+	背が高いからよく目立つ、ベルナルドだ。
+	向こうも、ほぼ同時に俺のことを見つける。
+
+//;ベルナルド登場
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+@@message{"faceFile":"03_fa_bernardo_3_0_1_0_5_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0066.mp3","target":"message"}
+	「ジャン……！？　ここにいるってよくわかったな」
+
+@@message{"faceFile":"01_fa_gian_1_0_10_5_3_0_0.png","label":"ジャン","voiceFile":"gian_0169.mp3","target":"message"}
+	「かわいそうなレディがいるトコロ、どこであろうと
+	　駆けつける。
+	　それが、正義のヒーロー、ホールマンなのサ」
+
+@@image{"file":"03_st_bernardo_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"target":"message"}
+	俺の軽口に釣られたのか、ベルナルドはフフっと笑みを
+	浮かべ――俺もまたそれに釣られたのか、シャバの景色
+	をふと思い出しながら――互いに、ちらと周囲を見……。
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	看守、そしてほかのホールマンの監視からはさりげな
+	く死角になる位置、枕木の山の陰に動く。
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@sound{"volume":1,"file":"BGM_08.mp3"}
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"03_st_bernardo_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"03_fa_bernardo_2_0_1_1_2_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0067.mp3","target":"message"}
+	「なんとか、肉体労働からは逃れられたよ。
+	　現場立ち会いってのは、ちょっと期待はずれだった
+	　けどね」
+
+@@message{"target":"message"}
+	そう言って、鉛筆の尻でクリップボードを小突き――
+
+@@message{"faceFile":"01_fa_gian_1_0_1_1_3_0_0.png","label":"ジャン","voiceFile":"gian_0170.mp3","target":"message"}
+	「さっすがベルナルド。やっぱ学があると違うねぇ」
+
+@@message{"faceFile":"03_fa_bernardo_2_0_1_2_2_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0068.mp3","target":"message"}
+	「フフ。でも……まいったね、我がアメリカの教育格
+	　差には。ジャンはちゃんと読み書き計算もできるけ
+	　ど、あの看守――掛け算も怪しいところだ」
+
+@@message{"faceFile":"01_fa_gian_2_0_0_0_4_0_0.png","label":"ジャン","voiceFile":"gian_0171.mp3","target":"message"}
+	「俺もそりゃあ苦労したぜ。
+	　ベルナルドみたいに苦学生はしてなかったけどさー、
+	　孤児院でみっちり仕込まれちまって」
+
+@@message{"faceFile":"03_fa_bernardo_2_0_1_1_2_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0069.mp3","target":"message"}
+	「ん、ああ。そうだったね。あそこの孤児院……
+	　いや、修道院か。あのシスターには……。
+	　まあ、シャバに戻ったらまた話そうか」
+
+@@message{"target":"message"}
+	そう言って、ベルナルドは眼鏡の奥の目を細めて何か
+	嬉しそうにほほ笑んでいた。
+	……俺も笑い返すが……少し、フクザツな気分……。
+
+@@message{"target":"message"}
+	シャバに戻ったらって――
+	俺はあと半年だけど、あんた、ベルナルドは……。
+	懲役４年と……何ヶ月だっけ…………。
+
+@@message{"target":"message"}
+	…………まさか、ベルナルド――
+	俺は、前々からハラの中にわだかまっていた疑惑を、
+	声に出して聞いてみようかと……。
+
+@@message{"target":"message"}
+	だが、先にベルナルドが口を開く。
+
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"03_fa_bernardo_3_0_1_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0070.mp3","target":"message"}
+	「ここは……作業効率もクソもない、ひどい職場だよ。
+	　デイバンでこんな仕切りをしている現場や会社があっ
+	　たら、すぐに潰して買い取るところさ――」
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_3_0_0_0.png","label":"ジャン","voiceFile":"gian_0172.mp3","target":"message"}
+	「まあねー。っつーかさ、これ。
+	　映画で見たアレみたい。
+	　なんてったっけ？　ピラミッド作る奴隷のやつ」
+
+@@image{"file":"03_st_bernardo_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"03_fa_bernardo_2_0_1_0_2_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0071.mp3","target":"message"}
+	「ハハ、どこか見覚えがあると思った。
+	　……しかし、ひどいもんだ。ピラミッドはずっと残っ
+	　てるけど――ここで作ったモノは３日ももたないね」
+
+@@message{"faceFile":"01_fa_gian_2_0_3_2_0_0_0.png","label":"ジャン","voiceFile":"gian_0173.mp3","target":"message"}
+	「ん、どういうこと？」
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@message{"faceFile":"03_fa_bernardo_3_0_1_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0072.mp3","target":"message"}
+	「向こうで、型にコンクリと鉄筋を流し込んでレール
+	　の土台を作っているだろ？
+	　あれ、使いものにならないんだ。寸法が違ってる」
+
+@@message{"faceFile":"01_fa_gian_2_0_1_0_3_2_0.png","label":"ジャン","voiceFile":"gian_0174.mp3","target":"message"}
+	「……ワーオ。マジか。
+	　じゃあ、今やってる作業ってのは――」
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_3_2_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0073.mp3","target":"message"}
+	「完全に、無駄さ。
+	　さっき見たんだが、ボルト穴の寸法が間違ってる。
+	　図面のインチとセンチを取り違えたんだろうね」
+
+@@message{"faceFile":"01_fa_gian_2_0_10_4_3_0_0.png","label":"ジャン","voiceFile":"gian_0175.mp3","target":"message"}
+	「……センチ？　あー、海の向こうのモノサシか」
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0074.mp3","target":"message"}
+	「たぶん、フランスあたりの輸入機関車の規格が設計
+	　に紛れ込んで……誰もそれに気づいてないんだな。
+	　実際に、形になって初めて分かる大失敗……」
+
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"03_st_bernardo_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@message{"faceFile":"03_fa_bernardo_1_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0075.mp3","target":"message"}
+	「まあ、これくらいのサボタージュは許されるんじゃ
+	　ないかな。アメリカ市民を、脅迫する形で強制労働
+	　させているんだからね、いい気味さ」
+
+@@message{"faceFile":"01_fa_gian_1_0_10_5_3_0_0.png","label":"ジャン","voiceFile":"gian_0176.mp3","target":"message"}
+	「まー外道、ヒドイ男。知ってたけど～。
+	　いやあ、しかし無駄働きさせられてる連中はたまん
+	　ねぇな、アレ」
+
+@@message{"faceFile":"03_fa_bernardo_2_0_1_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0076.mp3","target":"message"}
+	「ま、ここで作られた製品がどうなろうと、こっちの
+	　フトコロが寂しくなることはないから、ね。
+	　だから俺も、あえて指摘はしない」
+
+@@message{"target":"message"}
+	俺とベルナルドは、二人でワルイ秘密を共有し、
+	肩を小さく揺らして笑う。
+	こんなふうに笑ったのも、久々の感じ……。
+
+@@message{"target":"message"}
+	俺はまた周囲をチラ見し、人目がないのを確認する。
+	……が、どうやらウチの組の兵隊らしき囚人が何人か、
+	俺たちを遠巻きにして見張りをしてるようだった。
+
+@@message{"target":"message"}
+	なるほどベルナルド。檻の中でも上級幹部サマだ。
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0177.mp3","target":"message"}
+	「ホイ、ベルナルド」
+
+@@message{"faceFile":"03_fa_bernardo_2_0_2_1_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0077.mp3","target":"message"}
+	「ああ、ありがとう。
+	　ちょうど、幸せ物質が欲しかったところさ」
+
+@@message{"target":"message"}
+	俺の差し出したシャバのタバコとマッチに、ベルナル
+	ドは自分の高級タバコをしまって、またいい顔で笑う。
+
+//;SE:マッチ　煙草
+@@se{"playCount":0,"ambient":false,"id":"hi","volume":1,"file":"SE_A5_09267.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"hi"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@wait{"force":false,"time":250}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"03_fa_bernardo_2_0_1_0_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0078.mp3","target":"message"}
+	「ふう……。
+	　やっぱり、労働したときはこういうタバコのほうが
+	　うまいね。なんというか、しみるよ」
+
+@@message{"faceFile":"01_fa_gian_1_0_11_5_3_0_0.png","label":"ジャン","voiceFile":"gian_0178.mp3","target":"message"}
+	「マアやだ、ダーリンおっさんみたい。
+	　ア、おっさんか」
+
+@@message{"faceFile":"03_fa_bernardo_3_0_3_0_2_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0079.mp3","target":"message"}
+	「ふふ、こいつ」
+
+@@message{"target":"message"}
+	ベルナルド、山のような枕木と、大量虐殺後の棺桶の
+	ようなコンクリの型を、そこで働かされている哀れな
+	男たちの姿を見……。
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_1_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0080.mp3","target":"message"}
+	「こうやって刑務所で生産された物品は、すべて役所
+	　か、国営企業が買い上げて消費することになってる」
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0081.mp3","target":"message"}
+	「この鉄道の枕木や基石なんかは、国営の鉄道に使う
+	　資材なんだろうね。向こうの広場でやってる廃車の
+	　解体は、おそらく……軍需工場向けの屑鉄取りかな」
+
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"03_st_bernardo_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+@@message{"faceFile":"01_fa_gian_4_0_0_0_4_0_0_0.png","label":"ジャン","voiceFile":"gian_0179.mp3","target":"message"}
+	「へえ、なるほどなー。
+	　……てか。おもいっきり、税金泥棒とか汚職とかー。
+	　天下りとかの悪臭がプンプンするんだけど」
+
+@@message{"faceFile":"03_fa_bernardo_1_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0082.mp3","target":"message"}
+	「おそらくそれが正解さ。
+	　これだけ大量の囚人移送と、その人数に見合う規模
+	　の作業の受注……確かに、臭うよ」
+
+@@message{"faceFile":"01_fa_gian_1_0_4_2_1_0_0.png","label":"ジャン","voiceFile":"gian_0180.mp3","target":"message"}
+	「……なにか、ろくでもないことが起こってんのかねえ。
+	　まさかブルックス所長が、老後の貯蓄に本気出した、
+	　とか？」
+
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"03_fa_bernardo_3_0_1_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0083.mp3","target":"message"}
+	「こんな田舎の、しかも刑務所長くらいじゃ……
+	　そこまでの力は無いだろうからね。
+	　何か別の、でかいウジ虫がいるのかもね」
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_4_0_0_0.png","label":"ジャン","voiceFile":"gian_0181.mp3","target":"message"}
+	「まあ、そうだとしても――
+	　…………。……まさか、ベルナルド。
+	　あんたたちの集団逮捕とか、うちの組のヤバイのも」
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_0_7_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0084.mp3","target":"message"}
+	「――ちょっと探ってみるさ。
+	　まったく……こんな時に、弁護士と面会もできない
+	　とはね。なんとか、明日には――」
+
+@@message{"target":"message"}
+	……おっと、長居し過ぎた。
+	見張りに立っていた囚人が、こちらに小さく視線を
+	投げてきていた、潮時だ。
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_3_0_0_0.png","label":"ジャン","voiceFile":"gian_0182.mp3","target":"message"}
+	「わかった。
+	　けど、あんまりムリすんなよ、ベルナルド」
+
+@@image{"file":"03_st_bernardo_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"03_fa_bernardo_3_0_3_0_2_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0085.mp3","target":"message"}
+	「ありがとう。
+	　フフ、おまえがこうして来てくれて……」
+
+@@message{"faceFile":"01_fa_gian_1_0_0_1_3_0_0.png","label":"ジャン","voiceFile":"gian_0183.mp3","target":"message"}
+	「ン、なに？」
+
+@@message{"faceFile":"03_fa_bernardo_2_0_1_1_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0086.mp3","target":"message"}
+	「いや。
+	　こんな最低のムショにも救いはあるんだと思ってね。
+	　少し……気が楽になる」
+
+@@message{"faceFile":"01_fa_gian_1_0_1_5_0_0_0.png","label":"ジャン","voiceFile":"gian_0184.mp3","target":"message"}
+	「なにを仰る、幹部サマ。
+	　弟分持ち上げても何にも出ねぇぜ。
+	　それじゃ、またな」
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep2","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal03_blow.png"}
+@@soundfade{"volume":0,"time":1500}
+	俺はベルナルドに手を振り、見張りのやつにウィンク。
+	会議と命令の終わりを伝え――
+	そのまま、目を引かないようブラブラと……。
+
+@@message{"target":"message"}
+	食堂のある建物の方へ、戻る。
+
+@@soundfade{"time":1000,"volume":0,"target":"GianStep2"}
+//;ここまで
+// →[prison02_02PM01_intro:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

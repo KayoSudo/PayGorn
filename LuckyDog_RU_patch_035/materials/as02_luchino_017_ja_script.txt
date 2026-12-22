@@ -1,0 +1,144 @@
+//シーンID[ as02_luchino_017 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;本部の自室
+//;ＳＥ　電話のベル
+
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell1","volume":0.65,"file":"SE_Electric_0013.mp3"}
+@@image{"file":"BG10_03_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@se{"playCount":0,"ambient":false,"id":"G_basa","volume":1,"file":"SE_LF_0015.mp3"}
+	早朝、響き渡る電話のベル──。
+
+@@message{"target":"message"}
+	なんかデジャブだ。
+	俺は、ものすごく嫌な予感に襲われて、気付けば飛び
+	起きていた。
+
+@@message{"target":"message"}
+	時計の短針は、今日は６の数字を指していた。
+
+@@soundfade{"volume":0,"target":"G_basa"}
+//;電話
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki1","volume":1,"file":"SE_A6_14393.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki1"}
+@@message{"faceFile":"01_fa_gian_1_4_3_5_1_0_0.png","label":"ジャン","voiceFile":"gian_3450.mp3","target":"message"}
+	「――どうした、ベルナルド。
+	　フロリダからイルカが攻めてきたのか？」
+
+//03_fa_bernardo_2_1_0_0_5_0_0_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0691_phone.mp3","target":"message"}
+	「それに匹敵する、非常にまずい事態だよ……
+	　会議室に降りてきてくれるかい？」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+//;会議室
+
+@@sound{"volume":1,"file":"BGM_22.mp3"}
+@@image{"file":"BG10_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	ソッコー着替えて駆け付けた第二会議室──そこには、
+	入院中のルキーノを除く幹部の三人に加え、顧問の
+	爺様の姿もあった。
+
+@@message{"target":"message"}
+	円卓の上に放り出された、何部かの新聞。
+
+@@message{"target":"message"}
+	新聞……。
+	嫌な記憶が甦ってくる……。
+
+@@se{"playCount":0,"ambient":false,"id":"Kami1","volume":1,"file":"SE_A6_17468.mp3"}
+	俺は無言で、新聞に手を伸ばす。
+	──現実が、嫌な記憶をトレースした。
+
+@@soundfade{"time":250,"volume":0,"target":"Kami1"}
+	紙面に踊る、ＣＲ：５叩きの文字──それが、日常だっ
+	た時期もあったが……。
+
+@@message{"target":"message"}
+	『腐敗したデイバン市警！　マフィアとの癒着を暴く』
+
+@@message{"target":"message"}
+	今朝の一面の見出し、その下の写真に俺は目を奪われ
+	た。
+
+@@message{"target":"message"}
+	ルキーノ、俺、そしてストレイフが、その一枚の写真
+	に収まっている。
+
+@@message{"target":"message"}
+	ルキーノは病院着でベッドに──これは病院、ルキー
+	ノの個室だ。
+
+@@message{"faceFile":"01_fa_gian_3_1_5_0_5_1_0.png","label":"ジャン","voiceFile":"gian_3451.mp3","target":"message"}
+	「ってことはコレは、昨日の昼、ほんの１０分くらい
+	　の間に──なんだと」
+
+@@message{"target":"message"}
+	その下に、ストレイフ、そして俺の、隠し撮りなのが
+	明白にわかる別々のピン写真。いつ撮られたんだ？
+	それに、こっちは昔のものらしい、ルキーノの写真も。
+
+@@message{"target":"message"}
+	『マフィアの大幹部グレゴレッティが、警察と癒着』
+	『二代目ボスもそれを容認』
+
+@@message{"target":"message"}
+	『グレゴレッティは、かつて、自分の妻子を殺した警
+	官と交渉。これは恐喝か、それとも妻子殺し自体もマ
+	フィアの陰謀、警察との癒着か……？』
+
+@@message{"faceFile":"01_fa_gian_2_1_2_1_7_2_0.png","label":"ジャン","voiceFile":"gian_3452.mp3","target":"message"}
+	「なんだよこりゃっ……
+	　デイバン・デイリーニューズ！？
+	　どういうことだッ！？」
+
+@@message{"target":"message"}
+	無いこと無いこと書き立てられた新聞に──気付けば
+	俺は、キレた怒鳴り声を上げていた。
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0692.mp3","target":"message"}
+	「どうしてデイバン・デイリーニューズが店に並んで
+	　いるのか──急ぎ、調査中だ。あの新聞は社主が
+	　脱税で告発されて、休刊していたのにな」
+
+@@message{"faceFile":"01_fa_gian_4_1_4_2_1_1_0_0.png","label":"ジャン","voiceFile":"gian_3453.mp3","target":"message"}
+	「なんでっ……さっさと調べろよ！
+	　おかしいだろ、なんでこんな、こんな──」
+
+@@message{"faceFile":"05_fa_giulio_5_1_0_1_4_0_0_1_0.png","label":"ジュリオ","voiceFile":"giulio_0453.mp3","target":"message"}
+	「ジャン、さん、落ち、着いて下さい……」
+
+@@message{"faceFile":"01_fa_gian_3_1_6_0_5_1_0.png","label":"ジャン","voiceFile":"gian_3454.mp3","target":"message"}
+	「うるせえ！　これが落ち着いてられっか！！」
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_2_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0454.mp3","target":"message"}
+	「すみ、ません……」
+
+@@message{"faceFile":"06_fa_ivan_5_1_1_2_2_0_0.png","label":"イヴァン","voiceFile":"ivan_0553.mp3","target":"message"}
+	「──まーた、こんなネタかよ」
+
+@@se{"playCount":0,"ambient":false,"id":"Tataku1","volume":1,"file":"SE_A6_17469.mp3"}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@soundfade{"time":1500,"volume":0,"target":"Tataku1"}
+	既に目を通していたらしいイヴァンが、気まぐれに机
+	から新聞を取り上げ──苛立たしげに床に叩きつけた。
+
+@@message{"faceFile":"34_fa_cavalli_0_1_1_1_1_0.png","label":"カヴァッリ","voiceFile":"cavalli_0122.mp3","target":"message"}
+	「なんという最低の誹謗中傷じゃ──ルキーノがこれ
+	　を見ていたら、まずい」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_5_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0693.mp3","target":"message"}
+	「ええ、聖クララ病院には連絡と、部下も急ぎ向かわ
+	　せています」
+
+@@sestop{}
+// →[as02_luchino_018:]
+// END

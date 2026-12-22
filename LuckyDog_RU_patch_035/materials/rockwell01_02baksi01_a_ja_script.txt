@@ -1,0 +1,44 @@
+//シーンID[ rockwell01_02baksi01_a ]
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	やっぱりヤク中かよ……
+
+@@message{"target":"message"}
+	ムショをさまよう廃人――
+	キチガイじみた言動――
+	常人離れした暴力――
+
+@@message{"target":"message"}
+	バクシーが見せるそれは、俺の知ってるヤク中どもの
+	特徴にピタリ当てはまる。
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_1_6_3_1_6_1_0.png","label":"ジャン","voiceFile":"gian_0726.mp3","target":"message"}
+	「――最期にキメて、気持ちよく死のうってか？」
+
+@@message{"target":"message"}
+	新しいアンプルの首を折ったバクシーが、俺の方に
+	苦痛と憔悴で歪んだ顔を、向けた。
+
+@@image{"file":"02_st_baxy_prison2_006.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_6_2_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0288.mp3","target":"message"}
+	「う……るせえ。――この俺はなァ……。
+	　ふだんはヤクなんつう汚え負け犬のザーメンなんぞ……
+	　ヤリも、触りも、しねえ……」
+
+//メモ：選択肢「ヤク中かよ」
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@params{"randomFlg":false,"parameter":{"Memo_Rockwell_Count_Baxy_rockwell01_02baksi01_a":"‐駄目。絶対。"},"global":false}
+@@message{"faceFile":"02_fa_baxy_bad2_0_4_5_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0289.mp3","target":"message"}
+	「……クソ、ッ……ああ……！！
+	　この痛みをなんとかしねえ、と――
+	　気を失っちまう、死んじまう…………」
+
+// →[rockwell01_02baksi02:]
+@@sestop{}
+// END

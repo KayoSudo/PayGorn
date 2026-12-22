@@ -1,0 +1,411 @@
+//シーンID[ prison06_03Night02_morgue08 ]
+
+@@sound{"volume":1,"file":"BGM_gt18.mp3"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+//;SE:看守の服を脱がす　ベルトを抜く
+
+@@se{"playCount":0,"ambient":false,"id":"Guard7_EQ_OFF","volume":1,"file":"SE_RBSE_0262.mp3"}
+	Я снимаю с надзирателя
+	одежду при свете
+	фонарика.
+
+@@message{"target":"message"}
+	 — Поток игры хорош.
+	Он ниже меня,
+	но форма подойдёт.
+
+@@soundfade{"time":500,"volume":0,"target":"Guard7_EQ_OFF"}
+//;SE:靴を履き、服を着る。
+
+@@message{"target":"message"}
+	Одеваясь, проверяю,
+	что тюремные вещи,
+	важные булавки
+
+@@message{"target":"message"}
+	и набор для вскрытия
+	замков, спрятанные
+	под бельём, на месте.
+
+//;～看守服ジャン・帽子なし
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_EQ_ON","volume":1,"file":"SE_Apparel_0001.mp3"}
+	Я быстро натягиваю
+	форму, обуваю ботинки,
+	и. Опоясываю ремень
+
+@@message{"target":"message"}
+	с наручниками
+	и дубинкой —
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_EQ_ON"}
+//;↓時間は、シナリオの流れなどで調整
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF2"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	забираю и часы с его руки,
+	освещаю циферблат
+	фонариком.
+
+@@message{"target":"message"}
+	 — Время…… 11.
+
+@@message{"target":"message"}
+	Время известно.
+	Могло быть, что часы
+	врут, но это можно
+
+@@message{"target":"message"}
+	проверить позже.
+
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Жаль, что пистолета
+	у него нет, но —
+
+@@message{"target":"message"}
+	……Поставлю на кон всё,
+	сволочи!
+
+@@message{"target":"message"}
+	Мои карты были хороши.
+	Забрав форму, я надеваю
+	его фуражку, а потом —
+
+@@message{"target":"message"}
+	к мужчине, что лежит
+	у бока Саймона,
+
+//;SE:やる気ない蹴り
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Kick1","volume":1,"file":"SE_Action_0011.mp3"}
+@@screeneffect{"y":6,"type":"shake","time":250,"x":6}
+	пинаю лежащего ничком
+	надзирателя, которого
+	добил первым.
+
+@@message{"target":"message"}
+	Поднимаю его тело,
+	не дёрнувшееся ни разу,
+	и снимаю форму, ботинки,
+
+@@message{"target":"message"}
+	ремень, снаряжение.
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Kick1"}
+//;SE:服を脱がし、装備を奪う
+@@se{"playCount":0,"ambient":false,"id":"Guard9_EQ_OFF","volume":1,"file":"SE_LF_0009.mp3"}
+	Даже в трупной вони я,
+	от вони формы,
+	пропитанной потом
+
+@@message{"target":"message"}
+	и дешёвой выпивкой
+	того типа, скалю зубы
+	и сплёвываю.
+
+@@soundfade{"time":500,"volume":0,"target":"Guard9_EQ_OFF"}
+@@message{"target":"message"}
+	И, раздевая его, —
+	где-то в голове, как
+	шестерни, крутятся
+
+@@message{"target":"message"}
+	бесполезные мысли.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"kaiten.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"kaiten.png"}
+@@message{"target":"message"}
+	Прогноз будущего,
+	если мой промысел,
+	моя игра провалится.
+
+@@message{"target":"message"}
+	 — Я уже не беззаботный
+	Счастливый пёс.
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_01_black.png"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	До сих пор при побегах
+	я почти не пачкал руки
+	насилием. Потому,
+
+@@message{"target":"message"}
+	даже попавшись, жил
+	обычной тюремной жизнью
+	в общей камере.
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_03_red_and_black.png"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Но теперь этого нет.
+	Я — опасный преступник,
+	что напал на надзирателей
+
+@@message{"target":"message"}
+	и убил при побеге.
+	Виноват тот, кто поднял
+	руку на слуг закона.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"frame.png"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_01_black.png"}
+@@image{"target":"EFF2","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_03_red_and_black.png"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Скорее всего — если
+	провалю побег или попадусь
+	на воле, я уже
+
+@@message{"target":"message"}
+	не выйду из тюрьмы.
+
+@@message{"target":"message"}
+	Или буду жить убитым
+	в Алькатрасе, или где-то
+	меня линчуют надзиратели
+
+@@message{"target":"message"}
+	насмерть…… Или быстро
+	сожгут на электрическом
+	стуле, обмочившись, —
+
+@@message{"target":"message"}
+	Плевать —
+
+@@message{"target":"message"}
+	Это было всё равно.
+	 — Что толку бояться
+	проигрыша?
+
+@@message{"target":"message"}
+	Если дрожать от страха,
+	что ли, придёт
+	хорошая карта?
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;SE:服を集める
+
+@@se{"playCount":0,"ambient":false,"id":"Get_Item01","volume":1,"file":"SE_LF_0009.mp3"}
+@@message{"target":"message"}
+	Надеваю снятую форму
+	сволочи — и, использовав
+	снятую робу
+
+@@message{"target":"message"}
+	как простыню, заворачиваю
+	в неё украденную форму
+	и снаряжение.
+
+@@soundfade{"time":500,"volume":0,"target":"Get_Item01"}
+@@se{"playCount":0,"ambient":false,"id":"Get_Item02","volume":1,"file":"SE_RBSE_0257.mp3"}
+@@message{"target":"message"}
+	Потом тащу в глубь морга
+	и прячу грязно-белые
+	тела надзирателей,
+
+@@message{"target":"message"}
+	похожие на свиные
+	туши в белье.
+
+@@soundfade{"time":1500,"volume":0,"target":"Get_Item02"}
+	Так, когда в полночь
+	придут забирать,
+	я выиграю немного
+
+@@message{"target":"message"}
+	времени. Пока
+	не станет ясно,
+	что это надзиратели —
+
+@@message{"faceFile":"01_fa_gian_4_5_2_0_1_0_0_1.png","label":"Джан","voiceFile":"gian_0621.mp3","target":"message"}
+	«…Подождите меня — мои хорошие»
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"target":"image1","flipX":false,"x":160}
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"target":"image2","flipX":false,"x":480}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image3","flipX":false,"x":1100}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"target":"image4","flipX":false,"x":800}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……Бернардо.
+	……Босс Лукино.
+	……Джулио, мастер ножа.
+
+@@message{"target":"message"}
+	……Шумный Иван.
+
+@@message{"target":"message"}
+	 — Они тоже.
+	 — Не брошу,
+	и желания нет.
+
+@@message{"target":"message"}
+	 — Они все — мои
+	выигрышные карты.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……Ха-ха-ха.
+
+@@message{"target":"message"}
+	Беспокоиться совершенно
+	не имело смысла.
+	 — Всё равно……
+
+@@message{"target":"message"}
+	Я уже один раз проиграл
+	в этой игре.
+
+@@message{"target":"message"}
+	Тоннель нашли,
+	Саймона убили,
+	меня заперли здесь —
+
+@@message{"target":"message"}
+	тогда я проиграл всё
+	и умер.
+
+@@message{"target":"message"}
+	 — Тогда. Надо думать
+	только о том, как провести
+	выигрышные карты.
+
+@@message{"target":"message"}
+	Если проиграю
+	и потеряю всё…… это.
+
+@@message{"target":"message"}
+	……Только вернёт меня
+	в ту же яму.
+
+@@message{"target":"message"}
+	 — Тогда моя нынешняя
+	игра — вся.
+	 — Да.
+
+@@message{"target":"message"}
+	 — Каждая карта — выигрыш,
+	что вылезает
+	из свиного проигрыша.
+
+@@message{"target":"message"}
+	 — Ну что ж
+
+@@se{"playCount":0,"ambient":false,"id":"Set_Cap","volume":1,"file":"SE_Apparel_0006.mp3"}
+	Я глубоко натягиваю
+	фуражку, заталкивая
+	волосы — и прячу глаза
+
+@@message{"target":"message"}
+	под козырьком. И снова
+	смотрю на часы……
+
+@@se{"playCount":0,"ambient":false,"id":"Switch04","volume":1,"file":"SE_Facilities_0011.mp3"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"target":"EFF2","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_01_black_filter.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":250,"volume":0,"target":"Switch04"}
+@@soundfade{"time":500,"volume":0,"target":"Set_Cap"}
+//;SE:スチールの扉、わずかに開く
+@@message{"target":"message"}
+	Другой рукой чуть
+	приоткрываю дверь
+	мертвецкой.
+
+@@message{"target":"message"}
+	……В коридоре —
+	под тусклым потолочным
+	светом — никого.
+
+//;SE:スチールの扉、わずかに開く
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	Я скользну в коридор……
+	Быстро бросаю взгляд,
+	проверяю даль и близь
+
+@@message{"target":"message"}
+	прохода. — Хорошо.
+	Шагов не слышно.
+
+@@message{"target":"message"}
+	И тут замечаю — ключ,
+	что надзиратель вставил,
+	так и торчит в замке
+
+@@message{"target":"message"}
+	с этой стороны.
+
+//;SE:鍵を閉める
+
+@@se{"playCount":0,"ambient":false,"id":"Door_Lock","volume":1,"file":"SE_Misc_0020.mp3"}
+	Я запираю дверь —
+
+@@soundfade{"time":250,"volume":0,"target":"Door_Lock"}
+	и бросаю ключ в карман,
+	иду по коридору.
+	Сначала медленно,
+
+@@message{"target":"message"}
+	а потом……
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep2","volume":0.3,"file":"SE_Footstep_0026.mp3"}
+	всё быстрее. Спешу.
+	Мысли до жути ясные.
+	Что делать — уже сложено
+
+@@message{"target":"message"}
+	в голове.
+
+@@message{"faceFile":"01_fa_gian_3_5_0_0_6_0_0.png","label":"Джан","voiceFile":"gian_0622.mp3","target":"message"}
+	«…Начнём»
+
+@@soundfade{"time":1000,"volume":0,"target":"GianStep2"}
+@@soundfade{"volume":0,"time":1000}
+//;暗転
+// →[prison06_03Night03_baksi:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

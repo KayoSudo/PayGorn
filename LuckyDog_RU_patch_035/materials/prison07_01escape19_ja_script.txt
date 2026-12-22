@@ -1,0 +1,459 @@
+//シーンID[ prison07_01escape19 ]
+
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:刑務所/食堂（夜、煙）
+@@image{"file":"BG01_03_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@se{"playCount":0,"ambient":false,"id":"BaxyTeam_Attack02","volume":1,"file":"SE_Weapon_0033.mp3"}
+@@message{"faceFile":"","label":"囚人43","voiceFile":"","target":"message"}
+	「く……来る、なあ！　ひ、ひい……！」
+
+@@soundfade{"time":250,"volume":0,"target":"BaxyTeam_Attack02"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"26_fa_gonz_0_3_1_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0132.mp3","target":"message"}
+	「バッカやろお！　ビビってんな、殺すぞ！
+	　そこを塞げ、通すんじゃねえぞ！」
+
+@@message{"faceFile":"","label":"囚人43","voiceFile":"","target":"message"}
+	「む、無理だ、ボス、やつら！　あいつ……！！」
+
+@@sestop{}
+//;SE:崩れるバリケード
+@@se{"playCount":0,"ambient":false,"id":"Break_Barrier01","volume":0.65,"file":"SE_A5_07220_b.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"target":"message"}
+	何か、叫んで訴えようとした手下は――
+	背後から押され、崩れてきたバリケードの下敷きに
+	され……その上から、男たちの足で踏みつけられる。
+
+@@soundfade{"time":500,"volume":0,"target":"Break_Barrier01"}
+@@message{"faceFile":"26_fa_gonz_0_1_1_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0133.mp3","target":"message"}
+	「ク、ッ、うう……！？　クソッ」
+
+@@se{"playCount":0,"ambient":false,"id":"Step_Barrier01","volume":0.5,"file":"SE_A5_10317.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Attack01","volume":0.7,"file":"SE_Weapon_0033.mp3"}
+@@image{"file":"BG01_03_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_red_filter02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	一瞬のうちに作られた惨たらしい死体の上……
+	崩されたバリケードを踏み越えながら――
+
+@@soundfade{"time":500,"volume":0,"target":"BaxyTeam_Attack"}
+@@soundfade{"time":250,"volume":0,"target":"Step_Barrier01"}
+	悲鳴と、暴力の絶叫、そして肉と骨が砕ける、音。
+	その中で――
+
+@@se{"playCount":0,"ambient":false,"id":"Attack02","volume":0.7,"file":"SE_ld1_00083.mp3"}
+	迫り来る恐怖でガタガタ震えていたゴンザレスは――
+	ようやく、その手の中のピストルに、看守から奪った
+	拳銃の重さと固さに気がついた。
+
+@@soundfade{"time":250,"volume":0,"target":"Attack01"}
+@@soundfade{"time":250,"volume":0,"target":"Attack02"}
+//;SE:リボルバー　ハンマー
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG01_03_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"Gonz_SetGun01","volume":1,"file":"SE_Weapon_0042.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"26_fa_gonz_0_3_1_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0134.mp3","target":"message"}
+	「ファック！　ファーーック！
+	　くたばれ、この――」
+
+@@soundfade{"time":500,"volume":0,"target":"Gonz_SetGun01"}
+@@message{"target":"message"}
+	ゴンザレスが、自分の部下たちを叩き潰して進む敵
+	たちに――囚人服姿のギャングたちに銃口を向け、
+	引き金を絞った……とき。
+
+//message{"faceFile":"02_fa_baxy_bad2_0_1_2_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0137.mp3","target":"message"}
+//「――フン」
+
+//;SE:バクシーのショットガン捜査　ゴム引きから激発？
+//;SE:ショットガン発射　大きめ　ショッキングに
+//;SE:OOB着弾、砕ける肉と骨
+@@se{"playCount":0,"ambient":false,"id":"Baxy_Shotgun01","volume":1,"file":"SE_Weapon_0045.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni01_center.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Gonz_Hit01","volume":1,"file":"SE_ld1_00080.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"butubutu.png"}
+@@image{"file":"BG01_03_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1500,"volume":0,"target":"Baxy_Shotgun01"}
+@@soundfade{"time":1500,"volume":0,"target":"Gonz_Hit01"}
+	空気すら砕くような爆発――銃声が、響いた。
+
+//;↓ぎゃあ、すら出ない苦悶の雰囲気でお願いいたします
+@@se{"playCount":0,"ambient":false,"id":"Gonz_Down01","volume":1,"file":"SE_A5_10317.mp3"}
+@@message{"faceFile":"26_fa_gonz_0_3_1_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0135.mp3","target":"message"}
+	「ぐが……ッ！？　ギ、ギアアアア！！」
+
+@@soundfade{"time":500,"volume":0,"target":"Gonz_Down01"}
+@@message{"target":"message"}
+	その銃声は、ゴンザレスの手の拳銃からではなく、
+	彼が狙った方向から放たれた――
+	鹿撃ち弾の、散弾の炸裂した銃声だった。
+
+@@message{"faceFile":"26_fa_gonz_0_3_1_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0136.mp3","target":"message"}
+	「く……クッ、あああ！　うっ、ア、アア！！」
+
+@@message{"target":"message"}
+	ゴンザレスはその銃声で、車に轢かれでもしたように
+	身体を吹き飛ばされ、壁に叩きつけられ……。
+	そして、動かず、激痛しかない自分の右手を――
+
+//;SE:のたうちまわる　鮮血
+@@se{"playCount":2,"ambient":false,"id":"Gonz_Struggle01","volume":1,"file":"SE_LF_0015.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Gonz_Blood01","volume":0.6,"file":"SE_ld1_00083.mp3"}
+@@message{"faceFile":"26_fa_gonz_0_3_1_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0137.mp3","target":"message"}
+	「う、グ……！　ぐあ、ああ！　くそがあああ！」
+
+@@se{"playCount":0,"ambient":false,"id":"Gonz_Blood02","volume":1,"file":"SE_RBSE_1320.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical03_blood.png"}
+@@image{"file":"BG01_03_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"02_st_baxy_prison2_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+@@message{"target":"message"}
+	拳銃を握っていたはずの自分の右手は、肘のあたり
+	からズタボロの血まみれの布切れのようになって、
+	そこからボタボタと鮮血をあふれさせていた。
+
+@@message{"target":"message"}
+	恐怖と、激痛と――そして、襲ってきた絶望。
+	それらで目を血走らせた男が、その目を……。
+	――向ける。自分の方へ、進んでくる者たちへ。
+
+@@soundfade{"time":500,"volume":0,"target":"Gonz_Struggle01"}
+@@soundfade{"time":500,"volume":0,"target":"Gonz_Blood01"}
+@@soundfade{"time":500,"volume":0,"target":"Gonz_Blood02"}
+@@message{"faceFile":"26_fa_gonz_0_3_1_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0138.mp3","target":"message"}
+	「く、くああ……！　て、てめ……まさか――」
+
+//;SE:足音　～まずバクシーの手下たち
+//;SE:手下が止まってから、バクシーのみ前進など？
+@@message{"faceFile":"02_fa_baxy_bad2_0_9_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0138.mp3","target":"message"}
+	「ハ、ハハァ。
+	　――達者にしてたかあ、ヌケサク野郎ょお」
+
+//;SE:バクシー足音
+
+@@se{"playCount":0,"ambient":false,"id":"Baxy_Step01","volume":1,"file":"SE_Footstep_0013.mp3"}
+	バクシーは進み――
+	手にしていた鉄パイプの散弾銃から焼けた銃身を外し、
+	それを床に落とす。
+
+@@soundfade{"time":500,"volume":0,"target":"Baxy_Step01"}
+//;SE:鉄パイプ落下
+@@se{"playCount":0,"ambient":false,"id":"Pipe_Down01","volume":0.5,"file":"SE_B3_01040.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@image{"file":"02_st_baxy_prison2_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_9_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0139.mp3","target":"message"}
+	「オウオウ、痛そーだなあ、おい。ハハァざまあ」
+
+@@soundfade{"time":500,"volume":0,"target":"Pipe_Down01"}
+@@message{"faceFile":"26_fa_gonz_0_3_1_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0139.mp3","target":"message"}
+	「て、てめ……！？　バク、シー……？
+	　てめえ、いったい――
+	　……ツ、ぐう……！　てめ、アタマが……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_0_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0140.mp3","target":"message"}
+	「――悪ぃなあ。右手、ふっ飛ばしちまってよ。
+	　まあ違う手でやるオナニーもオツでいいもんだぜ」
+
+@@message{"faceFile":"26_fa_gonz_0_2_1_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0140.mp3","target":"message"}
+	「……っ、づ！　ぅ、ぐうう……！
+	　ま、まさか、まさかてめえ――
+	　ハナッからここに――おれ、を……？」
+
+@@message{"target":"message"}
+	呻くようなゴンザレスの声に……。
+	だがバクシーは答えず、首をゴキンと鳴らしてから
+	散弾銃に新しい鉄パイプの銃身をねじ込む。
+
+@@message{"target":"message"}
+	そして、
+
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「ボス、ここにいた木っ端どもは全部、潰しましたぜ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_9_4_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0141.mp3","target":"message"}
+	「おう。――ヒャハ、ハァ。
+	　ゴンザレス、てめーの可愛いかわいい手下どもは
+	　弱ぇなあ、おい。そんなんで……」
+
+@@message{"faceFile":"26_fa_gonz_0_2_1_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0141.mp3","target":"message"}
+	「ぐ……！？　ぐ、ぅ、ううう……！」
+
+@@message{"target":"message"}
+	バクシーは背中に部下の報告を聞き――
+	鉄パイプの散弾銃を腰にさすと、代わりにそこにあった
+	血まみれの棒をつかむ。
+
+@@se{"playCount":0,"ambient":false,"id":"Makana_Blood01","volume":1,"file":"SE_Eros_0029.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical03_blood.png"}
+@@image{"file":"BG01_03_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"02_st_baxy_prison2_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical03_blood.png"}
+@@soundfade{"time":1000,"volume":0,"target":"Makana_Blood01"}
+@@message{"target":"message"}
+	無数のガラス片を埋めた、棍棒。
+	裂かれた繊維と粘った血糊をこびりつかせた人喰い
+	獣の歯列のようなそれが、ゴンザレスの目に映る。
+
+@@message{"faceFile":"26_fa_gonz_0_3_1_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0142.mp3","target":"message"}
+	「て、てめえ……！　ハメ、やがったなあ……！？
+	　キチガイの……フリをして……く、クソッ！
+	　て、てめえ！　バクシー……！」
+
+@@message{"target":"message"}
+	鮮血をぼたぼたあふれさせている腕をどうすることも
+	できないまま、それでもゴンザレスが憎悪の呻きを上
+	げる――が、
+
+//;SE:アゴを蹴りあげる
+@@se{"playCount":0,"ambient":false,"id":"Baxy_Kick01","volume":0.75,"file":"SE_Action_0007.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"Gonz_DMG01","volume":1,"file":"SE_ld1_00261.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG01_03_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"26_fa_gonz_0_3_1_1_1.png","label":"ゴンザレス","voiceFile":"gonz_0143.mp3","target":"message"}
+	「グ、グガハァ！」
+
+@@soundfade{"time":500,"volume":0,"target":"Baxy_Kick01"}
+@@soundfade{"time":500,"volume":0,"target":"Gonz_DMG01"}
+@@image{"file":"02_st_baxy_prison2_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_5_3_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0142.mp3","target":"message"}
+	「何言ってんだてめえ。
+	　シャバにいる頃から、この知性あふれる頭脳派の
+	　俺様のことをキチガイ気違いって馬鹿にしてたろ」
+
+@@message{"faceFile":"26_fa_gonz_0_2_1_2_1.png","label":"ゴンザレス","voiceFile":"gonz_0144.mp3","target":"message"}
+	「ぐ、ぅ、うう……！
+	　や、やめ……たす、け――」
+
+@@message{"faceFile":"","label":"囚人Ｃ","voiceFile":"","target":"message"}
+	「……兄貴、むこうの火の手が下火になってます。
+	　そろそろ、看守と兵隊どもが――」
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_5_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0143.mp3","target":"message"}
+	「わーってらあ。――すぐ済む、さぁ。
+	　なあ、ゴンザレス」
+
+@@se{"playCount":0,"ambient":false,"id":"Baxy_Squat01","volume":1,"file":"SE_LF_0013.mp3"}
+@@image{"file":"BG01_03_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"gradation_01_rev.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@message{"target":"message"}
+	バクシーは死体の血脂で赤く汚れた棍棒をブラブラと
+	揺らしながら、壁に背を付けてへたり込んだ男、右腕
+	をミンチに潰されたゴンザレスの上に、屈み込む。
+
+@@soundfade{"time":500,"volume":0,"target":"Baxy_Squat01"}
+//;↓時間がたって、ショックより傷の痛みが増大
+@@message{"faceFile":"26_fa_gonz_0_3_1_2_1.png","label":"ゴンザレス","voiceFile":"gonz_0145.mp3","target":"message"}
+	「ぐ、ぅう……！　いて、痛え……！　ええ！！
+	　た……たのむ、たのむ……。
+	　バク、シー、なあ、たのむ……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_5_2_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0144.mp3","target":"message"}
+	「ンン？　たのむ、だあ？
+	　ああ、そりゃあ丁度良かったなあ、おい。
+	　――こっちもよぉ、アンタにハナシがあってなあ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_0_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0145.mp3","target":"message"}
+	「そのために、わざわざ。なぁ？
+	　――手っ取り早くすまそうや、ン？」
+
+@@message{"faceFile":"26_fa_gonz_0_2_1_2_1.png","label":"ゴンザレス","voiceFile":"gonz_0146.mp3","target":"message"}
+	「……わ、わか……った――
+	　たのむ、たすけて……くれ。
+	　わかった、アレ、は……渡す、渡すから……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_9_0_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0146.mp3","target":"message"}
+	「ン？　アレ、ぇ？　まァやだおゲレツぅ。
+	　――おう、そうそう。アレよ、あれ。
+	　どうせ、後生大事に持ってやがんだろ。ン？」
+
+@@message{"faceFile":"26_fa_gonz_0_3_1_2_1.png","label":"ゴンザレス","voiceFile":"gonz_0147.mp3","target":"message"}
+	「そ、そう、だ……！　う、ぅうう、ああ！
+	　……い、いてえ……頼む、血を……。
+	　たのむ、ブツは――あの帳簿は、渡す、だから」
+
+//;↓急に素に戻る
+@@message{"faceFile":"02_fa_baxy_bad2_0_1_2_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0147.mp3","target":"message"}
+	「うちの組から持ちだした、裏帳簿、だな。
+	　――どこにある」
+
+//;↓助かるかも……
+@@message{"faceFile":"26_fa_gonz_0_0_1_2_1.png","label":"ゴンザレス","voiceFile":"gonz_0148.mp3","target":"message"}
+	「た……助けて、くれる……な？
+	　渡したら、俺を殺さねえ……な、なあ？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_11_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0148.mp3","target":"message"}
+	「――ああ。
+	　生かしといてやるぜ、本当だ。
+	　あの帳簿さえ取り戻しゃあ……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_1_2_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0149.mp3","target":"message"}
+	「てめえみたいな木っ端、どうだっていい。
+	　――うちのおやじから受けてた命令は、てめえが
+	　持ちだした帳簿を取り戻す、それだけだ」
+
+@@message{"faceFile":"26_fa_gonz_0_2_1_2_1.png","label":"ゴンザレス","voiceFile":"gonz_0149.mp3","target":"message"}
+	「ほ、本当、だな……？　ぐ、うう……。
+	　……ち、帳簿は……う、ぁあ！
+	　こ、ここだ、シャツの、下……」
+
+@@se{"playCount":0,"ambient":false,"id":"Gonz_Search01","volume":1,"file":"SE_Apparel_0006.mp3"}
+	ゴンザレスは、千切れてしまった右腕を動かそうとし
+	て激痛に呻き――
+	そして、震える左手で上着の胸元を探る。
+
+@@soundfade{"time":500,"volume":0,"target":"Gonz_Search01"}
+@@message{"faceFile":"26_fa_gonz_0_2_0_2_1.png","label":"ゴンザレス","voiceFile":"gonz_0150.mp3","target":"message"}
+	「シャツの下に、ケースに入れて……。
+	　バンドで、留めて、ある。
+	　……わ、渡す、そいつは渡すから――」
+
+@@message{"faceFile":"26_fa_gonz_0_2_1_2_1.png","label":"ゴンザレス","voiceFile":"gonz_0151.mp3","target":"message"}
+	「……た、たのむ……先に、血を……。
+	　この血を止めてく――」
+
+@@message{"target":"message"}
+	ゴンザレスがそこまで言った時だった。
+
+//;SE:攻撃　風切から布が裂ける
+@@se{"playCount":0,"ambient":false,"id":"Baxy_Swing01","volume":1,"file":"SE_Action_0030.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"knife_R_a.png"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"knife_R_a.png"}
+@@se{"playCount":0,"ambient":false,"id":"Gonz_BreakCloth01","volume":1,"file":"SE_Apparel_0010.mp3"}
+@@message{"faceFile":"26_fa_gonz_0_3_1_2_1.png","label":"ゴンザレス","voiceFile":"gonz_0152.mp3","target":"message"}
+	「ヒッ、つ、ぅ！？　な、なにしやが……」
+
+@@soundfade{"time":500,"volume":0,"target":"Baxy_Swing01"}
+@@soundfade{"time":500,"volume":0,"target":"Gonz_BreakCloth01"}
+	バクシーの手が、何の前触れもなく――疾った。
+	その手に握られていた棍棒は、その加速だけで
+	ゴンザレスの胸元を……。
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_0_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0150.mp3","target":"message"}
+	「ホウ、ホウ。ハハァ。
+	　――ほんとうにありゃあがる。
+	　いい子だ、ハゲのコーヒー豆野郎にしちゃあ、な」
+
+@@message{"target":"message"}
+	切り裂かれたゴンザレスの上着から、彼がこれまで
+	自分の生命よりも大事に隠し持っていた“もの”が。
+	帳簿を収めた、革のケースとバンドが覗いていた。
+
+//;↓激痛と出血でパニックに
+@@message{"faceFile":"26_fa_gonz_0_3_1_2_1.png","label":"ゴンザレス","voiceFile":"gonz_0153.mp3","target":"message"}
+	「ほ……本当だっ、ここにある……！
+	　だから……あ、アア、たのむ、たの――」
+
+//;SE:攻撃　風切から肉が裂ける
+//;↓最後、肺から空気が漏れて風が鳴るっぽい感じでおねがいいたします
+@@se{"playCount":0,"ambient":false,"id":"MakanaSwing01","volume":1,"file":"SE_ld1_00084.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal06_nlp.png"}
+@@se{"playCount":0,"ambient":false,"id":"MakanaHit01","volume":0.7,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"BG01_03_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal06_nlp.png"}
+@@message{"label":"ゴンザレス","voiceFile":"gonz_0154.mp3","target":"message"}
+	「……ンぬ、ッ！！　ぐは！　ヒュ……！！」
+
+@@soundfade{"time":500,"volume":0,"target":"MakanaSwing01"}
+@@soundfade{"time":500,"volume":0,"target":"MakanaHit01"}
+@@se{"playCount":0,"ambient":false,"id":"MakanaSwing02","volume":1,"file":"SE_ld1_00084.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal05_nlp.png"}
+@@se{"playCount":0,"ambient":false,"id":"MakanaHit02","volume":0.7,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"BG01_03_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal05_nlp.png"}
+	――再び。
+	今度は逆方向に、バクシーの手の凶器が走った。
+	その切っ先がえぐっていった場所には……。
+
+@@soundfade{"time":500,"volume":0,"target":"MakanaSwing02"}
+@@soundfade{"time":500,"volume":0,"target":"MakanaHit02"}
+@@image{"file":"BG01_03_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical03_blood.png"}
+@@message{"faceFile":"02_fa_baxy_bad2_0_1_4_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0151.mp3","target":"message"}
+	「フン」
+
+@@message{"target":"message"}
+	棍棒に植えられたガラスの刃は、汗にまみれて震えて
+	いたゴンザレスの首を――首の皮、そして……。
+	膨らんでいた喉、気管をずたずたに引き裂いていた。
+
+@@message{"label":"ゴンザレス","voiceFile":"gonz_0155.mp3","target":"message"}
+	「……ヒ、ぐっ！！　ウ、ヒュ……ッ！！」
+
+@@message{"target":"message"}
+	その、新たな激痛と、新手の恐怖と、絶望――
+	ゴンザレスの残っていた左手が暴れ、のたうつ。
+	だが……それよりも疾く、バクシーの手が。
+
+@@se{"playCount":0,"ambient":false,"id":"Gonz_Blood03","volume":1,"file":"SE_A5_13410.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;↓裂かれた喉を捕まれ
+@@screeneffect{"y":15,"type":"star","time":150,"x":15}
+@@message{"label":"ゴンザレス","voiceFile":"gonz_0156.mp3","target":"message"}
+	「グッ！？　ぐあ、ああ！！」
+
+@@soundfade{"time":500,"volume":0,"target":"Gonz_Blood03"}
+@@screeneffect{"y":15,"type":"star","time":150,"x":15}
+//02_fa_baxy_bad2_0_10_5_3_0_0_0_0.png
+@@message{"label":"バクシー","voiceFile":"baxy_0152.mp3","target":"message"}
+	「ハッ、ハァ。
+	　――すぐには、死なせねえ。約束だからな！
+	　ハハァ、ハァーーーッ！！」
+
+@@message{"target":"message"}
+	バクシーの声が、怪鳥がわめいたような哄笑に変わり、
+	そして……。
+	その狂気の笑いの内に、
+
+@@se{"playCount":0,"ambient":false,"id":"Gonz_Blood04","volume":1,"file":"SE_A5_13415.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"butubutu.png"}
+//;SE:スプラッタな肉と軟骨の破壊
+//;演出　～画面をブラックアウト、場面転換に合わせ
+//;↓最後の悲鳴、喉笛を引きずり出されます…
+//;口から声、というより空気が血でゴボゴボいってるような
+//;スプラッタなラストでお願いいたします……。
+@@message{"label":"ゴンザレス","voiceFile":"gonz_0157.mp3","target":"message"}
+	「グバァ……！！　ご、ゴガハァアアア…………！！」
+
+@@soundfade{"time":500,"volume":0,"target":"Gonz_Blood04"}
+//;※　バクシー、ゴンザレスを処刑　ここまで
+// →[prison07_01escape20:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

@@ -1,0 +1,167 @@
+//シーンID[ prison03_02PM01_intro01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;画面・演出は共通ルートから引き続き
+//;背景:刑務所/木工作業場（昼）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	積み上げられた木材の山、山、山。
+	それが作る通り道のどん詰まりに、その場所はあった。
+	木材と、ムショの外壁で囲われた小さな空き地。
+
+@@message{"target":"message"}
+	ここ数日は、作業する囚人どもの青空便所に使われて
+	た実にファッキンな場所だったが――
+	今の俺達にはおあつらえむきの密室だった。
+
+@@message{"target":"message"}
+	俺は、通路のあたりでさっそく見張りの任務について
+	いるＣＲ：５の囚人たちに目配せして、進む。
+	さらに、その奥……。
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+//;幹部たち登場　ベルナルド　ルキーノ　イヴァン
+
+@@sound{"volume":0,"file":"BGM_03.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"pattern":"amf03_slant02_rt.png"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"target":"image1","flipX":false,"x":280}
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"flipX":false,"target":"image4"}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image3","flipX":false,"x":1020}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	いたいた。幹部様たちがおそろいだ。
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_4_0_0_0.png","label":"ジャン","voiceFile":"gian_0297.mp3","target":"message"}
+	「すまねえ、手間取っちまった」
+
+//;↓かなり弱っている雰囲気でお願いいたします
+//;～　よくやった、といってやりたいけどそれも途中で止まる
+@@message{"faceFile":"03_fa_bernardo_2_0_0_0_1_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0088.mp3","target":"message"}
+	「あ、ああ……。ジャン、おまえ――」
+
+@@message{"target":"message"}
+	俺は、なんだか久々に会うような感じのベルナルド、
+	そしてルキーノとイヴァンにペコ、と頭を下げる。
+	ションベンの臭いがする、汚い泥の中を進み、
+
+@@message{"faceFile":"01_fa_gian_1_0_0_1_1_0_0.png","label":"ジャン","voiceFile":"gian_0298.mp3","target":"message"}
+	「それで――
+	　こいつは、幹部会議ってやつ……なのかな？
+	　俺は、どうする？　この場にいてもいいのか」
+
+@@message{"target":"message"}
+	いちおう、立場上それだけは聞いておく。
+	その俺の問いに、
+
+//;↓不測の事態で静かにパニックに。
+//;少し支離滅裂な雰囲気
+@@message{"faceFile":"03_fa_bernardo_2_0_1_1_5_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0089.mp3","target":"message"}
+	「……あ、ああ。……。……い、いや。
+	　ジャンも、この場にいてくれ。
+	　本来は、その……お前の、ことだったんだ……」
+
+@@message{"target":"message"}
+	ベルナルドは、顔の半分にだけ貼りつけたような笑み
+	を無理やり浮かべて、そう言い……。
+	なんというか、らしくなくて。こっちが不安になる。
+
+//;↓ルキーノとイヴァン、計画は失敗と思い込んで
+//;少し焦り、不機嫌な雰囲気
+@@message{"faceFile":"04_fa_luchino_4_0_0_0_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0070.mp3","target":"message"}
+	「まあ、この場所を無理やりもぎ取ったのもそいつだ。
+	　ここにいさせて構わんだろう。
+	　それより……どうする気だ、ベルナルド？」
+
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"target":"image3","flipX":false,"x":1020}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_2_0_5_0_0_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0085.mp3","target":"message"}
+	「派手にやり過ぎなんだよ、このタコ……！
+	　すぐにＧＤの連中が嗅ぎまわりに来るぜ。
+	　時間ねえぞ、ハナシあんならさっさとしてくれや」
+
+@@message{"target":"message"}
+	ルキーノもイヴァンも、ベルナルドと合流できて――
+	……ホッとしたとか、そういうのではなかった。
+	……どっちかというと、誰か殴りたい、そんな顔の二人。
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image3","flipX":false,"x":1020}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"03_fa_bernardo_4_0_3_3_1_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0090.mp3","target":"message"}
+	「……すまない……。
+	　本来なら――ほんとうは、今日ここで、簡易的では
+	　あるが儀式を行なって、ジャン、お前を……」
+
+@@message{"target":"message"}
+	不健康な汗がにじんでいるベルナルドの顔が、俺のほ
+	うを見て……何か言おうとして、唇が動き、そして。
+	……止まってしまう。……なんだ、なんだよ……？
+
+@@message{"faceFile":"04_fa_luchino_2_0_5_0_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0071.mp3","target":"message"}
+	「……ボスからの指令が届かなかった――
+	　そいつは、確定なのか？　ベルナルド」
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_2_4_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0091.mp3","target":"message"}
+	「そう、だ……。遅れているのでも、ない。
+	　遅れる場合は、その連絡があるはずだが……
+	　なにも、ない。……連絡自体が途絶えた――」
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	指令……その言葉に心臓が、胸が嫌な感じで騒ぎ始める。
+	アレ、じゃないのか……？
+	ベルナルドが以前に匂わせていた――
+
+@@message{"target":"message"}
+	まだ推測でしかないが、幹部サマ達じゃ出来ない……
+	俺にしか出来ない――
+
+@@message{"target":"message"}
+	金魚みたいに浅く吸っていた息を、深く吸い込み――
+	一旦、頭を無理やりクリアにする。
+
+@@message{"target":"message"}
+	だが……さっきベルナルドは儀式、とも言った。
+	儀式ってなんだ――？
+	一体何の――……？
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"eraser.png"}
+@@image{"target":"EFF2","alpha":0.5,"y":-14,"flipX":false,"file":"eraser.png"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_4_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0299.mp3","target":"message"}
+	「……。ん……？」
+
+@@message{"target":"message"}
+	俺の視野に、フッっと――影が揺れて、現れた。
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@wait{"force":false,"time":500}
+//;ジュリオ登場
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"01_fa_gian_2_0_1_1_5_1_0.png","label":"ジャン","voiceFile":"gian_0300.mp3","target":"message"}
+	「う、うおっ！？　あ……あ、あんた、その」
+
+//;↓ジャンに言っています
+@@message{"faceFile":"05_fa_giulio_2_0_1_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0061.mp3","target":"message"}
+	「すみ……ません、来るのが、おそくなりました」
+
+@@message{"target":"message"}
+	いきなり、本当にいきなりだった。
+	空から落っこちてきた、というか、まばたきしたら
+	いきなりそこに居た……そうとしか、思えない。
+
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[prison03_02PM01_intro02_01_giulio:＜P_Giulio_01 == ON＞]
+// →[prison03_02PM01_intro02_02_nogiulio:＜P_Giulio_01 == OFF＞]
+@@sestop{}
+// END

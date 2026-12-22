@@ -1,0 +1,137 @@
+//シーンID[ rockwell03_03dianapalace09_b01_b02 ]
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@image{"file":"BG02_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"dice","volume":1,"file":"SE_B9_11169.mp3"}
+@@wait{"force":false,"time":400}
+@@se{"playCount":0,"ambient":false,"id":"dice2","volume":1,"file":"SE_B9_11169.mp3"}
+	俺が赤いダイスのまま、投げると――
+	シカゴ野郎はせこく、手でつまむように持ったダイス
+	をテーブルに軽く放る。……ガキのするようなサマだ。
+
+@@message{"target":"message"}
+	そして――
+
+@@soundfade{"volume":0,"target":"dice2"}
+@@soundfade{"volume":0,"target":"dice"}
+	そのまま落ちるはずの、シカゴ野郎のサイコロは。
+	――落ちたところにあった、奴が吐いた汚えツバにひっ
+	かかって……片方だけ、そこで止まる。
+
+@@message{"faceFile":"31_fa_magro_0_2_3_1_1.png","label":"マーグロ","voiceFile":"magro_0072.mp3","target":"message"}
+	「……！　な……しまっ……」
+
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0833.mp3","target":"message"}
+	「１１。そっちは――５か」
+
+@@params{"randomFlg":false,"parameter":{"Memo_Rockwell_Count_CR5_rockwell03_03dianapalace09_b01_b02":"‐“11”"},"global":false}
+// ▼ラッキー値変動
+@@params{"randomFlg":false,"parameter":{"LuckyPoint":"+55"},"global":false}
+@@call{"clearAfter":false,"id":"__LuckyProcess"}
+
+@@message{"faceFile":"31_fa_magro_0_2_2_2_1.png","label":"マーグロ","voiceFile":"magro_0073.mp3","target":"message"}
+	「ぐ……！！　ふ、ふざけやがってえええ！」
+
+//;SE:テーブルをけとばす　木がボキリ
+
+@@se{"playCount":0,"ambient":false,"id":"wood","volume":1,"file":"SE_392.mp3"}
+@@soundfade{"time":750,"volume":0,"target":"wood"}
+@@se{"playCount":0,"ambient":false,"id":"keri","volume":1,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	シカゴ野郎は、テーブルをひどく蹴飛ばすと――
+
+@@message{"faceFile":"31_fa_magro_0_2_3_2_1.png","label":"マーグロ","voiceFile":"magro_0074.mp3","target":"message"}
+	「そうかよ……！　そうかい、この野郎！
+	　何がラッキードッグだ、この――
+	　梅毒持ちのイカサマ腐れホモ野郎！　が！！」
+
+@@message{"target":"message"}
+	シカゴ野郎は、思いつく限りの罵声を吐き――
+	その語彙が早々に尽きると、またテーブルを蹴る。
+	そして……
+
+@@soundfade{"volume":0,"target":"keri"}
+@@message{"faceFile":"31_fa_magro_0_3_1_2_1.png","label":"マーグロ","voiceFile":"magro_0075.mp3","target":"message"}
+	「ふ、フー……ッ！　くそが……！
+	　勝負だ、クソが。
+	　だったら――」
+
+@@message{"target":"message"}
+	そいつは、テーブルの上に持ったサイコロを――
+
+@@se{"playCount":0,"ambient":false,"id":"don","volume":0.55,"file":"SE_ld1_00072.mp3"}
+	ドン！と並べて、置いた。
+	――それは、奴が見て並べたとおり。
+	６の目がふたつ、ゾロで１２が置かれていた。
+
+@@message{"faceFile":"31_fa_magro_0_0_2_2_0.png","label":"マーグロ","voiceFile":"magro_0076.mp3","target":"message"}
+	「ヒャ……は！　ハハハァ！　どうだ！？
+	　こいつが俺の出目さあ！
+	　文句があるかよ、ラッキードッグ！？」
+
+
+@@soundfade{"volume":0,"target":"don"}
+	……
+
+@@message{"faceFile":"31_fa_magro_0_2_1_2_0.png","label":"マーグロ","voiceFile":"magro_0077.mp3","target":"message"}
+	「無視か？　すかしてんじゃねえぞ、このガキ！
+	　そういうこったよ！
+	　てめえは、振ってこれより大きな目が出ねえとな！」
+
+@@message{"faceFile":"31_fa_magro_0_0_3_2_0.png","label":"マーグロ","voiceFile":"magro_0078.mp3","target":"message"}
+	「――負けだよ、てめえの負けだラッキードッグ！！」
+
+@@params{"randomFlg":false,"parameter":{"Memo_Rockwell_Flag_P_Dice_01_rockwell03_03dianapalace09_b01_b02":"‐LUCKYDOG_1"},"global":false}
+
+@@message{"target":"message"}
+	無言で、俺はテーブルに自分の赤いサイコロを戻して、
+	置く――
+	その俺に……
+
+//;SE:どすどす足音
+
+@@se{"playCount":0,"ambient":false,"id":"step","volume":1,"file":"SE_S181-36.mp3"}
+	テーブルを回ってきたシカゴ野郎が――
+	俺のシャツの襟首をつかんで、殴るようにして俺を引
+	きずり立たせた。
+
+@@soundfade{"volume":0,"target":"step"}
+@@se{"playCount":0,"ambient":false,"id":"hippari","volume":1,"file":"SE_LF_0013.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	……うぜえ野郎だ…………
+
+@@message{"target":"message"}
+	……最初からこうしろよ……クソが――
+
+@@message{"faceFile":"","label":"シカゴマフィア１","voiceFile":"","target":"message"}
+	「あ、兄貴……？」
+
+@@soundfade{"volume":0,"target":"hippari"}
+@@message{"faceFile":"31_fa_magro_0_0_0_1_0.png","label":"マーグロ","voiceFile":"magro_0079.mp3","target":"message"}
+	「てめえの負けだ、デイバンのホモドッグ！！
+	　――さあて。
+	　最後に、もう一勝負させてやるぜ！」
+
+//;SE:倒す
+//;流用:殴られる声
+
+@@image{"file":"gradation_01_rev.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"tataki","volume":1,"file":"SE_A1_07132.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	俺は、シカゴ野郎に捕まえられたまま――
+	カードテーブルの上に、顔を叩きつけられる。
+	鼻と歯が折れるギリギリで、顔を背けた俺は……
+
+@@soundfade{"volume":0,"target":"tataki"}
+@@message{"faceFile":"01_fa_gian_bad1_1_2_3_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0834.mp3","target":"message"}
+	「ぐ……。……で、なにをやるんだって――」
+
+@@message{"faceFile":"31_fa_magro_0_0_0_1_0.png","label":"マーグロ","voiceFile":"magro_0080.mp3","target":"message"}
+	「最後はこいつだよ、クソッタレが！」
+
+@@sestop{}
+//;※合流ここから
+// →[rockwell03_03dianapalace10:]
+// END

@@ -1,0 +1,111 @@
+//シーンID[ as01_bernardo_034 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景　電話部屋
+//;ＳＥ　電話リンリン
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3"}
+@@image{"file":"BG03_18_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":1500,"volume":0.5,"target":"Phone_Bell1"}
+	俺は臨時の電話の王様として、いくつもの電話を駆使
+	し、かつてのベルナルドのように、市街に指示を飛ば
+	しまくった。
+
+@@message{"target":"message"}
+	その先は、ジャンマルコ仕切りの悪童と、浮浪者達。
+	ＣＲ：５のタトゥーは間違っても入っていない、ドブ
+	ネズミの傭兵達だ。
+
+@@message{"target":"message"}
+	……電話の王様駆け出しの俺には、お似合いの部下た
+	ち……かな？
+
+//;ＳＥ　電話リン
+//;ＳＥ　電話を取る
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki1","volume":1,"file":"SE_A6_14393.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki1"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"01_fa_gian_3_2_0_0_4_0_0.png","label":"ジャン","voiceFile":"gian_3131.mp3","target":"message"}
+	「──よし、ご苦労だった！　すぐ移動しろ。
+	　次は、ペンギン通りで暴れてる奴らがいる、近くで
+	　３番隊と合流して、やってくれ」
+
+//;ＳＥ　電話を切る
+
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki_Oku1"}
+	ベルナルドみたくスマートにはいかないが、俺も今は
+	指揮官だ──情報戦争の。
+
+//;ＳＥ　電話リン
+//;ＳＥ　電話を取る
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell2","volume":1,"file":"SE_Electric_0013.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell2"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki2","volume":1,"file":"SE_A6_14393.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"Juwaki2"}
+//;表記:以上、読み:オーバー
+@@message{"faceFile":"01_fa_gian_3_2_3_0_4_0_0.png","label":"ジャン","voiceFile":"gian_3132.mp3","target":"message"}
+	「──そうか、そのキャデラックを追いかけて、チャ
+	　ンスを狙うんだ。どこかの店に入ったら、いつでも
+	　連絡を寄越せ。以上」
+
+//;ＳＥ　電話を切る
+
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_Oku2","volume":1,"file":"SE_Electric_0015.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki_Oku2"}
+	あのＧＤとの抗争と比べれば、敵の数も、部下の数も
+	少ない。──だから、なんとかなっている。
+
+//;ＳＥ　電話リン
+//;ＳＥ　電話を取る
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell3","volume":1,"file":"SE_Electric_0013.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell3"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki3","volume":1,"file":"SE_A6_14393.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki3"}
+@@message{"faceFile":"01_fa_gian_3_2_6_0_5_0_0.png","label":"ジャン","voiceFile":"gian_3133.mp3","target":"message"}
+	「──駄目だ、深追いは絶対するな！
+	　そのブロックは捨てろ、後でオトナを、浮浪者達を
+	　行かせる！」
+
+//;ＳＥ　電話を切る
+
+@@se{"playCount":0,"ambient":false,"id":"juwaki_oku3","volume":1,"file":"SE_Electric_0015.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"juwaki_oku3"}
+	奇襲の成功率は、１００％に近かった。
+	だが、その後の追撃と包囲が難しいことがネックだっ
+	た。
+
+@@message{"target":"message"}
+	無茶をさせて、ジャンマルコ達を死なせたくない。
+	まだ、ガキばかりなんだ……。
+
+@@message{"faceFile":"01_fa_gian_4_2_4_0_4_0_0_0.png","label":"ジャン","voiceFile":"gian_3134.mp3","target":"message"}
+	「せめて、兵隊が使えたらな……」
+
+@@message{"target":"message"}
+	グッと唾を飲み込み、耐える。
+	それをやったら、機会を伺ってる敵と裏切り者の思う
+	壺なのは、重々分かってる――。
+
+// →[as01_bernardo_035:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

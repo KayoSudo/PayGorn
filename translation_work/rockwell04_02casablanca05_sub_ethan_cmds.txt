@@ -1,0 +1,71 @@
+//シーンID[ rockwell04_02casablanca05_sub_ethan ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;※追加案　イーサンの追憶シーンです
+//;～ジャンを案じ、その行く末に苦悩するイーサン。
+//;バクシーが監獄編冒頭で奪い、イーサンに送ったＣＲ：５の秘密文書、
+//;アレッサンドロからの指令書を見ているシーンです。
+//;～翌日の、イーサンの置き手紙と拳銃の前振りシーンです
+//;背景:ロックウェル/運河付近（夜）
+// ▼BG：画像コマンド
+@@sound{"volume":1,"file":"BGM_17.mp3"}
+@@image{"file":"BG02_11_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf05_circle01.png"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+//;背景:ロックウェル/GD本部/イーサンの部屋（夜、照明）
+// ▼BG：画像コマンド
+@@image{"file":"BG02_15_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+
+@@se{"playCount":0,"ambient":false,"id":"paper","volume":1,"file":"SE_A6_17470_a.mp3"}
+
+@@soundfade{"volume":0,"target":"paper"}
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0124.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+//;※　監獄編　冒頭の指令書の内容リピート
+//;SE:手紙をたたむ
+
+@@message{"target":"message"}
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0125.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0126.mp3","target":"message"}
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0127.mp3","target":"message"}
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0128.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+@@image{"file":"BG02_15_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"volume":0,"time":1500}
+//;フェードアウト
+//;このシーン　ここまでです
+// →[rockwell04_02casablanca06_01:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@soundfade{"volume":0,"time":0}
+@@wait{"force":false,"time":2000}
+@@sestop{}
+// END

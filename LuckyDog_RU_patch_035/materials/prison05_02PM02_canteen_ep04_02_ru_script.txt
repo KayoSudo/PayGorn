@@ -1,0 +1,437 @@
+//シーンID[ prison05_02PM02_canteen_ep04_02 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:刑務所/面会室（昼）
+// ▼BG：画像コマンド
+@@sound{"volume":0,"file":"BGM_20.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;ホーマー登場
+//;↓部所違いの公務員に、らしからぬ越権行為で嫌がらせ受け中。
+//;マジメに我慢してますがピリピリの雰囲気でお願いいたします。
+@@message{"faceFile":"21_fa_homer_0_1_0_0_0.png","label":"Хомер","voiceFile":"homer_0001.mp3","target":"message"}
+	«…Вы! Вот вы, вы.
+	Что это значит?
+	Я уже сколько раз говорил…»
+
+@@message{"faceFile":"21_fa_homer_0_1_0_0_0.png","label":"Хомер","voiceFile":"homer_0002.mp3","target":"message"}
+	«Я пришёл по всем
+	правилам — вот бумаги!
+	И это… что это такое?»
+
+@@layervisible{"visible":false,"id":"message"}
+//;SE:テーブル　軽めにドン
+//;↓あー、こいつめんどくせー風味で。でも罵倒はできない相手。
+@@se{"playCount":0,"ambient":false,"id":"Homer_Attack01","volume":0.65,"file":"SE_ld1_00072.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«Не знаем. Нам велено
+	до времени охранять
+	эту комнату — и всё».
+
+@@soundfade{"time":250,"volume":0,"target":"Homer_Attack01"}
+//;↓ノーマンとグルで、面会の囚人来ない・横取りを知っています
+@@message{"label":"Надзиратель 9","target":"message"}
+	«И зэков развелось…
+	Одного из этих крыс
+	найти и привести —
+
+@@message{"label":"Надзиратель 9","target":"message"}
+	уже морока,
+	скажем так…»
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«Подождите ещё
+	немного. Правда,
+	комната через полчаса
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	закрывается — так
+	было запланировано».
+
+@@message{"faceFile":"21_fa_homer_0_1_0_0_0.png","label":"Хомер","voiceFile":"homer_0003.mp3","target":"message"}
+	«Что…! Так дело
+	не пойдёт!»
+
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«Да говорю же,
+	у нас запарка.
+	Ещё полчаса.
+
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	Почистите вон тот
+	стул, господин».
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«Капо мафии, говорите?
+	Ха-ха, они сейчас, небось,
+	дрожат с тараканами
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	по углам.
+	Так им и надо».
+
+//;ＢＯＩ＝ビーオーアイ
+@@message{"faceFile":"21_fa_homer_0_1_1_0_0.png","label":"Хомер","voiceFile":"homer_0004.mp3","target":"message"}
+	«…Кх…! Вы хотите
+	помешать расследованию
+	BOI? По какому праву…!»
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«Кто знает.
+	Мы люди маленькие».
+
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«…Тьфу, зануда».
+
+@@message{"target":"message"}
+	Надзиратели отвечают
+	с ленцой,
+	усмехаясь в нос —
+
+@@message{"target":"message"}
+	а в комнате один остался
+	мужчина в костюме.
+	Следователь Бюро,
+
+@@message{"target":"message"}
+	BOI, следователь класса
+	A-1 Министерства
+	юстиции — Хомер
+
+@@message{"target":"message"}
+	горел не гневом,
+	а праведным гневом.
+
+@@message{"target":"message"}
+	Очевидно… тюрьма
+	Мэдисон прогнила.
+	Попирая законы штата,
+
+@@message{"target":"message"}
+	федеральные и права
+	людей, тут истязают
+	заключённых,
+
+@@message{"target":"message"}
+	и беззаконие цветёт.
+
+@@message{"target":"message"}
+	К тому же это свидание
+	по всем правилам
+	Министерства юстиции,
+
+@@message{"target":"message"}
+	следствие через встречу
+	с заключённым,
+	тормозят какие-то
+
+@@message{"target":"message"}
+	надзиратели.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical03_blood.png"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"target":"image1","flipX":false,"x":800}
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"target":"image2","flipX":false,"x":400}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"target":"EFF1","alpha":0.6,"y":-14,"flipX":false,"file":"vignette_01.png"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	Договорённая встреча —
+	с капо итало-американской
+	преступной семьи,
+
+@@message{"target":"message"}
+	важные люди Коза Ностры:
+	Ортолани
+	и Грегоретти.
+
+// 追記処理
+@@message{"target":"message"}
+	Их обоих до сих пор
+	не привели — очевидная
+	халатность тюрьмы,
+
+@@message{"target":"message"}
+	нет, помеха…
+	……Но………
+
+@@layervisible{"visible":true,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":true,"time":500}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+//
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Он всё ещё следователь
+	Бюро с шатким
+	положением в правительстве.
+
+@@message{"target":"message"}
+	Пусть и начальник отдела,
+	в окружной тюрьме
+	Пенсильвании
+
+@@message{"target":"message"}
+	у него нет
+	почти никакой власти.
+
+@@message{"label":"Надзиратель 9","target":"message"}
+	«Что будем делать,
+	господин из надзора?
+	Можете и уехать,
+
+@@message{"label":"Надзиратель 9","target":"message"}
+	свернув встречу —
+	мы не против».
+
+@@message{"faceFile":"21_fa_homer_0_1_0_0_0.png","label":"Хомер","voiceFile":"homer_0005.mp3","target":"message"}
+	«Кх… ――Нет.
+	Я дождусь, как
+	и было условлено».
+
+@@message{"target":"message"}
+	На этот спокойный
+	голос —
+	двое надзирателей
+
+@@message{"target":"message"}
+	в комнате смачно,
+	нарочито
+	щёлкают языком.
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"Roid_Knock01","volume":1,"file":"SE_Facilities_0018.mp3"}
+@@wait{"force":false,"time":1000}
+//;SE:ノックの音　丁寧
+//;↓来ましたわぁ　ちょっとホッとしつつ時間が……
+@@message{"faceFile":"21_fa_homer_0_1_0_0_0.png","label":"Хомер","voiceFile":"homer_0006.mp3","target":"message"}
+	«…А? Наконец-то —»
+
+@@soundfade{"time":500,"volume":0,"target":"Roid_Knock01"}
+//;↓来るとは聞かされていない
+@@soundfade{"volume":0,"time":1000}
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«…А? Ч-чего?»
+
+//;SE:ノックの音　丁寧
+@@se{"playCount":0,"ambient":false,"id":"Roid_Knock02","volume":1,"file":"SE_Facilities_0018.mp3"}
+@@wait{"force":false,"time":1000}
+@@layervisible{"visible":false,"id":"message"}
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«…Кто там? ――А,
+	сейчас открою,
+	чёрт».
+
+@@soundfade{"time":500,"volume":0,"target":"Roid_Knock02"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+//追記処理
+@@se{"playCount":0,"ambient":false,"id":"Guard9_Unlock01","volume":1,"file":"SE_Facilities_0034.mp3"}
+@@message{"target":"message"}
+	Один из надзирателей
+	снимает прочный
+	замок —
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":500,"volume":0,"target":"Guard9_Unlock01"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Guard9_DoorOpen01","volume":1,"file":"SE_Facilities_0002.mp3"}
+@@message{"target":"message"}
+	С другой стороны
+	тоже открывают замок,
+	и металлическая
+
+@@message{"target":"message"}
+	дверь медленно
+	распахивается.
+
+@@soundfade{"time":500,"volume":0,"target":"Guard9_DoorOpen01"}
+//
+//;ジョシュア登場
+//;ロイド登場
+//;↓ロイドはマイペース
+@@message{"faceFile":"19_fa_roid_0_1_1_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0051.mp3","target":"message"}
+	«Йо-йо. Спасибо
+	за службу,
+	спасибо большое».
+
+//;↓ジョシュアは、また面倒な…ハァ…と。でも付き合う人
+//;２行目は、格下の新人看守に（だれにでも丁寧な人ジョシュア）
+@@message{"faceFile":"18_fa_josh_0_3_0_0_0_0.png","label":"Джошуа","voiceFile":"josh_0040.mp3","target":"message"}
+	«…Ха-а…
+	――За охрану
+	спасибо. Отдыхайте».
+
+@@message{"target":"message"}
+	Двое молодых
+	надзирателей стояли
+	за прочной дверью.
+
+@@message{"target":"message"}
+	Но для тех, кто
+	охранял, — для старых
+	надзирателей, они
+
+@@message{"target":"message"}
+	были начальством.
+
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0052.mp3","target":"message"}
+	«――Смена караула.
+	Устали — дальше
+	мы. До времени».
+
+@@sound{"volume":1,"file":"BGM_gt04.mp3"}
+@@message{"faceFile":"21_fa_homer_0_1_0_0_0.png","label":"Хомер","voiceFile":"homer_0007.mp3","target":"message"}
+	«……??»
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«Че… А? Что
+	такое-то?»
+
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«Смена? Мне не говорили.
+	В этой комнате
+	что происходит?»
+
+//;↓相手が不正してることを知ってて、ヤレヤレ
+@@message{"faceFile":"18_fa_josh_0_3_0_1_0_0.png","label":"Джошуа","voiceFile":"josh_0041.mp3","target":"message"}
+	«Ага, знаю.
+	――Свидание с капо
+	мафии для допроса».
+
+@@message{"faceFile":"18_fa_josh_0_2_0_0_0_0.png","label":"Джошуа","voiceFile":"josh_0042.mp3","target":"message"}
+	«И нельзя оставлять
+	следователя с зэком
+	в комнате наедине».
+
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«…Сопляк.
+	Что за чушь ты
+	несёшь с самого —»
+
+@@message{"target":"message"}
+	Один из надзирателей
+	говорит раздражённо
+	и крепче сжимает
+
+@@message{"target":"message"}
+	рукоять дубинки.
+	Но этим двоим —
+
+@@message{"faceFile":"19_fa_roid_0_1_0_1_0_1_0.png","label":"Ллойд","voiceFile":"roid_0053.mp3","target":"message"}
+	«Ну что вы, чего заводиться.
+	Приказ сверху — сменить.
+	И бумаги, гляньте, есть».
+
+@@se{"playCount":0,"ambient":false,"id":"Roid_HandFlip01","volume":1,"file":"SE_RBSE_0251.mp3"}
+	Ллойд машет руками,
+	как при обыске, —
+
+@@message{"target":"message"}
+	и медленно тянет
+	пальцы в нагрудный
+	карман формы.
+
+@@soundfade{"time":500,"volume":0,"target":"Roid_HandFlip01"}
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«Что…? Бумаги?
+	Сверху — это кто,
+	начальник тюрьмы?»
+
+@@message{"faceFile":"19_fa_roid_0_1_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0054.mp3","target":"message"}
+	«Не-а. Выше.
+	Насколько выше —
+	сейчас увидите».
+
+//;SE:紙がカサリ
+
+@@se{"playCount":0,"ambient":false,"id":"Roid_Mony01","volume":1,"file":"SE_A6_17468.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Roid_Mony01"}
+	Ллойд достаёт
+	из кармана сложенный
+	лист с машинописью…
+
+@@message{"target":"message"}
+	и суёт его
+	в руку надзирателю.
+
+@@message{"target":"message"}
+	Явно выброшенный
+	лист из-под машинки —
+	но внутри сложенной
+
+@@message{"target":"message"}
+	бумаги лежала
+	подозрительно толстая
+	пачка зелёных —
+
+@@message{"target":"message"}
+	пятидолларовых.
+
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«Что… …Тьфу,
+	а…»
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«…У? Э… ы-ы…»
+
+@@message{"faceFile":"19_fa_roid_0_1_1_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0055.mp3","target":"message"}
+	«――Президент.
+	Ну, примерно так».
+
+//;↓見えてない人
+@@message{"faceFile":"21_fa_homer_0_1_0_0_0.png","label":"Хомер","voiceFile":"homer_0008.mp3","target":"message"}
+	«…? Что это…?»
+
+@@message{"target":"message"}
+	Ллойд, спрятав пачку
+	пятёрок в бумаге,
+	подмигивает.
+
+@@message{"target":"message"}
+	Надзиратель, которому
+	сунули изрядную сумму, —
+
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«…По-по-нял…»
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«…Эй. По-пошли —»
+
+@@message{"target":"message"}
+	Двое надзирателей…
+	вдруг заёрзали, будто
+	в штаны заползли
+
+@@message{"target":"message"}
+	насекомые, толкнули
+	друг друга локтями,
+
+//;SE:ドアが閉まる
+@@se{"playCount":0,"ambient":false,"id":"Guard9_CloseDoor01","volume":1,"file":"SE_Facilities_0045.mp3"}
+	и, крадучись,
+	словно сбегая,
+	вышли в коридор —
+
+@@message{"target":"message"}
+	а Джошуа, вздохнув,
+	резко оглядев коридор,
+	закрывает дверь.
+
+@@soundfade{"time":500,"volume":0,"target":"Guard9_CloseDoor01"}
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+// →[prison05_02PM02_canteen_ep04_03:]
+@@sestop{}
+// END

@@ -1,0 +1,86 @@
+//シーンID[ prison03_03Night04 ]
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+//;背景:刑務所/中央通路（夜、照明）
+// ▼BG：画像コマンド
+//;別カメラシーン
+//;SE:歩く２人分の革靴
+@@se{"playCount":0,"ambient":true,"id":"Josh_Step01","volume":0,"file":"SE_Footstep_0025.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Loyd_Step01","volume":0,"file":"SE_Footstep_0017.mp3"}
+@@soundfade{"time":1000,"volume":0.5,"target":"Josh_Step01"}
+@@soundfade{"time":1000,"volume":0.5,"target":"Loyd_Step01"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG01_08_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":250}
+@@message{"faceFile":"18_fa_josh_0_3_0_1_1_0.png","label":"ジョシュア","voiceFile":"josh_0034.mp3","target":"message"}
+	「……。はあ……俺たちには何も出来ないか――」
+
+@@message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0044.mp3","target":"message"}
+	「だねえ。……この仕事もそろそろ潮時だなあ。
+	　あーあ、ホントだったらもう速攻でこんなトコ
+	　辞めてるのになあ。でもな～……」
+
+@@soundfade{"time":750,"volume":0,"target":"Josh_Step01"}
+@@soundfade{"time":500,"volume":0,"target":"Loyd_Step01"}
+@@message{"faceFile":"19_fa_roid_0_2_0_1_0_1_0.png","label":"ロイド","voiceFile":"roid_0045.mp3","target":"message"}
+	「……ジャンのことが心配でさー。
+	　このままじゃ、ジャンの身が危ない気がして」
+
+@@message{"faceFile":"18_fa_josh_0_3_0_1_0_0.png","label":"ジョシュア","voiceFile":"josh_0035.mp3","target":"message"}
+	「……ああ――彼の仲間も、危ないだろうな」
+
+@@message{"faceFile":"19_fa_roid_0_2_0_1_0_1_0.png","label":"ロイド","voiceFile":"roid_0046.mp3","target":"message"}
+	「いまのマジソンじゃ、マフィアってだけで殺されて
+	　もおかしくないからねえ……」
+
+@@message{"faceFile":"19_fa_roid_0_2_0_0_0_1_0.png","label":"ロイド","voiceFile":"roid_0047.mp3","target":"message"}
+	「しかもジャンは、見た目があれじゃん？
+	　殺される前に、きっとレイプされてマワされて――
+	　妄想するにはサイコーなんだけど、リアルはダメだ」
+
+@@message{"faceFile":"18_fa_josh_0_3_0_0_1_0.png","label":"ジョシュア","voiceFile":"josh_0036.mp3","target":"message"}
+	「……はあ。お前ってやつは本当に…………」
+
+@@message{"faceFile":"19_fa_roid_0_0_0_1_0_1_0.png","label":"ロイド","voiceFile":"roid_0048.mp3","target":"message"}
+	「なんだよ～。
+	　ジョシュアはジャンのこと心配じゃないの？
+	　ジャンがリンチされて死体袋入ってもいいの？」
+
+@@message{"faceFile":"18_fa_josh_0_2_0_1_0_0.png","label":"ジョシュア","voiceFile":"josh_0037.mp3","target":"message"}
+	「――そんなわけあるか。
+	　……この刑務所からは、死刑の執行以外で死人は出
+	　したくないよ」
+
+@@message{"faceFile":"19_fa_roid_0_2_0_1_0_1_0.png","label":"ロイド","voiceFile":"roid_0049.mp3","target":"message"}
+	「……もうすでに山ほど出ちゃってるけどねえ」
+
+@@message{"faceFile":"18_fa_josh_0_3_0_0_0_0.png","label":"ジョシュア","voiceFile":"josh_0038.mp3","target":"message"}
+	「それに……。
+	　ジャンには、借りがある」
+
+@@se{"playCount":0,"ambient":true,"id":"Josh_Step02","volume":0,"file":"SE_Footstep_0025.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Loyd_Step02","volume":0,"file":"SE_Footstep_0017.mp3"}
+@@soundfade{"time":500,"volume":0.5,"target":"Josh_Step02"}
+@@soundfade{"time":500,"volume":0.5,"target":"Loyd_Step02"}
+@@message{"faceFile":"19_fa_roid_0_1_0_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0050.mp3","target":"message"}
+	「じゃあ返さなくっちゃねえ」
+
+@@message{"faceFile":"18_fa_josh_0_1_0_0_0_0.png","label":"ジョシュア","voiceFile":"josh_0039.mp3","target":"message"}
+	「ハハハ……気軽に言ってくれるなあ」
+
+@@layervisible{"visible":false,"id":"message"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Josh_Step02"}
+@@soundfade{"time":1000,"volume":0,"target":"Loyd_Step02"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":250}
+//;SE:足音２人分　ドアがあいてしまる
+//;６日目スタートへ
+//;ここまで
+// →[prison04_01AM01_intro01:]
+@@sestop{}
+// END

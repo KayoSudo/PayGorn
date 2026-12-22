@@ -1,0 +1,39 @@
+//シーンID[ prison06_01AM01_intro ]
+
+@@params{"randomFlg":false,"parameter":{"DayPrison":"День 6 / "},"global":false}
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":750}
+@@se{"playCount":0,"ambient":false,"id":"MorningSIREN_1","volume":0,"file":"SE_A6_19546.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"MorningSIREN_1"}
+//;背景:刑務所/上階通路（朝）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	Утро, которое давно
+	стало привычным,
+	приходит снова —
+
+@@message{"target":"message"}
+	и опять всё по кругу.
+
+@@soundfade{"time":500,"volume":0,"target":"MorningSIREN_1"}
+@@message{"target":"message"}
+	Надзиратели и мы,
+	заключённые, справляем
+	свой ритуал по порядку…
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	И новый день
+	запускается――
+
+@@layervisible{"visible":false,"id":"message"}
+@@sestop{}
+@@wait{"force":false,"time":1000}
+// →[prison06_01AM02_simon_ep03_01:＜P_Simon_02 == ON＞]
+// →[prison06_01AM03_checkpoint:＜P_Simon_02 == OFF＞]
+// END

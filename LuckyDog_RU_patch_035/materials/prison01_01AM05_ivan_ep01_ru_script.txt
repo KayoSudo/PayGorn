@@ -1,0 +1,395 @@
+//シーンID[ prison01_01AM05_ivan_ep01 ]
+
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Снаружи — неприступная,
+	внутри — всё разболтано.
+	Наш Мэдисон, прямо как иная леди…
+
+@@message{"target":"message"}
+	Напихали в неё мужиков
+	сверх всякой меры —
+	вот она и озверела.
+
+@@message{"target":"message"}
+	Если бы дело было только в этом…
+	Хотя и это никуда не годится.
+
+@@message{"target":"message"}
+	Хуже, если здешний расклад сил
+	перевернётся вверх дном.
+	Тогда начнётся настоящий ад.
+
+@@message{"target":"message"}
+	До сих пор мы,
+	итальянская мафия, зэки из CR:5,
+	скорее были в выигрыше.
+
+@@message{"target":"message"}
+	Занимали своё место.
+	Но теперь…
+
+@@message{"target":"message"}
+	Может статься, за одну лишь
+	татуировку CR:5 тебя
+	опустят на самое дно.
+
+@@message{"target":"message"}
+	Превратят в последнюю шавку…
+
+@@message{"target":"message"}
+	А может, это уже началось.
+
+@@message{"target":"message"}
+	Главная проблема — новенькие.
+	Сколько среди них бандитов?
+	От этого зависит всё
+
+@@message{"target":"message"}
+	здешнее равновесие.
+
+@@message{"target":"message"}
+	Хорошо бы наших прибавилось.
+	Но я слышал только
+	об аресте всех капо.
+
+@@message{"target":"message"}
+	Чтобы разом загребли
+	целую кучу солдат CR:5 —
+	такого не слышал.
+
+@@message{"target":"message"}
+	Хотя загреби ещё и солдат —
+	тогда уж на воле совсем беда.
+	Ладно…
+
+@@message{"target":"message"}
+	Этаж и номер камеры Ивана
+	я спросил при прошлой встрече.
+	Хлопотно, но надо бы навестить…
+
+@@se{"playCount":0,"ambient":true,"id":"IvanStep1","volume":0.6,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"IvanStep1"}
+//;イヴァン立ち絵
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@wait{"force":false,"time":250}
+@@image{"file":"06_st_ivan_prison_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_3_0_6_1_5_0_0.png","label":"Иван","voiceFile":"ivan_0031.mp3","target":"message"}
+	«А?.. Ты чего? Откуда…»
+
+@@message{"target":"message"}
+	Иван с подносом в руках
+	стоит с донельзя скучающей рожей.
+	Видит меня —
+
+@@message{"target":"message"}
+	и становится похож
+	на кота перед дракой.
+
+@@message{"faceFile":"01_fa_gian_1_0_1_1_1_0_0.png","label":"Джан","voiceFile":"gian_0096.mp3","target":"message"}
+	«Повезло! Теперь не придётся к тебе тащиться».
+
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@wait{"force":false,"time":500}
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"target":"message"}
+	Он уже почти тычет
+	в меня подносом, но замечает
+	мой взгляд, понимает намёк.
+
+@@message{"target":"message"}
+	И, ворча, идёт за стол,
+	где почти никого нет.
+
+@@se{"playCount":0,"ambient":false,"id":"suwaru1","volume":1,"file":"SE_Action_0008.mp3"}
+@@image{"file":"eraser.png","flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+	А соображает!
+	Мамочка любит догадливых мальчиков.
+	О… Везёт же. Хлеб не мёрзлый.
+
+@@soundfade{"time":1000,"volume":0,"target":"suwaru1"}
+//;SE:食事
+
+@@message{"target":"message"}
+	Сажусь рядом,
+	прикуриваю паёчную сигарету.
+	На нас мельком смотрят
+
+@@message{"target":"message"}
+	и тут же возвращаются к еде.
+
+@@message{"target":"message"}
+	Выпускаю дым,
+	оглядываю столовую…
+
+@@message{"target":"message"}
+	В ней различимы отдельные группы.
+	Между ними —
+	зазоры, полные враждебности.
+
+@@message{"target":"message"}
+	Как заправка для салата:
+	встряхнул бутылку —
+	через полминуты опять расслоилась.
+
+@@message{"target":"message"}
+	Самая большая компания —
+	бандиты, связанные с GD.
+	Говорят и ругаются
+
+@@message{"target":"message"}
+	в основном по-английски.
+
+@@message{"target":"message"}
+	Следующая по размеру —
+	наши итальянцы.
+	Попадаются знакомые лица,
+
+@@message{"target":"message"}
+	среди них и солдаты CR:5.
+
+@@message{"target":"message"}
+	Остальные — мирные граждане
+	и бродяги, угодившие сюда
+	по глупости или невезению.
+
+@@message{"target":"message"}
+	А мы с Иваном —
+	где-то между всеми ними.
+
+@@se{"playCount":0,"ambient":false,"id":"kick1","volume":0.65,"file":"SE_Action_0009.mp3"}
+@@screeneffect{"y":6,"type":"star","time":250,"x":6}
+@@soundfade{"time":1000,"volume":0,"target":"kick1"}
+	Слегка пинаю под столом
+	его ботинок.
+	Он злобно зыркает на меня.
+
+@@message{"faceFile":"01_fa_gian_1_0_10_1_1_0_0.png","label":"Джан","voiceFile":"gian_0097.mp3","target":"message"}
+	«Ну, как служба?
+	Не знаешь, что тут происходит?»
+
+@@message{"faceFile":"06_fa_ivan_1_0_2_1_1_0.png","label":"Иван","voiceFile":"ivan_0032.mp3","target":"message"}
+	«А?! Ты мне не тыкай, говнюк!
+	Чёрт… Достал…»
+
+@@message{"target":"message"}
+	Понизив голос,
+	Иван залпом выпивает суп.
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"06_fa_ivan_2_0_3_3_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0033.mp3","target":"message"}
+	«Тьфу! Гадость! Сдохни, дерьмо!
+	Позавчера привезли 214 заключённых.
+	Наших солдат среди них почти нет».
+
+@@message{"target":"message"}
+	Ого! Даже число знает.
+	Иван есть Иван.
+
+@@message{"target":"message"}
+	Выходит, у него свои
+	тюремные связи, не мои.
+	Может пригодиться.
+
+@@message{"faceFile":"06_fa_ivan_2_0_5_3_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0034.mp3","target":"message"}
+	«Зато сраных мудаков из GD
+	среди новеньких навалом…»
+
+@@message{"faceFile":"01_fa_gian_2_0_3_0_6_0_0.png","label":"Джан","voiceFile":"gian_0098.mp3","target":"message"}
+	«GD? А, банда, с которой мы воюем?»
+
+@@message{"target":"message"}
+	Грязной ложкой он указывает
+	себе за спину.
+	На тот самый стол,
+
+@@message{"target":"message"}
+	где я уже заприметил GD.
+
+@@message{"target":"message"}
+	Только теперь замечаю:
+	они и сами вроде
+	на две группы разделились.
+
+@@message{"target":"message"}
+	Одни задиристые,
+	другие какие-то пришибленные.
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_0099.mp3","target":"message"}
+	«Вон те хмурые — новенькие?
+	Чётко разделились. Сколько ж их приехало…»
+
+//;※↓　最初は威張ってニヤリ、そして声を潜めて……
+@@message{"faceFile":"06_fa_ivan_4_0_5_3_6_0_0.png","label":"Иван","voiceFile":"ivan_0035.mp3","target":"message"}
+	«Дурак. Наоборот.
+	Новенькие — как раз те, кто хорохорится».
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_2_1_0_0.png","label":"Иван","voiceFile":"ivan_0036.mp3","target":"message"}
+	«Старожилы из GD совсем струхнули.
+	Даже договориться ни о чём не выходит».
+
+@@message{"faceFile":"01_fa_gian_2_0_1_0_6_0_0.png","label":"Джан","voiceFile":"gian_0100.mp3","target":"message"}
+	«Как это? Здешние старожилы из GD
+	себя чуть не королями считают!
+	Всё чуднее и чуднее…»
+
+@@message{"faceFile":"06_fa_ivan_3_0_6_1_3_0_0.png","label":"Иван","voiceFile":"ivan_0037.mp3","target":"message"}
+	«Не меня спрашивай, болван!»
+
+@@message{"target":"message"}
+	Гашу окурок о чёрную полосу
+	на рукаве и прячу.
+	Прикуриваю новую сигарету
+
+@@message{"target":"message"}
+	и протягиваю Ивану.
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_1_0_0_0.png","label":"Иван","voiceFile":"ivan_0038.mp3","target":"message"}
+	«Чёрт, кроме этой сухой травы, курить нечего?»
+
+@@message{"faceFile":"01_fa_gian_1_0_1_5_1_0_0.png","label":"Джан","voiceFile":"gian_0101.mp3","target":"message"}
+	«За хорошими сигаретами — к Бернардо.
+	А за сведения спасибо. Правда, выручил».
+
+//;↓ちょっと照れました
+@@message{"faceFile":"06_fa_ivan_3_0_3_1_1_1_0.png","label":"Иван","voiceFile":"ivan_0039.mp3","target":"message"}
+	«Ах ты… Не “спасибо”, а “благодарю вас”!
+	Дубина…»
+
+@@message{"target":"message"}
+	Он швыряет ложку
+	на пустой поднос
+	и сердито затягивается.
+
+@@message{"target":"message"}
+	Набирает полную грудь дыма
+	и продолжает:
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_3_5_0_0.png","label":"Иван","voiceFile":"ivan_0040.mp3","target":"message"}
+	«Один из новеньких, из изолятора в Рединге,
+	вот что рассказал…»
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_4_0_0_0.png","label":"Иван","voiceFile":"ivan_0041.mp3","target":"message"}
+	«К ним временно перебросили кучу осуждённых
+	из какой-то тюрьмы.
+	Говорит, прямо чёрная дыра была».
+
+@@message{"faceFile":"01_fa_gian_2_0_10_0_4_0_0.png","label":"Джан","voiceFile":"gian_0102.mp3","target":"message"}
+	«А?.. Зачем тех, кому уже дали срок,
+	возвращать в изолятор?
+	Туда машина времени свалилась, что ли?»
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_3_1_0_0.png","label":"Иван","voiceFile":"ivan_0042.mp3","target":"message"}
+	«Почём я знаю, придурок?
+	Может, в какой-то тюрьме бунт или пожар
+	и держать их там больше нельзя».
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0103.mp3","target":"message"}
+	«И поэтому их запихнули в Мэдисон…»
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_1_1_0_0.png","label":"Иван","voiceFile":"ivan_0043.mp3","target":"message"}
+	«Не знаю. Но ещё привезут. Много.
+	Это только начало…»
+
+@@se{"playCount":0,"ambient":false,"id":"tatsu1","volume":1,"file":"SE_LF_0009.mp3"}
+	От дурного предчувствия
+	меня уже тошнит.
+	А Иван как ни в чём не бывало
+
+@@message{"target":"message"}
+	встаёт, оставив поднос на столе.
+	Ага, убирать, значит, мне.
+
+@@soundfade{"time":1000,"volume":0,"target":"tatsu1"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"06_st_ivan_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+@@message{"faceFile":"06_fa_ivan_3_0_2_1_2_0_0.png","label":"Иван","voiceFile":"ivan_0044.mp3","target":"message"}
+	«Ну, бывай. Зевать будешь — ха-ха! —
+	хоть ты холлман, хоть кто,
+	будешь всем и бабой, и сортиром».
+
+@@message{"faceFile":"06_fa_ivan_1_0_1_0_0_0.png","label":"Иван","voiceFile":"ivan_0045.mp3","target":"message"}
+	«Так что береги себя, Счастливый пёс!»
+
+@@se{"playCount":0,"ambient":true,"id":"IvanStep2","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":2500,"volume":0,"target":"IvanStep2"}
+@@message{"target":"message"}
+	Остаётся только проводить
+	взглядом господина капо
+	с его ядовитым смешком.
+
+@@message{"target":"message"}
+	Иван ушёл,
+	оставив мне своё пророчество.
+
+@@soundfade{"volume":0,"time":3000}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	Лучше б я этого не слышал.
+	Но не знать — ещё хуже.
+	Остаётся благодарить Ивана.
+
+@@message{"target":"message"}
+	И всё же… Чёрт!
+
+@@message{"target":"message"}
+	В голове ещё больше путаницы.
+	Ещё прибудут новенькие?..
+	И бандитов из GD всё больше?..
+
+@@message{"target":"message"}
+	Дурные новости громоздятся
+	одна на другую.
+
+@@message{"target":"message"}
+	А моя беззаботная жизнь —
+	всего-то полгода досидеть! —
+	давно разбилась вдребезги.
+
+@@message{"target":"message"}
+	Да и охрана теперь
+	не в пример строже.
+
+@@message{"target":"message"}
+	До сих пор в ушах
+	те ночные выстрелы и крики.
+	Даже побег уже под вопросом.
+
+@@message{"target":"message"}
+	Надо было бежать
+	ещё в прошлом месяце…
+
+@@image{"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	Бормочу про себя то,
+	чего уже не исправишь,
+	и несу поднос Ивана на сдачу.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;ここまで
+// →[prison01_02PM01_intro:]
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

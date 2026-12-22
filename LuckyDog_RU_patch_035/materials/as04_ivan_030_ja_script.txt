@@ -1,0 +1,264 @@
+//シーンID[ as04_ivan_030 ]
+
+@@sound{"file":"BGM_gt18.mp3","volume":1}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@image{"y":-14,"file":"BG03_64_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":1000,"systemAreaVisible":false,"pattern":"amf03_slant01_lt.png","reverse":true}
+	デイバンより、州を貫く幹線高速道路へと繋がるロー
+	タリーの料金所──。
+
+@@message{"target":"message"}
+	料金所の周辺はいつものことながら、多少渋滞気味だっ
+	た。
+
+@@message{"target":"message"}
+	車列の中に、真っ黒なフォード数台に護衛されて、
+	ピアースアローが１台。色は、目立つ白色だ。
+
+//;いらいら
+@@message{"faceFile":"","label":"ボスコーノ","voiceFile":"boscono_0022.mp3","target":"message"}
+	「この辺りは、いつも混むな。
+	　あの料金所の奴等は、怠慢が過ぎる……」
+
+@@message{"target":"message"}
+	いらいらとボスコーノは呟くと、何度か組み替えてい
+	た脚の動きを、ふと止めた。
+
+@@message{"target":"message"}
+	彼が、すぐ脇にある自家用車の窓から、外に見つけ
+	たのは──。
+
+@@message{"target":"message"}
+	荒野を背景に、どこから来たのか、こちらへと真っ直
+	ぐ歩いてくる巨躯の、男の影。
+
+@@screeneffect{"type":"shake","y":10,"time":250,"x":10}
+@@message{"faceFile":"","label":"ボスコーノ","voiceFile":"boscono_0023.mp3","target":"message"}
+	「……ロッシ！？」
+
+//;ＳＥ　銃声
+
+@@se{"id":"Pistol1","volume":1,"file":"SE_Weapon_0001.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":100,"preTime":100,"color":4060086271}
+@@soundfade{"time":500,"volume":1}
+	銃声が響き、ピアースが揺れた。
+	ロッシの放った銃弾は、正確にピアースのタイヤを射
+	抜いていた。
+
+@@soundfade{"time":500,"volume":0,"target":"Pistol1"}
+	突然の銃声に、料金所周辺は大混乱に陥った。
+
+//;ＳＥ　どかんがちゃん
+
+@@se{"id":"DON_1","volume":1,"file":"SE_Vehicle_0025.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+@@soundfade{"time":1000,"volume":0,"target":"DON_1"}
+	誰もが逃げだそうとしてハンドルを切る。
+	それらの車が、護衛のフォードにぶつかって道をふさ
+	いでしまった。
+
+@@soundfade{"time":500,"volume":0,"target":"DON_1"}
+@@message{"faceFile":"","label":"ボスコーノの部下１","voiceFile":"","target":"message"}
+	「カッツォ！　そんなに死にたいか、ジジイ……！！」
+
+@@se{"id":"Door_Open1","volume":1,"file":"SE_Vehicle_0021.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@se{"id":"Oriru_1","volume":1,"file":"SE_LF_0013.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":12,"time":250,"x":12}
+	罵声を吐いて、フォードとピアースに分乗していたボ
+	スコーノの私兵達が、銃を手に車の外に出る。
+
+@@soundfade{"time":500,"volume":0,"target":"Door_Open1"}
+@@soundfade{"time":500,"volume":0,"target":"Oriru_1"}
+//;ＳＥ　銃声
+@@se{"id":"Pistol2","volume":1,"file":"SE_Weapon_0001.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":100,"preTime":100,"color":4043309055}
+@@soundfade{"time":500,"volume":0,"target":"Pistol2"}
+@@message{"faceFile":"","label":"ボスコーノの部下１","voiceFile":"","target":"message"}
+	「……うあっ！！」
+
+//;ＳＥ　銃声
+@@se{"id":"Pistol3","volume":1,"file":"SE_Weapon_0001.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":100,"preTime":100,"color":3976200191}
+@@soundfade{"time":500,"volume":0,"target":"Pistol3"}
+@@message{"faceFile":"","label":"ボスコーノの部下２","voiceFile":"","target":"message"}
+	「なに……ぐおぉっ！！」
+
+//;ＳＥ　複数の銃声
+
+@@se{"id":"Pistol4","volume":1,"file":"SE_Weapon_0001.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":100,"preTime":100,"color":3976200191}
+@@wait{"time":500,"force":false}
+@@se{"id":"Pistol5","volume":1,"file":"SE_Weapon_0001.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphafade{"time":150,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Pistol4"}
+@@soundfade{"time":500,"volume":0,"target":"Pistol5"}
+@@se{"id":"CHI_1","volume":1,"file":"SE_ld1_00083.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"butubutu.png","reverse":false}
+@@image{"y":-14,"file":"BG03_64_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf01_vertical03_blood.png","reverse":false}
+@@soundfade{"time":500,"volume":0,"target":"CHI_1"}
+	訓練された護衛である彼等は、射的の人形のように、
+	１発ずつぽろぽろと撃ち倒されていった。
+
+@@message{"faceFile":"","label":"ボスコーノ","voiceFile":"boscono_0024.mp3","target":"message"}
+	「なに……なんだと……」
+
+//;ＳＥ　複数の銃声、人体に着弾バスン
+
+@@se{"id":"Pistol6","volume":1,"file":"SE_Weapon_0001.mp3","ambient":false,"playCount":0}
+@@se{"id":"CHI_2","volume":1,"file":"SE_ld1_00083.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":100,"systemAreaVisible":false}
+@@wait{"time":50,"force":false}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Pistol6"}
+@@soundfade{"time":500,"volume":0,"target":"CHI_2"}
+	車の影に隠れて応戦していた私兵も、わずかに顔を出
+	したところを、正確に射抜かれて絶命した。
+
+@@se{"id":"roStep1","volume":1,"file":"SE_A4_04057.mp3","ambient":true,"playCount":0}
+@@soundfade{"time":2000,"volume":0,"target":"roStep1"}
+	ロッシはペースを変えずに接近し、死体に飾られたフォー
+	ドの周辺を通り抜け、ずかずかとピアースに近寄
+	り──ドアを開け……。
+
+@@se{"id":"Tsukamu_1","volume":1,"file":"SE_LF_0014.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+@@message{"faceFile":"","label":"ボスコーノ","voiceFile":"boscono_0025.mp3","target":"message"}
+	「ひっ……ひいぃぃ！　や、やめ……！！
+	　──ぐぼあぁっ！　ヒィ……たっ……わ……
+	　……ばぁっ！　ぎあぁぁ！　ああっ！」
+
+@@soundfade{"time":500,"volume":0,"target":"Tsukamu_1"}
+@@se{"id":"Punch_1","volume":1,"file":"SE_Action_0007.mp3","ambient":false,"playCount":0}
+@@se{"id":"BOKI_1","volume":0.6,"file":"SE_ld1_00258.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":750,"volume":0,"target":"BOKI_1"}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":100,"systemAreaVisible":false}
+@@wait{"time":50,"force":false}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Punch_1"}
+@@wait{"time":500,"force":false}
+@@se{"id":"Punch_2","volume":1,"file":"SE_Action_0011.mp3","ambient":false,"playCount":0}
+@@se{"id":"CHI_3","volume":0.65,"file":"SE_ld1_00259.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"butubutu.png","reverse":false}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Punch_2"}
+@@soundfade{"time":500,"volume":0,"target":"CHI_3"}
+	ロッシは悲鳴を上げているボスコーノを掴み出すと、
+	拳を振る舞い、鮮血、白い歯、悲鳴、それらを周囲に
+	惜しげもなく飛び散らせる。
+
+@@se{"id":"Punch_3","volume":1,"file":"SE_Action_0007.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+@@soundfade{"time":500,"volume":0,"target":"Punch_3"}
+@@message{"faceFile":"","label":"ボスコーノ","voiceFile":"boscono_0026.mp3","target":"message"}
+	「ひでっ……ぶぉっ！！　ふ、……も、やめ……」
+
+@@message{"target":"message"}
+	不意に、ロッシは手を止めた。
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_1_0.png","label":"ロッシ","voiceFile":"rossi_0062.mp3","target":"message"}
+	「──なぜだ。
+	　どうしてお前、俺のタマをとりにこない？」
+
+@@message{"faceFile":"","label":"ボスコーノ","voiceFile":"boscono_0027.mp3","target":"message"}
+	「な……なっ？　なんの、……何を言って……」
+
+@@message{"faceFile":"41_fa_rossi_0_1_0_1_0.png","label":"ロッシ","voiceFile":"rossi_0063.mp3","target":"message"}
+	「………………」
+
+@@se{"id":"Punch_4","volume":1,"file":"SE_Action_0007.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":100,"systemAreaVisible":false}
+@@wait{"time":50,"force":false}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Punch_4"}
+	拳で上半身を変形させる作業が、再開された。
+
+@@message{"faceFile":"41_fa_rossi_0_0_1_1_0.png","label":"ロッシ","voiceFile":"rossi_0064.mp3","target":"message"}
+	「──俺は貴様の兄貴分を殺ったんだぞ。
+	　その俺が戻ってきたんだ、弟のおまえが俺を
+	　殺るのが家族の道理だろうが？」
+
+@@message{"target":"message"}
+	ボスコーノは、生まれて初めて感じる恐怖の中、
+	ヒステリックな嘲笑を上げた。
+
+@@message{"faceFile":"","label":"ボスコーノ","voiceFile":"boscono_0028.mp3","target":"message"}
+	「……っ、この、きちがいが……今はもうそんな時代
+	　じゃない……何が！家族だ、時代遅れな――あっバっ！」
+
+@@se{"id":"Punch_5","volume":1,"file":"SE_Action_0007.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":100,"systemAreaVisible":false}
+@@wait{"time":50,"force":false}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Punch5"}
+	もうロッシは、ボスコーノに喋らせなかった。
+
+@@se{"id":"Punch_6","volume":1,"file":"SE_Action_0007.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":100,"systemAreaVisible":false}
+@@wait{"time":50,"force":false}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Punch_6"}
+@@wait{"time":500,"force":false}
+@@se{"id":"Punch_7","volume":1,"file":"SE_Action_0011.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphafade{"time":150,"systemAreaVisible":false}
+@@se{"id":"CHI_4","volume":0.65,"file":"SE_ld1_00259.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Punch_7"}
+@@soundfade{"time":1000,"volume":0,"target":"CHI_4"}
+	――これが。
+	これが、俺の待っていた“死”か。
+
+@@message{"target":"message"}
+	俺がずっと、このクソッたれた人生を預けようとして
+	いた“死”か。
+	俺のヤクザという生き方か。
+
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@image{"y":-14,"file":"BG00_03_red_and_black_filter.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@message{"faceFile":"41_fa_rossi_0_0_2_1_0.png","label":"ロッシ","voiceFile":"rossi_0065.mp3","target":"message"}
+	「……よかろう――」
+
+@@message{"faceFile":"41_fa_rossi_0_3_2_1_0.png","label":"ロッシ","voiceFile":"rossi_0066.mp3","target":"message"}
+	「ふ……ははははは…………」
+
+@@message{"target":"message"}
+	ロッシは嗤った。
+
+@@message{"target":"message"}
+	気絶したボスコーノを緩慢に殴りつつ、どす黒い絶望
+	の色の嗤いを、デイバンの入り口に響かせた。
+
+@@message{"target":"message"}
+	──それが、惨劇の始まりだった。
+
+// →[as04_ivan_031:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

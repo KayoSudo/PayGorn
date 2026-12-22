@@ -1,0 +1,236 @@
+//シーンID[ as04_ivan_029 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;翌日　そして……惨劇のはじまりと終わり
+//;本部執務室
+
+@@image{"y":-14,"file":"BG50_01_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+	土曜日──は死んだヤツの話をする日、って、元ネタ
+	なんだっけ……？
+
+@@image{"y":-14,"file":"BG10_02_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":1000,"systemAreaVisible":false,"pattern":"amf03_slant01_lt.png","reverse":false}
+	良く晴れた朝だ。今朝も書類多いなーなどとウンザリ
+	した午前９時──。
+
+//;ＳＥ　電話リンリン
+
+@@se{"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3","ambient":true,"playCount":0}
+	鳴り始めた電話へと、手をスライド。
+
+//;ＳＥ　電話を取り上げる
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"id":"Juwaki_1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki_1"}
+@@message{"faceFile":"01_fa_gian_1_1_1_0_0_0_0.png","label":"ジャン","voiceFile":"gian_4214.mp3","target":"message"}
+	「啼いているのはナイチンゲール。
+	　ひばりではないわ」
+
+//03_fa_bernardo_1_1_0_0_0.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0889_phone.mp3","target":"message"}
+	「残念ながら朝だと思うよ、ジャン。
+	　おはよう」
+
+//;少し戸惑い
+//03_fa_bernardo_2_1_0_1_7_0_0_0.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0890_phone.mp3","target":"message"}
+	「……お前あての外線だ。
+	　ロッシからお前に、名指しで掛かってきた──
+	　公衆電話からだが、繋いで良いかい？」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_4215.mp3","target":"message"}
+	「ロッシ？　──ああ」
+
+@@message{"target":"message"}
+	ザリッとノイズが入って、相手が切り替わる。
+
+//41_fa_rossi_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ロッシ","voiceFile":"rossi_0059_phone.mp3","target":"message"}
+	「……カポ・デルモンテか」
+
+@@message{"faceFile":"01_fa_gian_1_1_4_3_0_0_0.png","label":"ジャン","voiceFile":"gian_4216.mp3","target":"message"}
+	「ロッシ。おはよう、……どうしたんだ？
+	　何かあったのか？」
+
+//41_fa_rossi_0_0_2_0_0.png
+@@message{"faceFile":"","label":"ロッシ","voiceFile":"rossi_0060_phone.mp3","target":"message"}
+	「世話になったな」
+
+@@message{"faceFile":"01_fa_gian_2_1_10_2_0_0_0.png","label":"ジャン","voiceFile":"gian_4217.mp3","target":"message"}
+	「え……おい、まさかあんた、デイバンを出るのか？」
+
+@@soundfade{"time":1000,"volume":0}
+//41_fa_rossi_0_0_0_1_0.png
+@@message{"faceFile":"","label":"ロッシ","voiceFile":"rossi_0061_phone.mp3","target":"message"}
+	「いや、俺はここで死ぬことになる――」
+
+//;ＳＥ　電話切れる
+
+@@se{"id":"Kireru_1","volume":0.5,"file":"SE_A6_14396.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Kireru_1"}
+	それだけで切れた通話に、俺は思わず、受話器をマジ
+	マジと眺めてしまう。
+
+@@message{"target":"message"}
+	何事……。超、嫌な予感しかしねーよ……。
+
+@@message{"target":"message"}
+	俺はすぐに、ベルナルドに内線を繋ぎ直した。
+
+//;ＳＥ　電話繋いだ示唆、リン
+@@sound{"file":"BGM_gt18.mp3","volume":1}
+@@message{"faceFile":"01_fa_gian_1_1_6_3_4_0_0.png","label":"ジャン","voiceFile":"gian_4218.mp3","target":"message"}
+	「ベルナルド、警報発令だ！
+	　ロッシが、何かやらかすかもしんねー。
+	　幹部会はすぐ、俺に連絡を寄越せ！！」
+
+//03_fa_bernardo_1_1_1_0_1.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0891_phone.mp3","target":"message"}
+	「わかった、すぐ通達する。
+	　これから本部は警戒態勢に移行する」
+
+@@se{"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_Oku1"}
+@@wait{"time":500,"force":false}
+@@se{"id":"Phone_Bell2","volume":1,"file":"SE_Electric_0013.mp3","ambient":true,"playCount":0}
+	切って、１分もせずに電話がまた鳴った。
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell2"}
+@@se{"id":"Juwaki_2","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":1000,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_2"}
+//06_fa_ivan_1_1_2_1_1_1.png
+@@message{"faceFile":"","label":"イヴァン","voiceFile":"ivan_0831_phone.mp3","target":"message"}
+	「ジャン！　やべえ、ロッシが、あのアパートから
+	　消えた……！」
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_1_0.png","label":"ジャン","voiceFile":"gian_4219.mp3","target":"message"}
+	「くそッ、遅かったか……！　探してくれ！
+	　さっき電話があった、あいつ、デイバンで死ぬこと
+	　になる、っていってやがった……！」
+
+//06_fa_ivan_1_1_2_0_1_1.png
+@@message{"faceFile":"","label":"イヴァン","voiceFile":"ivan_0832_phone.mp3","target":"message"}
+	「わかった！！」
+
+//;ＳＥ　電話切る
+
+@@se{"id":"Juwaki_Oku2","volume":1,"file":"SE_Electric_0015.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki_Oku2"}
+	イヴァンからの電話を切ってすぐ、
+
+//;ＳＥ　電話繋いだ示唆、リン
+@@se{"id":"Juwaki_3","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki_3"}
+//04_fa_luchino_1_1_1_0_0.png
+@@message{"faceFile":"","label":"ルキーノ","voiceFile":"luchino_0841_phone.mp3","target":"message"}
+	「──ジャン？　今、市街の銀行通りだ。
+	　ベルナルドから、緊急事態だと──」
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_1_0.png","label":"ジャン","voiceFile":"gian_4220.mp3","target":"message"}
+	「ロッシを確保してくれ！　思わせぶりな電話よこした
+	　後、ヤサから消えた。
+	　何か、やりそうな気が……やべー予感しかしねえ」
+
+//04_fa_luchino_2_1_4_0_1_0_0_0.png
+@@message{"faceFile":"","label":"ルキーノ","voiceFile":"luchino_0842_phone.mp3","target":"message"}
+	「お前の勘は当たるからな──。
+	　わかった、非番の兵隊も全部動かす。
+	　なにかわかれば報告する」
+
+//;ＳＥ　電話切る
+
+@@se{"id":"Juwaki_Oku3","volume":1,"file":"SE_Electric_0015.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki_Oku3"}
+	この市内の捜索で、見付からなかったらどうする……？
+
+//;ＳＥ　電話繋いだ示唆、リン
+@@se{"id":"Juwaki_4","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki_4"}
+//05_fa_giulio_3_1_1_0_1_0_0.png
+@@message{"faceFile":"","label":"ジュリオ","voiceFile":"giulio_0711_phone.mp3","target":"message"}
+	「ジャンさん？　ロッシが消えたと──
+	　いま、ベルナルドから、連絡が」
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_0_0_0.png","label":"ジャン","voiceFile":"gian_4221.mp3","target":"message"}
+	「ジュリオ。今どこにいる？　実家か」
+
+//05_fa_giulio_2_1_1_0_4_0_0_0.png
+@@message{"faceFile":"","label":"ジュリオ","voiceFile":"giulio_0712_phone.mp3","target":"message"}
+	「すぐ、本部に戻ります──」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_2_0_0_0.png","label":"ジャン","voiceFile":"gian_4222.mp3","target":"message"}
+	「ちょっと待て。
+	　そこに、おめーの爺さんもいるか？」
+
+//05_fa_giulio_1_1_1_0_0.png
+@@message{"faceFile":"","label":"ジュリオ","voiceFile":"giulio_0713_phone.mp3","target":"message"}
+	「はい。
+	　今日は我が家で、役員会の非公式な会合が──」
+
+@@message{"target":"message"}
+	ちり、とうなじの毛に、何か嫌なざわめきがした。
+
+@@message{"faceFile":"01_fa_gian_3_1_6_0_5_1_0.png","label":"ジャン","voiceFile":"gian_4223.mp3","target":"message"}
+	「そこにいろジュリオ！！」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_2_1_0_0.png","label":"ジャン","voiceFile":"gian_4224.mp3","target":"message"}
+	「役員会の連中を見張っておいてくれ――
+	　お前の…爺ちゃんも……すまねえ！
+	　ソッチも、嫌な予感がする……！」
+
+//05_fa_giulio_5_1_0_0_1_0_0_1_0.png
+@@message{"faceFile":"","label":"ジュリオ","voiceFile":"giulio_0714_phone.mp3","target":"message"}
+	「……ジャン、さん？
+	　ですが、ロッシが自由に動いているのなら……」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_2_0_0_0.png","label":"ジャン","voiceFile":"gian_4225.mp3","target":"message"}
+	「お前の言ったことは、覚えてる──
+	　ロッシを見くびったりしねーよ。
+	　カポ命令だ。役員連中を見張っててくれ。頼む」
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_0_0_0.png","label":"ジャン","voiceFile":"gian_4226.mp3","target":"message"}
+	「……それで何事もなければ、本部に戻って、また俺
+	　の護衛をしてくれ。ロッシが捕まるまでは、トイレ
+	　だって一緒に入ってもらうからな？」
+
+//;一緒にトイレ☆うれション
+//05_fa_giulio_5_1_3_1_0_0_0_1_0.png
+@@message{"faceFile":"","label":"ジュリオ","voiceFile":"giulio_0715_phone.mp3","target":"message"}
+	「は、はい！　ジャン、さん──」
+
+//;ＳＥ　電話切る
+
+@@se{"id":"Juwaki_Oku4","volume":1,"file":"SE_Electric_0015.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_Oku4"}
+	よし、次は、カヴァッリ爺様にも連絡を──……。
+
+@@message{"target":"message"}
+	──さっきのロッシからの、短い電話。
+	それだけで急に、事態がヤバい方向へと動き出したよ
+	うな気がしていた。
+
+// →[as04_ivan_030:]
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@sestop{}
+// END

@@ -1,0 +1,295 @@
+//シーンID[ rockwell04_04casablanca ]
+@@sound{"volume":1,"file":"BGM_bad04.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+	……。……クソっ！　あのハゲ――
+	今度会ったらぶん殴ってやる……！
+
+@@message{"target":"message"}
+	……ふざけやがって。
+	５０ドルのはした金とポンコツのピストルを押し付け
+	て、あとは好きにしろ、か――
+
+@@message{"target":"message"}
+	ハラ減ったな……
+
+@@message{"target":"message"}
+	……情けない。
+	もう生きていても仕方がない、などと思っていても。
+	焼いたイモを食ってソーダを飲んだだけのハラは、
+
+//;SE:空腹
+
+@@se{"playCount":0,"ambient":false,"id":"hara","volume":1,"file":"SE_Medical_0002.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"hara"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	……逆に、半端に食い物を入れられたせいで猛烈な
+	空腹感がハラの底で暴れていた。
+	……だが、開いている店は――
+
+//;ちょいと間
+//;背景:ロックウェル/市街（昼）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":true,"id":"step3","volume":1,"file":"SE_Footstep_0023.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+@@wait{"force":false,"time":1500}
+@@image{"file":"BG02_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+	……。ファンクーロ……
+
+@@message{"target":"message"}
+	……戻ってきちまった。
+	ロックウェルの、歩ける範囲をぐるぐるしていて。
+	食い物を売っている店を探しているうちに――
+
+@@soundfade{"volume":0,"target":"step3"}
+	この、ファッキンでファンクーロな汚え店の前まで、
+	俺は戻ってきてしまって……
+	店を、見上げる。昼間に見ると、また汚い。
+
+@@message{"target":"message"}
+	昔は、いわゆる連れ込みモーテル――
+	そして雑貨屋、兼、ガソリンスタンド。兼、売春宿。
+	あのババアは、そこの女主人。女王。
+
+@@message{"target":"message"}
+	それが今じゃあ……。
+	虫歯の穴みたいになったこの店は、看板も色あせ、
+	照明のライトもみんな死んで――
+
+@@message{"target":"message"}
+	……だが、この周囲にはほかにやっていそうな店は
+	なかった。今さら、ほかを探す気力もない。
+	俺はその……
+
+@@message{"target":"message"}
+	ペンキと飾りの紙がハゲた、カサブランカという
+	穴ぐらのドアを開いて、中に入る。
+
+//;SE:ドアがきしんで開く
+
+@@se{"playCount":0,"ambient":false,"id":"doorbell","volume":1,"file":"SE_A6_25663.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"door","volume":1,"file":"SE_Facilities_0042.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+//;背景:ロックウェル/カサブランカ/カフェ
+//;リリー
+//;――……
+
+@@image{"file":"02_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":750}
+@@message{"faceFile":"64_50_fa_lily_0_0_0_0.png","label":"リリー","target":"message"}
+	「――……」
+
+@@soundfade{"volume":0,"target":"doorbell"}
+@@soundfade{"volume":0,"target":"door"}
+	……そこには。
+	薄汚れた店の中、しみだらけでほつれ、汚れたクロス
+	が掛けられたカウンターの向こうに。
+
+@@message{"target":"message"}
+	……ホコリまみれの蝋人形のような――
+	微動だにしない、しゃべりもしない、呼吸すらしてい
+	ないような婆さんの姿が、変わらずにあった。
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0957.mp3","target":"message"}
+	「……。なあ、バ……婆さん。なんか食い物――」
+
+//;リリー
+//;…………
+@@message{"faceFile":"64_50_fa_lily_0_0_0_0.png","label":"リリー","target":"message"}
+	「…………」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_0_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0958.mp3","target":"message"}
+	「……。ハリケーン、リリー……？
+	　……食い物はあるのか？」
+
+@@message{"target":"message"}
+	俺が、昨日のバクシーの野郎の声を思い出して。
+	この婆さんの名前？を口にすると。
+	――婆さんは、そういう大きな鳥のように動いて。
+
+@@message{"faceFile":"64_50_fa_lily_0_0_0_0.png","label":"リリー","target":"message"}
+	「……」
+
+//;リリー
+//;……
+//;SEカウンターに物を置く
+// 婆の効果音はファンタジーにしてみた
+@@se{"playCount":0,"ambient":false,"id":"pan","volume":1,"file":"SE_LF_0009.mp3"}
+	ホコリまみれのカウンターの上に、何か……置かれる。
+	そいつはよく見ると、でかい丸いパン……
+	パン、らしきもので――
+
+@@soundfade{"time":500,"volume":0,"target":"pan"}
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"pankiru","volume":0.5,"file":"SE_A5_04103.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	婆さんは、ナタみたいな赤さびの、だがぎょっとする
+	くらい切れる包丁でそれを切って固い板切れのような
+	パンを切り出すと……
+
+@@soundfade{"time":500,"volume":0,"target":"pankiru"}
+@@se{"playCount":0,"ambient":false,"id":"asu","volume":0.6,"file":"SE_A5_04104.mp3"}
+@@message{"target":"message"}
+	その包丁で、棍棒にしか見えなかったサラミをばすば
+	す切ってパンにのせ、そこに瓶詰めの白アスパラガス
+	をザクザク並べて……これでもかとチリソースをかける。
+
+@@soundfade{"time":500,"volume":0,"target":"asu"}
+@@se{"playCount":0,"ambient":false,"id":"negi","volume":1,"file":"SE_A5_04114.mp3"}
+	さらに。チリソースをセメント代わりにして……
+	生のタマネギを包丁でスパスパ切ったものをチリの上
+	に散らして、またチリソース、またタマネギ……。
+
+@@soundfade{"time":500,"volume":0,"target":"negi"}
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0959.mp3","target":"message"}
+	「……おいおい、婆さん。そんなに盛るな、盛るなよ。
+	　こぼれて食いづれえって、おい……。もるなー。
+	　あー……。あーあ」
+
+@@se{"playCount":0,"ambient":false,"id":"paper","volume":1,"file":"SE_A6_17468_a.mp3"}
+	婆さんは喋らず、そして聞く気も無いようで……。
+	山盛りのサラミパンを、古新聞に載せて俺の前に。
+	そしてもう１枚、パンを切ると……。
+
+@@soundfade{"time":500,"volume":0,"target":"paper"}
+	今度はそいつに、コーンシロップらしきものをだばっ
+	とぶっかけて……それも、俺の前に出してくる。
+	俺が、その物量に気圧されていると――
+
+//;SE:コーヒーを注ぐ　……じょぼじょぼ
+
+@@se{"playCount":0,"ambient":false,"id":"sosogu","volume":1,"file":"SE_Kitchen_0016.mp3"}
+@@message{"target":"message"}
+	婆さんは、これもシミだらけのコーヒーカップに、
+	いつ淹れたのかもわからない罪深い闇色のコーヒー
+	をジョボジョボと注いで、それも俺の前に。
+
+@@soundfade{"time":500,"volume":0,"target":"sosogu"}
+	……たしかに、スタンドでよく出るメニューだが――
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_0_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0960.mp3","target":"message"}
+	「……なあ。婆さん。
+	　せめてコーヒー、温め直さないか……？
+	　おかわりするからさ」
+
+//;リリー
+//;……
+
+@@message{"faceFile":"64_50_fa_lily_0_0_0_0.png","label":"リリー","target":"message"}
+	「……」
+
+@@se{"playCount":0,"ambient":false,"id":"conro","volume":0.4,"file":"SE_A5_09269.mp3"}
+	婆さんは、漆黒のコーヒーポットを持ってかがむと。
+	カウンターの向こうでガスのコンロが燃えた音がして
+	……少しして、すえたコーヒーの香りが漂いだす。
+
+@@soundfade{"time":500,"volume":0,"target":"conro"}
+@@message{"faceFile":"01_fa_gian_bad1_1_2_3_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0961.mp3","target":"message"}
+	「……最高だ、くそったれ」
+
+@@message{"target":"message"}
+	……半年、いや、もっとか――
+	……久しぶりの、コーヒーの香り……。
+	……すえてはいるが、今の俺にはお似合いか。
+
+@@message{"target":"message"}
+	俺は、例のカネの束から……
+	さっきのオツリは、ポケットに入れたまま。
+	念のため、１ドル札をカウンターに滑らせた。
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0962.mp3","target":"message"}
+	「婆さん、これいくら……」
+
+@@message{"target":"message"}
+	だが、婆さんはそのドル札に手を触れず――
+	奥の、俺が昨夜泊まった部屋の方にグイと力強い親指
+	を立て……それを、グルンと回す。
+
+@@message{"target":"message"}
+	……メシ代は、部屋代にコミってことか？
+	……ってことは。
+	……このめしも、あのキチガイ野郎のおごりか。
+
+@@message{"target":"message"}
+	カーヴォロ。……あの野郎――
+
+@@message{"target":"message"}
+	俺は毒づいてから。
+	目の前の、分厚いパンの上にアスパラガスとサラミが
+	チリソースで接着され盛られたブツをとって、食う。
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"volume":0.05,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Gian_ChiliBeat","volume":1,"file":"SE_Medical_0003_b.mp3"}
+@@image{"file":"damage_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":3,"type":"shake2small","time":250,"x":3}
+@@image{"file":"02_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":1,"time":1000}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	目から火花が出る、というやつだった。
+	そのチリソースは見た目よりはるかに強烈で――
+	だが、この辛さ、そしてこみ上げる旨味は……
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_ChiliBeat"}
+	間違いなく、シャバの味。夢にまで見たメシの味。
+	……俺は、ガツガツと固いサラミを噛み。
+	……ふわふわのアスパラガス、さくさくのタマネギ。
+
+@@message{"target":"message"}
+	その歯ごたえとうま味に、俺はうめき声を漏らす。
+
+//１杯め飲み干す
+@@message{"target":"message"}
+	食ってから気づいた、パンは重曹なんかで膨らませた
+	とうもろこしのパンだったが――
+	冷めたコーヒーが無くなるほど、食って、飲んで……
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"paper2","volume":1,"file":"SE_A6_17470_a.mp3"}
+//２杯め注ぐ
+@@message{"target":"message"}
+	半分、がっついて食ったパンを古新聞の上に戻すと
+	同時に、婆さんが、湯気を立てる黒い液体をカラの
+	カップに注いでくれる。
+
+@@soundfade{"time":500,"volume":0,"target":"paper2"}
+@@se{"playCount":0,"ambient":false,"id":"sosogu2","volume":1,"file":"SE_Kitchen_0016.mp3"}
+@@message{"target":"message"}
+	今度は、コーンシロップでずっしり重くなったほうの
+	パンを食って……。
+	……目の前が真っ白になる、強烈な甘味。……くそ。
+
+@@soundfade{"time":500,"volume":0,"target":"sosogu2"}
+//２杯め飲み干す
+@@message{"target":"message"}
+	脳みその奥まで痺れる、甘味と、甘味。甘味だけだ。
+	俺は、その甘いパンを先に全部食って……
+	お代わりのコーヒーでそれを胃袋に流し込んで。
+
+@@se{"playCount":0,"ambient":false,"id":"cup","volume":1,"file":"SE_Kitchen_0002.mp3"}
+	……何度目かの、ため息のようなうめき声が出る。
+	……くそったれ。ここが、シャバだ。
+	……こんな汚いババアのめしで、涙が出そうだ――
+
+@@soundfade{"time":500,"volume":0,"target":"sosogu2"}
+//ここで３杯め
+@@message{"target":"message"}
+	すえたコーヒーの酸っぱささえ、心地よく感じる。
+	俺は、３杯目のコーヒーでコーンシロップの強烈な
+	甘味を心地よく洗いながら。
+
+@@message{"target":"message"}
+	古新聞の上の残りのチリソースの山に、目と指を……。
+
+@@sestop{}
+// →[rockwell05_01casablanca01:]
+// END

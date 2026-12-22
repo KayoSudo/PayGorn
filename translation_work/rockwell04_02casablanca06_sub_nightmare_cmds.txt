@@ -1,0 +1,82 @@
+//シーンID[ rockwell04_02casablanca06_sub_nightmare ]
+----
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;ロックウェルにて　ジャンの悪夢　そして孤独な目覚め
+//;最初は黒画面から
+//;※ジャンの夢からスタートします
+//;↓悪夢の中　息切れ風でお願いいたします
+@@sound{"volume":0,"file":"BGM_bad21.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@wait{"force":false,"time":1000}
+@@message{"label":"ジャン","voiceFile":"gian_0953.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+//;SE:苦しい呼吸
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+//;演出　画面フェードイン
+//;監獄の中から　トンネル　不気味な森の中
+
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf05_circle01.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":750}
+@@image{"file":"BG01_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf05_circle01.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+
+@@layervisible{"visible":false,"id":"message"}
+@@message{"target":"message"}
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf05_circle01.png"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"label":"ジャン","voiceFile":"gian_0954.mp3","target":"message"}
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf05_circle01.png"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":750}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1500,"pattern":"amf05_circle01.png"}
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__rockwell04_02casablanca06_sub_nightmare_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+
+@@soundfade{"volume":0,"time":1500}
+//　BlackOutとBlackOut_REVには同一のマトリクスを書くこと
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+// →[rockwell04_02casablanca07:]
+@@wait{"force":false,"time":1000}
+@@sestop{}
+// END

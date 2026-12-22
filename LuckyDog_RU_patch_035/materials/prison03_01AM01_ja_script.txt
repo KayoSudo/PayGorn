@@ -1,0 +1,214 @@
+//シーンID[ prison03_01AM01 ]
+
+@@params{"randomFlg":false,"parameter":{"DayPrison":"３日目／"},"global":false}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;SE:遠めで響く　鉄格子のきしみ
+//;背景:刑務所/独房（朝）
+@@se{"playCount":0,"ambient":false,"id":"MainGateOpen","volume":0.5,"file":"SE_Facilities_0004.mp3"}
+	真っ暗な中、ひどく遠くに感じる音がして――
+	俺は、目を覚ました。
+
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.7,"y":-14,"flipX":false,"file":"gradation_01_rev.png"}
+@@image{"target":"EFF2","alpha":0.7,"y":-14,"flipX":false,"file":"gradation_01.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	目は覚ましたが、両のマブタは固く閉じたまま。
+	薄汚れたシーツを頭からかぶって、俺は暗闇の中でう
+	ずくまって、いた。
+
+@@soundfade{"time":250,"volume":0,"target":"MainGateOpen"}
+	さっきの音は、この階の通廊、その唯一の出口である
+	鉄扉のロックを開いた音だ。
+	こいつが、俺たちホールマンの目覚ましだ。
+
+@@message{"target":"message"}
+	あと少しで、起床のベルが鳴り響く――
+
+@@message{"target":"message"}
+	俺たちホールマンは、その起床ベルの前に起きだして
+	鉄格子の前で起立して待ってないといけない。
+	そうでないと……ホールマン職を失う。
+
+@@message{"target":"message"}
+	それはわかっていたが……昨日、というか今朝方まで
+	ずっと続いていた外の慌ただしさ、騒音のせいで俺は
+	ほとんど眠れていなかった。
+
+@@message{"target":"message"}
+	…………このまま、どうなってもいいと――
+	……ただ、この臭くて冷えきった空気、闇の中でうず
+	くまって全てから逃げていたいと……。
+
+@@message{"target":"message"}
+	マジで、そんなことを考え、してしまいそうになる。
+	だが……。
+
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical01_vrt.png"}
+//;SE:ベッドのきしみ　布バタバタ　起きだす
+
+@@se{"playCount":0,"ambient":false,"id":"Sheet01","volume":1,"file":"SE_LF_0009.mp3"}
+	俺はうんざりしながらベッドから降りる。
+
+@@soundfade{"time":250,"volume":0,"target":"Sheet01"}
+	そして、起床のベルが鳴る前に鉄格子の前へ。
+	そこで手をズボンの縫い目に合わせて直立。
+	……さあ、ベルの前に看守とホールマンどもが来る。
+
+@@message{"target":"message"}
+	そうしたら、俺たちホールマンはまた外に出て、楽で
+	つまらない仕事と引き換えに、わずかの自由としょっ
+	ぽい特権を手に……。
+
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"image1","alpha":0.15,"y":-14,"flipX":false,"file":"BG01_01_01.png"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	…………？……。
+
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"image1","alpha":0.5,"y":-14,"flipX":false,"file":"BG01_01_01.png"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	……。……あれ……？？
+
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@layervisible{"visible":false,"id":"message"}
+//;SE:起床のベル
+@@se{"playCount":0,"ambient":false,"id":"MorningSIREN_1","volume":0.5,"file":"SE_A6_19546.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"","label":"囚人14","voiceFile":"","target":"message"}
+	「……え、え、どうなってんだこりゃあ？」
+
+@@message{"target":"message"}
+	なんだ？　ワケが分からなかった……。
+	看守たちが俺らホールマンを外に出す前に、起床の
+	ベルがこの階、この棟全体に鳴り響いていた。
+
+@@message{"target":"message"}
+	他の房にいる、ご同業のホールマンが戸惑った声を
+	出しているのが聞こえる、俺のカン違いじゃない。
+	……なんだ、どうした？？
+
+//;SE:ざわめき　ひかえめ
+
+@@message{"target":"message"}
+	他の囚人たちも目を覚まして、声が聞こえてくる。
+	だが……俺たち囚人を独房から出す看守の姿も、他
+	のホールマンの姿も、見えない。足音も聞こえない。
+
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW01"}
+@@message{"faceFile":"","label":"囚人８","voiceFile":"","target":"message"}
+	「……お、おい、なんだ？　看守のセンセイは……」
+
+@@message{"faceFile":"","label":"囚人７","voiceFile":"","target":"message"}
+	「なんで……出してもらえねえんだ、まさか……」
+
+@@message{"faceFile":"","label":"囚人８","voiceFile":"","target":"message"}
+	「冗談じゃねえ……」
+
+@@message{"target":"message"}
+	囚人たちの不安が奏でるざわめきの中、それをかき消
+	す足音が割り込んで来ることも無いまま――。
+
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW01"}
+@@soundfade{"time":1500,"volume":0,"target":"MorningSIREN_1"}
+//;時間経過
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	――何も起こらないまま、時間だけが無情に過ぎて……。
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@sestop{"id":"MorningSIREN_1"}
+//;時間経過
+
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW02","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW02"}
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	……なんだ、こりゃあ？
+	どうなってんだ、よ。おいおい……。
+
+@@message{"target":"message"}
+	俺は、直立不動の姿勢をそうっと、崩す。
+
+//;SE:囚人ざわめき　不穏
+
+@@message{"target":"message"}
+	……おーい、看守のセンセイよー……。
+	これ、遅刻ってレベルじゃねーぞ。
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	――おかしい。
+
+@@message{"target":"message"}
+	起床のベルが鳴ってから、もうどれくらい経った？
+	……時計がなくても、かるーく３０分ちかくは時間が
+	過ぎてしまっているのが、わかる。
+
+@@message{"target":"message"}
+	こんな時間まで看守が来ないとか、ありえない。
+	……だが――
+	来ない。俺たちは、囚人どもは独房の中だ。
+
+@@message{"faceFile":"","label":"囚人８","voiceFile":"","target":"message"}
+	「お、おい……かんべんしてくれよ」
+
+@@soundfade{"time":1500,"volume":0.75,"target":"AMB_ZAW02"}
+//;SE:囚人ざわめき　鉄格子揺れる
+
+@@message{"target":"message"}
+	囚人たちのざわめきが、次第に大きくなる。
+	こらえ性のないやつが鉄格子を揺さぶって音を立てて
+	いるのも聞こえる。
+
+@@message{"target":"message"}
+	無駄口も鉄格子に触るのも、もし看守に見つかったら
+	ただじゃすまない。だが……。
+	男たちの不安は、次第に大きくなっていっている。
+
+@@message{"target":"message"}
+	やべえ……。
+	また日干じゃねえだろうな――。
+
+@@message{"target":"message"}
+	俺のハラの中にも、じんわりと……。
+	つい先日の恐怖と苦痛が、よみがえってくる……。
+
+@@message{"target":"message"}
+	――クソッ……
+	……どうなってんだ、ったく。
+
+@@message{"target":"message"}
+	俺は、高い鉄格子の窓と天井のコンクリを見上げなが
+	らつぶやく。
+	……今は、こうやって待つしか無い。
+
+@@message{"target":"message"}
+	いや……。待つ、じゃないな。
+	我慢して、耐えるしか無い…………。
+
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW02"}
+//;時間経過
+// →[prison03_01AM02:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@sestop{}
+// END

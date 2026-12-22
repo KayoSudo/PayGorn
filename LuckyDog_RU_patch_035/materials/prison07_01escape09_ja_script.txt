@@ -1,0 +1,321 @@
+//シーンID[ prison07_01escape09 ]
+@@layervisible{"visible":false,"id":"message"}
+@@sound{"volume":1,"file":"BGM_gt09.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"Gian_Step1","volume":0,"file":"SE_Footstep_0025.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Luchino_Step1","volume":0,"file":"SE_Footstep_0017.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Ivan_Step1","volume":0,"file":"SE_Footstep_0013.mp3"}
+@@soundfade{"time":1000,"volume":0.7,"target":"Gian_Step1"}
+@@soundfade{"time":1000,"volume":0.7,"target":"Luchino_Step1"}
+@@soundfade{"time":1000,"volume":0.7,"target":"Ivan_Step1"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"GuardGun","volume":0.25,"file":"SE_Weapon_0034.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@wait{"force":false,"time":250}
+@@message{"faceFile":"01_fa_gian_3_5_4_0_4_1_0.png","label":"ジャン","voiceFile":"gian_0636.mp3","target":"message"}
+	「……！　始まったか」
+
+@@message{"faceFile":"04_fa_luchino_3_4_0_2_1_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0153.mp3","target":"message"}
+	「……！！　おい、今のは――」
+
+@@message{"faceFile":"06_fa_ivan_4_0_2_2_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0177.mp3","target":"message"}
+	「あの音は……散弾だぜ。
+	　ハッ……。看守が、ぶっ放したか。
+	　どうやら火事だけじゃ済んでねえみたいだぜ」
+
+@@message{"target":"message"}
+	――火だけでは、なかった。
+	このマジソン刑務所に溜め込まれていた色んなモノ。
+	それらが、この数分のあいだに爆発を始めていた。
+
+@@message{"target":"message"}
+	……急ごう。
+	俺の仕掛け通りだが――俺“以外”に、何かを仕掛け
+	ている奴がいたら？　そいつを出し抜かないと。
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Step1"}
+@@soundfade{"time":350,"volume":0,"target":"Luchino_Step1"}
+@@soundfade{"time":1000,"volume":0,"target":"Ivan_Step1"}
+@@message{"faceFile":"04_fa_luchino_5_4_6_0_0_1_0_1.png","label":"ルキーノ","voiceFile":"luchino_0154.mp3","target":"message"}
+	「……待て、そこだ」
+
+//;足音停止
+
+@@sestop{"id":"Gian_Step1"}
+@@sestop{"id":"Luchino_Step1"}
+@@sestop{"id":"Ivan_Step1"}
+@@message{"target":"message"}
+	ベルナルドの、独房――。
+	俺は、手に握りこんでいたピンを持ち直し……。
+
+@@message{"faceFile":"01_fa_gian_4_5_0_0_0_0_0_1.png","label":"ジャン","voiceFile":"gian_0637.mp3","target":"message"}
+	「……ビンゴ、だぜ。
+	　ルキーノ、頼む。イヴァンを監視……するフリ、で。
+	　そのあいだにベルナルドを出す」
+
+@@message{"faceFile":"04_fa_luchino_2_4_4_0_3_1_0_1.png","label":"ルキーノ","voiceFile":"luchino_0155.mp3","target":"message"}
+	「……急げよ。ラッキードッグ。
+	　なんだか嫌な予感がしてきやがった――」
+
+@@soundfade{"time":250,"volume":0,"target":"GuardGun"}
+//;SE:こんこんと鉄格子を叩く音
+//;脱獄指令を伝えて以降、ジャンと接触できず。のベルナルド。久々に登場。
+//;火事と暴動の気配に緊張、苛立ち。そこへ現れた看守の姿に警戒。
+@@se{"playCount":0,"ambient":false,"id":"LockPick01","volume":1,"file":"SE_Misc_0018.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"LockPick01"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@message{"faceFile":"03_fa_bernardo_1_0_1_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0138.mp3","target":"message"}
+	「看守……？　……なんだ、俺が何かしたか――」
+
+@@sestop{"id":"LockPick01"}
+//;SE:ピッキングのピン、ピキーン
+@@message{"faceFile":"01_fa_gian_3_5_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0638.mp3","target":"message"}
+	「……チャオ、ベルナルド……」
+
+@@message{"target":"message"}
+	俺は、鉄格子から少し後ずさったベルナルドの前に。
+	そして帽子のつばに手指をかけながら顔を――
+
+//;↓意外すぎて、最初は　……。
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Bel_StdUP","volume":1,"file":"SE_LF_0014.mp3"}
+@@message{"faceFile":"03_fa_bernardo_3_0_8_1_1_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0139.mp3","target":"message"}
+	「……。
+	　な……。なっ、ッ！？　じゃ、ジャン――」
+
+@@soundfade{"time":250,"volume":0,"target":"Bel_StdUP"}
+	帽子のつばに隠した俺の顔、目を見て……。
+	ベルナルドがガタッと動き、鉄格子に駆け寄る。
+	彼は、何か言おうとして息を吸い込み――
+
+@@message{"target":"message"}
+	……さすが。その寸前でこらえて、潜めた声。
+	だが顔は、急に若返ったようになって、目を見開いて
+	俺の方に食い入る。
+
+@@image{"file":"03_st_bernardo_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"03_fa_bernardo_3_0_3_0_5_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0140.mp3","target":"message"}
+	「……ジャン……！！　あ、ああ……ああ！
+	　無事……だった、のか……。
+	　ああ……！　良かった――ジャン……」
+
+@@message{"faceFile":"01_fa_gian_3_5_0_0_3_0_0.png","label":"ジャン","voiceFile":"gian_0639.mp3","target":"message"}
+	「……すまねえ、待たせちまったな。
+	　てか、謝ることが多すぎるワ。
+	　――あとでまとめて説明してワビ入れる。今は」
+
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"03_fa_bernardo_3_0_1_0_5_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0141.mp3","target":"message"}
+	「……？　あ、ああ。わかった――」
+
+@@message{"target":"message"}
+	俺は、鍵で独房の扉を開ける手つき、そのフリをしな
+	がら……ピッキングのピンを持ち、１本、２本。
+	そしてシリンダーを回す３本目を――
+
+//;SE:ピッキング
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@se{"playCount":0,"ambient":false,"id":"LockPick02","volume":1,"file":"SE_Misc_0018.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"LockPick02"}
+@@message{"faceFile":"01_fa_gian_3_5_0_0_4_1_0.png","label":"ジャン","voiceFile":"gian_0640.mp3","target":"message"}
+	「すぐ出してやるぜ、ベルナルド」
+
+@@soundfade{"time":250,"volume":0,"target":"LockPick02"}
+@@message{"faceFile":"03_fa_bernardo_3_0_1_1_2_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0142.mp3","target":"message"}
+	「な、に……？　じゃあ、まさか」
+
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	……クソ、落ち着け俺。看守の、フリだ……。
+	ガチで扉に顔ごと張り付けば、もっと楽だが……。
+	今、周りの囚人に下手に騒がれたくない。
+
+@@message{"target":"message"}
+	だが……目ざとい連中が俺に気づいて、
+
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_gayagaya.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW01"}
+@@message{"faceFile":"","label":"囚人74","voiceFile":"","target":"message"}
+	「な、な……なあなあ、看守さん……！
+	　そいつ出すんなら、俺らも出せ、出してくれよ！」
+
+@@message{"faceFile":"","label":"囚人75","voiceFile":"","target":"message"}
+	「火事、火事……！　火事なんだろ、なあ！？」
+
+@@message{"target":"message"}
+	チッ……。クソ、この鍵、上の階とは別モンかよ。
+
+@@message{"target":"message"}
+	囚人たちが、ベルナルドだけを出そうとしている俺に
+	向かって騒ぎ出す。今はまだ、ブーブー言ってるだけ、
+	だったが……。クソ、ぶち殺してやりてえ……。
+
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+//;↓こわい看守モード
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW01"}
+@@message{"faceFile":"04_fa_luchino_4_4_5_4_4_0_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0156.mp3","target":"message"}
+	「……――騒ぐな、このクズども！！
+	　火事は、ただのボヤだ！
+	　とっくに下の階で消し止めた！　だから騒ぐな！」
+
+@@message{"faceFile":"","label":"囚人76","voiceFile":"","target":"message"}
+	「……ヒッ……」
+
+@@message{"target":"message"}
+	……不意に、ルキーノが俺でもギョッとするぐらい、
+	ココの看守のそれより、はるかに真面目で厳しそうな
+	声を出して囚人たちを一喝していた。
+
+//;SE:ざわざわ　消えてゆく
+
+@@message{"target":"message"}
+	……やるじゃん。――ありがてえ
+
+@@message{"faceFile":"03_fa_bernardo_3_0_1_1_0_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0143.mp3","target":"message"}
+	「な……あの声は――
+	　ルキーノも、来てるのか……！？」
+
+@@message{"faceFile":"01_fa_gian_3_5_0_2_5_1_0.png","label":"ジャン","voiceFile":"gian_0641.mp3","target":"message"}
+	「ああ。イヴァンも引っ張ってきたぜ。
+	　あんたを出せば、あとは……ナイフ使いだけだ。
+	　……よっ。ヨッ、シャ！」
+
+//;SE:鍵が開く
+
+@@se{"playCount":0,"ambient":false,"id":"key1","volume":1,"file":"SE_Facilities_0034.mp3"}
+	うまいこと、ルキーノが芝居を打ってくれていた。
+	囚人どもが、あの水も断たれた懲罰を思い出して声を
+	飲み込んだとき――俺も、ひと仕事終える。
+
+@@soundfade{"time":500,"volume":0,"target":"key1"}
+//;SE:鉄格子、開く。
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_Facilities_0043.mp3"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_2_5_7_4_1_2_0.png","label":"ジャン","voiceFile":"gian_0642.mp3","target":"message"}
+	「……細かいフリは、抜きで。
+	　行こうぜベルナルド――こっちだ……！」
+
+@@soundfade{"time":500,"volume":0,"target":"door1"}
+@@message{"faceFile":"03_fa_bernardo_3_0_7_0_1_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0144.mp3","target":"message"}
+	「あ、ああ……。ジャン、すま、ない……」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@message{"target":"message"}
+	ベルナルドは、何か怯えるように、警戒するように
+	して開かれた鉄格子をくぐり……。
+	何か言おうとして、そして。
+
+@@message{"faceFile":"03_fa_bernardo_3_0_1_0_1_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0145.mp3","target":"message"}
+	「……ッ――おどろいたな……」
+
+@@message{"target":"message"}
+	離れていたルキーノ、そしてイヴァンの姿を目にして
+	ギクッとするが、すぐに肩をため息で落とし仲間たち
+	のほうに小さく指を振っていた。
+
+@@message{"faceFile":"03_fa_bernardo_2_0_0_1_0_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0146.mp3","target":"message"}
+	「ジャン、おまえ……看守の……
+	　服を用意――いや、奪ったのか？」
+
+@@message{"faceFile":"01_fa_gian_4_5_0_0_3_1_0_1.png","label":"ジャン","voiceFile":"gian_0643.mp3","target":"message"}
+	「ああ。“すまねえ”のウチのひとつさ。
+	　ちっとどころか、大幅に計画が狂ったんでな」
+
+@@message{"faceFile":"01_fa_gian_3_5_4_0_5_1_0.png","label":"ジャン","voiceFile":"gian_0644.mp3","target":"message"}
+	「この火元は、俺。
+	　――今から抜けるぜ。次はジュリオだ」
+
+@@message{"faceFile":"04_fa_luchino_4_4_7_3_4_0_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0157.mp3","target":"message"}
+	「ファンクーロ、クソッタレた状況だが――
+	　今は、この金髪に有り金全部賭けるぞ俺は！」
+
+@@message{"faceFile":"06_fa_ivan_3_0_1_1_3_1_0.png","label":"イヴァン","voiceFile":"ivan_0178.mp3","target":"message"}
+	「ファック、他人まかせのバクチかよクソ……！
+	　ああ、くそ――それより。
+	　あの気味の悪ぃオボッチャマの房はどっちだ？」
+
+@@message{"faceFile":"03_fa_bernardo_3_0_7_0_4_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0147.mp3","target":"message"}
+	「……！　あ、ああ。急ごう。
+	　この先だ――この通廊の奥、いちばん端の房に
+	　あいつは収監されていたはずだ」
+
+@@message{"faceFile":"01_fa_gian_3_5_0_0_5_0_0.png","label":"ジャン","voiceFile":"gian_0645.mp3","target":"message"}
+	「オッケ。さあて――走るぜ」
+
+//;SE:ジャンが先行で走る　革靴
+
+@@se{"playCount":0,"ambient":true,"id":"CR4_RUN","volume":0.8,"file":"SE_Footstep_0005.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni01_center.png"}
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni01_center.png"}
+	俺が、もう看守のふりをやめて走りだすと――
+
+//;SE:ついて走る　複数
+
+@@message{"target":"message"}
+	誰か１人でも欠けたら、俺の賭けはそこで終わる。
+	――もう、このバクチからは降りられない。
+	俺は、ベルナルドの言った通廊の奥へ、走った。
+
+@@message{"target":"message"}
+	いちばん、奥……。あれか――！
+
+@@message{"target":"message"}
+	その通廊は、棟の吹き抜けを囲む形でぐるりと
+	Ｕの字の形になっている。
+	その曲がり角、カーブの角にある独房に俺は――
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	走って、その奥にいるあのナイフ使いの姿を……。
+
+@@soundfade{"time":750,"volume":0,"target":"CR4_RUN"}
+@@soundfade{"volume":0,"time":500}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	俺は、その独房の前で足を止め――
+	……いや。足が、ギクッと止まってしまった。
+
+@@message{"target":"message"}
+	……！？　な、どういうこった……
+
+//;画面　
+//;背景:刑務所/独房（夜、消灯）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	その独房の中には――誰も、いなかった。
+	……誰も……。居なかった。
+	鉄格子の扉も、開け放たれたまま――
+
+@@message{"target":"message"}
+	ベッドのシーツも整えられたままの、その独房は……。
+	最初から、そこには誰も収監されていなかったかの
+	ようにガランとして、無機質で――無人、だった。
+
+// →[prison07_01escape10:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

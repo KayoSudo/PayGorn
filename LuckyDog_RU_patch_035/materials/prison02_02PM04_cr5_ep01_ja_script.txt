@@ -1,0 +1,333 @@
+//シーンID[ prison02_02PM04_cr5_ep01 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	バタバタ、ダラダラとした食堂での作業が一段落。
+	作業に駆り出されていたホールマンどもはさっそく、
+	そこらに座ってグダグダはじめる。
+
+@@message{"target":"message"}
+	毎度のように、サイコロを使った安いバクチ、そして、
+	くだらない会話と煙草の煙が充満する中……。
+	俺は頃合いを見計らって、その場を離れる。
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+@@soundfade{"time":2000,"volume":0,"target":"GianStep1"}
+	……次の食事当番までには、あと少し時間がある。
+	まずは……囚人連中で、話ができそうなやつを探そう。
+
+@@message{"target":"message"}
+	外から来た新入りの囚人は、シャバで何があったかを
+	知っているかもしれない。古株の囚人なら、何か俺の
+	知らないことを知っているかも……しれない。
+
+//;背景:刑務所/中央通路（夕）
+//;SE:男たちのざわめき　少し荒っぽい　ホイッスル交じる
+@@message{"target":"message"}
+	ここに並ばされた囚人たちは、ちょうど労役が終わっ
+	た様子だ。
+
+@@message{"target":"message"}
+	埃やタールにまみれた、くたびれた姿の囚人たちがぞ
+	ろぞろと列を組まされて、進み――
+
+@@image{"file":"BG01_04_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	看守や、見張り役のホールマンの棍棒や怒声に脅され
+	ながら、洗面所に群がって手や顔を洗っていた。
+	こいつらがあと少しすると、食堂に流し込まれる。
+
+@@message{"target":"message"}
+	洗面所の周りは、さながら養豚場の様相だった。
+
+@@message{"target":"message"}
+	……ま、養豚場なんて見たこと無いんだけど、さ。
+	そんな感じに、ぞろぞろ詰め込まれた家畜のような
+	囚人の一団――
+
+@@message{"target":"message"}
+	囚人たちは、汚く濡れた洗面所の周りに群がって
+	いたが……その群れも、だらしない列もほとんど
+	動かない。
+
+@@message{"target":"message"}
+	追い立てる看守たちの手際が悪すぎ、囚人たちは多す
+	ぎ、そして連中の手も顔も汚れすぎ、蛇口は少なすぎた。
+	手洗いをあきらめた連中が、ばらばら別の群れを作る。
+
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"看守６","voiceFile":"","target":"message"}
+	「あと５分だ！　急げノロマども！」
+
+@@message{"target":"message"}
+	看守の罵声が飛ぶが、囚人たちの群れはジワと揺れた
+	だけで、状況に変化なし。
+	……これは好都合だ。
+
+@@image{"file":"BG01_04_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	俺は、何か用事を済ませに来たふりをして観察。
+	――チラと見ても分かる状況は……。
+
+@@message{"target":"message"}
+	先に洗面を済ませた囚人たちは、いくつかのグループ
+	になってひそひそ声でだべっていた。
+
+@@message{"target":"message"}
+	やはり、大型派閥は……アメ公、ギャングのグループ。
+	３つくらいの集団になって、出来の悪い牧羊犬な看守
+	が見守る中、ヤクザな羊になって周囲を威圧している。
+
+@@message{"target":"message"}
+	そのスキマに……ヘマをした堅気さんや犯罪者の集団。
+	それから少し離れて固まっているのは、ＣＲ：５を含む、
+	マフィア系の囚人たちだった。
+
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	さすがにベルナルドたち幹部の顔は見えないが、何人
+	か見覚えのあるお仲間、兵隊の囚人のツラがあった。
+
+@@message{"target":"message"}
+	どいつも、もう手洗いはあきらめて壁際に集まっている。
+	そういえば……このゴタゴタになってからお仲間のヒ
+	ラ囚人たちと話したことはなかったな。
+
+@@message{"target":"message"}
+	もしかしたら、何か仕入れているかも……。
+	あるいは兄貴分から何か聞かされているかもしれない。
+	俺は、刺青仲間の囚人たちの方へチラと指を立て、
+
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@message{"faceFile":"01_fa_gian_4_0_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0242.mp3","target":"message"}
+	「よう、兄弟。オツカレさんです」
+
+//;↓コワモテの武闘派のおっさんです　リーダー格
+@@message{"faceFile":"","label":"囚人20","voiceFile":"","target":"message"}
+	「――……ン……」
+
+@@message{"target":"message"}
+	声をかけた俺に……。
+	コンクリの壁際に集まり、立ったり座ったりしていた
+	男たちの目が、ぞろり、ぞろりと不ぞろいに俺を見る。
+
+@@message{"target":"message"}
+	“なんだ、こいつ？”という視線がそろって飛んでくる。
+	……ちょっと後悔したくなる一瞬。
+	俺が次の言葉を探しているあいだに、
+
+//;↓ジャンより若い、新入りの弟分です
+@@message{"faceFile":"","label":"囚人21","voiceFile":"","target":"message"}
+	「……なんだ、おまえかよ」
+
+@@message{"target":"message"}
+	兵隊たちのひとりが、俺の顔を思い出して――
+	つまらなさそうに、ペッと床につばを吐いた。
+	……あちゃー、なんかファーストコンタクト失敗風味。
+
+//;↓ケンカ上等の若手
+@@message{"faceFile":"","label":"囚人22","voiceFile":"","target":"message"}
+	「ホールマンだったか、ラッキードギーよお。
+	　うまいことやったもんだな、ええ？」
+
+@@message{"target":"message"}
+	壁に寄りかかっていた兵隊、袖をまくった二の腕に深々
+	とＣＲ：５の刺青が彫られているその男が、声は笑
+	いながら――だが笑っていない目で俺を見る。
+
+@@message{"target":"message"}
+	……ちっとまずったかな。
+	一日中、強制労働でこき使われてクタクタになった彼
+	らには、俺がズルをしたこすっからい男……。
+
+@@message{"target":"message"}
+	に、見えてしまっているのかもしれない。
+	まあ、半分はそうなんだが……。
+	どうする……？　ココは引き上げるか――
+
+@@message{"faceFile":"","label":"囚人21","voiceFile":"","target":"message"}
+	「最近、ギャングどもにも火を売ってんだって？
+	　イイご身分だなあ、おい」
+
+@@message{"faceFile":"","label":"囚人22","voiceFile":"","target":"message"}
+	「売ってんのは火だけか、キンパツちゃん」
+
+@@message{"target":"message"}
+	さすがに、ムカッときたが……。
+	看守やほかのホールマン、そして囚人たちがいる前で
+	口喧嘩もゲンコツ喧嘩もできるはずがない。
+
+@@message{"target":"message"}
+	俺は、この場は引き上げようと――
+	だが、その俺の前で一番年かさの兵隊が、この集まり
+	の中ではリーダーらしきコワモテの男が、
+
+//;――いい加減にしとけ:小声で、通達を忘れたのか！？とたしなめる意味合いで
+@@soundfade{"volume":0,"time":500}
+@@message{"faceFile":"","label":"囚人20","voiceFile":"","target":"message"}
+	「おい、おまえら。――いい加減にしとけ」
+
+@@message{"faceFile":"","label":"囚人21","voiceFile":"","target":"message"}
+	「……な……。……あ、あ。ああ」
+
+@@message{"faceFile":"","label":"囚人22","voiceFile":"","target":"message"}
+	「……チッ、しまっ……。やべ……」
+
+@@message{"target":"message"}
+	？？？　何だ、急に……？
+	年かさの男に小声で、小さく叱られたしなめられただ
+	けで、俺に喧嘩を売ってきていた若造たちは、
+
+@@message{"target":"message"}
+	そしてほかの四、五人の兵隊たちも、全員が何かを
+	思い出したようにハッとして……。
+	俺の前で、気まずそうに床を見たりしていた。
+
+@@sound{"volume":1,"file":"BGM_bad11.mp3"}
+@@message{"faceFile":"","label":"囚人20","voiceFile":"","target":"message"}
+	「その、すンませんです。
+	　若いヤツらが口の利き方なってませンで」
+
+@@message{"faceFile":"01_fa_gian_2_0_10_2_0_2_0.png","label":"ジャン","voiceFile":"gian_0243.mp3","target":"message"}
+	「え？　その、それどういう……」
+
+@@message{"target":"message"}
+	ワケが分からなかった。
+	さっきまで、刺々しかったお仲間の兵隊たちの目と空
+	気は……あの一言で、急変していた。
+
+@@message{"target":"message"}
+	お仲間の囚人たちの目は……。
+	俺への、嫉妬というか羨望というか、なんだろう。
+	なんか一歩俺から引いてるというか……？
+
+@@message{"faceFile":"","label":"囚人20","voiceFile":"","target":"message"}
+	「その、俺らみンな叔父貴たちから聞かされています。
+	　今回は、おめでとう……ございます」
+
+@@message{"faceFile":"","label":"囚人21","voiceFile":"","target":"message"}
+	「その……すいやせんっした……兄ぃ。申し訳ねえっ
+	　す」
+
+@@message{"faceFile":"","label":"囚人22","voiceFile":"","target":"message"}
+	「あんた……いや、ラッキードッグ、の命令に従え、
+	　と。
+	　隊長たちから、言われてます」
+
+@@message{"target":"message"}
+	……隊長？　ベルナルドやルキーノたち幹部から？
+	おいおい、俺のほうは特にな～んも聞いてないぜ……。
+
+@@message{"faceFile":"","label":"囚人22","voiceFile":"","target":"message"}
+	「あ、俺らはグレゴレッティ隊のソルダートでさ」
+
+@@message{"faceFile":"","label":"囚人21","voiceFile":"","target":"message"}
+	「俺もそうッス。ルキーノ兄貴のシマで……」
+
+@@message{"faceFile":"","label":"囚人20","voiceFile":"","target":"message"}
+	「俺は、本部付きの――カポ・アレッサンドロ直属で
+	　シノギやらしてもらってます」
+
+@@message{"target":"message"}
+	うほっ、久しぶりに親父の、ボスの名前聞いたよ。
+	って、ことは……。
+
+@@message{"target":"message"}
+	……ここにいるのは全員、チンピラや下っぱじゃない。
+	まっとうな、いわゆるコーサ・ノストラの構成員だ。
+	それがなんで、格下っぽい俺に敬語……？
+
+@@message{"target":"message"}
+	……。あ……もしかして――
+	俺は……目の前の男たちに悪いと思いながらも、少し
+	カマをかけてみることにした。
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0244.mp3","target":"message"}
+	「ご苦労さんです。
+	　若輩モンですが、コンゴトモヨロシク」
+
+@@message{"target":"message"}
+	俺のその言葉に……男たちは、静かにうなずく。
+	年かさの男が、小さく、だが胸に手を当てる俺ら風の
+	敬礼をすると、このグループの全員がそれに習った。
+
+@@message{"target":"message"}
+	……うわあ、こりゃマジだ。
+	このマジソンにブチ込まれているＣＲ：５の囚人たち
+	には、何か――俺の知らない何かの指令が来たらしい。
+
+@@message{"target":"message"}
+	……クソ、なんだ？
+	……俺を粛清したりリンチしたりする雰囲気でも、
+	ない。
+
+@@message{"target":"message"}
+	たぶん、なんかの役が俺にくっついてきたか……。
+
+@@message{"faceFile":"01_fa_gian_1_0_10_5_3_0_0.png","label":"ジャン","voiceFile":"gian_0245.mp3","target":"message"}
+	「――それじゃ、失礼。
+	　また何かあったら、ツラ出すよ。
+	　俺に用のあるときはホールマンづてに伝言頼む」
+
+@@message{"faceFile":"","label":"囚人20","voiceFile":"","target":"message"}
+	「はい。叔父貴たちを、頼ンます」
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":true,"id":"GianStep2","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+	俺は、凶暴な猟犬たちといった風なヤクザたちの前か
+	ら威厳らしきものがあるフリをして……立ち去る。
+
+@@soundfade{"time":250,"volume":0,"target":"GianStep2"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"","label":"看守６","voiceFile":"","target":"message"}
+	「クズども、整列しろ！　エサの時間だ！」
+
+@@message{"target":"message"}
+	洗面台の周りの混雑は前よりひどくなっていた。
+	俺はその雑踏に紛れて、食堂の方に戻りながら考える。
+
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	……たぶん――ＣＲ：５で、何かが起こって……いる。
+
+@@message{"target":"message"}
+	そして、俺になにやら役職かなにかが降ってきたっぽい。
+	――ムショがこの有様のせいで、俺本人より先に、兵隊
+	さんたちの方に指令が飛んじまった気配だった。
+
+@@message{"target":"message"}
+	……面倒な事になってきやがった。
+
+@@message{"target":"message"}
+	出世させてもらうのはいいんだが……。
+	俺たちヤクザ、マフィアが役職だけをくれるワケはない。
+	それにはきっと、面倒なシゴトがくっついてくる――
+
+@@message{"target":"message"}
+	たぶん、ベルナルドあたりから正式な指令が届くはず、
+	だった。……それまで、俺は待つしか無い。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

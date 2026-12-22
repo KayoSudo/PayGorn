@@ -1,0 +1,255 @@
+//シーンID[ prison03_02PM04_scrapyard_ep01_01 ]
+
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant02_rt.png"}
+	…Отлично, можно пройти.
+	Крадусь, стараясь
+	не привлекать внимания
+
+@@message{"target":"message"}
+	ни охраны, ни зэков…
+
+@@message{"target":"message"}
+	Иду на восточную сторону двора,
+	где работают заключённые.
+	Не к тем штабелям,
+
+@@message{"target":"message"}
+	где мы устроили совет капо.
+	Сюда снаружи подведена
+	железная дорога.
+
+@@message{"target":"message"}
+	Здесь громоздятся
+	ржавые машины
+	с облезшей краской.
+
+@@message{"target":"message"}
+	А среди них копошатся зэки,
+	точно чёрно-белые чертята.
+
+@@message{"target":"message"}
+	Подхожу к площадке,
+	где разбирают машины
+	на металл и резину.
+
+@@message{"target":"message"}
+	Ого. Тут охрана
+	посерьёзнее?..
+
+@@message{"target":"message"}
+	Надзирателей здесь больше.
+	И все начеку.
+	Ещё бы: у каждого зэка
+
+@@message{"target":"message"}
+	в руках такая штука,
+	что хоть сейчас
+	пускай в ход как оружие.
+
+@@message{"target":"message"}
+	Попытка не пытка…
+	Подхожу к надзирателю
+	с дробовиком.
+
+@@message{"target":"message"}
+	Думаю, с мощным оружием
+	человек чувствует себя
+	спокойнее.
+
+@@message{"faceFile":"01_fa_gian_2_0_1_3_4_0_0.png","label":"Джан","voiceFile":"gian_0381.mp3","target":"message"}
+	«Извиняйте, разрешите?
+	Из столовой послали, велели тут людей пересчитать.
+	Я быстро…»
+
+@@message{"target":"message"}
+	На мою выдумку
+	надзиратель молча
+	указывает подбородком: проходи.
+
+@@message{"target":"message"}
+	Но добавляет…
+
+@@message{"faceFile":"","label":"Надзиратель A","voiceFile":"","target":"message"}
+	«Закончишь —
+	обязательно вернись сюда.
+	Проверю, что у тебя с собой».
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":1500,"volume":0,"target":"GianStep1"}
+	Ага, понятно.
+	Кланяюсь, поддакиваю
+	и прохожу мимо охраны
+
+@@message{"target":"message"}
+	в горы металлолома.
+
+@@message{"target":"message"}
+	А там…
+
+//;SE:金属の分解　アセチレンバーナー
+@@se{"playCount":0,"ambient":false,"id":"syuu1","volume":1,"file":"SE_Ambient_0071.mp3"}
+	Будто в ремонтной
+	или жестяной мастерской:
+	оглушительный грохот металла,
+
+@@message{"target":"message"}
+	шипение резаков
+	и особенная гарь,
+	когда режут железо.
+
+@@message{"target":"message"}
+	Ищу знакомые лица…
+
+//;SE:バーナーSE　閃光など演出
+//;イヴァン登場
+
+@@se{"playCount":0,"ambient":false,"id":"burner1","volume":1,"file":"SE_A5_09270.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"syuu1"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni01_center.png"}
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"burner1"}
+	Ослепило!..
+	Вот он, Иван.
+	Сгорбился над старым «Фордом»,
+
+@@message{"target":"message"}
+	сыплет искрами
+	из резака.
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep2","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	Оглядываюсь по сторонам
+	и нарочно захожу туда,
+	где Иван меня увидит.
+
+@@soundfade{"time":250,"volume":0,"target":"GianStep2"}
+	Заметив меня,
+	он отводит от лица
+	защитный щиток…
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_1_0_0_0_1_0.png","label":"Иван","voiceFile":"ivan_0121.mp3","target":"message"}
+	«А, это ты.
+	Всё шляешься без дела, сука».
+
+@@message{"target":"message"}
+	Хорошенькое приветствие.
+	Впрочем, это же Иван.
+	Очерчиваю пальцем кружок:
+
+@@message{"target":"message"}
+	тут безопасно?
+	Спрашиваю без слов.
+
+@@message{"faceFile":"06_fa_ivan_4_0_1_1_4_0_0.png","label":"Иван","voiceFile":"ivan_0122.mp3","target":"message"}
+	«Да нормально всё.
+	Не ори — и никто не услышит.
+	Ушей чужих нет, да и грохот такой».
+
+@@message{"faceFile":"01_fa_gian_1_0_0_1_3_0_0.png","label":"Джан","voiceFile":"gian_0382.mp3","target":"message"}
+	«Ясно. Тут наших бойцов не видно.
+	Ты точно в порядке?»
+
+@@message{"faceFile":"06_fa_ivan_3_0_6_1_0_0_0.png","label":"Иван","voiceFile":"ivan_0123.mp3","target":"message"}
+	«М? А, ну это…»
+
+@@se{"playCount":0,"ambient":false,"id":"simeru1","volume":0.6,"file":"SE_Water_0008.mp3"}
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"simeru1"}
+	Иван закручивает
+	несколько вентилей
+	ацетиленового резака
+
+@@message{"target":"message"}
+	и осторожно кладёт его
+	на груду лома.
+
+//;SE:ガス停止　小さいバックファイア
+@@message{"faceFile":"06_fa_ivan_4_0_1_3_1_0_0.png","label":"Иван","voiceFile":"ivan_0124.mp3","target":"message"}
+	«Тут железок полно, место опасное.
+	Бандитов сюда не пускают,
+	если нет связей или рабочей квалификации».
+
+@@message{"faceFile":"01_fa_gian_2_0_10_4_3_0_0.png","label":"Джан","voiceFile":"gian_0383.mp3","target":"message"}
+	«Ясно, поговорить самое место.
+	А квалификация — какая?»
+
+@@image{"file":"06_st_ivan_prison_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_4_0_1_2_6_0_0.png","label":"Иван","voiceFile":"ivan_0125.mp3","target":"message"}
+	«А? Ты тоже безрукий, что ли?
+	С такими резаками работать уметь надо!»
+
+@@message{"faceFile":"01_fa_gian_2_0_0_4_3_0_0.png","label":"Джан","voiceFile":"gian_0384.mp3","target":"message"}
+	«Ого, так ты умеешь?
+	Бандит, а специальность честная есть.
+	Молодец».
+
+@@message{"faceFile":"01_fa_gian_2_0_12_0_6_0_0.png","label":"Джан","voiceFile":"gian_0385.mp3","target":"message"}
+	«У меня-то ничего. Разве что судимости».
+
+@@image{"file":"06_st_ivan_prison_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	Я восхищаюсь
+	совершенно искренне.
+	А Иван…
+
+@@image{"file":"06_st_ivan_prison_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_4_0_0_0_0_1_0.png","label":"Иван","voiceFile":"ivan_0126.mp3","target":"message"}
+	«Да я не на учёбе штаны протирал, придурок!
+	Такому на работе учатся.
+	На работе!»
+
+@@image{"file":"06_st_ivan_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_3_0_2_1_5_0_0.png","label":"Иван","voiceFile":"ivan_0127.mp3","target":"message"}
+	«Ха! Как с драками и бабами.
+	Кто на деле не пробовал,
+	от того в нужный момент толку не будет».
+
+@@message{"target":"message"}
+	Ага, понятно.
+	Не его мудрость понятна —
+	а то, как легко
+
+@@message{"target":"message"}
+	он ведётся на похвалу.
+
+@@message{"faceFile":"01_fa_gian_4_0_0_1_0_0_0_0.png","label":"Джан","voiceFile":"gian_0386.mp3","target":"message"}
+	«Здорово, что ты сюда пробился, Иван.
+	Правда-правда. Этот металлолом
+	ещё может нам пригодиться».
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_4_0_1_2_4_0_0.png","label":"Иван","voiceFile":"ivan_0128.mp3","target":"message"}
+	«Хм. Очкарик с рыжим тут бы не справились.
+	Кстати… ты…»
+
+@@message{"target":"message"}
+	Тут его прервали.
+
+// →[prison03_02PM04_scrapyard_ep01_02:]
+@@sestop{}
+// END

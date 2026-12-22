@@ -1,0 +1,142 @@
+//シーンID[ prison00_prologue16 ]
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":3000,"volume":0.25,"target":"AMB_ZAW01"}
+@@image{"file":"BG01_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+//;SE:ゲート開放、警備　あわせて独房のざわめき
+
+@@message{"target":"message"}
+	Часов в тюрьме нет,
+	который час — не знаю.
+	Но по этой темноте…
+
+@@message{"target":"message"}
+	И по голове,
+	ещё одуревшей спросонья…
+
+@@message{"target":"message"}
+	Сейчас, наверное,
+	уже за полночь?
+	И в такое время откуда-то…
+
+@@message{"target":"message"}
+	Нет, со стороны главных ворот
+	доносится такой странный грохот,
+	что и днём бы вздрогнул.
+
+@@message{"faceFile":"","label":"Заключённый 3","voiceFile":"","target":"message"}
+	«Ч-чего?.. Эй, что за дела?
+	Что это шумит среди ночи?»
+
+//;↓本編で８番房にいた囚人
+//;今回はジャンの正面の房（本編でイヴァンが入っていた房）
+@@message{"faceFile":"","label":"Заключённый 4","voiceFile":"","target":"message"}
+	«Эй… Это как понимать?
+	Главные ворота открывают?
+	Сейчас-то?!»
+
+//;↓ＧＤ系囚人は、なんとなく状況を把握
+@@message{"faceFile":"","label":"Заключённый 2","voiceFile":"","target":"message"}
+	«Эй, да это же!..
+	Серьёзно? Фа-ак! Они приехали!»
+
+@@message{"target":"message"}
+	На нашем этаже
+	гудят уже все одиночки.
+	Мне не послышалось, я не сплю!
+
+@@message{"target":"message"}
+	Никого ведь не предупреждали.
+	Грохот среди ночи
+	всполошил всю эту ораву.
+
+@@message{"faceFile":"","label":"Заключённый 5","voiceFile":"","target":"message"}
+	«Эй, это ж поезд слышно!
+	Что творится?.. Эй! Надзиратель!»
+
+@@message{"faceFile":"","label":"Заключённый 6","voiceFile":"","target":"message"}
+	«Ха… Ха-ха! Бля, взаправду, что ли?
+	Вот теперь начинается веселье!»
+
+@@message{"target":"message"}
+	Да что тут, чёрт возьми, происходит?
+	Ворота открывают?
+	И что… что это за звук?..
+
+@@message{"target":"message"}
+	В камере ни зги не видно.
+	Только мечусь от каждого звука
+	и ни черта не понимаю.
+
+@@message{"target":"message"}
+	Что там снаружи?..
+
+@@message{"target":"message"}
+	Сижу в темноте,
+	слышу непонятный шум…
+	Ещё немного — и сам запаникую.
+
+@@message{"target":"message"}
+	А надзирателей почему-то
+	ни слуху ни духу.
+
+@@message{"target":"message"}
+	Хоть глянуть, что там снаружи!..
+	Решаюсь пустить в ход
+	одну из карт, припасённых для побега.
+
+@@message{"target":"message"}
+	Если заметят —
+	мало не покажется.
+
+//;SE:ガキン　鉄が折れる
+
+@@se{"playCount":0,"ambient":false,"id":"Break_Pipe01","volume":1,"file":"SE_School_0009.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Break_Pipe02","volume":0.3,"file":"SE_Action_0013.mp3"}
+@@colorflush{"color":2986344447,"time":100,"postTime":150,"preTime":50}
+@@message{"target":"message"}
+	С тех пор как поселился в этой камере,
+	держал на примете одну трубку
+	в каркасе кровати: у сварного шва сгнила.
+
+@@message{"target":"message"}
+	Хватаюсь за неё
+	и ломаю изо всех сил.
+
+@@soundfade{"time":250,"volume":0,"target":"Break_Pipe01"}
+@@soundfade{"time":250,"volume":0,"target":"Break_Pipe02"}
+@@message{"target":"message"}
+	Железная трубка длиной примерно в фут
+	легко отламывается.
+
+@@message{"target":"message"}
+	В таком гаме мой вандализм
+	никто и не заметит.
+	Я к этой трубке…
+
+//;SE:シーツめくる
+
+@@se{"playCount":0,"ambient":false,"id":"Sheet_Open01","volume":1,"file":"SE_Apparel_0002.mp3"}
+	Сдёргиваю с кровати простыню
+	и привязываю её конец
+	к середине обломка.
+
+@@message{"target":"message"}
+	Выходит короткая верёвка
+	в форме вытянутой буквы Т.
+
+@@soundfade{"time":500,"volume":0,"target":"Sheet_Open01"}
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__prison00_prologue16_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@sestop{}
+// END

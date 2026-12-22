@@ -1,0 +1,379 @@
+//シーンID[ rockwell04_04casablanca ]
+@@sound{"volume":1,"file":"BGM_bad04.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+	……。……Чёрт-ц！ Тот лысый —— в
+	следующий раз встретив избив дам……！
+
+@@message{"target":"message"}
+	……Дурачишься ведь。50 долларов жалкие
+	гроши и старенький пистолет навязав,
+	остальное как хочешь делай, что ли ——
+
+@@message{"target":"message"}
+	Живот голоден ведь……
+
+@@message{"target":"message"}
+	……Жалко。Уже живёшь даже нечего
+	делать, мол думая даже。Печёную
+	картошку съев содовую выпил только
+
+@@message{"target":"message"}
+	живот,
+
+//;SE:空腹
+
+@@se{"playCount":0,"ambient":false,"id":"hara","volume":1,"file":"SE_Medical_0002.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"hara"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	……Наоборот, наполовину еду вложили
+	из-за яростного голода живота дно в
+	бушевал. ……Но, открыты магазин ——
+
+//;ちょいと間
+//;背景:ロックウェル/市街（昼）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":true,"id":"step3","volume":1,"file":"SE_Footstep_0023.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+@@wait{"force":false,"time":1500}
+@@image{"file":"BG02_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+	……。Fanculo……
+
+@@message{"target":"message"}
+	……Вернулся ведь。Роквелла, пешком
+	диапазон кружил будучи。Еду продаёт
+	магазин ищешь время ——
+
+@@soundfade{"volume":0,"target":"step3"}
+	Этот, чёртов и Fanculo грязный магазин
+	перед до, я вернулся и…… магазин,
+	вскинул взгляд. Днём смотришь если,
+
+@@message{"target":"message"}
+	опять грязный.
+
+@@message{"target":"message"}
+	Давно, так называемый уводящий мотель
+	—— и бакалея, и заправка. И бордель.
+	Та бабка, там хозяйка. Королева.
+
+@@message{"target":"message"}
+	То сейчас же……。Кариозной дыры будто
+	стал этот магазин, вывеска тоже
+	выцвела, освещения свет тоже все
+
+@@message{"target":"message"}
+	умерли ——
+
+@@message{"target":"message"}
+	……Но, этот вокруг других делать похоже
+	магазин не было. Теперь, другой искать
+	силы тоже нет. Я то……
+
+@@message{"target":"message"}
+	Краска и декоративная бумага облезшая,
+	Касабланка называемое логово дверь
+	открыв, внутрь вошёл.
+
+//;SE:ドアがきしんで開く
+
+@@se{"playCount":0,"ambient":false,"id":"doorbell","volume":1,"file":"SE_A6_25663.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"door","volume":1,"file":"SE_Facilities_0042.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+//;背景:ロックウェル/カサブランカ/カフェ
+//;リリー
+//;――……
+
+@@image{"file":"02_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":750}
+@@message{"faceFile":"64_50_fa_lily_0_0_0_0.png","label":"Лили","target":"message"}
+	«—— ……»
+
+@@soundfade{"volume":0,"target":"doorbell"}
+@@soundfade{"volume":0,"target":"door"}
+	……Там。Грязный магазин внутри, пятен
+	полная истрепавшаяся, грязная скатерть
+	повешена стойки противоположной в.
+
+@@message{"target":"message"}
+	……Пыли полная восковая кукла будто
+	——чуть не шевелится, не говорит, дышит
+	даже не будто бабки фигура, неизменно
+
+@@message{"target":"message"}
+	была.
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0957.mp3","target":"message"}
+	«……。Эй, ба…… бабка. Что-то еда ——»
+
+//;リリー
+//;…………
+@@message{"faceFile":"64_50_fa_lily_0_0_0_0.png","label":"Лили","target":"message"}
+	«…………»
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_0_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0958.mp3","target":"message"}
+	«……。Ураган, Лили……？ ……Еда есть ли？»
+
+@@message{"target":"message"}
+	Я, вчерашнего Бакши парня голос
+	вспомнив. Этот бабки имя？ рот произнёс
+	когда。—— Бабка, такой большой птицы
+
+@@message{"target":"message"}
+	будто двинувшись。
+
+@@message{"faceFile":"64_50_fa_lily_0_0_0_0.png","label":"Лили","target":"message"}
+	«……»
+
+//;リリー
+//;……
+//;SEカウンターに物を置く
+// 婆の効果音はファンタジーにしてみた
+@@se{"playCount":0,"ambient":false,"id":"pan","volume":1,"file":"SE_LF_0009.mp3"}
+	Пыли полной стойки сверху на, что-то……
+	клали. То хорошо смотри если, большой
+	круглый хлеб…… хлеб, будто вещь было
+
+@@message{"target":"message"}
+	——
+
+@@soundfade{"time":500,"volume":0,"target":"pan"}
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"pankiru","volume":0.5,"file":"SE_A5_04103.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Бабка, тесака будто красная ржавчины,
+	но гикко настолько режущим ножом то
+	резав твёрдый доске будто хлеб вырезав
+
+@@message{"target":"message"}
+	когда……
+
+@@soundfade{"time":500,"volume":0,"target":"pankiru"}
+@@se{"playCount":0,"ambient":false,"id":"asu","volume":0.6,"file":"SE_A5_04104.mp3"}
+@@message{"target":"message"}
+	Тот нож для, дубинки только виделась
+	салями басу-басу резав хлеб на
+	наложив, туда бутылочную белую спаржу
+
+@@message{"target":"message"}
+	дзаку-дзаку выстроив…… этим не хватит
+	будто чили-соус поливает.
+
+@@soundfade{"time":500,"volume":0,"target":"asu"}
+@@se{"playCount":0,"ambient":false,"id":"negi","volume":1,"file":"SE_A5_04114.mp3"}
+	Дальше. Чили-соус цемент вместо
+	сделав…… сырой лук ножом супа-супа
+	резаное чили сверху разбросав, опять
+
+@@message{"target":"message"}
+	чили-соус, опять лук……。
+
+@@soundfade{"time":500,"volume":0,"target":"negi"}
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0959.mp3","target":"message"}
+	«……Ой-ой, бабка. Настолько не накладывай, не накладывай йо.
+	Пролив есть трудно мол, эй……。Не накладывай-а。А-а……。А-а»
+
+@@se{"playCount":0,"ambient":false,"id":"paper","volume":1,"file":"SE_A6_17468_a.mp3"}
+	Бабка не говорит, и слушать настроение
+	тоже нет будто……。Горой полную салями
+	хлеб, старой газете положив меня
+
+@@message{"target":"message"}
+	перед. И ещё 1 лист, хлеб режет
+	когда……
+
+@@soundfade{"time":500,"volume":0,"target":"paper"}
+	На этот раз то на, кукурузный сироп
+	будто вещь дабатто обливши…… то тоже,
+	меня перед ставит. Я, тот объём
+
+@@message{"target":"message"}
+	давление будучи когда ——
+
+//;SE:コーヒーを注ぐ　……じょぼじょぼ
+
+@@se{"playCount":0,"ambient":false,"id":"sosogu","volume":1,"file":"SE_Kitchen_0016.mp3"}
+@@message{"target":"message"}
+	Бабка, тоже пятен полную кофейную
+	чашку в, когда заварен тоже не знаю
+	греховный тёмный цвет кофе джобо-джобо
+
+@@message{"target":"message"}
+	налив, то тоже меня перед。
+
+@@soundfade{"time":500,"volume":0,"target":"sosogu"}
+	……Точно, киоске хорошо выходит меню
+	но ——
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_0_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0960.mp3","target":"message"}
+	«……Эй。Бабка。Хотя бы кофе, переподогрей не что ли……？ Долив
+	сделаю потому ведь а»
+
+//;リリー
+//;……
+
+@@message{"faceFile":"64_50_fa_lily_0_0_0_0.png","label":"Лили","target":"message"}
+	«……»
+
+@@se{"playCount":0,"ambient":false,"id":"conro","volume":0.4,"file":"SE_A5_09269.mp3"}
+	Бабка, угольно-чёрный кофейник держа
+	наклонилась когда。Стойки
+	противоположной в газовой плиты
+
+@@message{"target":"message"}
+	загорелась звук совершил…… немного
+	спустя, прокисшего кофе аромат поплыл。
+
+@@soundfade{"time":500,"volume":0,"target":"conro"}
+@@message{"faceFile":"01_fa_gian_bad1_1_2_3_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0961.mp3","target":"message"}
+	«……Высший класс ведь а, чёртов»
+
+@@message{"target":"message"}
+	……Полгода, нет, больше что ли ——
+	……Давно не было, кофе
+	аромат……。……Прокисший есть но, сейчас
+
+@@message{"target":"message"}
+	мне подходит что ли。
+
+@@message{"target":"message"}
+	Я, той денег связки из…… только что
+	сдачи, кармане оставил так. На всякий
+	случай, 1-долларовую стойку по
+
+@@message{"target":"message"}
+	скользнул。
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_0_3_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0962.mp3","target":"message"}
+	«Бабка, это сколько……»
+
+@@message{"target":"message"}
+	Но, бабка та долларовой к руку не
+	тронув —— глубины, я вчера ночевал
+	комната сторона к гуй-то сильно
+
+@@message{"target":"message"}
+	большой палец встал…… то, гурун
+	крутанул。
+
+@@message{"target":"message"}
+	……Еда плата, комнаты плата в включено
+	так дело что ли？ ……Так то дело。……Эта
+	еда тоже, тот сумасшедший парень
+
+@@message{"target":"message"}
+	угощение что ли。
+
+@@message{"target":"message"}
+	Cavolo。……Тот парень ——
+
+@@message{"target":"message"}
+	Я ругнувшись после。Глаз перед,
+	толстого хлеба сверху на спаржа и
+	салями чили-соусом склеены
+
+@@message{"target":"message"}
+	нагромождённое вещь взяв, ем。
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"volume":0.05,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Gian_ChiliBeat","volume":1,"file":"SE_Medical_0003_b.mp3"}
+@@image{"file":"damage_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":3,"type":"shake2small","time":250,"x":3}
+@@image{"file":"02_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":1,"time":1000}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Глаз из искры выходит, мол вещь
+	было。Тот чили-соус внешности чем
+	гораздо сильнее был —— но, эта
+
+@@message{"target":"message"}
+	острота, и поднимающейся вкусность
+	есть……
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_ChiliBeat"}
+	Без сомнения, воли вкус。Сна во даже
+	видел еды вкус。……Я, гацу-гацу и
+	твёрдую салями кусаю。……Пушистая
+
+@@message{"target":"message"}
+	спаржа, хрустящие лук。
+
+@@message{"target":"message"}
+	Тот хруст и вкусность к, я стон
+	выпустил。
+
+//１杯め飲み干す
+@@message{"target":"message"}
+	Съев после заметил, хлеб сода или
+	чем-то вздутый кукурузный хлеб был но
+	—— остывший кофе исчезнет настолько,
+
+@@message{"target":"message"}
+	ел, пил……
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"paper2","volume":1,"file":"SE_A6_17470_a.mp3"}
+//２杯め注ぐ
+@@message{"target":"message"}
+	Половину, жадно съеденный хлеб старой
+	газеты сверху вернуть с одновременно,
+	бабка, пар поднимающую чёрную
+
+@@message{"target":"message"}
+	жидкость пустой чашку в наливает даёт。
+
+@@soundfade{"time":500,"volume":0,"target":"paper2"}
+@@se{"playCount":0,"ambient":false,"id":"sosogu2","volume":1,"file":"SE_Kitchen_0016.mp3"}
+@@message{"target":"message"}
+	На этот раз, кукурузным сиропом
+	основательно тяжёлый ставший сторона
+	хлеб съев……。……Глаз перед белым
+
+@@message{"target":"message"}
+	становится, сильная сладость。……Чёрт。
+
+@@soundfade{"time":500,"volume":0,"target":"sosogu2"}
+//２杯め飲み干す
+@@message{"target":"message"}
+	Мозга глубины до немеет, сладость и,
+	сладость。Сладость только ведь。Я, тот
+	сладкий хлеб сначала всё съев……
+
+@@message{"target":"message"}
+	добавки кофе для то желудок в смыв。
+
+@@se{"playCount":0,"ambient":false,"id":"cup","volume":1,"file":"SE_Kitchen_0002.mp3"}
+	……Сколько раз-й раз, вздоха будто стон
+	выходит。……Чёртов。Здесь, воля
+	ведь。……Такой грязной бабки еды в,
+
+@@message{"target":"message"}
+	слёзы выйти похоже становится ——
+
+@@soundfade{"time":500,"volume":0,"target":"sosogu2"}
+//ここで３杯め
+@@message{"target":"message"}
+	Прокисшего кофе кислость даже, приятно
+	чувствую。Я, 3-й чашки кофе для
+	кукурузного сиропа сильную сладость
+
+@@message{"target":"message"}
+	приятно смывая。
+
+@@message{"target":"message"}
+	Старой газеты сверху оставшейся
+	чили-соуса горы к, глаз и пальцы……。
+
+@@sestop{}
+// →[rockwell05_01casablanca01:]
+// END

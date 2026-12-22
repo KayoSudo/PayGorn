@@ -1,0 +1,110 @@
+//シーンID[ rockwell03_03dianapalace12_badend01 ]
+@@sound{"volume":1,"file":"BGM_23.mp3"}
+@@image{"file":"BG02_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"pokke","volume":1,"file":"SE_RBSE_0263.mp3"}
+	俺は、テーブルの上で、元の持ち主の血で汚れていた
+	ワニ皮の財布をつかんで――
+	血もそのまま、ズボンのポケットにねじ込んだ。
+
+@@message{"faceFile":"","label":"シカゴマフィア２","voiceFile":"","target":"message"}
+	「て……！　てっ、めえ！
+	　ふざけんな、アニキのカタキ……だ！！」
+
+@@soundfade{"volume":0,"target":"pokke"}
+//;SE:ドン　テーブル殴る
+
+@@se{"playCount":0,"ambient":false,"id":"wood","volume":0.9,"file":"SE_392.mp3"}
+@@soundfade{"time":750,"volume":0,"target":"wood"}
+@@se{"playCount":0,"ambient":false,"id":"table","volume":1,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	ヤクザの一匹が、テーブルにドン！と両手を叩きつけ、
+	オレの方に大声を張り上げる。
+	オレは、そいつをどうでもいい目で見。
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_6_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0837.mp3","target":"message"}
+	「――今度は、お前か。オレの相手は」
+
+@@message{"faceFile":"","label":"シカゴマフィア２","voiceFile":"","target":"message"}
+	「……！　畜生――」
+
+@@soundfade{"volume":0,"target":"table"}
+	そいつはテーブルについていた手を離し、オレを――
+	……だが。
+	そいつが手を上げたとたん――
+
+@@message{"target":"message"}
+	それまで耐えていた、カードテーブルの脚のどこかが
+	――元から腐っていたのかもしれない――
+	でかいカードテーブルの脚が砕けて、傾ぎ……
+
+//;SE:ミシミシ　バキバキ
+@@se{"playCount":0,"ambient":false,"id":"misi","volume":1,"file":"SE_A5_07226.mp3"}
+@@message{"faceFile":"","label":"シカゴマフィア２","voiceFile":"","target":"message"}
+	「う、わ！　わ、わ……ァ、ああああーッ！！」
+
+@@soundfade{"time":1000,"volume":0,"target":"misi"}
+	車ぐらいある巨大なテーブルが――
+	木の砕ける音を立てながら、ゆっくりそして急激に傾
+	き……その下敷きになったヤクザが悲鳴を上げる。
+
+@@message{"faceFile":"","label":"シカゴマフィア２","voiceFile":"","target":"message"}
+	「ギ……ギャアアア！！　ひ、ひぎゃあ！」
+
+//;SE:倒れる巨大なテーブル　砕ける骨
+@@image{"file":"BG02_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"table3","volume":1,"file":"SE_A1_08146.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"table2","volume":1,"file":"SE_Vehicle_0026.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"table"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"bone1","volume":1,"file":"SE_ld1_00259.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"bone2","volume":1,"file":"SE_A5_13410.mp3"}
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"$y":0,"$x":12},"pattern":"move"},{"time":50,"params":{"$y":0,"$x":-12},"pattern":"move"},{"time":50,"params":{"$y":0,"$x":12},"pattern":"move"},{"time":50,"params":{"$y":0,"$x":-12},"pattern":"move"},{"time":50,"params":{"$y":0,"$x":12},"pattern":"move"},{"time":50,"params":{"$y":0,"$x":-12},"pattern":"move"},{"time":50,"params":{"$y":0,"$x":12},"pattern":"move"},{"time":50,"params":{"$y":0,"$x":-12},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":-5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":-5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":-5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":-5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":-5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":5},"pattern":"move"},{"time":100,"params":{"$y":0,"$x":-5},"pattern":"move"}],"id":"UC_TabelBreak","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allScreenLayer"}
+@@wait{"force":false,"time":1500}
+@@message{"target":"message"}
+	その二人目のマヌケな野郎は――
+	斜めに傾いだ巨大なカードテーブル、ギロチンのよう
+	なその角と床の間に挟まれ……骨が砕け、潰れる音。
+
+@@effectcommand{"command":"commandStop","id":"UC_TabelBreak"}
+@@soundfade{"volume":0,"target":"table3"}
+@@soundfade{"volume":0,"target":"table2"}
+@@soundfade{"volume":0,"target":"bone1"}
+@@soundfade{"volume":0,"target":"bone2"}
+@@message{"faceFile":"","label":"シカゴマフィア４","voiceFile":"","target":"message"}
+	「う、うわああ！？　なんだああ？」
+
+@@se{"playCount":0,"ambient":false,"id":"blood","volume":1,"file":"SE_RBSE_1320.mp3"}
+@@message{"faceFile":"","label":"シカゴマフィア２","voiceFile":"","target":"message"}
+	「ぐ……ブッ……！　ッ……ぶしゅ……」
+
+@@message{"target":"message"}
+	テーブルの下敷きになったマヌケは、その分厚い天板
+	に胸板を潰され――
+	口から、泡だった血を噴水のように吹き上げる。
+
+@@soundfade{"volume":0,"target":"blood"}
+	そして……すぐに、動かなくなった。
+
+@@message{"faceFile":"","label":"シカゴマフィア３","voiceFile":"","target":"message"}
+	「ひっ……ひいい！」
+
+@@message{"faceFile":"32_fa_colombi_0_1_1_2_1.png","label":"コロンビ","voiceFile":"colombi_0020.mp3","target":"message"}
+	「あ、あああ……！　か、神よ……」
+
+@@message{"target":"message"}
+	ハン、なさけねえヤクザどもだ。
+	普段はどんだけイキって、肩で風きって歩いてンだか
+	しらねえが――いっぺんビビると、これか。
+
+@@image{"target":"EFF1","alpha":0.24,"y":-14,"flipX":false,"file":"BG00_03_red_and_black.png"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+	オレは――
+	床を次第に赤く、真っ黒く染めてゆく血を見る。
+
+@@sestop{}
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[rockwell03_03dianapalace12_badend01_sub:＜P_Dice_01 == ON＞]
+// →[rockwell03_03dianapalace12_badend02:＜P_Dice_01 == OFF＞]
+// END

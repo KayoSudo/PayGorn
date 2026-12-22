@@ -1,0 +1,33 @@
+//シーンID[ prison07_01escape22 ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"Gian_RUN","volume":0,"file":"SE_Footstep_0024.mp3"}
+@@soundfade{"time":1000,"volume":0.9,"target":"Gian_RUN"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_08_04_blur_in_left.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	――もう、迷っている時間は無い。
+	ドツボにはまった俺でも、それくらいはわかる。
+	そして、時間もチャンスも、もう……。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG01_08_04_blur_side.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+	ほとんど、残っていない。
+
+@@message{"target":"message"}
+	……クッ、こっちで――!
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[prison07_01escape23:＜P_Baxy_01 == ON＞]
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[prison07_01escape23:＜P_Baxy_01 == OFF:P_Baxy_02 == ON:50％true＞]
+// →[prison07_01escape99_badend_hit:＜P_Baxy_01 == OFF:P_Baxy_02 == OFF＞]
+// END
