@@ -1,0 +1,417 @@
+//シーンID[ prison02_01AM03_luchino_ep03 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Ну что ж…
+	Как там наш здоровенный дядюшка?
+	Освоился ли?..
+
+@@message{"target":"message"}
+	С работой пока разобрались.
+	Изображаю, что отойду отлить,
+	и покидаю кружок отдыхающих
+
+@@message{"target":"message"}
+	холлманов.
+	Не спеша выхожу из столовой.
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":0.85,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+	В тюрьме уже почти
+	хуже некуда.
+	Даже я, привыкший к тюрьме,
+
+@@message{"target":"message"}
+	да ещё на должности холлмана,
+	готов взвыть
+	от здешних порядков.
+
+@@message{"target":"message"}
+	А как в этой обстановке
+	держится господин капо?
+	Тот красавчик-здоровяк Лукино…
+
+@@message{"target":"message"}
+	Немного тревожно за него.
+
+@@message{"target":"message"}
+	Уверенности у него хоть отбавляй.
+	Но в тюрьме ни рост,
+	ни сила ничего не значат.
+
+@@message{"target":"message"}
+	Против толпы
+	всё это — бумажка.
+
+@@message{"target":"message"}
+	Капо всё-таки,
+	наверняка справится…
+	Хорошо бы.
+
+@@message{"target":"message"}
+	Ошибётся, попадёт на зуб
+	зэкам или холлманам —
+	и его сомнут.
+
+@@message{"target":"message"}
+	Тогда и мне достанется:
+	мы ведь оба из CR:5.
+
+@@message{"target":"message"}
+	Хоть бы вёл себя тише,
+	пока не станет ясно,
+	что здесь происходит…
+
+@@message{"target":"message"}
+	Его этаж давно позавтракал.
+	Значит, у них сейчас
+	время весёлых-превесёлых
+
+@@message{"target":"message"}
+	принудительных работ.
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@sestop{"id":"GianStep1"}
+	Иду наружу,
+	на рабочую площадку —
+	посмотреть, как он там.
+
+//;背景:刑務所/運動場（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+//;SE:ざわめき　ホイッスルの音　遠め
+@@message{"faceFile":"01_fa_gian_2_0_4_0_0_0_0.png","label":"Джан","voiceFile":"gian_0185.mp3","target":"message"}
+	«О, работа кипит…
+	Здра-а-сьте! Меня из столовой прислали!»
+
+@@message{"target":"message"}
+	Окликаю надзирателей
+	и холлманов, которые
+	присматривают за работой зэков.
+
+@@message{"target":"message"}
+	Один холлман скучающе сплёвывает.
+
+@@message{"faceFile":"","label":"Заключённый 14","voiceFile":"","target":"message"}
+	«Чего? Надсмотрщиков хватает.
+	Живо обратно свои помои
+	собирай, новенький!»
+
+@@message{"faceFile":"01_fa_gian_1_0_10_1_3_0_0.png","label":"Джан","voiceFile":"gian_0186.mp3","target":"message"}
+	«А, ясно! Слушаюсь!»
+
+@@message{"target":"message"}
+	Козыряю.
+	Он опять сплёвывает,
+	похлопывает дубинкой по плечу
+
+@@message{"target":"message"}
+	и уходит. А я,
+	улучив момент, когда охрана
+	не смотрит, — к рабочим…
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep2","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@soundfade{"time":1500,"volume":0,"target":"GianStep2"}
+@@wait{"force":false,"time":500}
+//;材木を叩く音　積む音
+
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+	Фу, дёгтем несёт…
+
+@@message{"target":"message"}
+	Здесь складывают огромные,
+	с гроб величиной, брусья —
+	железнодорожные шпалы,
+
+@@message{"target":"message"}
+	выкрашенные дёгтем в чёрный цвет.
+	Само собой, вручную.
+
+@@message{"target":"message"}
+	Потом сверлят с обоих концов
+	отверстия под стяжные болты.
+	Тоже вручную:
+
+@@message{"target":"message"}
+	сверло держат и вращают
+	вчетвером.
+	Адский труд.
+
+@@message{"target":"message"}
+	Измотанные зэки
+	шатаются под тяжестью
+	шпал и сверлильного механизма.
+
+@@message{"target":"message"}
+	Стонут от боли,
+	но под взглядом надсмотрщиков
+	медленно работают дальше.
+
+@@message{"target":"message"}
+	На меня, холлмана,
+	со всех сторон смотрят
+	с холодной завистью и ненавистью…
+
+@@message{"target":"message"}
+	Нахожу высокую рыжую фигуру.
+	Как-никак старший по рангу.
+	И не Бернардо —
+
+@@message{"target":"message"}
+	таких отношений
+	у нас с ним нет.
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep3","volume":1,"file":"SE_Footstep_0033.mp3"}
+	Делаю крюк, чтобы Лукино
+	заранее меня увидел,
+	и тихонько подбираюсь к нему.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":250,"volume":0,"target":"GianStep3"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"04_fa_luchino_3_0_8_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0038.mp3","target":"message"}
+	«М-м? Ты?! Как ты сюда…»
+
+@@message{"faceFile":"01_fa_gian_1_0_7_5_3_0_0.png","label":"Джан","voiceFile":"gian_0187.mp3","target":"message"}
+	«Тс-с! Холлманы появляются где угодно».
+
+@@message{"target":"message"}
+	Оглядываюсь.
+	Почему-то других зэков рядом нет.
+	Удобно. Подхожу к Лукино…
+
+@@message{"faceFile":"01_fa_gian_4_0_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0188.mp3","target":"message"}
+	«Как вы тут?
+	Не ожидал, что ты сам будешь работать».
+
+@@message{"faceFile":"04_fa_luchino_1_0_1_0_0.png","label":"Лукино","voiceFile":"luchino_0039.mp3","target":"message"}
+	«А? Ты про это?»
+
+//;SE:木材の削れる音
+
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+@@se{"playCount":0,"ambient":false,"id":"Luchino_Dril01","volume":0.5,"file":"SE_S291-85.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Luchino_Dril01"}
+@@se{"playCount":0,"ambient":false,"id":"Bowl_Wood01","volume":1,"file":"SE_392.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Bowl_Wood01"}
+	Лукино один держит
+	стальной сверлильный механизм
+	больше человека ростом.
+
+@@message{"target":"message"}
+	Могучие руки вращают рукоять.
+	Рыжее от ржавчины сверло
+	со скрипом вгрызается в шпалу…
+
+@@message{"faceFile":"04_fa_luchino_2_0_1_2_2_0_0_0.png","label":"Лукино","voiceFile":"luchino_0040.mp3","target":"message"}
+	«Тут со мной и другие были.
+	Но от этих неумех только опасности больше.
+	Лучше уж одному… Ух!»
+
+@@message{"target":"message"}
+	В одиночку ворочает штуку,
+	рассчитанную на четверых.
+	Что тут скажешь…
+
+@@message{"target":"message"}
+	Зря волновался.
+	Или просто отлегло от сердца.
+
+@@message{"faceFile":"01_fa_gian_2_0_1_4_0_2_0.png","label":"Джан","voiceFile":"gian_0189.mp3","target":"message"}
+	«Ты точно справишься?
+	Тут и наши солдаты есть. Пусть помогут…»
+
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"04_fa_luchino_2_0_1_0_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0041.mp3","target":"message"}
+	«Не надо, не надо. От клетки и поганой жратвы
+	тело совсем застоялось.
+	Вместо штанги в спортзале… Ух!»
+
+@@message{"target":"message"}
+	Даже под робой видно,
+	как вздуваются мышцы рук и ног,
+	подчиняя себе огромное сверло
+
+@@message{"target":"message"}
+	и твёрдое дерево.
+	Да уж…
+
+@@message{"target":"message"}
+	Тюрьма ему
+	совершенно не подходит.
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_0190.mp3","target":"message"}
+	«Ты только не надрывайся. Кормят-то тут паршиво.
+	Будешь так себя изводить —
+	рано или поздно свалишься».
+
+@@image{"file":"04_st_luchino_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_4_0_1_0_2_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0042.mp3","target":"message"}
+	«Волнуешься за меня, пёсик? Ха-ха! Я понимаю.
+	Вот бы адвокат передачу принёс…»
+
+@@message{"faceFile":"01_fa_gian_1_0_4_1_5_0_0.png","label":"Джан","voiceFile":"gian_0191.mp3","target":"message"}
+	«Всё ещё не дают увидеться с адвокатом?»
+
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_5_0_3_0_3_0_0_0.png","label":"Лукино","voiceFile":"luchino_0043.mp3","target":"message"}
+	«Нет. Свидания запрещены, ничего не поделаешь.
+	И эта комиссия по правам человека нас игнорирует».
+
+@@message{"faceFile":"01_fa_gian_1_0_4_2_3_0_0.png","label":"Джан","voiceFile":"gian_0192.mp3","target":"message"}
+	«Понятно… Что ж, ничего не поделаешь.
+	А комиссия всё ещё здесь?
+	Я думал, они уже в другое место уехали».
+
+@@message{"faceFile":"04_fa_luchino_4_0_0_0_1_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0044.mp3","target":"message"}
+	«Ты о чём? Они этой площадкой и заведуют.
+	Эти самые правозащитники. Только что приходили».
+
+@@message{"faceFile":"01_fa_gian_2_0_1_0_0_2_0.png","label":"Джан","voiceFile":"gian_0193.mp3","target":"message"}
+	«Что? Серьёзно? Почему они-то?..
+	А как же их распрекрасные права человека?
+	Принудительный труд их не смущает?»
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	Лукино слушает меня
+	как дуновение ветерка
+	и месит столько бетона,
+
+@@message{"target":"message"}
+	что хватило бы
+	утопить двоих-троих…
+
+@@message{"faceFile":"04_fa_luchino_5_0_4_2_3_0_0_0.png","label":"Лукино","voiceFile":"luchino_0045.mp3","target":"message"}
+	«Только что наставления читали.
+	Приучают нас ценить труд и еду как награду за него.
+	Помогают исправиться, значит…»
+
+@@message{"faceFile":"04_fa_luchino_4_0_1_3_3_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0046.mp3","target":"message"}
+	«План по возвращению нас, опасных преступников,
+	в общество, говорят».
+
+@@message{"faceFile":"01_fa_gian_1_0_11_2_3_0_0.png","label":"Джан","voiceFile":"gian_0194.mp3","target":"message"}
+	«Слёзы благодарности наворачиваются».
+
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Пока мы ворчим,
+	сверло в руках Лукино
+	вгрызается в шпалы вдвое быстрее
+
+@@message{"target":"message"}
+	свёрл других зэков,
+	которых видно поодаль.
+
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"04_fa_luchino_1_0_1_0_0.png","label":"Лукино","voiceFile":"luchino_0047.mp3","target":"message"}
+	«Если дел нет — иди уже.
+	Не то поставлю тебя эту рукоять крутить».
+
+@@message{"faceFile":"01_fa_gian_4_0_0_1_3_0_0_0.png","label":"Джан","voiceFile":"gian_0195.mp3","target":"message"}
+	«А-а, понял, понял. Откланиваюсь!»
+
+@@message{"target":"message"}
+	Может, и не стоило тревожиться.
+	На работах тоже
+	лучше не выделяться…
+
+@@message{"target":"message"}
+	Но, похоже,
+	он по-своему приспосабливается
+	к тюремной жизни.
+
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Я уже повернулся спиной,
+	когда он окликнул меня…
+
+@@message{"faceFile":"04_fa_luchino_2_0_2_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0048.mp3","target":"message"}
+	«Ещё заходи, Счастливый пёс.
+	Сам-то я тебя вызвать не могу».
+
+@@message{"faceFile":"04_fa_luchino_4_0_1_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0049.mp3","target":"message"}
+	«Поговорю с адвокатом — и когда дело сдвинется,
+	работы для тебя найдётся немало.
+	Будь готов».
+
+@@message{"faceFile":"01_fa_gian_1_0_4_1_5_0_0.png","label":"Джан","voiceFile":"gian_0196.mp3","target":"message"}
+	«Работы?..»
+
+@@message{"target":"message"}
+	Как и Бернардо,
+	Лукино явно сидит здесь
+	с каким-то планом за пазухой.
+
+@@message{"target":"message"}
+	А то и не с одним.
+
+@@message{"target":"message"}
+	А я — «инструмент»
+	для осуществления этих планов?
+	Здесь я годен только на одно…
+
+@@message{"target":"message"}
+	Но рассчитывать
+	на такое… Хм…
+
+@@message{"faceFile":"04_fa_luchino_4_0_0_3_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0050.mp3","target":"message"}
+	«И если адвокат принесёт передачу, поделюсь.
+	Веди себя хорошо.
+	Иди уже, надзиратель смотрит».
+
+@@message{"faceFile":"01_fa_gian_1_0_7_5_1_0_0.png","label":"Джан","voiceFile":"gian_0197.mp3","target":"message"}
+	«Ой. Спасибо».
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep4","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@soundfade{"time":2500,"volume":0,"target":"GianStep4"}
+@@soundfade{"volume":0,"time":1500}
+@@message{"target":"message"}
+	Продолжая вращать сверло
+	на горе шпал,
+	Лукино негромко предостерегает меня.
+
+@@message{"target":"message"}
+	Я слегка киваю
+	и ухожу.
+
+@@message{"target":"message"}
+	Может, я слишком беспокоюсь
+	и зря лезу со своей заботой?
+	Похоже, он неплохо справляется.
+
+//;ここまで
+// →[prison02_02PM01_intro:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

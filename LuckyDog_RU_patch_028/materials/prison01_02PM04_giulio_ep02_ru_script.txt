@@ -1,0 +1,209 @@
+//シーンID[ prison01_02PM04_giulio_ep02 ]
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;SE:男たちのざわめき　下品
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	…
+
+@@message{"target":"message"}
+	Не знаю ни что могу сделать,
+	ни что должен. Но…
+
+@@message{"target":"message"}
+	В этой тюрьме всё настолько плохо,
+	что даже самая мелкая зацепка
+	или обрывок сведений
+
+@@message{"target":"message"}
+	могут и вправду решить,
+	жить тебе или умереть.
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	Ухожу не спеша, вразвалочку,
+	чтобы ни охрана, ни холлманы
+	не обратили внимания.
+
+@@soundfade{"time":1500,"volume":0,"target":"GianStep1"}
+//;背景:刑務所/１階通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	В этом корпусе вроде держат тех,
+	у кого короткие сроки.
+	Я и сам из таких,
+
+@@message{"target":"message"}
+	но за дурное поведение…
+	точнее, за прежние побеги —
+	сижу там, где следят строже.
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep2","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"GianStep2"}
+	Кто тут может
+	что-нибудь рассказать?
+	Перебираю в уме знакомых
+
+@@message{"target":"message"}
+	и приглядываюсь
+	к мужикам за решётками. Как вдруг…
+
+//;↓いきなりジャンさん登場、戸惑ってる雰囲気で
+@@message{"faceFile":"05_fa_giulio_5_0_1_0_0_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0014.mp3","target":"message"}
+	«А… А-а… Дж… Из… извините…»
+
+@@message{"target":"message"}
+	Голос доносится из камеры,
+	мимо которой я только что прошёл.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@message{"target":"message"}
+	А? Возвращаюсь на пару шагов.
+	За решёткой стоит высокий парень.
+	Здесь он особенно бросается в глаза.
+
+@@message{"target":"message"}
+	Постой… Это кто?..
+	Вроде знакомый…
+	Или путаю с кем-то?
+
+@@message{"faceFile":"05_fa_giulio_5_0_1_1_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0015.mp3","target":"message"}
+	«Я… хотел… А вы почему… здесь?»
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_0124.mp3","target":"message"}
+	«В смысле — почему? Я же холлман…»
+
+@@message{"target":"message"}
+	По лицу ясно:
+	слова «холлман»
+	этот парень не понимает.
+
+@@message{"target":"message"}
+	А лицо-то…
+	Красавчик, что ли…
+	Даже не знаю, как сказать.
+
+@@message{"faceFile":"01_fa_gian_4_0_1_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_0125.mp3","target":"message"}
+	«А ты, собственно, кто такой?»
+
+@@image{"file":"05_st_giulio_prison_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_2_0_1_0_2_1_0_0.png","label":"Джулио","voiceFile":"giulio_0016.mp3","target":"message"}
+	«…Ах… У…»
+
+@@message{"target":"message"}
+	Ч-что с ним?
+	Почему-то мои слова
+	словно задели его за живое.
+
+@@message{"target":"message"}
+	Смотрит, как собака,
+	которую отругали…
+
+@@message{"faceFile":"05_fa_giulio_3_0_1_1_1_0_1.png","label":"Джулио","voiceFile":"giulio_0017.mp3","target":"message"}
+	«Я… Я вот…»
+
+@@se{"playCount":0,"ambient":false,"id":"mekuru1","volume":1,"file":"SE_RBSE_0262.mp3"}
+	За решёткой он слегка
+	приподнимает край своей рубашки,
+	кое-где надорванной.
+
+@@message{"target":"message"}
+	Что?.. Ты чего делаешь?
+
+@@soundfade{"time":1000,"volume":0,"target":"mekuru1"}
+@@message{"faceFile":"01_fa_gian_2_0_1_2_0_2_0.png","label":"Джан","voiceFile":"gian_0126.mp3","target":"message"}
+	«Эй-эй, мужской стриптиз — не по моей…
+	Ого!..»
+
+@@message{"target":"message"}
+	Под рубашкой, на боку —
+	татуировка CR:5.
+	На белой коже
+
+@@message{"target":"message"}
+	поверх крепкого пресса
+	грубо выведены знакомые буквы.
+
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_2_0_1_0_0_2_0.png","label":"Джан","voiceFile":"gian_0127.mp3","target":"message"}
+	«А, так ты свой!
+	Из тех, кого позавчера привезли?»
+
+//;↓ジュリオはジャンを知っているのに、ジャンはジュリオに気づかない。しょんぼり
+@@message{"faceFile":"05_fa_giulio_5_0_0_1_4_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0018.mp3","target":"message"}
+	«Да… Я… только приехал…»
+
+@@message{"target":"message"}
+	Лицо незнакомое,
+	но с такой татуировкой
+	он точно наш.
+
+@@message{"target":"message"}
+	Какой-то рассеянный,
+	себе на уме.
+	Зато силёнки, похоже, есть.
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_0128.mp3","target":"message"}
+	«Угораздило тебя попасть в такой переплёт…
+	Ну, я тоже из наших. Будем знакомы».
+
+@@message{"target":"message"}
+	Тоже чуть сдвигаю ворот.
+	Моя татуировка CR:5 —
+	у ключицы.
+
+@@message{"faceFile":"05_fa_giulio_2_0_0_0_3_0_0_0.png","label":"Джулио","voiceFile":"giulio_0019.mp3","target":"message"}
+	«А… А-а…»
+
+@@message{"target":"message"}
+	Он смотрит на неё
+	и улыбается так счастливо,
+	что даже мне неловко.
+
+@@message{"target":"message"}
+	Ну и тип…
+	Небось у девчонок отбоя нет.
+
+@@message{"faceFile":"01_fa_gian_2_0_0_0_3_0_0.png","label":"Джан","voiceFile":"gian_0129.mp3","target":"message"}
+	«Я Джанкарло. А ты? Лицо незнакомое…
+	Вступил, пока я сидел?
+	У кого из капо служишь?»
+
+//;幹部＝コマンダンテ:イタリア語
+//;戦闘員＝ソルダート:イタリア語
+@@message{"faceFile":"05_fa_giulio_2_0_0_0_3_0_0_0.png","label":"Джулио","voiceFile":"giulio_0020.mp3","target":"message"}
+	«Я… Джулио. Меня повысили до капо…
+	Боевиков…»
+
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@soundfade{"volume":0,"time":1500}
+@@message{"faceFile":"01_fa_gian_2_0_1_1_5_2_0.png","label":"Джан","voiceFile":"gian_0130.mp3","target":"message"}
+	«А-а, капо… пф?!
+	Что?.. Ч-что?! Неужели…»
+
+@@message{"target":"message"}
+	Едва удерживаюсь,
+	чтобы не заорать.
+	Понижаю голос, глядя сквозь решётку.
+
+@@message{"target":"message"}
+	Неужели этот красавчик…
+
+//;▽
+//;include::prison01_02PM04_giulio_ep02_and_epxx_commonpart
+//;△
+// →[prison01_03Night:]
+@@sestop{}
+// END

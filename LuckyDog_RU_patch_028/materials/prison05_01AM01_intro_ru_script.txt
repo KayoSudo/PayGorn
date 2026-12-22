@@ -1,0 +1,325 @@
+//シーンID[ prison05_01AM01_intro ]
+
+@@params{"randomFlg":false,"parameter":{"DayPrison":"День 5 / "},"global":false}
+//;※冒頭は共通シーンです
+//;最初は黒画面から
+//;SE:遠くで鉄の扉　解錠　開く
+//;ウエイト
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"MorningSIREN_1","volume":0,"file":"SE_A6_19546.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"MorningSIREN_1"}
+//;背景:刑務所/上階通路（朝）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":0,"file":"BGM_03.mp3"}
+@@soundfade{"volume":1,"time":1500}
+	――В каком бы дерьмовом
+	мире ты ни жил, утро
+	приходит всё равно.
+
+@@message{"target":"message"}
+	Как разъярённые пчёлы,
+	чей улей разворошили,
+	являются надзиратели —
+
+@@message{"target":"message"}
+	с оружием наперевес.
+	А мы, по счастью, живы
+	и выбираемся из камер.
+
+@@soundfade{"time":500,"volume":0,"target":"MorningSIREN_1"}
+@@message{"faceFile":"","label":"Надзиратель 11","voiceFile":"","target":"message"}
+	«Тихо, дерьмовые
+	выродки…!
+	В коридор, в шеренгу!»
+
+@@message{"faceFile":"","label":"Надзиратель 11","voiceFile":"","target":"message"}
+	«Ни шагу,
+	пока не прикажу».
+
+@@message{"faceFile":"","label":"Надзиратель 14","voiceFile":"","target":"message"}
+	«…Э-э. Так вот.
+	Кто хочет на подсобные
+	работы?!»
+
+@@message{"faceFile":"","label":"Надзиратель 14","voiceFile":"","target":"message"}
+	«Желающие — руку вверх
+	и назваться».
+
+@@message{"target":"message"}
+	…В общем, и в этот день
+	собрали желающих
+	на работы.
+
+@@message{"target":"message"}
+	…Ну и я, конечно,
+	нагло записался.
+
+@@message{"target":"message"}
+	Увидев мою рожу,
+	надзиратель сплюнул,
+
+@@message{"target":"message"}
+	но объяснять новичку
+	всё с нуля — морока.
+	Так что я снова вкалывал.
+
+@@sestop{"id":"MorningSIREN_1"}
+	――Это же, по сути,
+	работа холлмана…
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Почему тюрьма вдруг
+	взяла и выкинула
+	систему холлманов —
+
+@@message{"target":"message"}
+	и теперь каждое утро
+	собирает заключённых
+	на те же работы,
+
+@@message{"target":"message"}
+	только прибавляя
+	себе хлопот…
+
+@@message{"target":"message"}
+	Сначала я не понимал,
+	в чём дело… но, похоже…
+
+@@message{"target":"message"}
+	В тюрьме внезапно
+	королями стали гэдэшники,
+	гангстеры —
+
+@@message{"target":"message"}
+	и им просто захотелось
+	свести счёты с системой,
+	что гоняла их самих —
+
+@@message{"target":"message"}
+	пусть даже и привилегированных.
+
+@@message{"target":"message"}
+	С системой холлманов
+	и с тем зверем на её
+	вершине — главным
+
+@@message{"target":"message"}
+	холлманом. Просто
+	хотелось расквитаться
+	и сбросить их в грязь.
+
+@@message{"target":"message"}
+	…И благодаря этому
+	даже в такой паршивой
+	тюрьме я ещё могу
+
+@@message{"target":"message"}
+	кое-как двигаться.
+	――Кто знает, куда
+	повернётся удача.
+
+@@image{"file":"BG01_10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Надзиратель 11","target":"message"}
+	«Так. Добровольцы,
+	ко мне, стройся!»
+
+@@message{"label":"Надзиратель 11","target":"message"}
+	«Поможем с раздачей
+	на внешней площадке.
+	Пошли».
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@message{"target":"message"}
+	День за днём — и я,
+	что ли…
+	уже привык.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"BG01_09_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	То же и у остальных,
+	кто записался
+	на работы.
+
+@@message{"target":"message"}
+	У всех в голове засела
+	память о том, как сидели
+	запертыми в камерах,
+
+@@message{"target":"message"}
+	как сохли там…
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	Пусть и горбатиться,
+	но выйти из камеры
+	хоть на миг раньше…
+
+@@message{"target":"message"}
+	Такая униженная жуть
+	и облегчение застыли
+	на этих лицах.
+
+@@message{"target":"message"}
+	…А я —
+	среди них, гашу лицо,
+	как могу…
+
+@@message{"target":"message"}
+	и шаг за шагом
+	иду к своему плану.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+//;画面切り替え
+//;背景:刑務所/運動場（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant02_rt.png"}
+	Снаружи подрядчики
+	подвозили еду
+	на грузовиках.
+
+@@message{"target":"message"}
+	Сделанную вчера,
+	остывшую до льда.
+
+@@message{"target":"message"}
+	С тех пор как закрыли
+	столовую — так всегда…
+
+@@message{"target":"message"}
+	Урок прошлой потасовки
+	на месте: у раздачи
+	дробовики и дубинки —
+
+@@message{"target":"message"}
+	надзиратели и гвардейцы.
+	Я, горбатясь, поглядываю
+	по сторонам…
+
+@@message{"target":"message"}
+	Все они, кажется,
+	измотаны голодом
+	и дрянной едой.
+
+@@message{"target":"message"}
+	Тех, кто ещё способен
+	буянить, уже
+	не осталось.
+
+@@message{"target":"message"}
+	И ещё…
+	Гэдэшников-гангстеров
+	почти не видно.
+
+@@message{"target":"message"}
+	Если кто и есть,
+	то будто прячется —
+
+@@message{"target":"message"}
+	Даже тише наших —
+	мафиози в проигрыше.
+	…Что это значит?..
+
+@@message{"target":"message"}
+	Выходит, гэдэшники
+	тоже бывают
+	двух сортов.
+
+@@message{"target":"message"}
+	И ещё…
+	Наших, капо, я ищу
+	в полосатой толпе —
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	…Лукино, который
+	слишком заметен,
+	нашёлся сразу.
+
+@@message{"target":"message"}
+	А вот Бернардо
+	и остальных не видно.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@message{"target":"message"}
+	…Ещё в камере ждут
+	очереди, или их уже
+	вывели. Ладно.
+
+@@message{"target":"message"}
+	Слишком вертеть головой
+	тоже плохо —
+	надзиратели заметят.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	Потом поищу
+	на других площадках.
+	А может, их отправили
+
+@@message{"target":"message"}
+	мести коридоры
+	внутри корпуса.
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@message{"target":"message"}
+	Меня гоняют с тяжёлыми
+	котлами, ящиками
+	хлеба и грязной посудой —
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Так — и что теперь.
+	Я вымотан вконец,
+	но нельзя раскисать.
+
+@@message{"target":"message"}
+	Пора заняться
+	своим промыслом.
+
+@@params{"randomFlg":false,"parameter":{"ActionPrison":"Ход 1 / "},"global":false}
+//;↑　共通シーンここまで
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[prison05_01AM02_canteen_ep03_01on:＜食堂:P_Tunnel = OFF_and_P_Gonzalez_02 == ON＞]
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[prison05_01AM02_canteen_ep03_02off:＜食堂:P_Tunnel = OFF_and_P_Gonzalez_02 = OFF＞]
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[prison05_01AM03_cellblock_baksi_ep03:＜独房棟:P_Tunnel = OFF＞]
+// →[prison05_01AM04_woodwork_ep03:＜木工作業場＞]
+@@sestop{}
+// END

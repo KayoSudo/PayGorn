@@ -1,0 +1,331 @@
+//シーンID[ prison07_01escape07 ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":750}
+//;※※　↓　バクシー一味、大虐殺開始
+//;画面切り替え
+//;背景:刑務所/１階通路（夜、消灯）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":true,"id":"EM_SIREN_01","volume":0,"file":"SE_siren_D.mp3"}
+@@soundfade{"time":500,"volume":0.25,"target":"EM_SIREN_01"}
+@@image{"file":"BG01_09_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;SE:緊急警報　サイレン
+
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"29_fa_bob_0_1_2_3_1.png","label":"ボブ","voiceFile":"bob_0076.mp3","target":"message"}
+	「ひっ！？　ひ、ひいい！　な、なああ！？」
+
+@@message{"target":"message"}
+	突然、暗闇の空気をつんざいて警報のサイレンが
+	鳴り響いた。
+
+@@message{"faceFile":"29_fa_bob_0_2_4_3_1.png","label":"ボブ","voiceFile":"bob_0077.mp3","target":"message"}
+	「な、な……なん、だ！？　なんだよおお！？」
+
+@@message{"target":"message"}
+	彼の足りない頭でも、この警報がヤバイことは――
+	ただのケンカや騒ぎではない、この刑務所全体に
+	“何か”が起こったことは理解できた。
+
+@@message{"faceFile":"29_fa_bob_0_1_3_2_1.png","label":"ボブ","voiceFile":"bob_0078.mp3","target":"message"}
+	「……クソッ、くそ！　どういうこったよ……！
+	　あのハゲは、この俺を連れてかねえって抜かすし……
+	　くそ、この酒だけでも……」
+
+@@se{"playCount":0,"ambient":false,"id":"goso1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@message{"target":"message"}
+	あのとき、トンネルの物資隠匿場からくすねてきた
+	酒瓶を大事に服の下に抱え……
+
+@@soundfade{"time":500,"volume":0,"target":"goso1"}
+@@se{"playCount":0,"ambient":false,"id":"BobStep1","volume":1,"file":"SE_Footstep_0011.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	ボブは、怯えたネズミのように通路の壁に身体を這わ
+	せながら、その音から逃げるように……。
+	よろめき、角を曲がった。
+
+@@soundfade{"time":500,"volume":0,"target":"BobStep1"}
+	そこに――
+
+//;SE:足音複数　バクシー御一行
+@@se{"playCount":0,"ambient":true,"id":"TeamBaxy_Step01","volume":0.3,"file":"SE_Footstep_0058.mp3"}
+@@message{"faceFile":"29_fa_bob_0_1_2_3_1.png","label":"ボブ","voiceFile":"bob_0079.mp3","target":"message"}
+	「……ひ！？　ん、ん……？　な、誰だ？」
+
+@@message{"target":"message"}
+	曲がり角の向こうから進んでくる足音、そして壁の
+	ようになって迫る男たちの黒い影に――
+	ボブはぎょっとして逃げ出そうとし、そして、
+
+@@soundfade{"time":1500,"volume":0.75,"target":"TeamBaxy_Step01"}
+@@message{"faceFile":"29_fa_bob_0_2_2_2_1.png","label":"ボブ","voiceFile":"bob_0080.mp3","target":"message"}
+	「……！？　な、な……おめえ。え、てめえら！？」
+
+@@message{"target":"message"}
+	進んでくる凶暴そのものの男たちの、群れ。
+	だが、走るわけでもなくゆっくり進むその男たちの
+	中に、見知った顔をいくつも見つけたボブは――
+
+//;↓まだ相手を格下の負け組と思ってます
+@@message{"faceFile":"29_fa_bob_0_2_2_2_1.png","label":"ボブ","voiceFile":"bob_0081.mp3","target":"message"}
+	「お……おい、てめえ、ら？
+	　なんで、外、うろついてやがんだ……？
+	　てめえらは独房――」
+
+@@message{"target":"message"}
+	そこまで言ったボブの喉が、困惑と、恐怖でこわばる。
+	――その男たちは、ボブなどそこにいないように、足
+	音を響かせながら通路を進む……。
+
+@@message{"target":"message"}
+	そして。その男たちの真ん中にいる、ひどく背の高い男
+	の顔に……ようやく、気づく。
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@sound{"volume":1,"file":"BGM_gt09.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"EM_SIREN_01"}
+@@message{"faceFile":"29_fa_bob_0_1_2_3_1.png","label":"ボブ","voiceFile":"bob_0082.mp3","target":"message"}
+	「……げ！　て、てめ！？　まさか――」
+
+@@message{"target":"message"}
+	鳴り響くサイレンの中、ボブは……。
+	男たちの中に、信じがたい顔を見つけてしまって、
+	ようやく……そこから、逃げ出そうとする。
+
+@@soundfade{"time":500,"volume":0,"target":"TeamBaxy_Step01"}
+	だが――
+	恐怖で力の抜けかけたボブの足が踵を返した時には、
+	その禿げ上がった頭は、
+
+//;SE:アイアンクロー　つかむ
+@@se{"playCount":0,"ambient":false,"id":"tsukamu1","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG01_09_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@message{"faceFile":"29_fa_bob_0_2_1_2_1.png","label":"ボブ","voiceFile":"bob_0083.mp3","target":"message"}
+	「ひ、ぎ！！　ぎ、ぎあああ……！」
+
+@@soundfade{"time":250,"volume":0,"target":"tsukamu1"}
+@@message{"target":"message"}
+	ボブの頭蓋は、背後から毒蛇のように走った鉤爪に
+	捕らえられ……。
+	その身体は、背後からの手で軽々と宙吊りにされる。
+
+//;↓首の締まらない首吊り
+@@se{"playCount":0,"ambient":false,"id":"simeru1","volume":1,"file":"SE_A1_07139_c.mp3"}
+@@message{"faceFile":"29_fa_bob_0_2_1_1_1.png","label":"ボブ","voiceFile":"bob_0084.mp3","target":"message"}
+	「ぐ……！　う、うが……ああ……！」
+
+@@soundfade{"time":500,"volume":0,"target":"simeru1"}
+@@image{"file":"02_st_baxy_prison2_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_1_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0119.mp3","target":"message"}
+	「――フン、なんだぁこのハゲたネズミは」
+
+@@se{"playCount":0,"ambient":false,"id":"mogaku1","volume":1,"file":"SE_LF_0014.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@se{"playCount":0,"ambient":false,"id":"Bottle_Down","volume":0.45,"file":"SE_A6_05158.mp3"}
+	宙吊りにされ、ジタバタもがくボブの手から酒瓶が転
+	げ落ちる。それを、男たちの一人の手が軽々とさらっ
+	て――そして、
+
+@@soundfade{"time":500,"volume":0,"target":"Bottle_Down"}
+@@soundfade{"time":500,"volume":0,"target":"mogaku1"}
+@@image{"file":"02_st_baxy_prison2_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_0_0_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0120.mp3","target":"message"}
+	「んん～？　誰かと思ったら。
+	　ボブのアニキ、じゃねえか。ハハァ」
+
+@@message{"faceFile":"29_fa_bob_0_1_0_1_1.png","label":"ボブ","voiceFile":"bob_0085.mp3","target":"message"}
+	「……ぐ、ぐ……？　がはっ、バクシー？
+	　おめ、なんで……」
+
+@@se{"playCount":0,"ambient":false,"id":"otosu1","volume":1,"file":"SE_A5_10317.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG01_09_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@message{"target":"message"}
+	バクシーは、吊り下げられてもがくボブを通路の
+	床に落とす。
+	ぐしゃり、床に潰れたボブの前で、
+
+@@soundfade{"time":500,"volume":0,"target":"otosu1"}
+@@message{"faceFile":"","label":"囚人Ｄ","voiceFile":"","target":"message"}
+	「へへっ、気がきいてるじゃねえかこのハゲ。
+	　……へへ。シャバの酒ですぜ、兄ぃ。いきますか」
+
+@@image{"file":"02_st_baxy_prison2_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_9_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0121.mp3","target":"message"}
+	「いらね。
+	　――おい、ボブのアニキぃ。何そんなビビッてん、
+	　のお～？　俺だよ、おれおれ」
+
+@@message{"faceFile":"29_fa_bob_0_2_0_1_1.png","label":"ボブ","voiceFile":"bob_0086.mp3","target":"message"}
+	「う……う、うう。お、おめ……。
+	　い、いや、あんた――」
+
+@@message{"faceFile":"29_fa_bob_0_1_4_1_1.png","label":"ボブ","voiceFile":"bob_0087.mp3","target":"message"}
+	「ヤクで、アタマふっとんでたんじゃあ……。
+	　……。あ、あ……！　まさ、か……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_9_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0122.mp3","target":"message"}
+	「どうしたァん？　いつもみたいによ。
+	　俺のことボコってタバコ巻き上げてションベン
+	　ひっかけねえのか？　ええ？」
+
+@@message{"faceFile":"29_fa_bob_0_1_2_3_1.png","label":"ボブ","voiceFile":"bob_0088.mp3","target":"message"}
+	「ひ……。ひ、ひィっ！！
+	　た……助け……」
+
+@@message{"target":"message"}
+	ボブは、虫のようになって這いつくばり、もがき、
+	そして目の前に現れた男から逃れようと――
+	鳴り響くサイレンの中、ガクガク顎を震わせ、
+
+@@image{"file":"BG01_09_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;↓…ゥ　で、攻撃がヒット、断ち切られた感じで
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"29_fa_bob_0_2_4_3_1.png","label":"ボブ","voiceFile":"bob_0089.mp3","target":"message"}
+	「だ……誰かぁああーっ！！」
+
+@@message{"target":"message"}
+	どこかにいる看守、そして。
+	あの食堂の仲間たちが気づいてくれれば、と最後の
+	望みをかけて、ボブは叫ぶ――
+
+//;SE:攻撃風切　肉っぽい殴打
+//;↓顔面をそぎ落とし　～悲鳴を出す口がない感じでお願いいたします…
+@@se{"playCount":0,"ambient":false,"id":"hyu1","volume":1,"file":"SE_ld1_00084.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal06_nlp.png"}
+@@se{"playCount":0,"ambient":false,"id":"gusya1","volume":0.7,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"BG01_09_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal06_nlp.png"}
+@@message{"label":"ボブ","voiceFile":"bob_0090.mp3","target":"message"}
+	「……！！　ぶ、ふ、しゅううう……！！」
+
+@@soundfade{"time":500,"volume":0,"target":"hyu1"}
+@@soundfade{"time":500,"volume":0,"target":"gusya1"}
+	だが、男の肺が空気を絞り出すよりも速く――
+	目の前のバクシーの手が、握られていた凶悪な棍棒が
+	虫でも払うようにして空間を薙ぎ払っていた。
+
+//;SE:動脈出血　倒れる
+@@se{"playCount":0,"ambient":false,"id":"bisya1","volume":1,"file":"SE_RBSE_1320.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical03_blood.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG01_09_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@se{"playCount":0,"ambient":false,"id":"dosa1","volume":1,"file":"SE_A5_10317.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@image{"file":"02_st_baxy_prison2_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_8_2_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0123.mp3","target":"message"}
+	「ホゥ。なかなかいいじゃねえか、ヨゥ。
+	　この得物は。いいぜいいぜ」
+
+@@soundfade{"time":500,"volume":0,"target":"bisya1"}
+@@soundfade{"time":500,"volume":0,"target":"dosa1"}
+@@message{"target":"message"}
+	バクシーは、ボブの頭蓋を……その顔面をなぎ払い
+	剥ぎとって粉砕した武器に満足そうな目を向ける。
+	サメの歯のようにガラス片を埋めた棍棒――
+
+@@se{"playCount":0,"ambient":true,"id":"baksiStep2","volume":0.7,"file":"SE_Footstep_0027.mp3"}
+@@image{"file":"BG01_09_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	その凶悪な武器の出来栄えと威力に満足したバクシー
+	は、まだ気味悪くのたうち、痙攣している男の身体を
+	ゴミのようにまたぎながら歩き出した。
+
+@@se{"playCount":0,"ambient":true,"id":"syujinStep2","volume":0.65,"file":"SE_Footstep_0058.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	その後に続く手下たちの、血に飢えたような笑みを浮
+	かべた顔。その彼らの顔が、目が、壁にへばりついて
+	いるものを見る。
+
+@@soundfade{"time":1500,"volume":0.3,"target":"baksiStep2"}
+@@soundfade{"time":1500,"volume":0.3,"target":"syujinStep2"}
+@@message{"faceFile":"","label":"囚人Ｄ","voiceFile":"","target":"message"}
+	「へへっ、いい気味だぜ」
+
+@@message{"faceFile":"","label":"囚人Ｃ","voiceFile":"","target":"message"}
+	「お似合いだぜ、クズが。そこで干からびてな」
+
+@@message{"target":"message"}
+	通路の壁に叩きつけられ、血脂で貼り付いている、恐
+	怖の絶叫のまま顔面を削ぎ落とされた裏切り者の男、
+	ボブのデスマスクに嘲笑を向けた。
+
+@@message{"target":"message"}
+	バクシーと手下たちは、血の臭いのする笑みを浮かべ、
+	そして凶暴な獣のように歯を剥きながら――
+	通路を、急がず、だが炎のように踏み進んでゆく。
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@message{"label":"囚人Ｂ","target":"message"}
+	「……ボス。さっきの警報――
+	　俺たちじゃあ、無いですね。
+	　……他にも、動いた奴がいるっぽいですぜ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_9_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0124.mp3","target":"message"}
+	「だろー、なァ。まあ、気にすんな。
+	　どーせでかい花火あげるハラだったんだ。
+	　――混ぜてやろうぜ、このお礼参りに、ヨォ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_10_5_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0125.mp3","target":"message"}
+	「ヒャは、ハハ！　ハハーァハァー！！　ハァア！」
+
+@@message{"target":"message"}
+	バクシーの哄笑が、ビリビリと空気を震わせて響く。
+	さすがの彼の部下たちも、その狂気の爆発のような
+	咆哮にぎょっとし、そして……。
+
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「……行くぞ――」
+
+@@message{"target":"message"}
+	自分たちが、何者に付き従っているのかを思い出した
+	ギャングたちは、血と暴力でいきり立っていた顔と目
+	に、隠しきれない恐怖を浮かべ――進む。
+
+@@soundfade{"time":1000,"volume":0,"target":"baksiStep2"}
+@@soundfade{"time":1000,"volume":0,"target":"syujinStep2"}
+// →[prison07_01escape08:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

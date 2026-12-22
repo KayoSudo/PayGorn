@@ -1,0 +1,378 @@
+//シーンID[ as02_luchino_018 ]
+
+
+@@sound{"volume":1,"file":"BGM_22.mp3"}
+@@image{"file":"BG10_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;ＳＥ　電話
+
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3"}
+	鳴り始めた電話を、ベルナルドが急ぎ取る。
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki1","volume":1,"file":"SE_A6_14393.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki1"}
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0694.mp3","target":"message"}
+	「えっ？　侵入者、撃退できない？
+	　なに──」
+
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep1","volume":0.5,"file":"SE_Footstep_0005.mp3"}
+@@soundfade{"time":2000,"volume":0,"target":"FukusuStep1"}
+	問い返すベルナルドの声とほぼ同時に、玄関の方から
+	多人数の荒い足音が耳に届き──。
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_4_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0455.mp3","target":"message"}
+	「──ジャンさん、俺の後ろへ」
+
+@@message{"faceFile":"34_fa_cavalli_0_1_1_4_1_0.png","label":"カヴァッリ","voiceFile":"cavalli_0123.mp3","target":"message"}
+	「いま、侵入者と言ったか？
+	　襲撃してきおったのか、玄関から？」
+
+@@message{"faceFile":"06_fa_ivan_1_1_2_0_1_1.png","label":"イヴァン","voiceFile":"ivan_0554.mp3","target":"message"}
+	「弾の音はしねえぞ──俺、ちょっくら見てみる」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+	イヴァンに続き、俺達は様子を確認する為、気配を伺
+	いつつ廊下へ顔を出した。
+
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	玄関からドカドカと中へ入り込んでくる一団が見えた。
+	扉を開いたことで、声も届き始める。
+
+@@message{"faceFile":"","label":"捜査員１","voiceFile":"","target":"message"}
+	「ＤＯＩだ！　捜査の邪魔をするな！」
+
+@@message{"target":"message"}
+	連邦捜査局──あ、今は捜査部だったか？
+
+@@se{"playCount":0,"ambient":false,"id":"Doka1","volume":1,"file":"SE_Weapon_0051.mp3"}
+@@screeneffect{"y":15,"type":"star","time":150,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"Doka1"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Doka2","volume":1,"file":"SE_Weapon_0051.mp3"}
+@@screeneffect{"y":15,"type":"shake","time":150,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"Doka2"}
+	止めようと立ち塞がったＣＲ：５の兵隊が、棍棒でタ
+	コ殴りにされ、手錠を掛けられる。
+
+@@se{"playCount":0,"ambient":false,"id":"Tejou1","volume":1,"file":"SE_Misc_0014.mp3"}
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"Tejou1"}
+@@message{"faceFile":"","label":"捜査員２","voiceFile":"","target":"message"}
+	「公務執行妨害で逮捕する！」
+
+@@message{"target":"message"}
+	その横暴な素振りと、声の荒げ方といったら、俺達や
+	くざよりも、どやくざ──。
+
+@@message{"target":"message"}
+	その荒っぽい連中の群を先頭で率い、自信満々に歩い
+	ている男が一人。
+
+@@message{"target":"message"}
+	そいつは、俺の姿を認めて、高らかに哄笑する──。
+
+@@image{"file":"22_st_norman_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"22_fa_norman_bad1_0_6_0_1_0_0_0.png","label":"ノーマン","voiceFile":"norman_0253.mp3","target":"message"}
+	「ハ！　ハハハ……探したぜ、クソムシが。
+	　ラッキードッグ・ジャンカルロ。
+	　このままアルカトラズに放り込んでやる……！」
+
+@@message{"target":"message"}
+	荒くれＤＯＩの一団が、男の腕を上げるジェスチャー
+	に従って、俺の方へと殺到しようと──。
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_4_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0695.mp3","target":"message"}
+	「まて──！」
+
+@@message{"target":"message"}
+	押し寄せる男達の前に立ち塞がったのは、ベルナルド
+	だ。
+
+@@message{"target":"message"}
+	その隙に、素早くジュリオとイヴァンが、俺を背後に
+	隠そうと前に出た。
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0696.mp3","target":"message"}
+	「さきほどＤＯＩ、と聞こえたが。
+	　おかしいな――デイバン地区の担当捜査官は、そう
+	　いうお顔ではなかった筈だが？」
+
+@@image{"file":"22_st_norman_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0254.mp3","target":"message"}
+	「なんだ、きさま。
+	　ほう――異動した前任者を知っているのか？」
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_4_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0697.mp3","target":"message"}
+	「そちらが本当にＤＯＩの人間か──確認の為、所属
+	　と名前を明かして貰いたい。
+	　その次に、捜査令状か逮捕状を見せて貰おうか」
+
+@@message{"target":"message"}
+	やめろ、棍棒でやられる！
+	咄嗟にベルナルドを止めようとしたが──。
+
+@@image{"file":"22_st_norman_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	先頭の男はベルナルドの主張に小さく笑い、手を振っ
+	て背中の部下達を制止した。
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0255.mp3","target":"message"}
+	「私はＤＯＩのノーマン捜査官だ。
+	　きさまは？」
+
+//;デイバン・シェイディング・ピクチャーズ
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0698.mp3","target":"message"}
+	「デイバン・シェイディング・ピクチャーズの専務、
+	　オルトラーニだ」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_5_4_0_0_0.png","label":"ノーマン","voiceFile":"norman_0256.mp3","target":"message"}
+	「ああ、貴様が――そうか。
+	　ハッ。違うだろう？」
+
+@@message{"target":"message"}
+	ノーマンは、ベルナルドの名乗った身分を鼻で笑った。
+
+@@image{"file":"22_st_norman_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン","voiceFile":"norman_0257.mp3","target":"message"}
+	「ＣＲ：５幹部筆頭、ベルナルド・オルトラーニ。
+	　東海岸イタリア移民互助連合会の連合委員でもあっ
+	　たか？」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_2_1_0_0_0.png","label":"ノーマン","voiceFile":"norman_0258.mp3","target":"message"}
+	「薄汚いマフィアの金庫番。
+	　帳面の裏でこそこそと小銭をかすめているネズミ。
+	　──この……臭いマカロニ野郎がッ！」
+
+@@message{"target":"message"}
+	ポピュラーな嘲りで──ノーマンは己の立場を表明し
+	た。
+	俺達の、紛うことない敵だ、と。
+
+@@message{"target":"message"}
+	廊下の空気が、ピリリと張っていた。
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_1_0_0_0.png","label":"ノーマン","voiceFile":"norman_0259.mp3","target":"message"}
+	「イタリア人──移り気で浮気性の、だらしない怠け
+	　者ども！　犯罪と貧乏だけが取り柄の犬ころが。
+	　２００年間、合衆国の風紀を乱しつづける害虫だ！」
+
+@@message{"target":"message"}
+	……こういう連中が、いる。
+	口から息を吐くより簡単に、汚い言葉で他人を痛罵し
+	貶める、そんな野郎だ――それが、目の前であざ笑う。
+
+@@message{"target":"message"}
+	……だが。
+	それをまともに吐きかけられたベルナルドは――
+	相手の息が臭かった、程度の顔で。
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0699.mp3","target":"message"}
+	「こちらの質問の答えが返ってきていないようだが。
+	　改めて問う──ここへの捜査令状か、逮捕状は所持
+	　しているのか？」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_2_4_0_0_0.png","label":"ノーマン","voiceFile":"norman_0260.mp3","target":"message"}
+	「きいたような口を聞いてくれるなァ。野良犬が。
+	　捜査令状？　逮捕状？
+	　犯罪者のマフィアにそんなものが必要あるとでも？」
+
+@@message{"target":"message"}
+	──余りにも自信満々な態度に、俺達は一瞬、怒りを
+	忘れそうだった。
+
+@@message{"target":"message"}
+	そんな俺達の前で、ノーマンはおどけたように手をう
+	ち、その顔を笑いで歪ませ。
+
+@@image{"file":"22_st_norman_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"22_fa_norman_bad1_0_3_1_4_0_0_0.png","label":"ノーマン","voiceFile":"norman_0261.mp3","target":"message"}
+	「ああ、そうそう。先ほどだが――
+	　ここに、薄汚いマフィアが潜伏しているという、善
+	　意の通報があってね。そういうことだ」
+
+@@message{"target":"message"}
+	さすがに……ベルナルドの口から、低くうめきが漏れる。
+	……くそったれ、このＧメンども。
+	通報からの任意捜査で、何か因縁をつける気か……！
+
+@@message{"target":"message"}
+	捜査局の連中は、この建物の高い天井をぐるりと見、
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_0_4_0_0_0.png","label":"ノーマン","voiceFile":"norman_0262.mp3","target":"message"}
+	「――さあて。言葉遊びはこれまでだ、イタ公ども。
+	　……ふん。貧乏移民どものこせがれめ。
+	　こんなハリボテの中で王様気取りか、二代目？」
+
+@@message{"target":"message"}
+	ベルナルドの後ろから睨み付けていた俺に視線を合わ
+	せ、ノーマンが高らかに愚弄する。
+
+@@message{"target":"message"}
+	だが流石に俺も、それに釣られる馬鹿じゃない。
+
+@@message{"faceFile":"01_fa_gian_2_1_10_0_2_0_0.png","label":"ジャン","voiceFile":"gian_3455.mp3","target":"message"}
+	「──どうも、誤解があるようだな。Ｇメンさんよ。
+	　マフィア、だと？　ここはただの映画会社だぜ。
+	　ＤＳＰって……表に看板かかってたろ？」
+
+@@image{"file":"22_st_norman_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"22_fa_norman_bad1_0_4_2_1_0_0_0.png","label":"ノーマン","voiceFile":"norman_0263.mp3","target":"message"}
+	「ハっ、馬鹿馬鹿しい！　調べはついているんだ。
+	　映画会社をフロント企業にするマフィアなんぞ――
+	　初めて見たぞ、どこの漫画の真似事だ？」
+
+@@message{"target":"message"}
+	それは俺も同意見だけどね。
+
+//;↓途中から自信がなくなります……　そういえばダメ映画ばっかりだった……
+@@message{"faceFile":"01_fa_gian_1_1_4_1_0_0_0.png","label":"ジャン","voiceFile":"gian_3456.mp3","target":"message"}
+	「真面目に映画やってるスタッフに謝って欲しいね……
+	　こっちはＢ級なりに良い……いい、映画……
+	　それなりに、撮ってんだぜ？」
+
+@@message{"target":"message"}
+	そんな会話の合間にも、向こうの方から殴打された兵
+	隊達の苦痛や抵抗の声が聞こえてきて──俺は、ブチ
+	キレちまうのを必死に我慢していた。
+
+@@message{"target":"message"}
+	横で、俺より導火線の短いイヴァンが、既に爆発しか
+	けている。
+	イヴァンは、部下を痛めつけられるのに弱い。
+
+@@message{"faceFile":"06_fa_ivan_3_1_1_2_3_1_0.png","label":"イヴァン","voiceFile":"ivan_0555.mp3","target":"message"}
+	「この、やろ、がっ……！！
+	　てめえらあ！！　さっきから黙ってきいてりゃ……」
+
+//;↓仲間にコソッと
+@@message{"faceFile":"01_fa_gian_4_1_4_0_2_1_0_0.png","label":"ジャン","voiceFile":"gian_3457.mp3","target":"message"}
+	「……ッ、やばい。
+	　――おいおい、俺より先に手ぇ出すなよ……イヴァ
+	　ン」
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_4_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0456.mp3","target":"message"}
+	「イヴァン、やめろ。
+	　ジャンさんをやつらの罠に落とす気か――」
+
+@@message{"faceFile":"06_fa_ivan_2_1_5_2_0_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0556.mp3","target":"message"}
+	「ぐ……！！　ンなもん、わかって、……っ……！」
+
+@@message{"faceFile":"34_fa_cavalli_0_1_1_1_1_0.png","label":"カヴァッリ","voiceFile":"cavalli_0124.mp3","target":"message"}
+	「そうだ落ち着け、お前達──」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_2_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0700.mp3","target":"message"}
+	「──ところで、ノーマン捜査官。
+	　うちの部下には、この州の弁護士資格を持っている
+	　者が何名か……ああ、そこの男がそうです」
+
+//;※　すみません、セリフ数追加で……
+
+@@message{"target":"message"}
+	そのベルナルドの、怒りを見事に飲み込みきった声に。
+	居並んでいた捜査官ども、ノーマンとかいうクソ野郎
+	の顔と肩のあたりに動揺が走っていた。
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0701.mp3","target":"message"}
+	「先程からの会話は、全て弁護士立ち会いのもとに行
+	　われていると――そう、ご承知ください。
+	　……それで？　我が社に、何のご用でしたかな」
+
+@@message{"target":"message"}
+	……さっすがベルナルド。ダーリン汚い、さすが汚い。
+	今まで我慢して、ここでそのカードを出す。
+	俺をチラ見したベルナルドの眼鏡が、キラリ光る。
+
+@@soundfade{"volume":0,"time":1500}
+	そして、その前に立つ連中。
+	ノーマンは自分の引き連れた捜査員の人数、そして俺
+	たちの背後に並ぶ幹部と兵隊たちの数を見……
+
+@@image{"file":"22_st_norman_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"22_fa_norman_bad1_0_0_0_4_0_0_0.png","label":"ノーマン","voiceFile":"norman_0264.mp3","target":"message"}
+	「……ふん。――まあ、最初はこんなものか。
+	　今日は、挨拶だよ。かるい、な」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_4_1_0_0.png","label":"ジャン","voiceFile":"gian_3458.mp3","target":"message"}
+	「は？　挨拶だと？」
+
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Kami1","volume":1,"file":"SE_A6_17469.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Kami1"}
+	ノーマンが、懐から新聞を取り出した。
+	それをベルナルドの足元に放る。
+
+@@message{"target":"message"}
+	さっき見た、ＤＤＮ――
+	デイバン・デイリーニューズの朝刊だ。
+
+@@se{"playCount":0,"ambient":false,"id":"NoStep1","volume":1,"file":"SE_Footstep_0047.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Gusya1","volume":1,"file":"SE_424.mp3"}
+@@colorflush{"color":-90596967,"time":50,"postTime":250,"preTime":100}
+@@soundfade{"time":1500,"volume":0,"target":"NoStep1"}
+@@soundfade{"time":250,"volume":0,"target":"Gusya1"}
+	ノーマンが、ずいっとベルナルドに近付いた。
+	一面の、俺とルキーノとストレイフ三人の写真を、
+	奴の靴がズンッと踏みつけ──。
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_0_1_0_0_0.png","label":"ノーマン","voiceFile":"norman_0265.mp3","target":"message"}
+	「説明はいらないだろう？　ラッキードッグ。
+	　……ハハァ、腐ったデイバン市警とマフィア。
+	　お似合いだな。――まとめて、地獄に落としてやる！」
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_1_0.png","label":"ジャン","voiceFile":"gian_3459.mp3","target":"message"}
+	「てめ……なに、言ってやがる。
+	　その写真は、殺人課の警官が、単に捜査で──」
+
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"22_st_norman_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"22_fa_norman_bad1_0_3_2_1_0_0_0.png","label":"ノーマン","voiceFile":"norman_0266.mp3","target":"message"}
+	「命乞いは裁判所でするもんだ、犯罪者が。
+	　今日の挨拶は以上だ！　覚えておけ。
+	　──次は、一面記事を飾らせてやるからな！」
+
+@@se{"playCount":0,"ambient":true,"id":"NoStep2","volume":1,"file":"SE_A4_04054.mp3"}
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":2000,"volume":0,"target":"NoStep2"}
+	言いたい放題言ったノーマンが──出し抜けに、俺達
+	に背中を向けて歩き出す。
+
+@@message{"faceFile":"06_fa_ivan_1_1_2_1_1_1.png","label":"イヴァン","voiceFile":"ivan_0557.mp3","target":"message"}
+	「こんのボケナス……！
+	　さっきから大人しく聞いてりゃ……！」
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0702.mp3","target":"message"}
+	「駄目だ、イヴァン……」
+
+@@se{"playCount":0,"ambient":false,"id":"Step1","volume":1,"file":"SE_A4_04054.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep2","volume":1,"file":"SE_Footstep_0058.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Step1"}
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep2"}
+	外へ歩き出すノーマンに従い、ＤＯＩの一団が移動を
+	始める。
+
+@@message{"target":"message"}
+	公務執行妨害で逮捕された兵隊達が、悔しげな表情で
+	引き立てられていった。
+
+@@se{"playCount":0,"ambient":false,"id":"Engine1","volume":0.45,"file":"SE_Vehicle_0029.mp3"}
+@@soundfade{"time":2000,"volume":0,"target":"Engine1"}
+	やがて耳に届く、車のエンジン音。
+
+// →[as02_luchino_019:]
+@@sestop{}
+// END

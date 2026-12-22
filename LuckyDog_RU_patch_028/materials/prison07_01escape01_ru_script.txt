@@ -1,0 +1,148 @@
+//シーンID[ prison07_01escape01 ]
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:刑務所/上階通路（夜、消灯）
+// ▼BG：画像コマンド
+@@wait{"force":false,"time":750}
+@@se{"playCount":0,"ambient":true,"id":"LoydStep1","volume":0,"file":"SE_Footstep_0025.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"JoshuaStep1","volume":0,"file":"SE_Footstep_0017.mp3"}
+@@soundfade{"time":500,"volume":0.7,"target":"LoydStep1"}
+@@soundfade{"time":500,"volume":0.7,"target":"JoshuaStep1"}
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;↓時間だよ、風に
+//message{"faceFile":"19_fa_roid_0_2_0_2_0_1_0.png","label":"ロイド","voiceFile":"roid_0071.mp3","target":"message"}
+//「……ジョシュア」
+//message{"faceFile":"18_fa_josh_0_3_0_0_0_0.png","label":"ジョシュア","voiceFile":"josh_0055.mp3","target":"message"}
+//「――ああ。定刻通り、いつもどおりやろう」
+@@message{"target":"message"}
+	Полночный обход. Двое надзирателей
+	поднимаются по лестнице, и шаги их
+	гулко отдаются в коридоре верхнего этажа.
+
+@@message{"target":"message"}
+	У решётчатых ворот, перекрывающих
+	коридор, стоят дежурные надзиратели.
+	Они замечают шаги обходчиков…
+
+//;SE:木の椅子から立つ
+//;↓顔見知り＆カタブツの面倒なのが来たなあ……
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"gata1","volume":1,"file":"SE_A6_06171.mp3"}
+@@image{"file":"BG01_10_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"LoydStep1"}
+@@wait{"force":false,"time":250}
+@@soundfade{"time":500,"volume":0,"target":"JoshuaStep1"}
+@@message{"faceFile":"","label":"Надзиратель 10","voiceFile":"","target":"message"}
+	«А, ну да. Привет»
+
+@@soundfade{"time":500,"volume":0,"target":"gata1"}
+	По правилам им положено стоять прямо
+	и смотреть за камерами за решёткой,
+	а спиной — за лестницей…
+
+@@message{"target":"message"}
+	Нарушая правила, они принесли стул
+	и сидели на нём. Теперь, смущённо,
+	встают и сворачивают газетку о скачках,
+
+@@message{"faceFile":"","label":"Надзиратель C","voiceFile":"","target":"message"}
+	«Э-э, спасибо за службу. Сейчас открою —»
+
+//;↓ジョシュア、ロイドと、ここの看守たちは顔なじみです
+@@message{"faceFile":"18_fa_josh_0_3_0_1_0_0.png","label":"Джошуа","voiceFile":"josh_0056.mp3","target":"message"}
+	«…Фух. Распустились вы»
+
+@@message{"faceFile":"","label":"Надзиратель 10","voiceFile":"","target":"message"}
+	«…Да ладно тебе, не занудствуй.
+	Всё равно… ну что толку строго
+	караулить только здесь, а?»
+
+@@message{"faceFile":"18_fa_josh_0_2_0_1_0_0.png","label":"Джошуа","voiceFile":"josh_0057.mp3","target":"message"}
+	«При чём тут остальные? Что бы ни творилось
+	с дисциплиной, сами-то вы обязаны…»
+
+@@message{"faceFile":"19_fa_roid_0_1_0_2_0_1_0.png","label":"Ллойд","voiceFile":"roid_0072.mp3","target":"message"}
+	«Ну-ну, тихо-тихо. — О, привет, служба.
+	Что-нибудь случилось?»
+
+@@message{"faceFile":"","label":"Надзиратель 10","voiceFile":"","target":"message"}
+	«Н-нет. Ничего… вроде»
+
+@@message{"faceFile":"","label":"Надзиратель C","voiceFile":"","target":"message"}
+	«Погодите, это вы сегодня на смене?
+	…Э-э… Ч-чёрт, вот же —»
+
+//;SE:鍵穴ガチャ
+@@se{"playCount":0,"ambient":false,"id":"key1","volume":1,"file":"SE_Misc_0017.mp3"}
+	Один из надзирателей тянется к замку,
+	но замечает, что ключ не заперт.
+
+@@message{"target":"message"}
+	Смущённо он трогает фуражку.
+
+@@soundfade{"time":500,"volume":0,"target":"key1"}
+@@message{"faceFile":"","label":"Надзиратель C","voiceFile":"","target":"message"}
+	«…Да нет, я вот… Только что, знаешь…»
+
+@@message{"faceFile":"18_fa_josh_0_3_0_1_0_0.png","label":"Джошуа","voiceFile":"josh_0058.mp3","target":"message"}
+	«…? Почему не заперто? На отбое замок
+	должен проверять другой наряд —»
+
+//;↓小声風味で　なんか、ぴーんとやばい予感
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@message{"faceFile":"19_fa_roid_0_2_0_0_0_1_0.png","label":"Ллойд","voiceFile":"roid_0073.mp3","target":"message"}
+	«…Не может быть…»
+
+@@message{"faceFile":"","label":"Надзиратель 10","voiceFile":"","target":"message"}
+	«Н-нет, ты не так понял. Не ошибка.
+	На отбое-то мы всё заперли, как надо»
+
+@@message{"faceFile":"","label":"Надзиратель C","voiceFile":"","target":"message"}
+	«Д-да, вот… Потом, понимаешь…
+	Тут новенького привели. Только что.
+	Вы его не встретили по пути?»
+
+@@message{"faceFile":"18_fa_josh_0_2_0_2_1_0.png","label":"Джошуа","voiceFile":"josh_0059.mp3","target":"message"}
+	«…! Только что? О чём вы? Обход — это же мы,
+	никто больше не ходил… Новенький? Кого привели?»
+
+//;↓２人揃って、責任逃れでしどろもどろ
+@@message{"faceFile":"","label":"Надзиратель C","voiceFile":"","target":"message"}
+	«А, ну… Имени не знаю, честно.
+	Из тех, кого на днях подбросили.
+	Имя… я… не смотрел —»
+
+@@message{"label":"Надзиратель 10","target":"message"}
+	«Ну, тот мексикашка из банды… Забрал
+	какого-то зэка, у кого вроде свидание.
+	Ну и всё. По правилам же —»
+
+@@message{"faceFile":"18_fa_josh_0_0_0_2_1_0.png","label":"Джошуа","voiceFile":"josh_0060.mp3","target":"message"}
+	«…! Что?.. Не может быть… Кого увели?
+	Неужели Джан… Джанкарло?»
+
+@@message{"faceFile":"","label":"Надзиратель C","voiceFile":"","target":"message"}
+	«Э-э… ну, нет — я не… Простите,
+	не проверял… Этот, из мафии… э-э…»
+
+@@message{"faceFile":"18_fa_josh_0_3_0_2_1_0.png","label":"Джошуа","voiceFile":"josh_0061.mp3","target":"message"}
+	«Что…!»
+
+@@message{"faceFile":"","label":"Надзиратель 10","voiceFile":"","target":"message"}
+	«Да ведь… ну? Он же с тем мексикашкой
+	связался, бандит, а? Нам-то теперь
+	ни к чему в это лезть…»
+
+@@message{"faceFile":"19_fa_roid_0_2_0_0_0_1_0.png","label":"Ллойд","voiceFile":"roid_0074.mp3","target":"message"}
+	«…Пошли —»
+
+// →[prison07_01escape02:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

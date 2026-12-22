@@ -1,0 +1,196 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常
+@@else
+//回想
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"Riot_Voice03","volume":0,"file":"SE_Ambient_0087.mp3"}
+@@soundfade{"time":1000,"volume":0.05,"target":"Riot_Voice03"}
+@@se{"playCount":0,"ambient":true,"id":"MachineGun3","volume":0,"file":"SE_Weapon_0004.mp3"}
+@@soundfade{"time":1000,"volume":0.15,"target":"MachineGun3"}
+@@wait{"force":false,"time":1000}
+@@endif
+//△△△△△
+
+@@se{"playCount":0,"ambient":false,"id":"Pri79_Death","volume":1,"file":"SE_ld1_00261.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_12_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//
+
+@@message{"faceFile":"05_fa_giulio_2_0_0_1_0_1_0_1.png","label":"ジュリオ","voiceFile":"giulio_0157.mp3","target":"message"}
+	「……ハ、はは。……血……ぅ、うふ……」
+
+@@soundfade{"time":250,"volume":0,"target":"Pri79_Death"}
+@@se{"playCount":0,"ambient":false,"id":"Pri79_Down","volume":1,"file":"SE_Action_0021.mp3"}
+	２人の男を瞬時に殺し――
+	その手に、頸骨と、肋骨と心臓を砕いた感触を残して
+	微笑むジュリオは、何かの官能に背筋を震わせ、
+
+@@soundfade{"time":500,"volume":0,"target":"Pri79_Down"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG01_12_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;SE:ゴトリ
+@@se{"playCount":0,"ambient":false,"id":"FireBottle","volume":1,"file":"SE_A6_05158.mp3"}
+	死んだ男が固く握りしめていたガラスビンを、火種の
+	ボロ布が真っ黒な炎を揺らめかせる火炎瓶をつかむ。
+	そして――
+
+@@soundfade{"time":250,"volume":0,"target":"FireBottle"}
+//;SE:マシンガン　跳弾
+@@se{"playCount":0,"ambient":false,"id":"Ricochets04","volume":1,"file":"SE_Weapon_0046.mp3"}
+@@message{"target":"message"}
+	絶え間なく、銃弾の雨を降らせ夜闇をなぎ払い続けて
+	いる監視塔のマシンガン、その錆色の閃光にジュリオ
+	の目が向き、ツゥと笑うように細くなる。
+
+@@soundfade{"time":250,"volume":0,"target":"Ricochets04"}
+//;SE:シュルリ　布引っ張る
+
+@@se{"playCount":0,"ambient":false,"id":"Set_Belt","volume":1,"file":"SE_RBSE_0262.mp3"}
+	囚人服の腰ベルトを引き抜いたジュリオは――
+	それを二つに折りたたみ、その真ん中で火炎瓶を包む
+	ようにして、持った。そして、
+
+@@soundfade{"time":500,"volume":0,"target":"Set_Belt"}
+//;SE:マシンガン　跳弾
+@@se{"playCount":0,"ambient":false,"id":"Ricochets05","volume":1,"file":"SE_Weapon_0047.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"gucya1","volume":0.75,"file":"SE_ld1_00080.mp3"}
+	監視塔のマシンガンは、休みなく吠え続け……。
+	広場に倒れた死体に、めちゃくちゃな射弾が降り注い
+	で引き裂き、肉片と血しぶきを散らしていた。
+
+@@soundfade{"time":250,"volume":0,"target":"Ricochets05"}
+@@soundfade{"time":250,"volume":0,"target":"gucya1"}
+	その銃火の閃光を、チラと目に映したジュリオは、
+
+//;SE:ブウン！　振り回す　＋　ブンブン　回転
+@@se{"playCount":0,"ambient":false,"id":"FireBottle_Swing01","volume":0.35,"file":"SE_LF_0013.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"FireBottle_Swing02","volume":0.35,"file":"SE_Action_0020.mp3"}
+@@message{"target":"message"}
+	二つ折りの布ベルトで、火炎瓶を挟んで振り回す。
+	古代の、投石器をつかう兵士のようにジュリオは
+	ベルトを回転させ――火種の炎が円形に残像する。
+
+@@soundfade{"time":250,"volume":0,"target":"FireBottle_Swing01"}
+@@soundfade{"time":250,"volume":0,"target":"FireBottle_Swing02"}
+@@se{"playCount":0,"ambient":false,"id":"Throw_Bottle","volume":1,"file":"SE_Action_0030.mp3"}
+@@message{"faceFile":"05_fa_giulio_2_0_1_1_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0158.mp3","target":"message"}
+	「……ッ！」
+
+//;SE:回転から、投擲
+@@se{"playCount":0,"ambient":false,"id":"Fly_Bottle","volume":0.55,"file":"SE_A5_10315.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@message{"target":"message"}
+	短く鋭い吐息とともに、片方が離されたベルトから
+	遠心力で放たれた火炎瓶は真っ黒な夜闇に鮮やかな
+	橙色の軌跡を描く。
+
+@@soundfade{"time":500,"volume":0,"target":"Throw_Bottle"}
+@@soundfade{"time":500,"volume":0,"target":"Fly_Bottle"}
+	その投擲は、火の残像はわずかな山なりを描いて――
+	ジュリオから１００ヤードは離れた監視塔の中に吸い
+	込まれ、その中で砕け散った。
+
+@@layervisible{"visible":false,"id":"message"}
+//;SE:小さなガラス割れ　爆炎
+@@se{"playCount":0,"ambient":false,"id":"Bttle_Break","volume":1,"file":"SE_A6_05159.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Bttle_Bomb","volume":0.4,"file":"SE_RBSE_0216.mp3"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"BttleFire","volume":0,"file":"SE_Ambient_0025.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"BttleFire"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":250,"volume":0,"target":"MachineGun3"}
+@@message{"target":"message"}
+	火炎瓶の直撃を受けた監視塔の内部で、どす黒い炎
+	が膨れ上がって……それに飲まれて、マシンガンは
+	沈黙した。それに変わって……。
+
+@@soundfade{"time":250,"volume":0,"target":"Bttle_Bomb"}
+@@soundfade{"time":250,"volume":0,"target":"Bttle_Break"}
+//;SE:悲鳴　遠く
+
+@@message{"target":"message"}
+	火炎に炙られた州兵たちの悲鳴と絶叫が響き――
+
+//;EV▽▽▽
+//;bad_ev004
+@@image{"file":"bad_ev004_prison07_01escape14.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"label":"ジュリオ","voiceFile":"giulio_0159.mp3","target":"message"}
+	「……フ。……あ、あはは、は……」
+
+@@message{"target":"message"}
+	夜闇より黒い火炎と煙に包まれた監視塔の上から
+	火に包まれた小さな人間の形がいくつも落ちるの
+	を、その絶叫が、フッと途切れるのを……。
+
+@@message{"label":"ジュリオ","voiceFile":"giulio_0160.mp3","target":"message"}
+	「……ひさし、ぶり……。だ。あは、はは……」
+
+@@message{"target":"message"}
+	――ジュリオの目が見、そして小児のように笑う。
+	そして、彼は……。
+
+@@se{"playCount":0,"ambient":false,"id":"Chain","volume":1,"file":"SE_A5_10310_b.mp3"}
+	ベルトを戻し、落ちていた血まみれのチェーンを拾う。
+	監視塔からの無差別射撃が止まったせいか――
+	物陰に隠れていた囚人たちが、また動き出していた。
+
+@@soundfade{"time":250,"volume":0,"target":"Chain"}
+@@message{"label":"ジュリオ","voiceFile":"giulio_0161.mp3","target":"message"}
+	「……ふ、フフ、血……ち……。まだ――」
+
+@@se{"playCount":0,"ambient":false,"id":"Stomp_Blood","volume":0.5,"file":"SE_A5_13418.mp3"}
+	ジュリオは、転がっている死体からにじみだした血の
+	泥たまりに靴先を差し込み、その粘りに……。
+	何か、絶頂し精液でも放ったかのような吐息を漏らす。
+
+@@soundfade{"time":250,"volume":0,"target":"Stomp_Blood"}
+@@message{"label":"ジュリオ","voiceFile":"giulio_0162.mp3","target":"message"}
+	「……ゥ、ぁあは……。は、はは、フフ……」
+
+//;EVここまで▲▲▲
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	ぐらり、ゆらり、揺れたジュリオの身体は――
+	次の瞬間には、手にしたチェーンが揺れる音だけを
+	残して、火災の煙が揺れる闇の中に疾って、いた。
+
+//;※　～ジュリオ、殺戮快楽に捕まる　ここまで
+// →[prison07_01escape15:]
+
+@@soundfade{"time":1000,"volume":0,"target":"BttleFire"}
+@@soundfade{"time":1000,"volume":0,"target":"Riot_Voice03"}
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@else
+//回想
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
