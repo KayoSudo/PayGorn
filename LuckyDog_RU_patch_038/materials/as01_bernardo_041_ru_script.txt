@@ -1,0 +1,177 @@
+//シーンID[ as01_bernardo_041 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;ベルナルドの作戦
+
+@@image{"file":"BG03_18_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	…Потом через Ивана передаю
+	в штаб, что со мной всё в порядке…
+
+//;ＳＥ　電話切る
+@@message{"target":"message"}
+	А телефоны, которые недавно трезвонили
+	без умолку, теперь совсем молчат.
+
+@@message{"target":"message"}
+	Хочу обзвонить лавки и всех,
+	кто помог, доложить, что чикагскую
+	мафию прогнали. Но уже ночь.
+
+@@message{"target":"message"}
+	Ладно, это завтра…
+
+@@message{"faceFile":"01_fa_gian_1_2_1_0_1_0_0.png","label":"Джан","voiceFile":"gian_3167.mp3","target":"message"}
+	«Миссия выполнена… Богиня победы любит тех, кто
+	старается, а богиня удачи… кого любит, интересно?»
+
+@@se{"playCount":0,"ambient":false,"id":"Tatsu1","volume":1,"file":"SE_LF_0009.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Tatsu1"}
+	Встаю и гляжу в окно, вверх.
+	В ночном небе мерцают звёзды…
+
+@@message{"faceFile":"01_fa_gian_2_2_10_4_0_0_0.png","label":"Джан","voiceFile":"gian_3168.mp3","target":"message"}
+	«А Бернардо-то где сейчас?.. Сидит небось
+	в участке у DOI, обхватив колени…»
+
+@@message{"target":"message"}
+	Что-то он говорил про ясную погоду
+	на день рождения, про звёзды…
+
+//;ＳＥ　電話リンリン
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell1","volume":0.7,"file":"SE_Electric_0013.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"01_fa_gian_2_2_3_2_3_0_0.png","label":"Джан","voiceFile":"gian_3169.mp3","target":"message"}
+	«…»
+
+@@message{"target":"message"}
+	Звонит телефон. Гляжу на него…
+	и почему-то сразу догадываюсь.
+
+//;ＳＥ　受話器を取る
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki1","volume":1,"file":"SE_A6_14393.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki1"}
+@@message{"faceFile":"01_fa_gian_4_2_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3170.mp3","target":"message"}
+	«…Бернардо?»
+
+//03_fa_bernardo_3_1_3_2_2_0_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0574_phone.mp3","target":"message"}
+	«Приглашаю вас на приём, мистер
+	Каррауэй… Ты всё-таки лучший».
+
+@@message{"faceFile":"01_fa_gian_3_2_3_0_1_0_0.png","label":"Джан","voiceFile":"gian_3171.mp3","target":"message"}
+	«Ах ты, старый хрыч!..»
+
+@@sound{"volume":0,"file":"BGM_08.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@message{"target":"message"}
+	Кажется, я целую вечность
+	не слышал его голоса…
+
+@@message{"faceFile":"01_fa_gian_2_2_1_2_5_2_0.png","label":"Джан","voiceFile":"gian_3172.mp3","target":"message"}
+	«Тебя же, говорят, DOI загребли…»
+
+//03_fa_bernardo_2_1_1_0_1_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0575_phone.mp3","target":"message"}
+	«Хм, теперь я свободен. Спасибо, Джан.
+	За то, что понял моё послание. И за то, что так
+	здорово воевал из телефонной комнаты…»
+
+//03_fa_bernardo_1_1_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0576_phone.mp3","target":"message"}
+	«…Похоже, ты и без меня справишься, Джан».
+
+@@message{"faceFile":"01_fa_gian_3_2_1_0_5_0_0.png","label":"Джан","voiceFile":"gian_3173.mp3","target":"message"}
+	«Дурак, чего несёшь! Кончай сам за всех
+	решать, никчёмный ты мужик средних лет».
+
+//03_fa_bernardo_2_1_1_3_2_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0577_phone.mp3","target":"message"}
+	«Хе-хе… …Ты, может, один и справишься,
+	Джан, но прости… я один не могу».
+
+@@message{"target":"message"}
+	От этой сладкой, чуть горькой
+	усмешки в ухе… внутри что-то дрожит.
+
+@@message{"target":"message"}
+	Чёрт. Слишком я мягкий с Бернардо,
+	дурак. А надо бы злиться.
+
+//03_fa_bernardo_3_1_3_0_0_0_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0578_phone.mp3","target":"message"}
+	«С DOI я договорился, меня отпустили.
+	Похоже, про содержимое моего
+	кошелька им нашептали из правления…»
+
+//03_fa_bernardo_3_1_3_2_0_0_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0579_phone.mp3","target":"message"}
+	«Но и это… было по плану. Фу-ха-ха…»
+
+@@message{"faceFile":"01_fa_gian_1_2_4_1_0_1_0.png","label":"Джан","voiceFile":"gian_3174.mp3","target":"message"}
+	«План, план! А сам чего натворил!..»
+
+//03_fa_bernardo_1_1_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0580_phone.mp3","target":"message"}
+	«Кстати, говорят, в городе не осталось
+	ни одного чикагского мафиози. Чтобы
+	ты до такого дошёл… Ты молодец, Джан».
+
+@@message{"faceFile":"01_fa_gian_4_2_2_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_3175.mp3","target":"message"}
+	«Одному мне бы не хватило сил. Вмешался сам глава
+	евреев, вот мы и прижали этих, что громили город».
+
+@@message{"faceFile":"01_fa_gian_3_2_3_5_0_0_0.png","label":"Джан","voiceFile":"gian_3176.mp3","target":"message"}
+	«И Джанмарко с ребятами, понятно,
+	постарались на славу… Все до одного
+	живы. Надо им премию выписать!»
+
+@@message{"faceFile":"01_fa_gian_3_2_4_2_1_0_0.png","label":"Джан","voiceFile":"gian_3177.mp3","target":"message"}
+	«…Только… теперь надо поскорее
+	разобраться с самим Эрнесто…»
+
+//03_fa_bernardo_1_1_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0581_phone.mp3","target":"message"}
+	«А на капкане я уже спустил защёлку.
+	Любуйся, как он проглотит Эрнесто…»
+
+//03_fa_bernardo_2_1_0_1_0_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0582_phone.mp3","target":"message"}
+	«…Но если я сейчас покажусь, будет не очень хорошо.
+	Поэтому я ещё немного посижу в укрытии,
+	пока челюсти как следует не захлопнутся».
+
+@@message{"faceFile":"01_fa_gian_4_2_2_0_4_0_0_0.png","label":"Джан","voiceFile":"gian_3178.mp3","target":"message"}
+	«…Где ты?»
+
+//;電話の向こうでキスしながら
+//03_fa_bernardo_3_1_3_3_0_0_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0583_phone.mp3","target":"message"}
+	«М-м… Секрет».
+
+@@message{"target":"message"}
+	А. …Опять кое-что понял.
+
+@@message{"faceFile":"01_fa_gian_1_2_0_1_1_0_0.png","label":"Джан","voiceFile":"gian_3179.mp3","target":"message"}
+	«Ладно, ладно, понял».
+
+//;ＳＥ　電話切る、チン
+
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3"}
+@@image{"file":"BG03_18_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki_Oku1"}
+	Со щелчком вешаю трубку
+	и выхожу из комнаты.
+
+// →[as01_bernardo_042:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@sestop{}
+// END

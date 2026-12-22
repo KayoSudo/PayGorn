@@ -1,0 +1,321 @@
+//シーンID[ as01_bernardo_001 ]
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;本編アフターストーリー:ベルナルド
+//;冒頭の日常？活動シーン
+@@image{"y":-14,"file":"BG10_01_01.png","target":"back","flipX":false}
+@@alphafade{"time":1500,"systemAreaVisible":false}
+@@message{"target":"message"}
+	…Октябрь 1933 года.
+
+@@message{"target":"message"}
+	На окраине Дайвана возвышается
+	«Дайван Шейдинг Пикчерс»,
+	она же штаб нашей CR:5.
+
+@@sound{"file":"BGM_06.mp3","volume":0}
+@@soundfade{"time":1500,"volume":1}
+@@image{"y":-14,"file":"BG10_02_02.png","target":"back","flipX":false}
+@@alphafade{"time":1500,"systemAreaVisible":false}
+	…Осенний день, мой кабинет. Сижу
+	и искренне восхищаюсь тем, как здорово
+	я навострился возиться с бумажками.
+
+@@message{"target":"message"}
+	…Подумать только! Стол, где громоздился
+	бардак из бумаг, которые всё несут
+	и несут, разобран за каких-то пару часов!
+
+@@message{"faceFile":"01_fa_gian_3_1_0_1_7_0_0.png","target":"message","label":"Джан","voiceFile":"gian_2890.mp3"}
+	«…Я вроде и раньше старался изо всех сил. А теперь
+	гляжу и вижу: ох и бестолково же я работал…»
+
+@@se{"ambient":false,"playCount":0,"volume":0.6,"file":"SE_A6_17477.mp3","id":"tonton1"}
+	Постукиваю стопкой готовых бумаг
+	по столу, чтобы края легли ровно.
+
+@@message{"target":"message"}
+	Всё прочитано, всё подписано.
+	По-моему, идеально.
+
+@@soundfade{"volume":0,"target":"tonton1","time":1000}
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_0_0_0_0.png","target":"message","label":"Джованни","voiceFile":"giovanni_0034.mp3"}
+	«Вы хорошо поработали, капо
+	дель Монте. Сварить вам кофе?»
+
+@@message{"target":"message"}
+	Это один из людей Бернардо,
+	он вечно мне помогает. Заботливый.
+
+@@se{"ambient":false,"playCount":0,"volume":0.6,"file":"SE_RBSE_0251.mp3","id":"GianStdUP"}
+@@message{"target":"message"}
+	Улыбаюсь ему и встаю.
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","target":"message","label":"Джан","voiceFile":"gian_2891.mp3"}
+	«И вы молодцы. Пейте кофе сами, отдохните.
+	Мне не надо. Я это Бернардо занесу».
+
+@@soundfade{"volume":0,"target":"GianStdUP","time":500}
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_0_0_0_0.png","target":"message","label":"Джованни","voiceFile":"giovanni_0035.mp3"}
+	«Если вы про документы, то давайте я…»
+
+@@message{"faceFile":"01_fa_gian_1_1_10_5_3_0_0.png","target":"message","label":"Джан","voiceFile":"gian_2892.mp3"}
+	«Не, мне пройтись охота. Может, там кофе
+	и стрельну, так что не беспокойся. Ну, я пошёл!»
+
+//;ＳＥ　扉閉める、バタン（部屋を出る）
+//;背景　廊下
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Facilities_0020.mp3","id":"DoorOpen01"}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf02_horizontal01.png","reverse":false}
+@@soundfade{"volume":0,"target":"DoorOpen01","time":750}
+@@image{"y":-14,"file":"BG10_12_01.png","target":"back","flipX":false}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@se{"ambient":false,"playCount":0,"volume":0.75,"file":"SE_A5_07204.mp3","id":"DoorClose01"}
+@@message{"target":"message"}
+	В штабе у Бернардо два рабочих места.
+
+@@message{"target":"message"}
+	Кабинет, такой же, как у меня и остальных
+	капо, и комната связи, где он занимается
+	тем, чего кроме него не умеет никто.
+
+@@soundfade{"volume":0,"target":"DoorClose01","time":750}
+@@message{"target":"message"}
+	Гляжу на часы. Время к вечеру,
+	значит, он, скорее всего, в комнате
+	связи… Туда и направляюсь.
+
+@@layervisible{"id":"message","visible":false}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@wait{"time":750,"force":false}
+//;ＳＥ　扉開く（部屋に入る）
+//;連絡室
+//;ＳＥ　電話のベルが数回鳴っては途切れる
+//;口笛を吹いてから
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Facilities_0020.mp3","id":"DoorOpen02"}
+@@wait{"time":500,"force":false}
+@@se{"ambient":false,"playCount":0,"volume":0.4,"file":"SE_Electric_0013.mp3","id":"Phone_Bell1"}
+@@soundfade{"volume":0.4,"target":"Phone_Bell1","time":1000}
+@@se{"ambient":false,"playCount":0,"volume":0,"file":"SE_S043-1101.mp3","id":"Type01"}
+@@soundfade{"volume":0.65,"target":"Type01","time":1000}
+@@image{"y":-14,"file":"BG10_06_01.png","target":"back","flipX":false}
+@@alphamask{"duration":1000,"systemAreaVisible":false,"pattern":"amf02_horizontal01.png","reverse":false}
+@@wait{"time":500,"force":false}
+@@message{"faceFile":"01_fa_gian_4_1_0_0_3_0_0_0.png","target":"message","label":"Джан","voiceFile":"gian_2893.mp3"}
+	«…Ну, как всегда. С ума сойти».
+
+@@soundfade{"volume":0,"target":"DoorOpen02","time":500}
+@@soundfade{"volume":0.45,"target":"Phone_Bell1","time":500}
+	Вижу это каждый раз, и каждый
+	раз невольно присвистываю.
+
+@@message{"target":"message"}
+	Вдоль боковых стен стоят
+	коммутаторы, сделанные
+	на заказ по чертежам Бернардо.
+
+@@message{"target":"message"}
+	Посередине столы с рядами
+	телефонов и солдаты за ними.
+
+@@message{"target":"message"}
+	У всех этих специалистов на головах
+	штуки вроде меховых ушей
+	от мороза, называются «наушники».
+
+@@message{"target":"message"}
+	Это такая телефонная трубка, её можно
+	переключать с линии на линию.
+
+@@message{"target":"message"}
+	Говорят они в маленькие микрофоны
+	на подставках. Щёлк, и он уже
+	соединён с любым из аппаратов.
+
+@@message{"target":"message"}
+	Солдаты, которые сидят лицом к стене,
+	передают друг другу дощечки.
+
+@@message{"target":"message"}
+	Всё, что надо сообщить, они пишут
+	на них, чтобы не говорить вслух…
+
+@@message{"target":"message"}
+	Это всё мне Бернардо рассказывал.
+	Что тут делают, я понимаю.
+	А вот как они это делают, хоть убей, нет.
+
+@@soundfade{"volume":0,"target":"Type01","time":500}
+@@message{"faceFile":"01_fa_gian_1_1_1_1_1_0_0.png","target":"message","label":"Джан","voiceFile":"gian_2894.mp3"}
+	«Сколько ни смотрю,
+	обалдеть у тебя тут… милый».
+
+@@message{"target":"message"}
+	Сердце сети связи CR:5,
+	отлаженное до бездушия.
+
+@@message{"target":"message"}
+	Пока я закрываю дверь и бормочу себе
+	под нос, тут успевают разобраться
+	с несколькими звонками сразу.
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_1_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0438.mp3"}
+	«…Дорогуша?»
+
+@@message{"target":"message"}
+	А в глубине комнаты, на троне
+	за столом, где только два телефона…
+
+@@message{"faceFile":"01_fa_gian_2_1_12_3_0_0_0.png","target":"message","label":"Джан","voiceFile":"gian_2895.mp3"}
+	«Привет, Бернардо. Вам посылка!»
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_LF_0009.mp3","id":"Tatsu1"}
+@@image{"y":-14,"file":"03_st_bernardo_after_001.png","target":"image1","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"volume":0,"target":"Tatsu1","time":500}
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0439.mp3"}
+	«О, наш капо. Счастлив видеть вас в добром
+	здравии… Позвал бы, я бы и сам пришёл».
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_A6_17468.mp3","id":"Kami1"}
+@@soundfade{"volume":0,"target":"Kami1","time":750}
+@@message{"target":"message"}
+	Машу ему бумагами и иду
+	к дальнему столу. Бернардо встаёт,
+	и я отдаю ему всю стопку.
+
+@@message{"target":"message"}
+	Почти все его люди в наушниках,
+	а микрофоны не такие уж чуткие.
+	Поэтому болтать здесь можно спокойно.
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0440.mp3"}
+	«Специально принёс сам?»
+
+@@message{"faceFile":"01_fa_gian_1_1_1_1_1_0_0.png","target":"message","label":"Джан","voiceFile":"gian_2896.mp3"}
+	«Да ну, мне сходить быстрее… И потом…»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_1_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0441.mp3"}
+	«Что?»
+
+@@message{"faceFile":"01_fa_gian_1_1_0_1_1_0_0.png","target":"message","label":"Джан","voiceFile":"gian_2897.mp3"}
+	«Тебя к себе в кабинет позови…»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_2_2_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0442.mp3"}
+	«И что это у тебя за взгляд?»
+
+@@message{"target":"message"}
+	Наш первый капо обожает законные
+	изнасилования и прочие домогательства.
+	Показываю ему язык и пожимаю плечами.
+
+@@message{"faceFile":"03_fa_bernardo_3_1_3_0_0_0_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0443.mp3"}
+	«Для нас большая радость, что капо
+	удостоил нас своим визитом».
+
+@@image{"y":-14,"file":"BG10_06_01.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+	Ещё раз обвожу взглядом комнату…
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_0_0_0.png","target":"message","label":"Джан","voiceFile":"gian_2898.mp3"}
+	«Да… Как же всё изменилось».
+
+@@layervisible{"id":"message","visible":false}
+@@image{"y":-14,"file":"BG03_18_01.png","target":"image1","flipX":false}
+@@image{"y":-14,"file":"vignette_02.png","target":"EFF1","flipX":false}
+@@image{"y":-14,"file":"BG10_06_01.png","target":"EFF2","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@effect{"wait":true,"target":"image1","patterns":[{"params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]},"time":300,"pattern":"colorMatrix"}],"loop":false,"id":"UC_SepiaUnity","motionBlur":false,"blurAlpha":0.5}
+@@image{"y":-14,"file":"eraser.png","target":"EFF2","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@message{"target":"message"}
+	Невольно вспоминаю, что было год назад.
+	Я только сбежал из тюрьмы, стал
+	капо и работал на пару с Бернардо…
+
+@@message{"target":"message"}
+	Мы ютились в номере отеля «Дайван».
+	Провода клубками, кругом телефоны,
+	прямо коробка с игрушками…
+
+@@message{"target":"message"}
+	И Бернардо там… настоящий
+	телефонный король… весь так и сиял…
+
+@@image{"y":-14,"file":"BG10_06_01.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@effect{"wait":true,"target":"image1","patterns":[{"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"time":300,"pattern":"colorMatrix"}],"loop":false,"id":"UC_ColorReset","motionBlur":false,"blurAlpha":0.5}
+@@message{"faceFile":"01_fa_gian_1_1_1_0_3_0_0.png","target":"message","label":"Джан","voiceFile":"gian_2899.mp3"}
+	«Стало лучше, это понятно… Но та наша
+	телефонная комнатка, тесная, бестолковая,
+	но своя… по ней я иногда скучаю…»
+
+//;少し笑って
+@@message{"faceFile":"03_fa_bernardo_2_1_1_2_2_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0444.mp3"}
+	«…Тяжело было. Если можно,
+	я бы повторять не хотел».
+
+@@message{"target":"message"}
+	Теперь Бернардо уже не берёт трубку сам,
+	когда из города звонят солдаты или
+	лавочники, доложить или посоветоваться.
+
+@@message{"target":"message"}
+	Это делают его люди, а он следит,
+	чтобы сведения ни у кого не терялись.
+	Сам отвечает только на важные звонки.
+
+@@message{"faceFile":"01_fa_gian_1_1_10_1_3_0_0.png","target":"message","label":"Джан","voiceFile":"gian_2900.mp3"}
+	«…Правда, что ли, не хотел бы?»
+
+@@message{"target":"message"}
+	По-моему, ты там прямо
+	расцвёл, что ни говори.
+
+@@message{"faceFile":"03_fa_bernardo_3_1_3_0_2_0_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0445.mp3"}
+	«Хе-хе… Кстати, Джан, может,
+	кофе? И конфетки есть».
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Facilities_0029.mp3","id":"Hikidasi1"}
+	В ящике стола у Бернардо для меня всегда
+	лежат леденцы на палочке и шоколад.
+
+@@soundfade{"volume":0,"target":"Hikidasi1","time":500}
+@@message{"faceFile":"01_fa_gian_2_1_12_3_3_0_0.png","target":"message","label":"Джан","voiceFile":"gian_2901.mp3"}
+	«Ура-а, дяденька, дай, дай! Стул я возьму?
+	Ну всё, перерыв, перерыв!»
+
+@@message{"target":"message"}
+	Устраиваюсь рядом. Бернардо
+	просматривает бумаги, а я, как обычно,
+	наслаждаюсь кофе и отдыхом.
+
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png","reverse":false}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG10_06_01.png","target":"back","flipX":false}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","target":"message","label":"Джан","voiceFile":"gian_2902.mp3"}
+	«…А, можешь все звонки, которые мне,
+	сюда переводить? Скоро Иван и ребята
+	должны позвонить с докладом».
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0446.mp3"}
+	«Понял. Велю соединять с этим аппаратом».
+
+@@message{"target":"message"}
+	Бернардо бросает пару слов
+	подчинённому, а я поглядываю на это
+	и беру предложенную шоколадку.
+
+@@message{"target":"message"}
+	Дорогая, как всегда. И вкуснющая.
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_0_0_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0447.mp3"}
+	«Хм, скоро уже и темнеть начнёт…»
+
+// →[as01_bernardo_002:]
+@@sestop{}
+// END

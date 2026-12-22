@@ -1,0 +1,299 @@
+@@layervisible{"visible":false,"id":"message"}
+//シーンID[ as01_bernardo_011 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;２日目　問題だらけの幹部会議、だが計画通り（ベルナルド）
+@@wait{"force":false,"time":750}
+@@message{"target":"message"}
+	Не помню о чём, но сон был скверный…
+
+@@message{"target":"message"}
+	Помню только, что на меня грозила
+	обрушиться целая гора тревог и забот…
+	а я пытался с этим сладить и злился.
+
+//;目覚める
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG10_03_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical02_vrt.png"}
+@@message{"faceFile":"01_fa_gian_1_2_9_3_5_0_0.png","label":"Джан","voiceFile":"gian_2956.mp3","target":"message"}
+	«М… Утро… уже…»
+
+@@message{"target":"message"}
+	Просыпаюсь и сразу чувствую,
+	что дурное предчувствие из сна никуда
+	не делось. Паршивое пробуждение.
+
+@@layervisible{"visible":false,"id":"message"}
+//;ＳＥ　ノック
+
+@@se{"playCount":0,"ambient":false,"id":"knock1","volume":1,"file":"SE_Facilities_0016.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":1500,"volume":0,"target":"knock1"}
+@@se{"playCount":0,"ambient":false,"id":"okiru1","volume":1,"file":"SE_LF_0009.mp3"}
+	Стучат. Приподнимаюсь…
+
+@@soundfade{"time":500,"volume":0,"target":"okiru1"}
+@@message{"label":"Занелли","voiceFile":"zanni_0049.mp3","target":"message"}
+	«Вы проснулись, капо?»
+
+@@message{"target":"message"}
+	Голос из-за двери.
+
+@@message{"faceFile":"01_fa_gian_2_2_10_0_0_0_0.png","label":"Джан","voiceFile":"gian_2957.mp3","target":"message"}
+	«…Да, что там?»
+
+@@message{"label":"Занелли","voiceFile":"zanni_0050.mp3","target":"message"}
+	«Доброе утро. Утренние планы изменились».
+
+@@message{"faceFile":"01_fa_gian_2_2_10_2_0_0_0.png","label":"Джан","voiceFile":"gian_2958.mp3","target":"message"}
+	«…А что такое?»
+
+@@message{"target":"message"}
+	Спрашиваю через дверь,
+	вылезая из кровати.
+
+@@message{"label":"Занелли","voiceFile":"zanni_0051.mp3","target":"message"}
+	«В восемь экстренное совещание совета капо.
+	Когда будете готовы, проходите в зал».
+
+@@message{"faceFile":"01_fa_gian_1_2_4_1_1_0_0.png","label":"Джан","voiceFile":"gian_2959.mp3","target":"message"}
+	«Ясно. Сейчас буду».
+
+@@message{"target":"message"}
+	Экстренное совещание?..
+	Это ещё что? И почему говорит
+	об этом солдат, а не Бернардо?..
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+//;場面転換
+//;本部　会議室
+//;ＳＥ　扉バタンと開いて入る
+
+@@se{"playCount":0,"ambient":false,"id":"Door_Open","volume":1,"file":"SE_A6_22582.mp3"}
+@@image{"file":"BG10_07_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":1000,"volume":0,"target":"Door_Open"}
+	Открываю дверь зала,
+	хочу сказать «Доброе утро»…
+
+@@message{"target":"message"}
+	Бернардо, Лукино, Джулио, Иван.
+	И советник Кавалли. На всех лицах
+	плёнкой лежит усталость. …Папаши нет.
+
+@@message{"target":"message"}
+	И тут замечаю… что, кроме обычного
+	совета капо, в зале есть и другие.
+
+@@message{"faceFile":"","label":"Член правления CR:5 1","voiceFile":"","target":"message"}
+	«…»
+
+@@message{"faceFile":"","label":"Член правления CR:5 2","voiceFile":"","target":"message"}
+	«…»
+
+@@message{"target":"message"}
+	Несколько мужиков из правления,
+	лица знакомые. Из старших никого.
+
+@@message{"target":"message"}
+	И почему-то солдаты. Командиры
+	отделений, люди с кое-каким положением.
+
+@@message{"target":"message"}
+	Стоят вдоль стен и не знают,
+	куда себя девать…
+
+@@sound{"volume":0,"file":"BGM_22.mp3"}
+@@soundfade{"volume":1,"time":1500}
+	…Это ещё что? Такого никогда не бывает.
+
+@@message{"target":"message"}
+	Чувствую неладное, молча сажусь.
+
+@@message{"target":"message"}
+	Джулио тут же встаёт у меня
+	за спиной, как телохранитель.
+
+@@message{"target":"message"}
+	Видно, только меня и ждали.
+	Все разом уставились на меня.
+
+@@message{"faceFile":"01_fa_gian_2_1_10_0_0_0_0.png","label":"Джан","voiceFile":"gian_2960.mp3","target":"message"}
+	«…Что за проблема?»
+
+@@message{"faceFile":"34_fa_cavalli_0_1_0_2_0_0.png","label":"Кавалли","voiceFile":"cavalli_0056.mp3","target":"message"}
+	«Позволь, я доложу ещё раз.
+	Прошлой ночью капо Фиоре столкнулся
+	с гостями из Чикаго и нанёс им увечья…»
+
+@@message{"target":"message"}
+	Голос у дедушки уже усталый.
+	Наверное, пока я спал, он разбирался,
+	что да как, и отбивался от правления.
+
+@@message{"faceFile":"06_fa_ivan_1_1_2_1_1_0.png","label":"Иван","voiceFile":"ivan_0477.mp3","target":"message"}
+	«Гостями-и?!»
+
+@@message{"target":"message"}
+	Иван оскалился, как лошадь, вывернув
+	губы, но сдержался и закрыл рот.
+
+@@message{"faceFile":"34_fa_cavalli_0_1_0_2_0_0.png","label":"Кавалли","voiceFile":"cavalli_0057.mp3","target":"message"}
+	«Все пострадавшие гости лежат
+	в мемориальной больнице Дайвана…»
+
+@@message{"faceFile":"06_fa_ivan_2_1_2_2_0_0_0_0.png","label":"Иван","voiceFile":"ivan_0478.mp3","target":"message"}
+	«Да они ж честным людям заведения громили!..
+	Какая больница? Я бил вполсилы,
+	от такого в больницу не ложатся!»
+
+@@message{"faceFile":"34_fa_cavalli_0_1_0_5_0_0.png","label":"Кавалли","voiceFile":"cavalli_0058.mp3","target":"message"}
+	«…Тем не менее сейчас в больнице
+	их считают тяжелоранеными…»
+
+@@message{"faceFile":"04_fa_luchino_1_1_1_0_0.png","label":"Лукино","voiceFile":"luchino_0445.mp3","target":"message"}
+	«…Врачи не могут отмахнуться от жалоб больного.
+	Наверняка эти и шли туда с тем, чтоб их положили».
+
+@@message{"faceFile":"06_fa_ivan_3_1_1_2_3_0_0.png","label":"Иван","voiceFile":"ivan_0479.mp3","target":"message"}
+	«Ясное дело: раз в больницу загремел, легче
+	прицепиться! Ну и мелкие же душонки…»
+
+@@message{"faceFile":"34_fa_cavalli_0_1_0_2_0_0.png","label":"Кавалли","voiceFile":"cavalli_0059.mp3","target":"message"}
+	«…А потом сразу же пришла весть из Чикаго.
+	От капо „Коррида Нелло“, Эрнесто Бонга…»
+
+@@message{"faceFile":"34_fa_cavalli_0_1_0_5_0_0.png","label":"Кавалли","voiceFile":"cavalli_0060.mp3","target":"message"}
+	«Он собирался приехать в Дайван с визитом и заранее отправил
+	сюда самых преданных людей, посмотреть, что и как. И узнал, что
+	их избили до полусмерти. Он требует объяснений…»
+
+@@message{"target":"message"}
+	Придирка — яснее некуда…
+
+@@message{"faceFile":"06_fa_ivan_4_1_3_1_3_1_0.png","label":"Иван","voiceFile":"ivan_0480.mp3","target":"message"}
+	«…Чёрт!»
+
+@@message{"target":"message"}
+	Сплюнул Иван и замолчал.
+
+@@message{"target":"message"}
+	…А наш Иванушка-то вырос.
+	Видать, это я ещё соску не выплюнул.
+
+@@message{"target":"message"}
+	Упираюсь локтями в стол, кладу
+	подбородок на кулак и говорю за Ивана.
+
+@@message{"faceFile":"01_fa_gian_1_1_4_2_0_0_0.png","label":"Джан","voiceFile":"gian_2961.mp3","target":"message"}
+	«…Перебить бы их да начать войну.
+	По-моему, так быстрее…»
+
+@@message{"faceFile":"","label":"Член правления CR:5 1","voiceFile":"","target":"message"}
+	«Ч-что?!. Что вы такое говорите, капо?!»
+
+@@message{"target":"message"}
+	Правление вспыхивает с первой
+	же спички. Кто бледнеет,
+	кто багровеет, кто кривится.
+
+@@message{"target":"message"}
+	Бернардо и Лукино чуть заметно
+	улыбаются. …Подмигиваю нашему совету.
+
+@@message{"faceFile":"01_fa_gian_2_1_10_0_2_0_0.png","label":"Джан","voiceFile":"gian_2962.mp3","target":"message"}
+	«То есть Эрнесто нарочно послал своих людей
+	аж в Дайван, чтобы было к чему придраться…»
+
+@@message{"faceFile":"34_fa_cavalli_0_1_0_5_0_0.png","label":"Кавалли","voiceFile":"cavalli_0061.mp3","target":"message"}
+	«…Их цель понятна. И сомнений тут нет».
+
+@@message{"target":"message"}
+	Если мы и дальше будем кланяться, они
+	вгрызутся в Дайван. Это ясно как день.
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_2_0_0_0.png","label":"Джан","voiceFile":"gian_2963.mp3","target":"message"}
+	«Эрнесто требует, чтобы мы за это
+	оправдывались и извинялись, так?»
+
+@@message{"faceFile":"34_fa_cavalli_0_1_0_2_0_0.png","label":"Кавалли","voiceFile":"cavalli_0062.mp3","target":"message"}
+	«Да… Думаю, даром он этого не оставит».
+
+@@message{"target":"message"}
+	Клацаю зубами.
+
+@@message{"target":"message"}
+	Ну и дела. В прошлом году мы жизнью
+	рисковали и отстояли Дайван у GD,
+
+@@message{"target":"message"}
+	а теперь его без капли крови отнимет
+	какой-то Чикаго за тридевять земель…
+
+@@message{"target":"message"}
+	И все в этой комнате это понимают.
+
+@@message{"target":"message"}
+	Правление глухо гудит.
+
+@@message{"target":"message"}
+	Один из них поднимает руку,
+	и я разрешаю ему говорить.
+
+@@message{"label":"Член правления CR:5 1","target":"message"}
+	«На мой взгляд… сейчас
+	главное — как уменьшить урон».
+
+@@message{"faceFile":"01_fa_gian_2_1_10_0_0_0_0.png","label":"Джан","voiceFile":"gian_2964.mp3","target":"message"}
+	«Верно. И как, по-вашему?»
+
+@@message{"faceFile":"","label":"Член правления CR:5 1","voiceFile":"","target":"message"}
+	«Раз вмешательства Чикаго
+	не избежать, остаётся его принять.
+
+@@message{"faceFile":"","label":"Член правления CR:5 1","voiceFile":"","target":"message"}
+	Если цепляться за единовластие,
+	это приведёт нас к гибели…»
+
+@@message{"faceFile":"","label":"Член правления CR:5 1","voiceFile":"","target":"message"}
+	«Пришло время не единовластия,
+	а соседства с другими организациями.
+
+@@message{"faceFile":"","label":"Член правления CR:5 1","voiceFile":"","target":"message"}
+	И возможностей расти
+	в итоге будет больше».
+
+@@message{"faceFile":"","label":"Член правления CR:5 2","voiceFile":"","target":"message"}
+	«О-о… Вот это верно. Уживаемся
+	же мы с еврейской организацией,
+	значит, и это возможно…»
+
+@@message{"target":"message"}
+	Чикаго принять, ага, щас! Две власти
+	сразу, а мучиться честным людям. Это
+	ж совсем не то, что соседство с евреями!
+
+@@message{"target":"message"}
+	Правление радостно строит планы,
+	как поделить город с Чикаго.
+
+@@message{"target":"message"}
+	Пропускаю это мимо ушей
+	и спрашиваю у Джулио за спиной:
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_0_0_0.png","label":"Джан","voiceFile":"gian_2965.mp3","target":"message"}
+	«…Джулио. Кто позвал сюда солдат?»
+
+@@message{"faceFile":"05_fa_giulio_3_1_1_0_1_0_0.png","label":"Джулио","voiceFile":"giulio_0407.mp3","target":"message"}
+	«…Это приказ правления».
+
+@@message{"faceFile":"01_fa_gian_1_1_4_0_0_0_0.png","label":"Джан","voiceFile":"gian_2966.mp3","target":"message"}
+	«…Понятно».
+
+// →[as01_bernardo_012:]
+@@sestop{}
+// END

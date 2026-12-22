@@ -1,0 +1,222 @@
+//シーンID[ as04_ivan_003 ]
+
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;ＳＥ　しゃかしゃか羽根ペンでサインを書く
+
+@@se{"playCount":0,"ambient":true,"id":"PEN_1","volume":0.65,"file":"SE_ld1_00058.mp3"}
+@@image{"file":"BG10_02_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Джанкарло Бурбон дель Монте,
+	Джанкарло Бурбон дель Монте,
+	Джанкарло Бурбон дель Монте…
+
+@@message{"target":"message"}
+	Джанкарло Бурбон дель Монте,
+	Джанкарло Бурбон дель Монте…
+	Кто вообще придумал эти подписи?
+
+@@message{"target":"message"}
+	А если написать «Джанкарбонте»,
+	кто-нибудь заметит?
+
+@@soundfade{"time":250,"volume":0,"target":"PEN_1"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	Ой, чёрт!..
+
+@@se{"playCount":2,"ambient":false,"id":"PEN_2","volume":0.65,"file":"SE_ld1_00058.mp3"}
+	Джанкарло Бурбон дель Монте,
+	Джанкарло Бурбон дель Монте…
+
+@@soundfade{"time":250,"volume":0,"target":"PEN_2"}
+	О, новый клуб собираются открывать? Хм…
+
+@@se{"playCount":0,"ambient":true,"id":"PEN_3","volume":0.65,"file":"SE_ld1_00058.mp3"}
+	Достроят — надо будет сходить
+	повеселиться. Джанкарло Бурбон дель
+	Монте, Джанкарло Бурбон дель Монте…
+
+@@soundfade{"time":250,"volume":0,"target":"PEN_3"}
+//;ＳＥ　電話リンリン
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"PEN_2"}
+	Ого! А теперь кто? Возвращаю
+	перо в подставку и тянусь к трубке.
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_1","volume":1,"file":"SE_A6_14393.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+//;グリーン・ウッド:悪党の巣
+@@message{"faceFile":"01_fa_gian_3_1_3_2_0_0_0.png","label":"Джан","voiceFile":"gian_3962.mp3","target":"message"}
+	«Алло, Грин-Вуд слушает».
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_1"}
+//05_fa_giulio_3_1_1_0_0_0_0.png
+@@message{"faceFile":"","label":"Джулио","voiceFile":"giulio_0684_phone.mp3","target":"message"}
+	«Джан… Вы, наверное, устали. Это…
+	это я… С вечерним докладом…»
+
+@@message{"faceFile":"01_fa_gian_2_1_1_4_5_2_0.png","label":"Джан","voiceFile":"gian_3963.mp3","target":"message"}
+	«Джулио! Ого, уже пять? Быстро же.
+	Ну, как ты там, дружочек?»
+
+//05_fa_giulio_2_1_1_0_0_0_0_0.png
+@@message{"faceFile":"","label":"Джулио","voiceFile":"giulio_0685_phone.mp3","target":"message"}
+	«Х-хорошо. Докладываю. Сегодня я обошёл
+	дружественные нам заведения на Эпплтон-стрит,
+	с третьего квартала по пятый…»
+
+@@message{"target":"message"}
+	У Джулио в последнее время
+	работа скромная, но хлопотная.
+	Это я поручил ему новый промысел.
+
+@@message{"target":"message"}
+	После мира с GD солдатской
+	работы у Джулио явно поубавилось.
+
+@@message{"target":"message"}
+	Я никуда не езжу, так что и охранять
+	меня почти не приходится.
+
+@@message{"target":"message"}
+	А правление — читай, старый
+	хрыч Бондоне — рвётся сделать
+	Джулио одним из своих.
+
+@@message{"target":"message"}
+	Мол, старик однажды уйдёт на покой,
+	а Джулио — наследник рода…
+
+@@message{"target":"message"}
+	А на деле, поди, хотят разом и совет капо
+	CR:5 ослабить, и голос правления усилить.
+
+@@message{"target":"message"}
+	Джулио своё положение понимает
+	и вслух не возражает. Но по лицу
+	ясно видно, как ему это противно.
+
+@@message{"target":"message"}
+	И что же может сделать
+	для него босс, то есть я?
+
+@@message{"target":"message"}
+	Дать ему заниматься тем, чем
+	занимается «самый обычный мафиози».
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_6_0_0.png","label":"Джан","voiceFile":"gian_3964.mp3","target":"message"}
+	«Работа непривычная, нелегко тебе приходится».
+
+//05_fa_giulio_2_1_0_0_0_0_0_0.png
+@@message{"faceFile":"","label":"Джулио","voiceFile":"giulio_0686_phone.mp3","target":"message"}
+	«Нет, я… уже почти привык.
+	Я хочу… быть вам полезен, Джан».
+
+@@message{"faceFile":"01_fa_gian_1_1_10_1_3_0_0.png","label":"Джан","voiceFile":"gian_3965.mp3","target":"message"}
+	«О-хо-хо, весьма похвально!
+	Ну, как сегодня всё прошло?»
+
+//;塵代＝ちりだい
+//05_fa_giulio_3_1_1_0_0_0_0.png
+@@message{"faceFile":"","label":"Джулио","voiceFile":"giulio_0687_phone.mp3","target":"message"}
+	«А, да. Все хозяева…
+	охотно заплатили мусорный сбор».
+
+@@message{"target":"message"}
+	Джулио достался уголок даунтауна.
+	Мы с Иваном посоветовались и выделили.
+
+@@message{"target":"message"}
+	Район «сравнительно приличный»,
+	рядом жилые кварталы.
+
+@@message{"target":"message"}
+	Вот там наш богатенький мальчик и
+	обходит улицы да собирает мусорный сбор.
+
+@@message{"target":"message"}
+	Поначалу терялся, но каждый
+	день исправно выходит на участок
+	и жадно учится мафиозному ремеслу.
+
+//05_fa_giulio_1_1_1_0_0.png
+@@message{"faceFile":"","label":"Джулио","voiceFile":"giulio_0688_phone.mp3","target":"message"}
+	«Я у всех спрашивал, не произошло ли чего
+	необычного. Ничего примечательного.
+	Чужаков тоже никто не видел».
+
+@@message{"faceFile":"01_fa_gian_2_1_12_0_0_0_0.png","label":"Джан","voiceFile":"gian_3966.mp3","target":"message"}
+	«Ясно. А драки, ссоры какие-нибудь были?»
+
+//05_fa_giulio_2_1_1_0_0_0_0_0.png
+@@message{"faceFile":"","label":"Джулио","voiceFile":"giulio_0689_phone.mp3","target":"message"}
+	«Нет. После пьяной драки в прошлую среду
+	вечером ничего заметного не случалось».
+
+@@message{"target":"message"}
+	Почти никто в том
+	районе Джулио не знает.
+
+@@message{"target":"message"}
+	А кто знал — сбежал через пять
+	секунд после его назначения.
+	Так что там тишь да гладь.
+
+//05_fa_giulio_2_1_1_0_3_0_0_0.png
+@@message{"faceFile":"","label":"Джулио","voiceFile":"giulio_0690_phone.mp3","target":"message"}
+	«А, ещё… В бакалейной лавке меня
+	угостили печеньем. Я принесу его вам».
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_3_0_0.png","label":"Джан","voiceFile":"gian_3967.mp3","target":"message"}
+	«Да мог бы сразу и съесть… Хотя нет, давай.
+	Но если захочется — ешь сам, понял?»
+
+//05_fa_giulio_2_1_0_0_0_0_0_0.png
+@@message{"faceFile":"","label":"Джулио","voiceFile":"giulio_0691_phone.mp3","target":"message"}
+	«Да…»
+
+@@message{"target":"message"}
+	Кажется, Джулио ещё
+	не наговорился. Но, в общем,
+	ничего серьёзного. Будь это Иван…
+
+//≪AC風味≫
+@@message{"target":"message"}
+	«Всё в норме, скучно
+	как в жопе». — «Ясненько».
+	На том бы разговор и кончился.
+
+//05_fa_giulio_3_1_1_0_1_0_0.png
+@@message{"faceFile":"","label":"Джулио","voiceFile":"giulio_0692_phone.mp3","target":"message"}
+	«Ах… Простите, что я так долго.
+	На этом сегодняшний доклад окончен».
+
+@@message{"faceFile":"01_fa_gian_1_1_1_5_0_0_0.png","label":"Джан","voiceFile":"gian_3968.mp3","target":"message"}
+	«Молодец. Ну, до завтра».
+
+//;ＳＥ　電話切る、チン
+
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Капо у нас в CR:5 до сих пор
+	некомплект: всего четверо.
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_Oku1"}
+	И все вечно по уши в делах…
+
+@@message{"target":"message"}
+	И всё же под началом новичка-босса
+	и город, и работа крутятся как надо.
+	Ну, вроде бы. Сам себя не похвалишь…
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+// →[as04_ivan_004:]
+@@sestop{}
+// END

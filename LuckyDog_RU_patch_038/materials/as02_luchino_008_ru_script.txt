@@ -1,0 +1,117 @@
+//シーンID[ as02_luchino_008 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG10_03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@message{"faceFile":"04_fa_luchino_2_1_5_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0534.mp3","target":"message"}
+	«Джан, иди в душ первым».
+
+@@message{"target":"message"}
+	Ой. Оборачиваюсь, а Лукино
+	вешает в шкаф пальто,
+	которое я швырнул на кровать.
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3334.mp3","target":"message"}
+	«А… ага».
+
+@@message{"target":"message"}
+	Со второй половины вечера и всю дорогу
+	до штаба мы почти не разговаривали…
+	В воздухе висело что-то такое, неловкое.
+
+@@message{"target":"message"}
+	…А теперь вроде бы чуть-чуть прояснилось.
+
+@@message{"target":"message"}
+	По инерции, по привычке… плетусь
+	в ванную. Мы всегда моемся по очереди.
+
+@@message{"target":"message"}
+	Когда Лукино не терпится, он идёт
+	мыться к себе, а если я долго вожусь,
+	может и сам ко мне вломиться…
+
+@@sestop{}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//;ＳＥ　シャワー
+
+@@se{"playCount":0,"ambient":false,"id":"Shower1","volume":0.8,"file":"SE_Water_0005.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Shower2","volume":0,"file":"SE_A5_14438_b.mp3"}
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf06_uni06_rt.png"}
+@@image{"file":"BG02_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni06_rt.png"}
+@@soundfade{"time":2500,"volume":0,"target":"Shower1"}
+@@soundfade{"time":2500,"volume":0.25,"target":"Shower2"}
+	Первым делом подставляю под горячую
+	воду волосы, напомаженные для вечера.
+
+@@message{"target":"message"}
+	Взбиваю пену из порошкового шампуня.
+	Жёсткие пряди понемногу становятся
+	мягче, и пальцы скользят легко.
+
+@@message{"target":"message"}
+	«Береги их, такой цвет редко встретишь»…
+
+@@message{"target":"message"}
+	Говорил так и сам вытирал мне
+	голову полотенцем. Возился со мной,
+	и я тоже стал с ними поаккуратнее.
+
+@@message{"faceFile":"01_fa_gian_1_4_1_3_1_0_0.png","label":"Джан","voiceFile":"gian_3335.mp3","target":"message"}
+	«Вот и сегодня барышни надо мной кудахтали.
+	„Какие у вас чудесные светлые волосы, синьор!“»
+
+@@message{"target":"message"}
+	Ну, похвала от дам не в счёт.
+
+@@message{"faceFile":"01_fa_gian_1_4_3_5_1_0_0.png","label":"Джан","voiceFile":"gian_3336.mp3","target":"message"}
+	«Уф, смылось вроде?.. М-м, отросли немножко…»
+
+@@message{"target":"message"}
+	Красивый цвет… Да? Вот этот.
+
+@@soundfade{"volume":0,"time":1500}
+	Интересно, у тех двоих, что живут
+	в прошлом Лукино, которого
+	не вернёшь… волосы были такие же?..
+
+@@message{"target":"message"}
+	…Ой. Куда меня понесло?
+	И выпил-то вроде немного.
+
+@@message{"target":"message"}
+	О его погибших жене и дочери
+	я почти ничего не знаю.
+
+@@message{"target":"message"}
+	Подробно Лукино никогда не рассказывал.
+	Иногда обмолвится папаша или дед
+	Кавалли, к слову придётся…
+
+@@message{"faceFile":"01_fa_gian_1_4_3_3_1_0_0.png","label":"Джан","voiceFile":"gian_3337.mp3","target":"message"}
+	«Знаю только, что были светленькие».
+
+@@message{"target":"message"}
+	Среди сегодняшних дам тоже была
+	девушка с красивыми светлыми
+	волосами. И лицом нежная.
+
+@@message{"target":"message"}
+	…Может, и та была такая? А если так…
+
+@@message{"target":"message"}
+	У-у… О чём я вообще думаю?..
+
+@@message{"target":"message"}
+	Хватаю мыло, губку и принимаюсь
+	изо всех сил тереть всё тело…
+
+//;シャワー終了
+// →[as02_luchino_009:]
+@@soundfade{"time":1000,"volume":0,"target":"Shower2"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

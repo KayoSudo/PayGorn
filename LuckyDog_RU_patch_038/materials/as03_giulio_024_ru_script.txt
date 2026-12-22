@@ -1,0 +1,453 @@
+//シーンID[ as03_giulio_024 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;＃シーン１９　デイバンに向かって走るサイドカー。飛行機とのバトル
+//;背景　青空　日中
+//;SE:疾走するサイドカー　エンジン音　ロードノイズ　フェードイン
+//;背景　幹線道路　デイバン方向へ　日中
+//;SE:疾走するサイドカー
+@@se{"id":"BikeOP","volume":1,"file":"SE_bike_cruise.mp3","ambient":true,"playCount":0}
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+	После звонка в CR:5 мы снова мчимся…
+
+@@message{"target":"message"}
+	Сидя в коляске, мельком гляжу на часы…
+	С тех пор прошло минут тридцать, мы всё
+	едем. Если они нападут, то вот-вот.
+
+@@message{"target":"message"}
+	Только я убираю руку обратно в коляску,
+	как левая рука Джулио, что на руле,
+	плавно соскальзывает с него.
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_4_0_0_0.png","label":"Джулио","voiceFile":"giulio_0631.mp3","target":"message"}
+	«…Джан…»
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_4_0_0.png","label":"Джан","voiceFile":"gian_3901.mp3","target":"message"}
+	«…!! Явились!..»
+
+@@soundfade{"time":500,"volume":0,"target":"BikeOP"}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@se{"id":"tra","volume":1,"file":"SE_Vehicle_0028.mp3","ambient":false,"playCount":0}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@image{"y":-14,"file":"BG03_64_05.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+	Рычим сквозь ветер и смотрим вперёд…
+	Сперва это чёрная точка, соринка.
+	Она растёт на глазах.
+
+@@message{"target":"message"}
+	По встречной, со стороны
+	Дайвана, идёт большой грузовик.
+
+@@message{"target":"message"}
+	Знакомый, чтоб его… Выезжают
+	на нашу полосу и перекрывают дорогу…
+
+@@soundfade{"target":"tra","volume":0}
+@@sound{"file":"BGM_13.mp3","volume":1}
+@@message{"faceFile":"01_fa_gian_3_1_1_0_5_0_0.png","label":"Джан","voiceFile":"gian_3902.mp3","target":"message"}
+	«Едут, двое!..»
+
+@@se{"id":"Watasu_1","volume":1,"file":"SE_LF_0013.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"Watasu_1"}
+	Выдёргиваю из чехла обрез,
+	заряжаю и выставляю на ветер так,
+	чтобы Джулио было удобно взять.
+
+@@message{"target":"message"}
+	Но Джулио пока не берёт.
+
+@@message{"target":"message"}
+	Мы летим навстречу двум грузовикам,
+	и расстояние тает на глазах.
+	Складываются скорости, или как там.
+
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf03_slant02_rt.png","reverse":false}
+	Выворачиваю шею и смотрю в небо…
+	Чёртова самолёта пока нет… Есть!
+	Проморгали, голубчики, спасибо за труды!
+
+@@image{"y":-14,"file":"BG03_64_05.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf01_vertical01.png","reverse":true}
+	А грузовики заметно тормозят.
+	Я-то думал, пойдут на таран…
+
+@@message{"target":"message"}
+	Хотят встать поперёк дороги и высадить
+	людей? Поворачиваюсь к Джулио…
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_4_0_0_0.png","label":"Джулио","voiceFile":"giulio_0632.mp3","target":"message"}
+	«…!»
+
+@@se{"id":"Kasya1","volume":1,"file":"SE_Weapon_0043.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"Kasya1"}
+@@message{"target":"message"}
+	Джулио левой рукой берёт у меня
+	винтовку… И, как рыцарь на турнире,
+	каких рисуют в детских книжках…
+
+@@message{"target":"message"}
+	…наставляет её прямо на этих мразей.
+	И гонит мотоцикл на них…
+	Ещё сто ярдов!.. Нет, уже меньше!..
+
+//;SE:ライフル発射
+@@se{"id":"Rifle1","volume":1,"file":"SE_Weapon_0039.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":100,"preTime":100,"color":-436207617}
+@@message{"target":"message"}
+	Винтовка резко рявкает. Лопается и тут
+	же гаснет рыжая вспышка… И вот…
+
+@@soundfade{"time":1500,"volume":0,"target":"Rifle1"}
+//;SE:ガラス砕ける　タイヤの悲鳴、スリップ
+
+@@se{"id":"glass1","volume":0.5,"file":"SE_A5_09287.mp3","ambient":false,"playCount":0}
+@@se{"id":"Brake1","volume":0.5,"file":"SE_Vehicle_0017.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG03_64_05.png","flipX":false,"target":"back"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"glass1"}
+@@soundfade{"time":1500,"volume":0,"target":"Brake1"}
+	…в ветровом стекле правого грузовика,
+	слева, появляется маленькая дырочка…
+
+@@message{"target":"message"}
+	А в следующий миг стекло разлетается
+	вдребезги, и грузовик ведёт.
+
+//;SE:車、クラッシュ
+
+@@se{"id":"Crush1","volume":0.5,"file":"SE_Vehicle_0026.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"Crush1"}
+	Водитель убит. Грузовик шатается,
+	как пьяный, и бьёт боком соседний…
+	Оба визжат на всю дорогу.
+
+//;SE:ライフル、ボルトアクション
+
+@@message{"target":"message"}
+	До них полсотни ярдов! Джулио на миг
+	бросает руль, перезаряжает винтовку…
+	И ещё не затих щелчок затвора, как…
+
+//;SE:ライフル発射
+
+@@se{"id":"Rifle2","volume":1,"file":"SE_Weapon_0039.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":100,"preTime":100,"color":-402653185}
+@@soundfade{"time":1500,"volume":0,"target":"Rifle2"}
+	…голова бандита, который из второй
+	кабины целил в нас из автомата,
+
+@@message{"target":"message"}
+	разлетается, будто яйцо,
+	вычерпнутое ложкой.
+
+@@message{"faceFile":"05_fa_giulio_5_1_4_1_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0633.mp3","target":"message"}
+	«…! Джан!..»
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_4_0_0.png","label":"Джан","voiceFile":"gian_3903.mp3","target":"message"}
+	«Есть!»
+
+@@message{"target":"message"}
+	Достаю из-под сиденья особый
+	гостинец: ту самую гранату-скалку,
+	к которой примотано ещё несколько…
+
+//;SE:発火コードを引く　シュバアアア！
+
+@@se{"id":"Syuba1","volume":1,"file":"SE_A5_09269.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":100,"systemAreaVisible":false}
+@@wait{"time":50,"force":false}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":150,"systemAreaVisible":false}
+@@soundfade{"time":2000,"volume":0,"target":"Syuba1"}
+	…дёргаю шнур. Джулио ведёт нас
+	мимо двух смятых, кувыркающихся
+	грузовиков, и в тот самый миг…
+
+@@message{"faceFile":"01_fa_gian_2_1_4_4_1_0_0.png","label":"Джан","voiceFile":"gian_3904.mp3","target":"message"}
+	«На!!»
+
+//;SE:投げる
+
+@@se{"id":"Nageru1","volume":1,"file":"SE_Action_0030.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@soundfade{"time":1000,"volume":0,"target":"Nageru1"}
+@@message{"target":"message"}
+	Под брезентом битком вооружённых
+	мужиков, орут, и рожи как у чертей.
+	Туда я и швыряю связку…
+
+//;SE:サイドカー、加速　１速落としてエンジン全開
+
+@@se{"id":"Bike1","volume":1,"file":"SE_Vehicle_0013.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG03_64_05.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@soundfade{"time":1500,"volume":0,"target":"Bike1"}
+@@message{"target":"message"}
+	Мотоцикл виляет и разгоняется.
+	Двадцать с лишним ярдов
+	в секунду. А у нас за спиной…
+
+//;演出SE　収束手榴弾、大爆発
+
+@@se{"id":"bomb1","volume":1,"file":"SE_RBSE_0210.mp3","ambient":false,"playCount":0}
+@@se{"id":"bomb2","volume":1,"file":"SE_RBSE_0223.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@image{"y":-14,"file":"BG00_02_red.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"moonmask_inv.png","reverse":true}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"frame.png","reverse":false}
+	…будто великан даёт нам пинка. Мотоцикл
+	заносит, а позади рвутся гранаты,
+	и огненный молот плющит грузовики.
+
+@@soundfade{"time":1500,"volume":0,"target":"bomb1"}
+@@soundfade{"time":1500,"volume":0,"target":"bomb2"}
+@@image{"y":-14,"file":"BG03_64_05.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"frame.png","reverse":false}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+@@message{"faceFile":"01_fa_gian_2_1_5_2_1_2_0.png","label":"Джан","voiceFile":"gian_3905.mp3","target":"message"}
+	«Есть!!».
+
+@@message{"target":"message"}
+	В зеркале багровое пламя и чёрный
+	остов, который был грузовиком…
+	Но и это тут же пропадает из виду.
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_1_0_0_0.png","label":"Джулио","voiceFile":"giulio_0634.mp3","target":"message"}
+	«Прекрасно, Джан… Теперь осталось…»
+
+@@message{"target":"message"}
+	Беру у Джулио винтовку, открываю
+	затвор и добавляю один патрон.
+	Полный магазин. Убираю её в чехол.
+
+@@message{"faceFile":"01_fa_gian_4_1_4_2_1_1_0_0.png","label":"Джан","voiceFile":"gian_3906.mp3","target":"message"}
+	«Где этот чёртов самолёт?! Если уж он явится…»
+
+@@se{"id":"Bike2","volume":1,"file":"SE_Vehicle_0013.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@image{"y":-14,"file":"BG03_64_05.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@soundfade{"time":1500,"volume":0,"target":"Bike2"}
+	…может, успеем въехать в город,
+	и он не посмеет стрелять? Только
+	у меня мелькает эта мысль, как…
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_1_0_0_0.png","label":"Джулио","voiceFile":"giulio_0635.mp3","target":"message"}
+	«Летит. С севера…»
+
+@@message{"target":"message"}
+	Доносится сквозь ветер голос Джулио.
+	С севера… Э-э… Соображаю
+	и смотрю влево, на небо…!!
+
+@@se{"id":"APEngine00","volume":0.3,"file":"SE_B9_17285.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_50_02.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf02_horizontal02_blow.png","reverse":false}
+	Чёрт!! Явился, легок на помине!
+
+@@message{"target":"message"}
+	В беспечном синем небе,
+	по которому плывут рваные
+	облачка, висит серая клякса.
+
+@@message{"target":"message"}
+	Издалека доносится низкий гул моторов.
+
+@@soundfade{"time":1000,"volume":0,"target":"APEngine00"}
+@@message{"faceFile":"05_fa_giulio_5_1_1_1_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0636.mp3","target":"message"}
+	«Прилетел из Ньюарка… Так он нас настигнет
+	раньше, чем мы въедем в Дайван!..»
+
+@@message{"faceFile":"01_fa_gian_3_1_0_0_5_0_0.png","label":"Джан","voiceFile":"gian_3907.mp3","target":"message"}
+	«Ха!.. Джулио, ну что, сделаем его?»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_1_0_0_0.png","label":"Джулио","voiceFile":"giulio_0637.mp3","target":"message"}
+	«Да!..»
+
+@@message{"target":"message"}
+	Джулио смотрит на чехол с винтовкой.
+	А потом… на меня, сквозь бушующий
+	ветер. Мы оба ухмыляемся.
+
+@@message{"faceFile":"01_fa_gian_3_1_5_0_5_0_0.png","label":"Джан","voiceFile":"gian_3908.mp3","target":"message"}
+	«Ну, иди сюда… Давай, давай… Иди, гад!»
+
+@@message{"target":"message"}
+	Упираюсь ногами в дно коляски и ору… М?
+
+//;SE:座席の中、カタカタ　転がってるガラス瓶
+@@se{"id":"Korogaru1","volume":1,"file":"SE_A5_09284.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG03_64_05.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf02_horizontal03_blow.png","reverse":false}
+	То-то мне всё что-то стукалось об ноги.
+
+@@message{"target":"message"}
+	Это та самая пустая бутылка из-под
+	колы, с которой я тогда запрыгнул.
+	Катается себе под сиденьем.
+
+@@soundfade{"time":1500,"volume":0,"target":"Korogaru1"}
+@@message{"faceFile":"01_fa_gian_1_1_4_5_0_1_0.png","label":"Джан","voiceFile":"gian_3909.mp3","target":"message"}
+	«Прости, что мусорю».
+
+@@se{"id":"Nageru2","volume":0.45,"file":"SE_Action_0030.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+	Если в решающую минуту не за что будет
+	упереться, станет не до смеха.
+
+@@message{"target":"message"}
+	Выбрасываю бутылку назад, на ветер,
+	и снова смотрю на север… А?
+
+@@soundfade{"time":1500,"volume":0,"target":"Nageru2"}
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+	Самолёта нет?.. И тут…
+
+//;SE:周囲に着弾、マシンガン　～軍用軽機　音が大きい、鋭い
+@@se{"id":"Cyakudan1","volume":1,"file":"SE_Weapon_0046.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+@@message{"faceFile":"01_fa_gian_2_1_2_1_1_2_0.png","label":"Джан","voiceFile":"gian_3910.mp3","target":"message"}
+	«У, у-а-а?!»
+
+@@soundfade{"time":1500,"volume":0,"target":"Cyakudan1"}
+	…воздух рвётся на части… и вонзается
+	в нас. Визжат пули, отскакивая
+	от асфальта. Стреляют?!. Где он?..
+
+@@message{"target":"message"}
+	Пока я это понял… самолёт уже
+	зашёл сзади и разворачивается
+	вправо, целясь в нас.
+
+@@message{"target":"message"}
+	Из окна у него торчит что-то вроде усика…
+	Это ствол. Не те пукалки, с какими ходим
+	мы, а настоящий армейский пулемёт!..
+
+@@message{"faceFile":"05_fa_giulio_4_0_2_1_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0638.mp3","target":"message"}
+	«Джан!.. Пригнитесь!.. Сейчас… опять!!».
+
+@@se{"id":"Bike3","volume":1,"file":"SE_Vehicle_0013.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@image{"y":-14,"file":"BG03_64_05.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@soundfade{"time":1500,"volume":0,"target":"Bike3"}
+	Джулио поддаёт газу… Кидает мотоцикл
+	вправо, влево, чтобы не дать прицелиться.
+
+@@message{"target":"message"}
+	Но самолёт кружит, будто
+	ему на всё это наплевать.
+
+//;SE:軍用マシンガン発砲一斉射撃　周囲に跳弾
+@@se{"id":"Cyakudan2","volume":1,"file":"SE_Weapon_0047.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+@@message{"faceFile":"05_fa_giulio_4_0_0_0_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0639.mp3","target":"message"}
+	«К!!».
+
+@@soundfade{"time":1500,"volume":0,"target":"Cyakudan2"}
+//;SE:サイドカー、タイヤのきしみ、ブレーキ
+
+@@se{"id":"Brake2","volume":1,"file":"SE_Vehicle_0017.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+	…Стреляют, близко-о-о!! Вокруг
+	проносится ураган пуль, словно катятся
+	чугунные вальцы, летят тесаки…
+
+@@message{"target":"message"}
+	Джулио резко тормозит
+	и уходит из-под огня. Но…
+
+@@soundfade{"time":1500,"volume":0,"target":"Brake2"}
+//;SE:軍用マシンガン発砲一斉射撃　周囲に跳弾
+
+@@se{"id":"Cyakudan3","volume":1,"file":"SE_Weapon_0047.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+@@se{"id":"Cyakudan4","volume":1,"file":"SE_Weapon_0046.mp3","ambient":false,"playCount":0}
+	…проклятый самолёт не отстаёт.
+	Поедь мы дальше прямо, нас насадило бы
+	на вертел вместе с мотоциклом. Однако…
+
+@@soundfade{"time":1500,"volume":0,"target":"Cyakudan3"}
+	Мы ещё не набрали скорость,
+	а сверху снова хлещет очередь.
+	Одна пуля дырявит мою коляску.
+
+@@soundfade{"time":1500,"volume":0,"target":"Cyakudan4"}
+@@message{"faceFile":"05_fa_giulio_5_1_4_0_1_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0640.mp3","target":"message"}
+	«…!! Джан?!»
+
+@@message{"faceFile":"01_fa_gian_2_1_6_1_7_2_0.png","label":"Джан","voiceFile":"gian_3911.mp3","target":"message"}
+	«У, ой-ой-ой!! Ц… целый! Обе ноги
+	на месте, и то, что между ними, тоже!»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_1_1_0_0.png","label":"Джулио","voiceFile":"giulio_0641.mp3","target":"message"}
+	«Д-да!.. Cazzo!!».
+
+@@se{"id":"AirPlane_Pass00","volume":1,"file":"SE_DF-SD0110_30_short.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_50_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf02_horizontal02_blow.png","reverse":false}
+	Чёрт, близко!! Самолёт вальяжно
+	разворачивается впереди нас…
+
+@@soundfade{"time":750,"volume":0,"target":"AirPlane_Pass00"}
+	…и опять ложится боком, чтобы
+	достать нас пулемётом. Не торопится,
+	но до его скорости мотоциклу далеко.
+
+@@message{"target":"message"}
+	Джулио левой рукой
+	выхватывает винтовку…
+
+@@message{"target":"message"}
+	Целится в эту громадную чудо-птицу…
+	И убирает, так и не выстрелив.
+
+@@image{"y":-14,"file":"BG03_64_05.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@message{"faceFile":"01_fa_gian_4_1_2_0_1_1_0_0.png","label":"Джан","voiceFile":"gian_3912.mp3","target":"message"}
+	«…! Что, никак?»
+
+@@message{"faceFile":"05_fa_giulio_5_1_1_1_1_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0642.mp3","target":"message"}
+	«Простите!!. Нас трясёт, прицел
+	сбивается… Стрелять… бесполезно…»
+
+//;SE:軍用マシンガン発砲一斉射撃　周囲に跳弾
+
+@@se{"id":"Cyakudan5","volume":1,"file":"SE_DSSE0012.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+	И снова… огонь с неба.
+	Пули перекрывают нам дорогу…
+
+@@message{"faceFile":"05_fa_giulio_5_1_4_1_1_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0643.mp3","target":"message"}
+	«…! Держитесь!»
+
+@@message{"faceFile":"01_fa_gian_2_1_6_1_1_2_0.png","label":"Джан","voiceFile":"gian_3913.mp3","target":"message"}
+	«У, у-а?!»
+
+@@soundfade{"time":1500,"volume":0,"target":"Cyakudan5"}
+@@se{"id":"Brake3","volume":1,"file":"SE_Vehicle_0017.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@soundfade{"time":1500,"volume":0,"target":"Brake3"}
+	Джулио тормозит так, что нас чуть не
+	переворачивает через коляску, и тут же,
+	когда мы уже почти падаем, рвёт с места…
+
+//;SE:アクセルターン　エンジン音　タイヤ　ギャギャギャギャギャ！
+// →[as03_giulio_025:]
+@@sestop{}
+// END

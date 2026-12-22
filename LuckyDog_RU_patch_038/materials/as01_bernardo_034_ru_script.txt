@@ -1,0 +1,120 @@
+//シーンID[ as01_bernardo_034 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景　電話部屋
+//;ＳＥ　電話リンリン
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3"}
+@@image{"file":"BG03_18_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":1500,"volume":0.5,"target":"Phone_Bell1"}
+	Временный телефонный король,
+
+@@message{"target":"message"}
+	я не слезал с нескольких аппаратов
+	и раздавал в город приказы один
+	за другим, совсем как когда-то Бернардо.
+
+@@message{"target":"message"}
+	На том конце провода хулиганьё
+	Джанмарко и бродяги.
+
+@@message{"target":"message"}
+	Ни у кого из них нет татуировки CR:5.
+	Наёмники из сточной канавы.
+
+@@message{"target":"message"}
+	…Начинающему королю как раз
+	такие подданные и к лицу, а?..
+
+//;ＳＥ　電話リン
+//;ＳＥ　電話を取る
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki1","volume":1,"file":"SE_A6_14393.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki1"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"01_fa_gian_3_2_0_0_4_0_0.png","label":"Джан","voiceFile":"gian_3131.mp3","target":"message"}
+	«…Молодцы, хорошо! Меняйте место.
+	На улице Пингвинов тоже буянят, встретьтесь
+	рядом с третьим отрядом и займитесь ими».
+
+//;ＳＥ　電話を切る
+
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki_Oku1"}
+	Так ловко, как у Бернардо, не выходит.
+	Но сейчас и я командир…
+	на войне, где воюют сведениями.
+
+//;ＳＥ　電話リン
+//;ＳＥ　電話を取る
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell2","volume":1,"file":"SE_Electric_0013.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell2"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki2","volume":1,"file":"SE_A6_14393.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"Juwaki2"}
+//;表記:以上、読み:オーバー
+@@message{"faceFile":"01_fa_gian_3_2_3_0_4_0_0.png","label":"Джан","voiceFile":"gian_3132.mp3","target":"message"}
+	«…Ясно, езжайте за „Кадиллаком“ и ждите случая.
+	Войдут куда-нибудь, сразу сообщите. Всё».
+
+//;ＳＥ　電話を切る
+
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_Oku2","volume":1,"file":"SE_Electric_0015.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki_Oku2"}
+	По сравнению с войной против
+	GD тут мало и врагов, и своих.
+	…Потому кое-как и справляемся.
+
+//;ＳＥ　電話リン
+//;ＳＥ　電話を取る
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell3","volume":1,"file":"SE_Electric_0013.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell3"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki3","volume":1,"file":"SE_A6_14393.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki3"}
+@@message{"faceFile":"01_fa_gian_3_2_6_0_5_0_0.png","label":"Джан","voiceFile":"gian_3133.mp3","target":"message"}
+	«…Нет, далеко за ними не гнаться! Бросьте этот
+	квартал, потом пришлю туда взрослых, бродяг!»
+
+//;ＳＥ　電話を切る
+
+@@se{"playCount":0,"ambient":false,"id":"juwaki_oku3","volume":1,"file":"SE_Electric_0015.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"juwaki_oku3"}
+	Нападения из засады
+	удаются почти всегда.
+
+@@message{"target":"message"}
+	Трудно с тем, что после: преследовать
+	и окружать у нас не получается.
+
+@@message{"target":"message"}
+	Гнать Джанмарко на верную смерть
+	я не хочу. Они же ещё дети…
+
+@@message{"faceFile":"01_fa_gian_4_2_4_0_4_0_0_0.png","label":"Джан","voiceFile":"gian_3134.mp3","target":"message"}
+	«Были бы у меня хоть солдаты…»
+
+@@message{"target":"message"}
+	Глотаю слюну и терплю. Поднять их —
+	сделать как раз то, чего ждут враги
+	и предатели. Это я прекрасно понимаю…
+
+// →[as01_bernardo_035:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

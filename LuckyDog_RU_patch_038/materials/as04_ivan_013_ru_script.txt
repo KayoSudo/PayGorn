@@ -1,0 +1,115 @@
+//シーンID[ as04_ivan_013 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;ＣＲ：５本部　執務室
+@@image{"y":-14,"file":"BG10_02_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sound{"file":"BGM_22.mp3","volume":1}
+@@message{"faceFile":"01_fa_gian_1_1_3_3_0_0_0.png","label":"Джан","voiceFile":"gian_4069.mp3","target":"message"}
+	«М-м, вот этот переулок. Боюсь, его
+	ниоткуда не видно, меня это беспокоит».
+
+@@message{"faceFile":"05_fa_giulio_3_1_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0693.mp3","target":"message"}
+	«Да. Чтобы этого не случилось,
+	я поставлю по человеку вот здесь, откуда
+	он просматривается, и на полпути. На всё время».
+
+@@message{"target":"message"}
+	Мы с Джулио, склонившись
+	голова к голове, проверяем
+	охрану вечернего приёма.
+
+//;ＳＥ　電話リンリン
+
+@@se{"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3","ambient":true,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@message{"target":"message"}
+	Звонит телефон, и рука
+	сама тянется к трубке.
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"id":"Juwaki_1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_1"}
+@@message{"faceFile":"01_fa_gian_1_1_4_3_1_0_0.png","label":"Джан","voiceFile":"gian_4070.mp3","target":"message"}
+	«Алло… О, Бернардо?»
+
+@@message{"target":"message"}
+	Даже по телефону чувствую: он напряжён.
+	Привычная шутка застревает в горле.
+
+//電話越し
+//03_fa_bernardo_1_1_1_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0872_phone.mp3","target":"message"}
+	«Иван встретил мистера Пилоту на вокзале.
+	Но в порту неприятности. Я попросил Ивана
+	и советника Кавалли срочно ехать туда».
+
+//03_fa_bernardo_2_1_0_0_0_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0873_phone.mp3","target":"message"}
+	«Мистера Пилоту приняли… вернее, самовольно
+	увезли почтенные господа из правления.
+	Так что программа слегка изменится».
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_4071.mp3","target":"message"}
+	«Ах, вот как. А что за неприятности в порту?
+	Такие, что туда едут сами Иван с дедом?»
+
+//03_fa_bernardo_1_1_1_0_1.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0874_phone.mp3","target":"message"}
+	«В Рокфорте небольшая заваруха.
+	Примчались солдаты Лукино, но и им досталось.
+	И всё это сделал один человек».
+
+@@message{"faceFile":"01_fa_gian_2_1_10_1_2_2_0.png","label":"Джан","voiceFile":"gian_4072.mp3","target":"message"}
+	«Что-что?..»
+
+//03_fa_bernardo_2_1_0_0_4_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0875_phone.mp3","target":"message"}
+	«Наши окружили его раньше полиции. Но, судя
+	по его словам, он вроде бы когда-то был нашим…»
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_4_1_0_0.png","label":"Джан","voiceFile":"gian_4073.mp3","target":"message"}
+	«Да ладно…»
+
+//03_fa_bernardo_2_1_0_1_4_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0876_phone.mp3","target":"message"}
+	«Чего доброго, он ещё и знакомый советника
+	Кавалли. Просто так пристрелить нельзя.
+	Вот я и попросил советника взглянуть на него».
+
+@@message{"target":"message"}
+	История, о которой я за эти дни начисто
+	забыл, всплывает со дна памяти.
+
+//03_fa_bernardo_1_1_1_0_1.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0877_phone.mp3","target":"message"}
+	«Сам я его не знаю. Старик, покинул
+	Дайван давным-давно. Но, похоже,
+	когда-то числился в CR:5. Его зовут…»
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_2_1_0_0.png","label":"Джан","voiceFile":"gian_4074.mp3","target":"message"}
+	«Росси. Да?»
+
+//03_fa_bernardo_3_1_1_1_0_1_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0878_phone.mp3","target":"message"}
+	«Что?! Ты его знаешь?»
+
+@@message{"target":"message"}
+	Я понимаю: в Дайван прибыл ещё
+	один старик, вокруг которого,
+	похоже, закрутится ураган.
+
+@@message{"target":"message"}
+	Хотя… тут, наверное,
+	вернее сказать «вернулся».
+
+// →[as04_ivan_014:]
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png","reverse":false}
+@@wait{"time":500,"force":false}
+@@sestop{}
+// END

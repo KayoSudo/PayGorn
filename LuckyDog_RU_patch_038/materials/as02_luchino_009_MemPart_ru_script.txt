@@ -1,0 +1,718 @@
+//回想パート
+@@layervisible{"visible":false,"id":"message"}
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@endif
+//△△△△△
+@@se{"playCount":0,"ambient":false,"id":"GianTowel","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"BG10_04_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+@@message{"target":"message"}
+	Влезаю в халат, тру голову
+	полотенцем и гляжу в большое
+	зеркало над умывальником.
+
+@@message{"target":"message"}
+	Там отражается самый обычный
+	светловолосый парень. Ну, может,
+	женщинам он немного и нравится.
+
+@@soundfade{"time":500,"volume":0,"target":"GianTowel"}
+@@message{"target":"message"}
+	Сколько мне ещё оставаться таким, как
+	сейчас? Таким, какой нравится Лукино…
+
+//;ＳＥ　扉開く
+@@se{"playCount":0,"ambient":false,"id":"Door_Open1","volume":1,"file":"SE_S051-5602_open.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	Вдруг открывается дверь.
+
+@@soundfade{"time":500,"volume":0,"target":"Door_Open1"}
+@@image{"file":"04_st_luchino_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"04_fa_luchino_4_1_1_0_1_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0535.mp3","target":"message"}
+	«…Чего это ты собой любуешься?»
+
+@@message{"faceFile":"01_fa_gian_1_4_4_1_1_1_0.png","label":"Джан","voiceFile":"gian_3338.mp3","target":"message"}
+	«Да не любуюсь я. Стучаться надо, Лукино».
+
+@@message{"target":"message"}
+	Лукино ещё в вечернем
+	костюме, как приехал.
+
+@@image{"file":"04_st_luchino_after_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_2_1_4_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0536.mp3","target":"message"}
+	«Джан… Что случилось?»
+
+@@message{"faceFile":"01_fa_gian_4_4_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3339.mp3","target":"message"}
+	«А? Ты о чём?»
+
+@@message{"faceFile":"04_fa_luchino_2_1_5_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0537.mp3","target":"message"}
+	«Ванну ты не набирал, а в душе
+	торчал дольше обычного».
+
+@@message{"faceFile":"01_fa_gian_1_4_4_0_3_0_0.png","label":"Джан","voiceFile":"gian_3340.mp3","target":"message"}
+	«Да? Я на часы не смотрел».
+
+@@message{"faceFile":"04_fa_luchino_4_1_0_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0538.mp3","target":"message"}
+	«…Что случилось?»
+
+@@message{"target":"message"}
+	Лукино смотрит на меня
+	и повторяет вопрос.
+
+@@message{"faceFile":"01_fa_gian_1_4_6_1_5_0_0.png","label":"Джан","voiceFile":"gian_3341.mp3","target":"message"}
+	«Говорю же… ничего».
+
+@@message{"target":"message"}
+	Как будто Лукино, с его-то чутьём,
+	можно обмануть таким ответом.
+	Только хуже сделал.
+
+@@image{"file":"BG10_04_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Словно увидев меня насквозь,
+	он вздыхает… и подходит ближе.
+
+@@se{"playCount":0,"ambient":false,"id":"Tsukamu1","volume":1,"file":"SE_LF_0009.mp3"}
+	Берёт меня с двух сторон за плечи,
+	так что не вывернешься.
+
+@@soundfade{"time":500,"volume":0,"target":"Tsukamu1"}
+@@message{"faceFile":"01_fa_gian_2_4_10_2_2_1_0.png","label":"Джан","voiceFile":"gian_3342.mp3","target":"message"}
+	«Т-ты чего, Лукино?..»
+
+@@message{"faceFile":"04_fa_luchino_2_1_5_0_2_0_0_0.png","label":"Лукино","voiceFile":"luchino_0539.mp3","target":"message"}
+	«Опять ты надумал всяких глупостей».
+
+//;キスされる
+@@message{"faceFile":"01_fa_gian_2_4_10_0_6_2_0.png","label":"Джан","voiceFile":"gian_3343.mp3","target":"message"}
+	«Каких ещё… м-м…»
+
+@@sound{"volume":0,"file":"BGM_bad10.mp3"}
+@@soundfade{"volume":1,"time":1000}
+	Он целует меня без всяких предисловий.
+
+@@message{"target":"message"}
+	Губы накрывают мои губы,
+	язык по-хозяйски проникает в рот,
+	и на секунду все мысли останавливаются.
+
+@@message{"target":"message"}
+	Горячий, сильный, он хозяйничает
+	у меня во рту. Шумно выдыхаю носом.
+
+@@message{"faceFile":"01_fa_gian_2_4_3_3_6_2_0.png","label":"Джан","voiceFile":"gian_3344.mp3","target":"message"}
+	«Мф… М… Лукино… …»
+
+@@message{"target":"message"}
+	Едва я успеваю оторваться
+	и произнести его имя, как он снова
+	целует меня, ещё глубже.
+
+@@message{"faceFile":"01_fa_gian_2_4_10_3_6_2_0.png","label":"Джан","voiceFile":"gian_3345.mp3","target":"message"}
+	«М… М-м!.. Ах… Ты чего это вдруг?..»
+
+@@message{"faceFile":"04_fa_luchino_4_1_1_0_2_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0540.mp3","target":"message"}
+	«Не убегай. Ну, давай сюда язык…»
+
+@@message{"faceFile":"01_fa_gian_2_4_9_3_6_2_1.png","label":"Джан","voiceFile":"gian_3346.mp3","target":"message"}
+	«…А… м-м!.. Ха… Там не…!»
+
+@@se{"playCount":0,"ambient":false,"id":"Te1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@message{"target":"message"}
+	Пока я занят поцелуем, его
+	крупные пальцы пробираются
+	под халат и сжимают мне сосок.
+
+@@soundfade{"time":500,"volume":0,"target":"Te1"}
+@@message{"faceFile":"01_fa_gian_3_4_2_3_2_1_1.png","label":"Джан","voiceFile":"gian_3347.mp3","target":"message"}
+	«М-м… М-м-м!»
+
+@@message{"target":"message"}
+	Сдавливает раз за разом, пока сосок
+	не твердеет. И катает его между пальцами.
+
+@@message{"target":"message"}
+	Он не даёт передышки,
+	и по телу у меня бежит дрожь.
+
+@@message{"faceFile":"01_fa_gian_3_4_4_0_2_1_1.png","label":"Джан","voiceFile":"gian_3348.mp3","target":"message"}
+	«Да что с тобой вдруг… Весна,
+	что ли, в голову ударила?.. А!..»
+
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"bad_ev104_as02_luchino_009_02.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"vignette_white02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Он разворачивает меня
+	и прижимает сзади к умывальнику.
+
+@@message{"target":"message"}
+	Делать нечего, упираюсь
+	обеими руками в столешницу.
+
+@@message{"target":"message"}
+	Он наваливается сверху и теперь
+	ласкает мне грудь обеими руками.
+
+@@image{"file":"bad_ev104_as02_luchino_009_05.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_3349.mp3","target":"message"}
+	«А, а-ах… м-м… Куда ты… торопишься…»
+
+@@message{"target":"message"}
+	К моей спине прижимается
+	широкая грудь в вечернем костюме.
+
+@@message{"target":"message"}
+	К привычному мускусу примешан
+	густой запах табака и вина.
+
+@@message{"target":"message"}
+	Запах того приёма… Я уже почти
+	поддался, и вдруг… с меня будто схлынуло.
+
+@@se{"playCount":0,"ambient":false,"id":"Hiji1","volume":1,"file":"SE_RBSE_0251.mp3"}
+@@image{"file":"bad_ev104_as02_luchino_009_01.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	Торопливо призываю на помощь
+	рассудок и легонько толкаю его локтем.
+
+@@soundfade{"time":500,"volume":0,"target":"Hiji1"}
+@@message{"label":"Лукино","voiceFile":"luchino_0541.mp3","target":"message"}
+	«…Ну вот. С чего это ты остыл?»
+
+@@image{"file":"bad_ev104_as02_luchino_009_02.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_3350.mp3","target":"message"}
+	«Почём я знаю? Хватит, нечего тут баловаться».
+
+@@message{"label":"Лукино","voiceFile":"luchino_0542.mp3","target":"message"}
+	«Дай побаловаться, мой пёсик».
+
+@@message{"label":"Джан","voiceFile":"gian_3351.mp3","target":"message"}
+	«Что, красотки тебя окружили,
+	а трогать было нельзя? Не нагулялся, да?»
+
+@@message{"label":"Лукино","voiceFile":"luchino_0543.mp3","target":"message"}
+	«…Что ты сказал?..»
+
+@@message{"target":"message"}
+	«Рассердился», — холодею я.
+	И в следующее мгновение…
+
+@@image{"file":"bad_ev104_as02_luchino_009_04.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_3352.mp3","target":"message"}
+	«А! А-а!!»
+
+@@message{"target":"message"}
+	Он выкручивает мне оба соска,
+	с такой точной силой, что я вскрикиваю.
+
+@@image{"file":"bad_ev104_as02_luchino_009_01.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_3353.mp3","target":"message"}
+	«Д-дурак… Если уж хочешь,
+	пошли в кровать, говорю же…»
+
+@@message{"label":"Лукино","voiceFile":"luchino_0544.mp3","target":"message"}
+	«А я хочу здесь».
+
+@@image{"file":"bad_ev104_as02_luchino_009_02.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	«Нашёл место…» — собираюсь огрызнуться
+	я и встречаюсь с ним взглядом в зеркале.
+
+@@message{"target":"message"}
+	Лукино ухмыляется из зеркала, и до меня
+	доходит, почему он хочет именно здесь.
+
+@@message{"target":"message"}
+	Ах ты извращенец…
+
+@@message{"label":"Джан","voiceFile":"gian_3354.mp3","target":"message"}
+	«Не хочу, ты же не… Хи-и!»
+
+@@image{"file":"bad_ev104_as02_luchino_009_04.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Так и есть: он с удовольствием наблюдает
+	за мной… Через зеркало видно всё.
+
+@@image{"file":"bad_ev104_as02_luchino_009_02.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Лукино","voiceFile":"luchino_0545.mp3","target":"message"}
+	«М-м, волосы вымыл хорошо. Мягкие…
+	Пахнут мылом и тобой. Хорошо пахнут».
+
+@@message{"target":"message"}
+	Говорит, зарывшись носом мне в затылок.
+	А сам и смотреть в зеркало
+	не перестаёт, и руки не убирает.
+
+@@message{"label":"Лукино","voiceFile":"luchino_0546.mp3","target":"message"}
+	«Хм… А ты уже заводишься.
+	Я ведь только груди касался, а?»
+
+@@message{"label":"Джан","voiceFile":"gian_3355.mp3","target":"message"}
+	«Дурак… А сам-то ты каков?!»
+
+@@se{"playCount":0,"ambient":false,"id":"Te2","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@message{"target":"message"}
+	Кое-как отрываю одну руку и завожу
+	назад. Нащупываю его между ног:
+	под дорогой тканью большое, твёрдое.
+
+@@soundfade{"time":500,"volume":0,"target":"Te2"}
+@@message{"label":"Джан","voiceFile":"gian_3356.mp3","target":"message"}
+	«Сам вон тоже… ещё как завёлся».
+
+@@message{"label":"Лукино","voiceFile":"luchino_0547.mp3","target":"message"}
+	«Это всё твоё лицо и твой голос… Слушай,
+	а ты там, в душе… внутри себя помыл?..»
+
+@@message{"label":"Джан","voiceFile":"gian_3357.mp3","target":"message"}
+	«М-м… Не знаю…»
+
+@@message{"label":"Лукино","voiceFile":"luchino_0548.mp3","target":"message"}
+	«Эй… Я спрашиваю, готовился
+	ты к тому, чтоб меня принять?»
+
+@@image{"file":"bad_ev104_as02_luchino_009_06.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_3358.mp3","target":"message"}
+	«Хватит, не кусай за ухо… Сам проверь!»
+
+@@image{"file":"bad_ev104_as02_luchino_009_02.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Лукино","voiceFile":"luchino_0549.mp3","target":"message"}
+	«Тогда… покажи. Раздвинь ноги».
+
+@@se{"playCount":0,"ambient":false,"id":"Hanasu1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@message{"target":"message"}
+	С этими словами Лукино, навалившийся
+	мне на спину, чуть отстраняется.
+
+@@soundfade{"time":500,"volume":0,"target":"Hanasu1"}
+	То есть хочет, чтобы
+	я открылся перед ним весь.
+
+@@message{"label":"Джан","voiceFile":"gian_3359.mp3","target":"message"}
+	«На что ты там собрался
+	смотреть, извращенец…»
+
+@@message{"target":"message"}
+	Досадно, но я слушаюсь и раздвигаю
+	ноги… и чуть прогибаюсь в пояснице.
+
+@@message{"target":"message"}
+	Почти лёжа на умывальнике, смотрю
+	в зеркале на Лукино у себя за спиной.
+
+@@message{"label":"Лукино","voiceFile":"luchino_0550.mp3","target":"message"}
+	«Чтоб лучше было видно, помоги себе руками…»
+
+@@se{"playCount":0,"ambient":false,"id":"Hiraku1","volume":1,"file":"SE_Apparel_0006.mp3"}
+	Хмурясь, завожу обе руки
+	за спину. И открываюсь ему.
+
+@@soundfade{"time":500,"volume":0,"target":"Hiraku1"}
+@@message{"label":"Лукино","voiceFile":"luchino_0551.mp3","target":"message"}
+	«Молодец… …М…»
+
+@@image{"file":"bad_ev104_as02_luchino_009_12.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	Чувствую, как Лукино опускается
+	на колени. Кожи касается его дыхание.
+
+@@message{"target":"message"}
+	А потом что-то мягкое и влажное.
+
+//;舐めながら
+@@image{"file":"bad_ev104_as02_luchino_009_08.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Лукино","voiceFile":"luchino_0552.mp3","target":"message"}
+	«…М… Так и знал… Хорошо
+	подготовился… И внутри тоже?»
+
+@@message{"label":"Джан","voiceFile":"gian_3360.mp3","target":"message"}
+	«Перестань, нельзя же…
+	так сразу языком!.. М-м-м!»
+
+@@message{"target":"message"}
+	Его ладони раскрывают меня ещё сильнее.
+
+@@image{"file":"bad_ev104_as02_luchino_009_13.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_3361.mp3","target":"message"}
+	«Дальше не надо… нельзя, Лукино…»
+
+@@message{"target":"message"}
+	Влажно звучит его язык.
+	Он ласкает меня снаружи, а потом,
+	напрягшись, толкается внутрь…
+
+@@message{"target":"message"}
+	Помыться-то я помылся, но всё
+	равно стыдно. А что хуже всего,
+	до того приятно, что деваться некуда…
+
+@@image{"file":"bad_ev104_as02_luchino_009_12.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_3362.mp3","target":"message"}
+	«Не смотри ты так, сказал же, не хочу…»
+
+@@message{"label":"Лукино","voiceFile":"luchino_0553.mp3","target":"message"}
+	«Не ворчи. Думай о том, как тебе хорошо».
+
+@@image{"file":"bad_ev104_as02_luchino_009_10.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	Будто успокаивая, пальцы
+	Лукино скользят вниз, обводят
+	и поднимаются выше, вдоль члена.
+
+@@image{"file":"bad_ev104_as02_luchino_009_09.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	Он гладит там, где проступают
+	вены, и мне так хорошо,
+	что сопротивляться просто нет сил.
+
+@@message{"label":"Лукино","voiceFile":"luchino_0554.mp3","target":"message"}
+	«…О-о… Уже поддаёшься… Хорошо…»
+
+@@message{"target":"message"}
+	Губы, нос, подбородок, отросшая
+	щетина… Он прикасается ко мне
+	то тут, то там, и не угадаешь где.
+
+@@image{"file":"bad_ev104_as02_luchino_009_12.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	А прямо передо мной зеркало, и в нём
+	всё моё лицо, искажённое, бесстыдное.
+
+@@message{"label":"Лукино","voiceFile":"luchino_0555.mp3","target":"message"}
+	«Ещё как стоит…»
+
+@@message{"target":"message"}
+	И пальцы Лукино, которые обхватили
+	меня и движутся, в зеркале тоже
+	видны до последней мелочи.
+
+@@image{"file":"bad_ev104_as02_luchino_009_06.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Он поднимается… И мы снова
+	встречаемся в зеркале взглядами.
+
+@@image{"file":"bad_ev104_as02_luchino_009_03.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Лукино","voiceFile":"luchino_0556.mp3","target":"message"}
+	«Ну и пошлое же у тебя
+	лицо, Джан. Загляденье».
+
+@@message{"label":"Джан","voiceFile":"gian_3363.mp3","target":"message"}
+	«У кого это… А!..»
+
+@@image{"file":"bad_ev104_as02_luchino_009_01.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Вместо ругани чуть не вырывается сладкий
+	стон, и я сжимаю губы. Глаза бы тоже
+	закрыть, но его взгляд меня не отпускает.
+
+@@message{"target":"message"}
+	Не сводя с меня глаз в зеркале,
+	Лукино опускает руку.
+
+@@message{"label":"Лукино","voiceFile":"luchino_0557.mp3","target":"message"}
+	«Ну… держи. Это мой палец».
+
+@@se{"playCount":0,"ambient":false,"id":"Gucyu1","volume":1,"file":"SE_Eros_0028.mp3"}
+@@image{"file":"bad_ev104_as02_luchino_009_06.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":5,"type":"shake","time":250,"x":5}
+@@message{"label":"Джан","voiceFile":"gian_3364.mp3","target":"message"}
+	«Что?.. А… А!!»
+
+@@soundfade{"time":500,"volume":0,"target":"Gucyu1"}
+@@message{"label":"Джан","voiceFile":"gian_3365.mp3","target":"message"}
+	«Нельзя же… сразу… М… М-м!..»
+
+@@message{"target":"message"}
+	Палец входит внутрь
+	без всякого предупреждения.
+
+@@message{"target":"message"}
+	Тело сжимается от неожиданности,
+	потом понемногу расслабляется…
+	и впускает бесцеремонный палец до конца.
+
+@@message{"label":"Лукино","voiceFile":"luchino_0558.mp3","target":"message"}
+	«Чего „нельзя“? Ты вон какой податливый».
+
+@@message{"label":"Джан","voiceFile":"gian_3366.mp3","target":"message"}
+	«А… Там… не надо…»
+
+@@message{"label":"Лукино","voiceFile":"luchino_0559.mp3","target":"message"}
+	«Ты навёл чистоту и ждал меня. Такой
+	умница заслужил награду… и поскорее».
+
+@@se{"playCount":0,"ambient":false,"id":"Nugu1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@image{"file":"bad_ev104_as02_luchino_009_02.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	Палец выскальзывает…
+	Лукино расстёгивает брюки.
+
+@@soundfade{"time":500,"volume":0,"target":"Nugu1"}
+	В зеркале мне его толком
+	не видно, загораживаю сам.
+	Торопливо пытаюсь обернуться…
+
+@@message{"label":"Лукино","voiceFile":"luchino_0560.mp3","target":"message"}
+	«Нет, ты смотри на себя.
+	Хорошенько смотри, какое у тебя лицо».
+
+@@message{"target":"message"}
+	Ладонь Лукино поворачивает
+	мне голову обратно к зеркалу.
+
+@@message{"target":"message"}
+	Снова смотрю туда и теряюсь.
+
+@@message{"target":"message"}
+	Стою, упираясь в умывальник.
+	Лицо шальное, бесстыжее. Соски торчат.
+
+@@message{"target":"message"}
+	И то, что ниже, стоит, покачивается,
+	влажное… Всё, чего я не хотел
+	показывать, Лукино видит до капли.
+
+@@message{"label":"Джан","voiceFile":"gian_3367.mp3","target":"message"}
+	«Б-бесит, вот же…»
+
+@@message{"target":"message"}
+	Он берёт меня за бёдра, не давая
+	шевельнуться, и я чувствую,
+	как прижимается горячее, твёрдое…
+
+@@se{"playCount":0,"ambient":false,"id":"Ireru1","volume":1,"file":"SE_Eros_0034.mp3"}
+@@image{"file":"bad_ev104_as02_luchino_009_06.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_3368.mp3","target":"message"}
+	«А, а-а!.. Входит… входит же!!. Агх, м-м!..»
+
+@@soundfade{"time":500,"volume":0,"target":"Ireru1"}
+	Он берёт меня сзади. Но привычное тело
+	быстро находит в этом не только боль,
+	и я, никуда не денешься, стону в голос.
+
+@@message{"label":"Лукино","voiceFile":"luchino_0561.mp3","target":"message"}
+	«Ну вот, вошёл, Джан… Как тебе,
+	нравится?.. Тесно, аж больно».
+
+@@image{"file":"bad_ev104_as02_luchino_009_03.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_3369.mp3","target":"message"}
+	«Лу… кино!.. Потише!.. Про… шу!..»
+
+@@message{"target":"message"}
+	Он порывается войти сразу весь,
+	и я отчаянно упрашиваю его.
+
+@@message{"target":"message"}
+	Прямо передо мной моё собственное
+	бесстыдное лицо, и Лукино любуется им,
+	довольный. У меня вот-вот снесёт крышу.
+
+@@se{"playCount":0,"ambient":true,"id":"Ugoku1","volume":1,"file":"SE_Eros_0009.mp3"}
+@@image{"file":"bad_ev104_as02_luchino_009_06.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Лукино","voiceFile":"luchino_0562.mp3","target":"message"}
+	«Вот… так, да?.. Двигай
+	бёдрами… Можешь ведь? А?»
+
+@@message{"target":"message"}
+	Лукино движется, ему явно хорошо,
+	и я рад… Разрываюсь между гордостью
+	и правдой, и хочется куда-нибудь сбежать.
+
+@@soundfade{"time":1000,"volume":0.3,"target":"Ugoku1"}
+@@image{"file":"bad_ev104_as02_luchino_009_01.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_3370.mp3","target":"message"}
+	«Не смотри, не смотри в зеркало, а…
+	Ну зачем ты смотришь, Лукино, а-ах…»
+
+@@message{"label":"Лукино","voiceFile":"luchino_0563.mp3","target":"message"}
+	«Мне нравится твоё лицо. Заводит так,
+	что слов нет. Покажи ещё!.. Ну!»
+
+@@soundfade{"time":1000,"volume":1,"target":"Ugoku1"}
+@@message{"target":"message"}
+	Он раскачивает меня, я мотаю головой:
+	«нет», и он выкручивает мне сосок.
+
+@@image{"file":"bad_ev104_as02_luchino_009_04.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@colorflush{"color":4211081215,"time":50,"postTime":500,"preTime":100}
+@@message{"label":"Джан","voiceFile":"gian_3371.mp3","target":"message"}
+	«И-и… А-а!..»
+
+@@soundfade{"time":1000,"volume":0,"target":"Ugoku1"}
+@@colorflush{"color":3909091327,"time":50,"postTime":250,"preTime":150}
+@@image{"file":"bad_ev104_as02_luchino_009_03.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	От этого я слегка кончаю.
+	Разлетаются белые капли.
+
+@@message{"label":"Лукино","voiceFile":"luchino_0564.mp3","target":"message"}
+	«Ого… С ума сойти, как ты там…»
+
+@@message{"target":"message"}
+	Я изо всех сил стиснул его внутри.
+
+@@message{"label":"Лукино","voiceFile":"luchino_0565.mp3","target":"message"}
+	«Слюнки текут… Какой ты милый, Джан…»
+
+@@image{"file":"bad_ev104_as02_luchino_009_02.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_3372.mp3","target":"message"}
+	«М-м… А ты… грубиян… у-у…»
+
+@@message{"label":"Лукино","voiceFile":"luchino_0566.mp3","target":"message"}
+	«…Тебе ведь нравится, как я тебя мучаю.
+	Лучше, чем самому с женщиной, а?»
+
+@@message{"target":"message"}
+	Мне было до безумия хорошо, и вдруг
+	меня разом сдёргивает обратно на землю.
+
+@@message{"label":"Джан","voiceFile":"gian_3373.mp3","target":"message"}
+	«Что ты несёшь, скотина…»
+
+@@message{"label":"Лукино","voiceFile":"luchino_0567.mp3","target":"message"}
+	«Лучше, чем с женщиной,
+	ведь так? Ну, получай».
+
+@@se{"playCount":0,"ambient":true,"id":"Ugoku2","volume":1,"file":"SE_Eros_0011.mp3"}
+@@image{"file":"bad_ev104_as02_luchino_009_04.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":5,"type":"shake","time":250,"x":5}
+	Он хватает меня за бёдра
+	и вбивается глубже.
+
+@@message{"label":"Джан","voiceFile":"gian_3374.mp3","target":"message"}
+	«А! Хи-и, ха… Ха-а!»
+
+@@message{"target":"message"}
+	Прижимается вплотную.
+	Он вошёл целиком, и моё тело
+	приняло его до последнего предела.
+
+@@soundfade{"time":1000,"volume":0.5,"target":"Ugoku2"}
+@@image{"file":"bad_ev104_as02_luchino_009_03.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_3375.mp3","target":"message"}
+	«Не могу, давай скорее…
+	кончай, уже… тяжело…»
+
+@@message{"label":"Лукино","voiceFile":"luchino_0568.mp3","target":"message"}
+	«Нет, не так… Я ведь учил
+	тебя, как… надо просить».
+
+@@image{"file":"bad_ev104_as02_luchino_009_02.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_3376.mp3","target":"message"}
+	«Н-ну же… Кончи в меня скорее,
+	Лукино… пожалуйста…»
+
+@@message{"label":"Лукино","voiceFile":"luchino_0569.mp3","target":"message"}
+	«Хорошо попросил, вот тебе награда.
+	Пей до дна, всё тебе… М!..»
+
+@@image{"file":"bad_ev104_as02_luchino_009_06.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_3377.mp3","target":"message"}
+	«А, ах ты… а-а! А-а-а!!».
+
+@@soundfade{"time":500,"volume":0,"target":"Ugoku2"}
+@@colorflush{"color":3875536895,"time":50,"postTime":250,"preTime":150}
+@@image{"file":"bad_ev104_as02_luchino_009_07.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@se{"playCount":0,"ambient":false,"id":"dasu1","volume":0.25,"file":"SE_Medical_0003_b04.mp3"}
+@@image{"file":"bad_ev104_as02_luchino_009_07.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	Лукино кончает бурно,
+	до упора, через край.
+
+@@soundfade{"time":1000,"volume":0,"target":"dasu1"}
+@@message{"target":"message"}
+	Горячее разливается так глубоко,
+	что мелькает мысль: разве туда
+	можно?.. И всё прибывает.
+
+@@screeneffect{"y":4,"type":"shake","time":250,"x":4}
+@@message{"label":"Джан","voiceFile":"gian_3378.mp3","target":"message"}
+	«А… Горячо… там, внутри…»
+
+@@screeneffect{"y":4,"type":"shake","time":250,"x":4}
+@@screeneffect{"y":4,"type":"shake","time":250,"x":4}
+@@image{"file":"vignette_white01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	И, словно вторя ему, я тоже кончаю,
+	прямо на умывальник и на зеркало.
+
+@@message{"target":"message"}
+	Только что ведь, и опять… С Лукино всегда
+	так, он меня когда-нибудь доконает…
+
+@@message{"label":"Лукино","voiceFile":"luchino_0570.mp3","target":"message"}
+	«Уф… Ха-ха, взгляни вперёд…
+	Ну же, Джан… Вот это да».
+
+@@message{"label":"Джан","voiceFile":"gian_3379.mp3","target":"message"}
+	«А… не хочу…»
+
+@@message{"target":"message"}
+	А в зеркале, поверх наших с Лукино
+	ошалевших лиц… белеют капли. Мои.
+
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@sestop{}
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{}
+@@sestop{}
+@@endif
+//△△△△△

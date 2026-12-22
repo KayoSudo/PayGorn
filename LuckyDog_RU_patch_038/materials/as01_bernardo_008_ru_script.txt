@@ -1,0 +1,108 @@
+//シーンID[ as01_bernardo_008 ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;場面転換　夜の市街
+//;ＳＥ　公衆電話に硬貨投入
+//;ＳＥ　ダイヤルをジーコロ
+@@se{"playCount":0,"ambient":false,"id":"Juwaki1","volume":1,"file":"SE_A6_14394.mp3"}
+@@wait{"force":false,"time":250}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"gradation_05_left.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"gradation_06_left.png","y":-14,"target":"EFF2","flipX":false,"x":1000}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_0.png","label":"Джулио","voiceFile":"giulio_0397.mp3","target":"message"}
+	«…Бернардо, это я. Нахожусь
+	по адресу: улица Ареццо, 2».
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki1"}
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_0.png","label":"Джулио","voiceFile":"giulio_0398.mp3","target":"message"}
+	«Цель вижу. Громят заведение,
+	потом идут в следующее…»
+
+//03_fa_bernardo_1_1_1_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0485_phone.mp3","target":"message"}
+	«Понял… Как там Иван и его люди?»
+
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_4_0_0_0.png","label":"Джулио","voiceFile":"giulio_0399.mp3","target":"message"}
+	«Оцепление почти замкнули. Люди
+	Ивана обходят заведения, где побывали
+	эти, но самих чужаков не трогают».
+
+@@message{"faceFile":"05_fa_giulio_3_1_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0400.mp3","target":"message"}
+	«Ивана отсюда не видно…
+	Он командует чуть в стороне».
+
+//03_fa_bernardo_1_1_1_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0486_phone.mp3","target":"message"}
+	«Ясно. Продолжай следить за целью».
+
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_0.png","label":"Джулио","voiceFile":"giulio_0401.mp3","target":"message"}
+	«…Значит, пока… нельзя?
+	Я могу в любую минуту».
+
+@@message{"target":"message"}
+	То есть только прикажи, и он всех
+	чужаков зарежет… вот что это значило.
+
+//03_fa_bernardo_1_1_1_0_1.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0487_phone.mp3","target":"message"}
+	«…Нет. Не убивай, Джулио.
+	С Чикаго мы уладим всё переговорами.
+	Поэтому трогать их нельзя ни в коем случае».
+
+@@image{"file":"05_st_giulio_after_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;少し苛立たしい＆心配
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_2.png","label":"Джулио","voiceFile":"giulio_0402.mp3","target":"message"}
+	«…Скоро день рождения Джана.
+	Это главное событие года для CR:5».
+
+@@image{"file":"05_st_giulio_after_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_4_0_0_0.png","label":"Джулио","voiceFile":"giulio_0403.mp3","target":"message"}
+	«Если к тому времени ничего
+	не решится, отвечать придётся тебе».
+
+//;一応は心配されているのを理解している
+//03_fa_bernardo_1_1_1_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0488_phone.mp3","target":"message"}
+	«…Я знаю. Прости, что заставляю волноваться.
+	Главное, не трогай их, жди и наблюдай».
+
+@@image{"file":"05_st_giulio_after_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_4_0_0_0.png","label":"Джулио","voiceFile":"giulio_0404.mp3","target":"message"}
+	«…Ладно ещё, что я слежу за „Коррида Нелло“.
+	Но Иван… Это плохая мысль. Что ты задумал?»
+
+//03_fa_bernardo_1_1_1_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0489_phone.mp3","target":"message"}
+	«…»
+
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_0.png","label":"Джулио","voiceFile":"giulio_0405.mp3","target":"message"}
+	«Иван… скоро сорвётся».
+
+//;仕掛けです、とはバラせないので、もにょもにょ
+//03_fa_bernardo_2_1_0_6_0_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0490_phone.mp3","target":"message"}
+	«…Большинство заведений там его…»
+
+@@image{"file":"05_st_giulio_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_0.png","label":"Джулио","voiceFile":"giulio_0406.mp3","target":"message"}
+	«…Хорошо. Если что-то случится, сообщу».
+
+@@message{"target":"message"}
+	Допытываться дальше Джулио не стал.
+	Так ничего и не поняв, он повесил
+	трубку уличного автомата.
+
+// →[as01_bernardo_009:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

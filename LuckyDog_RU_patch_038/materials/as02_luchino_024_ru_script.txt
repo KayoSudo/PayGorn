@@ -1,0 +1,79 @@
+//シーンID[ as02_luchino_024 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;朝、デイバンホテル
+//;ＳＥ　電話の音
+
+@@image{"y":-14,"file":"BG50_01_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@se{"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3","ambient":true,"playCount":0}
+@@image{"y":-14,"file":"BG10_43_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":1000,"systemAreaVisible":false,"pattern":"amf01_vertical01.png","reverse":true}
+	Из неглубокого сна
+	меня вырывает телефон.
+
+@@message{"target":"message"}
+	…Значит, хоть сколько-то я поспал.
+	И когда только утро успело наступить?
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"id":"Juwaki1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki1"}
+@@message{"faceFile":"01_fa_gian_1_2_4_5_2_0_0.png","label":"Джан","voiceFile":"gian_3511.mp3","target":"message"}
+	«…Доброе утро. Это ведь ты, милый?»
+
+//03_fa_bernardo_1_1_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0710_phone.mp3","target":"message"}
+	«Доброе утро, дорогуша. Через полчаса
+	внизу тебя будет ждать карета. Садись
+	в неё и возвращайся в штаб, Золушка».
+
+@@message{"faceFile":"01_fa_gian_1_2_0_0_1_0_0.png","label":"Джан","voiceFile":"gian_3512.mp3","target":"message"}
+	«Но я уже почти соблазнила принца…»
+
+//;Ｓｉ＝シ:イタリア語の“はい”
+//;UTF8変換後アクセント記号付きｉに置換。
+//03_fa_bernardo_1_1_1_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0711_phone.mp3","target":"message"}
+	«Никаких ответов, кроме „Sì“, я не принимаю.
+	Возвращайтесь в штаб вместе с Лукино, Джан».
+
+@@message{"target":"message"}
+	Чувствую, что Бернардо на взводе.
+	Волнуется, видно… Немножко совестно.
+
+@@message{"faceFile":"01_fa_gian_1_1_4_3_5_0_0.png","label":"Джан","voiceFile":"gian_3513.mp3","target":"message"}
+	«Лукино в другом номере».
+
+//03_fa_bernardo_2_1_0_3_7_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0712_phone.mp3","target":"message"}
+	«Да, он вчера ночью позвонил. Я только что и его
+	попросил вернуться. Хорошо, что вы оба целы…
+	Только с загулами советую повременить».
+
+@@se{"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki_Oku1"}
+@@se{"id":"Kigae1","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"Kigae1"}
+	Молча вешаю трубку
+	и начинаю собираться.
+
+@@message{"target":"message"}
+	Зная Бернардо…
+
+@@message{"target":"message"}
+	он наверняка нагнал в вестибюль
+	уйму людей, чтобы ни мне, ни Лукино
+	и в голову не пришло снова сбежать…
+
+// →[as02_luchino_025:]
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@sestop{}
+// END

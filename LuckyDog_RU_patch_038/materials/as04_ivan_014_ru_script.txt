@@ -1,0 +1,176 @@
+//シーンID[ as04_ivan_014 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;２日目　ロッシと対面するジャン　老兵は死に場所を探す
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_22.mp3"}
+	Не прошло и получаса, как нам
+	сообщили: дед и Иван уговорили
+	Росси сдаться. Стрелять не пришлось.
+
+@@image{"file":"BG10_02_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+	А ещё через полчаса с докладом
+	пришёл подчинённый.
+
+@@message{"target":"message"}
+	Иван и дед привезли Росси в штаб.
+	Гостя проводили в «особую» приёмную.
+
+@@message{"faceFile":"01_fa_gian_1_1_1_2_0_0_0.png","label":"Джан","voiceFile":"gian_4075.mp3","target":"message"}
+	«А, в ту гостиную. Для опасных посетителей…»
+
+@@message{"target":"message"}
+	Деда вызвали к срочному телефону.
+	Росси сейчас сидит там один.
+
+@@se{"playCount":0,"ambient":false,"id":"TATSU_1","volume":1,"file":"SE_LF_0013.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"TATSU_1"}
+	Схожу-ка взгляну. Встаю.
+
+@@image{"file":"05_st_giulio_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_4_0_0_0.png","label":"Джулио","voiceFile":"giulio_0694.mp3","target":"message"}
+	«Джан… Я пойду с вами».
+
+@@message{"target":"message"}
+	Киваю Джулио.
+
+@@message{"target":"message"}
+	Особая приёмная не пропускает ни звука.
+	По всем стенам скрыты щели для
+	стрельбы, а обои и ковёр легко сменить.
+
+@@message{"target":"message"}
+	Когда надо, она служит камерой, а порой
+	и местом казни. Комната и правда особая.
+
+//;場所移動を示唆するトランジションなど
+//;廊下
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@se{"playCount":0,"ambient":false,"id":"Door_Close1","volume":1,"file":"SE_ld1_00354.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Door_Close1"}
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@image{"file":"06_st_ivan_after_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Замечаю Ивана и поднимаю руку.
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_4_0_0_0.png","label":"Джан","voiceFile":"gian_4076.mp3","target":"message"}
+	«Иван, говорят, туго пришлось?»
+
+@@image{"file":"06_st_ivan_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_2_1_4_0_2_1_0_0.png","label":"Иван","voiceFile":"ivan_0758.mp3","target":"message"}
+	«Да я ничего и не делал…»
+
+@@message{"target":"message"}
+	Он умолкает и косится на дверь рядом.
+
+@@message{"target":"message"}
+	Это вход в ту самую приёмную.
+	Караульный кланяется нам и отходит.
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_0_0_0.png","label":"Джан","voiceFile":"gian_4077.mp3","target":"message"}
+	«Так, значит, там он? Первый Бешеный
+	пёс, о котором говорили деды?»
+
+@@message{"faceFile":"06_fa_ivan_2_1_5_0_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0759.mp3","target":"message"}
+	«Обычный дед, только высоченный. И вот такой
+	уложил всю толпу… У Лукино не парни, а размазни».
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_2_0_0_0.png","label":"Джан","voiceFile":"gian_4078.mp3","target":"message"}
+	«Что в порту-то стряслось?.. Джулио?»
+
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Джулио тем временем заглянул
+	внутрь через потайную щель у двери.
+
+@@message{"target":"message"}
+	Вижу, как леденеет его лицо
+	и сам воздух вокруг него.
+
+@@image{"file":"05_st_giulio_after_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_2_1_1_1_4_1_0_0.png","label":"Джулио","voiceFile":"giulio_0695.mp3","target":"message"}
+	«Джан… Лучше не входите туда…»
+
+@@message{"target":"message"}
+	Джулио оборачивается. Давно
+	я не видел у него такого боевого лица.
+	Точно обнажённая бритва.
+
+@@message{"faceFile":"05_fa_giulio_1_1_1_0_1.png","label":"Джулио","voiceFile":"giulio_0696.mp3","target":"message"}
+	«Там… чудовище. Лучше прямо сейчас
+	застрелить его. Или пустить газ…»
+
+@@message{"faceFile":"06_fa_ivan_1_1_0_1_1_1.png","label":"Иван","voiceFile":"ivan_0760.mp3","target":"message"}
+	«Т-ты чего это?..»
+
+@@message{"target":"message"}
+	От Джулио тяжело, глухо веет
+	угрозой. Тихим движением руки
+	он отстраняет меня от двери.
+
+@@message{"target":"message"}
+	Постойте… Джулио — и так?
+	Из-за какого-то деда?
+
+@@message{"target":"message"}
+	По спине вдруг бегут мурашки.
+	Энрико Росси, первый Бешеный пёс. Кто
+	же он такой, человек за этой дверью?..
+
+@@image{"file":"05_st_giulio_after_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_5_1_1_0_1_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0697.mp3","target":"message"}
+	«Джан!.. Не надо!»
+
+@@se{"playCount":0,"ambient":false,"id":"Knock_1","volume":1,"file":"SE_Facilities_0016.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"Knock_1"}
+	Не слушая, стучу. Берусь за ручку,
+	поворачиваю. Не заперто.
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_4_0_0_0.png","label":"Джан","voiceFile":"gian_4079.mp3","target":"message"}
+	«Да ладно тебе, Джулио.
+	Волнуешься — пойдём вместе».
+
+@@message{"target":"message"}
+	Папаши нет, а значит, пренебречь
+	старым мафиози его и деда
+	Кавалли поколения я не могу.
+
+@@message{"target":"message"}
+	И потом… Судя по рассказам, мафиози
+	он совсем другого склада, чем я.
+
+@@message{"target":"message"}
+	Но почему-то не идёт из головы,
+	и бросить его я не могу.
+
+@@soundfade{"volume":0,"time":1500}
+//;ＳＥ　ドアを開く
+
+@@se{"playCount":0,"ambient":false,"id":"Door_Open1","volume":1,"file":"SE_A6_22582.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":1500,"volume":0,"target":"Door_Open1"}
+	Решительно открываю дверь и вхожу.
+
+//;室内
+
+@@message{"target":"message"}
+	Следом заходят Иван и Джулио.
+
+// →[as04_ivan_015:]
+@@sestop{}
+// END

@@ -1,0 +1,277 @@
+//シーンID[ as02_luchino_029 ]
+
+@@sound{"file":"BGM_21.mp3","volume":1}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;街
+
+@@image{"y":-14,"file":"BG50_01_04.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	Дайван окутан ночной темнотой…
+
+@@se{"id":"car_hassya","volume":1,"file":"SE_Ambient_0051.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG03_45_04.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@image{"y":-14,"file":"BG03_45_08.png","flipX":false,"alpha":0.52,"target":"image1"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+	Мы с Лукино заставляем шофёра
+	выжать из машины всё. К холмам
+	на западе, туда, где жилые кварталы.
+
+@@soundfade{"time":500,"volume":0,"target":"car_hassya"}
+@@message{"faceFile":"01_fa_gian_1_1_9_3_4_1_0.png","label":"Джан","voiceFile":"gian_3545.mp3","target":"message"}
+	«Что-то мне… нехорошо…»
+
+@@message{"faceFile":"04_fa_luchino_5_1_0_0_0_1_0_0.png","label":"Лукино","voiceFile":"luchino_0631.mp3","target":"message"}
+	«Не говори этого…»
+
+@@message{"target":"message"}
+	Вот бы перенестись туда
+	мигом, как Гудини… Гоню
+	из головы эту дурацкую мысль.
+
+@@message{"target":"message"}
+	Машина проходит который уже поворот…
+	и тут до нас доносится этот звук.
+
+//;ＳＥ　遠方でマシンガン
+
+@@se{"id":"MachineGun1","volume":0.3,"file":"SE_Weapon_0002.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":50,"preTime":50,"color":4090285260}
+@@message{"target":"message"}
+	Рёв автомата…
+
+@@soundfade{"time":500,"volume":0,"target":"MachineGun1"}
+@@se{"id":"Kasoku1","volume":0.5,"file":"SE_Vehicle_0028.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake","y":10,"time":250,"x":10}
+@@soundfade{"time":2000,"volume":0,"target":"Kasoku1"}
+	А потом машина, рванувшая с места.
+	Как будто кто-то спешит унести ноги…
+
+//;ＳＥ　停車
+
+@@se{"id":"Brake1","volume":1,"file":"SE_Vehicle_0017.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Brake1"}
+	Шофёр с визгом тормозит
+	прямо у дома Штрайфа.
+
+@@se{"id":"Step1","volume":0.6,"file":"SE_S181-43.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG50_01_04.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"Step1"}
+	Выскакиваем туда, где пахнет палёной
+	резиной. Издалека к нам кто-то бежит.
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо A","voiceFile":"","target":"message"}
+	«Капо! Только что трое
+	мужчин вломились в дом и…»
+
+@@message{"target":"message"}
+	Это человек Бернардо, из той
+	самой группы, что звонила в штаб.
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо A","voiceFile":"","target":"message"}
+	«…изнутри раздались выстрелы, и все
+	трое сбежали. Наши поехали за ними.
+	Со штабом всё время на связи…»
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_1_0.png","label":"Джан","voiceFile":"gian_3546.mp3","target":"message"}
+	«Сообщи в штаб, что мы здесь».
+
+@@se{"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0005.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_01_black_filter.png","flipX":false,"target":"EFF1"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf02_horizontal04_blow.png","reverse":false}
+@@image{"y":-14,"file":"BG50_01_04.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf02_horizontal04_blow.png","reverse":false}
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep1"}
+	Мы с Лукино срываемся с места,
+	оставив его, охрану и шофёра.
+
+@@message{"target":"message"}
+	Пробегаем палисадник, к двери…
+
+@@message{"target":"message"}
+	Входная дверь выбита,
+	на её месте чёрная дыра…
+
+@@message{"target":"message"}
+	В доме темнота. Охрана
+	торопится за нами, но мы не ждём
+	и без колебаний бросаемся внутрь.
+
+@@message{"faceFile":"01_fa_gian_3_1_5_0_5_1_0.png","label":"Джан","voiceFile":"gian_3547.mp3","target":"message"}
+	«…Лукино, вон оттуда!»
+
+@@message{"target":"message"}
+	Чем дальше, тем гуще запах пороха.
+	Значит, патронов там не жалели.
+
+@@message{"faceFile":"04_fa_luchino_3_1_0_0_3_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0632.mp3","target":"message"}
+	«Здесь?!»
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0}
+@@message{"target":"message"}
+	Распахиваем полуоткрытую
+	дверь, влетаем в гостиную, и…
+
+@@message{"target":"message"}
+	Посреди комнаты кто-то лежит.
+	Не верю глазам… Не хочу верить.
+	И слова застревают в горле.
+
+@@image{"y":-14,"file":"BG00_02_red.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf01_vertical03_blood.png","reverse":false}
+@@image{"y":-14,"file":"BG10_44_01.png","flipX":false,"target":"back"}
+@@image{"y":-14,"file":"BG00_03_red_and_black_filter.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	На полу, вся в крови,
+	лежит госпожа Штрайф…
+
+@@message{"target":"message"}
+	Мертва. Страшные раны по всему
+	телу не оставляют никакой надежды.
+
+@@message{"target":"message"}
+	Стоим и не двигаемся.
+
+@@message{"target":"message"}
+	Голос возвращается ко мне
+	только через полминуты.
+
+@@message{"faceFile":"01_fa_gian_2_1_1_1_7_1_0.png","label":"Джан","voiceFile":"gian_3548.mp3","target":"message"}
+	«За… что же… так…»
+
+@@se{"id":"StreStep1","volume":0.8,"file":"SE_S181-18.mp3","ambient":true,"playCount":0}
+	Где-то вдалеке шум, будто кто-то
+	с кем-то сцепился. А потом за спиной
+	у нас, в коридоре, раздаются шаги.
+
+@@soundfade{"time":500,"volume":0,"target":"StreStep1"}
+@@se{"id":"Gaba1","volume":1,"file":"SE_LF_0015.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":8,"time":150,"x":8}
+@@soundfade{"time":1500,"volume":0,"target":"Gaba1"}
+@@message{"faceFile":"24_fa_streiff_0_1_3_2_1_0.png","label":"Штрайф","voiceFile":"streiff_0101.mp3","target":"message"}
+	«Элизе?!»
+
+@@sound{"file":"BGM_16.mp3","volume":1}
+	Оборачиваюсь… В дверях стоит Штрайф.
+
+@@message{"target":"message"}
+	По тому, как мгновенно меняются
+	его глаза, я понимаю: он тоже
+	с первого взгляда всё увидел.
+
+@@message{"faceFile":"24_fa_streiff_0_0_3_1_1_0.png","label":"Штрайф","voiceFile":"streiff_0102.mp3","target":"message"}
+	«Элизе…»
+
+@@se{"id":"te1","volume":1,"file":"SE_Apparel_0006.mp3","ambient":false,"playCount":0}
+	Его рука тянется к кобуре под мышкой.
+
+@@soundfade{"time":500,"volume":0,"target":"te1"}
+@@se{"id":"Kamae1","volume":1,"file":"SE_Weapon_0043.mp3","ambient":false,"playCount":0}
+	В следующий миг на нас
+	уже смотрит дуло пистолета.
+
+@@soundfade{"time":500,"volume":0,"target":"Kamae1"}
+	Нет, это не мы…
+	Но я не успеваю этого сказать…
+
+//;ＳＥ　おぎゃー
+
+@@se{"id":"naku1","volume":0.6,"file":"SE_A4_03041.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"naku1"}
+	И в самую страшную тишину врывается
+	звук, которого никто не ждал.
+
+@@message{"target":"message"}
+	Плач младенца… Какое-то время
+	мы ошеломлённо слушаем его.
+
+@@message{"target":"message"}
+	Плачут, как ни поверни, оттуда,
+	где лежит тело госпожи Штрайф…
+
+@@message{"faceFile":"01_fa_gian_2_1_10_1_1_2_0.png","label":"Джан","voiceFile":"gian_3549.mp3","target":"message"}
+	«…Не может быть!..»
+
+@@message{"target":"message"}
+	Я читал где-то, в романе, что ли…
+	что бывает, мать уже умерла, а ребёнок
+	выживает и рождается на свет…
+
+@@se{"id":"Gaba2","volume":1,"file":"SE_LF_0015.mp3","ambient":false,"playCount":0}
+@@message{"faceFile":"04_fa_luchino_3_1_1_0_3_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0633.mp3","target":"message"}
+	«Телефон! Звони в больницу!»
+
+@@soundfade{"time":250,"volume":0,"target":"Gaba2"}
+	Штрайф, опомнившись, поворачивается
+	к телефону в углу. Но я уже там.
+
+@@se{"id":"Juwaki1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki1"}
+@@message{"faceFile":"01_fa_gian_3_1_6_0_5_1_0.png","label":"Джан","voiceFile":"gian_3550.mp3","target":"message"}
+	«Девушка, больницу…
+	Дайте больницу! Быстрее!!».
+
+@@message{"target":"message"}
+	Кричу в трубку, а рядом Штрайф
+	убирает пистолет в кобуру.
+
+@@se{"id":"StreStep2","volume":1,"file":"SE_Footstep_0056.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":2000,"volume":0,"target":"StreStep2"}
+	…Он идёт по кровавому
+	морю к мёртвой жене.
+
+@@se{"id":"Syagamu1","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"Syagamu1"}
+	Опускается на колени.
+	Со спины слышно, как он глухо,
+	задавив в себе всё, произносит…
+
+//24_fa_streiff_0_2_2_1_0_0.png
+@@message{"label":"Штрайф","voiceFile":"streiff_0103.mp3","target":"message"}
+	«Вы просто примчались сюда раньше меня.
+	Стреляли из автомата, а вы без оружия. Это не вы…»
+
+@@se{"id":"te2","volume":1,"file":"SE_Apparel_0006.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"te2"}
+	С этими словами он приподнимает
+	тело жены и берётся за её платье.
+
+@@message{"target":"message"}
+	Он поднимает подол,
+	и я торопливо отвожу глаза.
+
+@@message{"target":"message"}
+	Когда я снова смотрю туда…
+
+@@se{"id":"naku2","volume":0.6,"file":"SE_A4_03041.mp3","ambient":false,"playCount":0}
+	…на руках у Штрайфа ребёнок, весь
+	в крови, с неотрезанной пуповиной.
+
+@@soundfade{"time":1500,"volume":0,"target":"naku2"}
+	Плач, такой живой, такой неуместный
+	здесь, наполняет комнату, словно для
+	того, чтобы его услышала мёртвая мать…
+
+@@message{"target":"message"}
+	Ребёнок плачет во весь голос, без конца,
+	будто за отца, который плакать не может…
+
+// →[as02_luchino_030:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

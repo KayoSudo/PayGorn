@@ -1,0 +1,155 @@
+//シーンID[ as04_ivan_001 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;本編アフターストーリー:イヴァン
+//;冒頭の日常？活動シーン
+//;本編からほぼ１年後
+
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Поздняя осень 1933 года.
+
+//;ＳＥ　電話リンリン　続きます　ここから
+
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3"}
+@@image{"file":"BG10_02_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+	Штаб CR:5, кабинет босса.
+
+@@message{"target":"message"}
+	Я как раз переводил дух за кофе
+	с блонди, когда зазвонил телефон.
+	Всё, перерыв окончен.
+
+@@message{"target":"message"}
+	Сегодня все капо разъехались по делам.
+	(А я больше не отлыниваю,
+	даже когда остаюсь один. Герой!)
+
+@@soundfade{"time":1000,"volume":0.5,"target":"Phone_Bell1"}
+//;チョコケーキもぐもぐ
+@@message{"faceFile":"01_fa_gian_2_1_9_2_5_0_0.png","label":"Джан","voiceFile":"gian_3942.mp3","target":"message"}
+	«Чёрт. Надо доесть… Мгм, м-м…»
+
+@@message{"target":"message"}
+	Три часа дня: биржи Дайвана и Нью-Йорка
+	заканчивают торги. Да и весь честной
+	народ в это время делает передышку.
+
+@@message{"target":"message"}
+	Обычно как раз после трёх
+	ко мне и начинают стекаться
+	всевозможные доклады.
+
+//;呑み込みながら
+@@message{"faceFile":"01_fa_gian_2_1_8_3_4_0_0.png","label":"Джан","voiceFile":"gian_3943.mp3","target":"message"}
+	«М-м… Иду-иду, уже беру!»
+
+//;ＳＥ　電話リンリン　ここまで
+//;ＳＥ　電話を取る
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_1","volume":1,"file":"SE_A6_14393.mp3"}
+	Что ж, и сегодня потрудимся
+	на благо должности босса.
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_1"}
+@@message{"faceFile":"01_fa_gian_3_1_3_0_0_0_0.png","label":"Джан","voiceFile":"gian_3944.mp3","target":"message"}
+	«Милый мой длинноногий дядюшка, скажите,
+	вы лысый? Жду ответа телеграммой».
+
+//;ハゲアタマニアラズ:電報のカタコト文字っぽくおねがいします
+//03_fa_bernardo_2_1_1_3_0_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0867_phone.mp3","target":"message"}
+	«„НИКАК НЕТ ТЧК НЕ ЛЫСЫЙ ТЧК“.
+	Как работается, дорогуша?»
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3945.mp3","target":"message"}
+	«Приветик, милый, и тебе не хворать.
+	Ну, как там наша городская полиция?»
+
+//03_fa_bernardo_1_1_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0868_phone.mp3","target":"message"}
+	«Всё так же ненасытна. Почище мафии.
+	Но беседуем мы вполне успешно».
+
+@@message{"target":"message"}
+	Представляю, как Бернардо улыбается
+	на том конце провода, и тоже ухмыляюсь.
+
+@@message{"faceFile":"01_fa_gian_1_1_7_5_3_0_0.png","label":"Джан","voiceFile":"gian_3946.mp3","target":"message"}
+	«Вот это я понимаю! А что полицейские
+	говорят про BOI… тьфу, про DOI?»
+
+03_fa_bernardo_1_1_1_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0869_phone.mp3","target":"message"}
+	«Всё как нам и доносили. DOI с городской полицией
+	никак не сотрудничает. И, похоже, не собирается.
+	Очень в духе джи-менов… Нам только на руку».
+
+@@message{"faceFile":"01_fa_gian_1_1_1_0_0_0_0.png","label":"Джан","voiceFile":"gian_3947.mp3","target":"message"}
+	«Ясно. Тогда нам с полицией надо
+	дружить ещё крепче, ещё нежнее, да?»
+
+//03_fa_bernardo_3_1_3_0_0_0_0_0_0.png
+@@message{"label":"Бернардо","voiceFile":"bernardo_0870_phone.mp3","target":"message"}
+	«Предоставь это мне. Помучаю как следует,
+	потом приласкаю — и никуда они
+	от нас не денутся. Всё как всегда».
+
+@@message{"faceFile":"01_fa_gian_2_1_8_3_3_0_0.png","label":"Джан","voiceFile":"gian_3948.mp3","target":"message"}
+	«Милый, какой же ты у меня крутой!»
+
+//03_fa_bernardo_1_1_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0871_phone.mp3","target":"message"}
+	«Переговоры почти закончены.
+	Дожму их — и сразу вернусь в штаб».
+
+@@message{"faceFile":"01_fa_gian_1_1_1_5_0_0_0.png","label":"Джан","voiceFile":"gian_3949.mp3","target":"message"}
+	«Жду тебя, милый, не сдавайся. Ну, пока».
+
+//;ＳＥ　電話を切る
+
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Похоже, из-за DOI насчёт городской
+	полиции можно особо не беспокоиться…
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_Oku1"}
+@@message{"target":"message"}
+	Бернардо в последнее время
+	собрал команду по борьбе
+	с DOI и весь в хлопотах.
+
+@@message{"target":"message"}
+	Директор Бюро Гувер. Диктатор, который,
+	говорят, ради власти и громких дел этим
+	летом перекроил собственное ведомство.
+
+@@message{"target":"message"}
+	До наших людей дошёл слух, что он начал
+	вынюхивать мафию Восточного побережья.
+
+@@message{"target":"message"}
+	Все сходятся на том,
+	что ищет жертвенного барана.
+
+@@message{"faceFile":"01_fa_gian_1_1_4_2_1_0_0.png","label":"Джан","voiceFile":"gian_3950.mp3","target":"message"}
+	«Бухгалтерия у нас довольно чистая.
+	Но мафия есть мафия: тряхни — пыль
+	и посыплется. Бедная чёлка Бернардо…»
+
+@@message{"target":"message"}
+	Ещё какое-то время я в одиночестве
+	разбираю бумаги, как и до перерыва.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+// →[as04_ivan_002:]
+@@sestop{}
+// END

@@ -1,0 +1,216 @@
+//シーンID[ as01_bernardo_033 ]
+
+@@sound{"volume":1,"file":"BGM_gt03.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;デイバン市街
+
+@@image{"file":"BG03_28_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Беспризорник с ящиком
+	чистильщика окликнул шедших
+	мимо чикагских мафиози.
+
+@@message{"faceFile":"","label":"Беспризорник 1","voiceFile":"","target":"message"}
+	«Ботинки, почищу ботинки!
+	Дядя, давайте!»
+
+@@message{"faceFile":"","label":"Беспризорник 1","voiceFile":"","target":"message"}
+	«…Ух ты, до чего у вас в Чикаго шикарно!
+	Класс! У дайванских бандитов
+	таких ботинок сроду не было!»
+
+@@message{"target":"message"}
+	Мафиози засмеялись и остановились…
+
+@@message{"target":"message"}
+	…глядя, как мальчишка
+	радостно ставит подставку.
+
+@@message{"faceFile":"","label":"Беспризорник 1","voiceFile":"","target":"message"}
+	«Секундочку, братцы…»
+
+@@se{"playCount":0,"ambient":false,"id":"Gasa1","volume":1,"file":"SE_LF_0009.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"Gasa1"}
+	Низенький мальчишка погремел
+	чем-то в мешке с инструментом
+	и что-то оттуда вытащил.
+
+//;ＳＥ　手錠掛けるカチャカチャ、数回連続
+@@message{"faceFile":"","label":"Беспризорник 1","voiceFile":"","target":"message"}
+	«…Опля!!»
+
+@@se{"playCount":0,"ambient":false,"id":"Tejou1","volume":1,"file":"SE_Misc_0014.mp3"}
+@@colorflush{"color":4056730828,"time":50,"postTime":250,"preTime":100}
+@@soundfade{"time":1500,"volume":0,"target":"Tejou1"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Tejou2","volume":1,"file":"SE_Misc_0014.mp3"}
+@@wait{"force":false,"time":250}
+@@soundfade{"time":1500,"volume":0,"target":"Tejou2"}
+	И бандиты один за другим
+	завопили от неожиданности.
+
+@@message{"target":"message"}
+	Им понадобилось несколько секунд,
+	чтобы понять: их ноги скованы
+	наручниками, все до единой.
+
+@@message{"faceFile":"","label":"Беспризорник 1","voiceFile":"","target":"message"}
+	«Хе, слизняки вы вялые! Нацепили
+	уродские ботинки и выделываются!»
+
+@@message{"faceFile":"","label":"Бандит 4","voiceFile":"","target":"message"}
+	«Ах ты щенок!..»
+
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep1","volume":0.7,"file":"SE_Footstep_0005.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep1"}
+	Бандиты заорали и тут заметили,
+	что из-за угла, куда юркнул чистильщик,
+	выглядывают другие беспризорники.
+
+@@message{"target":"message"}
+	У чертенят в руках…
+	горящие бутылки из-под колы.
+
+@@message{"faceFile":"","label":"Беспризорник 1","voiceFile":"","target":"message"}
+	«Давай, ребята!»
+
+@@se{"playCount":0,"ambient":false,"id":"Nageru1","volume":1,"file":"SE_Action_0030.mp3"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@soundfade{"time":1000,"volume":0,"target":"Nageru1"}
+@@se{"playCount":0,"ambient":false,"id":"Glass1","volume":1,"file":"SE_Action_0004.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Fire1","volume":1,"file":"SE_Ambient_0025.mp3"}
+@@colorflush{"color":4060086271,"time":50,"postTime":50,"preTime":50}
+@@soundfade{"time":1500,"volume":0,"target":"Glass1"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+	Скованные, они не могли бежать. Бутылки
+	с огнём летели одна за другой, и мафиози
+	сгорели заживо прямо на обочине.
+
+//;↓こちら台本化用にキャラ名を入れていますが、
+//;ゲーム中にはテキストを出さず、ここ固有の悲鳴ＳＥとして扱っていただければ幸いです。
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"frame.png"}
+@@message{"faceFile":"","label":"Бандит 4","voiceFile":"","target":"message"}
+	«И-а-а-а-а!!».
+
+@@message{"target":"message"}
+	Вопль разнёсся по округе и стих…
+
+@@soundfade{"time":1500,"volume":0,"target":"Fire1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+//;背景　酒場
+@@image{"file":"BG10_42_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"label":"Бандит 2","target":"message"}
+	«Чё покрепче тащи! Эй!
+	Поди сюда, красотка, куда ты,
+	а, я ж тебя приласкаю, а?»
+
+@@message{"target":"message"}
+	Девушка, которую раздели до белья
+	и заставили разливать, уже не выдержала
+	и вот-вот упала бы на пол, когда…
+
+//;ＳＥ　扉開く、ばたーん
+@@se{"playCount":0,"ambient":false,"id":"Door_Open1","volume":1,"file":"SE_Facilities_0023.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"Door_Open1"}
+@@message{"label":"Беспризорник 2","target":"message"}
+	«Беда! Дайванские бандиты
+	идут сюда с автоматами!!».
+
+@@message{"target":"message"}
+	Через чёрный ход вдруг влетел
+	тощий грязный беспризорник.
+
+@@message{"faceFile":"","label":"Бандит 2","voiceFile":"","target":"message"}
+	«Ч-чего?! Им же нельзя нас трогать…»
+
+@@message{"faceFile":"","label":"Беспризорник 2","voiceFile":"","target":"message"}
+	«Сюда, братцы! Сюда, сюда!»
+
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep2","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG03_60_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep2"}
+	Перепуганные чикагские
+	мафиози послушно побежали
+	за мальчишкой через чёрный ход…
+
+//;ＳＥ　裏道をドタドタ複数の足音
+@@message{"faceFile":"","label":"Беспризорник 2","voiceFile":"","target":"message"}
+	«Сюда, сюда… Теперь сюда…
+	А тут глядите вверх, вверх!»
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+	Он вдруг ткнул пальцем вверх, и вся
+	компания послушно задрала головы.
+
+@@message{"faceFile":"","label":"Бандит 2","voiceFile":"","target":"message"}
+	«А что там… Кх-а?!».
+
+@@se{"playCount":0,"ambient":false,"id":"Gan1","volume":1,"file":"SE_Action_0040.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG03_60_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1500,"volume":0,"target":"Gan1"}
+@@se{"playCount":0,"ambient":false,"id":"Gan2","volume":1,"file":"SE_Action_0007.mp3"}
+@@colorflush{"color":-16777217,"time":50,"postTime":50,"preTime":50}
+@@soundfade{"time":1500,"volume":0,"target":"Gan2"}
+	Сверху посыпались кирпичи и брусчатка.
+	Закрываться руками было уже поздно.
+
+@@se{"playCount":0,"ambient":false,"id":"Gan3","volume":1,"file":"SE_Action_0040.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1500,"volume":0,"target":"Gan3"}
+@@message{"faceFile":"","label":"Бандит 2","voiceFile":"","target":"message"}
+	«Ч-чёрт! Гха… С-стойте!..»
+
+@@message{"target":"message"}
+	Раненые сидели, скрючившись,
+	а перед ними из темноты
+	медленно выступали бродяги.
+
+@@message{"target":"message"}
+	В руках у них были доски и дубинки…
+
+//;ＳＥ　ぼこすか戦争、ドカバキ
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"","label":"Бандит 5","voiceFile":"","target":"message"}
+	«В-вы! Засада, чёрт побери-и!!».
+
+@@se{"playCount":0,"ambient":false,"id":"Punch_Kick1","volume":1,"file":"SE_Weapon_0031.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG03_60_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Их избивали те, кого они
+	и за противника не посчитали бы.
+
+@@message{"target":"message"}
+	Они харкали кровью, пока не упали
+	и не перестали шевелиться…
+
+@@soundfade{"time":1000,"volume":0,"target":"Punch_Kick1"}
+// →[as01_bernardo_034:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+// END

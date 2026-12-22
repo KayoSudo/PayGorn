@@ -1,0 +1,427 @@
+//シーンID[ as02_luchino_043 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@wait{"time":1000,"force":false}
+//;場面切り替え
+//;ルキーノとジャン
+@@image{"y":-14,"file":"BG10_17_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf02_horizontal01.png","reverse":false}
+@@se{"id":"Door_Open1","volume":1,"file":"SE_Facilities_0023.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":12,"time":150,"x":12}
+@@soundfade{"time":500,"volume":0,"target":"Door_Open1"}
+@@message{"faceFile":"01_fa_gian_3_1_6_0_5_1_0.png","label":"Джан","voiceFile":"gian_3675.mp3","target":"message"}
+	«Где ты?!. Штрайф!»
+
+@@se{"id":"MachineGun1","volume":0.6,"file":"SE_Weapon_0002.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":50,"preTime":50,"color":3909091327}
+@@message{"target":"message"}
+	Автомат, который притащил
+	кто-то из наших, льёт пули
+	ливнем и заглушает мой голос.
+
+@@soundfade{"time":1500,"volume":0,"target":"MachineGun1"}
+	Затвор моего люгера ползает,
+	как гусеница-землемерка, сгибается,
+	разгибается и доедает уже третий магазин.
+
+@@message{"faceFile":"01_fa_gian_4_1_4_2_1_1_0_0.png","label":"Джан","voiceFile":"gian_3676.mp3","target":"message"}
+	«Чёрт, чёрт!.. Да попади ж ты!.. Ай?!
+	Чуть не влип! Да попади… ты уже… наконец!»
+
+@@se{"id":"Pistol1","volume":1,"file":"SE_Weapon_0001.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":50,"preTime":50,"color":3942645759}
+@@soundfade{"time":1500,"volume":0,"target":"Pistol1"}
+@@wait{"time":750,"force":false}
+@@se{"id":"Taoreru1","volume":0.6,"file":"SE_Action_0021.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Taoreru1"}
+@@message{"faceFile":"04_fa_luchino_4_1_7_4_4_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0731.mp3","target":"message"}
+	«…Так, готов?! Стой, не высовывайся,
+	Джан. Там есть ещё кто-то!..»
+
+@@message{"target":"message"}
+	Один из врагов держался
+	на редкость долго и стрелял метко.
+	И одет он не как гангстер, а в костюм.
+
+@@se{"id":"Saguru1","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"Saguru1"}
+	Лукино быстро подходит к телу,
+
+@@message{"target":"message"}
+	обшаривает карманы и небрежно
+	бросает на пол кожаное
+	удостоверение с дыркой посередине.
+
+@@message{"faceFile":"04_fa_luchino_5_1_0_1_0_1_0_0.png","label":"Лукино","voiceFile":"luchino_0732.mp3","target":"message"}
+	«Он из DOI».
+
+@@message{"target":"message"}
+	Сплёвывает Лукино,
+	меняя обойму в браунинге.
+
+@@message{"target":"message"}
+	Я этого ждал. Вот, значит, как.
+
+@@message{"target":"message"}
+	Там, впереди… и Штрайф, и Норман…
+
+//;時間経過
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png","reverse":false}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG10_17_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf02_horizontal01.png","reverse":false}
+	До жилых домов отсюда рукой подать,
+	а выстрелы всё гремят и гремят.
+
+@@message{"target":"message"}
+	Те, кто впереди, их наверняка слышат…
+
+@@message{"faceFile":"","label":"Бандит A","voiceFile":"","target":"message"}
+	«Не надо, не убивайте,
+	я не сопротивляюсь… И!..»
+
+@@se{"id":"Pistol2","volume":1,"file":"SE_Weapon_0001.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":50,"systemAreaVisible":false}
+@@wait{"time":50,"force":false}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":50,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"Pistol2"}
+	Брать пленных нам некогда.
+	Человек Лукино не раздумывая
+	стреляет ему в грудь.
+
+@@se{"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0005.mp3","ambient":true,"playCount":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"EFF1"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf04_cylindrical03_hrz.png","reverse":false}
+@@soundfade{"time":1500,"volume":0}
+@@wait{"time":1000,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep1"}
+@@image{"y":-14,"file":"BG10_17_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf04_cylindrical03_hrz.png","reverse":false}
+@@message{"target":"message"}
+	Что этот огромный пустой этаж
+	и есть то самое место, мы поняли,
+	только когда ворвались.
+
+@@image{"y":-14,"file":"22_st_norman_003.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@se{"id":"Hanma01","volume":1,"file":"SE_Weapon_0042.mp3","ambient":false,"playCount":2}
+	Передо мной агент Норман. Патроны
+	у него кончились, и он весь побелел…
+
+@@soundfade{"time":500,"volume":0,"target":"Hanma01"}
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_0_0.png","label":"Джан","voiceFile":"gian_3677.mp3","target":"message"}
+	«…Чао! Я здесь, красавчик!»
+
+@@message{"target":"message"}
+	Стреляю сразу, без подготовки.
+
+@@se{"id":"Luger1","volume":1,"file":"SE_Weapon_0040.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":50,"preTime":50,"color":3674210303}
+@@soundfade{"time":500,"volume":0,"target":"Luger1"}
+@@se{"id":"Nor_Chi1","volume":1,"file":"SE_ld1_00083.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"22_st_norman_005.png","flipX":false,"target":"image1"}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"butubutu.png","reverse":false}
+@@image{"y":-14,"file":"BG10_17_01.png","flipX":false,"target":"back"}
+@@image{"y":-14,"file":"22_st_norman_005.png","flipX":false,"target":"image1"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf01_vertical03_blood.png","reverse":false}
+@@soundfade{"time":1500,"volume":0,"target":"Nor_Chi1"}
+	На животе у него, на костюме,
+	раскрывается дыра.
+
+@@message{"target":"message"}
+	Даже в темноте видно, какая
+	она чёрно-красная… С такого
+	расстояния и я не промахнусь.
+
+@@message{"faceFile":"22_fa_norman_bad1_0_5_4_1_0_1_0.png","label":"Норман","voiceFile":"norman_0295.mp3","target":"message"}
+	«Кха-а! А!..»
+
+@@image{"y":-14,"file":"BG10_17_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@se{"id":"Taoreru2","volume":1,"file":"SE_Action_0021.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":12,"time":250,"x":12}
+@@soundfade{"time":500,"volume":0,"target":"Taoreru2"}
+@@soundfade{"time":1000,"volume":0}
+@@wait{"time":750,"force":false}
+@@message{"faceFile":"01_fa_gian_1_1_9_3_4_1_0.png","label":"Джан","voiceFile":"gian_3678.mp3","target":"message"}
+	«…Это… последний?..»
+
+@@message{"target":"message"}
+	Я и не заметил, как стихли выстрелы,
+	от которых звенело в ушах. Этаж наш…
+
+@@message{"target":"message"}
+	Лукино и ребята быстро
+	обходят всё вокруг, проверяют,
+	не спрятался ли кто живой.
+
+@@message{"faceFile":"04_fa_luchino_3_1_7_0_5_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0733.mp3","target":"message"}
+	«Эй… Держись, Штрайф!»
+
+@@se{"id":"GianStep1","volume":1,"file":"SE_S181-43.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf02_horizontal04_blow.png","reverse":false}
+	Услышав это, бросаюсь туда.
+
+@@soundfade{"time":1500,"volume":0,"target":"GianStep1"}
+@@message{"faceFile":"01_fa_gian_2_1_2_2_1_2_0.png","label":"Джан","voiceFile":"gian_3679.mp3","target":"message"}
+	«Нашёл?! Лукино!!»
+
+@@se{"id":"Stre_Chi1","volume":1,"file":"SE_A5_01006.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_17_01.png","flipX":false,"target":"back"}
+@@image{"y":-14,"file":"BG00_03_red_and_black_filter.png","flipX":false,"target":"EFF1"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf01_vertical01.png","reverse":true}
+@@soundfade{"time":500,"volume":0,"target":"Stre_Chi1"}
+	На полу, в луже крови, лежит Штрайф.
+
+@@message{"target":"message"}
+	Кровь течёт отовсюду…
+	Точно так же умерла его жена…
+
+@@message{"target":"message"}
+	Нет… Он ещё дышит!
+
+@@message{"faceFile":"04_fa_luchino_3_1_6_0_3_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0734.mp3","target":"message"}
+	«Штрайф!»
+
+@@sound{"file":"BGM_bad06.mp3","volume":1}
+@@message{"faceFile":"24_fa_streiff_0_0_1_1_1_1.png","label":"Штрайф","voiceFile":"streiff_0111.mp3","target":"message"}
+	«Пришёл… Грегоретти…»
+
+@@message{"target":"message"}
+	Лукино опускается рядом на колени.
+
+@@message{"target":"message"}
+	Штрайф смотрит на него снизу,
+	харкает кровью, но в лице
+	его какое-то облегчение…
+
+@@message{"faceFile":"24_fa_streiff_0_3_1_1_1_1.png","label":"Штрайф","voiceFile":"streiff_0112.mp3","target":"message"}
+	«…Ты мне… так и не дал… до самого
+	конца… попросить… прощения…»
+
+@@message{"faceFile":"04_fa_luchino_2_1_5_0_3_1_0_0.png","label":"Лукино","voiceFile":"luchino_0735.mp3","target":"message"}
+	«Ч-что?.. Гх, Cazzo!.. Дурак чёртов!..
+	Молчи, у тебя кровь…»
+
+@@message{"target":"message"}
+	Лукино беспомощно мотает головой, и
+	кажется, что он ещё бледнее, чем Штрайф.
+
+@@message{"target":"message"}
+	То море крови у Штрайфа дома,
+	тот непоправимый ужас… И то,
+	что я вижу сейчас. Слишком похоже…
+
+@@message{"target":"message"}
+	Тот ужас… И посреди него
+	родился ребёнок. Девочка…
+
+@@message{"target":"message"}
+	Меня будто толкает.
+
+@@message{"faceFile":"01_fa_gian_2_1_2_1_7_1_0.png","label":"Джан","voiceFile":"gian_3680.mp3","target":"message"}
+	«Штрайф! Дурак чёртов,
+	а как же девочка, если ты умрёшь?!»
+
+@@message{"target":"message"}
+	Лицо у него белеет на глазах.
+	Не знаю, слышит он или нет, но кричу.
+
+@@message{"target":"message"}
+	У неё ещё и имени-то нет. С рождения
+	без матери, а теперь теряет и отца.
+
+@@message{"target":"message"}
+	Нельзя так… Так нельзя! Хотя бы…
+
+@@message{"faceFile":"04_fa_luchino_5_1_1_1_0_1_0_0.png","label":"Лукино","voiceFile":"luchino_0736.mp3","target":"message"}
+	«…М!.. Джан, он уже… Слышишь, Штрайф!..
+	Я позабочусь о ней. О твоей дочке… Как её зовут?!»
+
+@@message{"target":"message"}
+	Штрайф, на последнем вздохе…
+
+@@message{"faceFile":"24_fa_streiff_0_3_1_0_1_1.png","label":"Штрайф","voiceFile":"streiff_0113.mp3","target":"message"}
+	«…М, у… Хф, хе-хе…
+	Её зовут… Аличе. Кх… Кха…»
+
+@@se{"id":"Toketsu1","volume":1,"file":"SE_RBSE_1320.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF2"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf01_vertical03_blood.png","reverse":false}
+@@image{"y":-14,"file":"BG10_17_01.png","flipX":false,"target":"back"}
+@@image{"y":-14,"file":"BG00_03_red_and_black_filter.png","flipX":false,"target":"EFF1"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf01_vertical03_blood.png","reverse":false}
+@@soundfade{"time":1500,"volume":0,"target":"Toketsu1"}
+	Не успеваю даже подумать,
+	что ослышался. Изо рта
+	у Штрайфа хлещет кровь.
+
+@@message{"target":"message"}
+	Он сильно вздрагивает…
+	и больше не шевелится.
+
+//;↓ストレイフ、自分の子に、自分が誤って射殺したルキーノの愛娘の名前を
+@@message{"faceFile":"04_fa_luchino_2_1_5_0_3_1_0_0.png","label":"Лукино","voiceFile":"luchino_0737.mp3","target":"message"}
+	«Что?!. Да ты… Ты-ы!!».
+
+@@message{"faceFile":"01_fa_gian_2_1_9_1_7_1_0.png","label":"Джан","voiceFile":"gian_3681.mp3","target":"message"}
+	«…М…»
+
+@@message{"target":"message"}
+	Мы можем только смотреть
+	на него. На мёртвого…
+
+@@message{"target":"message"}
+	Опять… опять умер… В голове крутятся
+	слова, которые недавно бормотал Лукино…
+
+@@image{"y":-14,"file":"BG10_17_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_4_3_0_1_0.png","label":"Норман","voiceFile":"norman_0296.mp3","target":"message"}
+	«Гх… ха… а…»
+
+@@message{"target":"message"}
+	…Меня возвращает
+	на землю мерзкий стон.
+
+@@message{"faceFile":"22_fa_norman_bad1_0_5_2_1_0_1_0.png","label":"Норман","voiceFile":"norman_0297.mp3","target":"message"}
+	«У-а!.. Б-больно… Гх, дышать… Вра… ча…
+	Отвезите меня… в больницу… меня…»
+
+@@message{"target":"message"}
+	Оборачиваюсь. На другом конце зала
+	корчится раненый Норман, будто
+	нарочно размазывает по себе кровь.
+
+@@message{"target":"message"}
+	На этот мерзкий звук…
+	мы с Лукино поворачиваем лица.
+	Глаза у нас совсем чёрные.
+
+@@message{"faceFile":"22_fa_norman_bad1_0_5_3_1_0_1_0.png","label":"Норман","voiceFile":"norman_0298.mp3","target":"message"}
+	«Что вы стоите?.. Быстрее, помогите мне…
+	Если я умру, DOI всеми силами…
+	раздавит CR:5… Быстрее… в больницу…»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_0_1_0_1_0.png","label":"Норман","voiceFile":"norman_0299.mp3","target":"message"}
+	«…Никаких улик против нас… нет!..
+	Вы же понимаете, что в таком положении…
+	трогать меня невыгодно?..»
+
+@@message{"target":"message"}
+	Что-то, только с виду похожее
+	на человека, несёт какую-то чушь…
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_4_0_0.png","label":"Джан","voiceFile":"gian_3682.mp3","target":"message"}
+	«…Лукино…»
+
+@@message{"faceFile":"04_fa_luchino_1_1_1_0_1.png","label":"Лукино","voiceFile":"luchino_0738.mp3","target":"message"}
+	«…»
+
+@@message{"target":"message"}
+	Вокруг валяются люди Нормана
+	и гангстеры, с которыми он столковался.
+	Мёртвые. И мёртвый Штрайф.
+
+@@message{"target":"message"}
+	Воздух полон смерти.
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_6_0_0.png","label":"Джан","voiceFile":"gian_3683.mp3","target":"message"}
+	«Похоже, выжил только ты один».
+
+@@message{"target":"message"}
+	А выжить должен был другой.
+	Невыносимая досада скребёт
+	когтями где-то в животе.
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_0_0.png","label":"Джан","voiceFile":"gian_3684.mp3","target":"message"}
+	«А если и ты… умрёшь здесь…
+	Знаешь, что тогда будет, Норман?»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_3_1_0_1_0.png","label":"Норман","voiceFile":"norman_0300.mp3","target":"message"}
+	«Ч-что?..»
+
+@@message{"target":"message"}
+	Подавляю желание всадить
+	в него столько пуль, чтобы вышел
+	гамбургер, и гляжу на Лукино.
+
+@@image{"y":-14,"file":"04_st_luchino_after_004.png","flipX":false,"target":"EFF2"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"04_fa_luchino_2_1_4_2_3_0_0_0.png","label":"Лукино","voiceFile":"luchino_0739.mp3","target":"message"}
+	«…Блестящий агент DOI Норман обнаружил
+	логово гангстеров, которые терроризировали
+	Дайван, и отправился их арестовать».
+
+@@message{"faceFile":"04_fa_luchino_4_1_0_4_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0740.mp3","target":"message"}
+	«Агенты рискнули пойти на штурм, а лейтенант
+	дайванской полиции Штрайф в одиночку
+	бросился им на помощь и попал в перестрелку».
+
+@@message{"faceFile":"04_fa_luchino_1_1_1_0_1.png","label":"Лукино","voiceFile":"luchino_0741.mp3","target":"message"}
+	«Гангстеров перебили, но и Норман, и Штрайф
+	погибли от их пуль при исполнении долга.
+	И на месте остались одни трупы…»
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_1_0_0_0.png","label":"Джан","voiceFile":"gian_3685.mp3","target":"message"}
+	«…Ты ведь хотел почёта и славы?
+	Вот и получишь напоследок».
+
+@@message{"target":"message"}
+	Норман слышит этот сценарий,
+	и лицо его уродует страх.
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_3_3_0_1_0.png","label":"Норман","voiceFile":"norman_0301.mp3","target":"message"}
+	«Б-бросьте шутить. Я же сказал… позовите
+	врача. Тогда я… закрою глаза на то, что вы…»
+
+@@se{"id":"Hirou1","volume":1,"file":"SE_Apparel_0006.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_17_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"Hirou1"}
+	Лукино платком поднимает с пола
+	пистолет кого-то из гангстеров.
+
+@@se{"id":"Kamae1","volume":1,"file":"SE_Weapon_0043.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1000,"volume":0,"target":"Kamae1"}
+	И, не снимая платка, наводит дуло.
+	Прямо Норману в лицо.
+
+@@soundfade{"time":1500,"volume":0}
+@@message{"faceFile":"22_fa_norman_bad1_0_5_3_3_0_1_0.png","label":"Норман","voiceFile":"norman_0302.mp3","target":"message"}
+	«Нет, не надо, перестаньте, не хочу,
+	не надо, прошу вас, пожалуйста…»
+
+@@soundfade{"time":250,"volume":0}
+@@se{"id":"Pistol3","volume":1,"file":"SE_Weapon_0001.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"Pistol3"}
+@@se{"id":"Nor_Chi2","volume":1,"file":"SE_ld1_00083.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"butubutu.png","reverse":false}
+@@soundfade{"time":1500,"volume":0,"target":"Nor_Chi2"}
+	Гремит выстрел, и во лбу у Нормана
+	появляется дыра. Затылок разлетается…
+
+@@se{"id":"Taoreru3","volume":1,"file":"SE_Action_0021.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf01_vertical03_blood.png","reverse":false}
+@@soundfade{"time":500,"volume":0,"target":"Taoreru3"}
+@@wait{"time":500,"force":false}
+@@message{"target":"message"}
+	Теперь живые здесь только мы.
+
+// →[as02_luchino_044:]
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+// END

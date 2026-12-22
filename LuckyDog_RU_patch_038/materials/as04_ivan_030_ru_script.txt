@@ -1,0 +1,275 @@
+//シーンID[ as04_ivan_030 ]
+
+@@sound{"file":"BGM_gt18.mp3","volume":1}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@image{"y":-14,"file":"BG03_64_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":1000,"systemAreaVisible":false,"pattern":"amf03_slant01_lt.png","reverse":true}
+	Пункт оплаты на развязке у выезда
+	из Дайвана, где дорога вливается
+	в скоростное шоссе через весь штат.
+
+@@message{"target":"message"}
+	Вокруг, как всегда, небольшой затор.
+
+@@message{"target":"message"}
+	В веренице машин под охраной
+	нескольких чёрных «Фордов» стоит
+	«Пирс-Эрроу». Белый, приметный.
+
+//;いらいら
+@@message{"faceFile":"","label":"Босконо","voiceFile":"boscono_0022.mp3","target":"message"}
+	«Вечно здесь пробка.
+	Эти сборщики совсем обленились…»
+
+@@message{"target":"message"}
+	Босконо раздражённо бормочет,
+	то и дело перекидывая ногу
+	на ногу. И вдруг замирает.
+
+@@message{"target":"message"}
+	Из окна своей машины он видит…
+
+@@message{"target":"message"}
+	На фоне пустоши, взявшись
+	неизвестно откуда, прямо к нему
+	шагает огромный человек.
+
+@@screeneffect{"type":"shake","y":10,"time":250,"x":10}
+@@message{"faceFile":"","label":"Босконо","voiceFile":"boscono_0023.mp3","target":"message"}
+	«Росси?!»
+
+//;ＳＥ　銃声
+
+@@se{"id":"Pistol1","volume":1,"file":"SE_Weapon_0001.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":100,"preTime":100,"color":4060086271}
+@@soundfade{"time":500,"volume":1}
+	Гремит выстрел, «Пирс» вздрагивает.
+	Пуля Росси точно пробила шину.
+
+@@soundfade{"time":500,"volume":0,"target":"Pistol1"}
+	От внезапной стрельбы вокруг
+	пункта оплаты поднимается паника.
+
+//;ＳＥ　どかんがちゃん
+
+@@se{"id":"DON_1","volume":1,"file":"SE_Vehicle_0025.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+@@soundfade{"time":1000,"volume":0,"target":"DON_1"}
+	Все выворачивают руль, стремясь удрать.
+	Машины врезаются в «Форды»
+	охраны, и дорогу запирает.
+
+@@soundfade{"time":500,"volume":0,"target":"DON_1"}
+@@message{"faceFile":"","label":"Подчинённый Босконо 1","voiceFile":"","target":"message"}
+	«Cazzo! Так помереть
+	не терпится, старый хрен?!»
+
+@@se{"id":"Door_Open1","volume":1,"file":"SE_Vehicle_0021.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@se{"id":"Oriru_1","volume":1,"file":"SE_LF_0013.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":12,"time":250,"x":12}
+	С бранью люди Босконо выскакивают
+	из машин с оружием в руках.
+
+@@soundfade{"time":500,"volume":0,"target":"Door_Open1"}
+@@soundfade{"time":500,"volume":0,"target":"Oriru_1"}
+//;ＳＥ　銃声
+@@se{"id":"Pistol2","volume":1,"file":"SE_Weapon_0001.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":100,"preTime":100,"color":4043309055}
+@@soundfade{"time":500,"volume":0,"target":"Pistol2"}
+@@message{"faceFile":"","label":"Подчинённый Босконо 1","voiceFile":"","target":"message"}
+	«А-ах!!»
+
+//;ＳＥ　銃声
+@@se{"id":"Pistol3","volume":1,"file":"SE_Weapon_0001.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":100,"preTime":100,"color":3976200191}
+@@soundfade{"time":500,"volume":0,"target":"Pistol3"}
+@@message{"faceFile":"","label":"Подчинённый Босконо 2","voiceFile":"","target":"message"}
+	«Что… Гха-а!!»
+
+//;ＳＥ　複数の銃声
+
+@@se{"id":"Pistol4","volume":1,"file":"SE_Weapon_0001.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":100,"preTime":100,"color":3976200191}
+@@wait{"time":500,"force":false}
+@@se{"id":"Pistol5","volume":1,"file":"SE_Weapon_0001.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphafade{"time":150,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Pistol4"}
+@@soundfade{"time":500,"volume":0,"target":"Pistol5"}
+@@se{"id":"CHI_1","volume":1,"file":"SE_ld1_00083.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"butubutu.png","reverse":false}
+@@image{"y":-14,"file":"BG03_64_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf01_vertical03_blood.png","reverse":false}
+@@soundfade{"time":500,"volume":0,"target":"CHI_1"}
+	Это обученная охрана.
+	Но они падают один за другим,
+	как мишени в тире. По пуле на каждого.
+
+@@message{"faceFile":"","label":"Босконо","voiceFile":"boscono_0024.mp3","target":"message"}
+	«Что… Что такое?..»
+
+//;ＳＥ　複数の銃声、人体に着弾バスン
+
+@@se{"id":"Pistol6","volume":1,"file":"SE_Weapon_0001.mp3","ambient":false,"playCount":0}
+@@se{"id":"CHI_2","volume":1,"file":"SE_ld1_00083.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":100,"systemAreaVisible":false}
+@@wait{"time":50,"force":false}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Pistol6"}
+@@soundfade{"time":500,"volume":0,"target":"CHI_2"}
+	Кто-то отстреливается из-за машины.
+	Но стоит ему чуть высунуться —
+	и точная пуля убивает и его.
+
+@@se{"id":"roStep1","volume":1,"file":"SE_A4_04057.mp3","ambient":true,"playCount":0}
+@@soundfade{"time":2000,"volume":0,"target":"roStep1"}
+	Росси, не меняя шага, проходит мимо
+	«Фордов», увешанных трупами, вплотную
+	подходит к «Пирсу», открывает дверцу и…
+
+@@se{"id":"Tsukamu_1","volume":1,"file":"SE_LF_0014.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+@@message{"faceFile":"","label":"Босконо","voiceFile":"boscono_0025.mp3","target":"message"}
+	«Хи… Хи-и! Н-не надо!!..
+	Гха-а! Хи… Спа… Ва… А-а-ах!»
+
+@@soundfade{"time":500,"volume":0,"target":"Tsukamu_1"}
+@@se{"id":"Punch_1","volume":1,"file":"SE_Action_0007.mp3","ambient":false,"playCount":0}
+@@se{"id":"BOKI_1","volume":0.6,"file":"SE_ld1_00258.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":750,"volume":0,"target":"BOKI_1"}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":100,"systemAreaVisible":false}
+@@wait{"time":50,"force":false}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Punch_1"}
+@@wait{"time":500,"force":false}
+@@se{"id":"Punch_2","volume":1,"file":"SE_Action_0011.mp3","ambient":false,"playCount":0}
+@@se{"id":"CHI_3","volume":0.65,"file":"SE_ld1_00259.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"butubutu.png","reverse":false}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Punch_2"}
+@@soundfade{"time":500,"volume":0,"target":"CHI_3"}
+	Росси вытаскивает вопящего
+	Босконо и пускает в ход кулаки.
+
+@@message{"target":"message"}
+	Кровь, белые зубы, крики —
+	он щедро рассыпает всё это вокруг.
+
+@@se{"id":"Punch_3","volume":1,"file":"SE_Action_0007.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":15,"time":250,"x":15}
+@@soundfade{"time":500,"volume":0,"target":"Punch_3"}
+@@message{"faceFile":"","label":"Босконо","voiceFile":"boscono_0026.mp3","target":"message"}
+	«Пхе… Бха!!.. Не… надо…»
+
+@@message{"target":"message"}
+	Вдруг Росси останавливается.
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_1_0.png","label":"Росси","voiceFile":"rossi_0062.mp3","target":"message"}
+	«Почему? Почему ты не пришёл меня убить?»
+
+@@message{"faceFile":"","label":"Босконо","voiceFile":"boscono_0027.mp3","target":"message"}
+	«Ч… что? Какое… О чём ты?..»
+
+@@message{"faceFile":"41_fa_rossi_0_1_0_1_0.png","label":"Росси","voiceFile":"rossi_0063.mp3","target":"message"}
+	«…»
+
+@@se{"id":"Punch_4","volume":1,"file":"SE_Action_0007.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":100,"systemAreaVisible":false}
+@@wait{"time":50,"force":false}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Punch_4"}
+	Кулаки снова принимаются
+	перекраивать Босконо.
+
+@@message{"faceFile":"41_fa_rossi_0_0_1_1_0.png","label":"Росси","voiceFile":"rossi_0064.mp3","target":"message"}
+	«Я убил твоего старшего. И вот я вернулся.
+	Ты был ему младшим братом. По закону
+	семьи ты должен был убить меня. Разве нет?»
+
+@@message{"target":"message"}
+	Впервые в жизни познав ужас,
+	Босконо истерически хохочет.
+
+@@message{"faceFile":"","label":"Босконо","voiceFile":"boscono_0028.mp3","target":"message"}
+	«Т-ты… псих… Не те теперь времена…
+	Какая ещё семья! Ископаемое ты… Аг-ха!»
+
+@@se{"id":"Punch_5","volume":1,"file":"SE_Action_0007.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":100,"systemAreaVisible":false}
+@@wait{"time":50,"force":false}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Punch5"}
+	Больше говорить Росси ему не даёт.
+
+@@se{"id":"Punch_6","volume":1,"file":"SE_Action_0007.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":100,"systemAreaVisible":false}
+@@wait{"time":50,"force":false}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Punch_6"}
+@@wait{"time":500,"force":false}
+@@se{"id":"Punch_7","volume":1,"file":"SE_Action_0011.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphafade{"time":150,"systemAreaVisible":false}
+@@se{"id":"CHI_4","volume":0.65,"file":"SE_ld1_00259.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Punch_7"}
+@@soundfade{"time":1000,"volume":0,"target":"CHI_4"}
+	Так вот она. Вот она,
+	та смерть, которой я ждал?
+
+@@message{"target":"message"}
+	Та, которой я всё собирался вручить эту
+	сраную жизнь? И это — жизнь мафиози?
+
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@image{"y":-14,"file":"BG00_03_red_and_black_filter.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@message{"faceFile":"41_fa_rossi_0_0_2_1_0.png","label":"Росси","voiceFile":"rossi_0065.mp3","target":"message"}
+	«Что ж… ладно…»
+
+@@message{"faceFile":"41_fa_rossi_0_3_2_1_0.png","label":"Росси","voiceFile":"rossi_0066.mp3","target":"message"}
+	«Ха… Ха-ха-ха-ха…»
+
+@@message{"target":"message"}
+	Росси смеётся.
+
+@@message{"target":"message"}
+	Медленно избивая
+	бесчувственного Босконо,
+
+@@message{"target":"message"}
+	он смеётся, и над въездом
+	в Дайван разносится хохот
+	цвета самого чёрного отчаяния.
+
+@@message{"target":"message"}
+	Так началась бойня.
+
+// →[as04_ivan_031:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

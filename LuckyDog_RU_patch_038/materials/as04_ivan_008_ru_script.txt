@@ -1,0 +1,328 @@
+//シーンID[ as04_ivan_008 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;１日目　夜　会合を終えたジャンとイヴァンは……
+//;ここでHシーン
+@@se{"playCount":0,"ambient":false,"id":"Benz_Drive","volume":0.7,"file":"SE_Vehicle_0020.mp3"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":0,"file":"BGM_bad17.mp3"}
+@@soundfade{"volume":1,"time":1500}
+	Едем с Иваном в его «Мерседесе»
+	через ночной даунтаун…
+
+@@message{"faceFile":"06_fa_ivan_4_1_1_1_4_0_0.png","label":"Иван","voiceFile":"ivan_0706.mp3","target":"message"}
+	«В штаб возвращаться рановато.
+	Ко мне-то заскочишь?»
+
+@@message{"faceFile":"01_fa_gian_1_1_7_1_1_0_0.png","label":"Джан","voiceFile":"gian_4011.mp3","target":"message"}
+	«А как же».
+
+@@message{"target":"message"}
+	Останавливаемся у жилого дома
+	в районе чуть поприличнее прежнего.
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":500,"volume":0,"target":"Benz_Drive"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG10_14_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+//;部屋の中
+//;前半ノリノリ、そして姑のようにホコリチェック
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"01_fa_gian_4_1_3_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_4012.mp3","target":"message"}
+	«Ах, с ума сойти… Только слегка погладил — и уже
+	столько… Пылищи! Хоть бы полки иногда протирал!»
+
+@@image{"file":"06_st_ivan_after_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_2_1_2_3_1_0_0_0.png","label":"Иван","voiceFile":"ivan_0707.mp3","target":"message"}
+	«Кончай спектакль!.. Уборка — работа
+	подручных, мне-то откуда знать!»
+
+@@message{"target":"message"}
+	Это одно из убежищ Ивана.
+
+@@message{"faceFile":"01_fa_gian_2_1_3_4_0_0_0.png","label":"Джан","voiceFile":"gian_4013.mp3","target":"message"}
+	«Погоди, ты что, и сам тут давно не был?»
+
+@@image{"file":"06_st_ivan_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_4_1_1_3_4_0_0.png","label":"Иван","voiceFile":"ivan_0708.mp3","target":"message"}
+	«Ну да. Если только переночевать,
+	я сюда почти не езжу».
+
+@@message{"target":"message"}
+	От других берлог Ивана эта отличается
+	тем, что здесь есть кухня и ванная.
+
+@@message{"target":"message"}
+	Когда мы были заняты не так
+	сильно и хотя бы один выходной
+	в неделю ещё удавалось урвать,
+
+@@message{"target":"message"}
+	я торчал здесь каждые выходные.
+
+@@se{"playCount":0,"ambient":false,"id":"TANA_1","volume":1,"file":"SE_Kitchen_0022.mp3"}
+@@message{"faceFile":"01_fa_gian_1_1_4_3_1_0_0.png","label":"Джан","voiceFile":"gian_4014.mp3","target":"message"}
+	«Ну что, поедим чего-нибудь?
+	А то там одна закуска была».
+
+@@soundfade{"time":500,"volume":0,"target":"TANA_1"}
+@@image{"file":"BG10_14_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"GOSO_1","volume":0.8,"file":"SE_A6_17470_a.mp3"}
+	Шарю на полке с припасами: сушёная
+	паста и чеснок ещё живы. И несколько
+	знакомых консервов. Сам же и покупал.
+
+@@soundfade{"time":500,"volume":0,"target":"GOSO_1"}
+@@message{"faceFile":"06_fa_ivan_4_1_1_2_4_1_0.png","label":"Иван","voiceFile":"ivan_0709.mp3","target":"message"}
+	«А, да не… Я не особо голодный. Тут бы лучше…»
+
+@@se{"playCount":0,"ambient":false,"id":"NABE_1","volume":1,"file":"SE_A6_21568.mp3"}
+	Иван почему-то ёрзает. Не обращая
+	внимания, быстренько наливаю
+	воду в кастрюлю и ставлю на огонь.
+
+@@soundfade{"time":250,"volume":0,"target":"NABE_1"}
+@@message{"faceFile":"01_fa_gian_1_1_0_5_1_0_0.png","label":"Джан","voiceFile":"gian_4015.mp3","target":"message"}
+	«Ах, вот как? А я проголодался, так
+	что сварю пасту. Сварю, сварю пасту…»
+
+@@se{"playCount":0,"ambient":false,"id":"KAN_1","volume":1,"file":"SE_Kitchen_0009.mp3"}
+	Открываю банку анчоусов…
+	Что бы ещё? Чеснок, наверное?
+
+@@soundfade{"time":500,"volume":0,"target":"KAN_1"}
+	Иван занял диван в гостиной и беспокойно
+	следит, как я хлопочу на кухне.
+
+@@message{"faceFile":"06_fa_ivan_4_1_3_2_0_1_0.png","label":"Иван","voiceFile":"ivan_0710.mp3","target":"message"}
+	«Если нам ещё в штаб,
+	времени-то… не так много…»
+
+@@message{"target":"message"}
+	Как ему не терпится. Всё такой
+	же молоденький, наш Иванчик…
+
+@@message{"faceFile":"01_fa_gian_1_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_4016.mp3","target":"message"}
+	«Не бойся. Сегодня я ночую здесь.
+	На случай звонков я деду Кавалли,
+	когда выходил, сказал, что вернусь утром».
+
+@@message{"faceFile":"06_fa_ivan_3_1_6_0_4_1_0.png","label":"Иван","voiceFile":"ivan_0711.mp3","target":"message"}
+	«Чё?.. Серьёзно?!»
+
+@@message{"target":"message"}
+	Так и знал, что не заметил.
+
+@@message{"faceFile":"01_fa_gian_1_1_1_5_0_0_0.png","label":"Джан","voiceFile":"gian_4017.mp3","target":"message"}
+	«Теперь ведь ещё долго свободной ночи
+	не выпадет. Вот я и решил: а почему нет?
+	Утром первым делом вернёмся. Отвезёшь».
+
+@@se{"playCount":0,"ambient":false,"id":"IvanStep1","volume":1,"file":"SE_Footstep_0051_a.mp3"}
+	Иван молча подходит ко мне.
+	Я чищу чеснок.
+
+@@soundfade{"time":500,"volume":0,"target":"IvanStep1"}
+@@se{"playCount":0,"ambient":false,"id":"Dakiyose_1","volume":1,"file":"SE_LF_0009.mp3"}
+	Он крепко обнимает меня за плечи.
+
+@@soundfade{"time":500,"volume":0,"target":"Dakiyose_1"}
+//;優しい感じで
+@@message{"faceFile":"01_fa_gian_1_1_1_1_1_0_0.png","label":"Джан","voiceFile":"gian_4018.mp3","target":"message"}
+	«Ты чего, Иван?»
+
+//;キスされる
+@@message{"faceFile":"01_fa_gian_4_1_5_1_0_0_1_0.png","label":"Джан","voiceFile":"gian_4019.mp3","target":"message"}
+	«Мгм… М-м…»
+
+@@message{"target":"message"}
+	Любит он целоваться, что ни говори…
+
+//;キスしてから
+@@message{"faceFile":"06_fa_ivan_5_1_2_1_0_0_0.png","label":"Иван","voiceFile":"ivan_0712.mp3","target":"message"}
+	«М-м… Ага. Я тоже… пасту. Буду…»
+
+//;優しい感じで
+@@message{"faceFile":"01_fa_gian_1_1_1_5_1_0_0.png","label":"Джан","voiceFile":"gian_4020.mp3","target":"message"}
+	«Да-да. На двоих и варю».
+
+//;時間経過
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG10_14_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Пиво со льдом, нехитрая паста
+	с оливковым маслом, чесноком
+	и анчоусами — вот и весь поздний ужин.
+
+@@message{"target":"message"}
+	Сметаем подчистую.
+
+@@message{"target":"message"}
+	Посуду относим вдвоём, а мыть
+	и вытирать я оставляю Ивана.
+
+@@message{"target":"message"}
+	Смотрю на часы: ещё и полночи нет. Надо
+	же. Давненько я так не бездельничал.
+
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical02_vrt.png"}
+//;ＳＥ　水道の蛇口を閉める
+@@se{"playCount":0,"ambient":false,"id":"Jaguchi_2","volume":0.5,"file":"SE_Water_0008.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Jaguchi_2"}
+@@message{"target":"message"}
+	Так… Остаётся перед сном
+	сделать только одно…
+
+@@se{"playCount":0,"ambient":false,"id":"IvanStep2","volume":0,"file":"SE_S181-94.mp3"}
+@@soundfade{"time":500,"volume":0.55,"target":"IvanStep2"}
+	Иван, видно, домыл посуду.
+	Слышу, как он подходит.
+
+@@soundfade{"time":500,"volume":0,"target":"IvanStep2"}
+@@message{"label":"Иван","voiceFile":"ivan_0713.mp3","target":"message"}
+	«Эй. Слышь, Джан».
+
+@@message{"target":"message"}
+	Сижу на диване с закрытыми глазами
+	и делаю вид, что меня тут нет.
+
+@@message{"label":"Иван","voiceFile":"ivan_0714.mp3","target":"message"}
+	«Эй! Не игнорируй меня, эй!»
+
+@@message{"label":"Джан","voiceFile":"gian_4021.mp3","target":"message"}
+	«М-м, о чём это ты?»
+
+@@message{"label":"Иван","voiceFile":"ivan_0715.mp3","target":"message"}
+	«Ну… Вот».
+
+@@se{"playCount":0,"ambient":false,"id":"Ugoku_1","volume":1,"file":"SE_LF_0009.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"Ugoku_1"}
+@@image{"file":"BG10_14_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical02_vrt.png"}
+@@message{"target":"message"}
+	В голосе что-то отчаянное.
+	Медленно поворачиваюсь к нему…
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@sound{"volume":1,"file":"BGM_15.mp3"}
+@@message{"faceFile":"01_fa_gian_2_1_5_2_3_1_0.png","label":"Джан","voiceFile":"gian_4022.mp3","target":"message"}
+	«Ну ты и дура-а-ак! Это что такое, ха-ха!»
+
+@@message{"target":"message"}
+	Передо мной стоит Иван в чём
+	мать родила. И стоит у него всё.
+
+@@message{"faceFile":"06_fa_ivan_4_2_3_1_1_1_1.png","label":"Иван","voiceFile":"ivan_0716.mp3","target":"message"}
+	«Н-ну это… Я уже не могу…»
+
+@@se{"playCount":0,"ambient":false,"id":"Suwaru_1","volume":1,"file":"SE_LF_0009.mp3"}
+	В таком виде он и усаживается рядом.
+
+@@soundfade{"time":500,"volume":0,"target":"Suwaru_1"}
+@@message{"faceFile":"06_fa_ivan_3_2_6_1_2_1_1.png","label":"Иван","voiceFile":"ivan_0717.mp3","target":"message"}
+	«Ну Джа-ан…»
+
+@@message{"target":"message"}
+	Беда. У меня на миг отшибло мысли.
+
+@@message{"faceFile":"01_fa_gian_2_1_2_0_1_2_0.png","label":"Джан","voiceFile":"gian_4023.mp3","target":"message"}
+	«Ой, а что это за милый хвостик
+	тут вырос?.. Да ты совсем сдурел!»
+
+@@se{"playCount":0,"ambient":false,"id":"Tataku_1","volume":0.55,"file":"SE_Action_0038.mp3"}
+@@colorflush{"color":4110417919,"time":50,"postTime":100,"preTime":100}
+@@message{"target":"message"}
+	Шлёпаю его прямо по причинному месту.
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"06_fa_ivan_3_2_1_3_1_1_0.png","label":"Иван","voiceFile":"ivan_0718.mp3","target":"message"}
+	«А-А-АЙ?!»
+
+@@soundfade{"time":500,"volume":0,"target":"Tataku_1"}
+@@message{"faceFile":"06_fa_ivan_2_2_5_3_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0719.mp3","target":"message"}
+	«Ты чего творишь, гад?!»
+
+@@message{"faceFile":"01_fa_gian_2_1_2_0_1_2_0.png","label":"Джан","voiceFile":"gian_4024.mp3","target":"message"}
+	«Я уж думал, извращенец какой!
+	Дурак! Эксгибиционист несчастный!»
+
+@@message{"faceFile":"06_fa_ivan_2_2_4_5_1_1_0_0.png","label":"Иван","voiceFile":"ivan_0720.mp3","target":"message"}
+	«Д-да я же… Я это… Чтобы ты… мне сделал…»
+
+@@message{"faceFile":"01_fa_gian_4_1_3_0_2_1_0_0.png","label":"Джан","voiceFile":"gian_4025.mp3","target":"message"}
+	«Что сделал?!»
+
+@@message{"faceFile":"06_fa_ivan_2_2_3_0_1_1_0_1.png","label":"Иван","voiceFile":"ivan_0721.mp3","target":"message"}
+	«Ну… Ртом. Это самое».
+
+@@message{"target":"message"}
+	Мускулистая рука Ивана ложится
+	мне на затылок. Пока ещё не всерьёз.
+
+@@message{"target":"message"}
+	И ведь болтаем, а у него
+	даже не опускается!
+
+@@message{"faceFile":"01_fa_gian_1_1_4_0_0_1_0.png","label":"Джан","voiceFile":"gian_4026.mp3","target":"message"}
+	«Тогда марш в душ».
+
+@@message{"faceFile":"06_fa_ivan_4_2_0_2_0_1_1.png","label":"Иван","voiceFile":"ivan_0722.mp3","target":"message"}
+	«Не дотерплю».
+
+@@message{"target":"message"}
+	Я ему навстречу иду, а он!
+
+@@message{"faceFile":"01_fa_gian_2_1_1_2_1_2_0.png","label":"Джан","voiceFile":"gian_4027.mp3","target":"message"}
+	«И что, сразу ртом? Знаешь, за такое
+	нормальные люди бросают! Сам подумай!»
+
+@@message{"faceFile":"06_fa_ivan_4_2_1_1_1_1_1.png","label":"Иван","voiceFile":"ivan_0723.mp3","target":"message"}
+	«Тебе… противно?»
+
+@@message{"faceFile":"01_fa_gian_1_1_4_0_0_1_0.png","label":"Джан","voiceFile":"gian_4028.mp3","target":"message"}
+	«Ещё как противно».
+
+@@message{"target":"message"}
+	Иван сидит в чём мать родила
+	и не находит, что сказать.
+	А я шумно, напоказ вздыхаю.
+
+@@message{"faceFile":"01_fa_gian_1_1_6_0_5_1_0.png","label":"Джан","voiceFile":"gian_4029.mp3","target":"message"}
+	«Ох… Глаза бы мои не глядели».
+
+@@message{"faceFile":"01_fa_gian_1_1_6_1_4_1_1.png","label":"Джан","voiceFile":"gian_4030.mp3","target":"message"}
+	«Ду-рак! Противно, но сделаю.
+	Какой же я добрый! Чудо, да и только!»
+
+@@message{"faceFile":"06_fa_ivan_4_2_1_2_4_1_1.png","label":"Иван","voiceFile":"ivan_0724.mp3","target":"message"}
+	«О… ого! Давай!..»
+
+@@message{"faceFile":"01_fa_gian_4_1_4_0_4_1_1_0.png","label":"Джан","voiceFile":"gian_4031.mp3","target":"message"}
+	«Ох уж мне этот дурацкий хрен…»
+
+@@se{"playCount":0,"ambient":false,"id":"Idou1","volume":1,"file":"SE_LF_0009.mp3"}
+@@soundfade{"volume":0,"time":1500}
+	Иван сияет, а я опускаю голову ему
+	между ног и каюсь: до чего же я размяк…
+
+@@soundfade{"time":500,"volume":0,"target":"Idou1"}
+// →[as04_ivan_009:]
+@@sestop{}
+// END

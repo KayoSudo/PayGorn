@@ -1,0 +1,249 @@
+//シーンID[ as03_giulio_023 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;＃１８　キューバ、グアンタナモ　聖クリストバル病院
+//;背景　病院内部　～西欧風の建物、廊下など　日中　薄暗め
+//;SE:殴り合い　というか一方的に殴る
+@@sound{"file":"BGM_gt18.mp3","volume":1}
+@@image{"y":-14,"file":"BG10_36_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@screeneffect{"type":"shake","y":8,"time":150,"x":8}
+@@message{"faceFile":"","label":"Майерс","voiceFile":"","target":"message"}
+	«Хи!.. Хи-и-и! В-вы!
+	Неужели из Дайвана?!».
+
+@@message{"target":"message"}
+	Человек интеллигентного вида,
+	в хорошо сшитом костюме, тянется
+	под пиджак за пистолетом… Но…
+
+@@message{"faceFile":"06_fa_ivan_5_1_2_1_0_0_0.png","label":"Иван","voiceFile":"ivan_0660.mp3","target":"message"}
+	«Заткнись».
+
+//;SE:顔面パンチ　グッシャ
+@@se{"id":"PUNCH_1","volume":1,"file":"SE_Action_0007.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":100,"systemAreaVisible":false}
+@@wait{"time":50,"force":false}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":100,"systemAreaVisible":false}
+@@screeneffect{"type":"star","y":12,"time":150,"x":12}
+@@soundfade{"time":1000,"volume":0,"target":"PUNCH_1"}
+@@message{"faceFile":"","label":"Майерс","voiceFile":"","target":"message"}
+	«Гх… Пха-а!..»
+
+//;SE:ぶっ倒れ
+
+@@se{"id":"Taoreru_1","volume":1,"file":"SE_Action_0021.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":12,"time":250,"x":12}
+@@soundfade{"time":500,"volume":0,"target":"Taoreru_1"}
+	Они оставили яхту в кубинском
+	порту Гуантанамо и,
+
+@@message{"target":"message"}
+	приехав сюда из далёкого Дайвана, штат
+	Нью-Джерси, немедля поспешили к цели.
+
+@@message{"target":"message"}
+	Лечебница Святого Христофора.
+
+@@message{"target":"message"}
+	Курорт, где лечатся или доживают
+	свой век богатые старики
+	из Америки, Северной и Южной.
+
+@@message{"target":"message"}
+	Лукино, Иван и старый
+	Веспуччи вошли туда и в одном
+	из корпусов увидели бандитов…
+
+@@message{"target":"message"}
+	Заткнули их кулаками, даже не доставая
+	пистолетов… И поняли, что их короткое
+	путешествие было не напрасным.
+
+@@message{"faceFile":"04_fa_luchino_4_1_1_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0810.mp3","target":"message"}
+	«Вы, как всегда, правы,
+	консильери. Похоже, в яблочко».
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0103.mp3","target":"message"}
+	«…Хм. Любая игра… вот так
+	и кончается. Раз — и всё. Эй, Иван».
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0104.mp3","target":"message"}
+	«Этот очкарик… А, очки уже вдребезги.
+	По роже вижу, это и есть Майерс.
+	У меня к нему ещё есть разговор, не убей».
+
+@@message{"faceFile":"06_fa_ivan_4_1_1_4_7_0_0.png","label":"Иван","voiceFile":"ivan_0661.mp3","target":"message"}
+	«М? Вот этот? Тьфу, а я его
+	с одного удара раздавил».
+
+@@message{"target":"message"}
+	Других бандитов в корпусе не нашлось.
+	Не ждали, видно, что их вычислят.
+	Охрана никудышная и ленивая.
+
+@@message{"target":"message"}
+	Драка, а вернее, избиение кончилось
+	мгновенно… Но на шум из палат
+	выглядывают старики, те, кто ещё ходит…
+
+@@message{"target":"message"}
+	Врачи и монахини, которые тут
+	вместо сестёр, в растерянности
+	смотрят на мафиози из CR:5.
+
+@@message{"target":"message"}
+	Вперёд выходит Веспуччи.
+
+@@message{"faceFile":"35_fa_vesp_0_1_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0105.mp3","target":"message"}
+	«Простите. Всё хорошо. Ничего
+	не случилось. Извините за шум!
+	Мы приехали навестить старого друга».
+
+@@message{"target":"message"}
+	Сперва старый Веспуччи
+	говорит по-английски.
+
+@@message{"target":"message"}
+	Потом то же самое
+	по-итальянски, по-испански…
+	и напоследок ещё и по-французски.
+
+@@message{"target":"message"}
+	Нескольким врачам он что-то
+	объясняет на французском…
+
+@@message{"target":"message"}
+	Те, поначалу перепуганные,
+	заметно успокаиваются
+	и смотрят на Лукино и Ивана.
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0106.mp3","target":"message"}
+	«Фух… Сказал, что мы навещаем больного.
+	И что на нас ни с того ни с сего
+	набросились, а мы сами в растерянности».
+
+@@message{"faceFile":"04_fa_luchino_2_1_2_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0811.mp3","target":"message"}
+	«…Великолепно. Снимаю шляпу».
+
+@@message{"faceFile":"06_fa_ivan_3_1_0_1_8_1_0.png","label":"Иван","voiceFile":"ivan_0662.mp3","target":"message"}
+	«Обалдеть… Дед, ты и по-французски
+	можешь? С такой-то рожей?»
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0107.mp3","target":"message"}
+	«А рожа тут при чём? При чём тут рожа?.. Хм.
+	Мне в своё время с кем только не приходилось
+	иметь дело, не то что вам теперь…»
+
+@@message{"faceFile":"35_fa_vesp_0_0_1_0_0.png","label":"Веспуччи","voiceFile":"vesp_0108.mp3","target":"message"}
+	«Козимо и Тонио поначалу
+	и по-английски-то не говорили. Чёрт,
+	как вспомнишь… Ну да старое это дело».
+
+@@message{"target":"message"}
+	Старый Веспуччи тяжело вздыхает.
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0109.mp3","target":"message"}
+	«Я спросил у врача. Дальше по коридору,
+	самая последняя палата…»
+
+@@message{"faceFile":"04_fa_luchino_5_1_5_0_0_1_0_0.png","label":"Лукино","voiceFile":"luchino_0812.mp3","target":"message"}
+	«…! Так, значит, он и вправду…»
+
+@@message{"target":"message"}
+	«Идём». Старый Веспуччи поводит
+	плечами и шагает вперёд… Лукино
+	и Иван секунду смотрят друг на друга.
+
+@@message{"faceFile":"06_fa_ivan_5_1_1_2_2_0_0.png","label":"Иван","voiceFile":"ivan_0663.mp3","target":"message"}
+	«Да ладно?.. Чёрт…»
+
+@@message{"faceFile":"04_fa_luchino_2_1_4_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0813.mp3","target":"message"}
+	«Главный враг CR:5, наша худшая язва… и вдруг вот
+	так просто. Невольно думаешь, не ловушка ли?..»
+
+@@message{"faceFile":"06_fa_ivan_4_1_1_3_1_0_0.png","label":"Иван","voiceFile":"ivan_0664.mp3","target":"message"}
+	«Или же… Не, ничего».
+
+@@se{"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0058.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":2500,"volume":0,"target":"FukusuStep1"}
+	Двое мафиози идут
+	по коридору за стариком,
+	за его необъятной спиной. И вот…
+
+@@message{"target":"message"}
+	В самом конце, у двери получше прочих,
+	они останавливаются. Переглядываются…
+	и тихо достают пистолеты.
+
+//;SE:ドアを開く　ドアのベルが　チリンチリン
+
+@@se{"id":"Door_Open1","volume":1,"file":"SE_A6_22582.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf02_horizontal01.png","reverse":false}
+@@soundfade{"time":1500,"volume":0,"target":"Door_Open1"}
+	Иван медленно открывает дверь…
+
+@@message{"target":"message"}
+	Ни движения, ни звука, ничего.
+	Первым, кивнув, с оружием
+	наготове входит Лукино.
+
+@@message{"target":"message"}
+	За ним Иван и Веспуччи…
+
+//;背景　病室　～明るい洋風の部屋でも　日中
+
+@@image{"y":-14,"file":"BG10_46_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	Это не столько палата, сколько
+	опрятная спальня. На окнах сетки
+	от москитов, веет свежий ветерок…
+
+//;SE:板張りを歩く革靴
+
+@@message{"target":"message"}
+	В глубине стоит большая кровать за
+	кружевным пологом. На ней кто-то лежит.
+
+@@message{"faceFile":"06_fa_ivan_2_1_4_0_0_0_0_0.png","label":"Иван","voiceFile":"ivan_0665.mp3","target":"message"}
+	«…!»
+
+@@message{"target":"message"}
+	Держа перед собой сорок
+	пятый, Иван подходит…
+	и свободной рукой отводит полог.
+
+@@soundfade{"time":1500,"volume":0}
+//;SE:カーテンレールすべる　シャアアア
+//;SE:酸素カップ　空気の漏れる音　シュウウウ……
+@@se{"id":"CURTAIN_1","volume":1,"file":"SE_Facilities_0009.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf02_horizontal02_blow.png","reverse":false}
+@@soundfade{"time":1000,"volume":0,"target":"CURTAIN_1"}
+	За ним они видят…
+
+//;↓半身不随の、すっかりやつれた仇敵を発見……
+@@message{"faceFile":"06_fa_ivan_3_1_6_0_1_1_0.png","label":"Иван","voiceFile":"ivan_0666.mp3","target":"message"}
+	«…А?.. Ч-что?.. Эй… Это что ж такое?!».
+
+@@message{"faceFile":"04_fa_luchino_3_1_0_2_1_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0814.mp3","target":"message"}
+	«…! Не может быть… А-ах!.. Боже… ты мой…»
+
+//;↓この人だけ、驚きというより、明日は我が身と思い知る……
+@@message{"faceFile":"35_fa_vesp_0_0_1_1_1.png","label":"Веспуччи","voiceFile":"vesp_0110.mp3","target":"message"}
+	«…Чёрт… До чего же… дошёл…»
+
+//;シーン切り替え
+// →[as03_giulio_024:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

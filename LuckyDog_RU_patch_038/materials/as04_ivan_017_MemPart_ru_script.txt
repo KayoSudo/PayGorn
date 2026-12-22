@@ -1,0 +1,81 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+// ▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@image{"file":"bad_ev108_as04_ivan_017_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//06_fa_ivan_4_1_3_1_1_1_1.png
+@@message{"label":"Иван","voiceFile":"ivan_0791.mp3","target":"message"}
+	«Ф-ф… А, развратник…
+	Не трогай так, это ж пошло…»
+
+//01_fa_gian_3_1_0_2_0_0_1.png
+@@message{"label":"Джан","voiceFile":"gian_4135.mp3","target":"message"}
+	«Можешь говорить что угодно.
+	Сам-то вон уже весь мокрый, Иван…»
+
+@@se{"playCount":0,"ambient":false,"id":"Sigoku_1","volume":1,"file":"SE_Eros_0032.mp3"}
+	Нахально ухмыляясь, дрочим друг другу
+	и делаем вид, что другому приятнее.
+	А когда невмоготу, целуемся.
+
+@@image{"file":"bad_ev108_as04_ivan_017_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//01_fa_gian_3_1_3_2_1_1_1.png
+@@message{"label":"Джан","voiceFile":"gian_4136.mp3","target":"message"}
+	«М-м… Вот это рука набита…»
+
+//06_fa_ivan_2_1_5_4_2_1_0_1.png
+@@message{"label":"Иван","voiceFile":"ivan_0792.mp3","target":"message"}
+	«У тебя… не хуже… Кх…»
+
+//01_fa_gian_3_1_5_1_3_1_1.png
+@@message{"label":"Джан","voiceFile":"gian_4137.mp3","target":"message"}
+	«М… М-м, щас… кончу!.. …»
+
+@@soundfade{"time":1000,"volume":0,"target":"Sigoku_1"}
+//06_fa_ivan_3_1_3_3_1_1_1.png
+@@message{"label":"Иван","voiceFile":"ivan_0793.mp3","target":"message"}
+	«Так тебе и на… А, а-ах!..»
+
+@@layervisible{"visible":false,"id":"message"}
+@@colorflush{"color":4009754623,"time":100,"postTime":250,"preTime":150}
+@@wait{"force":false,"time":200}
+@@colorflush{"color":4009754623,"time":100,"postTime":500,"preTime":150}
+@@se{"playCount":0,"ambient":false,"id":"DASU_1","volume":1,"file":"SE_Eros_0024.mp3"}
+@@image{"file":"bad_ev108_as04_ivan_017_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@wait{"force":false,"time":2000}
+@@soundfade{"time":2500,"volume":0,"target":"DASU_1"}
+@@se{"playCount":0,"ambient":false,"id":"KISS_2","volume":1,"file":"SE_Eros_0007.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":1000,"volume":0,"target":"KISS_2"}
+@@soundfade{"time":500,"volume":0,"target":"DASU_1"}
+	Высовываю язык, и Иван его лижет. Ещё
+	немного дурачимся, сплетаясь языками.
+
+@@soundfade{"time":500,"volume":0,"target":"KISS_2"}
+// ▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

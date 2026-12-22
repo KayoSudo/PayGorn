@@ -1,0 +1,363 @@
+//シーンID[ as04_ivan_037 ]
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;決闘
+
+@@se{"playCount":0,"ambient":true,"id":"Wind_1","volume":0,"file":"SE_x_strongWind.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Wave_1","volume":0,"file":"SE_A3_05045.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"Wind_1"}
+@@soundfade{"time":1500,"volume":0.5,"target":"Wave_1"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG03_03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@message{"target":"message"}
+	Порт Рокфорт, девятый причал.
+	Ледяной ветер, летят брызги.
+
+@@message{"target":"message"}
+	Перед причалом останавливается
+	белоснежный «Мерседес».
+
+@@soundfade{"time":1500,"volume":0.25,"target":"Wind_1"}
+@@soundfade{"time":1500,"volume":0.25,"target":"Wave_1"}
+@@message{"faceFile":"06_fa_ivan_2_1_0_0_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0851.mp3","target":"message"}
+	«Нет, всё-таки пойду я!..»
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_0_0.png","label":"Джан","voiceFile":"gian_4258.mp3","target":"message"}
+	«Увяжешься за мной — не прощу.
+	Это приказ капо, понял?»
+
+@@message{"faceFile":"06_fa_ivan_2_1_5_0_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0852.mp3","target":"message"}
+	«Да класть я хотел!»
+
+@@message{"faceFile":"01_fa_gian_1_1_0_1_0_0_0.png","label":"Джан","voiceFile":"gian_4259.mp3","target":"message"}
+	«Вот пристал. Хочешь, чтоб я с тобой
+	больше никаких пошлостей не вытворял?..»
+
+//;怒って心配
+@@message{"faceFile":"06_fa_ivan_3_1_1_1_3_1_0.png","label":"Иван","voiceFile":"ivan_0853.mp3","target":"message"}
+	«Хорош шуточки шутить!!»
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_0_0_0.png","label":"Джан","voiceFile":"gian_4260.mp3","target":"message"}
+	«Да я и сам зря помирать не собираюсь…
+	Одолжу у тебя вот это. Потом верну».
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Pistol_ToHave","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Беру любимый пистолет Ивана,
+	«кольт» сорок пятого калибра. Блестит
+	никелем, серебряный: «Иван Спешл».
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Pistol_ToHave"}
+	Армейский пистолет, пулей
+	из него и слона уложить можно.
+	Если попадёшь, конечно.
+
+@@message{"faceFile":"01_fa_gian_1_1_1_1_0_0_0.png","label":"Джан","voiceFile":"gian_4261.mp3","target":"message"}
+	«Я пошёл».
+
+@@message{"faceFile":"06_fa_ivan_3_1_4_0_3_1_0.png","label":"Иван","voiceFile":"ivan_0854.mp3","target":"message"}
+	«Эй… Чёрт! Джан!..»
+
+@@message{"target":"message"}
+	Закрывая дверь, я до последнего
+	смотрю Ивану в глаза.
+
+@@message{"target":"message"}
+	И он смотрит на меня,
+	не в силах ничего сказать.
+
+@@soundfade{"volume":0,"time":2500}
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0027.mp3"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Поворачиваюсь к нему спиной и иду.
+
+@@soundfade{"time":1500,"volume":0,"target":"GianStep1"}
+	Это мой мужской долг…
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@soundfade{"volume":0,"time":0}
+//;埠頭の先
+
+@@image{"file":"BG03_09_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+	Конец причала,
+	где беснуются ветер и волны.
+
+@@message{"target":"message"}
+	Росси стоит там чёрной тенью.
+	Не знаю, давно ли.
+
+@@message{"target":"message"}
+	Останавливаюсь ярдах в пяти от него.
+	Мы стоим лицом к лицу.
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"Росси","voiceFile":"rossi_0082.mp3","target":"message"}
+	«Прости, что так вышло».
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_4_0_0_0.png","label":"Джан","voiceFile":"gian_4262.mp3","target":"message"}
+	«…»
+
+@@message{"faceFile":"41_fa_rossi_0_3_2_0_0.png","label":"Росси","voiceFile":"rossi_0083.mp3","target":"message"}
+	«Мой конец решит сын Алессандро
+	и Джельсомины. Это честь для меня…»
+
+@@message{"faceFile":"01_fa_gian_2_1_3_2_2_0_0.png","label":"Джан","voiceFile":"gian_4263.mp3","target":"message"}
+	«…?»
+
+@@message{"target":"message"}
+	Ничего не понимаю.
+
+@@message{"faceFile":"01_fa_gian_2_1_10_2_2_0_0.png","label":"Джан","voiceFile":"gian_4264.mp3","target":"message"}
+	«Джельсомина?.. Это ещё кто?»
+
+@@message{"target":"message"}
+	Росси только улыбается.
+	Объяснять он, похоже, не собирается.
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"Росси","voiceFile":"rossi_0084.mp3","target":"message"}
+	«Доставай первым.
+	Выстрелишь ты — выстрелю и я».
+
+@@message{"target":"message"}
+	Чёрт… До чего же спокоен.
+
+@@message{"target":"message"}
+	А если по-честному,
+	шансов у меня никаких.
+
+@@message{"target":"message"}
+	Не буду мелочиться и говорить
+	про девяносто девять
+	процентов. Без вариантов.
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_GunSetUP","volume":1,"file":"SE_Weapon_0041.mp3"}
+	И всё же «кольт» Ивана будто придаёт
+	мне сил. Спокойно оттягиваю затвор
+	и досылаю в ствол первый патрон.
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_GunSetUP"}
+@@message{"target":"message"}
+	Локти прижать, не напрягаться.
+	Вспоминаю, чему меня когда-то
+	учили, и поднимаю пистолет.
+
+@@message{"target":"message"}
+	Росси далеко. Всего-то пять ярдов…
+	А кажется, будто до Луны.
+
+@@soundfade{"time":1000,"volume":0.85,"target":"Wind_1"}
+	Да ещё этот бешеный ветер…
+
+@@message{"target":"message"}
+	Так вот она, смерть…
+
+@@message{"target":"message"}
+	Мафиози от неё никуда не деться.
+	Так вот она какая…
+
+@@message{"target":"message"}
+	Дышу медленно, чтобы
+	напряжение меня не раздавило,
+	и навожу ствол на грудь Росси.
+
+@@message{"target":"message"}
+	А, вот оно что. Я же сейчас
+	целюсь в самого себя…
+
+@@soundfade{"time":1000,"volume":0.5,"target":"Wind_1"}
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_0_0.png","label":"Джан","voiceFile":"gian_4265.mp3","target":"message"}
+	«Начали!»
+
+@@message{"target":"message"}
+	Тяну палец на себя… Щелчок:
+	пружина дошла до предела…
+	И с лязгом падает курок.
+
+@@message{"target":"message"}
+	Порох вспыхивает за один
+	миг, удар — и пуля уходит.
+
+//;ＳＥ　コルトのどきゅーんに重ねて、ロッシの銃もどきゅん
+@@message{"target":"message"}
+	И почти сразу изрыгает огонь ствол Росси!
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Pistol1","volume":1,"file":"SE_Weapon_0001.mp3"}
+@@colorflush{"color":-83886081,"time":50,"postTime":50,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"Rossi_Pistol1","volume":1,"file":"SE_Weapon_0032.mp3"}
+@@wait{"force":false,"time":50}
+//ロッシは微動だにしない、外れた──？
+@@se{"playCount":0,"ambient":false,"id":"CHI_1","volume":1,"file":"SE_ld1_00083.mp3"}
+@@image{"file":"BG03_09_03.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"damage_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":14,"type":"shake2small","time":250,"x":16}
+//01_fa_gian_3_1_6_0_5_1_0.png
+@@soundfade{"time":1000,"volume":0,"target":"Wind_1"}
+@@soundfade{"time":1000,"volume":0,"target":"Wave_1"}
+@@message{"label":"Джан","voiceFile":"gian_4266.mp3","target":"message"}
+	«Гха!!..»
+
+@@sestop{}
+//　ドキドキ
+@@effect{"wait":false,"patterns":[{"params":{"playCount":0,"ambient":false,"id":"","volume":1,"file":"SE_Medical_0003_b01.mp3"},"pattern":"se"},{"time":125,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1.25,0]},"pattern":"colorMatrix"},{"time":750,"params":{"reverse":true,"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1.25,0]},"pattern":"colorMatrix"},{"time":750,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0.75,0]},"pattern":"colorMatrix"},{"time":125,"params":{"reverse":true,"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0.75,0]},"pattern":"colorMatrix"}],"id":"UC_HaertFullDeath","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"EFF1"}
+//
+@@soundfade{"time":500,"volume":0,"target":"Gian_Pistol1"}
+@@soundfade{"time":500,"volume":0,"target":"Rossi_Pistol1"}
+@@soundfade{"time":500,"volume":0,"target":"CHI_1"}
+	Чудовищным ударом меня
+	выгибает и отбрасывает назад.
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Down1","volume":1,"file":"SE_LF_0014.mp3"}
+@@message{"target":"message"}
+	Будто копьё римлянина со страшной
+	силой пронеслось у самого
+	лица, обжигая его на лету.
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Down1"}
+@@message{"target":"message"}
+	Перед глазами брызжет моя собственная
+	кровь… От жара и удара всё белеет,
+	а палец сам жмёт на спуск второй раз.
+
+//;ＳＥ　コルトどきゅーん
+
+@@effect{"wait":true,"patterns":[{"params":{"playCount":0,"ambient":false,"file":"SE_rifle_slow.mp3","volume":1,"id":""},"pattern":"se"},{"ease":"Circular","easeType":"easeInOut","time":1250,"params":{"matrix":[8,0,0,0,0,0,8,0,0,0,0,0,8,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_Gian_LastShoot1","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+	Я не собирался стрелять.
+
+@@message{"target":"message"}
+	Но эта пуля идёт прямее и вернее первой…
+
+@@message{"target":"message"}
+	И точно входит Росси
+	в левую половину груди.
+
+@@effect{"wait":true,"patterns":[{"time":1500,"params":{"reverse":true,"matrix":[8,0,0,0,0,0,8,0,0,0,0,0,8,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_Gian_LastShoot2_rev","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+	Сорок пятый калибр приподнимает его
+	и швыряет назад, в бушующее море…
+
+@@effectcommand{"command":"commandStop","id":"UC_HaertFullDeath"}
+@@effectcommand{"command":"commandStop","id":"UC_Gian_LastShoot1"}
+@@effectcommand{"command":"commandStop","id":"UC_Gian_LastShoot2_rev"}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"target":"allImageLayer"}
+@@se{"playCount":0,"ambient":false,"id":"Rossi_TouchDown","volume":0,"file":"SE_Action_0002.mp3"}
+@@soundfade{"time":500,"volume":1,"target":"Rossi_TouchDown"}
+@@image{"file":"BG03_08_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@se{"playCount":0,"ambient":false,"id":"Gian_Down2","volume":1,"file":"SE_B3_13453_a.mp3"}
+@@message{"target":"message"}
+	Я лежу и краем глаза вижу всё это, как
+	в замедленной съёмке, будто не наяву…
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Down2"}
+@@soundfade{"time":500,"volume":0,"target":"Rossi_TouchDown"}
+	Я что… победил?..
+
+@@se{"playCount":0,"ambient":true,"id":"Wind_2","volume":0,"file":"SE_x_strongWind.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Wave_2","volume":0,"file":"SE_A3_05045.mp3"}
+@@soundfade{"time":1500,"volume":0.35,"target":"Wind_2"}
+@@soundfade{"time":1500,"volume":0.35,"target":"Wave_2"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"moonmask.png"}
+//
+//
+//
+@@se{"playCount":0,"ambient":false,"id":"IvanStep1","volume":0.8,"file":"SE_S181-43.mp3"}
+@@message{"faceFile":"06_fa_ivan_3_1_1_0_3_1_0.png","label":"Иван","voiceFile":"ivan_0855.mp3","target":"message"}
+	«Джан!!»
+
+@@soundfade{"time":500,"volume":0,"target":"IvanStep1"}
+@@se{"playCount":0,"ambient":false,"id":"Ivan_Squat_1","volume":1,"file":"SE_LF_0009.mp3"}
+@@message{"target":"message"}
+	Подбежав, Иван падает на колени
+	и заглядывает мне в лицо.
+
+@@soundfade{"time":500,"volume":0,"target":"Ivan_Squat_1"}
+@@message{"faceFile":"01_fa_gian_3_1_2_4_5_1_0.png","label":"Джан","voiceFile":"gian_4267.mp3","target":"message"}
+	«Больно-то как…»
+
+@@image{"file":"BG03_09_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"06_st_ivan_after_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+	Жар у виска спадает, и приходит
+	боль. Стон вышел довольно
+	бодрый, это я и сам слышу.
+
+@@message{"target":"message"}
+	Осторожно щупаю. Пуля, похоже,
+	чиркнула по виску, идёт кровь.
+	Но… это царапина. Живёхонек.
+
+@@message{"faceFile":"06_fa_ivan_4_1_0_0_6_1_0.png","label":"Иван","voiceFile":"ivan_0856.mp3","target":"message"}
+	«Ты больше нигде не ранен, Джан?!»
+
+@@message{"target":"message"}
+	Всё нормально, не делай такое
+	лицо, будто сейчас заревёшь.
+
+@@message{"faceFile":"01_fa_gian_3_1_5_2_5_1_0.png","label":"Джан","voiceFile":"gian_4268.mp3","target":"message"}
+	«Чёрт… Этот гад… нарочно промазал…»
+
+@@message{"target":"message"}
+	Смерть забрала с собой одного Росси.
+
+@@message{"target":"message"}
+	Вспоминаю глубокую чёрную бездну,
+	в которую заглянул на миг, и волосы
+	на всём теле чуть не встают дыбом.
+
+@@message{"faceFile":"06_fa_ivan_2_1_5_5_1_1_0_0.png","label":"Иван","voiceFile":"ivan_0857.mp3","target":"message"}
+	«Ты ж совсем чокнутый!..»
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_GetUp","volume":1,"file":"SE_LF_0009.mp3"}
+@@message{"target":"message"}
+	Убедившись, что я цел, Иван рывком
+	поднимает меня и прижимает к себе.
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_GetUp"}
+@@image{"file":"06_st_ivan_after_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_2_1_0_0_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0858.mp3","target":"message"}
+	«Джан! Джан! Сейчас в больницу
+	тебя отвезу, слышишь!..»
+
+@@message{"faceFile":"01_fa_gian_3_1_3_2_1_1_0.png","label":"Джан","voiceFile":"gian_4269.mp3","target":"message"}
+	«Ха-ха… Больно же, говорю…
+	Ах да, вот ещё что».
+
+@@image{"file":"06_st_ivan_after_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_4_1_0_0_1_1_0.png","label":"Иван","voiceFile":"ivan_0859.mp3","target":"message"}
+	«Чего?»
+
+@@message{"faceFile":"01_fa_gian_3_1_0_5_0_1_0.png","label":"Джан","voiceFile":"gian_4270.mp3","target":"message"}
+	«Вот, возвращаю. Спасибо».
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Pistol_HandOver","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@image{"file":"BG03_09_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Gian_Pistol_HandOver"}
+	И протягиваю Ивану ещё горячий «кольт».
+
+@@soundfade{"time":1500,"volume":0,"target":"Wind_2"}
+@@soundfade{"time":1500,"volume":0,"target":"Wave_2"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// →[as04_ivan_038:]
+// END

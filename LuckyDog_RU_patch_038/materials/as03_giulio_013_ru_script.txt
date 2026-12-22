@@ -1,0 +1,306 @@
+//シーンID[ as03_giulio_013 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;ＣＲ：５本部　幽閉状態にあるベルナルドとそのチーム
+//;背景は　ＣＲ：５本部の外観から？　その場合　日中から
+//;背景　ＣＲ：５本部　ベルナルドの電話部屋　あるいは会議室
+//;演出　～いつもの電話のベル、作業音は無し
+
+@@image{"y":-14,"file":"BG10_01_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@sound{"file":"BGM_03.mp3","volume":1}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG10_06_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"target":"message"}
+	В самой глубине штаба
+	CR:5 есть особое место.
+
+@@message{"target":"message"}
+	Сюда подведено несколько
+	телефонных линий, здесь стоят
+	аппараты и всевозможная техника…
+
+@@message{"target":"message"}
+	Трон из проводов и электричества,
+	кабинет первого капо Бернардо.
+
+@@message{"target":"message"}
+	Обычно тут круглые сутки
+	звонят телефоны, а Бернардо
+	и его люди отвечают.
+
+@@message{"target":"message"}
+	Это командный пункт CR:5.
+
+@@message{"target":"message"}
+	И сейчас в нём… стоит мёртвая тишина.
+	Курить здесь запрещено, и пахнет
+	проводами и резиновой изоляцией.
+
+//;SE:電話のベル　４回ほど　とる
+
+@@se{"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"id":"Juwaki1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki1"}
+	Звонит один телефон. Человек
+	снимает трубку, коротко говорит…
+	и с записью на дощечке идёт к трону.
+
+//;↓普通の部下はコマンダンテではなく、隊長・副隊長で
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«Командир… Это заместитель, из города.
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	Он встретился с синьором
+	Беретто в камере при участке.
+	Остаётся при нём как защитник».
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0801.mp3","target":"message"}
+	«Понял… Он наверняка догадывается,
+	что штаб прослушивают, и лишнего не сказал…»
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«Да. И всё же… со слов синьора Беретто,
+	попался, мол, только он, старый дурак,
+	да ещё и мотоцикл у него угнали».
+
+@@message{"target":"message"}
+	Услышав это, Бернардо ставит локти
+	на стол, прячет лоб в сцепленные руки
+	и облегчённо, почти со вздохом говорит:
+
+@@message{"faceFile":"03_fa_bernardo_4_1_2_3_1_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0802.mp3","target":"message"}
+	«Он помог им… уйти. Синьору Беретто впору
+	выписать внеочередную премию. Осталось…»
+
+@@message{"faceFile":"03_fa_bernardo_4_1_0_4_4_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0803.mp3","target":"message"}
+	«…чтобы Джан и Джулио были целы. Чёрт… Кто бы
+	мог подумать, что я, оставленный за старшего, буду
+	сидеть в осаде у какой-то мелкой сошки из Бюро».
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо B","voiceFile":"","target":"message"}
+	«От советника Алессандро по-прежнему
+	ничего. Приедь он сюда, снаружи был
+	бы скандал с полицией, но и этого нет…»
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"Бернардо","voiceFile":"bernardo_0804.mp3","target":"message"}
+	«Папаша так просто не дастся. Вероятно, его где-то
+	задержали власти. Хоть бы какая-то весточка…»
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«А капо… Джанкарло и остальные
+	станут звонить сюда? Даже если они
+	добрались до безопасного места…»
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«…линию прослушают
+	и поймут, где они…»
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0805.mp3","target":"message"}
+	«Не думаю, что они настолько беспечны… Но и
+	убедиться, что Джан цел, мне тоже нужно. Эх…»
+
+@@se{"id":"SUWARU_1","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"SUWARU_1"}
+	Бернардо снимает очки, глубже
+	оседает в кресле и закрывает
+	глаза большой ладонью.
+
+@@message{"target":"message"}
+	И говорит, словно предупреждая,
+	что сейчас будет болтать попусту:
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_3_1_0_0_1.png","label":"Бернардо","voiceFile":"bernardo_0806.mp3","target":"message"}
+	«Вот изобретут когда-нибудь радиотелефон, который
+	можно носить с собой, и таких тревог уже не будет…»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_0_2_0_0_1.png","label":"Бернардо","voiceFile":"bernardo_0807.mp3","target":"message"}
+	«Хотя и его, наверное, научатся прослушивать…»
+
+@@message{"target":"message"}
+	Бернардо умолкает, и на комнату ложится
+	тяжёлая тишина… Один из подчинённых
+	наливает в чашку ещё горячий кофе…
+
+@@message{"target":"message"}
+	…придвигает её командиру и говорит:
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо B","voiceFile":"","target":"message"}
+	«А против нас сейчас… только Бюро?»
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"Бернардо","voiceFile":"bernardo_0808.mp3","target":"message"}
+	«Нет, вряд ли… По словам синьора Беретто,
+	в порту на Джана напала не полиция».
+
+@@message{"faceFile":"03_fa_bernardo_1_1_2_0_1.png","label":"Бернардо","voiceFile":"bernardo_0809.mp3","target":"message"}
+	«Кто-то купил людей в Бюро и хочет уничтожить и
+	нас, CR:5, и дом Бондоне… Нас обоих чуть было не…»
+
+@@message{"target":"message"}
+	И тут Бернардо чувствует, что в его
+	словах, в его рассуждениях где-то
+	спрятана ошибка. Он замолкает.
+
+@@message{"target":"message"}
+	Противник влиятельный… По крайней
+	мере, это не почерк GD. А враги внутри
+	Союза действовали бы куда подлее.
+
+@@message{"target":"message"}
+	Нынешний враг… хорошо
+	подготовлен, но при этом…
+
+@@message{"target":"message"}
+	Да. В его плане есть дыры,
+	что-то нелепое… Правда, этот
+	растяпа и держит нас в осаде.
+
+//;SE:電話のベル
+
+@@se{"id":"Phone_Bell2","volume":1,"file":"SE_Electric_0013.mp3","ambient":true,"playCount":0}
+@@image{"y":-14,"file":"BG10_06_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+	Снова звонит телефон.
+	Один из тех, на которые звонят
+	из города по обычной линии.
+
+@@message{"target":"message"}
+	Он всё не умолкает, и взгляды
+	всех прикованы к нему.
+
+//;SE:受話器を取る
+
+@@soundfade{"time":250,"volume":0,"target":"Phone_Bell2"}
+@@se{"id":"Juwaki2","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_06_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki2"}
+	Один из подчинённых снимает
+	трубку, обменивается парой слов.
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«Командир… Это чистильщик».
+
+@@message{"faceFile":"03_fa_bernardo_3_1_1_1_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0810.mp3","target":"message"}
+	«Что? Рагтриф?..»
+
+@@message{"target":"message"}
+	Чистильщик. Рагтриф. Держит
+	компанию по уборке и в одиночку
+	берёт на себя всю «уборку» для CR:5.
+
+@@message{"target":"message"}
+	Знает ли Рагтриф, что мы окружены и
+	что все линии открыто слушают? Подумав
+	несколько секунд, Бернардо берёт трубку.
+
+@@soundfade{"time":1000,"volume":0}
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0811.mp3","target":"message"}
+	«Это я…»
+
+@@message{"target":"message"}
+	Бернардо отвечает короче,
+	чем всегда. Поймёт ли Рагтриф?..
+	Но из трубки доносится:
+
+//;↓ラグトリフは電話の向こう　～今回の事態・盗聴に気づいています　能天気
+//42_fa_rag_0_0_1_1_0_0.png
+@@message{"faceFile":"","label":"Рагтриф","voiceFile":"rag_0123_phone.mp3","target":"message"}
+	«Алло-алло? Вы уж простите,
+	но сегодня мы к вам никак».
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_4_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0812.mp3","target":"message"}
+	«Раг?..»
+
+//42_fa_rag_0_6_1_1_0_0.png
+@@message{"faceFile":"","label":"Рагтриф","voiceFile":"rag_0124_phone.mp3","target":"message"}
+	«Нет, это клининговая компания „Любовь и мир“.
+	Сегодня у вас по графику чистка труб, верно?
+	Новенькие, Ив и Коберн, тоже собирались…»
+
+//42_fa_rag_0_6_0_1_0_0.png
+@@message{"faceFile":"","label":"Рагтриф","voiceFile":"rag_0125_phone.mp3","target":"message"}
+	«Но тут, понимаете, срочная работа подвалила».
+
+@@message{"target":"message"}
+	Что-то не так. Это не обычный Рагтриф…
+	Такой беззаботный, будто чего-то
+	нанюхался. Значит, Раг всё понял.
+
+@@message{"target":"message"}
+	Бернардо отвечает молчанием.
+
+//;↓車ばっかり　がポイント
+//42_fa_rag_0_6_1_5_0_0.png
+@@message{"faceFile":"","label":"Рагтриф","voiceFile":"rag_0126_phone.mp3","target":"message"}
+	«Говорят, на западном шоссе авария.
+	Попросили там прибраться. Ох, и машин!
+	Несколько штук, и все в хлам. Да-а».
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0813.mp3","target":"message"}
+	«…Вот как. Что ж, раз работа
+	срочная, ничего не поделаешь».
+
+//42_fa_rag_0_6_0_1_0_0.png
+@@message{"faceFile":"","label":"Рагтриф","voiceFile":"rag_0127_phone.mp3","target":"message"}
+	«Как управимся, сразу к вам.
+	Ага, спасибо. Ну, пока…»
+
+//;SE:受話器を置く
+@@se{"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":1000,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_Oku1"}
+@@message{"faceFile":"03_fa_bernardo_4_1_2_3_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0814.mp3","target":"message"}
+	«Хорошо, когда есть друзья. Джан и Джулио, по всей
+	видимости… прорвали засаду и ушли целыми».
+
+@@message{"target":"message"}
+	По комнате пробегает радостный гул.
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"Бернардо","voiceFile":"bernardo_0815.mp3","target":"message"}
+	«Чёрт, отсюда я сейчас ничем не могу
+	им помочь… Что из города, от Занелли?»
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«Оттуда пока ничего».
+
+@@message{"target":"message"}
+	«Вот как», — отвечает Бернардо
+	и смотрит в высокий потолок полутёмной
+	комнаты… Слишком мало сведений.
+
+@@message{"target":"message"}
+	Но их капо, Джан, скорее всего, цел…
+
+@@message{"target":"message"}
+	И с ним лучший телохранитель на свете.
+	Бернардо перебирает в уме карты,
+	которых никто не видит…
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_3_5_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0816.mp3","target":"message"}
+	«Хорошо, что хоть я не уехал в отпуск».
+
+@@message{"target":"message"}
+	Он говорит это с горькой усмешкой.
+
+@@message{"target":"message"}
+	Простые солдаты не решаются
+	ответить… И комнату снова
+	заполняет тяжёлая тишина.
+
+//;シーン切り替え
+// →[as03_giulio_014:]
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

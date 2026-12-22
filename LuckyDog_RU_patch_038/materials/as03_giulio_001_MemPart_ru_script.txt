@@ -1,0 +1,340 @@
+//回想パート
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"type":"and","query":[{"value":1,"exp":"==","name":"StandardPlay"}]}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":1,"file":"BGM_12.mp3"}
+@@endif
+//△△△△△
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_LF_0010.mp3","id":"ElosSound01"}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@image{"y":-14,"file":"bad_ev110_as03_giulio_001_02.png","target":"image1","flipX":false}
+@@alphamask{"duration":1000,"systemAreaVisible":false,"pattern":"amf03_slant02_rt.png","reverse":true}
+@@message{"target":"message","label":"Джан","voiceFile":"gian_3716.mp3"}
+	«М-м… А… Хорошо…»
+
+@@soundfade{"volume":0,"target":"ElosSound01","time":500}
+@@message{"target":"message","label":"Джулио","voiceFile":"giulio_0476.mp3"}
+	«Джан…»
+
+//;SE:ベッドのきしみ、デカい高級ベッド　ふかふか
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Apparel_0006.mp3","id":"Bed_1"}
+	Лежу как труп… на кровати,
+	здоровенной, что твой дорогой
+	автомобиль или портовая баржа.
+
+@@message{"target":"message"}
+	Уткнулся лицом в подушку и сдерживаю
+	дыхание, чтобы не срывалось.
+
+@@soundfade{"volume":0,"target":"Bed_1","time":500}
+	Разумеется, я голый.
+	Это так же само собой, как то,
+	что Джордж Вашингтон мужчина.
+
+@@message{"target":"message"}
+	Всё тело липкое от пота и от того,
+	чем мы тут занимались…
+
+//;SE:ベッドきしみ
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_LF_0009.mp3","id":"Bed_2"}
+	Вот в таком я виде. За спиной, где мне
+	не видно, на кровать забирается мужчина
+	и нависает надо мной. Я это чувствую.
+
+@@soundfade{"volume":0,"target":"Bed_2","time":500}
+@@message{"target":"message","label":"Джан","voiceFile":"gian_3717.mp3"}
+	«У… м-м… А-ах… а…»
+
+@@message{"target":"message"}
+	Его рука скользит по моей спине…
+
+@@message{"target":"message"}
+	и ниже. Одно это прикосновение, а по
+	хребту бежит такая дрожь, будто он уже во
+	мне, и вырывается какой-то чудной стон.
+
+@@image{"y":-14,"file":"bad_ev110_as03_giulio_001_01.png","target":"image1","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"target":"message","label":"Джан","voiceFile":"gian_3718.mp3"}
+	«Ха… а… Джулио, ты… как хочешь?..»
+
+@@message{"target":"message","label":"Джулио","voiceFile":"giulio_0477.mp3"}
+	«Вот так… хорошо. Не двигайтесь…»
+
+@@message{"target":"message"}
+	Я его не вижу, и оттого ласки и голос —
+	рука Джулио, его голос — отдаются
+	где-то совсем глубоко в голове…
+
+@@message{"target":"message"}
+	Я совсем беззащитен и не вижу,
+	кто со мной. Но даже эта тревога только
+	украшает удовольствие… Ах, Джулио…
+
+//;↓吐息のあと、愛撫キス風で……
+@@message{"target":"message","label":"Джулио","voiceFile":"giulio_0478.mp3"}
+	«Ха… а… м-м, ф-ф…»
+
+@@message{"target":"message","label":"Джан","voiceFile":"gian_3719.mp3"}
+	«У-у… м… Ха-а…»
+
+@@message{"target":"message"}
+	Я лежу, сплетя ноги, а он гладит меня
+	сзади. Потом его рука отстраняется и…
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Eros_0028.mp3","id":"YUBI_1"}
+@@image{"y":-14,"file":"bad_ev110_as03_giulio_001_02.png","target":"image1","flipX":false}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"target":"message","label":"Джан","voiceFile":"gian_3720.mp3"}
+	«…О-ох!.. Ха, а-ах…»
+
+@@message{"target":"message"}
+	…и уже без всяких обиняков его пальцы…
+
+@@message{"target":"message"}
+	…скользкие от масла, проникают в меня.
+
+@@message{"target":"message"}
+	Сперва осторожно, словно ищут
+	что-то, потом настойчивее, вглубь…
+	А ведь только что там был он сам…
+
+@@soundfade{"volume":0,"target":"YUBI_1","time":500}
+@@message{"target":"message","label":"Джан","voiceFile":"gian_3721.mp3"}
+	«М-м… у-у!..»
+
+@@message{"target":"message"}
+	По хребту идёт гул, бёдра
+	двигаются сами собой.
+
+@@message{"target":"message"}
+	Там ведь ничего, кроме наслаждения
+	и слабой боли… А я понимаю даже,
+	что пальцев два, средний и безымянный.
+
+//;SE:粘っこい愛撫
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Eros_0032.mp3","id":"YUBI_2"}
+@@soundfade{"volume":0,"target":"YUBI_2","time":1500}
+@@message{"target":"message","label":"Джан","voiceFile":"gian_3722.mp3"}
+	«Ха-а… а-ах… Хорошо… хорошо, у…»
+
+@@message{"target":"message","label":"Джулио","voiceFile":"giulio_0479.mp3"}
+	«Джан… Я… тоже…»
+
+@@soundfade{"volume":0,"target":"YUBI_2","time":0}
+//;SE:ベッドふわり体重移動
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_LF_0009.mp3","id":"Bed_3"}
+@@soundfade{"volume":0,"target":"Bed_3","time":1500}
+	Джулио жарко выдыхает у меня за спиной.
+
+@@message{"target":"message"}
+	Кровать прогибается под его весом,
+	и туда, где только что были пальцы,
+	упирается что-то ещё горячее…
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Eros_0034.mp3","id":"IRERU_1"}
+@@colorflush{"preTime":100,"time":100,"postTime":250,"color":-67108865}
+@@soundfade{"volume":0,"target":"IRERU_1","time":1500}
+@@message{"target":"message","label":"Джан","voiceFile":"gian_3723.mp3"}
+	«…У… м-м… Ха-а-а…»
+
+@@message{"target":"message"}
+	Твёрдое раскрывает меня и входит…
+	Сперва медленно, а потом, когда самое
+	трудное позади, разом, до самого конца.
+
+@@soundfade{"volume":0,"target":"Bed_3","time":0}
+@@soundfade{"volume":0,"target":"IRERU_1","time":0}
+@@image{"y":-14,"file":"bad_ev110_as03_giulio_001_01.png","target":"image1","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"target":"message","label":"Джан","voiceFile":"gian_3724.mp3"}
+	«А, у-у!.. Джулио, а, а…»
+
+@@message{"target":"message","label":"Джулио","voiceFile":"giulio_0480.mp3"}
+	«Горячо… как… У… ха-а-а…»
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Apparel_0006.mp3","id":"Bed_4"}
+@@soundfade{"volume":0,"target":"Bed_4","time":1500}
+	Войдя до упора, Джулио всем
+	телом ложится мне на спину,
+	лицом в волосы и шею.
+
+@@message{"target":"message"}
+	И какое-то время мучает меня
+	одной этой приятной тяжестью.
+
+//;SE:抽送　ギシギシじゃなく粘っこい（ベッドが上質）
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Eros_0032.mp3","id":"UGOKU_1"}
+@@screeneffect{"y":5,"type":"shake","time":250,"x":5}
+@@message{"target":"message","label":"Джулио","voiceFile":"giulio_0481.mp3"}
+	«М-м, н… Ха…»
+
+@@soundfade{"volume":0,"target":"Bed_4","time":0}
+@@message{"target":"message"}
+	Он целует мне волосы, уши,
+	шею и медленно двигает бёдрами.
+
+@@message{"target":"message"}
+	Каждое движение задевает
+	во мне что-то такое, отчего я…
+
+@@image{"y":-14,"file":"bad_ev110_as03_giulio_001_02.png","target":"image1","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"target":"message","label":"Джан","voiceFile":"gian_3725.mp3"}
+	«К-кх!.. У, у! Ха, ха-а…»
+
+@@message{"target":"message"}
+	Который это уже раз с тех пор, как мы
+	вошли в каюту и рухнули на кровать?
+	А у меня по-прежнему мутится в голове…
+
+@@message{"target":"message","label":"Джан","voiceFile":"gian_3726.mp3"}
+	«Ф-а, а!.. А… Хорошо… м-м…»
+
+@@message{"target":"message"}
+	Он уже не такой твёрдый, как в самый
+	первый раз, и так даже лучше… Будто
+	меня там ласкают изнутри… Пробирает.
+
+@@message{"target":"message","label":"Джан","voiceFile":"gian_3727.mp3"}
+	«Хорошо… а, ф-а, у!.. К… глубже…»
+
+@@message{"target":"message","label":"Джулио","voiceFile":"giulio_0482.mp3"}
+	«Джан… Джан… Ха, у…»
+
+@@message{"target":"message"}
+	Лежу ничком, меня берут сзади, любят,
+	целуют, а я ничего не делаю. Будто я
+	какая-то вещь для этого. И от этой мысли…
+
+@@message{"target":"message","label":"Джан","voiceFile":"gian_3728.mp3"}
+	«…К… у-у!.. Ха-а, ха, ха…»
+
+@@message{"target":"message"}
+	…от этой мысли внутри, где я весь
+	отдан ему, начинает жечь, как током…
+
+@@message{"target":"message"}
+	А то, что зажато между мной
+	и расстеленным полотенцем,
+	так и брошено без внимания…
+
+@@message{"target":"message","label":"Джан","voiceFile":"gian_3729.mp3"}
+	«Я… у… у! Сейчас…»
+
+@@message{"target":"message"}
+	Это уже не столько разрядка.
+
+@@message{"target":"message"}
+	Просто каждый раз, как Джулио
+	достаёт до глубины, из меня
+	будто что-то выталкивает.
+
+@@message{"target":"message"}
+	Стону от этого тягучего удовольствия,
+	голова вот-вот опустеет… А Джулио
+	прикусывает мне ухо и горячим голосом…
+
+@@soundfade{"volume":0,"target":"UGOKU_1","time":500}
+@@se{"ambient":true,"playCount":0,"volume":1,"file":"SE_Eros_0011.mp3","id":"UGOKU_2"}
+@@message{"target":"message","label":"Джулио","voiceFile":"giulio_0483.mp3"}
+	«Ха, ха!.. Джан… я уже!..»
+
+@@message{"target":"message","label":"Джан","voiceFile":"gian_3730.mp3"}
+	«М, у!.. М-м, и я… у, у-у!..»
+
+@@message{"target":"message"}
+	Он двигается всё быстрее, потом
+	вжимается до упора и замирает, вздрогнув.
+
+@@message{"target":"message"}
+	Я чувствую, как он весь
+	напрягся, твёрдый и горячий.
+
+@@message{"target":"message","label":"Джан","voiceFile":"gian_3731.mp3"}
+	«Ф… ф-а… а-а…»
+
+@@message{"target":"message"}
+	А я цепляюсь за кровать и подушку.
+
+@@soundfade{"volume":0,"target":"UGOKU_2","time":250}
+//;SE:射精演出
+@@colorflush{"preTime":150,"time":100,"postTime":250,"color":4127195135}
+@@wait{"time":200,"force":false}
+@@colorflush{"preTime":150,"time":100,"postTime":500,"color":4110417919}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Eros_0024.mp3","id":"DASU_1"}
+@@wait{"time":250,"force":false}
+@@message{"target":"message","label":"Джулио","voiceFile":"giulio_0484.mp3"}
+	«…К… у… Джан!.. А…»
+
+@@soundfade{"volume":0,"target":"DASU_1","time":500}
+@@message{"target":"message","label":"Джан","voiceFile":"gian_3732.mp3"}
+	«Ф-а! А-ах… Ха, ха… ха-а…»
+
+@@message{"target":"message"}
+	Внутри раз за разом что-то вспыхивает.
+	И каждый раз он напрягается
+	так, что мне почти больно…
+
+@@message{"target":"message","label":"Джулио","voiceFile":"giulio_0485.mp3"}
+	«Ха-а, ха… А-ах…»
+
+@@message{"target":"message","label":"Джан","voiceFile":"gian_3733.mp3"}
+	«Ах… Ну ты даёшь, ещё… К… у-у…»
+
+@@message{"target":"message"}
+	Дрожу весь, от копчика до макушки,
+	и чувствую, как у меня самого,
+	бесстыжего, всё ещё течёт и течёт…
+
+@@image{"y":-14,"file":"bad_ev110_as03_giulio_001_01.png","target":"image1","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"target":"message","label":"Джан","voiceFile":"gian_3734.mp3"}
+	«Ф… ф-а, а-а…»
+
+@@message{"target":"message","label":"Джулио","voiceFile":"giulio_0486.mp3"}
+	«Джан…»
+
+//;SE:キス一方的
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Eros_0006.mp3","id":"KISS_1"}
+	Не выходя из меня, Джулио целует
+	мне шею и без конца повторяет моё
+	имя, словно пёс поскуливает… А я…
+
+@@soundfade{"volume":0,"target":"KISS_1","time":500}
+	Из меня наконец уходят все силы,
+	и я утыкаюсь лицом в кровать.
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"type":"and","query":[{"value":1,"exp":"==","name":"StandardPlay"}]}
+//通常プレイ時の動作
+@@soundfade{"volume":0,"time":1500}
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1500}
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+@@endif
+//△△△△△
+
+//;Ｈシーン１回目　ここまで
+//;シーン切り替え
+// →[as03_giulio_002:]

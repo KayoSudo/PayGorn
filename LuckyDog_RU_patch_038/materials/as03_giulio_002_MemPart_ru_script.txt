@@ -1,0 +1,188 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad09.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@soundfade{"time":1500,"volume":0.15,"target":"SHOWER_1"}
+@@se{"playCount":0,"ambient":true,"id":"SHOWER_1","volume":0,"file":"SE_A5_14438_b.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//EV▼▼▼▼▼▼
+//;シャワールーム、立ちながら正面で抱き合う２人
+//;ジャンさんのほうが片足上げて、立ちながら挿入の形など
+@@image{"file":"bad_ev111_as03_giulio_002_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//01_fa_gian_2_4_10_3_6_1_1.png
+@@message{"label":"Джан","voiceFile":"gian_3742.mp3","target":"message"}
+	«Ф… М-м, у-у…»
+
+@@message{"target":"message"}
+	Поднимаю ногу, прижимаюсь
+	к крепкому животу Джулио…
+
+@@message{"target":"message"}
+	На ощупь, не глядя, придерживаю
+	его рукой и направляю… в себя.
+
+//05_fa_giulio_5_2_0_1_4_1_0_0_1.png
+@@message{"label":"Джулио","voiceFile":"giulio_0491.mp3","target":"message"}
+	«А… а… Уже… касаюсь… м-м…»
+
+//01_fa_gian_4_4_2_1_3_1_1_0.png
+@@message{"label":"Джан","voiceFile":"gian_3743.mp3","target":"message"}
+	«Ха… а-ах! Твёрдый… Ага… м-м, вот так…»
+
+//;演出　ここから挿入
+@@se{"playCount":0,"ambient":false,"id":"IRERU_1","volume":1,"file":"SE_Eros_0034.mp3"}
+//01_fa_gian_2_4_1_3_6_1_1.png
+@@message{"label":"Джан","voiceFile":"gian_3744.mp3","target":"message"}
+	«…! Ф… кха… А! А-ах!..»
+
+@@soundfade{"time":1500,"volume":0,"target":"IRERU_1"}
+@@message{"target":"message"}
+	От тёплой воды и ласк я совсем
+	размяк, и горячее… входит в меня.
+	Сам помогаю ему пальцами.
+
+//;演出　挿入
+//01_fa_gian_2_4_9_3_6_1_1.png
+@@message{"label":"Джан","voiceFile":"gian_3745.mp3","target":"message"}
+	«К-кх, у-у-у!.. У, туго…»
+
+//05_fa_giulio_2_2_1_0_2_1_0_1.png
+@@message{"label":"Джулио","voiceFile":"giulio_0492.mp3","target":"message"}
+	«Ха, а… Вам… не больно?..»
+
+//01_fa_gian_2_4_12_4_6_1_1.png
+@@message{"label":"Джан","voiceFile":"gian_3746.mp3","target":"message"}
+	«М-м… С ума сойти… твёрдый,
+	горячий… Хорошо… а, ха-а-а…»
+
+@@message{"target":"message"}
+	Под собственным весом съезжаю на него,
+	и он бьётся во мне в такт дыханию
+	Джулио… Без масла, почти силой…
+
+//01_fa_gian_4_4_4_1_3_1_1_0.png
+@@message{"label":"Джан","voiceFile":"gian_3747.mp3","target":"message"}
+	«А, а!.. Опять течёт… у-у-у…»
+
+@@message{"target":"message"}
+	От меня самого толку, как от тающей
+	во рту мармеладки, но каждый
+	толчок что-то из меня выжимает.
+
+//05_fa_giulio_5_2_1_1_4_1_0_0_1.png
+@@message{"label":"Джулио","voiceFile":"giulio_0493.mp3","target":"message"}
+	«Ха, ха… Если будет больно, скажите…»
+
+//01_fa_gian_3_4_4_2_7_1_1.png
+@@message{"label":"Джан","voiceFile":"gian_3748.mp3","target":"message"}
+	«М, м-у… Да нет, не то… Чёрт, это что-то…
+	Когда уже не стоит, оно даже…»
+
+//01_fa_gian_3_4_3_2_7_1_1.png
+@@message{"label":"Джан","voiceFile":"gian_3749.mp3","target":"message"}
+	«Обалдеть… Обалдеть как хорошо…
+	Течёт и течёт, не остановить…»
+
+@@message{"target":"message"}
+	Рассказываю вслух, до чего дошёл,
+	и слова у меня такие же раскисшие.
+
+@@message{"target":"message"}
+	Держусь за Джулио, а силы
+	куда-то утекают вместе с этим
+	бесконечным удовольствием.
+
+//01_fa_gian_3_4_5_1_7_1_1.png
+@@message{"label":"Джан","voiceFile":"gian_3750.mp3","target":"message"}
+	«А, а-ах… Как хорошо… у-а, а…»
+
+@@image{"file":"bad_ev111_as03_giulio_002_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//05_fa_giulio_4_1_1_0_1_1_1_0.png
+@@message{"label":"Джулио","voiceFile":"giulio_0494.mp3","target":"message"}
+	«…! У-у… Джан, я тоже… К!..»
+
+//01_fa_gian_3_4_5_2_7_1_1.png
+@@message{"label":"Джан","voiceFile":"gian_3751.mp3","target":"message"}
+	«Ф, у-у!.. А, а… Сейчас?.. У…»
+
+//;演出　ジュリオ射精
+
+@@colorflush{"color":4127195135,"time":100,"postTime":250,"preTime":150}
+@@wait{"force":false,"time":200}
+@@colorflush{"color":4127195135,"time":100,"postTime":500,"preTime":150}
+@@se{"playCount":0,"ambient":false,"id":"DASU_1","volume":1,"file":"SE_Eros_0024.mp3"}
+@@image{"file":"bad_ev111_as03_giulio_002_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	Наверное, чтобы не сделать мне
+	больно, Джулио не сдерживается
+	и отпускает себя с первой же волной…
+
+@@message{"target":"message"}
+	Глубоко во мне он вздрагивает…
+
+@@soundfade{"time":1500,"volume":0,"target":"DASU_1"}
+//01_fa_gian_2_4_1_3_6_1_1.png
+@@message{"label":"Джан","voiceFile":"gian_3752.mp3","target":"message"}
+	«Ха!.. А-а-а… Чувствую…
+	внутри… Ты во мне, Джулио…»
+
+@@image{"file":"bad_ev111_as03_giulio_002_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//05_fa_giulio_5_2_1_1_4_1_0_1_0.png
+@@message{"label":"Джулио","voiceFile":"giulio_0495.mp3","target":"message"}
+	«М-м!.. Д-да. Всегда, всегда бы так… Джан…»
+
+//01_fa_gian_2_4_0_0_6_1_1.png
+@@message{"label":"Джан","voiceFile":"gian_3753.mp3","target":"message"}
+	«Ах, а… Ну… м… Ф-у…»
+
+@@message{"target":"message"}
+	Целуемся, всё ещё слитые в одно…
+
+@@message{"target":"message"}
+	Он прикусывает мне ухо, в мутной
+	голове становится бело, меня качает,
+	и он выскальзывает из меня…
+
+@@screeneffect{"y":8,"type":"star","time":250,"x":8}
+//01_fa_gian_3_4_5_4_7_1_1.png
+@@message{"label":"Джан","voiceFile":"gian_3754.mp3","target":"message"}
+	«…У, к-у!.. Ха-а!..»
+
+//05_fa_giulio_2_2_2_0_3_1_0_1.png
+@@message{"label":"Джулио","voiceFile":"giulio_0496.mp3","target":"message"}
+	«…Ах. Какой вы… чудесный… А-ах…»
+
+@@message{"target":"message"}
+	От этого наслаждения,
+	похожего на боль, я выгибаюсь…
+
+@@message{"target":"message"}
+	Джулио целует меня в шею и грудь,
+	будто кусает, и оставляет следы.
+
+@@message{"target":"message"}
+	В голове сплошной белый
+	туман, и я закрываю глаза…
+
+@@soundfade{"time":1000,"volume":0,"target":"SHOWER_1"}
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+//;Ｈシーン２回め　ここまで

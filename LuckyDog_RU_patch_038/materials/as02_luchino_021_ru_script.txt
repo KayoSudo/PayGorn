@@ -1,0 +1,154 @@
+//シーンID[ as02_luchino_021 ]
+
+@@sound{"file":"BGM_17.mp3","volume":1}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@image{"y":-14,"file":"BG50_01_04.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@image{"y":-14,"file":"BG03_14_05.png","flipX":false,"target":"back"}
+@@alphamask{"duration":1000,"systemAreaVisible":false,"pattern":"amf01_vertical01.png","reverse":true}
+@@wait{"time":250,"force":false}
+//;ホテルのロビー
+
+@@image{"y":-14,"file":"BG03_15_03.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	Старый добрый отель «Дайван»…
+	Всё та же роскошь.
+
+@@message{"target":"message"}
+	И всё-таки каждой клеткой
+	чувствую: сейчас всё не так,
+	как тогда, когда мы воевали с GD.
+
+@@message{"target":"message"}
+	Раньше в вестибюле было
+	полно наших солдат, но никто
+	и не смотрел в мою сторону.
+
+@@message{"target":"message"}
+	А теперь… почти все солдаты,
+	что здесь есть, моя охрана.
+
+@@message{"target":"message"}
+	Они знают, что DOI взялся за нас,
+	и все на взводе… Когда мы палили друг
+	в друга с GD, воздух звенел совсем иначе.
+
+@@message{"target":"message"}
+	Стены те же, а место будто совсем
+	другое. Как тот клуб сегодня.
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+//;メインルーム
+
+@@image{"y":-14,"file":"BG10_43_02.png","flipX":false,"target":"back"}
+@@alphamask{"duration":1000,"systemAreaVisible":false,"pattern":"amf02_horizontal01.png","reverse":false}
+	Меня проводят на верхний этаж,
+	в хорошо знакомый номер.
+
+@@message{"faceFile":"01_fa_gian_2_1_3_2_3_0_0.png","label":"Джан","voiceFile":"gian_3476.mp3","target":"message"}
+	«Ого, сколько лет…»
+
+@@message{"target":"message"}
+	Когда у CR:5 на этом этаже был
+	временный штаб, мы с Лукино
+	обосновались в этом номере вдвоём.
+
+@@message{"target":"message"}
+	Жили здесь, понемногу
+	узнавали друг друга…
+
+@@message{"target":"message"}
+	В прибранной комнате не осталось
+	ни следа от того, как мы тут жили. Ну ещё
+	бы, это же всё-таки гостиничный номер.
+
+@@message{"faceFile":"01_fa_gian_1_1_3_3_2_0_0.png","label":"Джан","voiceFile":"gian_3477.mp3","target":"message"}
+	«А тут правда так было?..»
+
+@@message{"target":"message"}
+	Лукино ведь тогда навёз сюда уйму
+	мебели из собственного дома…
+
+@@message{"target":"message"}
+	Сколько ни озирайся, а время,
+	что мы провели тут вместе,
+	осталось только у меня в памяти.
+
+@@message{"faceFile":"01_fa_gian_3_1_0_2_1_0_0.png","label":"Джан","voiceFile":"gian_3478.mp3","target":"message"}
+	«Помыться, что ли?.. Ишь как он меня
+	вышколил. Ха-ха. Ха-ха…»
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@image{"y":-14,"file":"BG00_03_red_and_black.png","flipX":false,"target":"image1"}
+@@image{"y":-14,"file":"04_st_luchino_after_001.png","flipX":false,"target":"image2"}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"EFF2"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"pattern":"colorMatrix","params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]}}],"id":"UC_BaW","loop":false,"motionBlur":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF2"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	…Когда же у нас с ним так вышло? Он
+	сделал из меня сияющего босса. А потом…
+
+@@message{"target":"message"}
+	Сегодня я не смог
+	ни найти его, ни защитить.
+
+@@message{"target":"message"}
+	Ещё несколько дней назад мы спали
+	в одной постели, занимались любовью.
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@effect{"wait":true,"patterns":[{"time":50,"pattern":"colorMatrix","params":{"reverse":true,"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]}}],"id":"UC_BaW_Rev","loop":false,"motionBlur":false,"blurAlpha":0.5,"target":"allImageLayer"}
+	Всё у нас началось внезапно,
+	так внезапно, может, и кончится?..
+
+@@image{"y":-14,"file":"BG10_43_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	Гляжу в окно, оглядываю комнату…
+	и долго, не торопясь,
+	убеждаюсь: Лукино рядом нет.
+
+@@message{"target":"message"}
+	Когда я увидел в больнице его
+	пустую кровать, внутри всё горело.
+
+@@message{"target":"message"}
+	А теперь от этого остались
+	только усталость и бессилие.
+
+@@message{"faceFile":"01_fa_gian_1_1_4_3_5_0_0.png","label":"Джан","voiceFile":"gian_3479.mp3","target":"message"}
+	«В штабе всё вверх дном, а я ночую в отеле,
+	да ещё охрану за собой утащил. Плохой я капо».
+
+@@message{"target":"message"}
+	Узнает Лукино, приедет ругаться…
+	Хотя нет, это его надо ругать,
+	раз ушёл и слова не сказал, а?..
+
+@@message{"target":"message"}
+	Молча собираюсь ко сну и один
+	забираюсь в широкую постель.
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_4_0_0.png","label":"Джан","voiceFile":"gian_3480.mp3","target":"message"}
+	«Расчувствовался так, что даже слёз нет…
+	Выходит, до сих пор я был счастлив».
+
+@@message{"faceFile":"01_fa_gian_1_1_1_1_5_0_0.png","label":"Джан","voiceFile":"gian_3481.mp3","target":"message"}
+	«…Спасибо, Лукино».
+
+// →[as02_luchino_022:]
+
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END
