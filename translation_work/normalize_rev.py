@@ -42,20 +42,24 @@ def wrap_voiced(words):
 
 def balance(words, nlines, ctx=''):
     total = sum(len(w) + 1 for w in words)
+    if not words:
+        return [''] * nlines
+    per = total / nlines if nlines else total
     lines = []
     cur = []
-    curchars = 0
-    target = total / nlines if nlines else total
+    acc = 0
     for w in words:
         wl = len(w) + 1
-        if cur and curchars + wl > target and len(lines) < nlines - 1:
+        idx = min(int(acc / per), nlines - 1) if per else 0
+        while len(lines) < idx:
             lines.append(' '.join(cur))
             cur = []
-            curchars = 0
         cur.append(w)
-        curchars += wl
+        acc += wl
     if cur:
         lines.append(' '.join(cur))
+    while len(lines) < nlines:
+        lines.append('')
     for ln in lines:
         if len(ln) > 41 or wpx(ln) > 570:
             raise ValueError('UNVOICED LINE OVER LIMIT (%dch %.0fpx): %s' % (len(ln), wpx(ln), ln[:120]))
