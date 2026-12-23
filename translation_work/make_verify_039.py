@@ -40,12 +40,13 @@ j = src.index("assert (root/'README_RU.md').is_file()", i)
 giulio = sum(1 for s in stems if s.startswith('as03_giulio'))
 luchino = sum(1 for s in stems if s.startswith('as02_luchino'))
 ivan = sum(1 for s in stems if s.startswith('as04_ivan'))
-RELEASE = f"""# Release039: revision build — Giulio, Luchino and Ivan epilogue scenes in rev039_manifest.txt rewritten from JP, natural pagination.
+bernardo = sum(1 for s in stems if s.startswith('as01_bernardo'))
+RELEASE = f"""# Release039: revision build — Giulio, Luchino, Ivan and Bernardo epilogue scenes in rev039_manifest.txt rewritten from JP, natural pagination.
 REV39=__SET__
 assert len(REV39)=={len(stems)}
 assert REV39<=changed
 assert (r['new_source_blocks'],r['new_voiced_blocks'])==(0,0)
-assert r['revision_039'] and r['revised_sections']=={len(stems)} and r['giulio_rewritten_sections']=={giulio} and r['luchino_rewritten_sections']=={luchino} and r['ivan_rewritten_sections']=={ivan}
+assert r['revision_039'] and r['revised_sections']=={len(stems)} and r['giulio_rewritten_sections']=={giulio} and r['luchino_rewritten_sections']=={luchino} and r['ivan_rewritten_sections']=={ivan} and r['bernardo_rewritten_sections']=={bernardo}
 assert not any('Бакси' in x['russian'] or 'Бакси' in x['speaker'] for x in rows)
 assert 'Бакши' in lookup['__prison06_01AM05_scrapyard_ep04',36]['russian']
 assert not any('Дейбан' in x['russian'] for x in rows)
@@ -103,6 +104,24 @@ rep("assert r['as04_031_voiced_blocks']==966 and r['as04_031_screens']==2448",
 rep("assert as04c31['source_blocks']==2107 and as04c31['voiced_blocks']==966 and as04c31['screens']==2448",
     "assert as04c31['source_blocks']==2107 and as04c31['voiced_blocks']==966 and as04c31['screens']==%d" % _tot31)
 print('keys31 pages:', _tot31)
+# Dynamic page totals for Bernardo (NEW026/NEW027) groups.
+_m26v = re.search(r"NEW026=\[(.*?)\]", _bsrc, re.S)
+_tot26 = 0
+for _stem in eval('[' + _m26v.group(1) + ']'):
+    _tot26 += sum(len(e) for e in _j2.load(open('translation_work/%s_ru_026.json' % _stem)))
+rep("assert r['as01_026_voiced_blocks']==497 and r['as01_026_screens']==1292",
+    "assert r['as01_026_voiced_blocks']==497 and r['as01_026_screens']==%d" % _tot26)
+rep("assert as01c26['source_blocks']==1013 and as01c26['voiced_blocks']==497 and as01c26['screens']==1292",
+    "assert as01c26['source_blocks']==1013 and as01c26['voiced_blocks']==497 and as01c26['screens']==%d" % _tot26)
+_m27v = re.search(r"NEW027=\[(.*?)\]", _bsrc, re.S)
+_tot27 = 0
+for _stem in eval('[' + _m27v.group(1) + ']'):
+    _tot27 += sum(len(e) for e in _j2.load(open('translation_work/%s_ru_027.json' % _stem)))
+rep("assert r['as01_027_voiced_blocks']==459 and r['as01_027_screens']==974",
+    "assert r['as01_027_voiced_blocks']==459 and r['as01_027_screens']==%d" % _tot27)
+rep("assert as01c27['source_blocks']==957 and as01c27['voiced_blocks']==459 and as01c27['screens']==974",
+    "assert as01c27['source_blocks']==957 and as01c27['voiced_blocks']==459 and as01c27['screens']==%d" % _tot27)
+print('keys26 pages:', _tot26, 'keys27 pages:', _tot27)
 
 pathlib.Path('translation_work/verify_patch_039.py').write_text(src, encoding='utf-8')
 print('verify_patch_039.py written', len(src.splitlines()))

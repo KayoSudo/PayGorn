@@ -598,7 +598,7 @@ for k in ['simon','prisoner','cr5','guard']:
 # Preserve all previously modified sections, including any UI-only sections.
 previous_files=list(Path('LuckyDog_RU_patch_038/materials').glob('*_ru_script.txt'))
 assert len(previous_files)==581
-REV039={'__as03_giulio_001','__as03_giulio_002','__as03_giulio_002_MemPart','__as03_giulio_001_MemPart','__as03_giulio_003','__as03_giulio_004','__as03_giulio_005','__as03_giulio_006','__as03_giulio_007','__as03_giulio_008','__as03_giulio_009','__as03_giulio_010','__as03_giulio_011','__as03_giulio_012','__as03_giulio_013','__as03_giulio_014','__as03_giulio_015','__as03_giulio_016','__as03_giulio_017','__as03_giulio_018','__as03_giulio_019','__as03_giulio_020','__as03_giulio_021','__as03_giulio_022','__as03_giulio_023','__as03_giulio_024','__as03_giulio_025','__as03_giulio_026','__as03_giulio_027','__as03_giulio_028','__as03_giulio_028_MemPart','__as03_giulio_029','__as03_giulio_030','__as02_luchino_001','__as02_luchino_002','__as02_luchino_003','__as02_luchino_004','__as02_luchino_005','__as02_luchino_006','__as02_luchino_007','__as02_luchino_008','__as02_luchino_009_MemPart','__as02_luchino_010','__as02_luchino_011','__as02_luchino_012','__as02_luchino_013','__as02_luchino_014','__as02_luchino_015','__as02_luchino_016','__as02_luchino_017','__as02_luchino_018','__as02_luchino_019','__as02_luchino_020','__as02_luchino_021','__as02_luchino_022','__as02_luchino_023','__as02_luchino_024','__as02_luchino_025','__as02_luchino_026','__as02_luchino_027','__as02_luchino_028','__as02_luchino_029','__as02_luchino_030','__as02_luchino_031','__as02_luchino_032','__as02_luchino_033','__as02_luchino_034','__as02_luchino_035','__as02_luchino_036','__as02_luchino_037','__as02_luchino_038','__as02_luchino_038_MemPart','__as02_luchino_039','__as02_luchino_040','__as02_luchino_041','__as02_luchino_042','__as02_luchino_043','__as02_luchino_044','__as02_luchino_045','__as02_luchino_046','__as02_luchino_047_MemPart','__as04_ivan_001','__as04_ivan_002','__as04_ivan_003','__as04_ivan_004','__as04_ivan_005','__as04_ivan_006','__as04_ivan_007','__as04_ivan_008','__as04_ivan_009_MemPart','__as04_ivan_010','__as04_ivan_011','__as04_ivan_012','__as04_ivan_013','__as04_ivan_014','__as04_ivan_015','__as04_ivan_016','__as04_ivan_017_MemPart','__as04_ivan_017','__as04_ivan_018','__as04_ivan_019','__as04_ivan_020','__as04_ivan_021','__as04_ivan_022','__as04_ivan_023','__as04_ivan_024','__as04_ivan_025','__as04_ivan_026','__as04_ivan_027','__as04_ivan_028','__as04_ivan_029','__as04_ivan_030','__as04_ivan_031','__as04_ivan_032','__as04_ivan_033','__as04_ivan_034','__as04_ivan_035','__as04_ivan_036','__as04_ivan_037','__as04_ivan_038','__as04_ivan_039','__as04_ivan_040','__as04_ivan_041_MemPart'}
+REV039={'__as03_giulio_001','__as03_giulio_002','__as03_giulio_002_MemPart','__as03_giulio_001_MemPart','__as03_giulio_003','__as03_giulio_004','__as03_giulio_005','__as03_giulio_006','__as03_giulio_007','__as03_giulio_008','__as03_giulio_009','__as03_giulio_010','__as03_giulio_011','__as03_giulio_012','__as03_giulio_013','__as03_giulio_014','__as03_giulio_015','__as03_giulio_016','__as03_giulio_017','__as03_giulio_018','__as03_giulio_019','__as03_giulio_020','__as03_giulio_021','__as03_giulio_022','__as03_giulio_023','__as03_giulio_024','__as03_giulio_025','__as03_giulio_026','__as03_giulio_027','__as03_giulio_028','__as03_giulio_028_MemPart','__as03_giulio_029','__as03_giulio_030','__as02_luchino_001','__as02_luchino_002','__as02_luchino_003','__as02_luchino_004','__as02_luchino_005','__as02_luchino_006','__as02_luchino_007','__as02_luchino_008','__as02_luchino_009_MemPart','__as02_luchino_010','__as02_luchino_011','__as02_luchino_012','__as02_luchino_013','__as02_luchino_014','__as02_luchino_015','__as02_luchino_016','__as02_luchino_017','__as02_luchino_018','__as02_luchino_019','__as02_luchino_020','__as02_luchino_021','__as02_luchino_022','__as02_luchino_023','__as02_luchino_024','__as02_luchino_025','__as02_luchino_026','__as02_luchino_027','__as02_luchino_028','__as02_luchino_029','__as02_luchino_030','__as02_luchino_031','__as02_luchino_032','__as02_luchino_033','__as02_luchino_034','__as02_luchino_035','__as02_luchino_036','__as02_luchino_037','__as02_luchino_038','__as02_luchino_038_MemPart','__as02_luchino_039','__as02_luchino_040','__as02_luchino_041','__as02_luchino_042','__as02_luchino_043','__as02_luchino_044','__as02_luchino_045','__as02_luchino_046','__as02_luchino_047_MemPart','__as04_ivan_001','__as04_ivan_002','__as04_ivan_003','__as04_ivan_004','__as04_ivan_005','__as04_ivan_006','__as04_ivan_007','__as04_ivan_008','__as04_ivan_009_MemPart','__as04_ivan_010','__as04_ivan_011','__as04_ivan_012','__as04_ivan_013','__as04_ivan_014','__as04_ivan_015','__as04_ivan_016','__as04_ivan_017_MemPart','__as04_ivan_017','__as04_ivan_018','__as04_ivan_019','__as04_ivan_020','__as04_ivan_021','__as04_ivan_022','__as04_ivan_023','__as04_ivan_024','__as04_ivan_025','__as04_ivan_026','__as04_ivan_027','__as04_ivan_028','__as04_ivan_029','__as04_ivan_030','__as04_ivan_031','__as04_ivan_032','__as04_ivan_033','__as04_ivan_034','__as04_ivan_035','__as04_ivan_036','__as04_ivan_037','__as04_ivan_038','__as04_ivan_039','__as04_ivan_040','__as04_ivan_041_MemPart','__as01_bernardo_012','__as01_bernardo_013','__as01_bernardo_014','__as01_bernardo_015','__as01_bernardo_016','__as01_bernardo_017','__as01_bernardo_018','__as01_bernardo_019','__as01_bernardo_020','__as01_bernardo_021','__as01_bernardo_022','__as01_bernardo_023','__as01_bernardo_024','__as01_bernardo_025','__as01_bernardo_026','__as01_bernardo_027','__as01_bernardo_028','__as01_bernardo_029','__as01_bernardo_030','__as01_bernardo_031','__as01_bernardo_032','__as01_bernardo_033','__as01_bernardo_034','__as01_bernardo_035','__as01_bernardo_036','__as01_bernardo_037','__as01_bernardo_038','__as01_bernardo_039','__as01_bernardo_040','__as01_bernardo_041','__as01_bernardo_042_A_MemPart','__as01_bernardo_042_B_MemPart','__as01_bernardo_042','__as01_bernardo_043','__as01_bernardo_044','__as01_bernardo_045','__as01_bernardo_046','__as01_bernardo_047','__as01_bernardo_048','__as01_bernardo_049_MemPart'}
 _skipped039=0
 def _prior_text(key):
  if key in new_scenes:return new_scenes[key]
@@ -608,7 +608,7 @@ for p in previous_files:
  if key in REV039:
   _skipped039+=1;continue
  assert _prior_text(key).encode('utf8')==p.read_bytes(),('Changed previous section',key)
-assert _skipped039==123,_skipped039
+assert _skipped039==163,_skipped039
 # The checkpoint was display-only in 023 and is a translated body here; the
 # Japanese text of every 022 section is still reproduced exactly.
 prior22=list(Path('LuckyDog_RU_patch_022/materials').glob('*_ru_script.txt'))
@@ -1746,7 +1746,7 @@ assert all(len(translations[k])>0 for k in keys26)
 def blocks26(k):return len(pattern.findall(orig[points[k][0]:points[k][1]].decode()))
 assert sum(blocks26(k) for k in keys26)==1013
 assert sum(len(translations[k]) for k in keys26)==1013
-assert sum(sum(map(len,translations[k])) for k in keys26)==1292
+assert sum(sum(map(len,translations[k])) for k in keys26)==1107
 assert sum(1 for s in scene_stats if s['scene'] in keys26)==21
 assert sum(s['voiced_blocks'] for s in scene_stats if s['scene'] in keys26)==497
 def source_commands26(k):
@@ -1839,7 +1839,7 @@ assert all(len(translations[k])>0 for k in keys27)
 def blocks27(k):return len(pattern.findall(orig[points[k][0]:points[k][1]].decode()))
 assert sum(blocks27(k) for k in keys27)==957
 assert sum(len(translations[k]) for k in keys27)==957
-assert sum(sum(map(len,translations[k])) for k in keys27)==974
+assert sum(sum(map(len,translations[k])) for k in keys27)==1020
 assert sum(1 for s in scene_stats if s['scene'] in keys27)==26
 assert sum(s['voiced_blocks'] for s in scene_stats if s['scene'] in keys27)==459
 def source_commands27(k):
@@ -3353,8 +3353,8 @@ report.update({'rockwell_037_sections':16,'rockwell_037_source_blocks':838,'rock
  'rockwell_037_screens':1044,'rockwell_037_complete':True,
  'rockwell_next_untranslated':'__divan00_start',
  'rockwell_afterstory_sections':170})
-report.update({'revision_039':True,'revised_sections':123,'giulio_rewritten_sections':33,'luchino_rewritten_sections':48,'ivan_rewritten_sections':42,'baksi_name_fix_sections':0,
- 'revision_note':'Quality rewrite from JP blocks of Giulio, Luchino and Ivan epilogue scenes in rev039_manifest.txt (rewrap_rev039: natural pagination, voiced 1 page <=3 lines, unvoiced <=41 chars/570px). Bakshi form confirmed in source JSONs (fixed in 038); no Baksi remains. Page counts are NOT preserved - screens are re-laid out naturally, so total_screens differs from 038. Remaining epilogue scenes keep their 038 texts.'})
+report.update({'revision_039':True,'revised_sections':163,'giulio_rewritten_sections':33,'luchino_rewritten_sections':48,'ivan_rewritten_sections':42,'bernardo_rewritten_sections':40,'baksi_name_fix_sections':0,
+ 'revision_note':'Quality rewrite from JP blocks of Giulio, Luchino, Ivan and Bernardo epilogue scenes in rev039_manifest.txt (rewrap_rev039: natural pagination, voiced 1 page <=3 lines, unvoiced <=41 chars/570px). Bakshi form confirmed in source JSONs (fixed in 038); no Baksi remains. Page counts are NOT preserved - screens are re-laid out naturally, so total_screens differs from 038. Remaining epilogue scenes keep their 038 texts.'})
 
 
 
@@ -3371,13 +3371,13 @@ linear27=[('__'+x,'__'+y+'_CTRL') for x,y in zip(C27,C27[1:])]+[('__as01_bernard
 assert len(linear27)==23
 linear27=[{'scene':s,'next_control':n,'control_unchanged':True,'source_chain_verified':True} for s,n in linear27]
 as01cov27={'prefix':'__as01_bernardo_','sections':['__'+k for k in R27],'source_blocks':957,
- 'voiced_blocks':459,'screens':974,'complete':True,'next_untranslated':'',
+ 'voiced_blocks':459,'screens':1020,'complete':True,'next_untranslated':'',
  'route_name':'ベルナルド：アフター','route_name_localized':False,
  'reason':'RouteName lives in an unchanged controller; only Memo_/DayPrison/ActionPrison display strings are localized by standing rule'}
 (MAT/'as01_coverage_027.json').write_text(json.dumps(as01cov27,ensure_ascii=False,indent=2))
 (MAT/'as01_linear_transitions_027.json').write_text(json.dumps(linear27,ensure_ascii=False,indent=2))
 report.update({'as01_027_sections':26,'as01_027_source_blocks':957,'as01_027_voiced_blocks':459,
- 'as01_027_screens':974})
+ 'as01_027_screens':1020})
 
 
 # Linear reading chain for scenes 005-025 and coverage materials.
@@ -3387,13 +3387,13 @@ linear26=[(a(n),a(n+1)+'_CTRL') for n in range(5,25)]
 assert len(linear26)==20
 linear26=[{'scene':s,'next_control':n,'control_unchanged':True,'source_chain_verified':True} for s,n in linear26]
 as01cov26={'prefix':'__as01_bernardo_','sections':[a(n) for n in range(5,26)],'source_blocks':1013,
- 'voiced_blocks':497,'screens':1292,'complete':False,'next_untranslated':'__as01_bernardo_026',
+ 'voiced_blocks':497,'screens':1107,'complete':False,'next_untranslated':'__as01_bernardo_026',
  'route_name':'ベルナルド：アフター','route_name_localized':False,
  'reason':'RouteName lives in an unchanged controller; only Memo_/DayPrison/ActionPrison display strings are localized by standing rule'}
 (MAT/'as01_coverage_026.json').write_text(json.dumps(as01cov26,ensure_ascii=False,indent=2))
 (MAT/'as01_linear_transitions_026.json').write_text(json.dumps(linear26,ensure_ascii=False,indent=2))
 report.update({'as01_026_sections':21,'as01_026_source_blocks':1013,'as01_026_voiced_blocks':497,
- 'as01_026_screens':1292})
+ 'as01_026_screens':1107})
 
 linear25=[(e(n),e(n+1)+'_CTRL') for n in range(1,22)]+[(e(22),e(23)+'_CTRL'),(bad,'__GameOver')]+ \
           [(e(n),e(n+1)+'_CTRL') for n in range(23,30)]+[(e(30),'__prison99_clear_CTRL')]+ \
@@ -3521,7 +3521,7 @@ for key,bi in order:
  reading.extend([' '.join(p.replace('\n',' ') for p in pages),''])
  for pi,page in enumerate(pages,1):
   page_reading.extend([f'### {key} · блок {bi}, экран {pi}'+(f' — {label}' if label else ''),'',page.replace('\n','  \n'),''])
-header='# Lucky Dog + bad egg — пролог, семь дней, эпилоги Бернардо, Лукино, Джулио и Ивана полностью; Роквелл — начало\n\nРусский перевод, сборка 039. Утверждённые имена; город Дайван. Пролог, дни 1–7 и эпилоги Бернардо (001–049), Лукино (001–047, включая вложенные воспоминания 009, 038 и 047), Джулио (001–030, включая вложенные воспоминания 001, 002 и 028) и Ивана (001–041, включая вложенные воспоминания 009, 017 и 041) переведены полностью в прежних сборках. Сборка 032 открывает ветку Роквелла: rockwell01 (засада чикагских гангстеров и Бакши Кристенсен), rockwell02 (агенты BOI) и начало rockwell03 (вступление и сейфхаус до safehouse07), включая все альтернативные ветки выборов и вложенные воспоминания MemPart. Сборка 033 продолжает rockwell03: отель «Дайана Палас» (dianapalace01–12) — карточная игра с Марго, выборы костей и револьвера и ветка bad-end при Count_CR5≥10. Сборка 034 завершает «Дайана Палас» (dianapalace13–22): переговоры с Чикаго, маска Гонсалеса, четыре выбора перед Итаном и признание Джана Лаки-Догом. Сборка 035 завершает rockwell04: город Роквелл, бордель «Касабланка», Макс с медальоном удачи, звонок следователя Нормана Эйнсуорта Дейву и записка Итана «E.M». Сборка 037 завершает ветку Роквелла целиком: rockwell06 (татуировка GD в «Касабланке» и бухгалтерская книга Итана), rockwell07 (план похода в Дэ́йван) и rockwell08 (Боуик, ловушка Нормана). Сборка 038 — ревизия качества: имя «Бакши» вместо ошибочного «Бакси» в секциях 024–025 и начисто переписаны секции 001–011 эпилога Бернардо (остальные эпилоги — следующими сборками). Сборка 039 — ревизия качества: переписаны с японского сцены эпилога Джулио, Лукино и Ивана из манифеста rev039_manifest.txt (естественная вёрстка, без сохранения старых чисел страниц). Имя «Бакши» проверено по исходным JSON (исправлено в 038), «Бакси» в переводе не осталось. Фамилия Ортолани унифицирована во всех сборках 024–039 по утверждённому глоссарию. Альтернативы, условные варианты и смены точки зрения отмечены отдельно. Метки дня и действия, а также строки журнала в интерфейсе переведены; OP, титры и меню вне перечисленных сцен не переводились.\n\n'
+header='# Lucky Dog + bad egg — пролог, семь дней, эпилоги Бернардо, Лукино, Джулио и Ивана полностью; Роквелл — начало\n\nРусский перевод, сборка 039. Утверждённые имена; город Дайван. Пролог, дни 1–7 и эпилоги Бернардо (001–049), Лукино (001–047, включая вложенные воспоминания 009, 038 и 047), Джулио (001–030, включая вложенные воспоминания 001, 002 и 028) и Ивана (001–041, включая вложенные воспоминания 009, 017 и 041) переведены полностью в прежних сборках. Сборка 032 открывает ветку Роквелла: rockwell01 (засада чикагских гангстеров и Бакши Кристенсен), rockwell02 (агенты BOI) и начало rockwell03 (вступление и сейфхаус до safehouse07), включая все альтернативные ветки выборов и вложенные воспоминания MemPart. Сборка 033 продолжает rockwell03: отель «Дайана Палас» (dianapalace01–12) — карточная игра с Марго, выборы костей и револьвера и ветка bad-end при Count_CR5≥10. Сборка 034 завершает «Дайана Палас» (dianapalace13–22): переговоры с Чикаго, маска Гонсалеса, четыре выбора перед Итаном и признание Джана Лаки-Догом. Сборка 035 завершает rockwell04: город Роквелл, бордель «Касабланка», Макс с медальоном удачи, звонок следователя Нормана Эйнсуорта Дейву и записка Итана «E.M». Сборка 037 завершает ветку Роквелла целиком: rockwell06 (татуировка GD в «Касабланке» и бухгалтерская книга Итана), rockwell07 (план похода в Дэ́йван) и rockwell08 (Боуик, ловушка Нормана). Сборка 038 — ревизия качества: имя «Бакши» вместо ошибочного «Бакси» в секциях 024–025 и начисто переписаны секции 001–011 эпилога Бернардо (остальные эпилоги — следующими сборками). Сборка 039 — ревизия качества: переписаны с японского сцены эпилога Джулио, Лукино, Ивана и Бернардо из манифеста rev039_manifest.txt (естественная вёрстка, без сохранения старых чисел страниц). Имя «Бакши» проверено по исходным JSON (исправлено в 038), «Бакси» в переводе не осталось. Фамилия Ортолани унифицирована во всех сборках 024–039 по утверждённому глоссарию. Альтернативы, условные варианты и смены точки зрения отмечены отдельно. Метки дня и действия, а также строки журнала в интерфейсе переведены; OP, титры и меню вне перечисленных сцен не переводились.\n\n'
 Path('LuckyDog_RU_039_reading.md').write_text(header+'\n'.join(reading))
 (MAT/'translation_reading.md').write_text(header+'\n'.join(reading))
 (MAT/'translation_screens.md').write_text(header+'\n'.join(page_reading))

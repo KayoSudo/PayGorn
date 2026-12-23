@@ -24,14 +24,15 @@ rep("assert _skipped038==17,_skipped038", "assert _skipped039==%d,_skipped039" %
 giulio = sum(1 for s in stems if s.startswith('as03_giulio'))
 luchino = sum(1 for s in stems if s.startswith('as02_luchino'))
 ivan = sum(1 for s in stems if s.startswith('as04_ivan'))
+bernardo = sum(1 for s in stems if s.startswith('as01_bernardo'))
 old_block = ("report.update({'revision_038':True,'revised_sections':17,'bernardo_rewritten_sections':11,'baksy_name_fix_sections':6,\n"
              " 'revision_note':'Quality rewrite of Bernardo epilogue scenes 001-011 from JP blocks and Baksi->Bakshi name fix in 024/025 sections; all other sections byte-identical to 037. Page counts per block preserved, totals unchanged.'})")
-new_block = ("report.update({'revision_039':True,'revised_sections':%d,'giulio_rewritten_sections':%d,'luchino_rewritten_sections':%d,'ivan_rewritten_sections':%d,'baksi_name_fix_sections':0,\n"
-             " 'revision_note':'Quality rewrite from JP blocks of Giulio, Luchino and Ivan epilogue scenes in rev039_manifest.txt (rewrap_rev039: natural pagination, voiced 1 page <=3 lines, unvoiced <=41 chars/570px). Bakshi form confirmed in source JSONs (fixed in 038); no Baksi remains. Page counts are NOT preserved - screens are re-laid out naturally, so total_screens differs from 038. Remaining epilogue scenes keep their 038 texts.'})" % (len(stems), giulio, luchino, ivan))
+new_block = ("report.update({'revision_039':True,'revised_sections':%d,'giulio_rewritten_sections':%d,'luchino_rewritten_sections':%d,'ivan_rewritten_sections':%d,'bernardo_rewritten_sections':%d,'baksi_name_fix_sections':0,\n"
+             " 'revision_note':'Quality rewrite from JP blocks of Giulio, Luchino, Ivan and Bernardo epilogue scenes in rev039_manifest.txt (rewrap_rev039: natural pagination, voiced 1 page <=3 lines, unvoiced <=41 chars/570px). Bakshi form confirmed in source JSONs (fixed in 038); no Baksi remains. Page counts are NOT preserved - screens are re-laid out naturally, so total_screens differs from 038. Remaining epilogue scenes keep their 038 texts.'})" % (len(stems), giulio, luchino, ivan, bernardo))
 rep(old_block, new_block)
 rep("Русский перевод, сборка 038.", "Русский перевод, сборка 039.")
 rep("(остальные эпилоги — следующими сборками). Фамилия",
-    "(остальные эпилоги — следующими сборками). Сборка 039 — ревизия качества: переписаны с японского сцены эпилога Джулио, Лукино и Ивана из манифеста rev039_manifest.txt (естественная вёрстка, без сохранения старых чисел страниц). Имя «Бакши» проверено по исходным JSON (исправлено в 038), «Бакси» в переводе не осталось. Фамилия")
+    "(остальные эпилоги — следующими сборками). Сборка 039 — ревизия качества: переписаны с японского сцены эпилога Джулио, Лукино, Ивана и Бернардо из манифеста rev039_manifest.txt (естественная вёрстка, без сохранения старых чисел страниц). Имя «Бакши» проверено по исходным JSON (исправлено в 038), «Бакси» в переводе не осталось. Фамилия")
 rep("во всех сборках 024–038 по утверждённому глоссарию", "во всех сборках 024–039 по утверждённому глоссарию")
 # Natural re-pagination changes page counts: recompute the Giulio (NEW030) total
 # from the current JSONs instead of preserving the old 4001.
@@ -79,5 +80,31 @@ rep("assert sum(sum(map(len,translations[k])) for k in keys31)==2448",
 rep("'voiced_blocks':966,'screens':2448,'complete':True,", "'voiced_blocks':966,'screens':%d,'complete':True," % tot31)
 rep("'as04_031_screens':2448,", "'as04_031_screens':%d," % tot31)
 print('keys31 recomputed pages:', tot31)
+# Same dynamic recompute for the Bernardo (NEW026/NEW027) groups:
+# their screens were hard-coded from the 038 gloss pagination.
+tot26 = 0
+_m26 = re.search(r"NEW026=\[(.*?)\]", src, re.S)
+for _stem in eval('[' + _m26.group(1) + ']'):
+    _d = _json.load(open('translation_work/%s_ru_026.json' % _stem))
+    tot26 += sum(len(e) for e in _d)
+rep("assert sum(sum(map(len,translations[k])) for k in keys26)==1292",
+    "assert sum(sum(map(len,translations[k])) for k in keys26)==%d" % tot26)
+rep("'voiced_blocks':497,'screens':1292,",
+    "'voiced_blocks':497,'screens':%d," % tot26)
+rep("'as01_026_screens':1292})",
+    "'as01_026_screens':%d})" % tot26)
+print('keys26 recomputed pages:', tot26)
+tot27 = 0
+_m27 = re.search(r"NEW027=\[(.*?)\]", src, re.S)
+for _stem in eval('[' + _m27.group(1) + ']'):
+    _d = _json.load(open('translation_work/%s_ru_027.json' % _stem))
+    tot27 += sum(len(e) for e in _d)
+rep("assert sum(sum(map(len,translations[k])) for k in keys27)==974",
+    "assert sum(sum(map(len,translations[k])) for k in keys27)==%d" % tot27)
+rep("'voiced_blocks':459,'screens':974,",
+    "'voiced_blocks':459,'screens':%d," % tot27)
+rep("'as01_027_screens':974})",
+    "'as01_027_screens':%d})" % tot27)
+print('keys27 recomputed pages:', tot27)
 pathlib.Path('translation_work/build_patch_039.py').write_text(src, encoding='utf-8')
 print('written build_patch_039.py', len(src.splitlines()), 'REV039 scenes:', len(stems), 'keys30 pages:', tot30)
