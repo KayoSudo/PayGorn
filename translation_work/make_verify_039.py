@@ -39,12 +39,13 @@ i = src.index("# Release038:")
 j = src.index("assert (root/'README_RU.md').is_file()", i)
 giulio = sum(1 for s in stems if s.startswith('as03_giulio'))
 luchino = sum(1 for s in stems if s.startswith('as02_luchino'))
-RELEASE = f"""# Release039: revision build — Giulio and Luchino epilogue scenes in rev039_manifest.txt rewritten from JP, natural pagination.
+ivan = sum(1 for s in stems if s.startswith('as04_ivan'))
+RELEASE = f"""# Release039: revision build — Giulio, Luchino and Ivan epilogue scenes in rev039_manifest.txt rewritten from JP, natural pagination.
 REV39=__SET__
 assert len(REV39)=={len(stems)}
 assert REV39<=changed
 assert (r['new_source_blocks'],r['new_voiced_blocks'])==(0,0)
-assert r['revision_039'] and r['revised_sections']=={len(stems)} and r['giulio_rewritten_sections']=={giulio} and r['luchino_rewritten_sections']=={luchino}
+assert r['revision_039'] and r['revised_sections']=={len(stems)} and r['giulio_rewritten_sections']=={giulio} and r['luchino_rewritten_sections']=={luchino} and r['ivan_rewritten_sections']=={ivan}
 assert not any('Бакси' in x['russian'] or 'Бакси' in x['speaker'] for x in rows)
 assert 'Бакши' in lookup['__prison06_01AM05_scrapyard_ep04',36]['russian']
 assert not any('Дейбан' in x['russian'] for x in rows)
@@ -93,6 +94,15 @@ rep("assert r['as03_030_voiced_blocks']==958 and r['as03_030_screens']==4001",
 rep("assert as03c30['source_blocks']==1694 and as03c30['voiced_blocks']==958 and as03c30['screens']==4001",
     "assert as03c30['source_blocks']==1694 and as03c30['voiced_blocks']==958 and as03c30['screens']==%d" % _tot30)
 print('keys29 pages:', _tot29, 'keys30 pages:', _tot30)
+_m31v = re.search(r"NEW031=\[(.*?)\]\n", _bsrc, re.S)
+_tot31 = 0
+for _stem in eval('[' + _m31v.group(1) + ']'):
+    _tot31 += sum(len(e) for e in _j2.load(open('translation_work/%s_ru_031.json' % _stem)))
+rep("assert r['as04_031_voiced_blocks']==966 and r['as04_031_screens']==2448",
+    "assert r['as04_031_voiced_blocks']==966 and r['as04_031_screens']==%d" % _tot31)
+rep("assert as04c31['source_blocks']==2107 and as04c31['voiced_blocks']==966 and as04c31['screens']==2448",
+    "assert as04c31['source_blocks']==2107 and as04c31['voiced_blocks']==966 and as04c31['screens']==%d" % _tot31)
+print('keys31 pages:', _tot31)
 
 pathlib.Path('translation_work/verify_patch_039.py').write_text(src, encoding='utf-8')
 print('verify_patch_039.py written', len(src.splitlines()))

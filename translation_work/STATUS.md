@@ -1,3 +1,12 @@
+# Build 039 CHECKPOINT (123 of 163 epilogue scenes) BUILT AND VERIFIED — Giulio 33 + Luchino 48 + Ivan 42 rewritten
+
+Pipeline: `make_build_039.py` -> `build_patch_039.py` (exit 0) -> `make_verify_039.py` -> `verify_patch_039.py` -> **All final regression checks passed.** Scope: rev039_manifest.txt 123 stems — Giulio 001-030 incl. MemParts (33, complete), Luchino 001-047 incl. 009_MemPart/038_MemPart/047_MemPart (48, complete), Ivan 001-041 incl. 009_MemPart/017_MemPart/041_MemPart (42, complete), natural re-pagination (voiced 1 page <=3 lines 900/900/700 px, unvoiced <=41 chars/<=570 px). Cumulative: **21721 / 28483 / 8998**; 581 modified sections; `revision_039: true`, `revised_sections: 123`, `giulio_rewritten_sections: 33`, `luchino_rewritten_sections: 48`, `ivan_rewritten_sections: 42`. Named continuations: 309 blocks / 344 extra screens. Page totals recomputed dynamically in both generators: keys28 1152, keys29 1774, keys30 2083, keys31 (Ivan) 2265 (old gloss 2448); coverage materials updated accordingly.
+Fixes during final build: Ivan 018 redrafted clean (was only rewrapped gloss); Ivan 002 b24 shortened for width limit; Ivan 031 b11-b13 JP `」` -> `»`; Ivan 022 b18 rephrased so `Плату за пыль` sits on one line (verify literal).
+ZIP 039: 12 212 508 bytes, sha256 `4014daa3fe27dc24cf0d19a4049c768771178e5241a3c63cf8d4032a9ac04b7c`. `runtime_tested_039 = false`.
+Remaining 039 work: Bernardo 012-049 (40 sections); then final «Бакши» declension sweep + layout check.
+
+---
+
 # Build 039 CHECKPOINT (81 of 163 epilogue scenes) BUILT AND VERIFIED — Giulio all 33 + Luchino all 48 rewritten
 
 Pipeline: `make_build_039.py` → `build_patch_039.py` (exit 0) → `make_verify_039.py` → `verify_patch_039.py` → **All final regression checks passed.** Scope: rev039_manifest.txt 81 stems — Giulio 001–030 incl. MemParts (33, complete) and Luchino 001–047 incl. 009_MemPart/038_MemPart/047_MemPart (48, complete), natural re-pagination (voiced 1 page ≤3 lines 900/900/700 px, unvoiced ≤41 chars/≤570 px). Cumulative: **21721 / 28666 / 8998**; 581 modified sections; `revision_039: true`, `revised_sections: 81`, `giulio_rewritten_sections: 33`, `luchino_rewritten_sections: 48`. Named continuations: 325 blocks / 362 extra screens. Page totals now recomputed dynamically in both generators: keys28 (Luchino 001–018) 1152, keys29 (Luchino 019–047MP) 1774, keys30 (Giulio) 2083; coverage materials as02cov29 screens 2926.
