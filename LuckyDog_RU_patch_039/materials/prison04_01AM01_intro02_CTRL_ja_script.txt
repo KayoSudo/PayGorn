@@ -1,0 +1,11 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"prison04_01AM01_intro02"},"global":false}
+// ▼▼[prison04_01AM01_intro02]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__prison04_01AM01_intro02"}
+// ▽選択肢
+@@select{}
+@@selectlabel{"label":"食堂","call":"__prison04_01AM02_canteen_ep01_01_CTRL"}
+@@selectlabel{"label":"独房棟","call":"__prison04_01AM01_intro02_CTRL_SUB"}
+@@selectlabel{"label":"スクラップ置場","call":"__prison04_01AM05_scrapyard_ep02_CTRL"}
+@@endselect

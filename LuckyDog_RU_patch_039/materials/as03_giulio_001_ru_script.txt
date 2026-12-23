@@ -1,0 +1,61 @@
+//シーンID[ as03_giulio_001 ]
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;本編アフターストーリー:ジュリオ
+//;※物語スタート時の年月は、既存SSの日時などと調整をいたします
+//;＃シーン１　ジャンとジュリオのＨシーン　１回目
+//;背景/航海中の海の上/夜
+//;演出　最初は黒画面から海の音、航海の音など
+
+@@se{"ambient":false,"playCount":0,"volume":0,"file":"SE_A3_05041.mp3","id":"NAMI_1"}
+@@soundfade{"volume":1,"target":"NAMI_1","time":1000}
+@@image{"y":-14,"file":"BG50_01_04.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sound{"file":"BGM_12.mp3","volume":1}
+@@message{"target":"message"}
+	――Май 1937 года.
+
+@@message{"target":"message"}
+	По расписанию из колумбийского порта
+	Санта-Марта вышла грузопассажирская
+	«Каракум». Она поднялась по Карибскому
+
+@@message{"target":"message"}
+	морю, миновала воды Гаити и прошла мимо
+	Багамских островов.
+
+@@message{"target":"message"}
+	По расписанию судно встало в порт
+	Додж-Айленд в Майами, штат Флорида. Там
+	«Каракум» заправили и отремонтировали…
+
+@@message{"target":"message"}
+	Этот скоростной грузопассажирский лайнер
+	торгового дома Бондоне —
+
+@@message{"target":"message"}
+	В Майами на борт взяли единственного
+	пассажира, и судно снова вышло в море.
+	Огибая стороной перегруженные
+
+@@message{"target":"message"}
+	прибрежные маршруты, оно взяло курс на
+	восток, а потом снова повернуло на север…
+
+@@message{"target":"message"}
+	――Назначение: Дайван.
+
+@@soundfade{"volume":0,"target":"NAMI_1","time":1500}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+//;背景/貨客船カラコルム/客室ベッドルーム/照明あり
+
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"global":false,"parameter":{"StandardPlay":"=1"}}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"id":"__as03_giulio_001_MemPart","clearAfter":false}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+// END

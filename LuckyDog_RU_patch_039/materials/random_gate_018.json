@@ -1,0 +1,78 @@
+{
+  "section": "__prison03_02PM03_woodwork_ep01",
+  "events": [
+    {
+      "after_source_block": 41,
+      "command": "params",
+      "data": {
+        "randomFlg": true,
+        "parameter": {
+          "Xaicologic": "=8"
+        },
+        "global": false
+      }
+    },
+    {
+      "after_source_block": 41,
+      "command": "if",
+      "data": {
+        "query": [
+          {
+            "value": "3",
+            "name": "Xaicologic",
+            "exp": "<="
+          }
+        ],
+        "type": "and"
+      }
+    },
+    {
+      "after_source_block": 41,
+      "command": "params",
+      "data": {
+        "parameter": {
+          "Flag_P_Lynch_01": "=1"
+        },
+        "global": false
+      }
+    },
+    {
+      "after_source_block": 41,
+      "command": "params",
+      "data": {
+        "randomFlg": false,
+        "global": false,
+        "parameter": {
+          "Memo_Prison_Flag_P_Lynch_01_prison03_02PM03_woodwork_ep01": "‐${DayPrison}${ActionPrison}木工作業場：構成員への通達"
+        }
+      }
+    },
+    {
+      "after_source_block": 41,
+      "command": "params",
+      "data": {
+        "global": false,
+        "randomFlg": false,
+        "parameter": {
+          "LuckyPoint": "+10"
+        }
+      }
+    },
+    {
+      "after_source_block": 41,
+      "command": "call",
+      "data": {
+        "id": "__LuckyProcess",
+        "clearAfter": false
+      }
+    },
+    {
+      "after_source_block": 41,
+      "command": "endif",
+      "data": {}
+    }
+  ],
+  "affects_text": false,
+  "rng_distribution_not_assumed": true,
+  "helper_unchanged": true
+}

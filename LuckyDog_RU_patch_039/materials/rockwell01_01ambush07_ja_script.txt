@@ -1,0 +1,275 @@
+//シーンID[ rockwell01_01ambush07 ]
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"02_st_baxy_prison2_006.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+//;背景:森林（早朝、曇）
+//;↓激痛と出血で息するのがやっとなかんじで
+@@message{"faceFile":"02_fa_baxy_bad2_0_1_2_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0272.mp3","target":"message"}
+	「……っ、フー……！　ぅ、う、ハァ…………」
+
+@@message{"target":"message"}
+	――くっそ…………
+
+@@message{"target":"message"}
+	数秒前の、世界がばらばらになるような銃声の嵐も、
+	男たちの絶叫も悲鳴も、肉と骨が砕けて血が飛び散る、
+	おぞましい死の哄笑の音も……全て、消えて無音。
+
+@@se{"playCount":0,"ambient":false,"id":"chi1","volume":0.3,"file":"SE_A5_13416.mp3"}
+	……いや、かすかに続いてるこの音は――
+
+@@message{"target":"message"}
+	ずたずたになったトラックの荷台、その奥の死体から
+	あふれ、こぼれ落ち続ける血のしずく、その音。
+	そして――
+
+@@soundfade{"time":500,"volume":0,"target":"chi1"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"02_st_baxy_prison2_006.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_3_6_6_2_5_1_0.png","label":"ジャン","voiceFile":"gian_0722.mp3","target":"message"}
+	「……っ、はあ、は……、く……！」
+
+//;↓なんで俺の方を撃たなかった？
+@@message{"faceFile":"02_fa_baxy_bad2_0_6_2_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0273.mp3","target":"message"}
+	「……ふ、ッ……フー……、く……！
+	　――て、めえ……なんで……。
+	　……！　ァ、ハァ……ハア…………」
+
+@@message{"target":"message"}
+	俺とバクシーの。
+	お互いの、乾ききった呼吸音。
+	風が枯れ枝を鳴らしているような、無機質なその音。
+
+@@message{"target":"message"}
+	……俺は――動けなかった。
+	俺は、弾を撃ち尽くしたマシンガンを杖がわりに……。
+	地上で、いちばん凶暴で最悪のケモノの前に立っていた。
+
+@@message{"target":"message"}
+	……少しでも身動きしたら――
+	その時点で、俺はバクシーに殺される……。
+	そんなふうに思えて、動けない。
+
+@@message{"target":"message"}
+	……だが――
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_1_6_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0274.mp3","target":"message"}
+	「……。フー……ゥ……」
+
+//;バクシー歩く
+
+@@se{"playCount":0,"ambient":true,"id":"BaksiStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":2500,"volume":0,"target":"BaksiStep1"}
+	バクシーは、何の前触れもなく。
+	凶暴な目で睨み続けていた俺に、一瞬で興味を失って。
+	まだよろめくその長駆で、動き出していた。
+
+@@message{"target":"message"}
+	バクシーの野郎は、俺の持っているマシンガンには
+	もう弾が残っていないのを知っているかのように――
+	後ろの俺には、もう興味すら失っているように動く。
+
+@@message{"target":"message"}
+	……周囲には、ぶっ殺されたギャングどもの銃が
+	ごろごろ転がっているっていうのに――
+	……なに、考えていやがる……！？
+
+@@soundfade{"time":500,"volume":0,"target":"BaksiStep1"}
+//;SE:ドサ　重い銃を捨てる
+@@se{"playCount":0,"ambient":false,"id":"dosa1","volume":0.55,"file":"SE_Weapon_0043.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"dosa1B","volume":0.95,"file":"SE_A5_10317.mp3"}
+	く……そ……ッ！
+
+@@soundfade{"time":500,"volume":0,"target":"dosa1"}
+@@soundfade{"time":500,"volume":0,"target":"dosa1B"}
+	ほかの銃を拾って、後ろからバクシーを撃てばいい。
+	……そうすれば――
+	俺は、ひとりになって逃げられる、はずなのに。
+
+@@message{"target":"message"}
+	……ワケが、わからなかった。
+	……自分が何を考えてるのか。
+	……さっきと同じだ、なんで俺はギャングを先に撃った？
+
+@@message{"target":"message"}
+	――ふざけやがって……
+
+@@se{"playCount":0,"ambient":false,"id":"hirou1","volume":1,"file":"SE_Weapon_0042.mp3"}
+	俺は、手錠をされたままの手で――
+	落ちていた、ギャングのピストルを拾う。
+
+@@soundfade{"time":500,"volume":0,"target":"hirou1"}
+	だが――
+	バクシーは、そんな俺には全く注意を払わず、うごく。
+	そのキチガイ野郎は……引き裂かれたトラックへ……。
+
+@@message{"target":"message"}
+	そこで、穴だらけにされた運転席に、荷台へと。
+	……動くだけで激痛が走っているのか――
+	バクシーは、うめくように息を吐きながらそれを見、
+
+@@image{"file":"02_st_baxy_prison2_006.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_4_5_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0275.mp3","target":"message"}
+	「……フ、ぅうー…………！
+	　――クソ、くそったれ……！
+	　……あっさり……くたばりやがって……」
+
+@@message{"target":"message"}
+	自分の手下だった男たち、いまは無残なミンチにされ
+	てしまったギャングたちの残骸に――
+	バクシーは、咳き込むような声で毒づいていた。
+
+@@image{"file":"02_st_baxy_prison2_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;失血やらいろいろで、普段のおふざけができない
+@@message{"faceFile":"02_fa_baxy_bad2_0_7_5_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0276.mp3","target":"message"}
+	「くそっ、くそ……！
+	　ロックウェルのヌケサクどもの中で……
+	　使えるケツの穴かき集めたのに……クソが……！」
+
+//;SE:トラックをぶん殴る、何度も　かなりでかい音
+
+@@se{"playCount":0,"ambient":false,"id":"Naguru1","volume":1,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"Naguru1"}
+@@wait{"force":false,"time":250}
+@@soundfade{"time":500,"volume":0,"target":"Naguru1"}
+@@se{"playCount":0,"ambient":false,"id":"Naguru2","volume":1,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Naguru2"}
+	バクシーは、その手で何度も――
+	おろし金のように弾痕だらけにされたトラックをぶん
+	殴って、口からファックを吐き散らす。
+
+@@se{"playCount":0,"ambient":false,"id":"Naguru3","volume":1,"file":"SE_Action_0012.mp3"}
+@@colorflush{"color":-100663297,"time":50,"postTime":250,"preTime":100}
+@@se{"playCount":0,"ambient":false,"id":"chi3","volume":0.5,"file":"SE_RBSE_1320.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	その間も……バクシーが殴り、力を込めるたび――
+	そのキチガイ野郎の脇腹、散弾でえぐられている傷、
+	そこからどす黒い血が溢れ出していた。
+
+@@soundfade{"time":500,"volume":0,"target":"chi3"}
+@@soundfade{"time":500,"volume":0,"target":"Naguru3"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……このまま、血が流れ出していたら――
+	この狂獣がどれほどタフでも……死ぬ。
+
+@@message{"target":"message"}
+	俺が今すぐ撃たなくても――
+
+@@message{"target":"message"}
+	このまま何もしなくても、俺はひとり、助かる……
+	のか？
+	引き金を引くまでもない、のか……？
+
+@@message{"target":"message"}
+	――だが。
+	そう思って、動けないでいた俺の前で。
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	バクシーは、ぶちのめしていたトラックから離れ、
+	転がっていた死体を――
+	バクシーが頭蓋を叩き潰したギャングの死体を、見、
+
+@@image{"file":"02_st_baxy_prison2_006.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_6_4_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0277.mp3","target":"message"}
+	「……クッソ、しまった……。
+	　全員、ブッコロかよ――おしゃべり、できねえ。
+	　……くっそ、クソ……。くそ……」
+
+@@message{"target":"message"}
+	そのバクシーが――いつの間にか、俺を見ていた。
+	……何の感情もない、蛇のそれのような二つの眼球。
+	……それが俺を見、そして。
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_6_1_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0278.mp3","target":"message"}
+	「てめえ……。
+	　なんで、こいつら撃った――なんで俺じゃ……」
+
+@@message{"faceFile":"01_fa_gian_4_6_4_2_1_1_0_0.png","label":"ジャン","voiceFile":"gian_0723.mp3","target":"message"}
+	「……！　そ、そん……知るかよ……！
+	　こっちはケツを割られそうになってたんだぞ！？
+	　ぶっ殺すのに理由なんざ――」
+
+//;↓元気だったら“ケッ！”になってたかんじで
+@@message{"faceFile":"02_fa_baxy_bad2_0_1_4_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0279.mp3","target":"message"}
+	「……。ケ…………」
+
+@@se{"playCount":0,"ambient":false,"id":"Step1","volume":0.7,"file":"SE_Footstep_0033b.mp3"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Step1"}
+	そう吐いて――また、バクシーは動いた。
+	今度も、俺などどうでもいいように……。
+	ネズミの気配に気づいた蛇のように、首を動かしていた。
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_5_2_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0280.mp3","target":"message"}
+	「……こいつら――
+	　俺が組の護衛……戻したのを見て……。
+	　待って、いやがった――」
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_4_5_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0281.mp3","target":"message"}
+	「くそ……。
+	　ただの待ち伏せじゃねえ、クソッタレ……
+	　……漏れて、やがった……ハメられた――」
+
+//;SE:バクシー、ゆっくり歩く
+
+@@se{"playCount":0,"ambient":true,"id":"BaksiStep2","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……？
+
+@@soundfade{"time":1500,"volume":0,"target":"BaksiStep2"}
+	バクシーは、何かを見つけたように――
+	そちらの方向から、何かの匂いがするのを嗅ぎつけた
+	ケダモノのように、荒れた小道をよろめき……進む。
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"BaksiStep2"}
+	……こいつ、行っちまう――のか……？
+	……助かる、逃げられるか……？
+
+@@message{"target":"message"}
+	……いや、コイツのケガが致命傷でないとしたら。
+
+@@message{"target":"message"}
+	俺の掌に伝わるピストルの重さと冷たさが急に、膨ら
+	み――
+
+@@message{"target":"message"}
+	……なんで、俺は、今すぐ、あいつを、後ろから、
+
+@@message{"target":"message"}
+	撃っちまわないんだ？？
+
+@@message{"target":"message"}
+	…………。――くそ、なんでだ……！？
+
+@@message{"target":"message"}
+	……なんで、俺は迷ってる……。
+
+//;選択肢
+//;手錠をどうにかしないと
+//;この先、どうやって逃げる
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[rockwell01_01ambush07_a:＜手錠をどうにかしないと＞]
+// →[rockwell01_01ambush07_b:＜この先、どうやって逃げる＞]
+@@sestop{}
+// END

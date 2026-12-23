@@ -1,0 +1,411 @@
+//シーンID[ as03_giulio_007 ]
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+＃シーン５　ＣＲ：５本部　正面ゲート内側（中庭）　日中
+@@sound{"file":"BGM_06.mp3","volume":0}
+@@soundfade{"time":1000,"volume":1}
+@@image{"y":-14,"file":"BG10_01_01.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+//;シーン切り替え　～ここから中庭？　その場合上は外観？
+//;SE:男たちの会話、足音地面　落ち着いた感じで
+//;SE:セダンのエンジン、かかる　何台も
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_0_0_0_0.png","target":"message","label":"Джованни","voiceFile":"giovanni_0061.mp3"}
+	«Команданте. Уже, наверное, ваше время»
+
+//;↓ベレットはジュリオの家の執事　年長者の老人
+@@message{"faceFile":"03_fa_bernardo_3_1_3_0_2_0_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0774.mp3"}
+	«Аа. Понял. ―― Так…… Синьор Беретто. Сегодня, спасибо, что
+	пришли»
+
+@@message{"faceFile":"47_bellett_0_1_0_0.png","target":"message","label":"Беретто","voiceFile":"bellett_0011.mp3"}
+	«Нет. И мне, иногда, выходить и двигаться надо. Домовая работа,
+	недавно, подчинённые сами запоминают. Старые кости ― то
+	радуются, то одиноко»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_0_1_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0775.mp3"}
+	«И здесь тоже, ха-ха-ха ―― «За работой на месте держаться до конца
+	― некрасиво», как обычно, предыдущий говорил. Да»
+
+//;↓先代ボスをさらっと揶揄できる立場、年長者
+@@message{"faceFile":"47_bellett_0_0_0_0.png","target":"message","label":"Беретто","voiceFile":"bellett_0012.mp3"}
+	«Сандро ещё немного на месте поработает, и вино, что лакает, слаще
+	станет, думаю. ―― Извините, так……»
+
+@@message{"faceFile":"47_bellett_0_1_0_0.png","target":"message","label":"Беретто","voiceFile":"bellett_0013.mp3"}
+	«……Приём хозяина, пожалуйста, подготовьте. Я сначала в отель,
+	тому l’uomo место подчищу, иначе»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_7_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0776.mp3"}
+	«Понял. ……Джулио ―― три месяца, да. В такое тяжёлое место
+	хозяина дома Бондоне, как на остров ссылки, ―― мне стыдно»
+
+@@message{"faceFile":"47_bellett_0_0_0_0.png","target":"message","label":"Беретто","voiceFile":"bellett_0014.mp3"}
+	«……Путь, выбранный хозяином, но. С тех пор, как предыдущий
+	Козимо, как бродячий пёс, убежал…… парень только и трудится»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_5_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0777.mp3"}
+	«Его мы тоже преследуем, но…… найдём ― сразу наказание за
+	предательство ――»
+
+@@message{"faceFile":"47_bellett_0_1_0_0.png","target":"message","label":"Беретто","voiceFile":"bellett_0015.mp3"}
+	«Тогда, мне тоже кусочек оставьте, пожалуйста. ……Ха-ха-ха, тот
+	мужчина. С тех пор, как Сицилию покинул, пятьдесят лет служил
+	меня ――»
+
+@@message{"faceFile":"47_bellett_0_1_0_1.png","target":"message","label":"Беретто","voiceFile":"bellett_0016.mp3"}
+	«Складывал, как вытертый мокрый платок, и бросал. Того мужчину
+	найти и разрушить ― я сделаю что угодно, старший»
+
+//;シチリア血統:わりと特別なかんじ
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_0_0_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0778.mp3"}
+	«Понял…… так оно и было. Вы тоже, сицилийская кровь ――»
+
+@@message{"faceFile":"47_bellett_0_0_0_0.png","target":"message","label":"Беретто","voiceFile":"bellett_0017.mp3"}
+	«Я, в отличие от Козимо и парня, аристократической крови не имею.
+	Просто никудышный лакей, слуга»
+
+@@message{"faceFile":"47_bellett_0_1_0_0.png","target":"message","label":"Беретто","voiceFile":"bellett_0018.mp3"}
+	«Ну, это, в другой раз. Так……»
+
+@@message{"target":"message"}
+	Строгий по стилю старый дворецкий ――
+	поклонился начальнику капо CR:5 и толпе
+	подчинённых в чёрном, а потом крутанулся
+
+@@message{"target":"message"}
+	к парковке для гостей. ……Но.
+
+//;SE:警報ベル　ジリリリリ
+@@se{"ambient":true,"playCount":0,"volume":0.2,"file":"SE_A6_19546.mp3","id":"SIREN_1"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@soundfade{"time":500,"volume":0}
+@@wait{"time":500,"force":false}
+@@message{"faceFile":"03_fa_bernardo_3_1_7_1_1_1_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0779.mp3"}
+	«……!! Что…… тревога……, вторжение?»
+
+@@sound{"file":"BGM_20.mp3","volume":1}
+@@message{"faceFile":"44_fa_giovanni_0_1_1_1_1_0_0_0.png","target":"message","label":"Джованни","voiceFile":"giovanni_0062.mp3"}
+	«Это ―― с наблюдательного поста у подножия тревога! Кто-то……
+	сюда, идёт, не?»
+
+@@message{"faceFile":"03_fa_bernardo_3_1_8_0_4_1_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0780.mp3"}
+	«Плохо……! Ворота закрой! Нет ―― сначала Беретто выпусти,
+	убежать!»
+
+//;SE:地面　走る男たち
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Footstep_0005.mp3","id":"FukusuStep1"}
+	В тёплом солнце, в середине двора, ――
+	мгновение, и напряжение. Мужчины в
+	чёрном побежали на места, ворота
+
+@@message{"target":"message"}
+	закрыли……
+
+@@soundfade{"volume":0,"target":"FukusuStep1","time":500}
+@@message{"faceFile":"47_bellett_0_0_0_0.png","target":"message","label":"Беретто","voiceFile":"bellett_0019.mp3"}
+	«Враг, что ли?»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_2_4_1_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0781.mp3"}
+	«Извините, пока, до того…… только бандитское нападение не
+	чрезвычайная тревога, может, другая организация или полиция ――»
+
+@@message{"faceFile":"47_bellett_0_0_0_0.png","target":"message","label":"Беретто","voiceFile":"bellett_0020.mp3"}
+	«Взаимно, грязный бизнес, да. ……Неужели ―― извините, у меня
+	тоже кое-что беспокоит»
+
+@@message{"faceFile":"47_bellett_0_1_0_0.png","target":"message","label":"Беретто","voiceFile":"bellett_0021.mp3"}
+	«Немного, ворота, так и оставь. Сначала, позвольте выйти»
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_A4_04057.mp3","id":"BelletStep1"}
+@@soundfade{"volume":0,"target":"BelletStep1","time":2000}
+	Беретто, быстро, к своему транспортному
+	средству пошёл, когда. ―― Захватчики
+	оказались быстрее, чем ожидал.
+
+//;SE:走ってくる車　ブレーキ
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Vehicle_0017.mp3","id":"Brake1"}
+@@image{"y":-14,"file":"BG00_01_black_filter.png","target":"EFF1","flipX":false}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf02_horizontal02_blow.png","reverse":false}
+@@soundfade{"volume":0,"target":"BelletStep1","time":0}
+@@image{"y":-14,"file":"BG10_01_01.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	Несколько седанов, чертив, к воротам
+	спешно тормозили перед выставившимися
+	мужчинами в чёрном…… и остановились.
+
+@@soundfade{"volume":0,"target":"Brake1","time":500}
+	――На этом, не по своей линии захват.
+	Бернардо, с глазами под очками, грозно,
+	подчинённых рукой останавливает, сам,
+
+@@message{"target":"message"}
+	впереди, к воротам идёт.
+
+//;SE:車のドア
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Vehicle_0021.mp3","id":"Car_Door_Open1"}
+	Перед ним, двери седанов все открылись.
+	Оттуда, в костюмах, мужчин фигуры
+	вылезают. ……Висячие, дешёвая работа,
+
+@@message{"target":"message"}
+	одежда, обувь. Шляпы.
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_6_0_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0782.mp3"}
+	«Государственные люди ―― тревогу, останови. Встречать буду»
+
+@@message{"target":"message"}
+	Немного, Бернардо, перед ним,
+	бесформенная тучная фигура, выдавившая
+	живот из костюма, ―― его руке, какой-то
+
+@@message{"target":"message"}
+	значок и документы подняв,
+
+@@soundfade{"volume":0,"target":"SIREN_1","time":250}
+//;ＦＢＩ:かつてのＢＯＩはＤＯＩ、ＦＢＩと順に改称。
+//;この時点ではＦＢＩ
+//;↓こっちのルートでは上司のノーマン不在　横柄さ増量
+@@message{"faceFile":"23_fa_harvey_0_3_1_1_0.png","target":"message","label":"Харви","voiceFile":"harvey_0083.mp3"}
+	«ФБР ―― все, оттуда не двигайтесь! Вы, наркотической торговли
+	подозрение, есть!»
+
+@@image{"y":-14,"file":"03_st_bernardo_after_001.png","target":"image1","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0783.mp3"}
+	«Это, это. Из Вашингтона, добро пожаловать. Но…… наркотики, не
+	спокойно, да? Такая, никудышная киностудия?»
+
+@@message{"faceFile":"23_fa_harvey_0_2_1_1_0.png","target":"message","label":"Харви","voiceFile":"harvey_0084.mp3"}
+	«Не прикидывайтесь, макаронник. Вы, этот Дайван мафия, это,
+	проститутки, что эротические книги на стенде продают, даже знают»
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_A6_17469.mp3","id":"Basa1"}
+	Харви, предъявив Бернардо и толпе чёрных
+	костюмов документ, что-то в нём.
+
+@@soundfade{"volume":0,"target":"Basa1","time":250}
+@@message{"target":"message"}
+	Этот документ ― не судебный ордер на
+	обыск и задержание, а всего лишь
+	розыскной лист Следственного бюро…
+
+@@image{"y":-14,"file":"03_st_bernardo_after_002.png","target":"image1","flipX":false}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0784.mp3"}
+	«……. ……Что?»
+
+@@message{"target":"message"}
+	На документе было написано имя человека.
+	―― Джулио Бондоне. Колумбийский делец,
+	контрабандист……
+
+@@message{"target":"message"}
+	И глаза Бернардо за очками грозно
+	сузились. ……Когда он осознал, что
+	произошло. Его глаза устремились ――
+
+@@message{"target":"message"}
+	Его босс, Лаки Дог Джанкарло, и его
+	подчинённый Джулио Бондоне должны
+	были вернуться, и он смотрел в сторону
+
+@@message{"target":"message"}
+	порта Дайвана.
+
+@@message{"faceFile":"23_fa_harvey_0_1_1_1_0.png","target":"message","label":"Харви","voiceFile":"harvey_0085.mp3"}
+	«Объяснять не надо, правда? Вы, сговорившись с колумбийскими
+	бандитами, завезли наркотики в этот Дайван, прячась за торговой
+	компанией»
+
+//;↓一瞬目が動いちゃったけど　ここは冷静冷酷　得意ステージ
+@@message{"faceFile":"03_fa_bernardo_2_1_0_2_4_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0785.mp3"}
+	«На каком основании вы такое говорите. ―― Прежде чем подадим
+	иск за клевету, принесите официальный ордер на обыск»
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_1_0_0_0_0.png","target":"message","label":"Джованни","voiceFile":"giovanni_0063.mp3"}
+	«Этот документ ― только розыскной лист. Обыск невозможен.
+	Шагните хоть на шаг на эту территорию ― арестовывать будут вас за
+	незаконное вторжение»
+
+@@message{"faceFile":"23_fa_harvey_0_0_0_1_0.png","target":"message","label":"Харви","voiceFile":"harvey_0086.mp3"}
+	«Ха, как бандиты говорят. Правда, это только розыскной лист на
+	парня Бондоне ―― но…… если дело дойдёт до задержания на месте,
+	как?»
+
+@@image{"y":-14,"file":"03_st_bernardo_after_003.png","target":"image1","flipX":false}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0786.mp3"}
+	«Что, значит……»
+
+@@message{"target":"message"}
+	Неприятный пот выступил у Бернардо на
+	шее и вдоль спины под костюмом.
+	……Может быть, этот следователь ――
+
+@@message{"target":"message"}
+	Не обычное очковтирательство…… а ужё
+	наставлена большая западня, да?
+	……Неужели ――
+
+@@message{"faceFile":"23_fa_harvey_0_3_2_1_0.png","target":"message","label":"Харви","voiceFile":"harvey_0087.mp3"}
+	«Эй, не двигайся! По информации, примерно сегодня корабль
+	Бондоне должен прибыть в этот Дайван»
+
+@@message{"faceFile":"23_fa_harvey_0_1_0_1_0.png","target":"message","label":"Харви","voiceFile":"harvey_0088.mp3"}
+	«Пока этот груз не разгрузят ―― выпускать вас отсюда не будем.
+	Сейчас в порт направляется другая команда»
+
+@@message{"faceFile":"23_fa_harvey_0_0_1_1_0.png","target":"message","label":"Харви","voiceFile":"harvey_0089.mp3"}
+	«Тем более, вы жестокие мафиози. Что случится при разгрузке в
+	порту, ааа. Пока подождите здесь»
+
+//;↓イタリア語　クソ、チクショウとかの混合
+@@message{"faceFile":"03_fa_bernardo_4_1_3_4_4_1_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0787.mp3"}
+	«……Pezzo di merda»
+
+@@image{"y":-14,"file":"BG10_01_01.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+	Из уст старшего капо вырвалось редкое для
+	него крепкое ругательство. Рядом……
+	подчинённый что-то тихо доложил
+
+@@message{"target":"message"}
+	по-итальянски.
+
+@@image{"y":-14,"file":"BG10_01_01.png","target":"back","flipX":false}
+@@image{"y":-14,"file":"vignette_01.png","target":"EFF1","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"44_fa_giovanni_0_0_0_2_1_0_0_0.png","target":"message","label":"Джованни","voiceFile":"giovanni_0064.mp3"}
+	«……Наверное, телефонные линии уже прослушиваются,
+	Команданте»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_6_1_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0788.mp3"}
+	«……Конечно. Пока я не разрешу, разговоры по общим линиям
+	запрещены. При звонках отвечайте, исходя из того, что вас
+	прослушивают»
+
+@@soundfade{"time":1500,"volume":0}
+@@image{"y":-14,"file":"BG10_01_01.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"44_fa_giovanni_0_0_1_0_0_0_0_0.png","target":"message","label":"Джованни","voiceFile":"giovanni_0065.mp3"}
+	«Понял ―― ……мм?»
+
+//;SE:バイク　キックスタート　～数回ゆるく蹴ってから、一発蹴りでかかる
+@@se{"ambient":true,"playCount":0,"volume":1,"file":"SE_Vehicle_0011_loop.mp3","id":"BIKE_1"}
+	Пока они тихо отдавали команды
+	по-итальянски, ―― из гостевой стоянки,
+	немного поодаль, раздался грохот и взрыв.
+
+@@message{"faceFile":"03_fa_bernardo_3_1_8_1_4_1_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0789.mp3"}
+	«Что……! Господин Беретто!?»
+
+@@message{"faceFile":"47_bellett_0_2_0_0.png","target":"message","label":"Беретто","voiceFile":"bellett_0022.mp3"}
+	«Провожать меня не надо»
+
+//;SE:走ってくる大型バイク　エンジン音　派手に
+//むき出しの大型エンジン、それがガソリンと空気を喰
+//らい、爆発を動力にして車輪で疾走する――
+//側車をつけた大型バイクが、男たちに突っ込み。
+//それを操るベレットは、ベルナルドと部下たちのあい
+//だをチョウのようにひらり、華麗に抜け。
+//捜査員たちの車と、群れに直進する。
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"23_fa_harvey_0_3_2_1_1.png","target":"message","label":"Харви","voiceFile":"harvey_0090.mp3"}
+	«Что, что!? Что это, парень!! Эй, останови…… у, уууааа!?»
+
+@@soundfade{"volume":0,"target":"BIKE_1","time":500}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Vehicle_0014.mp3","id":"BIKE_2"}
+@@se{"ambient":true,"playCount":0,"volume":0,"file":"SE_wind_2.mp3","id":"Wind1"}
+@@soundfade{"volume":0.15,"target":"Wind1","time":1500}
+@@message{"target":"message"}
+	Большой мотоцикл с боковым прицепом
+	налетел на мужчин. Его водитель, Беретто,
+	ловко, как бабочка, проскочил между
+
+@@message{"target":"message"}
+	Бернардо и его подчинёнными.
+
+@@image{"y":-14,"file":"BG00_00_white_filter.png","target":"EFF1","flipX":false}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf02_horizontal04_blow.png","reverse":true}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Weapon_0042.mp3","id":"GunSet1"}
+@@image{"y":-14,"file":"BG10_01_01.png","target":"back","flipX":false}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf02_horizontal03_blow.png","reverse":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Weapon_0042.mp3","id":"GunSet2"}
+@@message{"target":"message"}
+	Харви и подчинённые, чуть позже,
+	попытались достать пистолеты изнутри
+	костюмов, ―― но к тому времени большой
+
+@@message{"target":"message"}
+	сайдкар уже ушёл.
+
+//;SE:エンジン吠える　加速から走り去る
+@@message{"faceFile":"23_fa_harvey_0_2_0_1_1.png","target":"message","label":"Харви","voiceFile":"harvey_0091.mp3"}
+	«Ку, ку, чёрт!! Наглец!!»
+
+@@soundfade{"volume":0,"target":"GunSet1","time":500}
+@@soundfade{"volume":0,"target":"GunSet2","time":500}
+	Харви и несколько следователей направили
+	пистолеты на уходящий мотоцикл, но в тот
+	момент Бернардо и подчинённые встали
+
+@@message{"target":"message"}
+	перед стволами.
+
+@@image{"y":-14,"file":"03_st_bernardo_after_003.png","target":"image1","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"03_fa_bernardo_3_1_2_0_4_0_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0790.mp3"}
+	«Прекратите, здесь не стреляйте! Это не техасский бар!»
+
+@@message{"faceFile":"23_fa_harvey_0_2_1_1_1.png","target":"message","label":"Харви","voiceFile":"harvey_0092.mp3"}
+	«Ты!! Обструкция правосудия ――»
+
+@@soundfade{"volume":0,"target":"BIKE_2","time":1000}
+@@image{"y":-14,"file":"BG10_01_01.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"44_fa_giovanni_0_1_0_1_0_0_0_0.png","target":"message","label":"Джованни","voiceFile":"giovanni_0066.mp3"}
+	«Тогда и у нас адвокаты готовы! ―― Извините, но прошу
+	подготовиться к свидетельству о том, что расследование было
+	воспрепятствовано……!»
+
+@@message{"faceFile":"23_fa_harvey_0_2_2_1_1.png","target":"message","label":"Харви","voiceFile":"harvey_0093.mp3"}
+	«Что, что…… этот юнец, наглый рот ――»
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_1_0_0_0_0.png","target":"message","label":"Джованни","voiceFile":"giovanni_0067.mp3"}
+	«Я имею адвокатскую лицензию в Нью-Джерси. Прошу
+	высказываться с осторожностью. ―― Сразу сюда придут наши
+	адвокаты»
+
+@@soundfade{"volume":0.25,"target":"Wind1","time":1500}
+@@image{"y":-14,"file":"BG50_01_02.png","target":"back","flipX":false}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf01_vertical01.png","reverse":false}
+	……Простонал сквозь зубы следователь и
+	замолчал. Бернардо с удовлетворением
+	посмотрел на подчинённого, ―― а
+
+@@message{"target":"message"}
+	тревожный взгляд его лица обратился к
+	порту……
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_6_0_0_0_0.png","target":"message","label":"Бернардо","voiceFile":"bernardo_0791.mp3"}
+	«……Джан……! Джулио, неужели ――»
+
+//;シーン切り替え
+// →[as03_giulio_008:]
+@@soundfade{"time":1000,"volume":0}
+@@soundfade{"volume":0,"target":"Wind1","time":1500}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"id":"message","visible":false}
+@@wait{"time":250,"force":false}
+// END
+
+//■□■□■□■□■□■□■□■□■
+ここまで体験版
+//■□■□■□■□■□■□■□■□■

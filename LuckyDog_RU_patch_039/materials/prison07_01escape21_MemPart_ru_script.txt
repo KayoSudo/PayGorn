@@ -1,0 +1,106 @@
+//回想パート
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@se{"playCount":0,"ambient":true,"id":"FIre_ES21","volume":0,"file":"SE_Ambient_0025.mp3"}
+@@soundfade{"time":1000,"volume":0.2,"target":"FIre_ES21"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_12_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@image{"file":"05_st_giulio_prison_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;↓思考がもどって、青ざめる
+@@message{"faceFile":"05_fa_giulio_5_0_1_0_4_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0169.mp3","target":"message"}
+	«…А-а... А... Джан-сан...
+	я... всё...»
+
+@@message{"faceFile":"04_fa_luchino_3_5_7_0_3_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0174.mp3","target":"message"}
+	«Эй, эй...! Держись!
+	Джан не с тобой?
+	Тогда —»
+
+@@message{"faceFile":"06_fa_ivan_4_0_0_0_0_1_0.png","label":"Иван","voiceFile":"ivan_0194.mp3","target":"message"}
+	«Чёрт, фак...! Что
+	это за штука?!
+	Э-этот Джан...»
+
+@@message{"faceFile":"05_fa_giulio_5_0_1_0_4_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0170.mp3","target":"message"}
+	«…А-а... Я — всё...
+	Джан-сан... Я убил
+	тех парней, и потом...»
+
+@@message{"faceFile":"05_fa_giulio_5_0_1_0_4_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0171.mp3","target":"message"}
+	«…Н-нет...! Так —
+	Джан-сан в опасности!
+	Я... а-а... всё...»
+
+@@se{"playCount":0,"ambient":false,"id":"Giulio_Step","volume":0.7,"file":"SE_Footstep_0033.mp3"}
+@@soundfade{"time":1000,"volume":0.3,"target":"FIre_ES21"}
+@@image{"file":"BG01_12_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":250,"volume":0,"target":"Giulio_Step"}
+//;EV▽▽▽
+//;bad_ev003
+//;↓ひどく後悔。パニック気味
+@@se{"playCount":0,"ambient":false,"id":"Catch_Giulio","volume":1,"file":"SE_LF_0014.mp3"}
+@@image{"file":"bad_ev003_prison07_01escape21.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"label":"Иван","voiceFile":"ivan_0195.mp3","target":"message"}
+	«С-стой, куда ты,
+	этот дурак?»
+
+@@message{"label":"Джулио","voiceFile":"giulio_0172.mp3","target":"message"}
+	«Джан-сан — найду...
+	Так нельзя, опасно.
+	Так нельзя... нет...»
+
+@@soundfade{"time":500,"volume":0,"target":"Catch_Giulio"}
+@@message{"label":"Лукино","voiceFile":"luchino_0175.mp3","target":"message"}
+	«Стой, Cazzo, глупец...!
+	Мы случайно сошлись —
+	а так удача испарится!»
+
+@@message{"label":"Джулио","voiceFile":"giulio_0173.mp3","target":"message"}
+	«Отпусти...
+	Я —»
+
+//;↓本当は俺が探しに行きたいよ
+@@message{"label":"Бернардо","voiceFile":"bernardo_0159.mp3","target":"message"}
+	«С-стой, Джулио...! Кх...
+	—Сиди, не двигайся!
+	Это приказ...! Умоляю —»
+
+@@message{"label":"Джулио","voiceFile":"giulio_0174.mp3","target":"message"}
+	«…Кх... Но... —»
+
+@@message{"label":"Бернардо","voiceFile":"bernardo_0160.mp3","target":"message"}
+	«Джан может идти сюда —
+	Если так... Этот шанс
+	нельзя терять, ждать!»
+
+@@message{"label":"Джулио","voiceFile":"giulio_0175.mp3","target":"message"}
+	«…Кх...
+	Я... гх...»
+
+//;EVここまで▲▲▲
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"time":1000,"volume":0,"target":"FIre_ES21"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

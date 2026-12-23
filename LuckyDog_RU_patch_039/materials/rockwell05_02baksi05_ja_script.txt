@@ -1,0 +1,285 @@
+//シーンID[ rockwell05_02baksi05 ]
+@@sound{"volume":1,"file":"BGM_bad07.mp3"}
+@@image{"file":"BG02_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+	悲鳴だか泣き言だか。わけのわからない叫び声を上げ、
+	それでもあっぱれなことにハンドルを握っているマッ
+	クスに、俺は怒鳴るようにして伝える。
+
+@@message{"faceFile":"01_fa_gian_bad1_1_6_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1048.mp3","target":"message"}
+	「よくやった！　次は……」
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_2_0_0.png","label":"マックス","voiceFile":"max_0130.mp3","target":"message"}
+	「お、おう！　ハァ、もうこりご……
+	　つ、次ぃいいい？　次って！」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_6_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1049.mp3","target":"message"}
+	「お前らの、ＧＤの本部まで超特急だ！
+	　このまま突っ込むぞ！」
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_2_0_0.png","label":"マックス","voiceFile":"max_0131.mp3","target":"message"}
+	「えええ！　ちょ、ちょちょ！」
+
+//;ドギー、をやめて、はっきり“ジャン”と。イイ顔で。
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0666.mp3","target":"message"}
+	「ホウ。そういうことかよ、ド……
+	　――ジャン、よう。
+	　おやじのこと、助けにいってくれるんけ？」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_5_3_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1050.mp3","target":"message"}
+	「……。ああ！　そのためにてめーを連れてくんだ！
+	　――ハッ、あのウジウジした、クソオヤジ！
+	　あのハゲ、一発殴らねえと気がすまねえ」
+
+@@message{"target":"message"}
+	なにが……好きにしろ、だ、くそ……！
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_3_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0667.mp3","target":"message"}
+	「おうおう、青い反抗期もいいけどヨォ。
+	　――ア、俺はもう終わりました反抗期。
+	　それより後ろ、団体さんだぜえ」
+
+//;SE:車複数台　突進
+//;SE:追撃の銃声
+
+@@soundfade{"time":1500,"volume":0,"target":"tra2"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG02_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"car","volume":0,"file":"SE_Vehicle_0027.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"car2","volume":0,"file":"SE_Vehicle_0028.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"car3","volume":0,"file":"SE_Vehicle_0029.mp3"}
+@@soundfade{"time":1000,"volume":0.35,"target":"car"}
+@@soundfade{"time":1000,"volume":0.35,"target":"car2"}
+@@soundfade{"time":1000,"volume":0.35,"target":"car3"}
+@@message{"target":"message"}
+	バクシーがそのアゴを動かして、後方を――
+	そこには、燃える車を避けて追いついてきた、まだ無
+	事だったシカゴの車両が、何台も迫っていた。
+
+@@se{"playCount":0,"ambient":false,"id":"rai","volume":0.35,"file":"SE_Weapon_0038.mp3"}
+@@wait{"force":false,"time":450}
+@@se{"playCount":0,"ambient":false,"id":"rai2","volume":0.35,"file":"SE_Weapon_0039.mp3"}
+	その窓から突き出た触手のようなショットガンが、
+	こちらに錆色の炎を吐く。
+	何発かの銃弾が、トラックをかすめ……
+
+@@soundfade{"volume":0,"target":"rai"}
+@@soundfade{"volume":0,"target":"rai2"}
+	そして――
+	俺は、荷台に積んであったブリキ缶をつま先で小突き、
+	その重たい中身たっぷりの音に、
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_8_2_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0668.mp3","target":"message"}
+	「ハッ、よおし」
+
+@@message{"target":"message"}
+	俺とバクシーは、邪悪な笑みを浮かべて、さらに
+	邪悪なツラを見合わせ、ガンを飛ばし――
+	俺はブリキ缶をひとつ、荷台から蹴落とす。
+
+//;SE:ブリキ缶キック　地面を転がる
+
+@@se{"playCount":0,"ambient":false,"id":"can","volume":1,"file":"SE_B9_07107.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	ブリキ缶は、走るトラックから転げ落ちて――
+	そして、何も知らずに俺たちを追ってくるセダンとト
+	ラックの前で、スカ目のサイコロになって止まる。
+
+@@message{"faceFile":"01_fa_gian_bad1_1_6_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1051.mp3","target":"message"}
+	「……！　いまだ、やっちまえ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_8_5_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0669.mp3","target":"message"}
+	「ッシャア！」
+
+@@soundfade{"volume":0,"target":"can"}
+//;SE:バクシーショットガン
+
+@@colorflush{"color":4093640703,"time":10,"postTime":50,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"shot","volume":1,"file":"SE_elephantgun.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@wait{"force":false,"time":250}
+@@message{"target":"message"}
+	俺の真横で、バクシーのショットガンが吠える。
+	すさまじい爆炎と轟音――
+	それが消えないうちに、
+
+@@soundfade{"volume":0,"target":"shot"}
+//;演出　ガソリン大爆発
+
+@@se{"playCount":0,"ambient":false,"id":"bomb","volume":0.5,"file":"SE_Weapon_0012.mp3"}
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@image{"file":"BG02_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+	追ってくるシカゴ野郎どもの車の目の前で、ブリキの
+	缶は巨大な爆炎になって膨れ上がり――
+	ブレーキもハンドルも間に合わない、車を飲み込む。
+
+@@soundfade{"time":500,"volume":0,"target":"car"}
+@@soundfade{"time":500,"volume":0,"target":"car2"}
+@@soundfade{"time":500,"volume":0,"target":"car3"}
+@@soundfade{"time":1000,"volume":0,"target":"bomb"}
+@@layervisible{"visible":false,"id":"message"}
+//;SE:ブレーキ、タイヤの悲鳴、クラッシュ
+
+@@se{"playCount":0,"ambient":false,"id":"bre","volume":0.45,"file":"SE_Vehicle_0017.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"bre"}
+@@se{"playCount":0,"ambient":false,"id":"crash","volume":0.4,"file":"SE_Vehicle_0025.mp3"}
+	その赤黒い爆炎から――
+	炎に舐められたセダンが何台か飛び出すが、そいつら
+	は酔っ払い運転のようにそのまま街路に突っ込み、
+
+@@message{"target":"message"}
+	一台は街灯の柱にもろに当たって、フロントガラスを
+	突き破った人間の形がアスファルトに投げ出されて、
+	血の凍るような絶叫を上げていた。
+
+@@message{"target":"message"}
+	だが、まだ何台かのセダンとトラックが追ってくる。
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_10_5_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0670.mp3","target":"message"}
+	「ハッ、ハア！　まだ来るぜ、ドンドゥン投げろ！」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_1_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1052.mp3","target":"message"}
+	「外すんじゃ無えぞ！　そらよッ！」
+
+@@soundfade{"time":500,"volume":0,"target":"crash"}
+//;SE:ブリキ缶キック
+
+@@se{"playCount":0,"ambient":false,"id":"can2","volume":1,"file":"SE_B9_07107.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	俺はブリキ缶を蹴落とし――
+	バクシーはぎょっとするほど長い犬歯を剥き出しで笑
+	いながら……それを狙い、タイミングを図り。
+
+@@soundfade{"volume":0,"target":"can2"}
+//;SE:バクシーショットガン
+//;SE:ガソリン大爆発
+
+@@colorflush{"color":4060086271,"time":10,"postTime":50,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"shot2","volume":1,"file":"SE_elephantgun.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"bomb2","volume":0.5,"file":"SE_Weapon_0012.mp3"}
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@image{"file":"BG02_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+	再び、追手の車がガソリンの爆炎に飲み込まれる。
+	トラックの荷台に乗っていた連中は、そのまま人間の
+	形の火になって、酷い有様で荷台から転げ落ちる。
+
+@@se{"playCount":0,"ambient":false,"id":"car4","volume":0.35,"file":"SE_Vehicle_0037.mp3"}
+	一台、車体が燃えながらもセダンが追いすがり、
+	マシンガンを撃ってきたが――
+
+@@soundfade{"volume":0,"target":"shot2"}
+//;SE:バクシーショットガン
+//;SE:車、タイヤの悲鳴、クラッシュ
+
+@@colorflush{"color":4043309055,"time":10,"postTime":50,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"shot3","volume":1,"file":"SE_elephantgun.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"glass","volume":0.15,"file":"SE_A5_09287.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"blood","volume":0.35,"file":"SE_ld1_00083.mp3"}
+	バクシーの散弾が、その車のフロントガラスを運転席
+	の中身と一緒に赤いミンチにして吹き飛ばす。
+	その間もトラックは走り――
+
+@@soundfade{"volume":0,"target":"shot3"}
+@@soundfade{"volume":0,"target":"glass"}
+@@soundfade{"volume":0,"target":"blood"}
+//;SE:ブリキ缶キック
+
+@@se{"playCount":0,"ambient":false,"id":"can3","volume":1,"file":"SE_B9_07107.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	道路にいたシカゴ野郎を追い越し様にブリキ缶を蹴落
+	とし、それが撃たれて巨大な炎のマッシュルームになっ
+	て男たちと、その悲鳴すらも飲み込む。
+
+@@soundfade{"volume":0,"target":"can3"}
+@@soundfade{"volume":0,"target":"car4"}
+@@message{"faceFile":"01_fa_gian_bad1_1_8_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1053.mp3","target":"message"}
+	「バクシー、お前らの本部はどっちだ！？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0671.mp3","target":"message"}
+	「おう、そこの通りを右折！
+	　運河沿いに西に走りゃ、すぐだぜ。
+	　デイヴとシカゴのカエルどもがお待ちかねだ！」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_1_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1054.mp3","target":"message"}
+	「ああ、わかった！
+	　――ハッ、わざわざ遠回りしててめーを連れに行っ
+	　て正解だ。相手には不自由しねえな」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_8_1_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0672.mp3","target":"message"}
+	「ンモー。素直じゃねえなあ、おめー。ジャンよう。
+	　……マ、いっか。
+	　俺も乗るぜえ、おめーのケンカに混ぜろよ、なあ！」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1055.mp3","target":"message"}
+	「クソッタレが。どういうハラだ、言えよ」
+
+//;↓怖い感じで　ニヤア
+@@message{"faceFile":"02_fa_baxy_bad2_3_10_5_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0673.mp3","target":"message"}
+	「あンときから気になって仕方がねえ！
+	　――なあ？　なあ、なあなあ。
+	　おめーのムチャクチャは、どんな地獄をつくる？」
+
+//;↓ハイテンション
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_5_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0674.mp3","target":"message"}
+	「――そいつを俺にも見せろ！　混ぜろよ！　なあ！？
+	　オチは絵空事でもかまわねえや！」
+
+//;↓スッと真面目に　最後はヒャッハー
+@@message{"faceFile":"02_fa_baxy_bad2_3_10_5_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0675.mp3","target":"message"}
+	「――絵に描いたホットドッグは食べられませんが。
+	　でもベティーちゃんの絵ではシコれますし出ますし。
+	　面白くなって、キタア！！　ヒャハァアアア！」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_8_1_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1056.mp3","target":"message"}
+	「フン……。
+	　勝手にしろ、このキチガイ野郎！！」
+
+@@message{"target":"message"}
+	俺は、急にハラの中がムシャクシャしてきて……。
+	ツバを吐きたい気分で、だがそれどころではなくて。
+	トラックの屋根をぶん殴って、マックスに命令する。
+
+@@message{"faceFile":"01_fa_gian_bad1_1_8_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1057.mp3","target":"message"}
+	「マックス、飛ばせ！　もう少し頼むぞ！」
+
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0132.mp3","target":"message"}
+	「う……うるせえ！
+	　もうてめえの言うことなんか信じねえからな！
+	　おめーなんか二度と俺様の車にのせてやらねえ！」
+
+@@message{"target":"message"}
+	涙声というか涙目というか。
+	泣き出しそうなマックスの罵声を耳に、俺は轟々と流
+	れてゆくロックウェルの風の中で――
+
+@@message{"faceFile":"01_fa_gian_bad1_1_4_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1058.mp3","target":"message"}
+	「……ヴァッファンクーロ！
+	　あのじじい――
+	　俺がぶん殴るまで死んでんじゃねーぞ」
+
+@@se{"playCount":0,"ambient":false,"id":"tra3","volume":1,"file":"SE_Vehicle_0036.mp3"}
+	――俺は野良犬の牙を剥いて、うめくように言った。
+
+@@image{"file":"BG02_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":1000}
+@@soundfade{"volume":0,"time":1500}
+@@soundfade{"time":1500,"volume":0,"target":"tra3"}
+@@wait{"force":false,"time":500}
+//;トラック疾走
+// →[rockwell05_03gdhq01:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":2000}
+@@sestop{}
+// END

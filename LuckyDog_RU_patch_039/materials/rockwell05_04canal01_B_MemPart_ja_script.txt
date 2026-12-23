@@ -1,0 +1,90 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"AMB_Canal01","volume":0,"file":"SE_Ambient_0059.mp3"}
+@@soundfade{"time":1500,"volume":0.1,"target":"AMB_Canal01"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽bad_ev040
+//;SE:ドガッと、襟首つかまれる
+
+@@se{"playCount":0,"ambient":false,"id":"neck","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"bad_ev040_rockwell05_04canal01_B_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni06_rt.png"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	いきなり――
+	突然に、なんの前触れもなく。
+	俺の身体は宙に、ぶら下げられていた。
+
+@@soundfade{"volume":0,"target":"neck"}
+@@message{"label":"ジャン","voiceFile":"gian_1106.mp3","target":"message"}
+	「な……！？　てめ……！」
+
+@@message{"label":"イーサン","voiceFile":"ethan_0150.mp3","target":"message"}
+	「……ッ！　おまえ！」
+
+@@message{"target":"message"}
+	俺はイーサンのでかい手でシャツの襟首を掴まれ、
+	つま先が地面をこするくらいに持ち上げられ。
+	……目の前に、ＧＤのボスのツラが、ある。
+
+@@message{"target":"message"}
+	そのツラは――
+	……怒っているのか、このハゲ、じじい？
+
+@@image{"file":"bad_ev040_rockwell05_04canal01_B_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"イーサン","voiceFile":"ethan_0151.mp3","target":"message"}
+	「……どうして、戻ってきた！？」
+
+@@message{"label":"ジャン","voiceFile":"gian_1107.mp3","target":"message"}
+	「な……！？　てめえ、なに……を？
+	　……！　離せ、このクソ……！」
+
+@@message{"target":"message"}
+	その手は、離れなかった。
+	俺は、犬っころみたいにつかまれ、ぶら下げられた
+	まま……イーサンの顔が、目が――
+
+@@message{"target":"message"}
+	……何かの感情に、引きゆがんで俺を見ていた。
+
+@@message{"label":"イーサン","voiceFile":"ethan_0152.mp3","target":"message"}
+	「なぜ、どうして……！　俺のところなぞ戻った！？
+	　もう少しで、おまえまで死んでいたぞ……！」
+
+@@message{"label":"ジャン","voiceFile":"gian_1108.mp3","target":"message"}
+	「ッ！？
+	　それが……どうしたっていうんだ、ええ？
+	　――つーか、よ！」
+
+@@message{"label":"ジャン","voiceFile":"gian_1109.mp3","target":"message"}
+	「好きにしろ、ってぬかしたのはてめえだろ！？」
+
+@@message{"label":"イーサン","voiceFile":"ethan_0153.mp3","target":"message"}
+	「……！」
+
+@@sestop{"id":"neck"}
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"time":1500,"volume":0,"target":"AMB_Canal01"}
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

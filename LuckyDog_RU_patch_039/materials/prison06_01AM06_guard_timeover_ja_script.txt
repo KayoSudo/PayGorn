@@ -1,0 +1,65 @@
+//シーンID[ prison06_01AM06_guard_timeover ]
+//;▽　※監獄編　トンネルの存在がバレるバッドエンド　前振りパート
+//;画面・演出は共通ルートから引き続き
+//;背景:刑務所/１階通路（昼）
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@sound{"volume":0,"file":"BGM_03.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:ざわめき静か　遠めの時報ベル
+@@message{"faceFile":"","label":"看守11","voiceFile":"","target":"message"}
+	「ん？　ああ、おまえは確か……。おい、とまれ」
+
+@@message{"target":"message"}
+	……まずい。嫌な予感。
+	明らかに、面倒事を押し付ける相手を探していた気配
+	の看守に俺は捕まってしまった……。
+
+@@message{"faceFile":"","label":"看守11","voiceFile":"","target":"message"}
+	「おまえ、元ホールマンだったな？
+	　ちょうどいい。軽作業の手が足りないんだ、手伝え」
+
+@@message{"target":"message"}
+	……ノー、と言える状況、相手ではないのは確かだった。
+	それは……。
+	軽作業が全然軽くないのと同じくらいに。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@wait{"force":false,"time":500}
+//;画面切り替え
+//;背景:刑務所/死体安置所（昼）
+// ▼BG：画像コマンド
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG01_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@message{"target":"message"}
+	……結局、俺はそのクソッタレ看守に命令されて、
+	鼻どころか目から肺までやれらそうな悪臭まみれの
+	死体置場へ……。
+
+@@message{"target":"message"}
+	……そこで、袋にすら詰められずに放置されていた
+	死体の群れを、搬出できるように袋詰にして、そこ
+	に石炭酸をぶっかける……。
+
+@@message{"target":"message"}
+	そんなクソッタレた重労働で、一日潰されてしまった……。
+
+@@message{"target":"message"}
+	……まずい。
+	……計画に、いろいろ歪みが出てきている。
+	……このままだと――計画はかなり、バクチになる……。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// →[prison06_01AM99_badend_timeover:]
+// END

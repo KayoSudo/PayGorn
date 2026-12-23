@@ -1,0 +1,175 @@
+//シーンID[ as01_bernardo_035 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;別カメラ
+//;背景　ダウンタウン
+//;ＳＥ　遠くで銃声
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@sound{"volume":1,"file":"BGM_12.mp3"}
+@@image{"file":"BG03_45_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@wait{"force":false,"time":250}
+@@image{"file":"BG10_18_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":0.5,"file":"SE_Weapon_0001.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"Pistol1"}
+@@message{"faceFile":"","label":"マダム","voiceFile":"","target":"message"}
+	「きゃっ！　今の大きな音は、何？
+	　怖いわ──また、シカゴの連中？」
+
+//;さわやかモード
+@@message{"faceFile":"06_fa_ivan_4_1_2_1_4_0_0.png","label":"イヴァン","voiceFile":"ivan_0524.mp3","target":"message"}
+	「大丈夫、キミは落ち着いていて。
+	　俺達がついてる──」
+
+//;ちょっと退いてる
+@@message{"faceFile":"04_fa_luchino_4_1_0_3_1_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0480.mp3","target":"message"}
+	「…………イヴァン……」
+
+//;最初小声、後半はマダム向け
+@@message{"faceFile":"06_fa_ivan_4_1_2_3_4_1_0.png","label":"イヴァン","voiceFile":"ivan_0525.mp3","target":"message"}
+	「いーからほっとけやルキーノ、……
+	　──すまない、仕事の話なんだ。
+	　キミは、奥に行っていてくれるかな？」
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"volume":0,"time":1000}
+//;ＳＥ　部屋の扉ばたん
+
+@@se{"playCount":0,"ambient":false,"id":"Door_Close1","volume":1,"file":"SE_ld1_00354.mp3"}
+@@image{"file":"BG10_18_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@image{"file":"04_st_luchino_after_002.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@image{"file":"06_st_ivan_after_001.png","y":-14,"target":"image2","flipX":false,"x":930}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":1500,"volume":0,"target":"Door_Close1"}
+	表通りから近い、イヴァンの仕切りの店の一つに
+	ルキーノとイヴァンの２人は身を潜めていた。
+
+@@message{"target":"message"}
+	──２人の幹部は、部下達から上がってくる報告を
+	継ぎ合わせては、何度も首を傾げていた。
+
+@@message{"target":"message"}
+	何ヶ所もで同時発生した騒乱の報告。しかも……
+	浮浪児や浮浪者達が組織的に、シカゴギャングを
+	狙って襲撃している――。
+
+@@message{"faceFile":"04_fa_luchino_2_1_4_0_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0481.mp3","target":"message"}
+	「ベルナルドが、浮浪児達に小遣いを与えてた筈だが、
+	　だがアイツは今、拘留中だし……」
+
+@@message{"faceFile":"06_fa_ivan_1_1_0_0_1_1.png","label":"イヴァン","voiceFile":"ivan_0526.mp3","target":"message"}
+	「状況が見えねえな……」
+
+@@layervisible{"visible":false,"id":"message"}
+//;ＳＥ　ノックコンコン
+@@se{"playCount":0,"ambient":false,"id":"Knock1","volume":1,"file":"SE_Facilities_0016.mp3"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG10_18_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"マダム","voiceFile":"","target":"message"}
+	「──ごめんなさい、ミスタ・フィオーレ。
+	　貴方にお電話よ。ジュリオさんって方から」
+
+@@soundfade{"time":500,"volume":0,"target":"Knock1"}
+//;さわやか
+@@message{"faceFile":"06_fa_ivan_4_1_2_1_4_0_0.png","label":"イヴァン","voiceFile":"ivan_0527.mp3","target":"message"}
+	「ああ、ありがとう」
+
+@@message{"target":"message"}
+	イヴァンは、電話口に立った。
+
+//05_fa_giulio_3_1_1_0_1_0_0.png
+@@message{"faceFile":"","label":"ジュリオ","voiceFile":"giulio_0441_phone.mp3","target":"message"}
+	「……わかったぞ。……浮浪児達は、どうやら、
+	　ジャンさんの指示で攻撃している」
+
+@@message{"faceFile":"06_fa_ivan_3_1_1_0_1_1_0.png","label":"イヴァン","voiceFile":"ivan_0528.mp3","target":"message"}
+	「ハァ！？　どういうことだよ、なんでそうだと分かった！？」
+
+//05_fa_giulio_1_1_1_0_0.png
+@@message{"faceFile":"","label":"ジュリオ","voiceFile":"giulio_0442_phone.mp3","target":"message"}
+	「逃げる浮浪児の中に、ラッキードッグに報告だ、と
+	　浮かれた声を出したのが、一人、いた──」
+
+@@message{"faceFile":"06_fa_ivan_4_1_3_1_0_1_0.png","label":"イヴァン","voiceFile":"ivan_0529.mp3","target":"message"}
+	「でも、本部の電話回線は使えない筈……！
+	　ベルナルドだってまだ捕まってて」
+
+//05_fa_giulio_2_1_1_1_1_0_0_0.png
+@@message{"faceFile":"","label":"ジュリオ","voiceFile":"giulio_0443_phone.mp3","target":"message"}
+	「……ああ、だから、本部に電話回線を使って確認の
+	　連絡を入れることは、できない。
+	　俺はこのまま、情報を集める」
+
+//;ＳＥ　電話切れる、チン
+
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki_Oku1"}
+	イヴァンが受話器を置いた次の瞬間、ルキーノが良い
+	笑顔で指を鳴らした。
+
+@@soundfade{"volume":0,"time":1500}
+//;ＳＥ　指を鳴らす、パチン
+@@se{"playCount":0,"ambient":false,"id":"yubi1","volume":1,"file":"SE_B9_07101.mp3"}
+@@image{"file":"04_st_luchino_after_001.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@image{"file":"06_st_ivan_after_005.png","y":-14,"target":"image2","flipX":false,"x":930}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"yubi1"}
+@@message{"faceFile":"04_fa_luchino_4_1_2_0_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0482.mp3","target":"message"}
+	「──おいイヴァン、お前が電話してる間に、名案を
+	　思い付いたぜ。聞きたいか？」
+
+@@image{"file":"06_st_ivan_after_001.png","y":-14,"target":"image2","flipX":false,"x":930}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_3_1_0_1_2_0_0.png","label":"イヴァン","voiceFile":"ivan_0530.mp3","target":"message"}
+	「言ってみろ」
+
+@@message{"faceFile":"04_fa_luchino_1_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0483.mp3","target":"message"}
+	「俺達は、シカゴの連中を攻撃は出来ない。
+	　……が、負傷したコーサ・ノストラの同胞たちを保
+	　護することは出来る……よな？」
+
+@@image{"file":"06_st_ivan_after_003.png","y":-14,"target":"image2","flipX":false,"x":930}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_2_1_5_0_0_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0531.mp3","target":"message"}
+	「なんで奴らを保護なんか……」
+
+@@image{"file":"06_st_ivan_after_004.png","y":-14,"target":"image2","flipX":false,"x":930}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_3_1_4_0_4_1_0.png","label":"イヴァン","voiceFile":"ivan_0532.mp3","target":"message"}
+	「あ……あ！？　そういうことか！？」
+
+@@sound{"volume":0,"file":"BGM_bad19.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@message{"faceFile":"04_fa_luchino_4_1_3_0_4_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0484.mp3","target":"message"}
+	「そうだ、ありったけのトラックを出させろ！
+	　ちょっとでも怪我をしたシカゴのヤクザは、うちの
+	　仕切りの病院に連れ込んで監禁だ！」
+
+@@image{"file":"06_st_ivan_after_002.png","y":-14,"target":"image2","flipX":false,"x":930}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	表情を輝かせ、イヴァンは部下達を呼びつける。
+
+@@screeneffect{"y":14,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"06_fa_ivan_3_1_5_2_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0533.mp3","target":"message"}
+	「聞いたか野郎ども、車を出しやがれ──！」
+
+@@se{"playCount":0,"ambient":false,"id":"RUN_IvanTeam","volume":1,"file":"SE_Footstep_0005.mp3"}
+//;ＳＥ　トラックの走る音ごうごう
+// →[as01_bernardo_036:]
+@@soundfade{"time":1500,"volume":0,"target":"RUN_IvanTeam"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+// END

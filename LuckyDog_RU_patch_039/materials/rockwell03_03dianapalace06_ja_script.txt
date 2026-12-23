@@ -1,0 +1,243 @@
+//シーンID[ rockwell03_03dianapalace06 ]
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+@@image{"file":"BG02_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+//;背景:ロックウェル/ダイアナパレス/最上階ラウンジ
+
+@@message{"target":"message"}
+	俺は……
+
+@@message{"faceFile":"","label":"シカゴマフィア３","voiceFile":"","target":"message"}
+	「おら、ここでいいだろ。座れ！」
+
+@@se{"playCount":0,"ambient":false,"id":"punch","volume":1,"file":"SE_A4_11176.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+//;SE:殴る
+//;流用:殴られる声
+
+@@message{"target":"message"}
+	うっすらホコリが積もった、しばらく使われていない
+	気配のカードテーブルの角に、無理やり座らされた。
+
+@@message{"target":"message"}
+	俺はもう、痛みのうめきすら漏らすのもおっくうで雑
+	巾か何かのようにテーブルの上に突っ伏す。
+	シカゴの野郎どもはどやどやとテーブルに。
+
+@@soundfade{"volume":0,"target":"punch"}
+@@message{"faceFile":"","label":"シカゴマフィア２","voiceFile":"","target":"message"}
+	「兄貴、こっちへ」
+
+@@message{"faceFile":"","label":"ディーラー","voiceFile":"","target":"message"}
+	「では――お客様。まずはカードでよろしいですか。
+	　どのようなお遊びを？」
+
+@@message{"target":"message"}
+	ディーラーの男は我関せずといった涼しいツラで、テー
+	ブルのボックスに入っていた新品のカードの紙箱を
+	テーブルに並べていた。
+
+@@message{"faceFile":"31_fa_magro_0_0_0_1_0.png","label":"マーグロ","voiceFile":"magro_0019.mp3","target":"message"}
+	「この犬っころとはタイマンが面白えだろうからな。
+	　ポーカーだ。クローズドでいいか」
+
+@@message{"faceFile":"","label":"ディーラー","voiceFile":"","target":"message"}
+	「かしこまりました。
+	　この場は、アンティは無しで結構です――」
+
+@@message{"target":"message"}
+	誰ひとり、俺に声をかけたりしない。
+	俺は……テーブルにへばりついたゴミと同じだ……
+
+@@se{"playCount":0,"ambient":false,"id":"dice","volume":1,"file":"SE_B9_11169.mp3"}
+	ディーラーは、慣れた手つきでダイスを振り――
+	出た目の並びのカードの箱を取り、封を破いて新品の
+	カードを取り出してシャッフル。
+
+@@soundfade{"volume":0,"target":"dice"}
+//;SE:カードシャッフル、　配る
+
+@@message{"target":"message"}
+	それを、あのシカゴの酒焼けしたツラのクソッタレの
+	前に５枚、そして俺の前にも５枚……。
+	裏になった、天使の絵柄のカードが並んだ。
+
+@@message{"target":"message"}
+	ディーラーが、賭けとカードのことを言おうとしたそ
+	の時、それを制するように――
+	シカゴのヤクザが、ポケットからナイフを……
+
+//;SE:スイッチナイフオープン　テーブルにドン
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"knife","volume":1,"file":"SE_Weapon_0021.mp3"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"don","volume":1,"file":"SE_ld1_00072.mp3"}
+@@wait{"force":false,"time":1500}
+@@message{"faceFile":"","label":"ディーラー","voiceFile":"","target":"message"}
+	「……！　そちらは――」
+
+@@soundfade{"volume":0,"target":"knife"}
+@@soundfade{"volume":0,"target":"don"}
+@@message{"faceFile":"31_fa_magro_0_0_0_1_0.png","label":"マーグロ","voiceFile":"magro_0020.mp3","target":"message"}
+	「なあに。その犬っころがどう見ても文無しだからよ。
+	　――こいつはベットのかわりさ。
+	　おい、ラッキードッグ、だったかシラミ野郎」
+
+@@message{"faceFile":"31_fa_magro_0_0_0_1_0.png","label":"マーグロ","voiceFile":"magro_0021.mp3","target":"message"}
+	「お前が１回負けるごとに――こいつで。
+	　指を１本づつ切り落としてやるからなあ！
+	　フォールドはナシだ！　気合入れろ、ハハハ！」
+
+@@message{"target":"message"}
+	……ふん……
+
+@@message{"target":"message"}
+	……クローズド――ドロウポーカーか……。
+	……どんだけぶりだよ。
+
+@@message{"target":"message"}
+	……シャバでも、ほとんどやってねえ……。
+	……遊んでくれる相手がいなかった――
+	……それがここじゃあ……クソッタレが相手。
+
+@@message{"target":"message"}
+	……負けたら指が転がる、のか……。
+	……どうせ、俺には賭けるものも何も無い……。
+
+@@message{"target":"message"}
+	……いや、あろうがなかろうが、じきに殺される……。
+	……もう――どうだって、いい……。
+
+@@message{"target":"message"}
+	俺の前で、シカゴ野郎はカードをめくって持ち。
+	……いきなり渋い顔をして――
+
+@@message{"faceFile":"31_fa_magro_0_1_0_1_0.png","label":"マーグロ","voiceFile":"magro_0022.mp3","target":"message"}
+	「おいディーラー、２枚チェンジだ」
+
+@@message{"target":"message"}
+	シカゴ野郎の前に、２枚の捨て札が置かれる。
+	デイヴの手下のディーラーは、キザな手つきで男の前
+	に新しいカードを２枚配る。
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"card1","volume":0.5,"file":"SE_ld1_00171.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"card1"}
+	カードをめくった途端、男の口元がほころんだ。
+	……こいつは――俺とまともに勝負する気はない……
+	……俺を試して、どのみちいたぶって楽しむだけ……
+
+@@message{"target":"message"}
+	……くだらねえ……なにもかも……くだらねえ……。
+
+@@message{"faceFile":"31_fa_magro_0_2_0_1_0.png","label":"マーグロ","voiceFile":"magro_0023.mp3","target":"message"}
+	「ン？　おい、シラミ野郎。
+	　さっさとカードをオープンしねえか、おい！
+	　さっさとプレイしろ」
+
+@@message{"target":"message"}
+	俺に配られた５枚のカードは……当然。
+	何もしていない、俺の目の前のテーブル上で伏せられ
+	たままだ。
+
+@@message{"target":"message"}
+	……表返して役を作る気にもならねえ……。
+	……いいさ、もう、このままで……。
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0818.mp3","target":"message"}
+	「――このままだ……」
+
+@@message{"faceFile":"","label":"シカゴマフィア３","voiceFile":"","target":"message"}
+	「な……！　おいおい、どんだけ」
+
+@@message{"faceFile":"31_fa_magro_0_0_0_1_0.png","label":"マーグロ","voiceFile":"magro_0024.mp3","target":"message"}
+	「フゥ、強気だなオイ。
+	　カードのツラも見ずに勝負かよ。
+	　男らしく、一発の運試しに賭けるってか？」
+
+@@message{"faceFile":"","label":"シカゴマフィア２","voiceFile":"","target":"message"}
+	「いいのかよ？
+	　これで負けたら、ラッキードッグの名が廃るぜ？
+	　それどころか指と泣き別れだぜ？」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_5_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0819.mp3","target":"message"}
+	「……うるせえな。――ショウダウン、だ」
+
+@@message{"target":"message"}
+	……こんな茶番劇、さっさと終わっちまえ……。
+
+@@message{"faceFile":"31_fa_magro_0_2_0_1_0.png","label":"マーグロ","voiceFile":"magro_0025.mp3","target":"message"}
+	「ふざけやがって……！
+	　何がラッキードッグだ、面白くもねえ！
+	　よし、ショーダウンだ！」
+
+@@se{"playCount":0,"ambient":false,"id":"card2","volume":0.5,"file":"SE_ld1_00171.mp3"}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"card3","volume":0.5,"file":"SE_ld1_00171.mp3"}
+@@message{"target":"message"}
+	そのシカゴ野郎は、カードをテーブルの上に投げ捨てた。
+	……どうってことはない、上がり手。
+
+@@soundfade{"volume":0,"target":"card2"}
+@@soundfade{"volume":0,"target":"card3"}
+@@message{"faceFile":"31_fa_magro_0_0_0_1_0.png","label":"マーグロ","voiceFile":"magro_0026.mp3","target":"message"}
+	「ほれ、こっちの手は８とジャックのツー・ペア」
+
+@@message{"faceFile":"31_fa_magro_0_2_0_1_0.png","label":"マーグロ","voiceFile":"magro_0027.mp3","target":"message"}
+	「……く！　おい、テメエのカードめくれよ」
+
+@@message{"target":"message"}
+	――……
+
+@@message{"faceFile":"31_fa_magro_0_1_0_1_0.png","label":"マーグロ","voiceFile":"magro_0028.mp3","target":"message"}
+	「――ふざけやがって。
+	　チッ、おい、ディーラー。めくってやれ！」
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"card4","volume":0.5,"file":"SE_ld1_00171.mp3"}
+@@message{"target":"message"}
+	ディーラーが手を伸ばし、俺の目の前のカードを表返す。
+	……カードの音が、１枚、２枚……。
+	それが終わると――
+
+@@soundfade{"volume":0,"target":"card4"}
+//;SE:ざわめき　しずかな驚き
+
+@@message{"target":"message"}
+	……周りの見物人の口から、どよめきが漏れ出た。
+
+//;デュース:２のこと
+@@message{"faceFile":"","label":"シカゴマフィア１","voiceFile":"","target":"message"}
+	「……スリーカード……！　――デュースの……！」
+
+//;↓キレかけたけど、思い直して余裕のフリ
+@@message{"faceFile":"31_fa_magro_0_0_0_1_0.png","label":"マーグロ","voiceFile":"magro_0029.mp3","target":"message"}
+	「く……！　このやろう……。
+	　――フ、ふふ。そうか、ラッキードッグか。
+	　なーるほどねえ。そうか」
+
+@@message{"faceFile":"31_fa_magro_0_0_0_1_0.png","label":"マーグロ","voiceFile":"magro_0030.mp3","target":"message"}
+	「この程度のツキはあるってことか、てめえ。
+	　だったら……そうだそうだ、忘れてたぜ。
+	　こっちも掛け金を出してやらねえとなあ――」
+
+@@message{"target":"message"}
+	シカゴのヤクザはあざ笑うようにそう言うと、テーブ
+	ルの上に悪趣味なワニ皮の財布をドンと置く。
+	そして、
+
+@@message{"faceFile":"31_fa_magro_0_0_0_1_0.png","label":"マーグロ","voiceFile":"magro_0031.mp3","target":"message"}
+	「てめえが勝ち続けたら、こいつはおまえのもんだ。
+	　――てめえの持ち金はその十本の指。
+	　降りるのはナシだ、俺を楽しませろよ……！」
+
+@@message{"target":"message"}
+	………
+
+@@sestop{}
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[rockwell03_03dianapalace06_sub01_ethan:＜count_CR5 3未満＞]
+// →[rockwell03_03dianapalace07:＜count_CR5 3以上＞]
+
+// END

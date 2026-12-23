@@ -1,0 +1,537 @@
+//シーンID[ rockwell05_03gdhq07 ]
+@@sound{"volume":1,"file":"BGM_bad02.mp3"}
+@@image{"file":"BG02_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;場面切り替え
+//;背景:ロックウェル/GD本部/上階階段（昼、煙）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG02_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Б а к ш и , п р и щ у р и в г л а з с
+	к в о з ь д р о б о в и к , у ж е в ы
+	с т р е л и в ш и й , с м о т р и т п
+
+@@message{"target":"message"}
+	о т у с т о р о н у в с п ы ш к и и д
+	ы м а и с ц о к а н ь е м з у б о в щ
+	ё л к а е т .
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_8_4_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0697.mp3","target":"message"}
+	« И з к о м н а т ы с т а р и к а о д и н д у р а к в ы ш е л
+	. — Т а м о р д а — з а д н и ц а и з п о д ч и н ё н н ы х Д
+	е й в а . Б и н г о в е д ь - е , Д ж а н . »
+
+//;↓臭スーツ　＝　クサスーツ　でお願いいたします
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1075.mp3","target":"message"}
+	« Т о г д а т о т в о н ю ч и й к о с т ю м - п а р е н ь т о
+	ж е в н у т р и , а . … В р ы в а е м с я , ч т о л и »
+
+//;SE:ショットガン薬室開放
+@@se{"playCount":0,"ambient":false,"id":"maga","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_1_3_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0698.mp3","target":"message"}
+	« О - у , у н а с п а т р о н о в о с т а л с я о д и н . Б ы
+	с т р о н а д о и с х о д р е ш а т ь , а - а »
+
+@@soundfade{"volume":0,"target":"maga"}
+//;SE:ショットガン薬室閉鎖
+
+@@se{"playCount":0,"ambient":false,"id":"maga2","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Б а к ш и п е р е л а м ы в а е т д р
+	о б о в и к п о п о л а м , о д н и м
+	г л а з о м с м о т р и т н а з а д о
+
+@@message{"target":"message"}
+	с т а в ш е й с я п у л и и с н о в а
+	с к л а д ы в а е т р у ж ь ё . Я к л
+	а д у с т а л ь н о й р ы ч а г и ж е
+
+@@message{"target":"message"}
+	с т я н у ю к а н и с т р у в к о р и
+	д о р е .
+
+@@message{"target":"message"}
+	Т у т —
+
+@@soundfade{"volume":0,"target":"maga2"}
+@@message{"faceFile":"","label":"Чикагская мафия 22","voiceFile":"","target":"message"}
+	« … ! Ч ё р т , с ю д а ! ! Б о с с в
+	о п а с н о с т и … С к о р е е … ! !
+	»
+
+//;SE:階段を駆け登ってくる　複数
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"step2","volume":0,"file":"SE_S181-34.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"step","volume":0,"file":"SE_Footstep_0049.mp3"}
+@@soundfade{"time":1000,"volume":0.6,"target":"step"}
+@@soundfade{"time":1000,"volume":0.6,"target":"step2"}
+@@wait{"force":false,"time":1000}
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_4_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0699.mp3","target":"message"}
+	« У у п с . С н и з у т о ж е л я г у ш а т а п р и ш л и в е
+	д ь . — Ч т о д е л а т ь ? Т а м я … »
+
+@@soundfade{"time":1000,"volume":0,"target":"step"}
+@@soundfade{"time":1000,"volume":0,"target":"step2"}
+//;SE:レバーでブリキ缶を突く、切り裂く　溢れる液体
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"reba","volume":1,"file":"SE_A5_04118.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"reba2","volume":1,"file":"SE_Action_0009.mp3"}
+@@wait{"force":false,"time":750}
+@@soundfade{"volume":0,"target":"reba2"}
+@@soundfade{"volume":0,"target":"reba"}
+@@se{"playCount":0,"ambient":false,"id":"reba3","volume":1,"file":"SE_A5_04118.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"reba4","volume":1,"file":"SE_Action_0009.mp3"}
+@@wait{"force":false,"time":750}
+@@soundfade{"volume":0,"target":"reba3"}
+@@soundfade{"volume":0,"target":"reba4"}
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_1_3_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0700.mp3","target":"message"}
+	« О - о - и ? Ч т о д е л а е ш ь , Д ж а н »
+
+@@se{"playCount":0,"ambient":false,"id":"water","volume":1,"file":"SE_Water_0010.mp3"}
+	Я н е о т в е ч а ю Б а к ш и — п р о
+	д е л ы в а ю р ы ч а г о м д ы р у в
+	п о д н я т о й с ю д а ж е с т я н о
+
+@@message{"target":"message"}
+	й к а н и с т р е и в ы л и в а ю б е
+	н з и н н а р у ж у .
+
+@@soundfade{"volume":0,"target":"water"}
+@@se{"playCount":0,"ambient":false,"id":"kick","volume":1,"file":"SE_A5_04108.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"can","volume":1,"file":"SE_B9_07107.mp3"}
+@@soundfade{"volume":0,"target":"can"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	Я э т у р а з о р в а н н у ю к а н и
+	с т р у п и н к о м с б р а с ы в а ю
+	с л е с т н и ц ы .
+
+//;SE:階段を落ちるブリキ缶　飛び散るガソリン
+
+@@soundfade{"volume":0,"target":"kick"}
+@@se{"playCount":0,"ambient":false,"id":"can2","volume":1,"file":"SE_B9_07107.mp3"}
+@@soundfade{"time":3000,"volume":0,"target":"can2"}
+	К а н и с т р а , п о д п р ы г и в а
+	я , к а т и т с я п о л е с т н и ц е
+	, р а з б р ы з г и в а я с о д е р ж
+
+@@message{"target":"message"}
+	и м о е , — н а л е с т н и ч н о й п
+	л о щ а д к е с п л ю щ и в а е т с я
+	и з а м и р а е т .
+
+@@message{"faceFile":"01_fa_gian_bad1_1_1_0_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1076.mp3","target":"message"}
+	« … О с с . В р ы в а е м с я в т у к о м н а т у , к а к е ё
+	т а м . »
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_8_1_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0701.mp3","target":"message"}
+	« О г о . В о т о н о ч т о . »
+
+@@soundfade{"time":500,"volume":0,"target":"can2"}
+	М ы с Б а к ш и , у х м ы л ь н у в ш
+	и с ь д р у г д р у г у к л ы к а м и
+	, к р и в и м р т ы — и в ы п р ы г и
+
+@@message{"target":"message"}
+	в а е м в к о р и д о р в е р х н е г
+	о э т а ж а .
+
+@@message{"target":"message"}
+	Т а м — п е р е д д в е р ь ю в к о н
+	ц е к о р и д о р а ч е т в ё р т о г
+	о э т а ж а — м у ж ч и н ы в к о с т
+
+@@message{"target":"message"}
+	ю м а х п о д н и м а ю т к р и к и ,
+	п о х о ж и е н а в о п л и .
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"don","volume":1,"file":"SE_Facilities_0021.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"don2","volume":1,"file":"SE_Facilities_0021.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"don3","volume":1,"file":"SE_Facilities_0021.mp3"}
+@@wait{"force":false,"time":250}
+@@message{"faceFile":"","label":"Чикагская мафия 23","voiceFile":"","target":"message"}
+	« Ч - ч ё р т ! ! Э й , с к о р е е о
+	т к р о й т е э т у д в е р ь ! ! »
+
+@@soundfade{"time":500,"volume":0,"target":"don"}
+@@soundfade{"time":500,"volume":0,"target":"don2"}
+@@soundfade{"time":500,"volume":0,"target":"don3"}
+@@message{"faceFile":"","label":"Чикагская мафия 24","voiceFile":"","target":"message"}
+	« Ч ё р т , д в е р ь … С т о й с т о
+	р о н ы з а м о к — »
+
+@@message{"target":"message"}
+	О н и в ц е п и л и с ь в д в е р ь ,
+	и о д и н и з н и х н а п р а в л я е
+	т н а н а с с т в о л п у л е м ё т а
+
+@@message{"target":"message"}
+	. Т о т ч ё р н ы й с т в о л в и д е
+	н — в т о т м о м е н т .
+
+//;SE:バクシーショットガン
+//;SE:砕けるドア　人体バラバラ
+
+@@colorflush{"color":4093640703,"time":10,"postTime":50,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"shot","volume":1,"file":"SE_elephantgun.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"door","volume":0.45,"file":"SE_Facilities_0014.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"meat","volume":0.45,"file":"SE_ld1_00080.mp3"}
+	Я к у д з а , т о л к а в ш и е с я у
+	д в е р и , … — к а р т е ч ь , б у д
+	т о б у р я , в м е с т е с д в е р ь
+
+@@message{"target":"message"}
+	ю р а з р ы в а е т и х ,
+
+@@soundfade{"time":500,"volume":0,"target":"shot"}
+@@soundfade{"time":500,"volume":0,"target":"door"}
+@@soundfade{"time":500,"volume":0,"target":"meat"}
+//;SE:錆びた鉄が軋む、崩れる
+
+@@se{"playCount":0,"ambient":false,"id":"misi2","volume":1,"file":"SE_A5_07227.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"misi2"}
+	… и ч е р е з п р о б и т у ю в с т о
+	р о н у г о л у б о г о н е б а д ы р
+	у , н е и з д а в к р и к а , с д у в
+
+@@message{"target":"message"}
+	а е т н а р у ж у и и с ч е з а ю т .
+	… Н а т о т ц в е т г о л у б о г о н
+	е б а — Б а к ш и .
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_0_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0702.mp3","target":"message"}
+	« … А х . П о ж а р н у ю л е с т н и ц у с д у л о н а п р о
+	ч ь . … А н а з а д - т о к а к ? »
+
+@@message{"faceFile":"01_fa_gian_bad1_1_8_1_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1077.mp3","target":"message"}
+	« Т а к а я з а б о т а — п о т о м , п о т о м ! — В о т ! !
+	»
+
+//;SE:階段を駆け登ってくる　複数
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"step3","volume":0,"file":"SE_S181-34.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"step4","volume":0,"file":"SE_Footstep_0049.mp3"}
+@@soundfade{"time":1000,"volume":1,"target":"step3"}
+@@soundfade{"time":1000,"volume":1,"target":"step4"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	К т о м у м о м е н т у ш а г и п а р
+	н е й , п о д н и м а ю щ и х с я п о
+	л е с т н и ц е , у ж е б ы л и с о в
+
+@@message{"target":"message"}
+	с е м р я д о м . Я в ы х в а т ы в а
+	ю Л ю г е р —
+
+@@message{"target":"message"}
+	… Ц е л ю с ь п о д л е с т н и ц у .
+	Т у д а в з б е г а ю щ и е з в у к и
+	м н о г и х к о ж а н ы х б о т и н о
+
+@@message{"target":"message"}
+	к и р у г а н ь я к у д з а — п о я в
+	л я ю т с я .
+
+@@soundfade{"time":500,"volume":0,"target":"step3"}
+@@soundfade{"time":500,"volume":0,"target":"step4"}
+	— Н а з а л и т о й б е н з и н о м л
+	е с т н и ч н о й п л о щ а д к е .
+
+@@message{"faceFile":"","label":"Чикагская мафия 22","voiceFile":"","target":"message"}
+	« … ! ! Т - т у т ! У в а х ! ? »
+
+@@message{"faceFile":"01_fa_gian_bad1_1_1_0_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1078.mp3","target":"message"}
+	« … Б а х . »
+
+@@se{"playCount":0,"ambient":false,"id":"doki","volume":1,"file":"SE_LF_0014.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	Я в ы с т р е л и в а ю и з п и с т о
+	л е т а , в ы к р и к н у в « б а х »
+	, — и с р а з у ж е о т п р ы г и в а
+
+@@message{"target":"message"}
+	ю в к о р и д о р у л е с т н и ц ы .
+	— Н у . П о б е ж и ш ь в в е р х ? И
+	л и к а к ?
+
+@@soundfade{"time":500,"volume":0,"target":"doki"}
+@@message{"faceFile":"","label":"Чикагская мафия 22","voiceFile":"","target":"message"}
+	« Ч ё р т о в м а л ь ч и ш к а а ! Н
+	а с м е х а е ш ь с я ! ! »
+
+//;SE:ジャキ　マシンガンを構える
+@@se{"playCount":0,"ambient":false,"id":"jaki","volume":1,"file":"SE_Weapon_0041.mp3"}
+@@message{"faceFile":"","label":"Подчинённый Дейва 5","voiceFile":"","target":"message"}
+	« … ! Н е ! Н е с т р е л я й т е ! !
+	Г а з — »
+
+@@soundfade{"time":500,"volume":0,"target":"jaki"}
+//;SE:マシンガン発射
+//;SE:演出　瞬時に引火、爆炎
+
+@@se{"playCount":0,"ambient":false,"id":"machi","volume":1,"file":"SE_Weapon_0002.mp3"}
+@@wait{"force":false,"time":250}
+@@soundfade{"time":500,"volume":0,"target":"machi"}
+@@se{"playCount":0,"ambient":false,"id":"bomb","volume":1,"file":"SE_Weapon_0012.mp3"}
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@se{"playCount":0,"ambient":true,"id":"fire","volume":0.35,"file":"SE_Ambient_0025.mp3"}
+@@image{"file":"BG02_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+	Н а п л о щ а д к е , п о л н о й б е
+	н з и н о в ы х п а р о в , д у р а к
+	ж м ё т с п у с к и п а л и т и з п у
+
+@@message{"target":"message"}
+	л е м ё т а . В с п ы ш к а е г о с т
+	в о л а —
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_8_5_3_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0703.mp3","target":"message"}
+	« Т т , о - о - о ! »
+
+@@message{"target":"message"}
+	Д о н а с , с к р ы в ш и х с я в т е
+	н и к о р и д о р а , у ж е р а з д у
+	в а е т с я в с п ы ш к а б е н з и н
+
+@@message{"target":"message"}
+	а . К р а с н о - ч ё р н о е п л а м
+	я , б у д т о о г р о м н ы й я з ы к
+	, л и ж е т л е с т н и ц у и к о р и
+
+@@message{"target":"message"}
+	д о р ,
+
+@@message{"faceFile":"","label":"Чикагская мафия 22","voiceFile":"","target":"message"}
+	« А , а - а ! Г и … х и - а - а - а -
+	а ! ! »
+
+@@message{"target":"message"}
+	И з п л а м е н и б р ы з ж у т к р и
+	к и я к у д з а , в с ё т е л о к о т
+	о р ы х л и з н у л о о г н ё м , а в
+
+@@message{"target":"message"}
+	д о х н о в л ё н н ы м и м п л а м е
+	н е м о б о ж г л о т р а х е ю и л ё
+	г к и е . Т о п л а м я п е р е к и д
+
+@@message{"target":"message"}
+	ы в а е т с я н а с т е н ы и к р ы ш
+	у з д а н и я .
+
+@@message{"target":"message"}
+	— М ы с Б а к ш и , т о к р а е м г л
+	а з а г л я д я , б е ж и м ,
+
+@@soundfade{"time":500,"volume":0,"target":"bomb"}
+@@soundfade{"time":500,"volume":0,"target":"fire"}
+//;SE:走る　ふたり
+
+@@se{"playCount":0,"ambient":false,"id":"step5","volume":1,"file":"SE_S181-22.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"step6","volume":1,"file":"SE_S181-18.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+	Н а б е г у Б а к ш и у ж е у б и р а
+	е т б е с п о л е з н ы й д р о б о в
+	и к в к о б у р у , а в о з в р а щ а
+
+@@message{"target":"message"}
+	ю щ е й с я р у к о й в ы т а с к и в
+	а е т н о ж д л я м я с а . Я с Л ю г
+	е р о м и ш и н н ы м р ы ч а г о м в
+
+@@message{"target":"message"}
+	о б е и х р у к а х б е г у —
+
+@@message{"target":"message"}
+	Д о д в е р и о ф и с а , р а з о р в
+	а н н о й д р о б о в и к о м Б а к ш
+	и , б е ж и м . И я —
+
+//;背景:ロックウェル/GD本部/上階階段（昼、煙）
+// ▼BG：画像コマンド
+@@soundfade{"time":1000,"volume":0,"target":"step5"}
+@@soundfade{"time":1000,"volume":0,"target":"step6"}
+@@image{"file":"BG02_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@message{"faceFile":"01_fa_gian_bad1_1_8_0_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1079.mp3","target":"message"}
+	« … ! С е й ! »
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"bun","volume":1,"file":"SE_Weapon_0025_low.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"doka","volume":1,"file":"SE_A5_07219.mp3"}
+	В о с т а т к и д в е р и ш в ы р я ю
+	ш и н н ы й р ы ч а г . К у в ы р к а
+	я с ь л е т и т с т а л ь н о й п р у
+
+@@message{"target":"message"}
+	т , б ь ё т с я о б е т о н д ы р ы ,
+	и з д а в а я о г л у ш и т е л ь н ы
+	й з в у к — т у д а ,
+
+@@soundfade{"time":500,"volume":0,"target":"bun"}
+@@soundfade{"time":500,"volume":0,"target":"doka"}
+@@message{"faceFile":"","label":"Чикагская мафия 25","voiceFile":"","target":"message"}
+	« У , у в а - а - а - а ! ! »
+
+//;SE:マシンガン発射　複数
+
+@@se{"playCount":0,"ambient":false,"id":"machi2","volume":0.4,"file":"SE_Weapon_0036.mp3"}
+@@wait{"force":false,"time":200}
+@@se{"playCount":0,"ambient":false,"id":"machi3","volume":0.4,"file":"SE_Weapon_0036.mp3"}
+	И з к о м н а т ы с т р е л я ю т и з
+	п у л е м ё т о в . — В е р о я т н о
+	д в а … и л и б о л ь ш е . Р ы ч а г
+
+@@message{"target":"message"}
+	, с т а в ш и й п р и м а н к о й , п
+	у л я м и о т б и т , п л я ш е т …
+
+@@soundfade{"time":500,"volume":0,"target":"machi2"}
+@@soundfade{"time":500,"volume":0,"target":"machi3"}
+//;背景:ロックウェル/GD本部/イーサンの部屋（昼、煙）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@image{"file":"BG02_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@message{"faceFile":"32_fa_colombi_0_1_1_1_1.png","label":"Коломби","voiceFile":"colombi_0067.mp3","target":"message"}
+	« … ! Н е , н е с т р е л я … н е с т р е л я й т е — »
+
+@@message{"target":"message"}
+	И п у л е м ё т ы в н у т р и в д р у
+	г з а м о л к а ю т . — Т о л ь к о ч
+	т о с а м с т р е л я л и п о т о м у
+
+@@message{"target":"message"}
+	з н а ю . Э т о н е о с т а н о в и л
+	и с ь — п а т р о н ы к о н ч и л и с
+	ь .
+
+//;背景:ロックウェル/GD本部/上階階段（昼、煙）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@image{"file":"BG02_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@message{"faceFile":"01_fa_gian_bad1_1_5_0_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1080.mp3","target":"message"}
+	« Б а к ш и ! ! »
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_11_1_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0704.mp3","target":"message"}
+	« Х ь ю ! »
+
+@@se{"playCount":0,"ambient":false,"id":"step7","volume":1,"file":"SE_S181-22.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"step8","volume":1,"file":"SE_S181-18.mp3"}
+@@message{"faceFile":"","label":"Чикагская мафия 25","voiceFile":"","target":"message"}
+	« К у … ! А , а ! ? »
+
+@@message{"target":"message"}
+	В ы д о х н у в и з о р т а с в и с т
+	я щ и й з в у к , Б а к ш и н и з к о
+	м ч и т с я в п р о с т р а н с т в о
+
+@@message{"target":"message"}
+	, о т к у д а т о л ь к о ч т о у л е
+	т е л и п у л и , б у д т о з в е р ь
+	, б у д т о з м е я .
+
+@@message{"target":"message"}
+	С л е д о м з а н и м я т о ж е —
+
+//;背景:ロックウェル/GD本部/イーサンの部屋（昼、煙）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@image{"file":"BG02_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@soundfade{"time":500,"volume":0,"target":"step7"}
+@@soundfade{"time":500,"volume":0,"target":"step8"}
+@@message{"faceFile":"","label":"Чикагская мафия 25","voiceFile":"","target":"message"}
+	« К у … ! А , а ! ? »
+
+@@se{"playCount":0,"ambient":false,"id":"maga3","volume":1,"file":"SE_Weapon_0043.mp3"}
+	О д и н я к у д з а с п у л е м ё т о
+	м в ы х в а т ы в а е т о п у с т е в
+	ш и й м а г а з и н и , п р е ж д е ч
+
+@@message{"target":"message"}
+	е м в с т а в и т ь т у д а с л е д у
+	ю щ и й м а г а з и н …
+
+//;SE:空気を切る　ナイフ投げ
+@@soundfade{"time":500,"volume":0,"target":"maga3"}
+@@se{"playCount":0,"ambient":false,"id":"knife","volume":1,"file":"SE_A5_13401.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":100,"pattern":"knife_L_a.png"}
+@@image{"file":"BG02_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":100,"pattern":"knife_L_a.png"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@wait{"force":false,"time":10}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@se{"playCount":0,"ambient":false,"id":"meat2","volume":1,"file":"SE_ld1_00080.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"Чикагская мафия 25","voiceFile":"","target":"message"}
+	« Х ю ! »
+
+@@soundfade{"time":500,"volume":0,"target":"meat2"}
+@@se{"playCount":0,"ambient":false,"id":"down","volume":1,"file":"SE_A5_10317.mp3"}
+	Б р о ш е н н ы й Б а к ш и н о ж г л
+	у б о к о в о н з и л с я в е г о л и
+	ц о . Т о т , к а ч н у в ш и с ь , р
+
+@@message{"target":"message"}
+	у х н у л —
+
+@@soundfade{"time":500,"volume":0,"target":"down"}
+@@message{"faceFile":"","label":"Чикагская мафия 26","voiceFile":"","target":"message"}
+	« Г у а - а - а ! ! »
+
+@@message{"target":"message"}
+	Е щ ё о д и н … ! ! Э т о г о м а ф и
+	о з и , б ы с т р о б р о с и в ш е г
+	о о п у с т е в ш и й п у л е м ё т и
+
+@@message{"target":"message"}
+	в ы т а щ и в ш е г о п и с т о л е т
+	, я з а с т р е л и л .
+
+@@sestop{}
+//;SE:ルガー発射
+//;1→0
+//;ボルトオープン
+//;SE:倒れる　２人連続
+
+@@se{"playCount":0,"ambient":false,"id":"ruga","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"blood","volume":1,"file":"SE_ld1_00083.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@wait{"force":false,"time":10}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@wait{"force":false,"time":250}
+@@message{"target":"message"}
+	… Ч ё р т ! ! П а т р о н ы к о н ч и
+	л и с ь , ч т о л и !
+
+@@soundfade{"time":500,"volume":0,"target":"blood"}
+@@soundfade{"time":500,"volume":0,"target":"ruga"}
+@@se{"playCount":0,"ambient":false,"id":"down2","volume":1,"file":"SE_A5_10317.mp3"}
+// →[rockwell05_03gdhq08:]
+// END

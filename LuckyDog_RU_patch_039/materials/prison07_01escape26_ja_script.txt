@@ -1,0 +1,150 @@
+//シーンID[ prison07_01escape26 ]
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;;爆発の余波に巻き込まれるジャン
+//;;抜け道の洞窟の中のジャンとバクシー
+//;背景:刑務所/トンネル
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep1","volume":0,"file":"SE_Footstep_0054.mp3"}
+@@soundfade{"time":1000,"volume":0.5,"target":"FukusuStep1"}
+@@image{"file":"BG01_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:トンネルの中を進む　狭い、引きずる
+@@se{"playCount":0,"ambient":false,"id":"Gian_Tral01","volume":0.65,"file":"SE_B3_03119.mp3"}
+	……俺は、暗闇の中――
+	ギャングたちにズタ袋のように引きずられてゆく。
+	時おり、頭や肩、腕がトンネルの壁にぶつかる。
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":500,"volume":0,"target":"Gian_Tral01"}
+@@se{"playCount":0,"ambient":false,"id":"Gian_Tral02","volume":0.55,"file":"SE_A5_10317.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+	……ぶつかる、激痛。……壁は、木材か……？
+	闇の中、火星人の熱線のような懐中電灯の閃光が走っ
+	て……腐ったトンネルの内部を照らしだす。
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Tral02"}
+	……予想よりも、古いトンネル――
+	……湿気と時間で、だいぶガタが出ているのが見える、
+	……本当に……外に、出られるのか……？
+
+@@message{"faceFile":"","label":"囚人Ｃ","voiceFile":"","target":"message"}
+	「もう少しです、ボス。
+	　コーディたちが出口を押さえてます」
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_4_0_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0201.mp3","target":"message"}
+	「おうおう。……にしても狭えな、くそ。
+	　オンボロ年増トンネルのくせにキツキツとか。
+	　ンだそりゃあ、誘ってんのかクソが――」
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+//;↓学校で手を挙げて風味
+@@message{"faceFile":"02_fa_baxy_bad2_0_10_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0202.mp3","target":"message"}
+	「勃起しました！」
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":1000,"volume":0,"target":"FukusuStep1"}
+@@se{"playCount":0,"ambient":true,"id":"Quake01","volume":0.5,"file":"SE_Ambient_0077.mp3"}
+@@effect{"wait":true,"patterns":[{"x":0,"repeat":8,"time":1000,"y":12,"pattern":"vibration"}],"id":"UC_Quake01","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+	な……？　なん、だ……？
+
+@@soundfade{"time":1500,"volume":0,"target":"Quake01"}
+@@message{"faceFile":"02_fa_baxy_bad2_0_1_5_0_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_0203.mp3","target":"message"}
+	「うぉっ。今度のはでけえな、オイ」
+
+@@layervisible{"visible":false,"id":"message"}
+@@effectcommand{"command":"commandStop","id":"UC_Quake01"}
+//;SE:バラバラバラ、と落盤、軋む木材、折れる
+@@image{"file":"BG01_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"Stone01","volume":1,"file":"SE_A3_07062.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Piller_Break01","volume":0.8,"file":"SE_392.mp3"}
+@@image{"file":"BG01_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":300,"pattern":"amf03_slant02_rt.png"}
+@@image{"file":"BG01_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@message{"faceFile":"","label":"囚人Ｃ","voiceFile":"","target":"message"}
+	「うわっ！？　やばい、ボス……！」
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":500,"volume":0,"target":"Stone01"}
+@@soundfade{"time":500,"volume":0,"target":"Piller_Break01"}
+//Unity対策でコメントアウツ
+//screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@se{"playCount":0,"ambient":true,"id":"Quake02","volume":1,"file":"SE_A1_08156.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Quake03","volume":0.5,"file":"SE_Ambient_0077.mp3"}
+@@effect{"wait":false,"patterns":[{"time":25,"params":{"$y":8,"$x":0},"pattern":"move"},{"time":25,"params":{"$y":-8,"$x":0},"pattern":"move"}],"id":"UC_Quake02","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"allImageLayer"}
+@@message{"faceFile":"02_fa_baxy_bad2_0_6_4_1_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_0204.mp3","target":"message"}
+	「チイっ！　行け、てめえら！！」
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep2","volume":0.55,"file":"SE_Footstep_0029.mp3"}
+@@image{"file":"BG01_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"BG01_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+//;SE:ゴゴゴと地鳴り、大きな木材が避ける
+@@se{"playCount":0,"ambient":false,"id":"Piller_Break02","volume":1,"file":"SE_392.mp3"}
+	な、な……！　崩れ――
+
+@@soundfade{"time":1500,"volume":0,"target":"Piller_Break02"}
+	……やばい、トンネルが崩れる、崩落……！？
+	俺は逃げることも自分の身体を動かすことも出来ない、
+	その恐怖の中で――すさまじい轟音に揺さぶられる。
+
+@@message{"target":"message"}
+	……逃げないと――必死に、それだけを思ったとき。
+
+//;SE:木材、土砂が崩れる。ゴン！と鈍い衝突音
+@@se{"playCount":0,"ambient":false,"id":"Gian_HeadHIT","volume":0.55,"file":"SE_Action_0012.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"FukusuStep2"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	……殴られた、クソまただ、あの野郎――
+	……俺は、アタマに、背中に激痛を感じて――
+	……違う、痛い……重い……重い、苦し……！！
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":500,"volume":0,"target":"Gian_HeadHIT"}
+@@effectcommand{"command":"commandStop","id":"UC_Quake02"}
+@@message{"target":"message"}
+	……息が、できない…………。
+	……俺は、叩き潰され……上からトラックか何かが
+	乗っかってきたような重さ、激痛で――
+
+//;↓崩れてきた木材を支えて踏ん張ってる
+@@message{"label":"バクシー","voiceFile":"baxy_0205.mp3","target":"message"}
+	「クソがあああ！　……ぐおおお！！」
+
+@@message{"target":"message"}
+	……息が……押しつぶされ、肺から絞り出された……。
+
+@@soundfade{"time":1500,"volume":0,"target":"Quake02"}
+@@soundfade{"time":1500,"volume":0,"target":"Quake03"}
+@@message{"target":"message"}
+	……苦し…………。
+	………………――――
+
+//;フェードアウトと崩落のSE　次第に小さく
+//;※　バッドエンドっぽいタイミングで沈黙
+// →[prison07_01escape27:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@sestop{}
+@@wait{"force":false,"time":3000}
+// END

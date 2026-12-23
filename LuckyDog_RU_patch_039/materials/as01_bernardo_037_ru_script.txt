@@ -1,0 +1,230 @@
+//シーンID[ as01_bernardo_037 ]
+
+@@sound{"volume":1,"file":"BGM_bad19.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;場面転換
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+	Джанмарко вернулся в кольцо
+	и первым — раненых и девчонку.
+
+@@message{"target":"message"}
+	Но тем привлёк внимание
+	чикагской мафии.
+
+@@message{"target":"message"}
+	Опозоренные бродягами,
+	они рванулись в погоню.
+
+@@se{"playCount":0,"ambient":false,"id":"Step1","volume":1,"file":"SE_S181-18.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG03_50_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@soundfade{"time":1500,"volume":0,"target":"Step1"}
+@@message{"faceFile":"61_fa_gianmarco_0_3_0_2_0.png","label":"Джанмарко","voiceFile":"gianmarco_0013.mp3","target":"message"}
+	Свинья, сюда — трюфель тут!
+
+@@message{"target":"message"}
+	Кинув себя приманкой, он
+	увёл колонну в другую сторону.
+
+@@message{"faceFile":"61_fa_gianmarco_0_1_0_2_0.png","label":"Джанмарко","voiceFile":"gianmarco_0014.mp3","target":"message"}
+	Отлично: дальше переулок
+	для машин закрыт──!
+
+//;ＳＥ　機関銃の音（タイプライター）
+@@se{"playCount":0,"ambient":false,"id":"MachineGun1","volume":0.5,"file":"SE_Weapon_0005.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Cyodan1","volume":1,"file":"SE_Weapon_0046.mp3"}
+@@colorflush{"color":3841982463,"time":50,"postTime":150,"preTime":50}
+@@soundfade{"time":1500,"volume":0,"target":"Cyodan1"}
+@@message{"faceFile":"61_fa_gianmarco_0_2_1_0_1.png","label":"Джанмарко","voiceFile":"gianmarco_0015.mp3","target":"message"}
+	А-а──!
+
+@@message{"target":"message"}
+	Со звуком пишущей машинки
+	пулемёт из машины бил в Джанмарко.
+
+@@message{"target":"message"}
+	Пуля пролетела вплотную —
+	ноги сковались, он замер.
+
+@@message{"target":"message"}
+	К счастью, стрельба
+	кончилась раньше десятка.
+
+@@soundfade{"time":500,"volume":0,"target":"MachineGun1"}
+@@message{"faceFile":"","label":"Бандит 2","voiceFile":"","target":"message"}
+	Не двигайся, сопляк!
+	Кишки твои псам съем!
+	Легко не убью!!
+
+@@message{"target":"message"}
+	Вспомнив о недолгой жизни,
+	Джанмарко задержал дыхание.
+
+@@message{"target":"message"}
+	И вот — за спиной Джанмарко──
+
+//;ＳＥ　トラック近付いてきた
+
+@@se{"playCount":0,"ambient":false,"id":"Truck1","volume":0.6,"file":"SE_Vehicle_0027.mp3"}
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf05_circle01.png"}
+@@image{"file":"BG03_50_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG03_50_02.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	На рев приближающегося
+	двигателя Джанмарко обернулся.
+
+@@soundfade{"time":1500,"volume":0,"target":"Truck1"}
+	Неожиданно появились чёрные
+	грузовики — прямо сюда.
+
+@@message{"faceFile":"61_fa_gianmarco_0_3_0_1_1.png","label":"Джанмарко","voiceFile":"gianmarco_0016.mp3","target":"message"}
+	Ха-ха, между двух огней…
+	безвыходно. Пора решиться
+	и мне──
+
+@@se{"playCount":0,"ambient":false,"id":"Gasa1","volume":1,"file":"SE_LF_0009.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Gasa1"}
+	С решимостью рука нырнула
+	в мешок. Первым — спички.
+
+@@message{"target":"message"}
+	На дне — последний динамит.
+	Им утащу с собой хоть нескольких.
+
+@@message{"faceFile":"","label":"Бандит 2","voiceFile":"","target":"message"}
+	Что за грузовик… свой?
+
+@@message{"target":"message"}
+	Бандиты помахали: подмога от босса?
+
+@@message{"target":"message"}
+	Грузовик встал боком; боковина
+	беззвучно поднялась──
+
+@@message{"target":"message"}
+	На платформе — военный
+	тяжёлый пулемёт на станине.
+	За ним — по три в чёрном.
+
+@@soundfade{"volume":0,"time":1000}
+@@message{"faceFile":"61_fa_gianmarco_0_1_1_0_1.png","label":"Джанмарко","voiceFile":"gianmarco_0017.mp3","target":"message"}
+	А…?
+
+//▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//;ＳＥ　ダダダ（ブローニングM2あたり？）
+@@se{"playCount":0,"ambient":true,"id":"CAL50_1","volume":0.55,"file":"SE_Weapon_0010_infinity.mp3"}
+// 初期値に対する操作→操作後の色でreverseで初期値に戻す→で繰り返し
+@@effect{"wait":false,"patterns":[{"time":50,"params":{"matrix":[2.5,0,0,0,0,0,2.5,0,0,0,0,0,2.5,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"time":50,"params":{"reverse":true,"matrix":[2.5,0,0,0,0,0,2.5,0,0,0,0,0,2.5,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BrightUpDown","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"image1"}
+@@se{"playCount":0,"ambient":false,"id":"bulett_pass1","volume":1,"file":"SE_DSSE0010.mp3"}
+	Длинный Bull Barrel калибра 50 вспыхнул.
+
+@@se{"playCount":0,"ambient":false,"id":"bulett_pass2","volume":1,"file":"SE_DSSE0011.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Chi_Bisya1","volume":1,"file":"SE_ld1_00083.mp3"}
+	Буря пуль снесла темноту
+	трущоб и чикагцев.
+
+@@se{"playCount":0,"ambient":false,"id":"bulett_pass3","volume":1,"file":"SE_DSSE0012.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Chi_Bisya1"}
+@@se{"playCount":0,"ambient":false,"id":"Hakai1","volume":1,"file":"SE_A1_08143.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Hakai1"}
+@@se{"playCount":0,"ambient":false,"id":"bulett_pass4","volume":1,"file":"SE_DSSE0013.mp3"}
+	Бежать некогда и незачем.
+	Избыток энергии дробил ящики,
+	машины, кирпич, бетон — насквозь.
+
+@@se{"playCount":0,"ambient":true,"id":"Fire1","volume":0,"file":"SE_Ambient_0025.mp3"}
+@@soundfade{"time":2000,"volume":0.6,"target":"Fire1"}
+@@se{"playCount":0,"ambient":false,"id":"bulett_pass5","volume":1,"file":"SE_DSSE0014.mp3"}
+@@message{"target":"message"}
+	Через мгновение из простреленных
+	машин хлынул бензин — и занялся.
+	Но криков сгорающих не было.
+
+@@wait{"force":false,"time":500}
+//;射撃やめ。
+@@soundfade{"time":250,"volume":0,"target":"CAL50_1"}
+@@effectcommand{"command":"commandStop","id":"UC_BrightUpDown"}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+//▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+@@image{"file":"BG03_50_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	После стрельбы живых не осталось.
+	Вокруг трупов — чёрные лужи.
+
+@@message{"faceFile":"61_fa_gianmarco_0_1_1_1_1.png","label":"Джанмарко","voiceFile":"gianmarco_0018.mp3","target":"message"}
+	…Что это такое…
+
+@@message{"target":"message"}
+	Джанмарко заметил: ноги
+	его дрожат.
+
+//;ＳＥ　ザッ
+
+@@se{"playCount":0,"ambient":false,"id":"Step2","volume":1,"file":"SE_Footstep_0047.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"Step2"}
+	С платформы грузовика
+	спрыгнул один в чёрном.
+
+@@message{"target":"message"}
+	Особый чёрный костюм-пальто,
+	белая рубашка. Усы и борода —
+	молодой суровый мужчина.
+
+@@message{"faceFile":"61_fa_gianmarco_0_1_1_1_1.png","label":"Джанмарко","voiceFile":"gianmarco_0019.mp3","target":"message"}
+	Ты кто…
+
+@@message{"faceFile":"","label":"Леви","voiceFile":"","target":"message"}
+	Ребёнок, иди домой.
+
+@@message{"faceFile":"61_fa_gianmarco_0_1_0_2_1.png","label":"Джанмарко","voiceFile":"gianmarco_0020.mp3","target":"message"}
+	…Дома, куда идти, нет.
+
+@@message{"faceFile":"","label":"Леви","voiceFile":"","target":"message"}
+	— Что, нищий?
+
+@@message{"faceFile":"61_fa_gianmarco_0_2_1_2_1.png","label":"Джанмарко","voiceFile":"gianmarco_0021.mp3","target":"message"}
+	Не так! Не шути, я по приказу
+	второго главы CR:5, Иуда-барин!!
+
+@@message{"faceFile":"","label":"Леви","voiceFile":"","target":"message"}
+	Прости――
+
+@@message{"target":"message"}
+	Убедившись, что выживших нет…
+	мужик обернулся к Джанмарко.
+
+@@message{"faceFile":"","label":"Леви","voiceFile":"","target":"message"}
+	Я Лев.
+
+@@message{"faceFile":"61_fa_gianmarco_0_1_0_1_1.png","label":"Джанмарко","voiceFile":"gianmarco_0022.mp3","target":"message"}
+	А… — я Джанмарко.
+	Прости, забудь, что было.
+	Спасибо, друг.
+
+@@message{"faceFile":"","label":"Леви","voiceFile":"","target":"message"}
+	Нет, это приказ моего
+	учителя. Но верно… дружбе
+	времени не нужно, Джанмарко.
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":1000,"volume":0,"target":"Fire1"}
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+// →[as01_bernardo_038:]
+// END

@@ -1,0 +1,74 @@
+//シーンID[ as02_luchino_024 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;朝、デイバンホテル
+//;ＳＥ　電話の音
+
+@@image{"y":-14,"file":"BG50_01_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@se{"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3","ambient":true,"playCount":0}
+@@image{"y":-14,"file":"BG10_43_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":1000,"systemAreaVisible":false,"pattern":"amf01_vertical01.png","reverse":true}
+	浅い眠りから、電話のベルに起こされる。
+
+@@message{"target":"message"}
+	──いちお、寝れたのか、俺。
+	いつの間に朝が来たんだ、って感じだ。
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"id":"Juwaki1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki1"}
+@@message{"faceFile":"01_fa_gian_1_2_4_5_2_0_0.png","label":"ジャン","voiceFile":"gian_3511.mp3","target":"message"}
+	「……モーニン。ダーリンでしょ？」
+
+//03_fa_bernardo_1_1_0_0_0.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0710_phone.mp3","target":"message"}
+	「モーニン、ハニー。
+	　３０分後に、下に迎えの馬車を送る。
+	　それに乗って本部にお戻り、シンデレラ」
+
+@@message{"faceFile":"01_fa_gian_1_2_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_3512.mp3","target":"message"}
+	「でも、もう少しで王子様をたらしこめそうなの──」
+
+//;Ｓｉ＝シ:イタリア語の“はい”
+//;UTF8変換後アクセント記号付きｉに置換。
+//03_fa_bernardo_1_1_1_0_0.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0711_phone.mp3","target":"message"}
+	「Ｓｉ以外の返事は、聞かないよ。
+	　ルキーノと一緒に本部に戻るんだ、ジャン」
+
+@@message{"target":"message"}
+	ベルナルドがピリピリ来ているのが分かる。
+	心配させてんだよな……良心が少し痛む。
+
+@@message{"faceFile":"01_fa_gian_1_1_4_3_5_0_0.png","label":"ジャン","voiceFile":"gian_3513.mp3","target":"message"}
+	「ルキーノは、別の部屋だ」
+
+//03_fa_bernardo_2_1_0_3_7_0_0_0.png
+@@message{"faceFile":"","label":"ベルナルド","voiceFile":"bernardo_0712_phone.mp3","target":"message"}
+	「ああ。昨夜、連絡を受けた。さっき、帰還要請を
+	　入れたよ。二人とも無事で何よりだ。
+	　──放蕩はしばらく控えて欲しいね」
+
+@@se{"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki_Oku1"}
+@@se{"id":"Kigae1","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"Kigae1"}
+	俺は無言で電話を切り、身支度を始めた。
+
+@@message{"target":"message"}
+	ベルナルドのことだ、きっと、俺にもルキーノにもま
+	さかの脱走をされないよう、ロビーに部下達を大量配
+	置してることだろう……。
+
+// →[as02_luchino_025:]
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@sestop{}
+// END

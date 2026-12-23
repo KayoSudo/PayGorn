@@ -1,0 +1,256 @@
+//シーンID[ as03_giulio_011 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;＃シーン８　ＣＲ：５本部　対峙するベルナルドとハーヴェイ捜査員チーム
+//;背景　ＣＲ：５本部　中庭　ゲート前　～前のシーンと同じ
+
+@@image{"y":-14,"file":"BG10_01_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+	――Железная решётка и железные ворота.
+	Твёрдо закрытые главные ворота штаба
+	CR:5. Перед ними стояли машины и
+
+@@message{"target":"message"}
+	следователи ФБР,
+
+@@message{"faceFile":"03_fa_bernardo_3_1_1_0_1_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0792.mp3","target":"message"}
+	«…………. ――Мм……?»
+
+@@se{"id":"BRAKE_1","volume":1,"file":"SE_Vehicle_0016.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"BRAKE_1"}
+	Им противостоял капо Бернардо Ортолани
+	и его подчинённые. Там ―― по подъездной
+	дороге холма поднялся и остановился
+
+@@message{"target":"message"}
+	седан,
+
+//;SE:走ってきた車　開くドア
+
+@@se{"id":"Car_Door_Open1","volume":1,"file":"SE_Vehicle_0021.mp3","ambient":false,"playCount":0}
+	Это тоже, похоже, следователь, с лицом
+	страдания, ―― подошёл и шепнул на ухо
+	боссу следователей, тому тучному Харви.
+
+@@soundfade{"time":250,"volume":0,"target":"Car_Door_Open1"}
+@@message{"faceFile":"23_fa_harvey_0_2_0_1_1.png","label":"Харви","voiceFile":"harvey_0094.mp3","target":"message"}
+	«……Что? ……Чт-тт, чёрт!! Бесполезная дрянь! Ну, они-то ――»
+
+@@message{"target":"message"}
+	Харви ругался и, сказав это, ――. Заметив
+	смотрящих на него мафиози в чёрных
+	костюмах, он, ахнув, замолчал и сплюнул.
+
+@@message{"faceFile":"23_fa_harvey_0_2_1_1_1.png","label":"Харви","voiceFile":"harvey_0095.mp3","target":"message"}
+	«……Фак, чёрт! В машину, входите!»
+
+@@se{"id":"Car_Door_Close1","volume":1,"file":"SE_Vehicle_0023.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Car_Door_Close1"}
+	Харви, как раз сейчас, посадил
+	подчинённых в машину и сам сел. Там,
+	видно, что-то приказывал, разбрасывая
+
+@@message{"target":"message"}
+	слова.
+
+@@image{"y":-14,"file":"03_st_bernardo_after_002.png","flipX":false,"target":"image1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0793.mp3","target":"message"}
+	«……Фу. Идиоты. ―― Значит, ……»
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_0_0_0_0.png","label":"Джованни","voiceFile":"giovanni_0068.mp3","target":"message"}
+	«……Захват капо провалился. Такая атмосфера была, да»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_4_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0794.mp3","target":"message"}
+	«Аа. Наверное. Если нет, то…… свой настольный миниатюрный
+	калькулятор за ставку дам ―― ……Джан, благополучно, будь,
+	пожалуйста»
+
+@@image{"y":-14,"file":"03_st_bernardo_after_003.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_4_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0795.mp3","target":"message"}
+	«……Пожалуйста, Джулио……! Джана, пожалуйста»
+
+@@se{"id":"Car_Door_Open2","volume":1,"file":"SE_Vehicle_0021.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Car_Door_Open2"}
+	Харви, с лицом, словно съевшим что-то
+	неприятное, вышел из машины. Там ――
+
+//;SE:鉄のドア、開く　事務所風　～さわやか
+
+@@se{"id":"Gate_Open1","volume":0.5,"file":"SE_A5_07205.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"Gate_Open1"}
+@@se{"id":"bukaStep1","volume":1,"file":"SE_S181-43.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"03_st_bernardo_after_002.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":2000,"volume":0,"target":"bukaStep1"}
+	Рядом с главными воротами открылись
+	железные двери с наблюдательной
+	прорезью, и оттуда выбежали подчинённые
+
+@@message{"target":"message"}
+	в чёрном ―― отдали Бернардо честь, а
+	потом…… смотрели, кому докладывать.
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«Команданте, то…… из города, телефон
+	пришёл»
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"Бернардо","voiceFile":"bernardo_0796.mp3","target":"message"}
+	«Что? Неужели…… подожди, здесь говорить нельзя. На меня?
+	Неужели Джан……»
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	Нет, дело в том, что…… звонок не
+	командиру, а заместителю командира ――
+	тебе передать сказали по телефону
+
+@@message{"faceFile":"44_fa_giovanni_0_0_1_0_0_0_0_0.png","label":"Джованни","voiceFile":"giovanni_0069.mp3","target":"message"}
+	«……. Эй? Я?»
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	Да, звонок…… из полиции города Дайвана.
+	От дворецкого Беретто из дома Бондоне.
+	Сейчас он задержан в Следственном бюро,
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	――
+
+@@image{"y":-14,"file":"03_st_bernardo_after_003.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_6_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0797.mp3","target":"message"}
+	«……! Конечно, та сторона тоже, действовала. Значит, ……Джан в
+	безопасности, да……?»
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	То…… не знаю. Господин Беретто хочет
+	назначить заместителя командира своим
+	адвокатом, ―― с этим он и звонил, всё
+
+@@message{"faceFile":"44_fa_giovanni_0_0_1_0_1_0_0_0.png","label":"Джованни","voiceFile":"giovanni_0070.mp3","target":"message"}
+	«Эй, я?»
+
+@@message{"faceFile":"03_fa_bernardo_3_1_1_1_4_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0798.mp3","target":"message"}
+	«……Понятно. Такое, да……!»
+
+@@message{"faceFile":"23_fa_harvey_0_2_2_1_1.png","label":"Харви","voiceFile":"harvey_0096.mp3","target":"message"}
+	«Эй, вы, что, разговора, делаете!?»
+
+@@message{"target":"message"}
+	Харви Бернардо, разумеется,
+	проигнорировал, ―― подчинённого
+	Джованни за плечо хлопнул и приказал.
+
+@@sound{"file":"BGM_13.mp3","volume":1}
+@@image{"y":-14,"file":"03_st_bernardo_after_002.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0799.mp3","target":"message"}
+	«Хорошо. Джованни. Ты немедленно спеши в полицию города
+	Дайвана. Займись господином Беретто, как его адвокат»
+
+//;↓ちょっと遅れて意味がわかった
+@@message{"faceFile":"44_fa_giovanni_0_0_0_1_1_0_0_0.png","label":"Джованни","voiceFile":"giovanni_0071.mp3","target":"message"}
+	«Эй, эй, то. ……Ха, да. Понял»
+
+@@se{"id":"bukaStep2","volume":1,"file":"SE_S181-18.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_01_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"bukaStep2"}
+	Вернув маленькое приветствие, Джованни,
+	на лице которого появилась маленькая
+	улыбка и решимость выполнить задание,
+
+@@message{"target":"message"}
+	―― побежал к главным воротам, чтобы
+	заказывать машину.
+
+@@message{"faceFile":"23_fa_harvey_0_3_2_1_1.png","label":"Харви","voiceFile":"harvey_0097.mp3","target":"message"}
+	«Что……!? Эй, ой, остановись! Не двигайся сам по себе! Вы, мафиози,
+	соучастники наркотрафика и сокрытия! Этот подозрение на вас
+	лежит……!»
+
+@@message{"faceFile":"23_fa_harvey_0_2_1_1_1.png","label":"Харви","voiceFile":"harvey_0098.mp3","target":"message"}
+	«Наши следователи приказали ―― если не подчиняетесь, ――! Сразу
+	надену наручники и отправлю в камеру!»
+
+//;↓こういうケンカは強い　さすがのベルナルド副官
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_0_0_0_0.png","label":"Джованни","voiceFile":"giovanni_0072.mp3","target":"message"}
+	Я, как адвокат, получил вызов от подозреваемого. Это законное
+	право гражданина, подвергшегося подозрению. ―― Разве вы
+	собираетесь мешать?
+
+@@message{"faceFile":"23_fa_harvey_0_1_2_1_1.png","label":"Харви","voiceFile":"harvey_0099.mp3","target":"message"}
+	«Что……! Наглый, рот ――»
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_0_0_0_0.png","label":"Джованни","voiceFile":"giovanni_0073.mp3","target":"message"}
+	Как я сообщал и только что, я имею адвокатскую лицензию в этом
+	штате, а есть гражданин, которому нужна защита. Неужели вы,
+	вершители закона, собираетесь мешать?
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_1_0_0_0_0.png","label":"Джованни","voiceFile":"giovanni_0074.mp3","target":"message"}
+	Подозреваемый звонит из полицейского участка. Если назначенный
+	адвокат не прибудет, ―― это явное препятствие осуществлению
+	права и оскорбление закона штата
+
+@@message{"faceFile":"23_fa_harvey_0_2_2_1_1.png","label":"Харви","voiceFile":"harvey_0100.mp3","target":"message"}
+	«Гу……! Это, это……»
+
+@@message{"target":"message"}
+	Харви, окончательно, замявшись, ――
+	молчал. Джованни, с лицом, словно
+	закончившееся опровержение, спешит на
+
+@@message{"target":"message"}
+	стоянку, а Бернардо, с прохладным лицом,
+	――
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_4_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0800.mp3","target":"message"}
+	«……Хорошо, теперь канал на внешнюю сторону ―― один. ……Джан,
+	жди. Сразу же и я приду помогать…………»
+
+@@message{"target":"message"}
+	Старший капо, тихо, бормоча про себя,
+	двигал губами. Его глаза, вероятно, их
+	капо и товарищи ―― Джан и компания,
+
+@@message{"target":"message"}
+	должно быть, убежали на запад, смотрели.
+
+@@message{"target":"message"}
+	……Необыкновенно солнечное, майское
+	небо. Там ――
+
+//;SE:遠くの飛行機　プロペラ　レシプロエンジン
+
+@@se{"id":"PLANE_1","volume":0.35,"file":"SE_apengine.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_50_02.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf01_vertical01.png","reverse":true}
+	…………. Невиданный самолёт.
+	Трёхмоторный, с коротким фюзеляжем и
+	волнообразной обшивкой, ――
+
+@@soundfade{"time":2000,"volume":0,"target":"PLANE_1"}
+	……Летел над западными холмами и
+	пустошью пригорода Дайвана, над
+	магистралью, и медленно кружился, и
+
+@@message{"target":"message"}
+	глаза Бернардо, ―― быстро, под очками,
+	заострились.
+
+//;シーン切り替え
+// →[as03_giulio_012:]
+@@soundfade{"time":1500,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

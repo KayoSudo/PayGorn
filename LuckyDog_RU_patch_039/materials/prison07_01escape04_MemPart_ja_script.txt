@@ -1,0 +1,184 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"Riot_Voice01","volume":0,"file":"SE_Ambient_0087.mp3"}
+@@soundfade{"time":1000,"volume":0.05,"target":"Riot_Voice01"}
+@@image{"file":"BG01_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;↓完全に目が覚めましたが、また目隠れ
+@@message{"faceFile":"02_fa_baxy_bad1_0_0_3_0_0_0.png","label":"バクシー","voiceFile":"baxy_0092.mp3","target":"message"}
+	「……あーーーぅ。目ェ、さめた」
+
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「……おつかれ、です。兄貴」
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0093.mp3","target":"message"}
+	「……。おまえか。何人、残った」
+
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「欠けたのは、３人だけです。
+	　ハッシャがリンチで殺られて、ボランが事故で。
+	　ドニーは懲罰房なんで、出してやれますが……」
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_0_3_0_0_0.png","label":"バクシー","voiceFile":"baxy_0094.mp3","target":"message"}
+	「――なら、上等だなぁ。ブツは」
+
+@@message{"faceFile":"","label":"囚人Ｃ","voiceFile":"","target":"message"}
+	「もちろんそろってます」
+
+@@message{"target":"message"}
+	ゆらり、振り返ると空気の匂いをかぐように、前髪が
+	垂れて隠した鼻をうごめかせ――
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_2_0_0_0.png","label":"バクシー","voiceFile":"baxy_0095.mp3","target":"message"}
+	「まだ、あのクソどもは動いてねえな」
+
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「……はい。ゴンザレスは……。
+	　今夜、０時に到着する公安の車で、ここを」
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0096.mp3","target":"message"}
+	「そうか。んじゃ――」
+
+@@image{"file":"02_st_baxy_prison1_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	バクシーは、ゆらり、動いて言葉を切ると――
+
+//;※＠　バクシーの覚醒/フェイスなど切り替え
+//;＠　～イベント画像のシーンでしょうか……？
+//;↓手に、多めのツバを吐いた感じでお願いいたします。
+@@message{"faceFile":"02_fa_baxy_bad1_0_1_1_0_0_0.png","label":"バクシー","voiceFile":"baxy_0097.mp3","target":"message"}
+	「……。ン……べっ！　……ベッ！」
+
+@@message{"target":"message"}
+	バクシーは自分の両の手のひらに、ぎょっとするほど
+	大量の透明なツバを吐き、そして――
+
+@@message{"faceFile":"02_fa_baxy_bad1_0_0_5_0_0_0.png","label":"バクシー","voiceFile":"baxy_0098.mp3","target":"message"}
+	「ン、フ…………」
+
+@@message{"target":"message"}
+	うつむき、顔の前にたれた髪の毛に――
+	ツバを吐きかけた手を当て、粘液をポマードの代わり
+	にして撫で付け、髪を……。
+
+//;↓髪を撫で付け、がばっと顔を仰向けに/キモチイー
+//;↓※　バクシー、通常モード
+//;EV▽▽▽
+//;bad_ev010
+@@se{"playCount":0,"ambient":false,"id":"basa1","volume":1,"file":"SE_RBSE_0251.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"bad_ev010_prison07_01escape04_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@soundfade{"time":1500,"volume":0,"target":"basa1"}
+@@message{"label":"バクシー","voiceFile":"baxy_0099.mp3","target":"message"}
+	「フ……ハァッ……！」
+
+@@soundfade{"time":1000,"volume":0,"target":"Riot_Voice01"}
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+	バクシーは、乱れていた髪をその頭蓋に撫で付け――
+	いままで、薄汚れていた髪で隠れ、陰っていた顔を
+	ガバ、と仰向かせた。
+
+//;↓タメていた息を吐く　＋　いつもの哄笑風味で
+@@image{"file":"bad_ev010_prison07_01escape04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@message{"label":"バクシー","voiceFile":"baxy_0100.mp3","target":"message"}
+	「は……ハハ、ハァーッ！」
+
+@@message{"target":"message"}
+	その口が、ガッと大きく歪み――
+	白い、獣じみた歯をむいたその口の隙間から熱気の
+	ような吐息と、これも獣のような声が吹き出した。
+
+@@message{"label":"バクシー","voiceFile":"baxy_0101.mp3","target":"message"}
+	「――待たせたな、てめえら」
+
+@@message{"faceFile":"","label":"囚人Ｂ","voiceFile":"","target":"message"}
+	「ああ……兄貴……！　ハハ！」
+
+@@message{"target":"message"}
+	バクシーは――
+
+@@message{"target":"message"}
+	髪を撫で付け、丸めていた背中を、分厚い筋肉と鉄骨
+	のような骨格を伸ばし、並の人間の骨が折れるときの
+	ような音を身体から発しながら――
+
+@@message{"target":"message"}
+	……擬態を解いて、凶悪な男に――
+
+@@message{"target":"message"}
+	この地上でも最悪クラスの生き物へと、変貌する。
+
+//;↓いつもどおりのバクシーですが――
+//;けっこうハードなミッションを前にしているので、
+//;ヒャッハーよりは少しシビア寄りでお願いいたします
+//;エモノ:得物。武器のこと
+@@message{"label":"バクシー","voiceFile":"baxy_0102.mp3","target":"message"}
+	「――行くぞ。エモノをよこせ」
+
+@@message{"faceFile":"","label":"囚人Ｃ","voiceFile":"","target":"message"}
+	「ハイッ！　――おい、俺らも始めるぜ」
+
+@@message{"target":"message"}
+	ＧＤのギャングが――
+	バクシーがこの刑務所に送り込んでおいた部下たち。
+	バクシーが選抜したロックェル生え抜きのギャング。
+
+@@message{"target":"message"}
+	そして――
+	ゴンザレスの裏切りに同調せず、このマジソン刑務所
+	の中で泥水をすする……ことで伏していた男たち。
+
+@@message{"target":"message"}
+	この凶暴な男どもは――
+	ロックウェルのギャング、グレイブ・ディガーが
+	この刑務所に放った精鋭の兵隊たちだった。
+
+@@message{"target":"message"}
+	その彼らが――
+
+//;EVここまで▲▲▲
+//;SE:武装セット　立ち上がる　ざわめき（戦闘開始
+@@se{"playCount":0,"ambient":false,"id":"tatsu1","volume":1,"file":"SE_LF_0013.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@image{"file":"BG01_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"tatsu1"}
+	ＧＤでも最悪に凶暴で危険な男。
+	彼らと同じく、負け犬の擬態でこのマジソン刑務所に
+	潜入していたバクシーの指揮下に、戻って――
+
+//;バクシー監獄・バトル立ち絵など？
+@@message{"target":"message"}
+	――彼らの“仕事”のために動き出す。
+
+// →[prison07_01escape05:]
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@sestop{}
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

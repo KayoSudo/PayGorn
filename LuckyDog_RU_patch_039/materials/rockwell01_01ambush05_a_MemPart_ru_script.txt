@@ -1,0 +1,95 @@
+//回想パート
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_22.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+@@message{"target":"message"}
+	Тот бандит, встав передо мной ── как
+	будто в штанах у него сидел скорпион,
+	расстегнул ремень……
+
+//;SE:ベルト外し、ずぼんおろし
+
+@@se{"playCount":0,"ambient":false,"id":"nugu1","volume":1,"file":"SE_LF_0009.mp3"}
+	……Спустил штаны и оттуда ── ……только
+	глядеть тошно, грязный член дрожит.
+	……Жёстко вставший, в волосах весь в
+
+@@message{"target":"message"}
+	грязи аппарат.
+
+@@soundfade{"time":500,"volume":0,"target":"nugu1"}
+@@message{"target":"message"}
+	Он принялся дрочить это рукой, выдыхая
+	грязное дыхание. И снова присел передо
+	мной.
+
+//;EV▽▽▽
+//;bad_ev024
+@@image{"file":"bad_ev024_rockwell01_01ambush05_a.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"te1","volume":1,"file":"SE_LF_0013.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+	……! ……Тц ──
+
+@@message{"target":"message"}
+	……На расстоянии поцелуя, слишком
+	омерзительно ──
+
+@@soundfade{"time":500,"volume":0,"target":"te1"}
+@@message{"target":"message"}
+	Грязная рука бандита ── разумеется,
+	совсем не вставший мой член ──
+	протянулась…… и мягкое это ощущение,
+
+@@message{"target":"message"}
+	будто сжав в кулак, играет ──
+
+@@se{"playCount":0,"ambient":false,"id":"hiraku1","volume":1,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":8,"type":"star","time":250,"x":8}
+	Рука того взяла оба моих колена так,
+	что синяки, и насильно…… раскрыла. Из
+	моего рта настоящий, без притворства,
+
+@@message{"target":"message"}
+	стон…… вырвался.
+
+@@soundfade{"time":500,"volume":0,"target":"hiraku1"}
+	……Чёрт……!! Бакши ── мёртв ли……
+	……Не выйдет, зря было…… ……В конце
+	концов, я……
+
+@@message{"faceFile":"","label":"Гангстер из Чикаго 1","voiceFile":"","target":"message"}
+	«Хе……! Хехе, поделом тебе, эй! ……Ах,
+	чёрт. Не стерпеть……!»
+
+@@message{"target":"message"}
+	……Этим подонком изнасилованный ──
+	разорвут……
+
+@@message{"target":"message"}
+	Чтоб тебя……! Чёрт, ку…………
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

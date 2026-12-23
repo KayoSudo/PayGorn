@@ -1,0 +1,209 @@
+//シーンID[ as01_bernardo_030 ]
+
+@@sound{"volume":1,"file":"BGM_gt02.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;場面転換
+//;デイバン市街
+
+@@image{"file":"BG03_19_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"BG03_19_04.png","y":-14,"flipX":false,"target":"back"}
+@@message{"target":"message"}
+	Чужая шайка из Чикаго
+	разгромила магазин — хозяин
+	стискивал зубы от злости.
+
+@@message{"target":"message"}
+	Аренда невелика, но CR:5 —
+	платила ей всегда; в этот раз
+	только утешительные суммы…
+
+@@message{"faceFile":"","label":"Хозяин Бамби","voiceFile":"","target":"message"}
+	Сколько бы денег ни брали…
+	Гордость попирают, дорогой
+	магазин громят…
+
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell1","volume":0.7,"file":"SE_Electric_0013.mp3"}
+	Неужели и CR:5 уже конец──?
+	Едва подумал — зазвонил телефон.
+
+@@soundfade{"time":250,"volume":0,"target":"Phone_Bell1"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki1","volume":1,"file":"SE_A6_14393.mp3"}
+@@message{"faceFile":"","label":"Хозяин Бамби","voiceFile":"","target":"message"}
+	— Алло, магазин Бамби.
+
+@@soundfade{"time":250,"volume":0,"target":"Juwaki1"}
+//01_fa_gian_3_2_0_0_1_0_0.png
+@@message{"label":"Джан","voiceFile":"gian_3118_phone.mp3","target":"message"}
+	Дяденька. Хорошо, что цел.
+	Прости, что в тяжёлый момент──
+	дела запутались, хлопоты──
+
+@@message{"faceFile":"","label":"Хозяин Бамби","voiceFile":"","target":"message"}
+	…А? Голос этот── неужели!?
+
+//01_fa_gian_2_2_3_2_3_0_0.png
+@@message{"label":"Джан","voiceFile":"gian_3119_phone.mp3","target":"message"}
+	Ого? За мороженым давно
+	не ходил — а помнишь?
+
+@@message{"faceFile":"","label":"Хозяин Бамби","voiceFile":"","target":"message"}
+	Б-босс Джанкарло!?
+	П-почему глава CR:5 сам
+	звонит в мой магазин…!!
+
+//01_fa_gian_3_2_4_0_1_0_0.png
+@@message{"label":"Джан","voiceFile":"gian_3120_phone.mp3","target":"message"}
+	Прости. Протяни чуть дольше,
+	прошу. Подмогу пришлю
+	сразу.
+
+//01_fa_gian_3_2_0_0_0_0_0.png
+@@message{"label":"Джан","voiceFile":"gian_3121_phone.mp3","target":"message"}
+	Сейчас время терпения,
+	но скоро — в наступление.
+	CR:5 не бросит ни тротуара Дайвана.
+
+@@message{"target":"message"}
+	Хозяин, не опомнившись
+	от изумления, положил трубку.
+
+@@se{"playCount":0,"ambient":false,"id":"Jjuwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3"}
+@@message{"target":"message"}
+	Сам капо — тот самый Лакки Дог —
+	позвонил, извинился, просил помощи.
+	В хозяине проснулась смелость──
+
+@@soundfade{"time":500,"volume":0,"target":"Jjuwaki_Oku1"}
+@@message{"faceFile":"","label":"Хозяин Бамби","voiceFile":"","target":"message"}
+	О, дух Дайвана — я покажу!
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+//;デイバンホテル　電話室
+
+@@image{"file":"BG03_18_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Я, не переставая, накликивал
+	номера один за другим──
+
+@@message{"target":"message"}
+	И думал: по телефону
+	людей не двинешь, и против
+	чикагцев средств пока нет.
+
+@@message{"target":"message"}
+	Невольно усмехнулся.
+
+@@message{"target":"message"}
+	…Может, и мне стоило
+	держать частников.
+
+//;ＳＥ　電話リンリン
+
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell2","volume":1,"file":"SE_Electric_0013.mp3"}
+	И── один из телефонов зазвонил.
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell2"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki3","volume":1,"file":"SE_A6_14393.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki3"}
+@@message{"faceFile":"01_fa_gian_2_2_10_2_0_0_0.png","label":"Джан","voiceFile":"gian_3122.mp3","target":"message"}
+	Алло── э, ресепшен?
+
+@@message{"faceFile":"","label":"Управляющий","voiceFile":"","target":"message"}
+	Мистер дель Монте. У чёрного
+	входа беспризорники кричат:
+	покажите Лакки Дога!…
+
+@@message{"faceFile":"01_fa_gian_2_1_2_2_5_2_0.png","label":"Джан","voiceFile":"gian_3123.mp3","target":"message"}
+	…? А. Пустите их наверх!
+	Это мои гости!!
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG03_18_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	На золочёный верхний этаж
+	поднялись грязные бродяги.
+
+@@message{"target":"message"}
+	Их вожак был мне знаком…
+
+@@message{"faceFile":"01_fa_gian_2_2_4_2_3_0_0.png","label":"Джан","voiceFile":"gian_3124.mp3","target":"message"}
+	Как жив, — Джанмарко!
+
+@@message{"faceFile":"61_fa_gianmarco_0_0_0_0_0.png","label":"Джанмарко","voiceFile":"gianmarco_0001.mp3","target":"message"}
+	У тебя спина сзади чтоли?
+	Был же! Что за жалкий вид,
+	а? Лакки Дог.
+
+@@message{"faceFile":"01_fa_gian_1_2_1_1_0_0_0.png","label":"Джан","voiceFile":"gian_3125.mp3","target":"message"}
+	Мне идёт, да?… Как узнал,
+	что я тут?
+
+@@message{"faceFile":"61_fa_gianmarco_0_3_0_0_0.png","label":"Джанмарко","voiceFile":"gianmarco_0002.mp3","target":"message"}
+	Дон Ортолани велел: включат
+	свет в этой комнате — приходи.
+	――Работа, да?
+
+@@message{"target":"message"}
+	— Я вздохнул и уставился
+	в потолок. Даже кризис CR:5 —
+	часть затеи Бернардо.
+
+//;悪態吐いて笑う
+@@message{"faceFile":"01_fa_gian_1_2_1_5_6_0_0.png","label":"Джан","voiceFile":"gian_3126.mp3","target":"message"}
+	Этот старик, лысый
+	извращенец, дурак! …Ха-ха…
+
+@@message{"target":"message"}
+	Ну, время дорого.
+
+@@message{"faceFile":"01_fa_gian_4_2_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3127.mp3","target":"message"}
+	Джанмарко. Сколько своих
+	можешь поднять?
+
+@@message{"faceFile":"61_fa_gianmarco_0_3_0_0_0.png","label":"Джанмарко","voiceFile":"gianmarco_0003.mp3","target":"message"}
+	Человек десять Тома Сойера
+	собрал. Приказы — на мне.
+
+@@message{"faceFile":"01_fa_gian_3_2_3_0_0_0_0.png","label":"Джан","voiceFile":"gian_3128.mp3","target":"message"}
+	Отлично. …Список платных
+	телефонов для связи — забирай.
+	Деньги разменяй сам, прости.
+
+@@message{"target":"message"}
+	Передав список, я хлопнул
+	его по плечу. Джанмарко подрос.
+
+@@message{"faceFile":"01_fa_gian_2_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3129.mp3","target":"message"}
+	На связи отвечай — передам
+	приказы от Гекльберри──
+
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	С визгом драццы выскочили
+	из комнаты — на улицу.
+
+@@soundfade{"time":500,"volume":0,"target":"FukusuStep1"}
+@@message{"faceFile":"01_fa_gian_3_2_0_0_5_0_0.png","label":"Джан","voiceFile":"gian_3130.mp3","target":"message"}
+	Смотри, Бернардо — наступаем!
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+// →[as01_bernardo_031:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+// END

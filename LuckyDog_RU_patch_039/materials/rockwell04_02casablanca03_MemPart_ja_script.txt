@@ -1,0 +1,202 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad22.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;SE:パンチ　顔面ヒット
+//;EV▽▽▽
+//;bad_ev034
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf06_uni06_rt.png"}
+@@se{"playCount":0,"ambient":false,"id":"punch","volume":1,"file":"SE_Weapon_0028.mp3"}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@message{"label":"マックス","voiceFile":"max_0044.mp3","target":"message"}
+	「ぐば……！　ぶぼぉっ！？」
+
+@@soundfade{"volume":0,"target":"punch"}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"ジャン","voiceFile":"gian_0916.mp3","target":"message"}
+	「どうした。幸運の女神に助けてもらえよ」
+
+@@se{"playCount":0,"ambient":false,"id":"punch_plus","volume":1,"file":"SE_Weapon_0028.mp3"}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+//;SE:殴る　連発
+@@message{"label":"マックス","voiceFile":"max_0045.mp3","target":"message"}
+	「うげ、ッ！　ぐあ！　グプ、ブ！！」
+
+@@soundfade{"volume":0,"target":"punch_plus"}
+	俺は、枕を殴るよりも簡単に――
+	床に転がる、血とゲロで汚れたその男の顔面を殴る。
+	……何も、感じない。
+
+//;SE:殴る
+
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"punch2","volume":1,"file":"SE_A4_11176.mp3"}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	……面白くもなんともない。
+	……ただ――
+	……クソみたいな気分を吐き出すために、殴る。
+
+@@soundfade{"volume":0,"target":"punch2"}
+//;SE:ばきっ！ぐちゃ！ぼきっ！連続して殴る音
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"punch3","volume":1,"file":"SE_Weapon_0028.mp3"}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@wait{"force":false,"time":250}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"punch3_plus","volume":1,"file":"SE_A5_13393.mp3"}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":4,"type":"shake2small","time":250,"x":4}
+@@message{"label":"マックス","voiceFile":"max_0046.mp3","target":"message"}
+	「……！　や、やめ……ぐばあ！
+	　……止めっ、ブホッ！
+	　待っ、うげぇっ！　……やっ、うげえっ！」
+
+@@soundfade{"volume":0,"target":"punch3"}
+	……わかってた。
+	……こんなマヌケを殴ったって、気分はクソのまま。
+	……俺は、このマヌケの顔面をつかんで――
+
+@@soundfade{"volume":0,"target":"punch3_plus"}
+@@message{"label":"ジャン","voiceFile":"gian_0917.mp3","target":"message"}
+	「ごめんなさい、は？」
+
+@@message{"label":"マックス","voiceFile":"max_0047.mp3","target":"message"}
+	「ぅ、う……！　ぐ、ぶ！？
+	　ひゃ……め、ごめ……ん……」
+
+//;SE:殴る
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"punch4","volume":1,"file":"SE_Action_0007.mp3"}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@message{"label":"マックス","voiceFile":"max_0048.mp3","target":"message"}
+	「ひ、げ……！　た、たす……！　ぐえ！」
+
+@@soundfade{"volume":0,"target":"punch4"}
+//;SE:殴る
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"punch4_plus","volume":1,"file":"SE_Weapon_0029.mp3"}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	……くだらない。
+	……このまま殴っていたら、こいつは死ぬ。
+
+@@soundfade{"volume":0,"target":"punch4_plus"}
+	……どいつもこいつも簡単に死にやがって。
+	……気が晴れるまで痛め続けることすらできやしない。
+
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"punch4_plus2","volume":1,"file":"SE_A5_13410.mp3"}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	……くだらない。
+
+@@soundfade{"volume":0,"target":"punch4_plus2"}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"arm","volume":0.55,"file":"SE_Action_0005_a.mp3"}
+@@soundfade{"volume":0,"time":500}
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	そんな俺の手が……急に、動かなくなる。
+	誰かが――
+
+@@soundfade{"volume":0,"target":"arm"}
+//;SE:腕を捕まえる
+@@message{"label":"バクシー","voiceFile":"baxy_0559.mp3","target":"message"}
+	「オイオイ、そのへんで止めておけや」
+
+@@message{"target":"message"}
+	…………
+
+@@message{"target":"message"}
+	キチガイ野郎が、俺の腕をつかんでいた。
+	俺は……。
+	床に伸びたマヌケを殴るのをやめ、そいつを見る。
+
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"label":"バクシー","voiceFile":"baxy_0560.mp3","target":"message"}
+	「おめー。コブシがひでーことになってんぞ。
+	　それ以上やるとセンズリもカケなくなんぜ？」
+
+@@message{"label":"ジャン","voiceFile":"gian_0918.mp3","target":"message"}
+	「……は？」
+
+@@message{"label":"マックス","voiceFile":"max_0049.mp3","target":"message"}
+	「ぐ、うぐぅ……。ひ、ひえ……」
+
+@@message{"label":"バクシー","voiceFile":"baxy_0561.mp3","target":"message"}
+	「は？　じゃねえよ。
+	　おめー、そんなに頭に血が上ってんのけ？
+	　ホラ」
+
+@@image{"file":"bad_ev034_rockwell04_02casablanca03_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	バクシーが、捕まえた俺の拳へ向けた視線を追い、
+	手が血にまみれているのに、気づく。
+	……拳が裂けて、そこから血が滴って、いた――
+
+@@message{"target":"message"}
+	……まるで、気付かなかった。ろくに痛みも、ない。
+
+@@message{"label":"バクシー","voiceFile":"baxy_0562.mp3","target":"message"}
+	「マックスのドタマだけならイイけど、床のコンクリ
+	　までぶん殴ってよう」
+
+@@message{"target":"message"}
+	……あ――
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

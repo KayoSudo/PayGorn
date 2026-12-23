@@ -1,0 +1,330 @@
+//シーンID[ rockwell05_04canal01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;ロックウェルにて　ジャンとイーサンの殴り合い
+//;前のシーンからの続きになります
+//;最初は黒画面から
+//;画面演出　暗転から水の演出
+//;SE:ゴボゴボ　バシャ（浮かび上がる）
+//;演出　水面、明るく
+@@se{"playCount":0,"ambient":false,"id":"suichu","volume":0,"file":"SE_A5_10324.mp3"}
+@@soundfade{"time":2000,"volume":0.7,"target":"suichu"}
+@@image{"file":"water_surface.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1000}
+//message{"label":"ジャン","voiceFile":"gian_1099.mp3","target":"message"}
+//「……！　ぶっ、ゲホ……！！」
+
+@@message{"target":"message"}
+	……クソっ、痛え……！！
+	身体中が痛い、喉が、鼻が、肺が……
+	アタマが、痛い……。
+
+@@message{"target":"message"}
+	喉と胃袋、肺にまで全部、水が詰まっていた。
+	……息ができない。
+	口を動かすたび、そこに水が押し込まれて――
+
+//;SE:ゴボゴボ　水の音
+
+@@message{"target":"message"}
+	……俺は水の中に沈んでいる……
+	……なんでこんな水の中に俺はいるんだ……
+	……このまま、沈んで――
+
+@@soundfade{"volume":0,"target":"suichu"}
+@@se{"playCount":0,"ambient":false,"id":"waterout","volume":1,"file":"SE_A5_10322.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni01_center.png"}
+//;SE:ザバー　水から持ち上げられる
+@@message{"label":"イーサン","voiceFile":"ethan_0146.mp3","target":"message"}
+	「……！　く……ぬぅ……っ！！」
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"AMB_Canal01","volume":0,"file":"SE_Ambient_0059.mp3"}
+@@soundfade{"time":1500,"volume":0.1,"target":"AMB_Canal01"}
+@@message{"target":"message"}
+	……クソッ！　痛え……！！
+	身体が、コンクリかなんかにぶち当たった、なんだ……？
+	誰だ、俺を引っ張って……？
+
+@@message{"label":"ジャン","voiceFile":"gian_1100.mp3","target":"message"}
+	「グハ……！　ゲホッ、げええ……！！」
+
+@@message{"target":"message"}
+	俺は水をげえげえ吐き出しながら――
+	……喉に、肺に焼けるような空気が流れ込んで。
+	俺は、流れだす酸素と血流にアタマを殴られ。
+
+//;背景:ロックウェル/運河付近（昼、GD本部火災）
+
+@@soundfade{"volume":0,"target":"waterout"}
+@@image{"file":"BG02_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf04_cylindrical01_vrt.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	……俺は――
+	ヌルい水が流れている、運河脇のコンクリの上に引き
+	ずりあげられ……そこで、ノビていた。
+
+@@message{"target":"message"}
+	鼻と、喉と、胸が痛い……。
+	息をするたび、咳き込んで。そのたびに水を吐く。
+	そうして……やっと思い出す――
+
+@@message{"target":"message"}
+	……そうか、運河に……。
+	……バクシー、は――
+
+@@message{"target":"message"}
+	……まだ身体が上手く動かない。
+	……俺はどうやって、この護岸に上がった？
+	……首を動かした、その俺の視界に。
+
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__rockwell05_04canal01_A_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG02_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"01_fa_gian_bad1_1_8_4_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1101.mp3","target":"message"}
+	「ゲホ、ガ……！　ガハッ……！
+	　……てめえも…ゲホッ！　……生きてたか。
+	　ＧＤのビルとやらは――」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0148.mp3","target":"message"}
+	「…………」
+
+//;SE:離れた場所の火災
+
+@@se{"playCount":0,"ambient":false,"id":"fire","volume":0.2,"file":"SE_Ambient_0026.mp3"}
+	……遠くで、炎がごうごうと逆巻き、コンクリと鉄筋、
+	そして残った可燃物を軋ませ、焼きつくしている音
+	が聞こえていた。
+
+@@message{"target":"message"}
+	そちらの方を見ると――
+	……だいぶ、流されたのか。
+	……その火事は、ひどく遠くに見えて……
+
+@@message{"target":"message"}
+	あの４階建ての安普請は、屋上まで火が回っていた。
+	消防が来ている気配もなく……
+	炎はすべての窓を砕いて、コンクリをなめていた。
+
+@@message{"target":"message"}
+	時おり、ビルの中で何かが爆発し……。
+	周囲のビルや建物で、まだ住人が残っている所には人々
+	が運河からポンプで水を汲み上げて撒いていた。
+
+@@soundfade{"time":1000,"volume":0,"target":"fire"}
+@@message{"faceFile":"01_fa_gian_bad1_1_3_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1102.mp3","target":"message"}
+	「……。
+	　ハッ、ＧＤ、壊滅かよ――
+	　……！　そうだ、バクシーは……！？」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0149.mp3","target":"message"}
+	「あいつなら、すぐ戻る。
+	　――ああ」
+
+@@screeneffect{"y":5,"type":"shake2small","time":250,"x":5}
+	イーサンの声に、俺は数呼吸遅れて……
+	身体がガクッとするぐらい、力が抜けてしまう。
+	……何で、俺はこんなにホッとしている？
+
+@@message{"target":"message"}
+	そこに――
+	水でブーツをガブガブ鳴らしながらバクシーが火事の
+	現場の方から歩いてきた。
+
+//;SE:バクシー　水っぽい足音
+@@se{"playCount":0,"ambient":false,"id":"step","volume":1,"file":"SE_Footstep_0056.mp3"}
+@@image{"file":"02_st_baxy_rockwell.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_6_4_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0724.mp3","target":"message"}
+	「あー。水のんだわー半年分は飲んだわー」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_8_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0725.mp3","target":"message"}
+	「――おおう。息ふきかえしたか、やっぱタフだわー。
+	　そうだ、マイティ☆ジャンを名乗ろう」
+
+@@message{"target":"message"}
+	……くだらねえ。
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_5_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0726.mp3","target":"message"}
+	「ンモー。無視とかツレナイなあ、おい。
+	　せっかく俺がカエルの真似してよ。
+	　おめーが落としたコレ、拾ってきたのにヨウ」
+
+@@soundfade{"volume":0,"target":"step"}
+//;SE:コンクリの上に置く　ルガー、タイヤレバー
+
+@@se{"playCount":0,"ambient":false,"id":"oku","volume":1,"file":"SE_Misc_0021.mp3"}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"oku2","volume":1,"file":"SE_Misc_0017.mp3"}
+@@soundfade{"volume":0,"target":"oku"}
+@@soundfade{"volume":0,"target":"oku2"}
+	……？　あ……
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0727.mp3","target":"message"}
+	「おめー、運河に落っこちた時にコレ、両方とも
+	　落っことしてたからよ。
+	　カーイソーだと思って、拾ってきてやったぜ」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_1_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1103.mp3","target":"message"}
+	「……いらねえ世話、だ……カッツォ、くそ」
+
+@@message{"target":"message"}
+	チクショウ……。
+	運河に落ちて引っ張りあげられた野良犬――
+	そのままの有様の俺の前で。
+
+@@message{"target":"message"}
+	バクシーの野郎はあの爬虫類みたいな口で笑いながら
+	トントン跳ねて、耳の水なんぞ抜きながら。
+	……愉快そうに言う。
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0728.mp3","target":"message"}
+	「そのチャカ、おやじが一等オキニのやつでよ。
+	　そのレアモンいきなり無くしたりしたら、なあ……
+	　おやじがあの世で泣くぜ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_11_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0729.mp3","target":"message"}
+	「あっ生きてる」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_5_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1104.mp3","target":"message"}
+	「アホ……」
+
+@@image{"file":"BG02_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	俺は、身体から滴る水と一緒に、ボソリ吐いて。
+	そうして……
+	身体を動かすことも、顔を上げることも出来ない。
+
+@@message{"target":"message"}
+	……俺は、生きているな――
+	……また生き延びた、あれだけ無茶苦茶やって――
+	……俺は死ぬつもりだったんだろうか――
+
+@@message{"target":"message"}
+	……俺は――ここで何をしている…………
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0730.mp3","target":"message"}
+	「そのチャカはあとでバラして油ささねーとなあ。
+	　――しっかし、まあ。
+	　おめーのラッキーはホンモノっぽいなあ、なあ？」
+
+//;マックスは忘れられ
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_7_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0731.mp3","target":"message"}
+	「ラッキー、ジャンカルロ、よう？
+	　結局、こっちは誰も死んでねえぜ？　すげえ」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1105.mp3","target":"message"}
+	「なにが、ラッキーだ、クソ……ファンクーロ！
+	　こんなクソみたいな場所で、有様でよ。
+	　……生き残って、なんにな……っ！？」
+
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__rockwell05_04canal01_B_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+//------------------
+@@image{"file":"BG02_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"hu","volume":1,"file":"SE_LF_0014.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	……急に。
+	俺をつかんでいたでかい手から、力がふっと抜け。
+	俺の身体は、薄汚れたコンクリの上に落とされる。
+
+@@soundfade{"volume":0,"target":"hu"}
+@@message{"faceFile":"01_fa_gian_bad1_1_4_3_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1110.mp3","target":"message"}
+	「ゲホッ、がは……！　てめえ、このじじい……」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_2.png","label":"イーサン","voiceFile":"ethan_0154.mp3","target":"message"}
+	「まさかおまえ……死ぬ、つもりだったのか！？」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_6_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1111.mp3","target":"message"}
+	「ハッ、ハハ……！　だったらどうしたよ？
+	　――どうせ、俺には……
+	　もう戻る場所も、行くところも、仲間もねえ！」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_6_2_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1112.mp3","target":"message"}
+	「そんな俺が――死んだから、なんだってンだ？
+	　野良犬一匹、死んだって……
+	　どうせ、誰も！　気にもしねえさ……！」
+
+@@message{"faceFile":"12_fa_ethan_0_2_0_2.png","label":"イーサン","voiceFile":"ethan_0155.mp3","target":"message"}
+	「…………！　きさま……」
+
+@@message{"target":"message"}
+	……クソ、くそったれ……！
+	……俺は、何を言っている……？
+	……これじゃあ、いじけてるガキとかわらねえ……。
+
+@@message{"target":"message"}
+	だが。そんなみっともない言葉は、止まらなかった。
+	止められなかった。
+	……黙りこくっている、この男の前で――
+
+@@message{"target":"message"}
+	自分まで黙っていることに、俺は耐えられなかった。
+
+@@message{"faceFile":"01_fa_gian_bad1_1_4_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1113.mp3","target":"message"}
+	「なんだよ、ストロンツォ、このくそじじい？
+	　なんか、言いたいことでも、アンのか――」
+
+@@message{"target":"message"}
+	俺がそこまで吐き捨てた時だった。
+	――突然。
+
+//;SE:殴られる　ビンタ系　重い
+//;流用:殴られる声
+//;SE:倒れる　コンクリの上
+@@se{"playCount":0,"ambient":false,"id":"binta2","volume":1,"file":"SE_Action_0010.mp3"}
+@@colorflush{"color":4110417919,"time":15,"postTime":15,"preTime":15}
+@@image{"file":"BG02_11_01 _bokeh8px.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"down","volume":1,"file":"SE_Action_0021.mp3"}
+@@message{"faceFile":"01_fa_gian_bad1_1_8_4_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_dmg_0007.mp3","target":"message"}
+	「ぐあっ……」
+
+@@soundfade{"volume":0,"target":"binta2"}
+@@soundfade{"volume":0,"target":"down"}
+@@message{"target":"message"}
+	――最初、何が起こったのかわからなかった。
+	突然、俺はコンクリの上にぶっ倒れ……
+	アタマがグラグラして……そして。
+
+@@message{"target":"message"}
+	遅れて、痛みが来た。
+	……俺は――
+	イーサンにぶん殴られて、張り倒されて……いた。
+
+@@sestop{"id":"suichu"}
+@@sestop{"id":"waterout"}
+@@sestop{"id":"fire"}
+@@sestop{"id":"step"}
+@@sestop{"id":"oku"}
+@@sestop{"id":"oku2"}
+@@sestop{"id":"hu"}
+@@sestop{"id":"binta2"}
+@@sestop{"id":"down"}
+// →[rockwell05_04canal02:]
+// END

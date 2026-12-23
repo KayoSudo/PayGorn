@@ -1,0 +1,106 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"AMB_Canal01","volume":0,"file":"SE_Ambient_0059.mp3"}
+@@soundfade{"time":1500,"volume":0.1,"target":"AMB_Canal01"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽bad_ev040
+//;SE:ドガッと、襟首つかまれる
+
+@@se{"playCount":0,"ambient":false,"id":"neck","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"bad_ev040_rockwell05_04canal01_B_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni06_rt.png"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	В н е з а п н о — н и с т о г о н и с
+	с е г о , б е з в с я к о г о п р е д
+	у п р е ж д е н и я . М о ё т е л о п
+
+@@message{"target":"message"}
+	о в и с л о в в о з д у х е .
+
+@@soundfade{"volume":0,"target":"neck"}
+@@message{"label":"Джан","voiceFile":"gian_1106.mp3","target":"message"}
+	« Ч … ? ! Т ы … ! »
+
+@@message{"label":"Итан","voiceFile":"ethan_0150.mp3","target":"message"}
+	« … Т ц ! Т ы ! »
+
+@@message{"target":"message"}
+	И т а н с в о е й о г р о м н о й р у
+	к о й с х в а т и л м е н я з а в о р
+	о т р у б а ш к и и п о д н я л т а к
+
+@@message{"target":"message"}
+	, ч т о н о с к и е д в а к а с а л и
+	с ь з е м л и . … П р я м о п е р е д
+	г л а з а м и — м о р д а б о с с а G
+
+@@message{"target":"message"}
+	D .
+
+@@message{"target":"message"}
+	Э т а м о р д а — … О н з л и т с я ,
+	ч т о л и , э т о т л ы с ы й д е д ?
+
+@@image{"file":"bad_ev040_rockwell05_04canal01_B_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Итан","voiceFile":"ethan_0151.mp3","target":"message"}
+	« … П о ч е м у т ы в е р н у л с я ? ! »
+
+@@message{"label":"Джан","voiceFile":"gian_1107.mp3","target":"message"}
+	« Ч … ? ! Т ы ч е г о … ? … О т п у с т и , ч ё р т о в … ! »
+
+@@message{"target":"message"}
+	Р у к а м е н я н е о т п у с к а л а
+	. Я , с х в а ч е н н ы й , б у д т о
+	щ е н о к з а ш к и р к у , в и с е л
+
+@@message{"target":"message"}
+	т а к … а л и ц о И т а н а , е г о г
+	л а з а —
+
+@@message{"target":"message"}
+	… и с к а ж ё н н ы е к а к и м - т о
+	ч у в с т в о м , с м о т р е л и н а
+	м е н я .
+
+@@message{"label":"Итан","voiceFile":"ethan_0152.mp3","target":"message"}
+	« П о ч е м у , з а ч е м … ! З а ч е м т ы в е р н у л с я к
+	о м н е ? ! Т ы ч у т ь с а м н е п о г и б … ! »
+
+@@message{"label":"Джан","voiceFile":"gian_1108.mp3","target":"message"}
+	« Т ц ! ? И ч т о … ? Ч т о с т о г о , а ? — Д а в о о б щ е
+	- т о ! »
+
+@@message{"label":"Джан","voiceFile":"gian_1109.mp3","target":"message"}
+	« Э т о в е д ь т ы с а м с к а з а л м н е : д е л а й к а к
+	х о ч е ш ь , т а к ? ! »
+
+@@message{"label":"Итан","voiceFile":"ethan_0153.mp3","target":"message"}
+	« … ! »
+
+@@sestop{"id":"neck"}
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"time":1500,"volume":0,"target":"AMB_Canal01"}
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

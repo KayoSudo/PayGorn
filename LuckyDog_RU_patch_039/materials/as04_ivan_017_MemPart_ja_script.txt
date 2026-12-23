@@ -1,0 +1,81 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+// ▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@image{"file":"bad_ev108_as04_ivan_017_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//06_fa_ivan_4_1_3_1_1_1_1.png
+@@message{"label":"イヴァン","voiceFile":"ivan_0791.mp3","target":"message"}
+	「ふ……ぁ、この淫乱……
+	　んな触り方すんなよヤラシイな──」
+
+//01_fa_gian_3_1_0_2_0_0_1.png
+@@message{"label":"ジャン","voiceFile":"gian_4135.mp3","target":"message"}
+	「なんとでもおっしゃい？
+	　──もう濡れてんじゃん、イヴァン……？」
+
+@@se{"playCount":0,"ambient":false,"id":"Sigoku_1","volume":1,"file":"SE_Eros_0032.mp3"}
+	不敵に笑ってシコシコし合って、相手より感じてない
+	フリをして、──たまに我慢できなくなってキスをす
+	る。
+
+@@image{"file":"bad_ev108_as04_ivan_017_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//01_fa_gian_3_1_3_2_1_1_1.png
+@@message{"label":"ジャン","voiceFile":"gian_4136.mp3","target":"message"}
+	「んん……さっすがせんずり上手ぇな、おめー……」
+
+//06_fa_ivan_2_1_5_4_2_1_0_1.png
+@@message{"label":"イヴァン","voiceFile":"ivan_0792.mp3","target":"message"}
+	「テメーも、だろっ……く……」
+
+//01_fa_gian_3_1_5_1_3_1_1.png
+@@message{"label":"ジャン","voiceFile":"gian_4137.mp3","target":"message"}
+	「ん……んんっ、出す……！……」
+
+@@soundfade{"time":1000,"volume":0,"target":"Sigoku_1"}
+//06_fa_ivan_3_1_3_3_1_1_1.png
+@@message{"label":"イヴァン","voiceFile":"ivan_0793.mp3","target":"message"}
+	「ザマァ、──あ、あっ……！！」
+
+@@layervisible{"visible":false,"id":"message"}
+@@colorflush{"color":4009754623,"time":100,"postTime":250,"preTime":150}
+@@wait{"force":false,"time":200}
+@@colorflush{"color":4009754623,"time":100,"postTime":500,"preTime":150}
+@@se{"playCount":0,"ambient":false,"id":"DASU_1","volume":1,"file":"SE_Eros_0024.mp3"}
+@@image{"file":"bad_ev108_as04_ivan_017_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@wait{"force":false,"time":2000}
+@@soundfade{"time":2500,"volume":0,"target":"DASU_1"}
+@@se{"playCount":0,"ambient":false,"id":"KISS_2","volume":1,"file":"SE_Eros_0007.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":1000,"volume":0,"target":"KISS_2"}
+@@soundfade{"time":500,"volume":0,"target":"DASU_1"}
+	べろんと舌を出したら、イヴァンが舐めてくる。
+	そうして、すこし舌を絡めて遊んで。
+
+@@soundfade{"time":500,"volume":0,"target":"KISS_2"}
+// ▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

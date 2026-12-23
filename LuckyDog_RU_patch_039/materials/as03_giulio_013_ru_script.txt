@@ -1,0 +1,344 @@
+//シーンID[ as03_giulio_013 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;ＣＲ：５本部　幽閉状態にあるベルナルドとそのチーム
+//;背景は　ＣＲ：５本部の外観から？　その場合　日中から
+//;背景　ＣＲ：５本部　ベルナルドの電話部屋　あるいは会議室
+//;演出　～いつもの電話のベル、作業音は無し
+
+@@image{"y":-14,"file":"BG10_01_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@sound{"file":"BGM_03.mp3","volume":1}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG10_06_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"target":"message"}
+	Один из помещений в самой глубине штаба
+	CR:5. Подведены несколько телефонных
+	линий, установлены соответствующие
+
+@@message{"target":"message"}
+	телефоны, а также различные
+	электрические приборы ―― эта комната
+	――
+
+@@message{"target":"message"}
+	Провода и электрический трон, кабинет
+	старшего капо Бернардо. Обычно, днём и
+	ночью, звонки по телефону раздаются, и
+
+@@message{"target":"message"}
+	множество подчинённых и Бернардо
+	отвечают на них, комната.
+
+@@message{"target":"message"}
+	Командный пункт CR:5, как, пространство,
+	―― шш, тихо, стало, было. Запрещённый,
+	курить, комната, к, провода, и,
+
+@@message{"target":"message"}
+	изолирующий, резина, запах, наполняет,
+	внутри.
+
+//;SE:電話のベル　４回ほど　とる
+
+@@se{"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"id":"Juwaki1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki1"}
+	Один, телефон, звонит. Его, принявший,
+	подчинённый, коротко, говорить, ―― Мемо,
+	сделан, доска, держа, трон, сторону, к.
+
+//;↓普通の部下はコマンダンテではなく、隊長・副隊長で
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«――Командир. ――Из города, заместитель
+	командира, от. В полицейском участке, в
+	камере, с господином Беретто соединились.
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	Адвокатом, как, сопровождать, говорят»
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0801.mp3","target":"message"}
+	«Понял. ……Штаб, прослушивается, это, знать, должен, поэтому,
+	серьёзный, вещь, говорить, не, было, правда ――»
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«Да. Тем не менее…… Пострадавший,
+	идиот, только, себя, и, дополнительно,
+	мотоцикл, украли, и, Беретто, господин,
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	от, слышал, говорят, вроде»
+
+@@message{"target":"message"}
+	После этого отчёта, ―― за столом,
+	Бернардо, опираясь локтями, согнул руки и
+	зарылся лицом, ―― вздыхает, как,
+
+@@message{"target":"message"}
+	облегчение, голос, утекать.
+
+@@message{"faceFile":"03_fa_bernardo_4_1_2_3_1_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0802.mp3","target":"message"}
+	«……Он, убежать, дал, ―― или. Беретто, господин, к, временный,
+	бонус, дать, хочется, настроение, да. Остальное, ……»
+
+@@message{"faceFile":"03_fa_bernardo_4_1_0_4_4_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0803.mp3","target":"message"}
+	«Джан, и, Джулио, благополучно, есть, хочется. ……Чёрт. Неужели,
+	наш, ―― отсутствовать, смотреть, я. Следовательское, бюро,
+	третьесортные, к, осаждать, иметь, приходится, да»
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо B","voiceFile":"","target":"message"}
+	«Алессандро, советник, от, ещё, контакт,
+	нет. Здесь, прибыть, если, снаружи,
+	ждать, полицейские, и, шум, стать,
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо B","voiceFile":"","target":"message"}
+	должно, но, то, тоже, ……»
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"Бернардо","voiceFile":"bernardo_0804.mp3","target":"message"}
+	«……Отец, господин, так, легко, побеждён, не, думаю. Наверное,
+	где-то, полиция, в, удерживаться, или. Какой-то, контакт, есть,
+	хотелось, бы, да»
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«……Капо, Джанкарло, и ―― Здесь,
+	телефон, говорить, будет, ли? Без,
+	безопасность, место, к, бежать, хорошо,
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	――»
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«Прослушивание, и, место, раскрываться,
+	――»
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0805.mp3","target":"message"}
+	«Обоих, до, столько, безрассудно, не, думаю, но. ……Джан, и,
+	безопасность, подтвердить, хочется, тоже, правда. Аа ――»
+
+@@se{"id":"SUWARU_1","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"SUWARU_1"}
+	Бернардо, очки, снять, если, ―― Стул, к,
+	глубоко, погружается, лицо, к, большой,
+	руку, ставить, глаза, закрыть. И,
+
+@@message{"target":"message"}
+	бесполезный, разговор, делать, как,
+	интонация, к.
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_3_1_0_0_1.png","label":"Бернардо","voiceFile":"bernardo_0806.mp3","target":"message"}
+	«Когда-нибудь…… в конце концов ―― Легко, переносить, можно,
+	беспроводной, телефон, изобретался, если, такой, беспокойство, ――»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_0_2_0_0_1.png","label":"Бернардо","voiceFile":"bernardo_0807.mp3","target":"message"}
+	«Ну, то, тоже, прослушивается, как, стать, наверное, ――»
+
+@@message{"target":"message"}
+	Бернардо, слова, отрезать, когда,
+	комната, внутри, тяжёлый, тишина. Этот,
+	воздух, внутри, ―― Подчинённый, один,
+
+@@message{"target":"message"}
+	ещё, горячий, кофе, чашку, к, наливает,
+
+@@message{"target":"message"}
+	То, командир, перед, деск, к, скользит,
+	и, сказал.
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо B","voiceFile":"","target":"message"}
+	«Этого, раза, противник, ――
+	Следовательское, бюро, только, будет,
+	ли?»
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"Бернардо","voiceFile":"bernardo_0808.mp3","target":"message"}
+	«Нет, такое, не, будет, правда. ……Беретто, господин, согласно,
+	Дайван, порт, в, Джан, и, напасть, сделал, это, полиция, не»
+
+@@message{"faceFile":"03_fa_bernardo_1_1_2_0_1.png","label":"Бернардо","voiceFile":"bernardo_0809.mp3","target":"message"}
+	«Кто-то, Следовательское, бюро, в, вовлекать, и, наш, CR:5, и,
+	Бондоне, дом, разрушить, пытаюсь, делает. ……Почти, обе, стороны,
+	сделано, ――»
+
+@@message{"target":"message"}
+	До, там, говоря, Бернардо, ―― Свои,
+	слова, свои, мысли, внутри, какой-то,
+	недостаток, ошибка, скрывается, замечать,
+
+@@message{"target":"message"}
+	и, рот, останавливать.
+
+@@message{"target":"message"}
+	……Этого, раза, враг, это, некоторое,
+	власть, иметь, люди, да. ……По крайней
+	мере, GD, банда, как, не, делать. ……Союз,
+
+@@message{"target":"message"}
+	враждебные, силы, если, ещё, коварный,
+	способ, делают.
+
+@@message{"target":"message"}
+	……Этого, раза, противник, ―― Подготовка,
+	хорошая, но, где-то, ―― ……Так, дыра,
+	есть, или, упущение. ……Ну, такой, идиот,
+
+@@message{"target":"message"}
+	к, осаждать, позволить, делать, но.
+
+//;SE:電話のベル
+
+@@se{"id":"Phone_Bell2","volume":1,"file":"SE_Electric_0013.mp3","ambient":true,"playCount":0}
+@@image{"y":-14,"file":"BG10_06_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+	Там, снова. Другой, телефон, звонит.
+	Город, общий, линия, от, звонить,
+	телефон, группа, один, без, перерыв,
+
+@@message{"target":"message"}
+	звенит, ―― мужчин, взгляд, собрать.
+
+//;SE:受話器を取る
+
+@@soundfade{"time":250,"volume":0,"target":"Phone_Bell2"}
+@@se{"id":"Juwaki2","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_06_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki2"}
+	Подчинённый, один, то, берёт, если.
+	Несколько, слов, говорить, от.
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«……Командир. ―― Очиститель, да»
+
+@@message{"faceFile":"03_fa_bernardo_3_1_1_1_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0810.mp3","target":"message"}
+	«Что? Рагтриф, это, ――»
+
+@@message{"target":"message"}
+	Очиститель. Рагтриф. Чистка, компанию,
+	управлять, в то время как, CR:5,
+	«очистка», один, в, брать, мужчина, да.
+
+@@message{"target":"message"}
+	……Рагтриф, здесь, окружён, открыто, все,
+	линии, прослушивается, знать, будет, ли?
+	Несколько, секунд, подумать, от,
+
+@@message{"target":"message"}
+	Бернардо, этот, телефон, брать.
+
+@@soundfade{"time":1000,"volume":0}
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0811.mp3","target":"message"}
+	«……Я ――»
+
+@@message{"target":"message"}
+	Обычный, не, как, коротко, говорить,
+	Бернардо. То, и, Рагтриф, чувствовать,
+	ли, ―― ……Но. Ресивер, противоположная,
+
+@@message{"target":"message"}
+	сторона, от.
+
+//;↓ラグトリフは電話の向こう　～今回の事態・盗聴に気づいています　能天気
+//42_fa_rag_0_0_1_1_0_0.png
+@@message{"faceFile":"","label":"Рагтриф","voiceFile":"rag_0123_phone.mp3","target":"message"}
+	«――Если, если? Извините, но, сегодня, туда, идти, не, получится,
+	да»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_4_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0812.mp3","target":"message"}
+	«……Раг?»
+
+//42_fa_rag_0_6_1_1_0_0.png
+@@message{"faceFile":"","label":"Рагтриф","voiceFile":"rag_0124_phone.mp3","target":"message"}
+	«Нет, Лав и Пиис, клининг, компания, да. Тот, ―― сегодня. Того,
+	вод, вокруг, уборка, день, верно? Сегодня, новичок, Ив, и, Кобан,
+	тоже, идти, планы, ――»
+
+//42_fa_rag_0_6_0_1_0_0.png
+@@message{"faceFile":"","label":"Рагтриф","voiceFile":"rag_0125_phone.mp3","target":"message"}
+	«То, что, вдруг, срочный, работа, вошла, ――»
+
+@@message{"target":"message"}
+	……Атмосфера, странный. Обычный,
+	Рагтриф, не. ……Наркотики, что-то, делать,
+	как, беззаботность. ……Раг, замечать, да.
+
+@@message{"target":"message"}
+	Тишина, к, отвечать, Бернардо, к,
+
+//;↓車ばっかり　がポイント
+//42_fa_rag_0_6_1_5_0_0.png
+@@message{"faceFile":"","label":"Рагтриф","voiceFile":"rag_0126_phone.mp3","target":"message"}
+	«В Дайване, на западной магистрали, вроде как авария случилась.
+	Туда просили за уборкой приехать.
+	Ишь, одни машины — штук с десяток, всё в лом. Да»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0813.mp3","target":"message"}
+	«……. Так, срочно, работа, если, ничего, не, поделать, да»
+
+//42_fa_rag_0_6_0_1_0_0.png
+@@message{"faceFile":"","label":"Рагтриф","voiceFile":"rag_0127_phone.mp3","target":"message"}
+	«Эта, уборка, кончится, сразу, туда, приду, поэтому. Да, спасибо.
+	Тогда, ――»
+
+//;SE:受話器を置く
+@@se{"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":1000,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_Oku1"}
+@@message{"faceFile":"03_fa_bernardo_4_1_2_3_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0814.mp3","target":"message"}
+	«……Заслугой, обладают, товарищи, да. Джан, и, Джулио, вероятно,
+	―― Засада, сеть, разорвать, и, благополучно, бежать, проделал»
+
+@@message{"target":"message"}
+	Это, слова, к, комната, мужчины, о, и,
+	взволнованный, голос, подниматься.
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"Бернардо","voiceFile":"bernardo_0815.mp3","target":"message"}
+	«……Чёрт, сейчас, здесь, от, ничего, делать, не, могу. ―― Из города,
+	Занни, от, контакт, есть, ли?»
+
+@@message{"faceFile":"","label":"Подчинённый Бернардо","voiceFile":"","target":"message"}
+	«Тот, сторона, ещё, ничего, не, ――»
+
+@@message{"target":"message"}
+	Так, Бернардо, отвечает, ―― Тёмный,
+	телефон, комната, высокий, потолок, к,
+	смотрит. ……Вообще, информация, мало,
+
+@@message{"target":"message"}
+	слишком.
+
+@@message{"target":"message"}
+	Но, капо, Джан, вероятно, благополучно,
+	―― Этот, Джан, к, на земле, высший,
+	охрана, прикреплено, несколько,
+
+@@message{"target":"message"}
+	невидимый, закладка, Бернардо,
+	вспоминать, ――
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_3_5_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0816.mp3","target":"message"}
+	«……Я, тоже, отпуск, выходить, не, правильно, было, да»
+
+@@message{"target":"message"}
+	Самоуничижительно, Бернардо, сказал.
+	Заместитель, командир, не, обычный,
+	солдат, подчинённые, это, не, отвечать,
+
+@@message{"target":"message"}
+	―― Телефон, комната, внутри, тяжёлый,
+	тишина, снова, ―― наполнить.
+
+//;シーン切り替え
+// →[as03_giulio_014:]
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

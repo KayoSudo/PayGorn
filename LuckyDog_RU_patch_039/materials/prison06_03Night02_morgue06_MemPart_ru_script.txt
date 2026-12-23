@@ -1,0 +1,383 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@sound{"volume":1,"file":"BGM_bad22.mp3"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@else
+//アルバムモード時の動作
+@@sound{"volume":0,"file":"BGM_bad22.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+@@message{"target":"message"}
+	Я отхожу от света
+	лампы……
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep_sway","volume":1,"file":"SE_Footstep_0047.mp3"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	Чувствуя, как под
+	ботинками черви
+	сжимаются, чтобы
+
+@@message{"target":"message"}
+	не быть раздавленными,
+	иду…… Останавливаюсь
+	у маленького мешка
+
+@@message{"target":"message"}
+	с телом на каталке.
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep_sway"}
+	…Возьму добавку
+	к промыслу.
+	Я мысленно обращаюсь
+
+@@message{"target":"message"}
+	к телу старика в мешке.
+
+@@message{"target":"message"}
+	 — В голове предельно
+	ясно и прохладно.
+	Все воспоминания страха,
+
+@@message{"target":"message"}
+	что давили и гноили
+	меня изнутри, почти
+	довели до самоуничтожения……
+
+@@message{"target":"message"}
+	Страх кажется
+	ничтожным. То, что чуть
+	не раздавило меня,
+
+@@message{"target":"message"}
+	сейчас кажется бумажкой,
+	картой или мелочью
+	в руке.
+
+//;SE:バサリ
+
+@@se{"playCount":0,"ambient":false,"id":"porch_Open","volume":1,"file":"SE_Apparel_0002.mp3"}
+	Я раскрываю горло
+	мешка с Саймоном —
+	отгибаю и тянусь
+
+@@message{"target":"message"}
+	к стеклу, что отняло
+	жизнь старика.
+	Застрявшее в боку,
+
+@@message{"target":"message"}
+	оно……
+
+@@soundfade{"time":500,"volume":0,"target":"porch_Open"}
+//;SE:傷から凶器が抜ける　ズル、ズボッ
+
+@@se{"playCount":0,"ambient":false,"id":"Catch_Grass","volume":1,"file":"SE_Eros_0034.mp3"}
+	Сначала идёт легко,
+	но чуть поверну……
+	Изо рта старика
+
+@@message{"target":"message"}
+	или из раны, что прошла
+	до лёгкого, вырывается
+	звук, как вздох —
+
+@@soundfade{"time":500,"volume":0,"target":"Catch_Grass"}
+@@se{"playCount":0,"ambient":false,"id":"Get_Grass","volume":1,"file":"SE_Eros_0029.mp3"}
+@@message{"target":"message"}
+	Оружие, стекло
+	с острым отбитым дном,
+	с липким тихим звуком
+
+@@message{"target":"message"}
+	оказывается в моей руке.
+	Я кошусь на надзирателя-
+	могильщика.
+
+@@soundfade{"time":500,"volume":0,"target":"Get_Grass"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«…хе-хе, пять.
+	Может, ещё чуть.
+	Эй, ты как там, эй!»
+
+@@se{"playCount":0,"ambient":false,"id":"Clean_Grass","volume":1,"file":"SE_Apparel_0006.mp3"}
+	…Этот мужчина совсем
+	не смотрит на то,
+	что я делаю.
+
+@@message{"target":"message"}
+	Я вытираю стекло
+	за мешком, обнажая
+	острый срез.
+
+@@soundfade{"time":500,"volume":0,"target":"Clean_Grass"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@message{"target":"message"}
+	Беру стекло обратным
+	хватом, прячу за запястьем,
+	и — проверяю
+
+@@message{"target":"message"}
+	положение лампы,
+	делаю голос из гнилого
+	воздуха.
+
+@@message{"faceFile":"01_fa_gian_1_0_6_3_1_0_0.png","label":"Джан","voiceFile":"gian_0607.mp3","target":"message"}
+	«…э-э, а-а. Вот, господин. Рот этого старика. У него же все
+	коренные — золотые, а?»
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«О, у-хо. Серьёзно?
+	Вот это удача, богатенький
+	старик попался»
+
+@@message{"target":"message"}
+	Он с лампой и ломом
+	в руках……
+
+//;SE:足音
+
+@@se{"playCount":0,"ambient":false,"id":"kansyuStep1","volume":1,"file":"SE_Footstep_0027.mp3"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":2500,"volume":0,"target":"kansyuStep1"}
+	Идёт ко мне, будто
+	подвыпивший. И — лицо
+	Саймона на каталке……
+
+@@message{"target":"message"}
+	Он с возбуждённым
+	лицом заглядывает
+	и облизывается.
+
+@@sestop{"id":"kansyuStep1"}
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«Ну-ка, эй, держи
+	лампу. Свети мне
+	на руки, быстро,
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	сволочь»
+
+@@se{"playCount":0,"ambient":false,"id":"Lanthan","volume":1,"file":"SE_445.mp3"}
+@@soundfade{"time":750,"volume":0,"target":"Lanthan"}
+	Он ставит лампу на пол
+	 — и собирается вставить
+	загнутый гвоздодёр
+
+@@message{"target":"message"}
+	лома в приоткрытый
+	рот старика.
+
+@@sestop{"id":"Lanthan"}
+	Я……
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":0.5,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":1500,"volume":0,"target":"GianStep1"}
+	С лампой в руке
+	обхожу его сзади —
+	и перехватываю
+
+@@message{"target":"message"}
+	спрятанное стекло —
+	и его чёрно-грязное
+	остриё —
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«…м-м? …Чёрт.
+	Эй, темно под руками,
+	свети как следует……
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	ть!?»
+
+@@soundfade{"time":250,"volume":0,"target":"GianStep1"}
+@@layervisible{"visible":false,"id":"message"}
+//;SE:ザクリ　ナイフで少し切る
+//;EV▽▽▽
+//;bad_ev009
+@@se{"playCount":0,"ambient":false,"id":"Gian_Action99","volume":0.5,"file":"SE_LF_0015.mp3"}
+@@soundfade{"volume":0,"time":250}
+@@soundfade{"time":1500,"volume":0,"target":"Gian_Action99"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"bad_ev009_prison06_03Night02_morgue06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_0608.mp3","target":"message"}
+	«— Не двигайся. Пикнешь — перережу горло»
+
+@@sound{"volume":1,"file":"BGM_gt18.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«……!? ть, ч-что,
+	ну……?»
+
+@@sestop{"id":"Gian_Action99"}
+	Я сзади провожу стеклом
+	по его обмякшей шее
+	и, чтобы напугать,
+
+@@message{"target":"message"}
+	рассекаю кожу
+	на дюйм.
+
+@@message{"target":"message"}
+	От боли, твёрдости
+	и холода лезвия
+	надзиратель дёргается,
+
+@@message{"target":"message"}
+	но спина каменеет……
+	и он пытается
+	повернуть лицо назад.
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«Т-т-ты, ч-что…
+	по-почему……»
+
+@@message{"label":"Джан","voiceFile":"gian_0609.mp3","target":"message"}
+	«Не говори. Кровь спущу, как свинье»
+
+//;SE:カタリ　ランタンを置く
+
+@@se{"playCount":0,"ambient":false,"id":"Lanthan2","volume":1,"file":"SE_445.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Lanthan2"}
+@@message{"target":"message"}
+	Я ставлю лампу на пол
+	 — и, пока он отвлечён
+	стеклом, болью в ране
+
+@@message{"target":"message"}
+	и внезапным страхом,
+
+@@sestop{"id":"Lanthan2"}
+//;SE:ガチン　バールをもぎ取る、コンクリに当たる
+@@se{"playCount":0,"ambient":false,"id":"toru1","volume":1,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«……! У, ть……»
+
+@@soundfade{"time":500,"volume":0,"target":"toru1"}
+	Я вырываю у сволочи
+	лом. Футовый ржавый
+	инструмент был весь
+
+@@message{"target":"message"}
+	в крови и гное…
+	но ржавчина помогает
+	держать.
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«Т-ты… неужто,
+	из тех бандитов —»
+
+@@message{"target":"message"}
+	Он, будто что-то понял……
+	низко стонет дрожащими
+	от страха и злости губами.
+
+@@message{"target":"message"}
+	Я слегка вжимаю
+	в него стекло,
+
+@@se{"playCount":0,"ambient":false,"id":"glass","volume":0.5,"file":"SE_A5_13417.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«……Ть! хи, и,
+	пере-перестань,
+	прошу……»
+
+@@soundfade{"time":500,"volume":0,"target":"glass"}
+@@message{"label":"Джан","voiceFile":"gian_0610.mp3","target":"message"}
+	«— Заорёшь — убью. Ясно? Отвечай тихо и только на то, что
+	спрошу»
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«……у, у…… у, у-у»
+
+@@message{"label":"Джан","voiceFile":"gian_0611.mp3","target":"message"}
+	«— Подземный тоннель у восьмой камеры. Знаешь. Его стерегут
+	ваши надзиратели? Что с выходом»
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«Н-н-не знаю……!
+	В-вход стерегут из другой
+	смены…….
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	Говорят, пока не закончат
+	расследование, засыпать
+	нельзя……!»
+
+@@message{"target":"message"}
+	Хорошо. Моя догадка,
+	карта нового плана —
+	как я и целил.
+
+@@message{"target":"message"}
+	Я кошусь за дверь,
+	проверяя, что второй
+	не заглядывает, следя
+
+@@message{"target":"message"}
+	за временем.
+
+@@message{"label":"Джан","voiceFile":"gian_0612.mp3","target":"message"}
+	«Валфанкуло из банды GD — Гонсалес, где он сейчас? Не может
+	быть, чтобы он уже вышел из тюрьмы»
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	«Э-э-этого тоже не знаю!
+	Только… только…
+	сегодня ночью был приказ
+
+@@message{"faceFile":"","label":"Надзиратель 9","voiceFile":"","target":"message"}
+	о конвое! Что-то будет,
+	только это знаю»
+
+@@message{"target":"message"}
+	……. Вот как,
+	сегодня ночью —
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

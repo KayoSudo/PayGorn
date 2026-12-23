@@ -1,0 +1,491 @@
+//シーンID[ prison01_01AM04_giulio_ep01 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	ムショ慣れしていなさそうなベルナルドやルキーノあ
+	たりは、現状、ちっとばかし心配だった。
+	バカやって、懲罰とか食らってなきゃいいが。
+
+@@message{"target":"message"}
+	――さて。
+	仕事が一段落して、仲間のホールマンどもが休憩に入っ
+	たのを確認して……。
+
+@@message{"target":"message"}
+	野獣のようなホールマン長にペコペコしてから、俺は
+	タバコの火を回したり、しょぼいサイコロ博打を始め
+	たホールマンどもにこっそり背を向け――いざ……
+
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"","label":"看守10","voiceFile":"","target":"message"}
+	「……囚人番号０２８５６デルモンテ、デルモンテは
+	　いるか！？」
+
+@@message{"target":"message"}
+	……え？　俺？？
+	メシを済ませてぞろぞろ出てゆく囚人たちを押しのけ、
+	警棒で手を打ちながら現れた看守が俺の名を呼んでいた。
+
+@@message{"faceFile":"01_fa_gian_2_0_10_4_0_2_0.png","label":"ジャン","voiceFile":"gian_0090.mp3","target":"message"}
+	「は……ハイ、俺ッスけど。なんか」
+
+@@message{"faceFile":"","label":"看守10","voiceFile":"","target":"message"}
+	「デルモンテ、貴様を連行する。来い！」
+
+@@soundfade{"volume":0,"time":1500}
+	連行って……まさか懲罰房！？
+	いや、それにしちゃ看守が１人しかいねえしそういう
+	時は決まって棍棒が先に飛んでくるもんだし……。
+
+@@se{"playCount":0,"ambient":false,"id":"Guard10_Check01","volume":1,"file":"SE_LF_0009.mp3"}
+@@message{"target":"message"}
+	ワケわからないまま棒立ちになっている俺を、その
+	看守は不機嫌なツラのまま棍棒で軽く叩いてボディ
+	チェック、そして――
+
+@@soundfade{"time":1000,"volume":0,"target":"Guard10_Check01"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Gian_Handcuffs01","volume":1,"file":"SE_Misc_0014.mp3"}
+@@message{"target":"message"}
+	なぜか、手錠までかけられた。
+
+//;SE:手錠
+
+@@soundfade{"time":1500,"volume":0,"target":"Gian_Handcuffs01"}
+	……ワーオ、こりゃ何事だ……？
+	俺はチラと周囲を見るが……囚人やホールマンどもは
+	関わりにならないよう完全にこの光景を無視していた。
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":true,"id":"Guard10_Step01","volume":1,"file":"SE_S181-36.mp3"}
+	……連行って――何事だ？？
+	逃げることはもちろん口答えひとつできないままの俺
+	は、そのまま食堂から引き出され……。
+
+//;背景:刑務所/中央通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":1500,"volume":0,"target":"GianStep1"}
+@@soundfade{"time":1500,"volume":0,"target":"Guard10_Step01"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	……懲罰房では、無いようだった。
+
+@@message{"target":"message"}
+	今朝の労役みたいに、今度は手違いで死刑執行室……
+	なんて連想をして胃がねじり上がったが――
+
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	……それも、違った。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+//;背景:刑務所/面会室（昼）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":false,"id":"Guard10_door_Open01","volume":0.9,"file":"SE_A5_07205.mp3"}
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical03_hrz.png"}
+@@message{"faceFile":"","label":"看守10","voiceFile":"","target":"message"}
+	「囚人番号０２８５６、デルモンテを連行しました」
+
+@@soundfade{"time":250,"volume":0,"target":"Guard10_door_Open01"}
+@@message{"faceFile":"","label":"看守11","voiceFile":"","target":"message"}
+	「よし、中に入れろ」
+
+@@message{"target":"message"}
+	……俺は、囚人が別件容疑で尋問されたり、面会の人
+	間、とくに弁護士やら人権委員会の連中とオハナシす
+	るための部屋に通された。
+
+@@se{"playCount":0,"ambient":false,"id":"Guard10_doorClose01","volume":0.6,"file":"SE_A5_07206.mp3"}
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「ご苦労さまです。では、彼をそちらに――」
+
+@@message{"target":"message"}
+	その部屋には、見張りの看守だけで３人もいた。
+	そして――尋問に使われる小さな机には、刑務所の中
+	には似つかわしくない、インテリ風味の紳士がひとり。
+
+@@soundfade{"time":250,"volume":0,"target":"Guard10_doorClose01"}
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「まあ、掛けたまえ。少し、私と話をしないか」
+
+@@message{"target":"message"}
+	……？？
+	その仕立ての良いスーツにぴかぴかの革靴を履いた男
+	は、薄い眼鏡の向こうの目を、にこやかに細くして笑う。
+
+@@message{"target":"message"}
+	……弁護士かなんかかな、このオジサマは。
+	しかし、なんで俺を？？
+
+@@sound{"volume":0,"file":"BGM_06.mp3"}
+@@soundfade{"volume":1,"time":3000}
+@@se{"playCount":0,"ambient":false,"id":"gian_sitDown01","volume":0.6,"file":"SE_Action_0008.mp3"}
+@@message{"faceFile":"01_fa_gian_2_0_10_4_3_2_0.png","label":"ジャン","voiceFile":"gian_0091.mp3","target":"message"}
+	「えー……もしかして、ミスタ。
+	　あんた、人権委員会の弁護士さんかなんか？」
+
+@@soundfade{"time":500,"volume":0,"target":"gian_sitDown01"}
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「いや、違うよ。弁護士ではあるがね。
+	　――さるイタリア系の紳士から、君と面会してくれ
+	　と頼まれているんだ。なにか不服かね？」
+
+@@message{"target":"message"}
+	俺は、部屋の四隅を固めている看守たち、そして……。
+	左手側の壁にある、でかいミラーガラスの窓を見る。
+
+@@message{"target":"message"}
+	そのガラスの向こうは暗くなっていて、向こうからは
+	照明のあるこちらの様子が丸見えになるヤツだ。
+	……こっちからは俺の間抜け面しかみえない。
+
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「失礼、聞くところによると君は要注意人物らしくそ
+	　の手錠を外すわけにはいかないそうだ。
+	　すまないが、そのままで……ああ、そうだ」
+
+//;SE:紙袋
+
+@@se{"playCount":0,"ambient":false,"id":"gian_gasa01","volume":1,"file":"SE_A6_17479.mp3"}
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"gian_gasa01"}
+	その弁護士サンは、何か気づいたように――
+	机の下から、何かの紙袋が入ったバスケットを取り出
+	し俺の前に……その紙袋を置く。
+
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"frame.png"}
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+	その紙袋ににじんでいた油の匂いが、ぶん殴られた時
+	みたいに俺の鼻をノックアウトした。
+	揚げ物の匂い、フライドチキンの匂いだ……！？
+
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「つまらないものだが、差し入れだよ。
+	　……この刑務所の周りには、ろくなお店がなくてね。
+	　こんな物しか用意できなかったのだが……」
+
+//;↓口の中のつばがたまって、しゃべりづらい感じでお願いいたします
+@@message{"faceFile":"01_fa_gian_2_0_9_2_3_2_0.png","label":"ジャン","voiceFile":"gian_0092.mp3","target":"message"}
+	「え、えー。差し入れ、ってぇ……。
+	　そ、そのー」
+
+@@soundfade{"volume":0,"time":1500}
+	机の上には、フライドチキンの袋、そして……そして！
+	ああ、これが悪い夢だったらどうしよう！？
+	チョコバーとコーラの瓶までが並びだしていた。
+
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「もし良かったら、遠慮なくつまんでくれたまえ。
+	　あまり面会の時間もないのでね。
+	　食べながらで構わないから、少し話を……」
+
+@@sound{"volume":1,"file":"BGM_08.mp3"}
+@@message{"target":"message"}
+	俺は、机の上の夢みたいな食い物に張り付いていた目
+	を無理やり動かし……ちら、チラッっと看守どもを見
+	る。
+
+@@message{"target":"message"}
+	どいつもこいつも、ムスッと不機嫌そうなツラ――
+
+@@message{"target":"message"}
+	……だが、弁護士と俺のことを無視している感じ。
+	……うん、たぶん先にこのオッサンが、看守や所長に
+	大統領印の鼻薬を嗅がせていた感じ……。
+
+//;SE:紙袋バリバリ
+
+@@se{"playCount":0,"ambient":false,"id":"gian_gasa02","volume":1,"file":"SE_A6_17479.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":1000,"volume":0,"target":"gian_gasa02"}
+	もう、迷ってる場合じゃなかった。恥も外聞もない。
+	俺はムショ暮らしでご無沙汰だった肉と油物、そして
+	チョコレートとコーラに襲いかかっていた。
+
+//;SE:チョコレートとコーラ　がっつく
+@@message{"label":"顧問弁護士","target":"message"}
+	「――話といっても大したことではないよ。
+	　君が刑務所で元気にしているかどうか確かめたい、
+	　という依頼でね。ハハ、もうその依頼は完了したかな」
+
+@@message{"faceFile":"01_fa_gian_3_0_3_3_0_1_1.png","label":"ジャン","voiceFile":"gian_0093.mp3","target":"message"}
+	「んぐ、む……あー、元気っていうか相変わら、ず……。
+	　くはあ～～、っ！　しみるー！」
+
+@@se{"playCount":0,"ambient":false,"id":"gian_syuwa01","volume":0.5,"file":"SE_464.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"circle02.png"}
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"circle02.png"}
+@@soundfade{"time":1000,"volume":0,"target":"gian_syuwa01"}
+	俺はどんな酒よりもキックのあるコーラとチョコの味
+	にうめき、頭がいたくなるような炭酸の甘みに溺れる。
+	口にチョコを残したまま、フライドチキンをがぶり。
+
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「気に入ってもらえたみたいで何よりだ。
+	　ああ、それは全部食べてもらって構わないよ」
+
+@@se{"playCount":0,"ambient":false,"id":"gian_gasa03","volume":1,"file":"SE_Kitchen_0007.mp3"}
+@@screeneffect{"y":10,"type":"star","time":250,"x":10}
+@@soundfade{"time":1000,"volume":0,"target":"gian_gasa03"}
+	俺はわれながら浅ましいくらいの勢いで肉にがっつき、
+	ガリガリの衣と固くなったチキンのすじにすら歓喜、
+	紙袋の中にフライドチキンの残骸を落としてゆく。
+
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「デル・モンテ君、たしか君の刑期はあと半年だったね。
+	　そのあいだ、元気にやってくれたまえ。
+	　デイバンで君を待っている人がたくさんいる」
+
+@@message{"faceFile":"01_fa_gian_3_0_3_2_0_1_0.png","label":"ジャン","voiceFile":"gian_0094.mp3","target":"message"}
+	「はふ、ハフ、ん、ぐむ……！
+	　へ、へえ。俺をねえ……まあ、ありがたいこって」
+
+@@message{"target":"message"}
+	……ぷはあ！！
+	俺は口の中のチキンと油をコーラでのどと胃に流し、
+	たまらない吐息をひとつ。
+
+@@message{"target":"message"}
+	……そして。ようやくアタマに、脳みそにチキンと
+	コーラ以外のことを考えるスキマができる。
+	誰だろう？　俺にこんな差し入れとか――
+
+@@message{"target":"message"}
+	……人権委員会は無い、あいつらは俺のことが嫌いだ。
+	……あとは、ベルナルド？　いや、彼はココにいるし。
+	……カヴァッリの爺様あたり？　そのセンかな……。
+
+@@message{"target":"message"}
+	そのとき、時計をチラ見した看守の一人が他の看守た
+	ちにうなずき、咳払い一つして、
+
+@@message{"faceFile":"","label":"看守11","voiceFile":"","target":"message"}
+	「ン、オホ。時間だ。面談は終わりですぜ」
+
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「そうか。では……元気で、デル・モンテ君」
+
+@@message{"faceFile":"01_fa_gian_2_0_10_4_3_2_0.png","label":"ジャン","voiceFile":"gian_0095.mp3","target":"message"}
+	「あ、ああ。……え、えーと」
+
+//;SE:席を立つ
+
+@@se{"playCount":0,"ambient":false,"id":"gian_stdUp01","volume":0.55,"file":"SE_LF_0009.mp3"}
+@@message{"target":"message"}
+	俺は、俺を連行してきた看守の命令で席を立たされ、
+	手錠したままの腕を引かれて部屋を出される。
+
+@@soundfade{"time":250,"volume":0,"target":"gian_stdUp01"}
+@@se{"playCount":0,"ambient":false,"id":"gian_door_Open02","volume":0.5,"file":"SE_A5_07205.mp3"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical03_hrz.png"}
+@@message{"target":"message"}
+	出際にチラ見したあの弁護士は……。
+
+@@soundfade{"time":250,"volume":0,"target":"gian_door_Open02"}
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「……ん――」
+
+@@message{"target":"message"}
+	腕時計を見ながら、俺の食い残しで汚れ放題の机にま
+	だ座り続けていた。
+
+@@message{"target":"message"}
+	……てっきり、あの御仁が先に出るかと思ったが。
+	……まだ、面会予定の相手がいるのかね？
+
+@@message{"target":"message"}
+	ともあれ――
+
+@@message{"target":"message"}
+	ああ、うまかったあああ……！　ツイてるなあ俺。
+
+//▼ボイス無しでOK。ジャンさんの笑顔を見せたいだけ。
+@@message{"faceFile":"01_fa_gian_2_0_12_3_3_0_0.png","label":"ジャン","target":"message"}
+	「～～♪」
+
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@sestop{}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"gian_door_close02","volume":0.6,"file":"SE_A5_07206.mp3"}
+//;SE:扉閉まる　連行
+//;演出　視点切り替え　ジュリオ登場
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"","label":"看守11","voiceFile":"","target":"message"}
+	「次は……。通していいのか？」
+
+@@soundfade{"time":250,"volume":0,"target":"gian_door_close02"}
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「ああ。頼むよ、君」
+
+//;SE:扉が開く
+
+@@se{"playCount":0,"ambient":false,"id":"giulio_door_Open01","volume":1,"file":"SE_A5_07205.mp3"}
+	看守の一人が、ジャンカルロが連行されていったのと
+	は別の扉を、開く。
+	大きなガラス窓のあるほうの壁、そこの扉から――
+
+//;↓相手が危険人物なので、看守は緊張気味
+@@message{"faceFile":"","label":"看守10","voiceFile":"","target":"message"}
+	「こっちだ、入れ……」
+
+@@soundfade{"time":250,"volume":0,"target":"giulio_door_Open01"}
+//;ジュリオ立ち絵　囚人服
+//;↓ふう、と少し安心した、嬉しそうな感じで
+@@image{"file":"BG01_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_1_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0006.mp3","target":"message"}
+	「――…………」
+
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「言われたとおり、呼び出しました。が……。
+	　彼が……あの男で、よかったのですか？」
+
+@@message{"target":"message"}
+	背の高い囚人服姿の青年が別の看守に連行され
+	姿を現していた。
+
+@@message{"target":"message"}
+	手錠をされたその青年は、静かな双眸を、高く
+	形のいい鼻を部屋の空気の中に――
+
+//;↓ジャンさん、とハッキリ言えなかった/照れがある
+@@message{"faceFile":"05_fa_giulio_2_0_0_0_3_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0007.mp3","target":"message"}
+	「……よか、った。……さんは、元気だ――」
+
+@@message{"target":"message"}
+	男は、ジャンカルロが食い散らかしていった机の上の
+	残骸を見下ろし、美しい花でも愛でるかのようにその
+	目を細めていた。
+
+//;↓大クライアントの息子、しかも危険人物相手で
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「どうぞ、お掛けください。
+	　……ああ、申し訳ありません、すぐ片付けさせ……」
+
+@@message{"faceFile":"05_fa_giulio_1_0_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0008.mp3","target":"message"}
+	「いや、このままで……いい、かまうな」
+
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「は……。はい、その。
+	　――あなたのお祖父様から、いくつか言伝てが。
+	　あとは別件で起訴されている事件の……」
+
+//;SE:書類をめくる
+@@se{"playCount":0,"ambient":false,"id":"bengo_paper01","volume":0.7,"file":"SE_Action_0016.mp3"}
+@@soundfade{"time":750,"volume":0,"target":"bengo_paper01"}
+	弁護士は、机の上の食い散らかしで汚さないよう、
+	鞄から出した書類をめくっている。
+	それをよそに、背の高い男は――
+
+@@sestop{"id":"bengo_paper01"}
+	机の上の、ゴミになったチキンの残骸を見つめ……。
+
+@@message{"faceFile":"05_fa_giulio_2_0_0_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0009.mp3","target":"message"}
+	「あのひとが……いる、ここに……」
+
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「……例の２件については執行猶予がおそらく――
+	　……？　な……なにを……？」
+
+//;SE:紙袋とチキンの骨がさがさ
+@@se{"playCount":0,"ambient":false,"id":"giulio_gasa01","volume":0.45,"file":"SE_A6_17479.mp3"}
+//;↓看守は二人とも袖の下もらってるので、小声で
+@@message{"faceFile":"","label":"看守11","voiceFile":"","target":"message"}
+	「な……！？　お、おい、おま……。
+	　食い残しの……ゴミだぞ、おい」
+
+@@message{"faceFile":"","label":"看守10","voiceFile":"","target":"message"}
+	「く……な、なにやって……？」
+
+@@message{"faceFile":"05_fa_giulio_2_0_1_1_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0010.mp3","target":"message"}
+	「かまうな、続けろ。お祖父様は、なんと？」
+
+@@soundfade{"time":250,"volume":0,"target":"giulio_gasa01"}
+//;SE:チキンの骨、軟骨をかじる
+@@se{"playCount":0,"ambient":false,"id":"giulio_kajiru01","volume":0.3,"file":"SE_392.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"giulio_kajiru01"}
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「は、はい。
+	　その……愚かなことを、考えるなと――
+	　すべて、自分の決定に従いそれまでうごくな、と」
+
+@@sestop{"id":"giulio_kajiru01"}
+//;SE:チキンの骨、軟骨をかじる
+@@message{"faceFile":"05_fa_giulio_3_0_1_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0011.mp3","target":"message"}
+	「……。わかった。他には、何か」
+
+//;↓組織、と言いかけて、会社、と表現
+@@message{"faceFile":"","label":"顧問弁護士","voiceFile":"","target":"message"}
+	「その。組織……会社からは、特に何も。
+	　私は、ボンドーネ氏の依頼で動いていますので――」
+
+@@message{"faceFile":"05_fa_giulio_3_0_1_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0012.mp3","target":"message"}
+	「わかった。また……頼むぞ」
+
+@@se{"playCount":0,"ambient":false,"id":"giulio_gasa02","volume":0.55,"file":"SE_A6_17479.mp3"}
+@@message{"target":"message"}
+	若い男はそれだけ、どうでもよさそうに言い放つと
+	かじっていた骨をゴミの中に戻し……。
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":250,"volume":0,"target":"giulio_gasa02"}
+@@message{"target":"message"}
+	――自分から、手錠をした両手を看守に突き出す。
+
+@@message{"faceFile":"05_fa_giulio_2_0_1_1_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0013.mp3","target":"message"}
+	「……連行、しろ」
+
+//;↓相手が大金持ちマフィア＆超危険殺人犯
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"看守10","voiceFile":"","target":"message"}
+	「……く、この……！　大人しくしろ、よ！
+	　抵抗しやがったら、あんたらでもタダじゃあおかん
+	　からな！」
+
+//;SE:手錠、連行
+@@se{"playCount":0,"ambient":false,"id":"Giulio_tejou1","volume":1,"file":"SE_Misc_0014.mp3"}
+	その若い囚人――
+	東海岸のイタリア系富豪の嫡孫、ジュリオ・ディ・ボ
+	ンドーネは……。
+
+@@soundfade{"time":250,"volume":0,"target":"Giulio_tejou1"}
+	特別房での監査のあと、厳重な警戒と監視の中、一般
+	囚人のつめ込まれた独房棟へと連行された。
+
+//;独房収監　演出
+//;ここまで
+// →[prison01_02PM01_intro:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

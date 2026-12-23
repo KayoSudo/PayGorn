@@ -1,0 +1,211 @@
+//シーンID[ prison07_01escape12 ]
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+//;↓※※　ジャンと幹部たちはここでお別れ
+@@se{"playCount":0,"ambient":false,"id":"Gian_ClothSetUP1","volume":1,"file":"SE_LF_0009.mp3"}
+@@wait{"force":false,"time":750}
+@@message{"faceFile":"01_fa_gian_3_0_4_0_4_1_0.png","label":"ジャン","voiceFile":"gian_0650.mp3","target":"message"}
+	「――悪い。俺はここまでだ。
+	　あとは……頼むぜ。
+	　ベルナルド、ルキーノ。……頼む、イヴァン」
+
+@@soundfade{"time":250,"volume":0,"target":"Gian_ClothSetUP1"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"06_fa_ivan_3_0_1_0_3_1_0.png","label":"イヴァン","voiceFile":"ivan_0182.mp3","target":"message"}
+	「おいおい、待てよこの！
+	　頼むって……こっからどうやって……！？
+	　つか、一人でアイツ探すつもりか！？」
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_ClothSetUP2","volume":1,"file":"SE_Apparel_0001.mp3"}
+@@message{"target":"message"}
+	死んでいる看守たちの周りを見るが――
+	……くそ、やっぱり。武器は全部奪われている。
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_ClothSetUP2"}
+@@message{"faceFile":"01_fa_gian_3_0_6_0_5_0_0.png","label":"ジャン","voiceFile":"gian_0651.mp3","target":"message"}
+	「……こっちだ、来てくれ……！」
+
+@@soundfade{"time":1000,"volume":0.15,"target":"Riot_Voice01"}
+@@se{"playCount":0,"ambient":false,"id":"CR4_Run","volume":0.5,"file":"SE_Footstep_0005.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical03_hrz.png"}
+@@se{"playCount":0,"ambient":true,"id":"AMB_outside_ES12","volume":0,"file":"SE_Ambient_0089.mp3"}
+@@soundfade{"time":2500,"volume":0.05,"target":"AMB_outside_ES12"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	俺は、その死体と血の泥濘で汚れた、危険な出口から
+	男たちを引っ張って――
+	少し離れた、手洗場の陰まで連れてゆく。
+
+@@soundfade{"time":500,"volume":0,"target":"CR4_Run"}
+@@message{"target":"message"}
+	そして、闇の中……周囲の位置を確認する。
+	アタマの中に焼き付けた、ここ数日でめまぐるしく
+	変わった刑務所の地図を確かめる。
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":1000,"volume":0.05,"target":"Riot_Voice01"}
+@@image{"file":"BG01_12_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@wait{"force":false,"time":250}
+//;↓※位置など調整？
+@@message{"faceFile":"01_fa_gian_2_0_10_0_2_2_0.png","label":"ジャン","voiceFile":"gian_0652.mp3","target":"message"}
+	「ルキーノ、あんたが先導してくれ。
+	　このまま――建物壁沿いに左、西の方へ行くんだ。
+	　そうすりゃ、搬出に使うゲートが見えてくる」
+
+@@message{"faceFile":"01_fa_gian_3_0_4_0_4_1_0.png","label":"ジャン","voiceFile":"gian_0653.mp3","target":"message"}
+	「今日、この時間にはな。そこからモルグの死体を
+	　運び出す車が来ているはずだ。
+	　そこで車を奪って……逃げてくれ」
+
+@@message{"faceFile":"04_fa_luchino_2_4_1_0_3_1_0_1.png","label":"ルキーノ","voiceFile":"luchino_0162.mp3","target":"message"}
+	「カッツォ、簡単に言ってくれる！
+	　――ああ、わかった。
+	　この騒ぎだ、ゲートの警備が……」
+
+@@message{"faceFile":"04_fa_luchino_2_4_2_0_3_1_0_1.png","label":"ルキーノ","voiceFile":"luchino_0163.mp3","target":"message"}
+	「固くなってるか、すっからかんかは勝負だな」
+
+@@message{"faceFile":"01_fa_gian_1_0_4_1_6_1_0.png","label":"ジャン","voiceFile":"gian_0654.mp3","target":"message"}
+	「俺は、あのナイフ使いを――
+	　ジュリオの旦那を、探しだして連れてくる。
+	　全員そろってないと、意味がねえからな」
+
+@@message{"faceFile":"03_fa_bernardo_2_0_3_1_5_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0149.mp3","target":"message"}
+	「そ、それはそうだが……。しかし……。
+	　――待て、ジャン。
+	　やはりおまえも一緒に来てくれ、ジュリオは……」
+
+@@message{"faceFile":"01_fa_gian_4_0_3_0_1_1_0_0.png","label":"ジャン","voiceFile":"gian_0655.mp3","target":"message"}
+	「ダメだ。全員、ここから連れ出す。
+	　――そいつが俺の勝負だ」
+
+@@soundfade{"time":1500,"volume":0,"target":"Riot_Voice01"}
+	俺は、迷っているベルナルドにそう言い、そして。
+	……すまない、ベルナルド。
+	俺の兄貴分の彼の目には、不安と決意が揺れている。
+
+@@se{"playCount":0,"ambient":false,"id":"CatchBernardo","volume":0.9,"file":"SE_RBSE_0251.mp3"}
+	俺は、ベルナルドの肩をつかむ。
+	ハッとした、背の高い男の顔を俺は少し見上げながら
+	無理矢理に口のハシを吊り上げて笑ってみせる。
+
+@@soundfade{"time":500,"volume":0,"target":"CatchBernardo"}
+@@message{"faceFile":"03_fa_bernardo_3_0_1_1_3_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0150.mp3","target":"message"}
+	「ジャン……？」
+
+@@message{"faceFile":"01_fa_gian_2_0_12_0_3_0_0.png","label":"ジャン","voiceFile":"gian_0656.mp3","target":"message"}
+	「あン時、俺を買ってくれたのはあんただろ、ベル
+	　ナルド。命令書なしの、野良犬のこの俺を、さ。
+	　――ラッキードッグに任せろよ」
+
+@@message{"faceFile":"01_fa_gian_2_0_12_0_3_0_0.png","label":"ジャン","voiceFile":"gian_0657.mp3","target":"message"}
+	「見てろよ。俺は絶対にボスの椅子に座って……。
+	　そしたら――ハハッ」
+
+@@message{"faceFile":"01_fa_gian_2_0_7_4_2_0_0.png","label":"ジャン","voiceFile":"gian_0658.mp3","target":"message"}
+	「このことを語りぐさにしてサ。
+	　酒飲んで昔話して、笑って、何度も何度も。
+	　あんたらの前で話してうんざりさせてやるさ！」
+
+//;↓おまえと行きたいんだ、が言葉にならず……
+@@message{"faceFile":"03_fa_bernardo_3_0_6_0_5_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0151.mp3","target":"message"}
+	「……！　俺は――」
+
+@@message{"faceFile":"04_fa_luchino_5_4_3_0_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0164.mp3","target":"message"}
+	「……わかったよ、ラッキードッグ！
+	　で、どうする――死体運びの車をかっぱらったら、
+	　おまえとジュリオを待てばいいのか？」
+
+@@message{"faceFile":"01_fa_gian_4_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0659.mp3","target":"message"}
+	「ああ……。いや、待つな。
+	　そっちはうまくいったら、抜けられそうなチャンス
+	　を逃がすな、すぐに塀の外に出てくれ」
+
+@@message{"faceFile":"01_fa_gian_2_0_0_0_5_0_0.png","label":"ジャン","voiceFile":"gian_0660.mp3","target":"message"}
+	「ベルナルド、迎えのお味方はあてにしていいのか？」
+
+@@message{"faceFile":"03_fa_bernardo_3_0_7_0_5_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0152.mp3","target":"message"}
+	「あ……ああ、問題ない。
+	　こちらの計画は伝えてある。
+	　何日か前から……今もスタンバイしているはずだ」
+
+@@message{"target":"message"}
+	俺はそれにうなずき……。
+	そして。残されているほかのルート、例のトンネルや
+	いくつものゲートの位置をアタマの中に描く。
+
+@@message{"target":"message"}
+	……あのトンネルが、この暴動でどうなってるか――
+	……勝負するとしたら、そこだ。
+	……あの戦闘員あがりのナイフ使いが噂通りなら。
+
+@@message{"faceFile":"01_fa_gian_1_0_1_5_0_0_0.png","label":"ジャン","voiceFile":"gian_0661.mp3","target":"message"}
+	「オッケー。こっちは心配すんな――
+	　あの旦那を見つけたら、すぐに俺たちも抜ける。
+	　任せろ、脱獄のルートは他にも押さえてあるんだ」
+
+@@message{"faceFile":"04_fa_luchino_4_4_3_0_0_0_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0165.mp3","target":"message"}
+	「さすがだな。
+	　……カッツォ、おまえの賭けに上乗せだ！
+	　あとで――必ず来い、分け前を支払わせろよ」
+
+@@message{"faceFile":"06_fa_ivan_2_0_0_0_0_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0183.mp3","target":"message"}
+	「……最悪だ、クソ、ファック！
+	　やるよ、やってやるクソ！
+	　おい、ジュリオ探すの大丈夫か、俺も行くぞ？」
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_2_0_0_0.png","label":"ジャン","voiceFile":"gian_0662.mp3","target":"message"}
+	「いや、あんたは行ってくれ。
+	　そっちも荒れるかもしれねえ、頼むぞイヴァン」
+
+@@message{"faceFile":"06_fa_ivan_3_0_1_1_3_1_0.png","label":"イヴァン","voiceFile":"ivan_0184.mp3","target":"message"}
+	「ク……。しょうがねえなあ！
+	　――とにかく！　あのボンボン連れてこい！
+	　いっしょにデイバンに帰るんだからな！」
+
+//;↓最後、はじめて？名前を呼んで……。
+@@message{"faceFile":"06_fa_ivan_1_0_2_0_1_0.png","label":"イヴァン","voiceFile":"ivan_0185.mp3","target":"message"}
+	「デイバンで、仕事が腐るほどあんだかんな！
+	　……わかってんな、ジャン！？」
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_2_0_0_0.png","label":"ジャン","voiceFile":"gian_0663.mp3","target":"message"}
+	「ああ――
+	　行ってくれ！　デイバンでまた会おうぜ」
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":0.8,"file":"SE_Footstep_0052.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"AMB_outside_ES12"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+@@se{"playCount":0,"ambient":false,"id":"CR3_RUNAWAY","volume":0.65,"file":"SE_Footstep_0005.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"CR3_RUNAWAY"}
+	俺は、仲間たちに背中を向け――走る。
+	その俺の耳に、数秒だけ遅れて、仲間たちが……。
+
+@@message{"target":"message"}
+	ベルナルドが、ルキーノが、イヴァンが。
+
+@@message{"target":"message"}
+	俺の仲間――コーサ・ノストラ、ＣＲ：５の兄貴分、
+	幹部たちの駆け出す音が、聴こえ、遠ざかってゆく。
+
+@@message{"target":"message"}
+	――よし。
+
+@@message{"target":"message"}
+	俺は闇の中、身をかがめ、這うようにして走り、中庭
+	の資材の山が投げる影の方に、急ぐ。
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":1000,"volume":0,"target":"GianStep1"}
+// →[prison07_01escape13:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":500}
+@@sestop{}
+// END

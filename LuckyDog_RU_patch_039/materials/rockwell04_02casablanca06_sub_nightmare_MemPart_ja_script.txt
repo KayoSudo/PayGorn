@@ -1,0 +1,61 @@
+//回想パート
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad21.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽
+//;bad_036
+//;ジャンさんの想像上の幹部。ベルナルド以外は付き合いが殆ど無いので実際の性質と乖離
+@@image{"file":"bad_ev036_rockwell04_02casablanca06_sub_nightmare.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1500,"pattern":"amf05_circle01.png"}
+@@wait{"force":false,"time":500}
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0167.mp3","target":"message"}
+	「……。ジャンは、来なかった――
+	　残念だが、もう……これ以上は待てない」
+
+@@message{"label":"ルキーノ","voiceFile":"luchino_0181.mp3","target":"message"}
+	「……先に行こう。あいつは、よくやったほうさ」
+
+@@message{"label":"イヴァン","voiceFile":"ivan_0199.mp3","target":"message"}
+	「あいつの仕事はもう終わったんだよ。
+	　用は済んだんだ、どうだっていいだろ」
+
+@@message{"label":"ジュリオ","voiceFile":"giulio_0178.mp3","target":"message"}
+	「一緒に来てくれれば……せめて――仕方がない、な」
+
+@@message{"target":"message"}
+	――あいつらの、声が聞こえていた。
+
+@@message{"target":"message"}
+	――だが、俺の手は、声は、身体は……届かない。
+
+@@message{"target":"message"}
+	――俺は、真っ暗闇の中で…………ひとり…………
+
+@@message{"label":"ジャン","voiceFile":"gian_0955.mp3","target":"message"}
+	「……！！　ぅ、うああ！　ま、待ってくれ―――」
+
+@@image{"file":"bad_ev036_rockwell04_02casablanca06_sub_nightmare.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;EVここまで▲▲▲
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
