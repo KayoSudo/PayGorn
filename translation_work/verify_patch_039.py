@@ -71,13 +71,13 @@ for key in changed:
  assert source[op[key][0]:op[key][1]]==(mat/(key[2:]+'_ja_script.txt')).read_bytes()
 prior=list(Path('LuckyDog_RU_patch_038/materials').glob('*_ru_script.txt'))
 assert len(prior)==581
-_revfile39={'as03_giulio_001_ru_script.txt','as03_giulio_002_ru_script.txt','as03_giulio_002_MemPart_ru_script.txt','as03_giulio_001_MemPart_ru_script.txt','as03_giulio_003_ru_script.txt','as03_giulio_004_ru_script.txt','as03_giulio_005_ru_script.txt','as03_giulio_006_ru_script.txt','as03_giulio_007_ru_script.txt','as03_giulio_008_ru_script.txt','as03_giulio_009_ru_script.txt','as03_giulio_010_ru_script.txt','as03_giulio_011_ru_script.txt','as03_giulio_012_ru_script.txt','as03_giulio_013_ru_script.txt','as03_giulio_014_ru_script.txt','as03_giulio_015_ru_script.txt','as03_giulio_016_ru_script.txt','as03_giulio_017_ru_script.txt','as03_giulio_018_ru_script.txt','as03_giulio_019_ru_script.txt','as03_giulio_020_ru_script.txt','as03_giulio_021_ru_script.txt','as03_giulio_022_ru_script.txt','as03_giulio_023_ru_script.txt','as03_giulio_024_ru_script.txt','as03_giulio_025_ru_script.txt','as03_giulio_026_ru_script.txt','as03_giulio_027_ru_script.txt','as03_giulio_028_ru_script.txt','as03_giulio_028_MemPart_ru_script.txt','as03_giulio_029_ru_script.txt','as03_giulio_030_ru_script.txt','as02_luchino_001_ru_script.txt','as02_luchino_002_ru_script.txt','as02_luchino_003_ru_script.txt','as02_luchino_004_ru_script.txt','as02_luchino_005_ru_script.txt','as02_luchino_006_ru_script.txt','as02_luchino_007_ru_script.txt','as02_luchino_008_ru_script.txt','as02_luchino_009_MemPart_ru_script.txt','as02_luchino_010_ru_script.txt','as02_luchino_011_ru_script.txt','as02_luchino_012_ru_script.txt','as02_luchino_013_ru_script.txt','as02_luchino_014_ru_script.txt','as02_luchino_015_ru_script.txt','as02_luchino_016_ru_script.txt','as02_luchino_017_ru_script.txt','as02_luchino_018_ru_script.txt','as02_luchino_019_ru_script.txt','as02_luchino_020_ru_script.txt','as02_luchino_021_ru_script.txt','as02_luchino_022_ru_script.txt','as02_luchino_023_ru_script.txt','as02_luchino_024_ru_script.txt','as02_luchino_025_ru_script.txt','as02_luchino_026_ru_script.txt','as02_luchino_027_ru_script.txt','as02_luchino_028_ru_script.txt','as02_luchino_029_ru_script.txt','as02_luchino_030_ru_script.txt','as02_luchino_031_ru_script.txt','as02_luchino_032_ru_script.txt','as02_luchino_033_ru_script.txt'}
+_revfile39={'as03_giulio_001_ru_script.txt','as03_giulio_002_ru_script.txt','as03_giulio_002_MemPart_ru_script.txt','as03_giulio_001_MemPart_ru_script.txt','as03_giulio_003_ru_script.txt','as03_giulio_004_ru_script.txt','as03_giulio_005_ru_script.txt','as03_giulio_006_ru_script.txt','as03_giulio_007_ru_script.txt','as03_giulio_008_ru_script.txt','as03_giulio_009_ru_script.txt','as03_giulio_010_ru_script.txt','as03_giulio_011_ru_script.txt','as03_giulio_012_ru_script.txt','as03_giulio_013_ru_script.txt','as03_giulio_014_ru_script.txt','as03_giulio_015_ru_script.txt','as03_giulio_016_ru_script.txt','as03_giulio_017_ru_script.txt','as03_giulio_018_ru_script.txt','as03_giulio_019_ru_script.txt','as03_giulio_020_ru_script.txt','as03_giulio_021_ru_script.txt','as03_giulio_022_ru_script.txt','as03_giulio_023_ru_script.txt','as03_giulio_024_ru_script.txt','as03_giulio_025_ru_script.txt','as03_giulio_026_ru_script.txt','as03_giulio_027_ru_script.txt','as03_giulio_028_ru_script.txt','as03_giulio_028_MemPart_ru_script.txt','as03_giulio_029_ru_script.txt','as03_giulio_030_ru_script.txt','as02_luchino_001_ru_script.txt','as02_luchino_002_ru_script.txt','as02_luchino_003_ru_script.txt','as02_luchino_004_ru_script.txt','as02_luchino_005_ru_script.txt','as02_luchino_006_ru_script.txt','as02_luchino_007_ru_script.txt','as02_luchino_008_ru_script.txt','as02_luchino_009_MemPart_ru_script.txt','as02_luchino_010_ru_script.txt','as02_luchino_011_ru_script.txt','as02_luchino_012_ru_script.txt','as02_luchino_013_ru_script.txt','as02_luchino_014_ru_script.txt','as02_luchino_015_ru_script.txt','as02_luchino_016_ru_script.txt','as02_luchino_017_ru_script.txt','as02_luchino_018_ru_script.txt','as02_luchino_019_ru_script.txt','as02_luchino_020_ru_script.txt','as02_luchino_021_ru_script.txt','as02_luchino_022_ru_script.txt','as02_luchino_023_ru_script.txt','as02_luchino_024_ru_script.txt','as02_luchino_025_ru_script.txt','as02_luchino_026_ru_script.txt','as02_luchino_027_ru_script.txt','as02_luchino_028_ru_script.txt','as02_luchino_029_ru_script.txt','as02_luchino_030_ru_script.txt','as02_luchino_031_ru_script.txt','as02_luchino_032_ru_script.txt','as02_luchino_033_ru_script.txt','as02_luchino_034_ru_script.txt','as02_luchino_035_ru_script.txt','as02_luchino_036_ru_script.txt','as02_luchino_037_ru_script.txt','as02_luchino_038_ru_script.txt','as02_luchino_038_MemPart_ru_script.txt','as02_luchino_039_ru_script.txt','as02_luchino_040_ru_script.txt','as02_luchino_041_ru_script.txt','as02_luchino_042_ru_script.txt','as02_luchino_043_ru_script.txt','as02_luchino_044_ru_script.txt','as02_luchino_045_ru_script.txt','as02_luchino_046_ru_script.txt','as02_luchino_047_MemPart_ru_script.txt'}
 _skippedfile39=0
 for p in prior:
  if p.name in _revfile39:
   _skippedfile39+=1;continue
  assert memo_localize(p.read_text())==(mat/p.name).read_text(),('prior script changed',p.name)
-assert _skippedfile39==66,_skippedfile39
+assert _skippedfile39==81,_skippedfile39
 for name,sha in [('scriptdatas','47d98e9ab79a96f83d2d06e2b8018b97d1b36682da6f888090b88136a8afcf59'),('scriptpoints','533635dc0926c2f2e4fcf8abeea5561836d210959fd49624cba6a2b88fc6fc4c')]:
  assert hashlib.sha256((Path('originals')/name).read_bytes()).hexdigest()==sha==r['sha256'][name]['original']
  assert hashlib.sha256((root/'package'/name).read_bytes()).hexdigest()==r['sha256'][name]['patch039']
@@ -167,8 +167,8 @@ for st in r['scene_statistics']:
   cursor+=len(parts)
  assert cursor==len(dm)
 assert (newblocks,newvoices)==(0,0)
-assert set(continuations)=={(x['scene'],x['source_block'],x['speaker']) for x in r['named_dialogue_continuations']} and len(set(continuations))==332 and len(continuations)==sum(x['screens']-1 for x in r['named_dialogue_continuations'])==377
-assert len(set(continuations))==332
+assert set(continuations)=={(x['scene'],x['source_block'],x['speaker']) for x in r['named_dialogue_continuations']} and len(set(continuations))==325 and len(continuations)==sum(x['screens']-1 for x in r['named_dialogue_continuations'])==362
+assert len(set(continuations))==325
 # Prologue text coverage is complete, including called MemParts; movie untouched.
 assert sum(len(pat.findall(source[a:z].decode())) for k,(a,z) in op.items() if k.startswith('__prison00_prologue'))==693
 assert sum(1 for x in rows if x['scene'].startswith('__prison00_prologue'))==693
@@ -386,7 +386,7 @@ assert lookup[night3,32]['speaker']=='Заключённый B' and 'Certo' in l
 assert lookup[night3,68]['russian'].count('Grave Digger')==1
 # Identity-role metadata remains a letter, not a guessed name or Cyrillic lookalike.
 assert lookup[night3,56]['speaker']=='Заключённый B' and lookup[night3,57]['speaker']=='Заключённый C'
-REV039V={'__as03_giulio_001','__as03_giulio_002','__as03_giulio_002_MemPart','__as03_giulio_001_MemPart','__as03_giulio_003','__as03_giulio_004','__as03_giulio_005','__as03_giulio_006','__as03_giulio_007','__as03_giulio_008','__as03_giulio_009','__as03_giulio_010','__as03_giulio_011','__as03_giulio_012','__as03_giulio_013','__as03_giulio_014','__as03_giulio_015','__as03_giulio_016','__as03_giulio_017','__as03_giulio_018','__as03_giulio_019','__as03_giulio_020','__as03_giulio_021','__as03_giulio_022','__as03_giulio_023','__as03_giulio_024','__as03_giulio_025','__as03_giulio_026','__as03_giulio_027','__as03_giulio_028','__as03_giulio_028_MemPart','__as03_giulio_029','__as03_giulio_030','__as02_luchino_001','__as02_luchino_002','__as02_luchino_003','__as02_luchino_004','__as02_luchino_005','__as02_luchino_006','__as02_luchino_007','__as02_luchino_008','__as02_luchino_009_MemPart','__as02_luchino_010','__as02_luchino_011','__as02_luchino_012','__as02_luchino_013','__as02_luchino_014','__as02_luchino_015','__as02_luchino_016','__as02_luchino_017','__as02_luchino_018','__as02_luchino_019','__as02_luchino_020','__as02_luchino_021','__as02_luchino_022','__as02_luchino_023','__as02_luchino_024','__as02_luchino_025','__as02_luchino_026','__as02_luchino_027','__as02_luchino_028','__as02_luchino_029','__as02_luchino_030','__as02_luchino_031','__as02_luchino_032','__as02_luchino_033'}
+REV039V={'__as03_giulio_001','__as03_giulio_002','__as03_giulio_002_MemPart','__as03_giulio_001_MemPart','__as03_giulio_003','__as03_giulio_004','__as03_giulio_005','__as03_giulio_006','__as03_giulio_007','__as03_giulio_008','__as03_giulio_009','__as03_giulio_010','__as03_giulio_011','__as03_giulio_012','__as03_giulio_013','__as03_giulio_014','__as03_giulio_015','__as03_giulio_016','__as03_giulio_017','__as03_giulio_018','__as03_giulio_019','__as03_giulio_020','__as03_giulio_021','__as03_giulio_022','__as03_giulio_023','__as03_giulio_024','__as03_giulio_025','__as03_giulio_026','__as03_giulio_027','__as03_giulio_028','__as03_giulio_028_MemPart','__as03_giulio_029','__as03_giulio_030','__as02_luchino_001','__as02_luchino_002','__as02_luchino_003','__as02_luchino_004','__as02_luchino_005','__as02_luchino_006','__as02_luchino_007','__as02_luchino_008','__as02_luchino_009_MemPart','__as02_luchino_010','__as02_luchino_011','__as02_luchino_012','__as02_luchino_013','__as02_luchino_014','__as02_luchino_015','__as02_luchino_016','__as02_luchino_017','__as02_luchino_018','__as02_luchino_019','__as02_luchino_020','__as02_luchino_021','__as02_luchino_022','__as02_luchino_023','__as02_luchino_024','__as02_luchino_025','__as02_luchino_026','__as02_luchino_027','__as02_luchino_028','__as02_luchino_029','__as02_luchino_030','__as02_luchino_031','__as02_luchino_032','__as02_luchino_033','__as02_luchino_034','__as02_luchino_035','__as02_luchino_036','__as02_luchino_037','__as02_luchino_038','__as02_luchino_038_MemPart','__as02_luchino_039','__as02_luchino_040','__as02_luchino_041','__as02_luchino_042','__as02_luchino_043','__as02_luchino_044','__as02_luchino_045','__as02_luchino_046','__as02_luchino_047_MemPart'}
 oldrows=list(csv.DictReader(Path('LuckyDog_RU_patch_038/materials/translation_ja_ru.tsv').open(encoding='utf-8-sig'),delimiter='\t'))
 assert len(oldrows)==21721
 _skippedrows39=0
@@ -2078,7 +2078,7 @@ assert {'__'+p.name.removesuffix('_ru_029.json') for p in jsons29}==new29|{'__as
 assert all(k in changed for k in new29)
 assert (r['new_source_blocks'],r['new_voiced_blocks'])==(0,0)
 assert r['as02_029_sections']==30 and r['as02_029_source_blocks']==1439
-assert r['as02_029_voiced_blocks']==679 and r['as02_029_screens']==2156
+assert r['as02_029_voiced_blocks']==679 and r['as02_029_screens']==1774
 assert r['as02_afterstory_sections']==48 and r['as02_afterstory_complete']
 assert r['as02_next_untranslated'] is None
 # Controllers stay byte-identical; the chain 019..047 ends at END_CTRL -> GameEnd.
@@ -2111,7 +2111,7 @@ assert '__as02_luchino_047' not in changed
 # Recorded material is reproduced independently.
 as02c29=json.loads((mat/'as02_coverage_029.json').read_text())
 assert as02c29['sections']==['__'+k for k in (['as02_luchino_%03d'%i for i in range(1,9)]+['as02_luchino_009_MemPart']+['as02_luchino_%03d'%i for i in range(10,19)])+['as02_luchino_%03d'%i for i in range(19,38)]+['as02_luchino_038','as02_luchino_038_MemPart']+['as02_luchino_%03d'%i for i in range(39,47)]+['as02_luchino_047_MemPart']]
-assert as02c29['source_blocks']==2485 and as02c29['voiced_blocks']==1135 and as02c29['screens']==3393
+assert as02c29['source_blocks']==2485 and as02c29['voiced_blocks']==1135 and as02c29['screens']==2926
 assert as02c29['complete'] and as02c29['next_untranslated'] is None
 assert as02c29['route_name']=='ルキーノ：アフター' and not as02c29['route_name_localized']
 lin29=json.loads((mat/'as02_linear_transitions_029.json').read_text())
@@ -2164,7 +2164,7 @@ assert {'__'+p.name.removesuffix('_ru_030.json') for p in jsons30}==new30
 assert all(k in changed for k in new30)
 assert (r['new_source_blocks'],r['new_voiced_blocks'])==(0,0)
 assert r['as03_030_sections']==33 and r['as03_030_source_blocks']==1694
-assert r['as03_030_voiced_blocks']==958 and r['as03_030_screens']==4001
+assert r['as03_030_voiced_blocks']==958 and r['as03_030_screens']==2083
 assert r['as03_afterstory_sections']==64 and r['as03_afterstory_complete']
 assert r['as03_next_untranslated'] is None
 # Controllers stay byte-identical; the chain 001..030 ends at END_CTRL -> GameEnd.
@@ -2201,7 +2201,7 @@ assert ev30('__as03_giulio_028_MemPart')==[(0,'if',stdif30),(0,'else',{}),(0,'en
 # Recorded material is reproduced independently.
 as03c30=json.loads((mat/'as03_coverage_030.json').read_text())
 assert as03c30['sections']==R30V
-assert as03c30['source_blocks']==1694 and as03c30['voiced_blocks']==958 and as03c30['screens']==4001
+assert as03c30['source_blocks']==1694 and as03c30['voiced_blocks']==958 and as03c30['screens']==2083
 assert as03c30['complete'] and as03c30['next_untranslated'] is None
 assert as03c30['route_name']=='ジュリオ：アフター' and not as03c30['route_name_localized']
 lin30=json.loads((mat/'as03_linear_transitions_030.json').read_text())
@@ -2571,12 +2571,12 @@ assert screen_ids.index(scr_first27(P33V+'12_badend03_MemPart'))==screen_ids.ind
 assert (mat/'rockwell_coverage_033.json').is_file() and (mat/'rockwell_transitions_033.json').is_file()
 
 
-# Release039: revision build — Giulio epilogue scenes in rev039_manifest.txt rewritten from JP, natural pagination.
-REV39={'__as03_giulio_001','__as03_giulio_002','__as03_giulio_002_MemPart','__as03_giulio_001_MemPart','__as03_giulio_003','__as03_giulio_004','__as03_giulio_005','__as03_giulio_006','__as03_giulio_007','__as03_giulio_008','__as03_giulio_009','__as03_giulio_010','__as03_giulio_011','__as03_giulio_012','__as03_giulio_013','__as03_giulio_014','__as03_giulio_015','__as03_giulio_016','__as03_giulio_017','__as03_giulio_018','__as03_giulio_019','__as03_giulio_020','__as03_giulio_021','__as03_giulio_022','__as03_giulio_023','__as03_giulio_024','__as03_giulio_025','__as03_giulio_026','__as03_giulio_027','__as03_giulio_028','__as03_giulio_028_MemPart','__as03_giulio_029','__as03_giulio_030','__as02_luchino_001','__as02_luchino_002','__as02_luchino_003','__as02_luchino_004','__as02_luchino_005','__as02_luchino_006','__as02_luchino_007','__as02_luchino_008','__as02_luchino_009_MemPart','__as02_luchino_010','__as02_luchino_011','__as02_luchino_012','__as02_luchino_013','__as02_luchino_014','__as02_luchino_015','__as02_luchino_016','__as02_luchino_017','__as02_luchino_018','__as02_luchino_019','__as02_luchino_020','__as02_luchino_021','__as02_luchino_022','__as02_luchino_023','__as02_luchino_024','__as02_luchino_025','__as02_luchino_026','__as02_luchino_027','__as02_luchino_028','__as02_luchino_029','__as02_luchino_030','__as02_luchino_031','__as02_luchino_032','__as02_luchino_033'}
-assert len(REV39)==66
+# Release039: revision build — Giulio and Luchino epilogue scenes in rev039_manifest.txt rewritten from JP, natural pagination.
+REV39={'__as03_giulio_001','__as03_giulio_002','__as03_giulio_002_MemPart','__as03_giulio_001_MemPart','__as03_giulio_003','__as03_giulio_004','__as03_giulio_005','__as03_giulio_006','__as03_giulio_007','__as03_giulio_008','__as03_giulio_009','__as03_giulio_010','__as03_giulio_011','__as03_giulio_012','__as03_giulio_013','__as03_giulio_014','__as03_giulio_015','__as03_giulio_016','__as03_giulio_017','__as03_giulio_018','__as03_giulio_019','__as03_giulio_020','__as03_giulio_021','__as03_giulio_022','__as03_giulio_023','__as03_giulio_024','__as03_giulio_025','__as03_giulio_026','__as03_giulio_027','__as03_giulio_028','__as03_giulio_028_MemPart','__as03_giulio_029','__as03_giulio_030','__as02_luchino_001','__as02_luchino_002','__as02_luchino_003','__as02_luchino_004','__as02_luchino_005','__as02_luchino_006','__as02_luchino_007','__as02_luchino_008','__as02_luchino_009_MemPart','__as02_luchino_010','__as02_luchino_011','__as02_luchino_012','__as02_luchino_013','__as02_luchino_014','__as02_luchino_015','__as02_luchino_016','__as02_luchino_017','__as02_luchino_018','__as02_luchino_019','__as02_luchino_020','__as02_luchino_021','__as02_luchino_022','__as02_luchino_023','__as02_luchino_024','__as02_luchino_025','__as02_luchino_026','__as02_luchino_027','__as02_luchino_028','__as02_luchino_029','__as02_luchino_030','__as02_luchino_031','__as02_luchino_032','__as02_luchino_033','__as02_luchino_034','__as02_luchino_035','__as02_luchino_036','__as02_luchino_037','__as02_luchino_038','__as02_luchino_038_MemPart','__as02_luchino_039','__as02_luchino_040','__as02_luchino_041','__as02_luchino_042','__as02_luchino_043','__as02_luchino_044','__as02_luchino_045','__as02_luchino_046','__as02_luchino_047_MemPart'}
+assert len(REV39)==81
 assert REV39<=changed
 assert (r['new_source_blocks'],r['new_voiced_blocks'])==(0,0)
-assert r['revision_039'] and r['revised_sections']==66 and r['giulio_rewritten_sections']==33
+assert r['revision_039'] and r['revised_sections']==81 and r['giulio_rewritten_sections']==33 and r['luchino_rewritten_sections']==48
 assert not any('Бакси' in x['russian'] or 'Бакси' in x['speaker'] for x in rows)
 assert 'Бакши' in lookup['__prison06_01AM05_scrapyard_ep04',36]['russian']
 assert not any('Дейбан' in x['russian'] for x in rows)

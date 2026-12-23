@@ -1,3 +1,12 @@
+# Build 039 CHECKPOINT (81 of 163 epilogue scenes) BUILT AND VERIFIED — Giulio all 33 + Luchino all 48 rewritten
+
+Pipeline: `make_build_039.py` → `build_patch_039.py` (exit 0) → `make_verify_039.py` → `verify_patch_039.py` → **All final regression checks passed.** Scope: rev039_manifest.txt 81 stems — Giulio 001–030 incl. MemParts (33, complete) and Luchino 001–047 incl. 009_MemPart/038_MemPart/047_MemPart (48, complete), natural re-pagination (voiced 1 page ≤3 lines 900/900/700 px, unvoiced ≤41 chars/≤570 px). Cumulative: **21721 / 28666 / 8998**; 581 modified sections; `revision_039: true`, `revised_sections: 81`, `giulio_rewritten_sections: 33`, `luchino_rewritten_sections: 48`. Named continuations: 325 blocks / 362 extra screens. Page totals now recomputed dynamically in both generators: keys28 (Luchino 001–018) 1152, keys29 (Luchino 019–047MP) 1774, keys30 (Giulio) 2083; coverage materials as02cov29 screens 2926.
+Stem audit: the suspected 030/031, 032/033, 036/037, 038/038_MemPart numbering swaps were checked against `*_original.txt` first blocks and all 81 JSON block counts vs `*_blocks.txt` — **no swaps**; earlier confusion was misattributed parallel reads. Two quote fixes applied post-rewrap (luchino_040 b13 JP 」→», 047_MemPart b79 closed outer quote). «Бакси» scan clean in REV039 scenes.
+ZIP 039: 12 246 656 bytes, sha256 `8a1d5a8d07a814fedec1b9cc7ee70c6e32c5c5d0c669b8ff01e3b00a638f31e6`. `runtime_tested_039 = false`.
+Remaining 039 work: Ivan all 42, Bernardo 012–049 (40) = 82 sections; then final «Бакши» declension sweep + layout check.
+
+---
+
 # Build 039 CHECKPOINT (15 of 163 epilogue scenes) BUILT AND VERIFIED — Giulio 001–013 rewritten, natural re-pagination
 
 Pipeline: `make_build_039.py` → `build_patch_039.py` (exit 0) → `make_verify_039.py` → `verify_patch_039.py` → **All final regression checks passed.** Scope: `as03_giulio_001/002/002_MemPart/001_MemPart/003–013` (15 sections, **650 blocks**, natural pagination: voiced = 1 page ≤3 lines 900/900/700 px, unvoiced ≤41 chars/≤570 px, ≤3 lines/page; block count only preserved). Cumulative: **21721 / 30400 / 8998**; 581 modified sections, 552 scene_statistics. Named continuations: 353 blocks / 418 screens (−3/−18 vs 038). `runtime_tested_039 = false` — game not launched.

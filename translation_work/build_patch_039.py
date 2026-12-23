@@ -598,7 +598,7 @@ for k in ['simon','prisoner','cr5','guard']:
 # Preserve all previously modified sections, including any UI-only sections.
 previous_files=list(Path('LuckyDog_RU_patch_038/materials').glob('*_ru_script.txt'))
 assert len(previous_files)==581
-REV039={'__as03_giulio_001','__as03_giulio_002','__as03_giulio_002_MemPart','__as03_giulio_001_MemPart','__as03_giulio_003','__as03_giulio_004','__as03_giulio_005','__as03_giulio_006','__as03_giulio_007','__as03_giulio_008','__as03_giulio_009','__as03_giulio_010','__as03_giulio_011','__as03_giulio_012','__as03_giulio_013','__as03_giulio_014','__as03_giulio_015','__as03_giulio_016','__as03_giulio_017','__as03_giulio_018','__as03_giulio_019','__as03_giulio_020','__as03_giulio_021','__as03_giulio_022','__as03_giulio_023','__as03_giulio_024','__as03_giulio_025','__as03_giulio_026','__as03_giulio_027','__as03_giulio_028','__as03_giulio_028_MemPart','__as03_giulio_029','__as03_giulio_030','__as02_luchino_001','__as02_luchino_002','__as02_luchino_003','__as02_luchino_004','__as02_luchino_005','__as02_luchino_006','__as02_luchino_007','__as02_luchino_008','__as02_luchino_009_MemPart','__as02_luchino_010','__as02_luchino_011','__as02_luchino_012','__as02_luchino_013','__as02_luchino_014','__as02_luchino_015','__as02_luchino_016','__as02_luchino_017','__as02_luchino_018','__as02_luchino_019','__as02_luchino_020','__as02_luchino_021','__as02_luchino_022','__as02_luchino_023','__as02_luchino_024','__as02_luchino_025','__as02_luchino_026','__as02_luchino_027','__as02_luchino_028','__as02_luchino_029','__as02_luchino_030','__as02_luchino_031','__as02_luchino_032','__as02_luchino_033'}
+REV039={'__as03_giulio_001','__as03_giulio_002','__as03_giulio_002_MemPart','__as03_giulio_001_MemPart','__as03_giulio_003','__as03_giulio_004','__as03_giulio_005','__as03_giulio_006','__as03_giulio_007','__as03_giulio_008','__as03_giulio_009','__as03_giulio_010','__as03_giulio_011','__as03_giulio_012','__as03_giulio_013','__as03_giulio_014','__as03_giulio_015','__as03_giulio_016','__as03_giulio_017','__as03_giulio_018','__as03_giulio_019','__as03_giulio_020','__as03_giulio_021','__as03_giulio_022','__as03_giulio_023','__as03_giulio_024','__as03_giulio_025','__as03_giulio_026','__as03_giulio_027','__as03_giulio_028','__as03_giulio_028_MemPart','__as03_giulio_029','__as03_giulio_030','__as02_luchino_001','__as02_luchino_002','__as02_luchino_003','__as02_luchino_004','__as02_luchino_005','__as02_luchino_006','__as02_luchino_007','__as02_luchino_008','__as02_luchino_009_MemPart','__as02_luchino_010','__as02_luchino_011','__as02_luchino_012','__as02_luchino_013','__as02_luchino_014','__as02_luchino_015','__as02_luchino_016','__as02_luchino_017','__as02_luchino_018','__as02_luchino_019','__as02_luchino_020','__as02_luchino_021','__as02_luchino_022','__as02_luchino_023','__as02_luchino_024','__as02_luchino_025','__as02_luchino_026','__as02_luchino_027','__as02_luchino_028','__as02_luchino_029','__as02_luchino_030','__as02_luchino_031','__as02_luchino_032','__as02_luchino_033','__as02_luchino_034','__as02_luchino_035','__as02_luchino_036','__as02_luchino_037','__as02_luchino_038','__as02_luchino_038_MemPart','__as02_luchino_039','__as02_luchino_040','__as02_luchino_041','__as02_luchino_042','__as02_luchino_043','__as02_luchino_044','__as02_luchino_045','__as02_luchino_046','__as02_luchino_047_MemPart'}
 _skipped039=0
 def _prior_text(key):
  if key in new_scenes:return new_scenes[key]
@@ -608,7 +608,7 @@ for p in previous_files:
  if key in REV039:
   _skipped039+=1;continue
  assert _prior_text(key).encode('utf8')==p.read_bytes(),('Changed previous section',key)
-assert _skipped039==66,_skipped039
+assert _skipped039==81,_skipped039
 # The checkpoint was display-only in 023 and is a translated body here; the
 # Japanese text of every 022 section is still reproduced exactly.
 prior22=list(Path('LuckyDog_RU_patch_022/materials').glob('*_ru_script.txt'))
@@ -2051,7 +2051,7 @@ assert len(keys29)==30
 def blocks29(k):return len(pattern.findall(orig[points[k][0]:points[k][1]].decode()))
 assert sum(blocks29(k) for k in keys29)==1439
 assert sum(len(translations[k]) for k in keys29)==1439
-assert sum(sum(map(len,translations[k])) for k in keys29)==2156
+assert sum(sum(map(len,translations[k])) for k in keys29)==1774
 assert sum(1 for s in scene_stats if s['scene'] in keys29)==30
 assert sum(s['voiced_blocks'] for s in scene_stats if s['scene'] in keys29)==679
 def source_commands29(k):
@@ -3171,13 +3171,13 @@ linear29=[('__as02_luchino_018','__as02_luchino_019_CTRL')]+[('__as02_luchino_%0
 assert len(linear29)==30
 linear29=[{'scene':s,'next_control':n,'control_unchanged':True,'source_chain_verified':True} for s,n in linear29]
 as02cov29={'prefix':'__as02_luchino_','sections':['__'+k for k in NEW028+NEW029],'source_blocks':2485,
- 'voiced_blocks':1135,'screens':3393,'complete':True,'next_untranslated':None,
+ 'voiced_blocks':1135,'screens':2926,'complete':True,'next_untranslated':None,
  'route_name':'ルキーノ：アフター','route_name_localized':False,
  'reason':'RouteName lives in an unchanged controller; only Memo_/DayPrison/ActionPrison display strings are localized by standing rule'}
 (MAT/'as02_coverage_029.json').write_text(json.dumps(as02cov29,ensure_ascii=False,indent=2))
 (MAT/'as02_linear_transitions_029.json').write_text(json.dumps(linear29,ensure_ascii=False,indent=2))
 report.update({'as02_029_sections':30,'as02_029_source_blocks':1439,'as02_029_voiced_blocks':679,
- 'as02_029_screens':2156,'as02_afterstory_sections':48,'as02_afterstory_complete':True,
+ 'as02_029_screens':1774,'as02_afterstory_sections':48,'as02_afterstory_complete':True,
  'as02_next_untranslated':None})
 
 # Linear reading chain for Giuliano scenes 001-030 and coverage materials.
@@ -3194,13 +3194,13 @@ linear30=[('__as03_giulio_%03d'%n,'__as03_giulio_%03d_CTRL'%(n+1)) for n in rang
 assert len(linear30)==30
 linear30=[{'scene':s,'next_control':n,'control_unchanged':True,'source_chain_verified':True} for s,n in linear30]
 as03cov30={'prefix':'__as03_giulio_','sections':['__'+k for k in NEW030],'source_blocks':1694,
- 'voiced_blocks':958,'screens':4001,'complete':True,'next_untranslated':None,
+ 'voiced_blocks':958,'screens':2083,'complete':True,'next_untranslated':None,
  'route_name':'ジュリオ：アフター','route_name_localized':False,
  'reason':'RouteName lives in an unchanged controller; only Memo_/DayPrison/ActionPrison display strings are localized by standing rule'}
 (MAT/'as03_coverage_030.json').write_text(json.dumps(as03cov30,ensure_ascii=False,indent=2))
 (MAT/'as03_linear_transitions_030.json').write_text(json.dumps(linear30,ensure_ascii=False,indent=2))
 report.update({'as03_030_sections':33,'as03_030_source_blocks':1694,'as03_030_voiced_blocks':958,
- 'as03_030_screens':4001,'as03_afterstory_sections':64,'as03_afterstory_complete':True,
+ 'as03_030_screens':2083,'as03_afterstory_sections':64,'as03_afterstory_complete':True,
  'as03_next_untranslated':None})
 
 # Linear reading chain for Ivan scenes 001-041 and coverage materials.
@@ -3353,8 +3353,8 @@ report.update({'rockwell_037_sections':16,'rockwell_037_source_blocks':838,'rock
  'rockwell_037_screens':1044,'rockwell_037_complete':True,
  'rockwell_next_untranslated':'__divan00_start',
  'rockwell_afterstory_sections':170})
-report.update({'revision_039':True,'revised_sections':66,'giulio_rewritten_sections':33,'baksi_name_fix_sections':0,
- 'revision_note':'Quality rewrite from JP blocks of Giulio epilogue scenes in rev039_manifest.txt (rewrap_rev039: natural pagination, voiced 1 page <=3 lines, unvoiced <=41 chars/570px). Bakshi form confirmed in source JSONs (fixed in 038); no Baksi remains. Page counts are NOT preserved - screens are re-laid out naturally, so total_screens differs from 038. Remaining epilogue scenes keep their 038 texts.'})
+report.update({'revision_039':True,'revised_sections':81,'giulio_rewritten_sections':33,'luchino_rewritten_sections':48,'baksi_name_fix_sections':0,
+ 'revision_note':'Quality rewrite from JP blocks of Giulio and Luchino epilogue scenes in rev039_manifest.txt (rewrap_rev039: natural pagination, voiced 1 page <=3 lines, unvoiced <=41 chars/570px). Bakshi form confirmed in source JSONs (fixed in 038); no Baksi remains. Page counts are NOT preserved - screens are re-laid out naturally, so total_screens differs from 038. Remaining epilogue scenes keep their 038 texts.'})
 
 
 
@@ -3521,7 +3521,7 @@ for key,bi in order:
  reading.extend([' '.join(p.replace('\n',' ') for p in pages),''])
  for pi,page in enumerate(pages,1):
   page_reading.extend([f'### {key} · блок {bi}, экран {pi}'+(f' — {label}' if label else ''),'',page.replace('\n','  \n'),''])
-header='# Lucky Dog + bad egg — пролог, семь дней, эпилоги Бернардо, Лукино, Джулио и Ивана полностью; Роквелл — начало\n\nРусский перевод, сборка 039. Утверждённые имена; город Дайван. Пролог, дни 1–7 и эпилоги Бернардо (001–049), Лукино (001–047, включая вложенные воспоминания 009, 038 и 047), Джулио (001–030, включая вложенные воспоминания 001, 002 и 028) и Ивана (001–041, включая вложенные воспоминания 009, 017 и 041) переведены полностью в прежних сборках. Сборка 032 открывает ветку Роквелла: rockwell01 (засада чикагских гангстеров и Бакши Кристенсен), rockwell02 (агенты BOI) и начало rockwell03 (вступление и сейфхаус до safehouse07), включая все альтернативные ветки выборов и вложенные воспоминания MemPart. Сборка 033 продолжает rockwell03: отель «Дайана Палас» (dianapalace01–12) — карточная игра с Марго, выборы костей и револьвера и ветка bad-end при Count_CR5≥10. Сборка 034 завершает «Дайана Палас» (dianapalace13–22): переговоры с Чикаго, маска Гонсалеса, четыре выбора перед Итаном и признание Джана Лаки-Догом. Сборка 035 завершает rockwell04: город Роквелл, бордель «Касабланка», Макс с медальоном удачи, звонок следователя Нормана Эйнсуорта Дейву и записка Итана «E.M». Сборка 037 завершает ветку Роквелла целиком: rockwell06 (татуировка GD в «Касабланке» и бухгалтерская книга Итана), rockwell07 (план похода в Дэ́йван) и rockwell08 (Боуик, ловушка Нормана). Сборка 038 — ревизия качества: имя «Бакши» вместо ошибочного «Бакси» в секциях 024–025 и начисто переписаны секции 001–011 эпилога Бернардо (остальные эпилоги — следующими сборками). Сборка 039 — ревизия качества: переписаны с японского сцены эпилога Джулио из манифеста rev039_manifest.txt (естественная вёрстка, без сохранения старых чисел страниц). Имя «Бакши» проверено по исходным JSON (исправлено в 038), «Бакси» в переводе не осталось. Фамилия Ортолани унифицирована во всех сборках 024–039 по утверждённому глоссарию. Альтернативы, условные варианты и смены точки зрения отмечены отдельно. Метки дня и действия, а также строки журнала в интерфейсе переведены; OP, титры и меню вне перечисленных сцен не переводились.\n\n'
+header='# Lucky Dog + bad egg — пролог, семь дней, эпилоги Бернардо, Лукино, Джулио и Ивана полностью; Роквелл — начало\n\nРусский перевод, сборка 039. Утверждённые имена; город Дайван. Пролог, дни 1–7 и эпилоги Бернардо (001–049), Лукино (001–047, включая вложенные воспоминания 009, 038 и 047), Джулио (001–030, включая вложенные воспоминания 001, 002 и 028) и Ивана (001–041, включая вложенные воспоминания 009, 017 и 041) переведены полностью в прежних сборках. Сборка 032 открывает ветку Роквелла: rockwell01 (засада чикагских гангстеров и Бакши Кристенсен), rockwell02 (агенты BOI) и начало rockwell03 (вступление и сейфхаус до safehouse07), включая все альтернативные ветки выборов и вложенные воспоминания MemPart. Сборка 033 продолжает rockwell03: отель «Дайана Палас» (dianapalace01–12) — карточная игра с Марго, выборы костей и револьвера и ветка bad-end при Count_CR5≥10. Сборка 034 завершает «Дайана Палас» (dianapalace13–22): переговоры с Чикаго, маска Гонсалеса, четыре выбора перед Итаном и признание Джана Лаки-Догом. Сборка 035 завершает rockwell04: город Роквелл, бордель «Касабланка», Макс с медальоном удачи, звонок следователя Нормана Эйнсуорта Дейву и записка Итана «E.M». Сборка 037 завершает ветку Роквелла целиком: rockwell06 (татуировка GD в «Касабланке» и бухгалтерская книга Итана), rockwell07 (план похода в Дэ́йван) и rockwell08 (Боуик, ловушка Нормана). Сборка 038 — ревизия качества: имя «Бакши» вместо ошибочного «Бакси» в секциях 024–025 и начисто переписаны секции 001–011 эпилога Бернардо (остальные эпилоги — следующими сборками). Сборка 039 — ревизия качества: переписаны с японского сцены эпилога Джулио и Лукино из манифеста rev039_manifest.txt (естественная вёрстка, без сохранения старых чисел страниц). Имя «Бакши» проверено по исходным JSON (исправлено в 038), «Бакси» в переводе не осталось. Фамилия Ортолани унифицирована во всех сборках 024–039 по утверждённому глоссарию. Альтернативы, условные варианты и смены точки зрения отмечены отдельно. Метки дня и действия, а также строки журнала в интерфейсе переведены; OP, титры и меню вне перечисленных сцен не переводились.\n\n'
 Path('LuckyDog_RU_039_reading.md').write_text(header+'\n'.join(reading))
 (MAT/'translation_reading.md').write_text(header+'\n'.join(reading))
 (MAT/'translation_screens.md').write_text(header+'\n'.join(page_reading))
