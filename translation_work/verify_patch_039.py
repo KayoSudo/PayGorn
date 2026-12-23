@@ -71,13 +71,13 @@ for key in changed:
  assert source[op[key][0]:op[key][1]]==(mat/(key[2:]+'_ja_script.txt')).read_bytes()
 prior=list(Path('LuckyDog_RU_patch_038/materials').glob('*_ru_script.txt'))
 assert len(prior)==581
-_revfile39={'as03_giulio_001_ru_script.txt','as03_giulio_002_ru_script.txt','as03_giulio_002_MemPart_ru_script.txt','as03_giulio_001_MemPart_ru_script.txt','as03_giulio_003_ru_script.txt','as03_giulio_004_ru_script.txt','as03_giulio_005_ru_script.txt','as03_giulio_006_ru_script.txt','as03_giulio_007_ru_script.txt','as03_giulio_008_ru_script.txt','as03_giulio_009_ru_script.txt','as03_giulio_010_ru_script.txt','as03_giulio_011_ru_script.txt','as03_giulio_012_ru_script.txt','as03_giulio_013_ru_script.txt'}
+_revfile39={'as03_giulio_001_ru_script.txt','as03_giulio_002_ru_script.txt','as03_giulio_002_MemPart_ru_script.txt','as03_giulio_001_MemPart_ru_script.txt','as03_giulio_003_ru_script.txt','as03_giulio_004_ru_script.txt','as03_giulio_005_ru_script.txt','as03_giulio_006_ru_script.txt','as03_giulio_007_ru_script.txt','as03_giulio_008_ru_script.txt','as03_giulio_009_ru_script.txt','as03_giulio_010_ru_script.txt','as03_giulio_011_ru_script.txt','as03_giulio_012_ru_script.txt','as03_giulio_013_ru_script.txt','as03_giulio_014_ru_script.txt','as03_giulio_015_ru_script.txt','as03_giulio_016_ru_script.txt','as03_giulio_017_ru_script.txt','as03_giulio_018_ru_script.txt','as03_giulio_019_ru_script.txt','as03_giulio_020_ru_script.txt','as03_giulio_021_ru_script.txt','as03_giulio_022_ru_script.txt','as03_giulio_023_ru_script.txt','as03_giulio_024_ru_script.txt','as03_giulio_025_ru_script.txt','as03_giulio_026_ru_script.txt','as03_giulio_027_ru_script.txt','as03_giulio_028_ru_script.txt','as03_giulio_028_MemPart_ru_script.txt','as03_giulio_029_ru_script.txt','as03_giulio_030_ru_script.txt'}
 _skippedfile39=0
 for p in prior:
  if p.name in _revfile39:
   _skippedfile39+=1;continue
  assert memo_localize(p.read_text())==(mat/p.name).read_text(),('prior script changed',p.name)
-assert _skippedfile39==15,_skippedfile39
+assert _skippedfile39==33,_skippedfile39
 for name,sha in [('scriptdatas','47d98e9ab79a96f83d2d06e2b8018b97d1b36682da6f888090b88136a8afcf59'),('scriptpoints','533635dc0926c2f2e4fcf8abeea5561836d210959fd49624cba6a2b88fc6fc4c')]:
  assert hashlib.sha256((Path('originals')/name).read_bytes()).hexdigest()==sha==r['sha256'][name]['original']
  assert hashlib.sha256((root/'package'/name).read_bytes()).hexdigest()==r['sha256'][name]['patch039']
@@ -167,8 +167,8 @@ for st in r['scene_statistics']:
   cursor+=len(parts)
  assert cursor==len(dm)
 assert (newblocks,newvoices)==(0,0)
-assert set(continuations)=={(x['scene'],x['source_block'],x['speaker']) for x in r['named_dialogue_continuations']} and len(set(continuations))==353 and len(continuations)==sum(x['screens']-1 for x in r['named_dialogue_continuations'])==418
-assert len(set(continuations))==353
+assert set(continuations)=={(x['scene'],x['source_block'],x['speaker']) for x in r['named_dialogue_continuations']} and len(set(continuations))==341 and len(continuations)==sum(x['screens']-1 for x in r['named_dialogue_continuations'])==386
+assert len(set(continuations))==341
 # Prologue text coverage is complete, including called MemParts; movie untouched.
 assert sum(len(pat.findall(source[a:z].decode())) for k,(a,z) in op.items() if k.startswith('__prison00_prologue'))==693
 assert sum(1 for x in rows if x['scene'].startswith('__prison00_prologue'))==693
@@ -386,7 +386,7 @@ assert lookup[night3,32]['speaker']=='Заключённый B' and 'Certo' in l
 assert lookup[night3,68]['russian'].count('Grave Digger')==1
 # Identity-role metadata remains a letter, not a guessed name or Cyrillic lookalike.
 assert lookup[night3,56]['speaker']=='Заключённый B' and lookup[night3,57]['speaker']=='Заключённый C'
-REV039V={'__as03_giulio_001','__as03_giulio_002','__as03_giulio_002_MemPart','__as03_giulio_001_MemPart','__as03_giulio_003','__as03_giulio_004','__as03_giulio_005','__as03_giulio_006','__as03_giulio_007','__as03_giulio_008','__as03_giulio_009','__as03_giulio_010','__as03_giulio_011','__as03_giulio_012','__as03_giulio_013'}
+REV039V={'__as03_giulio_001','__as03_giulio_002','__as03_giulio_002_MemPart','__as03_giulio_001_MemPart','__as03_giulio_003','__as03_giulio_004','__as03_giulio_005','__as03_giulio_006','__as03_giulio_007','__as03_giulio_008','__as03_giulio_009','__as03_giulio_010','__as03_giulio_011','__as03_giulio_012','__as03_giulio_013','__as03_giulio_014','__as03_giulio_015','__as03_giulio_016','__as03_giulio_017','__as03_giulio_018','__as03_giulio_019','__as03_giulio_020','__as03_giulio_021','__as03_giulio_022','__as03_giulio_023','__as03_giulio_024','__as03_giulio_025','__as03_giulio_026','__as03_giulio_027','__as03_giulio_028','__as03_giulio_028_MemPart','__as03_giulio_029','__as03_giulio_030'}
 oldrows=list(csv.DictReader(Path('LuckyDog_RU_patch_038/materials/translation_ja_ru.tsv').open(encoding='utf-8-sig'),delimiter='\t'))
 assert len(oldrows)==21721
 _skippedrows39=0
@@ -2573,11 +2573,11 @@ assert (mat/'rockwell_coverage_033.json').is_file() and (mat/'rockwell_transitio
 
 
 # Release039: revision build — Giulio epilogue scenes in rev039_manifest.txt rewritten from JP, natural pagination.
-REV39={'__as03_giulio_001','__as03_giulio_002','__as03_giulio_002_MemPart','__as03_giulio_001_MemPart','__as03_giulio_003','__as03_giulio_004','__as03_giulio_005','__as03_giulio_006','__as03_giulio_007','__as03_giulio_008','__as03_giulio_009','__as03_giulio_010','__as03_giulio_011','__as03_giulio_012','__as03_giulio_013'}
-assert len(REV39)==15
+REV39={'__as03_giulio_001','__as03_giulio_002','__as03_giulio_002_MemPart','__as03_giulio_001_MemPart','__as03_giulio_003','__as03_giulio_004','__as03_giulio_005','__as03_giulio_006','__as03_giulio_007','__as03_giulio_008','__as03_giulio_009','__as03_giulio_010','__as03_giulio_011','__as03_giulio_012','__as03_giulio_013','__as03_giulio_014','__as03_giulio_015','__as03_giulio_016','__as03_giulio_017','__as03_giulio_018','__as03_giulio_019','__as03_giulio_020','__as03_giulio_021','__as03_giulio_022','__as03_giulio_023','__as03_giulio_024','__as03_giulio_025','__as03_giulio_026','__as03_giulio_027','__as03_giulio_028','__as03_giulio_028_MemPart','__as03_giulio_029','__as03_giulio_030'}
+assert len(REV39)==33
 assert REV39<=changed
 assert (r['new_source_blocks'],r['new_voiced_blocks'])==(0,0)
-assert r['revision_039'] and r['revised_sections']==15 and r['giulio_rewritten_sections']==15
+assert r['revision_039'] and r['revised_sections']==33 and r['giulio_rewritten_sections']==33
 assert not any('Бакси' in x['russian'] or 'Бакси' in x['speaker'] for x in rows)
 assert 'Бакши' in lookup['__prison06_01AM05_scrapyard_ep04',36]['russian']
 assert not any('Дейбан' in x['russian'] for x in rows)

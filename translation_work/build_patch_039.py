@@ -598,7 +598,7 @@ for k in ['simon','prisoner','cr5','guard']:
 # Preserve all previously modified sections, including any UI-only sections.
 previous_files=list(Path('LuckyDog_RU_patch_038/materials').glob('*_ru_script.txt'))
 assert len(previous_files)==581
-REV039={'__as03_giulio_001','__as03_giulio_002','__as03_giulio_002_MemPart','__as03_giulio_001_MemPart','__as03_giulio_003','__as03_giulio_004','__as03_giulio_005','__as03_giulio_006','__as03_giulio_007','__as03_giulio_008','__as03_giulio_009','__as03_giulio_010','__as03_giulio_011','__as03_giulio_012','__as03_giulio_013'}
+REV039={'__as03_giulio_001','__as03_giulio_002','__as03_giulio_002_MemPart','__as03_giulio_001_MemPart','__as03_giulio_003','__as03_giulio_004','__as03_giulio_005','__as03_giulio_006','__as03_giulio_007','__as03_giulio_008','__as03_giulio_009','__as03_giulio_010','__as03_giulio_011','__as03_giulio_012','__as03_giulio_013','__as03_giulio_014','__as03_giulio_015','__as03_giulio_016','__as03_giulio_017','__as03_giulio_018','__as03_giulio_019','__as03_giulio_020','__as03_giulio_021','__as03_giulio_022','__as03_giulio_023','__as03_giulio_024','__as03_giulio_025','__as03_giulio_026','__as03_giulio_027','__as03_giulio_028','__as03_giulio_028_MemPart','__as03_giulio_029','__as03_giulio_030'}
 _skipped039=0
 def _prior_text(key):
  if key in new_scenes:return new_scenes[key]
@@ -608,7 +608,7 @@ for p in previous_files:
  if key in REV039:
   _skipped039+=1;continue
  assert _prior_text(key).encode('utf8')==p.read_bytes(),('Changed previous section',key)
-assert _skipped039==15,_skipped039
+assert _skipped039==33,_skipped039
 # The checkpoint was display-only in 023 and is a translated body here; the
 # Japanese text of every 022 section is still reproduced exactly.
 prior22=list(Path('LuckyDog_RU_patch_022/materials').glob('*_ru_script.txt'))
@@ -2180,7 +2180,7 @@ assert len(keys30)==33
 def blocks30(k):return len(pattern.findall(orig[points[k][0]:points[k][1]].decode()))
 assert sum(blocks30(k) for k in keys30)==1694
 assert sum(len(translations[k]) for k in keys30)==1694
-assert sum(sum(map(len,translations[k])) for k in keys30)==3350
+assert sum(sum(map(len,translations[k])) for k in keys30)==2083
 assert sum(1 for s in scene_stats if s['scene'] in keys30)==33
 assert sum(s['voiced_blocks'] for s in scene_stats if s['scene'] in keys30)==958
 def source_commands30(k):
@@ -3353,7 +3353,7 @@ report.update({'rockwell_037_sections':16,'rockwell_037_source_blocks':838,'rock
  'rockwell_037_screens':1044,'rockwell_037_complete':True,
  'rockwell_next_untranslated':'__divan00_start',
  'rockwell_afterstory_sections':170})
-report.update({'revision_039':True,'revised_sections':15,'giulio_rewritten_sections':15,'baksi_name_fix_sections':0,
+report.update({'revision_039':True,'revised_sections':33,'giulio_rewritten_sections':33,'baksi_name_fix_sections':0,
  'revision_note':'Quality rewrite from JP blocks of Giulio epilogue scenes in rev039_manifest.txt (rewrap_rev039: natural pagination, voiced 1 page <=3 lines, unvoiced <=41 chars/570px). Bakshi form confirmed in source JSONs (fixed in 038); no Baksi remains. Page counts are NOT preserved - screens are re-laid out naturally, so total_screens differs from 038. Remaining epilogue scenes keep their 038 texts.'})
 
 
