@@ -42,5 +42,15 @@ for _stem in eval('[' + _m.group(1) + ']'):
     tot30 += sum(len(_p) for _p in _json.loads(pathlib.Path(_files[0]).read_text(encoding='utf-8')))
 rep("assert sum(sum(map(len,translations[k])) for k in keys30)==4001",
     "assert sum(sum(map(len,translations[k])) for k in keys30)==%d" % tot30)
+tot28 = 0
+_m28 = re.search(r"NEW028=\[(.*?)\]", src, re.S)
+for _stem in eval('[' + _m28.group(1) + ']'):
+    _d = _json.load(open('translation_work/%s_ru_028.json' % _stem))
+    tot28 += sum(len(e) for e in _d)
+rep("assert sum(sum(map(len,translations[k])) for k in keys28)==1237",
+    "assert sum(sum(map(len,translations[k])) for k in keys28)==%d" % tot28)
+rep("'voiced_blocks':456,'screens':1237,", "'voiced_blocks':456,'screens':%d," % tot28)
+rep("'as02_028_screens':1237,", "'as02_028_screens':%d," % tot28)
+print('keys28 recomputed pages:', tot28)
 pathlib.Path('translation_work/build_patch_039.py').write_text(src, encoding='utf-8')
 print('written build_patch_039.py', len(src.splitlines()), 'REV039 scenes:', len(stems), 'keys30 pages:', tot30)

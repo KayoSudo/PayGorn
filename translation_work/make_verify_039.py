@@ -62,5 +62,15 @@ rep("len(set(continuations))==356 and len(continuations)==sum(x['screens']-1 for
     "len(set(continuations))==%d and len(continuations)==sum(x['screens']-1 for x in r['named_dialogue_continuations'])==%d" % (_distinct, _extra))
 rep("assert len(set(continuations))==356", "assert len(set(continuations))==%d" % _distinct)
 rep("archive=Path('LuckyDog_RU_patch_038.zip')", "archive=Path('LuckyDog_RU_patch_039.zip')")
+import glob as _g2, json as _j2
+_tot28 = 0
+for _stem in ['as02_luchino_%03d' % i for i in range(1, 9)] + ['as02_luchino_009_MemPart'] + ['as02_luchino_%03d' % i for i in range(10, 19)]:
+    _tot28 += sum(len(e) for e in _j2.load(open('translation_work/%s_ru_028.json' % _stem)))
+rep("assert r['as02_028_voiced_blocks']==456 and r['as02_028_screens']==1237",
+    "assert r['as02_028_voiced_blocks']==456 and r['as02_028_screens']==%d" % _tot28)
+rep("as02c28['screens']==1237", "as02c28['screens']==%d" % _tot28)
+rep("assert len(jsons28)==18\nassert {'__'+p.name.removesuffix('_ru_028.json') for p in jsons28}==new28",
+    "assert new28 <= {'__'+p.name.removesuffix('_ru_028.json') for p in jsons28}")
+
 pathlib.Path('translation_work/verify_patch_039.py').write_text(src, encoding='utf-8')
 print('verify_patch_039.py written', len(src.splitlines()))

@@ -598,7 +598,7 @@ for k in ['simon','prisoner','cr5','guard']:
 # Preserve all previously modified sections, including any UI-only sections.
 previous_files=list(Path('LuckyDog_RU_patch_038/materials').glob('*_ru_script.txt'))
 assert len(previous_files)==581
-REV039={'__as03_giulio_001','__as03_giulio_002','__as03_giulio_002_MemPart','__as03_giulio_001_MemPart','__as03_giulio_003','__as03_giulio_004','__as03_giulio_005','__as03_giulio_006','__as03_giulio_007','__as03_giulio_008','__as03_giulio_009','__as03_giulio_010','__as03_giulio_011','__as03_giulio_012','__as03_giulio_013','__as03_giulio_014','__as03_giulio_015','__as03_giulio_016','__as03_giulio_017','__as03_giulio_018','__as03_giulio_019','__as03_giulio_020','__as03_giulio_021','__as03_giulio_022','__as03_giulio_023','__as03_giulio_024','__as03_giulio_025','__as03_giulio_026','__as03_giulio_027','__as03_giulio_028','__as03_giulio_028_MemPart','__as03_giulio_029','__as03_giulio_030'}
+REV039={'__as03_giulio_001','__as03_giulio_002','__as03_giulio_002_MemPart','__as03_giulio_001_MemPart','__as03_giulio_003','__as03_giulio_004','__as03_giulio_005','__as03_giulio_006','__as03_giulio_007','__as03_giulio_008','__as03_giulio_009','__as03_giulio_010','__as03_giulio_011','__as03_giulio_012','__as03_giulio_013','__as03_giulio_014','__as03_giulio_015','__as03_giulio_016','__as03_giulio_017','__as03_giulio_018','__as03_giulio_019','__as03_giulio_020','__as03_giulio_021','__as03_giulio_022','__as03_giulio_023','__as03_giulio_024','__as03_giulio_025','__as03_giulio_026','__as03_giulio_027','__as03_giulio_028','__as03_giulio_028_MemPart','__as03_giulio_029','__as03_giulio_030','__as02_luchino_001','__as02_luchino_002','__as02_luchino_003','__as02_luchino_004','__as02_luchino_005','__as02_luchino_006','__as02_luchino_007','__as02_luchino_008','__as02_luchino_009_MemPart','__as02_luchino_010','__as02_luchino_011','__as02_luchino_012','__as02_luchino_013','__as02_luchino_014','__as02_luchino_015','__as02_luchino_016','__as02_luchino_017','__as02_luchino_018','__as02_luchino_019','__as02_luchino_020','__as02_luchino_021','__as02_luchino_022','__as02_luchino_023','__as02_luchino_024','__as02_luchino_025','__as02_luchino_026','__as02_luchino_027','__as02_luchino_028','__as02_luchino_029','__as02_luchino_030','__as02_luchino_031','__as02_luchino_032','__as02_luchino_033'}
 _skipped039=0
 def _prior_text(key):
  if key in new_scenes:return new_scenes[key]
@@ -608,7 +608,7 @@ for p in previous_files:
  if key in REV039:
   _skipped039+=1;continue
  assert _prior_text(key).encode('utf8')==p.read_bytes(),('Changed previous section',key)
-assert _skipped039==33,_skipped039
+assert _skipped039==66,_skipped039
 # The checkpoint was display-only in 023 and is a translated body here; the
 # Japanese text of every 022 section is still reproduced exactly.
 prior22=list(Path('LuckyDog_RU_patch_022/materials').glob('*_ru_script.txt'))
@@ -1958,7 +1958,7 @@ assert all(len(translations[k])>0 for k in keys28)
 def blocks28(k):return len(pattern.findall(orig[points[k][0]:points[k][1]].decode()))
 assert sum(blocks28(k) for k in keys28)==1046
 assert sum(len(translations[k]) for k in keys28)==1046
-assert sum(sum(map(len,translations[k])) for k in keys28)==1237
+assert sum(sum(map(len,translations[k])) for k in keys28)==1152
 assert sum(1 for s in scene_stats if s['scene'] in keys28)==18
 assert sum(s['voiced_blocks'] for s in scene_stats if s['scene'] in keys28)==456
 def source_commands28(k):
@@ -3151,13 +3151,13 @@ linear28=[('__as02_luchino_%03d'%n,'__as02_luchino_%03d_CTRL'%(n+1)) for n in ra
 assert len(linear28)==18
 linear28=[{'scene':s,'next_control':n,'control_unchanged':True,'source_chain_verified':True} for s,n in linear28]
 as02cov28={'prefix':'__as02_luchino_','sections':['__'+k for k in NEW028],'source_blocks':1046,
- 'voiced_blocks':456,'screens':1237,'complete':False,'next_untranslated':'__as02_luchino_019',
+ 'voiced_blocks':456,'screens':1152,'complete':False,'next_untranslated':'__as02_luchino_019',
  'route_name':'ルキーノ：アフター','route_name_localized':False,
  'reason':'RouteName lives in an unchanged controller; only Memo_/DayPrison/ActionPrison display strings are localized by standing rule'}
 (MAT/'as02_coverage_028.json').write_text(json.dumps(as02cov28,ensure_ascii=False,indent=2))
 (MAT/'as02_linear_transitions_028.json').write_text(json.dumps(linear28,ensure_ascii=False,indent=2))
 report.update({'as02_028_sections':18,'as02_028_source_blocks':1046,'as02_028_voiced_blocks':456,
- 'as02_028_screens':1237,'as02_afterstory_sections':18,'as02_afterstory_complete':False,
+ 'as02_028_screens':1152,'as02_afterstory_sections':18,'as02_afterstory_complete':False,
  'as02_next_untranslated':'__as02_luchino_019'})
 
 # Linear reading chain for Luchino scenes 019-047 and coverage materials.
@@ -3353,7 +3353,7 @@ report.update({'rockwell_037_sections':16,'rockwell_037_source_blocks':838,'rock
  'rockwell_037_screens':1044,'rockwell_037_complete':True,
  'rockwell_next_untranslated':'__divan00_start',
  'rockwell_afterstory_sections':170})
-report.update({'revision_039':True,'revised_sections':33,'giulio_rewritten_sections':33,'baksi_name_fix_sections':0,
+report.update({'revision_039':True,'revised_sections':66,'giulio_rewritten_sections':33,'baksi_name_fix_sections':0,
  'revision_note':'Quality rewrite from JP blocks of Giulio epilogue scenes in rev039_manifest.txt (rewrap_rev039: natural pagination, voiced 1 page <=3 lines, unvoiced <=41 chars/570px). Bakshi form confirmed in source JSONs (fixed in 038); no Baksi remains. Page counts are NOT preserved - screens are re-laid out naturally, so total_screens differs from 038. Remaining epilogue scenes keep their 038 texts.'})
 
 
