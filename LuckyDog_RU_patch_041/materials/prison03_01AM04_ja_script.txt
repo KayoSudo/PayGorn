@@ -1,0 +1,256 @@
+//シーンID[ prison03_01AM04 ]
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"BG01_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"All_Step1","volume":0,"file":"SE_Footstep_0013.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"All_Step2","volume":0,"file":"SE_Footstep_0058.mp3"}
+@@soundfade{"time":1500,"volume":0.4,"target":"All_Step1"}
+@@soundfade{"time":1500,"volume":0.4,"target":"All_Step2"}
+	再び、看守の罵声が響いて――
+	俺が混じった行列は、またぞろぞろと動き出していた。
+	俺は、何も見ていない、考えていないふりをして、
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant02_rt.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	この行列が進んでいく方向を、探る。
+	おそらくは、このまま進んで三叉路をあちら――
+
+@@layervisible{"visible":false,"id":"message"}
+//;画面切り替え
+//;背景:刑務所/中央通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical03_hrz.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":1000}
+//;背景:刑務所/運動場（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"moonmask.png"}
+@@soundfade{"volume":0.05,"time":1000}
+@@soundfade{"time":1000,"volume":0,"target":"All_Step1"}
+@@soundfade{"time":1000,"volume":0,"target":"All_Step2"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf04_cylindrical01_vrt.png"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf04_cylindrical01_vrt.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf04_cylindrical01_vrt.png"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf04_cylindrical01_vrt.png"}
+//;SE:男たちのざわめき
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW01"}
+	最初、何が起こっているのかアタマが理解できずにいた。
+	２回ぐらいまばたきしてやっと……。
+	広場いっぱいの、囚人たちの姿を目玉とアタマが理解。
+
+@@soundfade{"volume":1,"time":1000}
+	ポップコーンみたいな数の囚人服どもが、広場を埋め
+	尽くすようにして……そこに、いた。
+	作業するわけでもなく、直立不動でもなく。
+
+@@message{"target":"message"}
+	これは、さっき行列で外に出された囚人たちか？
+	……というか――
+	今のマジソンには、こんなに囚人が居るのか……。
+
+@@message{"faceFile":"","label":"囚人23","voiceFile":"","target":"message"}
+	「……な、なんだ、これ……」
+
+@@message{"target":"message"}
+	本日もまた、慈悲深い所長サマが日の光をおめぐみく
+	ださる……。とかじゃなさそうだな。
+
+@@message{"target":"message"}
+	俺は、とんでもない数の囚人の群れに目を奪われかけ、
+	それでも目ざとくしっかり見つけた看守の姿に首を
+	すくめる。
+
+@@message{"target":"message"}
+	看守たちは４人１組で全員が銃を持ち、広場の隅のそ
+	こかしこに立ってこの囚人の群れを監視していた。
+
+@@soundfade{"time":1500,"volume":0.05,"target":"AMB_ZAW01"}
+@@image{"file":"BG01_17_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal02_blow.png"}
+	そして……ああ、やっぱり居やがる。
+
+@@message{"target":"message"}
+	……あの夜は、暗い上にしがみついた窓ごしだったん
+	でほとんど見えなかったが――あの音は、忘れない。
+	外壁にある監視塔の上、そしてゲートのあたり。
+
+@@message{"target":"message"}
+	そこには、つば広のトンガリ帽子をかぶった州兵ども
+	がギョッとするような大きさの機関銃を備え付けて……
+	その銃口を、だらしなく広場へと向けていた。
+
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW01"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal02_blow.png"}
+	これじゃあ、どれだけ数がいても暴れようとするよう
+	なバカな囚人はいないだろうな……。
+	俺は、看守どもの目を引かないようそろそろ進み……。
+
+@@message{"faceFile":"","label":"囚人23","voiceFile":"","target":"message"}
+	「お、おい、あんた……？」
+
+@@message{"target":"message"}
+	囚人たちは、ここでもいくつかの群れを作り――
+	その群れがまた別のグループを作り、他の群れとのあ
+	いだに静かな敵意のある隙間を作っていた。
+
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW01"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	俺はその間を抜け――
+	……ん？　なんか、ニオイ……。これは……。
+
+@@message{"target":"message"}
+	間違いない。
+	囚人野郎どもが群れを作っている中で、真っ黒に見え
+	るぐらい男たちが溜まってる場所が、いくつもあった。
+
+@@message{"target":"message"}
+	そこにはすぐ近くに、武装した看守と調理場の職員が
+	いるんで一発でわかった。
+	そこには、大量のパン入れのケースが、そして……。
+
+@@message{"target":"message"}
+	男たちが群がってほとんど見えないが、あのおなじみ
+	のでかいスープ鍋、それと食器を詰め込んだトレイが
+	チラホラと見えていた。
+
+@@message{"target":"message"}
+	この広場に、そんな臨時の配給所がざっと５ヶ所以上。
+	その全てに、ハエか何かのようにみっしりと白黒の囚
+	人たちが固まっていた。
+
+@@message{"target":"message"}
+	……外で食わせてやがる。
+
+@@message{"target":"message"}
+	囚人たちは、群れを作ったままそこかしこで――
+	立ったりしゃがんだり、手でつかんだパンにかぶりつ
+	いたり、スープ皿を両手で抱えてすすったり……。
+
+//;SE:ざわめき　ケンカ風喧騒
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW02","volume":0,"file":"SE_Ambient_0017.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW02"}
+@@message{"faceFile":"","label":"囚人24","voiceFile":"","target":"message"}
+	「てめえ、どけよ！　はやくしやがれ」
+
+@@message{"faceFile":"","label":"囚人25","voiceFile":"","target":"message"}
+	「うるせえ！　まだ食ってんだろが！」
+
+@@message{"target":"message"}
+	ここでも、スープ皿が足りないのかそれとも看守の監
+	視がきびしいのか……スープにありつけているやつの
+	ほうが少なかった。
+
+@@message{"target":"message"}
+	スープ皿を奪われまいと握りしめてしゃがんだり、数
+	人でひとつの皿を回したり……。
+	食いっぱぐれて、ほかの鍋の前に行く連中……。
+
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW02"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+	しかし…………。
+	どうして、こうなった……？
+	――俺は、パンをもらう行列に混じって考える。
+
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……この広場にいるクズども、囚人の数。
+	……昨日の夜、いったいどんだけ運び込まれたのやら。
+	……まだ独房に入ってる奴もいるのに、これだ。
+
+@@message{"target":"message"}
+	人数が増えすぎて食堂で飯を食わせるスペースがない、
+	そして入れ替えるのが大変だから――
+	……こうして青空ハイキング、ってことか……？
+
+@@message{"target":"message"}
+	………………。違う、それだけじゃない。
+	監視したり、食器を盗まれないようにするなら食堂に
+	無理やり詰め込んで、回転を早くしたほうがマシだ。
+
+@@message{"target":"message"}
+	なのに、そうせずに……これだ。
+	俺は――パン入れの前で、スラムのガキが５セント玉
+	をねだるみたいな有様の男たちに混じってパンをもらう。
+
+@@message{"target":"message"}
+	俺が作業でパンを配ってたのとか、誰も気にしていない。
+	俺は本日で６つ目のパンを手に……周りの目を引かな
+	いようにして周囲を見る。
+
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+	……スープ皿の周りは大盛況、もうちょっとで乱闘に
+	なりそうな有様だ。
+	そして……そこに群がる男たちを見る。
+
+@@message{"target":"message"}
+	マジソン刑務所にもともと居た連中。
+	そして俺たちマフィア系のヤクザ囚人、さらには向こ
+	うに大きなグループを作ってるＧＤギャングの連中。
+
+@@message{"target":"message"}
+	そして……他にも大きな集団を作っているのが――
+	囚人服すら着ていない、おそらく拘置所や裁判所から
+	そのまま連れて来られたようなケチな懲役囚だ。
+
+@@message{"target":"message"}
+	ヘマをしたカタギさん、そして間抜けな浮浪者たちは、
+	入所の時に持っていた上着やら持ち物を身ぐるみ盗られ
+	ているせいで、怯えた動物みたいになって固まっていた。
+
+@@message{"target":"message"}
+	こりゃひでえ……。
+	なんだ、マジソン以外のムショは地球上からカイメツ
+	しちまったのけ……？
+
+@@message{"target":"message"}
+	そんなバカな独り言でも呟きたくなる光景だった。
+	……いったい、何が起こった……？
+	なんで、食堂を閉鎖してんだ……？？
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"囚人26","voiceFile":"","target":"message"}
+	「おい！　食い終わったらさっさとどかねえか」
+
+@@layervisible{"visible":false,"id":"message"}
+//;SE:押し出される
+
+@@se{"playCount":0,"ambient":false,"id":"PushOut","volume":1,"file":"SE_LF_0013.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	……おっと。ぼんやり立ってたらパン屋の行列から押
+	し出されちまった。
+	スープは……いらねえな、あれ……。
+
+// →[prison03_01AM05:]
+@@sestop{}
+// END

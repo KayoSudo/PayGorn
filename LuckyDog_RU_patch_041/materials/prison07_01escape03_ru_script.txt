@@ -1,0 +1,245 @@
+//シーンID[ prison07_01escape03 ]
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":750}
+@@se{"playCount":0,"ambient":true,"id":"fire1","volume":0,"file":"SE_Ambient_0025.mp3"}
+@@soundfade{"time":1500,"volume":0.8,"target":"fire1"}
+@@wait{"force":false,"time":750}
+//;画面切り替え・
+//;背景:刑務所/１階通路（夜、火災）
+//;SE:警報（火災　
+//;SE:火事、まだ毛布が燃えている程度
+//;～背景画面の上の方に、くすぶる煙や火の粉など？
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"frame.png"}
+	Без всякого предупреждения на первом
+	этаже, в складе, вспыхнул пожар.
+	Надзиратели на посту заметили его, когда
+
+@@message{"target":"message"}
+	огонь уже жрал горючее…
+
+//;↓ここの看守は、他に行っていない連中の混成で
+//;SE:消火器　弱め
+//;SE:炎逆巻く
+@@se{"playCount":0,"ambient":false,"id":"Extinguisher01","volume":1,"file":"SE_A1_08153.mp3"}
+@@sound{"volume":1,"file":"BGM_bad08.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"butubutu.png"}
+@@image{"file":"BG01_08_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":1000,"volume":0,"target":"Extinguisher01"}
+@@soundfade{"time":1500,"volume":0.5,"target":"fire1"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Надзиратель D","voiceFile":"","target":"message"}
+	«Ух ты! Чёрт! Огнетушителем тут
+	уже ничего не сделаешь!»
+
+@@message{"faceFile":"","label":"Надзиратель E","voiceFile":"","target":"message"}
+	«Пожарный кран… Шланг, тащите шланг!
+	Блин, почему же…»
+
+@@message{"faceFile":"","label":"Надзиратель F","voiceFile":"","target":"message"}
+	«Откуда тут вообще огонь, сука! …Всё,
+	плохо дело, по потолку перекидывается!»
+
+@@message{"faceFile":"","label":"Надзиратель E","voiceFile":"","target":"message"}
+	«Надо доложить начальнику! Вызвать
+	пожарных и подмогу из города, иначе
+	беда!»
+
+@@message{"target":"message"}
+	Когда надзиратели подбежали, на складе
+	уже горели матрасы и одежда, которую
+	хранили для камер. Жар и искры
+
+@@message{"target":"message"}
+	разлетались вокруг.
+
+@@message{"target":"message"}
+	Маленький огнетушитель здесь ничего не
+	даёт. Через щели огонь и чёрный дым,
+	полный искр, выплёскиваются в коридор…
+
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_gayagaya.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW01"}
+@@soundfade{"time":1500,"volume":0.2,"target":"fire1"}
+@@image{"file":"BG01_09_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//;SE:ざわめき　囚人たち騒ぐ
+@@message{"faceFile":"","label":"Заключённый 69","voiceFile":"","target":"message"}
+	«Эй! Эй, надзиратель, ау!
+	Это что, пожар?.. Да ну, не шутите!»
+
+//;SE:鉄格子ガタガタ
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Заключённый 70","voiceFile":"","target":"message"}
+	«Ой-ой, плохо дело… Выпустите!
+	Выпустите нас, а? Сгорим тут заживо!»
+
+@@se{"playCount":0,"ambient":true,"id":"Riot_Voice01","volume":0,"file":"SE_Ambient_0087.mp3"}
+@@soundfade{"time":1000,"volume":0.5,"target":"Riot_Voice01"}
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW01"}
+//;SE:騒ぎ大きくなる
+
+@@message{"target":"message"}
+	Дым и запах гари быстро заполняют
+	коридор. И даже ночью проснувшиеся
+	заключённые ревут, глядя налитыми
+
+@@message{"target":"message"}
+	кровью глазами, как звери в клетках.
+
+@@message{"faceFile":"","label":"Надзиратель D","voiceFile":"","target":"message"}
+	«…Эй, хватит! Замолчите, все! Огонь
+	потушим, сюда он не пойдёт! Тихо, тихо!»
+
+@@message{"faceFile":"","label":"Надзиратель E","voiceFile":"","target":"message"}
+	«Отойдите от решёток, сволочи!
+	Ещё раз пикнете — пойдёте в карцер!»
+
+@@message{"faceFile":"","label":"Заключённый 70","voiceFile":"","target":"message"}
+	«Какой карцер, если сгорим?!
+	Прошу вас! Выпустите, выпустите!»
+
+@@message{"target":"message"}
+	В это же время пожар добрался и до
+	карцера, расположенного под складом. Шум
+	переполошил тех, кто сидел там взаперти.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+@@image{"file":"BG01_16_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+//;↓懲罰房の暗闇から
+@@message{"faceFile":"","label":"Заключённый 45","voiceFile":"","target":"message"}
+	«Чёрт, что творится! Быстро вытащите!
+	Выпустите нас наружу! Вы что, хотите
+	нас тут убить?!»
+
+@@message{"faceFile":"","label":"Надзиратель F","voiceFile":"","target":"message"}
+	«…Ч-чёрт, эти из карцера…»
+
+@@message{"faceFile":"","label":"Заключённый 46","voiceFile":"","target":"message"}
+	«Эта нора — если огонь дойдёт, всё,
+	конец нам!»
+
+@@message{"label":"Заключённый 11","target":"message"}
+	«Чёрт! Плевать! Ломайте всё — и дверь,
+	и цепи! Давайте! Иначе сгорим тут!»
+
+//;SE:暴動レベルの騒ぎ
+
+@@message{"target":"message"}
+	Первыми в карцере, запертые по
+	одиночкам, заключённые разом подняли
+	шум и начали бушевать. Из тёмного
+
+@@message{"target":"message"}
+	подвала неслись звериные вопли…
+
+//;SE:鉄格子を揺さぶる
+
+@@message{"target":"message"}
+	Сломленные и униженные мужчины, в
+	ярости и страхе, вцепились в решётки и в
+	цепи, прикованные к болтам, и трясли их
+
+@@message{"target":"message"}
+	изо всех сил.
+
+@@message{"target":"message"}
+	Решётки одиночных камер рассчитаны на
+	одного заключённого. Если же несколько
+	человек станут буйствовать в такой
+
+@@message{"target":"message"}
+	тесноте…
+
+@@image{"file":"BG01_09_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+@@message{"faceFile":"","label":"Надзиратель E","voiceFile":"","target":"message"}
+	«…Ч-чёрт… Плохо дело, эй…!»
+
+@@message{"target":"message"}
+	Но никто из смелых надзирателей не
+	спускается в эту тьму, где ревёт и гремит
+	железо, чтобы обуздать заключённых.
+
+//;↓通廊の囚人
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"Заключённый 69","voiceFile":"","target":"message"}
+	«И нам тоже, давай! Ломаем всё!
+	Не выберемся — сгорим тут заживо!»
+
+//;SE:暴動
+@@message{"target":"message"}
+	Бунт из карцера перекидывается на камеры
+	коридора. Огонь растёт, как чудовище,
+	а чёрный дым…
+
+@@message{"faceFile":"","label":"Надзиратель D","voiceFile":"","target":"message"}
+	«…Ч-чёрт, очень плохо…!»
+
+@@message{"faceFile":"","label":"Надзиратель E","voiceFile":"","target":"message"}
+	«Эй, огонь уже не потушить! Надо
+	выводить заключённых во двор, иначе —»
+
+@@message{"label":"Надзиратель F","target":"message"}
+	«Да вы что, какой двор, это же
+	сумасшедшие! Я за оружием из будки…!»
+
+@@message{"faceFile":"","label":"Надзиратель E","voiceFile":"","target":"message"}
+	«С-стойте… Шланг…»
+
+@@se{"playCount":0,"ambient":false,"id":"kansyuStep1","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	Несколько надзирателей не могли
+	справиться ни с пожаром, ни с бунтом,
+	который уже почти перерос в резню.
+
+@@soundfade{"time":500,"volume":0,"target":"kansyuStep1"}
+	Они бросаются прочь, словно спасаясь.
+	И тогда, в задымлённом коридоре, где-то
+
+//;SE:鉄格子壊れる　騒ぎ
+@@se{"playCount":0,"ambient":false,"id":"hakai","volume":1,"file":"SE_A1_08143_a.mp3"}
+@@message{"target":"message"}
+	Громкий скрежет: решётку с силой
+	выворачивают. Звериные вопли мужчин,
+	ничуть не похожие на человеческие,
+
+@@message{"target":"message"}
+	сливаются с ним и растут…
+
+@@soundfade{"time":1000,"volume":0,"target":"Riot_Voice01"}
+@@soundfade{"time":500,"volume":0,"target":"hakai"}
+@@layervisible{"visible":false,"id":"message"}
+@@sestop{"id":"hakai"}
+@@soundfade{"time":1000,"volume":0,"target":"fire1"}
+@@soundfade{"time":1000,"volume":0,"target":"Riot_Voice01"}
+@@soundfade{"volume":0,"time":1000}
+//;※　火災のパターン　ここまで
+// →[prison07_01escape04:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

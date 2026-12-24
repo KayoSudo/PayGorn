@@ -1,0 +1,193 @@
+//シーンID[ as01_bernardo_031 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;別カメラ演出
+@@sound{"volume":1,"file":"BGM_gt03.mp3"}
+@@image{"file":"BG10_32_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	Чикаго, один из номеров отеля —.
+
+@@image{"file":"BG10_32_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"13_fa_alex_0_0_0_0_0.png","label":"Алессандро","voiceFile":"alex_0132.mp3","target":"message"}
+	«— Отпусти меня помочиться.»
+
+@@message{"faceFile":"","label":"Подчинённый Эрнесто 1","voiceFile":"","target":"message"}
+	«Терпи.»
+
+@@message{"faceFile":"13_fa_alex_0_0_0_2_0.png","label":"Алессандро","voiceFile":"alex_0133.mp3","target":"message"}
+	«Прольётся.»
+
+@@message{"target":"message"}
+	Больше двух дней спокойно сидевшего
+	взаперти в этой комнате Алессандро якудза
+	Корриды Нелло начали считать неопасным.
+
+@@message{"target":"message"}
+	При всём его гигантском теле — уже
+	возраст за пятьдесят. Снявший с себя
+	место босса и ставший советником,
+
+@@message{"target":"message"}
+	мужчина, чьё хобби — гоняться за
+	женскими задницами, — на особую
+	храбрость рассчитывать не приходится.
+
+@@message{"target":"message"}
+	Сомнительно уже было, есть ли вообще
+	смысл круглосуточно держать его под
+	прицелом.
+
+@@message{"faceFile":"","label":"Подчинённый Эрнесто 1","voiceFile":"","target":"message"}
+	«Ладно уж……»
+
+@@message{"target":"message"}
+	Не сводя ствола, один из сторожей
+	проводил в уборную.
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+//;トイレ
+//;ＳＥ　ジッパー下げる
+@@se{"playCount":0,"ambient":false,"id":"zippier1","volume":0.5,"file":"SE_Apparel_0007.mp3"}
+@@image{"file":"BG10_34_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":250,"volume":0,"target":"zippier1"}
+@@message{"faceFile":"13_fa_alex_0_3_2_2_0.png","label":"Алессандро","voiceFile":"alex_0134.mp3","target":"message"}
+	«………… Не пялься так. Это мой драгоценный сын.»
+
+@@message{"faceFile":"","label":"Подчинённый Эрнесто 3","voiceFile":"","target":"message"}
+	«Кто там смотрит. На такое.»
+
+//;ＳＥ　じょぼじょぼ
+
+@@se{"playCount":0,"ambient":false,"id":"mizuoto1","volume":0.4,"file":"SE_Eros_0020.mp3"}
+@@image{"file":"BG10_34_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	На начавшийся шум мочи сторож отвёл
+	лицо.
+
+@@image{"file":"BG10_34_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@soundfade{"time":500,"volume":0,"target":"mizuoto1"}
+@@message{"faceFile":"","label":"Подчинённый Эрнесто 3","voiceFile":"","target":"message"}
+	«Эй, закончил уже —»
+
+@@message{"target":"message"}
+	Оглянувшийся сторож ожидал увидеть
+	Алессандро, наклонившегося и
+	поправляющего перед на слаксах.
+
+@@message{"target":"message"}
+	Но оказался он прямо напротив — и
+	взгляды встретились.
+
+@@message{"faceFile":"","label":"Подчинённый Эрнесто 3","voiceFile":"","target":"message"}
+	«Ч —»
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"ude1","volume":1,"file":"SE_LF_0013.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	Дальше рот уже не двигался.
+
+@@message{"target":"message"}
+	Рука Алессандро обвила голову, как удав.
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":250,"volume":0,"target":"ude1"}
+//;ＳＥ　首の骨ボッキリ
+
+@@se{"playCount":0,"ambient":false,"id":"boki1","volume":1,"file":"SE_ld1_00258.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG10_34_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":1500,"volume":0,"target":"boki1"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	— Глухой звук — и жизнь мужчины
+	оборвалась.
+
+@@message{"target":"message"}
+	Тут Алессандро наконец аккуратно
+	застегнул брюки.
+
+@@message{"faceFile":"13_fa_alex_0_0_0_1_0.png","label":"Алессандро","voiceFile":"alex_0135.mp3","target":"message"}
+	«Хм-м…… Позиция не выстраивается……»
+
+@@se{"playCount":0,"ambient":false,"id":"kacya1","volume":0.65,"file":"SE_Weapon_0042.mp3"}
+	Затем поднял пистолет поверженного
+	мужчины. — Оставшихся сторожей — трое.
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":500,"volume":0,"target":"kacya1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@se{"playCount":0,"ambient":false,"id":"AlexDoor","volume":1,"file":"SE_Facilities_0046.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"AlexAction","volume":1,"file":"SE_RBSE_0258.mp3"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Gun1","volume":0.7,"file":"SE_Weapon_0033_silent.mp3"}
+@@wait{"force":false,"time":125}
+@@se{"playCount":0,"ambient":false,"id":"Gun2","volume":0.7,"file":"SE_Weapon_0033_silent.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Gun3","volume":0.7,"file":"SE_Weapon_0033_silent.mp3"}
+@@wait{"force":false,"time":125}
+@@se{"playCount":0,"ambient":false,"id":"Gun4","volume":0.7,"file":"SE_Weapon_0033_silent.mp3"}
+@@wait{"force":false,"time":125}
+@@se{"playCount":0,"ambient":false,"id":"Gun5","volume":0.7,"file":"SE_Weapon_0033_silent.mp3"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Gun6","volume":0.7,"file":"SE_Weapon_0033_silent.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":250,"volume":0,"target":"AlexAction"}
+@@soundfade{"time":250,"volume":0,"target":"AlexDoor"}
+@@soundfade{"time":250,"volume":0,"target":"Gun1"}
+@@soundfade{"time":250,"volume":0,"target":"Gun2"}
+@@soundfade{"time":250,"volume":0,"target":"Gun3"}
+@@soundfade{"time":250,"volume":0,"target":"Gun4"}
+@@soundfade{"time":250,"volume":0,"target":"Gun5"}
+@@soundfade{"time":250,"volume":0,"target":"Gun6"}
+//;画面効果
+@@wait{"force":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"GangDown","volume":1,"file":"SE_B3_13452_a.mp3"}
+@@image{"file":"BG10_32_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Успешно разделавшись с остальными
+	сторожами, Алессандро встал перед
+	телефонным аппаратом.
+
+@@soundfade{"time":250,"volume":0,"target":"GangDown"}
+@@message{"faceFile":"13_fa_alex_0_0_0_2_0.png","label":"Алессандро","voiceFile":"alex_0136.mp3","target":"message"}
+	«М-м-м. В такой ситуации прослушивание штаба наверняка
+	железобетонное. Мне напрямую звонить нельзя……»
+
+@@message{"target":"message"}
+	Алессандро задумался──
+
+//;ＳＥ　受話器を上げ、ジーコロ
+
+@@se{"playCount":0,"ambient":false,"id":"dial1","volume":1,"file":"SE_ld1_00115.mp3"}
+@@image{"file":"BG10_32_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	И набрал один номер в Дайване──
+
+@@soundfade{"time":500,"volume":0,"target":"dial1"}
+	После нескольких гудков — ответ.
+
+@@message{"faceFile":"13_fa_alex_0_2_0_0_0.png","label":"Алессандро","voiceFile":"alex_0137.mp3","target":"message"}
+	«Оу, это я. — Давненько не виделись, Бенни.»
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@wait{"force":false,"time":1000}
+// →[as01_bernardo_032:]
+// END

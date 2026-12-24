@@ -1,0 +1,346 @@
+//シーンID[ as01_bernardo_022 ]
+
+
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;３日目夜　事態、激変。面子を潰されるＣＲ：５、そしてベルナルド。
+//;背景　廊下（夜）
+
+@@image{"file":"BG10_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf08_rotate01_clock.png"}
+	Перед десятью вечера позвонил Бернардо:
+	сейчас возвращается в штаб. Как только
+	приедет — хочет открыть срочное
+
+@@message{"target":"message"}
+	совещание совета.
+
+@@message{"target":"message"}
+	Сначала отнесу туда сегодняшние сводки…
+	— с бумагами в руке я направился во
+	вторую переговорную.
+
+//;ＳＥ　ばたん、扉開く
+//;背景　第二会議室
+
+@@se{"playCount":0,"ambient":false,"id":"Door_Open1","volume":1,"file":"SE_A6_22582.mp3"}
+@@image{"file":"BG10_08_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"04_st_luchino_after_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Door_Open1"}
+	В зале был Лукино — с бумагами, как я.
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3060.mp3","target":"message"}
+	«Привет, Лукино.»
+
+@@message{"faceFile":"04_fa_luchino_1_1_1_1_0.png","label":"Лукино","voiceFile":"luchino_0465.mp3","target":"message"}
+	Джан—
+
+@@message{"target":"message"}
+	Увидев меня, Лукино напрягся и быстро
+	огляделся по сторонам.
+
+@@message{"target":"message"}
+	Пока я думал „что такое“, Лукино подошёл
+	вплотную.
+
+@@message{"target":"message"}
+	…Лукино приблизил лицо, едва нахмурив
+	мужские брови, и, понизив голос,
+	заговорил.
+
+@@image{"file":"04_st_luchino_after_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_5_1_3_0_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0466.mp3","target":"message"}
+	«Плохо дело… Бернардо вкладывает деньги с неясным
+	происхождением куда-то неизвестно куда.»
+
+@@message{"target":"message"}
+	Вспомнил о франке и дёрнул плечом.
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_1_0_0.png","label":"Джан","voiceFile":"gian_3061.mp3","target":"message"}
+	«Бернардо — тайные деньги — куда-то туда? …Что значит?»
+
+@@message{"faceFile":"04_fa_luchino_2_1_4_0_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0467.mp3","target":"message"}
+	«— Только что в бухгалтерии нашлась затерянная там книга учёта.
+	Сразу по моему решению велел запереть её в сейф, но —»
+
+@@message{"faceFile":"01_fa_gian_2_1_10_2_2_2_0.png","label":"Джан","voiceFile":"gian_3062.mp3","target":"message"}
+	«Стоп. Это деньги организации?»
+
+@@message{"faceFile":"04_fa_luchino_1_1_1_0_1.png","label":"Лукино","voiceFile":"luchino_0468.mp3","target":"message"}
+	«Не знаю. Но такие деньги неясного происхождения… если их
+	существование всплывёт наружу, будет совсем худо.»
+
+@@message{"target":"message"}
+	Вспомнив утреннее бахвальство членов
+	правления во главе с Бондоне, я бессильно
+	кивнул.
+
+//;ＤＯＩ＝ディーオーアイ
+@@message{"faceFile":"04_fa_luchino_5_1_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0469.mp3","target":"message"}
+	«Узнают Бюро или Казначейство — Бернардо возьмут.»
+
+@@message{"faceFile":"04_fa_luchino_5_1_0_1_0_1_0_0.png","label":"Лукино","voiceFile":"luchino_0470.mp3","target":"message"}
+	«Может, это деньги на взятку Эрнесто, но в нынешней обстановке
+	выход наружу самого факта этих денег — слишком плохо —»
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_0_0_0.png","label":"Джан","voiceFile":"gian_3063.mp3","target":"message"}
+	«…Об этом мне известно.»
+
+@@image{"file":"04_st_luchino_after_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	Лукино пристально смотрел.
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_4_0_0_0.png","label":"Джан","voiceFile":"gian_3064.mp3","target":"message"}
+	«На предстоящем совещании я собираюсь его об этом расспросить.
+	Бернардо не дурак, такого не может быть, чтобы он ничего не
+	предпринял, — правда?»
+
+@@message{"target":"message"}
+	Не стал говорить, что Бондоне уже знает о
+	тайных деньгах.
+
+@@message{"target":"message"}
+	Теперь только ждать: возврата Бернардо,
+	связи с Алессандро, чтобы события
+	тронулись…
+
+//;ＳＥ　ノック、コンコン
+
+@@se{"playCount":0,"ambient":false,"id":"Knock1","volume":1,"file":"SE_Facilities_0016.mp3"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	На стук мы с Лукино вместе посмотрели на
+	дверь.
+
+@@soundfade{"time":250,"volume":0,"target":"Knock1"}
+//44_fa_giovanni_0_1_1_1_1_0_0_0.png
+@@message{"label":"Джованни","voiceFile":"giovanni_0037.mp3","target":"message"}
+	«Капо дель Монте, вы здесь?!»
+
+@@message{"faceFile":"04_fa_luchino_4_1_0_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0471.mp3","target":"message"}
+	«Капо здесь — что такое?»
+
+@@se{"playCount":0,"ambient":false,"id":"Zanni_Door_Open1","volume":1,"file":"SE_Facilities_0047.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"Zanni_Door_Open1"}
+	Лукино быстро открыл дверь — и там был
+	лидер солдат комнаты связи, тот самый,
+	что сегодня целый день нам помогал.
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_1_1_0_0_0.png","label":"Джованни","voiceFile":"giovanni_0038.mp3","target":"message"}
+	«Докладываю. После ухода из дома Бондоне группа во главе с
+	Эрнесто и его приближёнными начала движение из клуба, где
+	проходил приём!»
+
+@@soundfade{"volume":0,"time":1500}
+@@message{"faceFile":"44_fa_giovanni_0_1_0_1_1_0_0_0.png","label":"Джованни","voiceFile":"giovanni_0039.mp3","target":"message"}
+	«Похоже, вместо отеля, где собирались остановиться, они
+	направляются в город, в даунтаун!»
+
+@@message{"faceFile":"01_fa_gian_2_1_9_1_1_0_0.png","label":"Джан","voiceFile":"gian_3065.mp3","target":"message"}
+	!?
+
+@@message{"target":"message"}
+	— Из-за спины солдата связиста выглянул
+	Иван. Чуть поодаль виднелась и фигура
+	деда Кавалли.
+
+@@message{"target":"message"}
+	Иван, строго глядя на ожидавшего моих
+	указаний солдата, взглядом вопросительно
+	обратился ко мне: что такое?
+
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"04_st_luchino_after_003.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@image{"file":"06_st_ivan_after_001.png","y":-14,"target":"image2","flipX":false,"x":930}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"04_fa_luchino_1_1_1_0_1.png","label":"Лукино","voiceFile":"luchino_0472.mp3","target":"message"}
+	«…Иван, из города что-нибудь?»
+
+@@message{"faceFile":"06_fa_ivan_1_1_0_0_0_0.png","label":"Иван","voiceFile":"ivan_0502.mp3","target":"message"}
+	«Особенно нет —. А, чикагские якудза наконец-то притихли —»
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_1_0.png","label":"Джан","voiceFile":"gian_3066.mp3","target":"message"}
+	«Их босс сейчас к центру.»
+
+@@image{"file":"06_st_ivan_after_004.png","y":-14,"target":"image2","flipX":false,"x":930}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_3_1_1_0_1_1_0.png","label":"Иван","voiceFile":"ivan_0503.mp3","target":"message"}
+	Ч-чего!?
+
+@@colorflush{"color":-167772161,"time":100,"postTime":250,"preTime":100}
+@@message{"target":"message"}
+	Я почувствовал: в голове что-то со
+	щелчком лопнуло.
+
+@@message{"faceFile":"01_fa_gian_3_1_1_0_5_1_0.png","label":"Джан","voiceFile":"gian_3067.mp3","target":"message"}
+	«— Иван, свяжись со своими подчинёнными. Вели им искать машину
+	Эрнесто! Я сейчас еду в даунтаун!!»
+
+@@image{"file":"BG10_08_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;ＳＥ　両手をパン
+
+@@se{"playCount":0,"ambient":false,"id":"Hand_Pan","volume":1,"file":"SE_Action_0039.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@soundfade{"time":1500,"volume":0,"target":"Hand_Pan"}
+	Хлопнул ладонями — в голове прояснилось.
+
+@@message{"faceFile":"01_fa_gian_1_1_6_1_4_0_0.png","label":"Джан","voiceFile":"gian_3068.mp3","target":"message"}
+	«Я — пойду договариваться с Эрнесто!»
+
+@@message{"faceFile":"34_fa_cavalli_0_1_1_1_1_0.png","label":"Кавалли","voiceFile":"cavalli_0072.mp3","target":"message"}
+	…Джан!?
+
+@@message{"faceFile":"04_fa_luchino_3_1_7_0_3_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0473.mp3","target":"message"}
+	«Ч-что… Опасно! Как позволю?»
+
+@@message{"faceFile":"01_fa_gian_3_1_6_0_5_0_0.png","label":"Джан","voiceFile":"gian_3069.mp3","target":"message"}
+	«Дальше нельзя только отставать!! Это работа капо — спину мне
+	прикроешь!»
+
+@@se{"playCount":0,"ambient":false,"id":"Dash1","volume":1,"file":"SE_LF_0014.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"Gian_DoorOpen","volume":1,"file":"SE_Facilities_0023.mp3"}
+@@image{"file":"BG10_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;背景　廊下
+@@message{"faceFile":"01_fa_gian_4_1_3_0_1_0_0_0.png","label":"Джан","voiceFile":"gian_3070.mp3","target":"message"}
+	«Один справлюсь. Штаб — на вас!!»
+
+@@soundfade{"time":500,"volume":0,"target":"Dash1"}
+@@soundfade{"time":500,"volume":0,"target":"Gian_DoorOpen"}
+	Я пошёл к выходу.
+
+@@message{"target":"message"}
+	Сзади несколько шагов —
+
+@@image{"file":"05_st_giulio_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_2_1_1_0_4_0_0_0.png","label":"Джулио","voiceFile":"giulio_0433.mp3","target":"message"}
+	«Джан-сан, я пойду с вами в охрану —»
+
+@@message{"target":"message"}
+	Его только что здесь не было — откуда он
+	догнал? С Джулио, вставшим рядом, я
+	строго покачал головой.
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_4_0_0.png","label":"Джан","voiceFile":"gian_3071.mp3","target":"message"}
+	«…Нельзя, Джулио, останься. Продолжай поиск старика Алессандро
+	и сводку информации.»
+
+@@message{"target":"message"}
+	— На месте, с большой вероятностью, будет
+	и Бондоне. Если этот дед там — Джулио не
+	сможет действовать спокойно. Может
+
+@@message{"target":"message"}
+	допустить ошибку, немыслимую в обычное
+	время —.
+
+@@image{"file":"05_st_giulio_after_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_5_1_0_1_4_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0434.mp3","target":"message"}
+	……Есть…
+
+@@image{"file":"BG10_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+	Оставив Джулио, печально кивнувшего, я
+	ускорил шаг к выходу —
+
+@@image{"file":"06_st_ivan_after_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_2_1_0_2_0_0_0_0.png","label":"Иван","voiceFile":"ivan_0504.mp3","target":"message"}
+	«— Дурак, ты что, один собрался! Понимаю, Джулио брать нельзя, но
+	водитель и охрана — минимум, правда?!»
+
+@@message{"target":"message"}
+	С топотом догнал Иван.
+
+@@message{"faceFile":"06_fa_ivan_1_1_2_0_1_0.png","label":"Иван","voiceFile":"ivan_0505.mp3","target":"message"}
+	«Возьми меня!»
+
+@@message{"faceFile":"01_fa_gian_1_1_4_5_0_0_0.png","label":"Джан","voiceFile":"gian_3072.mp3","target":"message"}
+	«…Верно. Тут я уступлю.»
+
+@@image{"file":"06_st_ivan_after_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_3_1_2_1_1_0_0.png","label":"Иван","voiceFile":"ivan_0506.mp3","target":"message"}
+	«Так и делай, дурак!! Посажу на свой Mercedes!!»
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;背景　外
+//;ＳＥ　トルク上がるエンジン音
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@se{"playCount":0,"ambient":false,"id":"Mercedes_SpeedUp_1","volume":1,"file":"SE_Vehicle_0027.mp3"}
+	Посадив меня на пассажирское место,
+	чисто-белый Mercedes Ивана выехал с
+	территории штаба CR:5 и скользнул по
+
+@@message{"target":"message"}
+	дороге к центру города —.
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant03_blow.png"}
+@@soundfade{"time":1500,"volume":0,"target":"Mercedes_SpeedUp_1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant03_blow.png"}
+@@wait{"force":false,"time":1000}
+//;ＳＥ　走行音
+//;背景　デイバン・メインストリート
+//;ＳＥ　走行音
+//;背景　デイバン・ダウンタウン
+
+@@se{"playCount":0,"ambient":false,"id":"AMB_DivanTown","volume":0.45,"file":"SE_Vehicle_0021.mp3"}
+@@image{"file":"BG03_45_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	Перед центром остановив Mercedes, я
+	позвонил в штаб с таксофона.
+
+@@soundfade{"time":1000,"volume":0,"target":"AMB_DivanTown"}
+	Отслеживать группу Эрнесто, оказывается,
+	было легко. Шла вереница дорогих
+	автомобилей, и вместе с Эрнесто и его
+
+@@message{"target":"message"}
+	приближёнными перемещались и тяжёлые
+	чины правления… говорят.
+
+@@message{"target":"message"}
+	И мне назвали квартал, где они
+	остановились пару минут назад. Это —
+
+//;表記:死に晒せ、読み:バッファンクーロ
+@@message{"faceFile":"01_fa_gian_3_1_2_0_5_1_0.png","label":"Джан","voiceFile":"gian_3073.mp3","target":"message"}
+	«Эрнесто Бонг, пора на тот свет…!»
+
+@@message{"faceFile":"06_fa_ivan_2_1_3_0_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0507.mp3","target":"message"}
+	«Джан, где они?!»
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_0_0.png","label":"Джан","voiceFile":"gian_3074.mp3","target":"message"}
+	«…Кисайд —!»
+
+@@message{"faceFile":"06_fa_ivan_3_1_3_1_5_1_0.png","label":"Иван","voiceFile":"ivan_0508.mp3","target":"message"}
+	«Что… говоришь…»
+
+@@message{"target":"message"}
+	При этом имени лицо Ивана на глазах
+	покраснело.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1000}
+@@sestop{}
+// →[as01_bernardo_023:]
+
+// END

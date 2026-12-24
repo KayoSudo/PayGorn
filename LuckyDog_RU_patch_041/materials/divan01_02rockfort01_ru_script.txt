@@ -1,0 +1,390 @@
+//シーンID[ divan01_02rockfort01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;デイバンの下町　貧しくて暗い路地
+//;背景:デイバン/ダウンタウン（夜）
+//;SE:男たちざわざわ　活気なし
+
+@@image{"file":"BG03_45_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@sound{"volume":1,"file":"BGM_17.mp3"}
+	Улица, пронизывавшая жилой район у
+	железнодорожного грузового двора и порта
+	Дайвана, погрузилась в тёмную ночь.
+
+@@message{"target":"message"}
+	Время было ещё восемь часов вечера……
+	но.
+
+@@message{"target":"message"}
+	У редких уцелевших фонарей светились
+	улицы, где фары проезжавших машин
+	встречались редко. Большинство лавок
+
+@@message{"target":"message"}
+	закрылось, опустив ставни.
+
+@@message{"target":"message"}
+	Свет в окнах домов и квартир тоже был
+	сумрачен. — Буквально несколько месяцев
+	назад этот квартал, один из самых
+
+@@message{"target":"message"}
+	оживлённых в центре Дайвана……
+
+@@message{"target":"message"}
+	Теперь и грузов между железной дорогой и
+	портом поубавилось. Большинство
+	работавших здесь людей потеряли
+
+@@message{"target":"message"}
+	работу…… Город, хотя вечер едва начался,
+	был сух и молчалив.
+
+//;SE:港、波の音　小さめ
+//;背景:デイバン/ロックフォート港（夜）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@se{"playCount":0,"ambient":false,"id":"fire","volume":0,"file":"SE_B9_18300.mp3"}
+@@soundfade{"time":1000,"volume":0.2,"target":"fire"}
+	В том районе, в углу напротив порта — в
+	ржавой, промятой бочке горели отходы, и
+	вокруг этого жалкого костерка
+
+@@message{"target":"message"}
+	покачивались чёрные тени.
+
+//;SE:男たちざわめき　活気なし
+@@message{"faceFile":"","label":"Безработный 1","voiceFile":"","target":"message"}
+	«……Чёрт побери. И завтра разгрузки в
+	порту нет. Твою мать. Что вообще
+	творится……»
+
+@@message{"faceFile":"","label":"Безработный 2","voiceFile":"","target":"message"}
+	«……Ничего не поделаешь, все вкусные
+	места…… чужие бандиты прибрали к
+	рукам. Чтоб они сдохли, чтоб им».
+
+@@message{"faceFile":"","label":"Безработный 3","voiceFile":"","target":"message"}
+	«Слышал, на грузовой станции и на
+	площадке найма грузовиков дела идут
+	неплохо. Там, может, какая работёнка
+
+@@message{"faceFile":"","label":"Безработный 3","voiceFile":"","target":"message"}
+	подвернётся……»
+
+@@message{"faceFile":"","label":"Безработный 2","voiceFile":"","target":"message"}
+	«Не ходи, пустая трата сил — только побои
+	получишь. ……Чёрт, мы и так на разгрузке
+	едва сводим концы с концами, а тут и это
+
+@@message{"faceFile":"","label":"Безработный 2","voiceFile":"","target":"message"}
+	чужаки отнимают».
+
+@@message{"faceFile":"","label":"Безработный 1","voiceFile":"","target":"message"}
+	«……Беда. Власти что делают, мать их……»
+
+@@message{"faceFile":"","label":"Безработный 3","voiceFile":"","target":"message"}
+	«Власти — это ещё что…… Тьфу, чёрт
+	побери. Что творят наши местные… —
+	хозяева мафии, почему они так……»
+
+@@message{"target":"message"}
+	Люди, которым некуда было идти и завтра
+	работу найти негде. Вокруг костра, где
+	они выдыхали спертый воздух и слова, и в
+
+@@message{"target":"message"}
+	других таких же углах города, где
+	собирались такие же мужчины——
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":1000,"volume":0,"target":"fire"}
+@@wait{"force":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"WalStep","volume":0.65,"file":"SE_S181-43.mp3"}
+@@wait{"force":false,"time":2000}
+//;※　↓このシーンでは、４人組の名前は伏せて
+//;男　失業者　などにしておく？
+//;SE:男駆け足　
+//;ヴァルター:ベルナルド配下。気弱インテリ系。
+@@soundfade{"time":500,"volume":0,"target":"WalStep"}
+@@image{"file":"07_st_walther_004.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"07_fa_walther_bad1_0_3_0_1_0_0_1.png","label":"Безработный","voiceFile":"walther_0001.mp3","target":"message"}
+	«Ха, ха…… хаа, ха……! Хаа! Аа, вот ты где, Риккардо. ……Прости, я
+	опоздал».
+
+//;リッカルド:ルキーノ配下。元兵士の中年。素朴系。
+@@image{"file":"08_st_riccardo_001.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼ボイスから“親父さんのぐあいは、”をカット
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0001.mp3","target":"message"}
+	«А, Вальтер. Сюда. ……Ну как?»
+
+@@image{"file":"07_st_walther_001.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"Вальтер","voiceFile":"walther_0002.mp3","target":"message"}
+	«Ага. Спасибо. — Там тоже плохо, но всё же лучше, чем здесь».
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0002.mp3","target":"message"}
+	«Твои родные были где-то у Хиса, да? А там как?»
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"Вальтер","voiceFile":"walther_0003.mp3","target":"message"}
+	«Ага, там ещё не пришли чикагские, похоже. Спокойнее, вроде.
+	……Проблема в том, что здесь. Правда ведь――»
+
+@@message{"target":"message"}
+	Пробежав немалое расстояние, этот
+	молодой человек прибежал в это унылое
+	место ночной тьмы——
+
+@@image{"file":"07_st_walther_004.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_6_1_0_0_0.png","label":"Вальтер","voiceFile":"walther_0004.mp3","target":"message"}
+	«……Всё же не смог сказать. Перед больной матерью, когда она
+	кашляла―― В следующем месяце деньги на жизнь будет трудно
+	слать…… Такая речь».
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_2_0_0_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0003.mp3","target":"message"}
+	«……Так. Тяжело――»
+
+@@message{"target":"message"}
+	Молодой человек в офисном стиле, без
+	пиджака, сказал это стоявшему у костра
+	крепкому мужчине в куртке, и тот…… тоже,
+
+@@message{"target":"message"}
+	словно это его личное дело, застонал.
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0004.mp3","target":"message"}
+	«……Сетованиями делу не поможешь. Вальтер, сегодня тоже прошу».
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_1_0_0_0.png","label":"Вальтер","voiceFile":"walther_0005.mp3","target":"message"}
+	«Ага……. Надеюсь, сегодня найдётся что-нибудь хорошее».
+
+@@se{"playCount":0,"ambient":false,"id":"RicStep","volume":1,"file":"SE_Footstep_0027.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"WalStep2","volume":1,"file":"SE_S181-36.mp3"}
+@@image{"file":"BG03_03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal05_nlp.png"}
+@@message{"target":"message"}
+	Офисный юноша и крепкий мужчина в
+	куртке. Совсем не похожие двое шагали
+	вместе……
+
+//;SE:ガヤガヤ男たち
+@@soundfade{"time":1500,"volume":0,"target":"RicStep"}
+@@soundfade{"time":1500,"volume":0,"target":"WalStep2"}
+@@message{"target":"message"}
+	Посреди унылой ночной тьмы то там, то сям
+	огоньки в бочках колебали тёмное пламя,
+	тени мужчин встречались и собирались в
+
+@@message{"target":"message"}
+	углу——
+
+@@message{"target":"message"}
+	Мужчина в куртке, словно раздвигая толпу
+	рабочих и безработных, прошёл внутрь——
+
+@@image{"file":"08_st_riccardo_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_0_0_0_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0005.mp3","target":"message"}
+	«Простите, ребята. Дайте пройти».
+
+@@message{"faceFile":"","label":"Безработный 2","voiceFile":"","target":"message"}
+	«……О. А, это же ты. Рико, хозяин».
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_1_0_0_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0006.mp3","target":"message"}
+	«Прости…… ах. Хозяином меня больше не зови. — Когда босса
+	Грегоретти не стало, понимаешь. Мне бы вам работу подыскать, да
+	негде……»
+
+@@message{"target":"message"}
+	Этот мужчина по имени Риккардо, ещё
+	несколько месяцев назад распределявший
+	работу на грузовом дворе, разгрузку в
+
+@@message{"target":"message"}
+	порту, работу носильщиков,—— хлопнул
+	своей большой рукой, натруженной трудом.
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"pan","volume":1,"file":"SE_Action_0039.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":1500,"volume":0,"target":"pan"}
+//;↓ヴァルター、は声をひかえめ（字が読めないのを隠す）
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_2_0_0_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0007.mp3","target":"message"}
+	«Сейчас и эта рука пуста. ……Вальтер, прошу».
+
+@@image{"file":"BG03_03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"07_st_walther_004.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@image{"file":"08_st_riccardo_001.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_4_0_0_0.png","label":"Вальтер","voiceFile":"walther_0006.mp3","target":"message"}
+	«Ага. Подожди…… ах, ну да. Темно-то как».
+
+@@message{"target":"message"}
+	Вальтер, немец, нежный юноша с
+	правильными чертами лица, сдвинув брови
+	в темноте, смотрел на множество бумаг,
+
+@@message{"target":"message"}
+	небрежно закрывавших угол стены.
+
+@@message{"faceFile":"","label":"Безработный 1","voiceFile":"","target":"message"}
+	«Ха-ха, парень. Поздно явился — лакомых
+	мест уже не осталось».
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"Вальтер","voiceFile":"walther_0007.mp3","target":"message"}
+	«――Может и так. ……Так, э-э, какое же».
+
+//;演出　無造作な張り紙？　紙がカサカサ
+@@se{"playCount":0,"ambient":false,"id":"paper","volume":0.6,"file":"SE_A6_17468.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"paper"}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"Вальтер","voiceFile":"walther_0008.mp3","target":"message"}
+	«……Срочно требуются! Рабочий на высоте — сборщик проводов, вот.
+	Зарплата в конце месяца…… Прочих надбавок не указано, да.
+	Требуется удостоверение электрика——»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0008.mp3","target":"message"}
+	«——Удостоверение, значит. ……Ещё что?»
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"Вальтер","voiceFile":"walther_0009.mp3","target":"message"}
+	«Тогда, э-э. По возможности посвежее датой, с хорошими
+	условиями……»
+
+@@message{"target":"message"}
+	Юноша зачитывал объявления о найме на
+	стене. Это была доска объявлений, где
+	вывешивались мелкие работы, которые не
+
+@@message{"target":"message"}
+	дают рекламу в газеты и не стоит того.
+
+@@message{"target":"message"}
+	Крепкий мужчина в куртке, Риккардо,
+	похоже, не умея читать трудные слова——
+	слушал требования, которые зачитывал
+
+@@message{"target":"message"}
+	юноша.
+
+@@message{"target":"message"}
+	Вокруг них двоих, словно дожидаясь их……
+	так же не умеющие читать безработные
+	собирались, чтобы урвать крохи.
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"Вальтер","voiceFile":"walther_0010.mp3","target":"message"}
+	«А это как? Сбор лома, разборка машин. Инструмент свой — хорошо.
+	Полностью сдельно. Сумма недурна, но…… выплата в конце
+	послеследующего месяца»
+
+@@message{"faceFile":"","label":"Безработный 3","voiceFile":"","target":"message"}
+	«Это уж слишком».
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_4_1_0_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0009.mp3","target":"message"}
+	«……Мразь. Если бы я распределял работу, я бы таким шутникам,
+	клеящим такие бумажки, как следует всыпал……»
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"Вальтер","voiceFile":"walther_0011.mp3","target":"message"}
+	«Следующее. Э-э……»
+
+//;ちょっと変わった求人広告見て興味が沸いた
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"Вальтер","voiceFile":"walther_0012.mp3","target":"message"}
+	«……Что это такое? На английском и французском одно и то же
+	объявление――»
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_3_0_0_0.png","label":"Вальтер","voiceFile":"walther_0013.mp3","target":"message"}
+	«Лёгкая работа с клиентами и сопровождение. Светлое заведение,
+	новичка обучат вежливо…… Форма выдаётся, стажировка возможна,
+	зарплату могут выдать вперёд……»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_0_0_0_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0010.mp3","target":"message"}
+	«Что это ещё……»
+
+@@message{"faceFile":"","label":"Безработный 3","voiceFile":"","target":"message"}
+	«Ого, шикарное местечко, а! Правда так
+	написано?! Эй, какая бумажка? Какое
+	заведение, скажи нам, а?»
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"Вальтер","voiceFile":"walther_0014.mp3","target":"message"}
+	«А, а, погоди. Дочту до конца. ……Условие для претендентов:
+	женщины от восемнадцати…… В мюзик-холл «Ла Кантере»,
+	ответственному».
+
+@@message{"faceFile":"","label":"Безработный 3","voiceFile":"","target":"message"}
+	«Тьфу, чёрт побери. Баб в пивнушку
+	набирают! Такое на доску объявлений
+	вешать».
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_4_2_1_0_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0011.mp3","target":"message"}
+	«Ла Кантере…… то самое заведение――. Вшивые типы…… В этом
+	городе делают что хотят……!!»
+
+@@se{"playCount":0,"ambient":false,"id":"paper2","volume":1,"file":"SE_LF_0004.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"paper2"}
+	Мужчина вырвал это объявление своей
+	грубой рукой, с досадой скомкал и швырнул
+	прямо в костёр. Вокруг мужчин
+
+@@message{"target":"message"}
+	распространялся горький воздух
+	разочарования.
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_4_0_0_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0012.mp3","target":"message"}
+	«……Ну, ничего не поделаешь. Ещё есть что-нибудь на подённую
+	работу?»
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_4_0_0_0.png","label":"Вальтер","voiceFile":"walther_0015.mp3","target":"message"}
+	«……Хм-м. Как найду что-нибудь подходящее, прочту. Э-э…….
+	……М-м-м…………»
+
+//;ちょいと間
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"07_st_walther_001.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_0_0_0_0.png","label":"Вальтер","voiceFile":"walther_0016.mp3","target":"message"}
+	«……А, вот это как? Порт Рокфорт, ранним утром, первая разгрузка.
+	Разгрузка бананов с гаванского судна».
+
+@@message{"faceFile":"","label":"Безработный 2","voiceFile":"","target":"message"}
+	«А-а. Бананы, да……. Это тяжёлая
+	работа-а-а……»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0013.mp3","target":"message"}
+	«……Берёмся. Это с завтрашнего утра?»
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_0_0_0_0.png","label":"Вальтер","voiceFile":"walther_0017.mp3","target":"message"}
+	«Ага. Завтра в четыре часа на втором причале Рокфорта сбор на
+	месте. Там десятерых выберут, говорят. Зарплата — разгрузить к
+	обеду…… доллар двадцать пять центов».
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_1_0_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0014.mp3","target":"message"}
+	«Чёрт……. При моём распределении три доллара бы……»
+
+@@image{"file":"07_st_walther_004.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_1_0_0_0.png","label":"Вальтер","voiceFile":"walther_0018.mp3","target":"message"}
+	«……Но это мне не под силу, похоже, да».
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_0_2_0_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0015.mp3","target":"message"}
+	«Да, пожалуй―― можно гроздью бананов быть раздавленным. ……Но
+	там может найдётся и учётная работа. Как-нибудь, сходим вместе».
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_6_1_0_0_0.png","label":"Вальтер","voiceFile":"walther_0019.mp3","target":"message"}
+	«Ага, так и сделаем. ……А-а-а. Мучился, учился, университет
+	окончил, а толку……»
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_4_0_0_0.png","label":"Вальтер","voiceFile":"walther_0020.mp3","target":"message"}
+	«……Как там ребята из отряда? ……Неужели и работа телефонистом
+	пропадёт».
+
+@@sestop{}
+// →[divan01_02rockfort02:]
+// END

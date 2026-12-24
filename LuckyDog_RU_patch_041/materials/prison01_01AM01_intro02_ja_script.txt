@@ -1,0 +1,359 @@
+//シーンID[ prison01_01AM01_intro02 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_09_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	俺たちの列がぞろぞろと連れてこられたのは――
+
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+//;背景:刑務所/運動場（朝）
+// ▼BG：画像コマンド
+@@message{"target":"message"}
+	途中でおかしい、とは気づいていた。
+	いつもの、階段を降りて食堂に向かうコースではなく、
+	別の通路を進まされ……。
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"StepStop","volume":1,"file":"SE_Footstep_0047.mp3"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW01","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW01"}
+@@image{"file":"BG01_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical03_hrz.png"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"","label":"囚人７","voiceFile":"","target":"message"}
+	「……な、なんで、どうなってんだよ？」
+
+@@soundfade{"time":250,"volume":0,"target":"StepStop"}
+@@message{"faceFile":"","label":"囚人３","voiceFile":"","target":"message"}
+	「朝メシじゃなかったのか？　どういうこったよ！」
+
+@@message{"target":"message"}
+	……なぜか、建物の外。がらんとした広場だった。
+	いい天気すぎて、陽射しが目に染みる。
+	……ていうか、マジで日光だけが今日のおめぐみか？
+
+@@message{"faceFile":"","label":"囚人８","voiceFile":"","target":"message"}
+	「お、おい看守……！
+	　なんでメスホールじゃないんだよ？」
+
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW01"}
+@@message{"faceFile":"","label":"看守８","voiceFile":"","target":"message"}
+	「うるさい、黙れ！　私語は懲罰の対象だぞ！」
+
+@@message{"target":"message"}
+	俺たちをここまで連行した看守は、途中、棟を出る所
+	で別の看守に交代していた。
+	……こいつも見ないツラだった。
+
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「……あー。ん、ン。
+	　おまえらは……Ｂ号棟、２階のやつらだな」
+
+@@message{"target":"message"}
+	その看守は、明らかに寝不足と煙草の吸い過ぎで
+	不機嫌そのものの声で――
+	何かのボードに挟まれたメモを見ながら、仰る。
+
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「最初に言っておく、所内の規則が変更された」
+
+@@soundfade{"volume":0,"time":1500}
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW03","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_ZAW03"}
+	その看守の声に、俺たち囚人の群れがざわっと揺れた。
+	罵声を吐き捨てかけたやつもいたが……看守が手にし
+	たままの警棒で威圧され、すぐしぼんでしまう。
+
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW03"}
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「これからは、労役に就いた囚人にのみ規定の食事が
+	　配給される。労役をしない者は朝食のみ、だ。
+	　――食いたかったら働け。わかったか、豚ども」
+
+@@message{"faceFile":"","label":"囚人７","voiceFile":"","target":"message"}
+	「な……そ、そんな」
+
+@@se{"playCount":0,"ambient":true,"id":"AMB_ZAW04","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1500,"volume":0.3,"target":"AMB_ZAW04"}
+@@message{"target":"message"}
+	その宣言に今度は囚人たちの間から困惑と、押さえ
+	つけられた憤懣の声が上がった。
+	それを、ウザそうに看守たちは聞き流す。
+
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「本日の労役は、搬入された木材の運搬と加工だ。
+	　作業場は、むこうに見えているだろう。
+	　ほら、さっさと向かって志願してこい、以上……」
+
+@@message{"target":"message"}
+	看守がそこまで言ったとき……無謀な囚人の何人かが
+	我慢できずに声を張り上げていた。
+
+@@message{"faceFile":"","label":"囚人８","voiceFile":"","target":"message"}
+	「ま、まってくれよ……！
+	　俺たちゃ、昨日からめしも、水も飲んでねえんだ！
+	　こんなんじゃ働けねえ、せめて先に何か……」
+
+@@message{"faceFile":"","label":"看守８","voiceFile":"","target":"message"}
+	「は？　おまえら、朝メシを食ってきた班だろ？
+	　……ん、Ｂ棟、２階……あー、どうなってる」
+
+@@message{"faceFile":"","label":"看守９","voiceFile":"","target":"message"}
+	「クソ、さっき引継ぎのやつ、間違えやがったな。
+	　まあ、いい。どうせ……。
+	　――なにをしてる、さっさと作業場に向かえ！」
+
+@@message{"target":"message"}
+	……クソッタレ。
+	……この木っ端役人ども、囚人の誘導をミスって、
+	まだめし食ってない俺たちを外に出しやがった。
+
+@@message{"target":"message"}
+	……しかし……今、不服を言ってどうにかなる――
+	そんな空気じゃ無かった。
+	俺は、渇きでひりつく唇を噛んでうつむく。
+
+@@message{"target":"message"}
+	だが……囚人たちはまだ、不平めいたざわめきを
+	漏らし隊列が小さく崩れ始めていた。
+	渇きと、飢えで我慢の効かなくなった男たちが、
+
+@@message{"faceFile":"","label":"囚人７","voiceFile":"","target":"message"}
+	「ま、待て、まってくれ……！
+	　囚人にだって、強制労働は州法で禁止されている、
+	　はずだ、なのに……！」
+
+@@message{"faceFile":"","label":"看守８","voiceFile":"","target":"message"}
+	「私語は禁止だといっただろ、聞こえなかったか！」
+
+@@message{"faceFile":"","label":"囚人７","voiceFile":"","target":"message"}
+	「……べ、弁護士に……人権委員会に訴えてやる！
+	　これは、合衆国市民への――」
+
+@@message{"target":"message"}
+	その無謀な男に……。
+	警棒が飛んでいく、かと思ったが――
+	看守はうんざりした顔をしたままだった。
+
+@@message{"target":"message"}
+	そして、動いたのは警棒じゃなくて……。
+
+//;↓ホールマン　堅気さんをいじめる権力持ちチンピラです
+@@se{"playCount":0,"ambient":false,"id":"Holeman_Step01","volume":1,"file":"SE_Footstep_0047.mp3"}
+@@message{"faceFile":"","label":"囚人９","voiceFile":"","target":"message"}
+	「おい、てめえ」
+
+@@soundfade{"time":500,"volume":0,"target":"Holeman_Step01"}
+@@message{"label":"囚人７","target":"message"}
+	「な、なんだ、あんた……？」
+
+@@se{"playCount":0,"ambient":false,"id":"Holeman_Swing01","volume":1,"file":"SE_ld1_00084.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"knife_R_b.png"}
+@@se{"playCount":0,"ambient":false,"id":"Holeman_Attack01","volume":0.9,"file":"SE_Weapon_0051.mp3"}
+@@image{"file":"BG01_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"label":"囚人７","target":"message"}
+	「ぐっ！　ぐえ！」
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":250,"volume":0,"target":"Holeman_Swing01"}
+@@soundfade{"time":500,"volume":0,"target":"Holeman_Attack01"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"AMB_ZAW04"}
+@@se{"playCount":0,"ambient":false,"id":"Prisoner7_Down","volume":1,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+	その無謀な囚人は、いつの間にか背後で彼を取り囲ん
+	でいた別の囚人たちに……棍棒で殴り倒されていた。
+	その光景に、ムショ慣れしているはずの俺も、びびる。
+
+@@soundfade{"time":500,"volume":0,"target":"Prisoner7_Down"}
+@@message{"faceFile":"","label":"囚人10","voiceFile":"","target":"message"}
+	「おしゃべり禁止って、聞こえなかったのか、あ！？」
+
+@@message{"target":"message"}
+	プチ演説かましていた男は……突然の暴力に凍りつい
+	た俺たち囚人、そして……何事もなかったように、警
+	棒で肩を叩いて薄ら笑いしている看守の目の前で――
+
+//;SE:棍棒でタコ殴り
+@@se{"playCount":0,"ambient":false,"id":"Holeman_Attack02","volume":1,"file":"SE_Weapon_0051.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"faceFile":"","label":"囚人７","voiceFile":"","target":"message"}
+	「ぐ、ぐえ……！　ぐが、はっ……」
+
+@@soundfade{"time":500,"volume":0,"target":"Holeman_Attack02"}
+	何人もの男たちに正々堂々、棍棒でしたたかに殴られ
+	たその囚人は、土ぼこりと血に塗れて倒れ、ぴくとも
+	動かなくなった。
+
+@@message{"target":"message"}
+	……ちょ、ちょ。……こいつら看守の前で――
+	てか、囚人が武装してんのに、なんで……？
+
+@@message{"target":"message"}
+	焦りきっていた俺のアタマは、数秒後、税務署や
+	死刑よりもクソッタレた単語を思い出す。
+
+@@se{"playCount":0,"ambient":false,"id":"Carring_prisoner7","volume":1,"file":"SE_B3_03119.mp3"}
+@@message{"target":"message"}
+	棍棒を持った男たちは、ズタボロの囚人をゴミ袋のよ
+	うに引きずり上げ、
+
+@@soundfade{"time":500,"volume":0,"target":"Carring_prisoner7"}
+//;センセイ:看守のこと
+@@message{"faceFile":"","label":"囚人９","voiceFile":"","target":"message"}
+	「このクズが。
+	　あんまりセンセイこまらせんじゃねえよ、なあ」
+
+@@message{"faceFile":"","label":"囚人10","voiceFile":"","target":"message"}
+	「えー、看守さん。こいつはどうしやしょ？」
+
+@@message{"faceFile":"","label":"看守８","voiceFile":"","target":"message"}
+	「ふん。おい、ホールマンども。
+	　そいつは地下の懲罰房にでも放り込んでおけ。
+	　一番汚い、病人を放り込むあの穴ぐらでかまわん」
+
+@@message{"target":"message"}
+	ホールマン。そう呼ばれた男たちは、囚人の権利を
+	守ろうとして、半殺しにされた男を引きずって行っ
+	てしまう。
+
+//message{"target":"message"}
+//そして残っていたホールマンたちが……
+//たった数人で、俺たち百人ほどの囚人を棍棒と、
+//恐怖で支配する。
+
+@@message{"target":"message"}
+	ここに残った数人のホールマンたちは、靴下に
+	角材を入れた棍棒をブラブラと揺らし――
+
+@@message{"faceFile":"","label":"囚人10","voiceFile":"","target":"message"}
+	「オラ、てめえらもバカなこと考えたら……。
+	　わかってんだろうな？　このクズどもが！」
+
+@@message{"faceFile":"","label":"囚人８","voiceFile":"","target":"message"}
+	「……う、うう……。神様……」
+
+@@message{"target":"message"}
+	先日から、避けようのない暴力にさらされ続けてき
+	た俺たち囚人は、すっかり怯えた家畜になって……。
+	空腹と渇き、そして恐怖で支配されてしまっていた。
+
+@@image{"file":"BG01_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	ホールマン――ひっさしぶりにその胸クソ悪い
+	素敵ワードをムショで耳にしちまった。
+	……まあムショにしか無いもんなんだが。
+
+@@message{"target":"message"}
+	ただでさえ人材不足の刑務所で……。
+	たった数十人の看守で、何百人もの囚人すべてを
+	監視するのは不可能だ。
+
+@@message{"target":"message"}
+	そこで使われるのが……ホールマン。
+
+@@message{"target":"message"}
+	配膳や運搬などの作業に従事することと引き換えに、
+	強制労働の免除や、ムショ内での自由な移動などの
+	特典を与えられる。
+
+@@message{"target":"message"}
+	さらには看守のかわりに囚人を監視し、ときには
+	制裁の実行までも肩代わりすることも……
+	それはさっき見たとおり。
+
+@@message{"target":"message"}
+	いちおう、模範囚から選ばれるということになって
+	いるが……まあ、実際は。
+
+@@message{"target":"message"}
+	ムショ内のコネやら何やらで、牢名主のホールマン長
+	と、癒着した看守が選ぶ。
+	そして、苦しい囚人たちをさらに、苦しめるワケだ。
+
+@@message{"target":"message"}
+	……このホールマン・システムがムショの中で
+	どういうクソッタレな状況を作るかは――
+	いま、見ちまったとおり。……くそったれ……。
+
+@@soundfade{"volume":0,"time":1500}
+@@se{"playCount":0,"ambient":false,"id":"StepAll02-01","volume":0.8,"file":"SE_Footstep_0053.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"StepAll02-02","volume":0.6,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG50_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	そして……空腹のあまりふらふらしている俺たちは、
+	看守とホールマンどもの指図で作業場へ向かい……
+	全員が労役に“志願”した。
+
+@@soundfade{"time":750,"volume":0,"target":"StepAll02-01"}
+@@soundfade{"time":750,"volume":0,"target":"StepAll02-02"}
+//;時間経過　画面切り替え
+//;-----------------------------
+//;SE:ドラム缶　木材を引きずる、積み上げる
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@sound{"volume":1,"file":"BGM_22.mp3"}
+@@image{"file":"BG01_17_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"囚人９","voiceFile":"","target":"message"}
+	「おらァ！　グズグズすんなァ！
+	　キッチリ働け、虫ケラども！」
+
+//;↓絶食後の労働で疲労困憊
+
+@@message{"target":"message"}
+	作業場とされた場所に、作業と呼べるようなものは
+	何も用意されておらず――
+
+@@message{"target":"message"}
+	俺たちの班は、クソ重いドラム缶と木材を列車の待機場
+	から運動場の片隅まで人力で運ぶよう指示された――。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@message{"target":"message"}
+	空腹の囚人たちは死にそうになりながらそれを運ぶ。
+	荷物に潰されて何人かケガ人が出たが、問答無用で
+	俺たちは無為な労働を続けさせられた……。
+
+@@layervisible{"visible":false,"id":"message"}
+//;時間経過
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Whistle_end","volume":1,"file":"SE_B3_17586.mp3"}
+@@image{"file":"BG01_17_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@soundfade{"time":250,"volume":0,"target":"Whistle_end"}
+@@message{"label":"看守８","target":"message"}
+	「Ｂ棟、整列しろ！　急げクズども！」
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"StepAll03-01","volume":0.8,"file":"SE_Footstep_0053.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"StepAll03-02","volume":0.6,"file":"SE_Footstep_0033.mp3"}
+	昼過ぎくらいの時間になって食堂に向かうことを許さ
+	れた俺たちは、マヌケな虫みたいな行列になって食堂
+	に向かう……。
+
+@@layervisible{"visible":false,"id":"message"}
+// →[prison01_01AM01_intro03:]
+@@soundfade{"time":750,"volume":0,"target":"StepAll03-01"}
+@@soundfade{"time":750,"volume":0,"target":"StepAll03-02"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1000}
+@@sestop{}
+// END

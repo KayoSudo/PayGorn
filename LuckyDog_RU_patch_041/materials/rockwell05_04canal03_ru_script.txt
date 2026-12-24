@@ -1,0 +1,259 @@
+//シーンID[ rockwell05_04canal03 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;SE:歩いてくるマックス
+
+@@se{"playCount":0,"ambient":true,"id":"AMB_Canal02","volume":0,"file":"SE_Ambient_0059.mp3"}
+@@soundfade{"time":1500,"volume":0.1,"target":"AMB_Canal02"}
+@@se{"playCount":0,"ambient":false,"id":"Step_Max","volume":1,"file":"SE_Footstep_0019.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0143.mp3","target":"message"}
+	« … Б у - э - э - к ш о м ! А - а , ч ё р т , п р о с т у д у
+	в е д ь п о д х в а ч у , ч ё р т ! »
+
+@@message{"target":"message"}
+	Т а м , б о р м о ч а и и з л и в а я
+	м и р у н е д о в о л ь с т в о , и д
+	ё т — в с ё т е л о н а с к в о з ь м
+
+@@message{"target":"message"}
+	о к р о е — и б о л ь ш о й м у ж ч и
+	н а , в о д е ж д е к о т о р о г о к
+	о е - г д е в ы ж ж е н ы д ы р ы .
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0144.mp3","target":"message"}
+	« А - а , д у м а л , у м р у ! Е щ ё ч у т ь - ч у т ь — д у
+	м а л , з а ж и в о с г о р ю ! Н е б у д ь с з а д и м у т н
+	о й р е к и — б ы л б ы у ж е м ё р т в ! »
+
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0145.mp3","target":"message"}
+	«И это, и то…! Чёрт! Всё — того парня вина! В следующий раз
+	встречу — хорошенько вмажу… э, а?»
+
+@@soundfade{"volume":0,"target":"Step_Max"}
+//;SE演出　殴り合い
+@@image{"file":"BG02_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+@@image{"file":"02_st_baxy_rockwell.png","y":-14,"flipX":false,"target":"image2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0737.mp3","target":"message"}
+	« О - у , т ы ж и в б ы л , ч т о л и »
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0146.mp3","target":"message"}
+	« А , Б а к ш и ! ! Т ы , э т о т ч ё р т о в п а р е н ь ! !
+	… Х о т я , э т о о т л о ж и м . — Э й , а о н … б о с с , э
+	й . Э т о н о р м а л ь н о , ч т о л и ? »
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_3_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0738.mp3","target":"message"}
+	« А ч т о х о р о ш е г о . О с т а н о в и т ь х о ч е ш ь —
+	с а м и д и , я н е х о ч у . »
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0147.mp3","target":"message"}
+	« … М н е - т о э т о т о ж е н е н а д о ! Х о т я … э й . Б
+	о с с д е р ё т с я — в п е р в ы е т а к о е в и ж у … »
+
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0148.mp3","target":"message"}
+	«Обычно он бьёт в одностороннем порядке или убивает — и конец.
+	…Почему — босс…? С Джаном парнем ещё и дерётся…»
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_6_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0739.mp3","target":"message"}
+	« Н у , а - а . У н и х в з а и м н о в с я к о г о н а к о п
+	и л о с ь , н е ч т о л и . — П у с т ь д е р у т с я . »
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_3_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0740.mp3","target":"message"}
+	« Н у , н е у м р ё т в е д ь . »
+
+@@message{"target":"message"}
+	К о г д а Б а к ш и л е г к о э т о с
+	к а з а л , М а к с н е у ю т н о с к
+	р е с т и л р у к и и с ъ ё ж и л с я
+
+@@message{"target":"message"}
+	. И …
+
+//;殴り合い演出
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG02_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"punch","volume":1,"file":"SE_Weapon_0029.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	О н с м о т р е л н а д р а к у п р я
+	м о п е р е д г л а з а м и — с т а р
+	и к а т я ж ё л о г о с л о ж е н и я
+
+@@message{"target":"message"}
+	и м о л о д о г о м у ж ч и н ы п о м
+	е н ь ш е р о с т о м — с в и д о м ч
+	е л о в е к а , н и ч е г о н е п о н
+
+@@message{"target":"message"}
+	и м а ю щ е г о .
+
+@@soundfade{"volume":0,"target":"punch"}
+//;ジャン視点
+@@message{"faceFile":"01_fa_gian_bad1_1_4_0_1_0_1_0_0_0.png","label":"Джан","voiceFile":"gian_1129.mp3","target":"message"}
+	« … Д о в о л ь н о … ! У м и р а й , э т о т ч ё р т о в д е
+	д … ! »
+
+@@message{"faceFile":"12_fa_ethan_0_2_0_2.png","label":"Итан","voiceFile":"ethan_0166.mp3","target":"message"}
+	« П о п р о б у й … ! Э т о т м а л ь ч и ш к а — »
+
+@@message{"target":"message"}
+	И т а н т о ж е — т о л ь к о ч т о м
+	о й л о к о т ь т о ч н о в о ш ё л в
+	н е г о — с в е р х у л е в о г о г л
+
+@@message{"target":"message"}
+	а з а р а з р е з а н о , к р о в ь з
+	а л и в а е т г л а з , и т е л о е г
+	о у ж е з а м е т н о ш а т а е т с я
+
+@@message{"target":"message"}
+	. … Н о —
+
+@@message{"target":"message"}
+	… Е с л и т а к и д а л ь ш е , п е р
+	в ы м с в а л и т с я т о т я . Я — с
+	х в а т и в с о в с е м и з о д р а н
+
+@@message{"target":"message"}
+	н у ю о д е ж д у И т а н а ,
+
+@@se{"playCount":0,"ambient":false,"id":"huku","volume":1,"file":"SE_RBSE_0261.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"huku"}
+	т я н у е г о , з а с т а в л я ю п о
+	ш а т н у т ь с я — и в о с н о в а н
+	и е н о с а , в л о ж и в с к о л ь к
+
+@@message{"target":"message"}
+	о е с т ь с и л ы , в к о л а ч и в а
+	ю к у л а к . Э т и м … к о н е ц … !
+	!
+
+//;SE:パンチ　固い
+@@se{"playCount":0,"ambient":false,"id":"binta2","volume":1,"file":"SE_Weapon_0028.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"12_fa_ethan_0_1_0_2.png","label":"Итан","voiceFile":"ethan_0167.mp3","target":"message"}
+	« … … … … ! ! »
+
+@@soundfade{"volume":0,"target":"binta2"}
+@@message{"faceFile":"01_fa_gian_bad1_1_3_2_1_0_1_1_0_0.png","label":"Джан","voiceFile":"gian_1130.mp3","target":"message"}
+	« Т ц … ! ? П р о — »
+
+@@message{"target":"message"}
+	М о й р е ш а ю щ и й п а н ч … П а н
+	ч , к о т о р ы й д о л ж е н б ы л с
+	л о м а т ь И т а н у н о с о в у ю к
+
+@@message{"target":"message"}
+	о с т ь и з а к о н ч и т ь с я н а э
+	т о м , —
+
+@@message{"target":"message"}
+	в п и л с я в л о б д в и н у в ш е г
+	о ш е е й в з а щ и т у И т а н а и т
+	а м о т с к о ч и л . … П л о х о . И
+
+@@message{"target":"message"}
+	к о г д а я о т т я г и в а ю н о ю щ
+	и й к у л а к —
+
+//;SE:イーサンのパンチ　トドメ
+@@colorflush{"color":-134217729,"time":10,"postTime":50,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"binta3","volume":1,"file":"SE_Action_0007.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"01_fa_gian_bad1_1_5_4_1_0_1_2_0_0.png","label":"Джан","voiceFile":"gian_1131.mp3","target":"message"}
+	« … Г а … ! А … … … … »
+
+@@soundfade{"volume":0,"target":"binta3"}
+	В м о ё л и ц о о г р о м н ы й , б у
+	д т о б о л ь ш о й к у в ш и н , к у
+	л а к И т а н а в п и л с я — н а п р
+
+@@message{"target":"message"}
+	я м у ю с л е в а в о ш ё л . Я , к а
+	к п а л к а , о т л е т е л …
+
+//;SE:ジャン、倒れる
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"down","volume":1,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	Я п о к а т и л с я п о б е т о н у ,
+	к у в ы р к а я с ь , — и … п ы т а л
+	с я в с т а т ь , и з в и в а я с ь ,
+
+@@message{"target":"message"}
+	к а к н а с е к о м о е …
+
+@@soundfade{"volume":0,"target":"down"}
+@@message{"faceFile":"01_fa_gian_bad1_1_4_4_1_0_1_2_0_0.png","label":"Джан","voiceFile":"gian_1132.mp3","target":"message"}
+	« … Г у … ! Т ц , у — а … … … … »
+
+//;演出　倒れたジャンの見る、眩しい太陽の閃光
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf06_uni07_rt.png"}
+@@message{"target":"message"}
+	Г л а з а п ы т а в ш е г о с я в с т
+	а т ь м е н я к о л ь н у л о б е л о
+	е с о л н ц е , о с л е п и в —
+
+@@image{"target":"image1","alpha":0.33,"y":-14,"flipX":false,"file":"BG00_02_red.png"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;演出　閃光から、気絶のブラックアウト
+@@message{"target":"message"}
+	Е щ ё — н е у м е р я , с о з н а н и
+	е н е п о т е р я л . Н о — у ж е г л
+	а з а о т к р ы т ь н е м о г у … .
+
+@@message{"label":"Джан","voiceFile":"gian_1133.mp3","target":"message"}
+	« … А , у а … х а … х а … … … … »
+
+@@message{"target":"message"}
+	Я , б у д т о н а с е к о м о е , п о
+	д ж а р и в а л с я н а с о л н ц е ,
+	у м и р а я . — Т а к и о с т а л с я
+
+@@message{"target":"message"}
+	л е ж а т ь н а т в ё р д о м б е т о
+	н е . Т о л ь к о и п о в т о р я л о
+	с ь д ы х а н и е с о в к у с о м к р
+
+@@message{"target":"message"}
+	о в и .
+
+@@message{"label":"Итан","voiceFile":"ethan_0168.mp3","target":"message"}
+	« … И д и о т , т ы … … … … »
+
+@@message{"target":"message"}
+	С л ы ш а л с я г о л о с И т а н а .
+	… О г р о м н а я т е н ь , б у д т о
+	о г р о м н о е д е р е в о . … Я н е
+
+@@message{"target":"message"}
+	с м о г е г о с в а л и т ь —
+
+@@message{"target":"message"}
+	Г о л о с т о г о И т а н а , х р и п
+	я м е ж д у м о и м д ы х а н и е м ,
+	с л ы ш а л с я у ж а с н о д а л е к
+
+@@message{"target":"message"}
+	о … .
+
+@@sestop{"id":"Step_Max"}
+@@sestop{"id":"punch"}
+@@sestop{"id":"huku"}
+@@sestop{"id":"binta2"}
+@@sestop{"id":"binta3"}
+@@sestop{"id":"down"}
+// →[rockwell05_04canal04:]
+// END

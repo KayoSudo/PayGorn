@@ -1,0 +1,197 @@
+//シーンID[ divan02_06cantare06 ]
+
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+//;背景:デイバン/中心街/ラ・カンターレ/通路
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@image{"file":"BG03_22_01.png","y":-200,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@sestop{}
+//;SE:ジャン足音　コンクリ
+//;SE:クラブの喧騒
+
+@@se{"playCount":0,"ambient":false,"id":"zawa","volume":0.85,"file":"SE_Ambient_0005.mp3"}
+	……Пф.
+
+@@message{"target":"message"}
+	Постепенно шум клуба становится всё
+	громче. Вместе с этим звуком—— остатки
+	охлаждённого кондиционером воздуха из
+
+@@message{"target":"message"}
+	глубины коридора раздражают моё тело и
+	нос.
+
+@@message{"target":"message"}
+	……Среди объятий дыма сигар и запаха
+	шампанского—— там сплетаются женские
+	духи и зловонная смесь с потом. Там мир,
+
+@@message{"target":"message"}
+	который я совершенно забыл,—— словно
+	взывает ко мне.
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……. Иду я и думаю глупости. Если. Если
+	бы…… что-нибудь………… что-нибудь
+	получилось удачно—— нет. В другом
+
+@@message{"target":"message"}
+	течении……
+
+@@message{"target":"message"}
+	Если бы я остался человеком CR:5. Может
+	быть, здесь я—— с теми ребятами здесь бы
+	дурачился…………
+
+@@image{"file":"BG03_22_01.png","y":-200,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Каццо. Глупости.
+
+@@message{"target":"message"}
+	Я плюю на бетонную стену. И—— прямо
+	иду к европейской двери в конце коридора,
+	сделанной глухим торцом.
+
+//;SE:喧騒　店の中の音楽もプラス
+
+@@message{"target":"message"}
+	Там стоял, элегантнее наружных
+	охранников,—— один бой в белой рубашке и
+	чёрных брюках, но внутри якудза,
+
+@@message{"target":"message"}
+	привлекший ко мне подозрительный
+	взгляд.
+
+@@message{"target":"message"}
+	Он, не скрывая презрения и злобы……
+	показал мне кулаки, сжатые вокруг
+	кастетов, и
+
+//;何し:何してやがる　の途中で殴られる
+@@message{"faceFile":"","label":"Телохранитель","voiceFile":"","target":"message"}
+	«Ты… кто такой. Гость? ——Одет как
+	мелкая шваль. Чёрт, охрана что делает……»
+
+//;SE:バールのようなもの　歯と骨が砕ける
+@@se{"playCount":0,"ambient":false,"id":"hun","volume":1,"file":"SE_Weapon_0025.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"hit","volume":1,"file":"SE_Action_0007.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"bone","volume":1,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":100}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@message{"faceFile":"","label":"Телохранитель","voiceFile":"","target":"message"}
+	«Тцб! Гу…… Ба»
+
+@@soundfade{"volume":0,"target":"hun"}
+@@soundfade{"volume":0,"target":"hit"}
+@@soundfade{"volume":0,"target":"bone"}
+//;SE:倒れる
+
+@@se{"playCount":0,"ambient":false,"id":"down","volume":1,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+	——Якудза, говорю. Дурак.
+
+@@soundfade{"time":500,"volume":0,"target":"down"}
+	Я всадил ключ ему в рот. Разлетевшись
+	осколками зубов и кровью, он упал. ……Я
+	раздражался из-за своих дурацких мыслей.
+
+@@soundfade{"volume":0,"time":2500}
+@@se{"playCount":0,"ambient":false,"id":"gacya","volume":0.35,"file":"SE_A6_22582.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical04_hrz.png"}
+@@soundfade{"time":500,"volume":0,"target":"gacya"}
+	Я схватил ручку той вычурной двери и
+	открыл——
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……Хо——
+
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@image{"file":"BG03_23_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Открыв дверь на полдюйма, моя рука
+	остановилась от присутствия человека
+	прямо передо мной на той стороне.
+
+@@message{"target":"message"}
+	Подумал, там тоже дурацкий
+	телохранитель, но……
+
+@@message{"target":"message"}
+	……Нет. Из щели двери—— рука женщины
+	в чёрном шёлковом платье и белоснежных
+	перчатках. И виднелся вихрь света люстр.
+
+//;支配人:名前はガブリエーレ・ボンビエリ。若くてハンサム。余裕たっぷり。ゲス。ＮＹ、ボンビエリ組組長の一人息子。
+@@message{"faceFile":"","label":"Управляющий «Кантере»","voiceFile":"","target":"message"}
+	«——Неудобно будет, мадам. Ваш выход и
+	платье уже готовы. Теперь отказываться
+	поздно»
+
+@@message{"label":"Настасья","voiceFile":"nastassja_0001.mp3","target":"message"}
+	«Отойди в сторону. Я ухожу. ……Не шутки. Таких детей в таком
+	непристойном виде»
+
+@@message{"label":"Настасья","voiceFile":"nastassja_0002.mp3","target":"message"}
+	«Это не бурлеск, а порнография! ……Обманулась я, дура была. ——Во
+	всяком случае, на такой сцене я петь не буду»
+
+@@message{"faceFile":"","label":"Управляющий «Кантере»","voiceFile":"","target":"message"}
+	«Ну-ну, не говорите так. Гости тоже с
+	нетерпением ждут вашего пения, мадам,
+	самой знаменитой певицы Дайвана?»
+
+@@message{"faceFile":"","label":"Управляющий «Кантере»","voiceFile":"","target":"message"}
+	«К тому же дыра в программе нам
+	неудобна—— расписание номеров уже
+	установлено»
+
+@@message{"faceFile":"","label":"Управляющий «Кантере»","voiceFile":"","target":"message"}
+	«——Во всяком случае, мадам. Вернитесь в
+	гримёрку. Если слишком затрудните
+	нас……»
+
+@@message{"faceFile":"","label":"Управляющий «Кантере»","voiceFile":"","target":"message"}
+	«Ваш клуб может попасть в ещё большие
+	затруднения?»
+
+@@message{"label":"Настасья","voiceFile":"nastassja_0003.mp3","target":"message"}
+	«……! Эта…… свинья……! Подлец……»
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG03_22_01.png","y":-200,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	…………
+
+@@message{"target":"message"}
+	……Я точно невезучий. Мне так кажется.
+
+@@message{"target":"message"}
+	Каццо, стронцо! Функуло!! ……Я просто
+	хочу с ними разобраться……! А почему——
+	так!
+
+@@message{"target":"message"}
+	Куда бы я ни шёл, чёрт……!! Фак!!
+
+@@soundfade{"time":1500,"volume":0,"target":"zawa"}
+// →[divan02_06cantare07:]
+
+// END

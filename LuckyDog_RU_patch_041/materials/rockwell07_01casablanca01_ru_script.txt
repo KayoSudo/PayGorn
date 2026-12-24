@@ -1,0 +1,191 @@
+//シーンID[ rockwell07_01casablanca01 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;フェードアウト　時間経過・場面切り替え
+//;背景:ロックウェル/カサブランカ/カフェ（昼）
+// ▼BG：画像コマンド
+@@sound{"volume":0,"file":"BGM_bad20.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@image{"file":"02_06_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1500,"pattern":"amf03_slant02_rt.png"}
+//;SE:食事の音　男たち複数人数
+
+@@se{"playCount":0,"ambient":false,"id":"kacha","volume":0.4,"file":"SE_Kitchen_0019.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"kacha2","volume":0.45,"file":"SE_Kitchen_0017.mp3"}
+	Незнакомый человек увидит если,
+	заброшенный дом подумает ведь. Снаружи
+	смотря, конечно магазина внутри смотря
+
+@@message{"target":"message"}
+	— опустошён, местами разрушен так тот
+	магазин…
+
+@@message{"target":"message"}
+	Изначально, мотель и заправка
+	объединённый магазин был, того
+	Касабланки внутри магазина — магазина
+
+@@message{"target":"message"}
+	двери снесены и дыра ставшим так
+	внутри магазина.
+
+@@soundfade{"volume":0,"target":"kacha2"}
+@@soundfade{"volume":0,"target":"kacha"}
+//;麦と牛乳の粥
+@@message{"faceFile":"02_fa_baxy_bad2_3_0_1_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0906.mp3","target":"message"}
+	«Н, мот, му… О-о, бабка. Эта слона сперма будто, добавки»
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_0_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1295.mp3","target":"message"}
+	«…На вид чем, вкусно ведь это. А-а, Лилли. Мне тоже ещё стакан
+	не дашь»
+
+@@message{"faceFile":"64_50_fa_lily_0_0_0_0.png","label":"Лили","voiceFile":"lily_0006.mp3","target":"message"}
+	«…………»
+
+@@se{"playCount":0,"ambient":false,"id":"wan","volume":1,"file":"SE_Kitchen_0017.mp3"}
+//;SE:ベシャ　ベシャ！　～おかゆを２回、大盛り
+
+@@message{"target":"message"}
+	В том магазине, поздний завтрак
+	берущий это —
+
+@@soundfade{"volume":0,"target":"wan"}
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"Итан","voiceFile":"ethan_0185.mp3","target":"message"}
+	«…Эй, Мартин. Кофе завари принеси»
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1500}
+@@message{"faceFile":"12_fa_ethan_0_1_0_2.png","label":"Итан","voiceFile":"ethan_0186.mp3","target":"message"}
+	«— Не слышишь?»
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0160.mp3","target":"message"}
+	«Ы-мо? Мот, мугу…! Потому! Я Макс, ведь говорю! Ма только есть
+	ведь не, жестоко!»
+
+@@message{"target":"message"}
+	Пятнами полные столы играшечный
+	игрушечный стол будто выглядят
+	настолько — крупные мужчины тот стол
+
+@@message{"target":"message"}
+	окружили. Там внутри, самый невысокий
+	блондин мужчина,
+
+@@message{"target":"message"}
+	Джанкарло, сырых луковиц ломтиков и
+	пикулей с кукурузного хлеба кусок
+	«гацугацу» жуя, здоровье само силы в
+
+@@message{"target":"message"}
+	оно глотает, и снова, ест.
+
+@@message{"target":"message"}
+	Шумный обеденный стол, оживлённо и
+	грубо завтрака место было. Тот стол
+	окружившие четверо — Этого Роквелла
+
+@@message{"target":"message"}
+	гангстер, GD банды мужчины.
+
+@@message{"target":"message"}
+	Штаб сгоревший, почти все подчинённые
+	потерявшими GD банду. Её босс Итан и
+	оставшиеся подчинённые. Те, только
+
+@@message{"target":"message"}
+	четверо гангстеров же…
+
+@@message{"target":"message"}
+	На одного человека 5 центов, овсянка
+	добавки свободно кофе вместе завтрака,
+	этой заброшенный дом будто лавки
+
+@@message{"target":"message"}
+	столом беря, их для давнее спокойствие
+	время проводили, был.
+
+@@message{"target":"message"}
+	Этой лавки фирменное было, беспощадно
+	большой порции завтрак тоже, большого
+	побоища и ранений от восстановление в
+
+@@message{"target":"message"}
+	пути были мужчин аппетит перед,
+	аккуратно со стола исчезла…
+
+@@message{"target":"message"}
+	— Остальное. Подачу заставленный Макс,
+	босс Итана перед. И затем, Джана и
+	Бакши перед кофе наливает.
+
+@@se{"playCount":0,"ambient":false,"id":"cup","volume":0.4,"file":"SE_Kitchen_0002.mp3"}
+@@soundfade{"volume":0,"target":"cup"}
+//;SE:コーヒーの給仕
+
+@@message{"target":"message"}
+	Уже навсегда белый фарфор вернуться не
+	будет, пятнами полный кофейная чашка
+	ухватив —
+
+@@message{"target":"message"}
+	Молока не есть поэтому, вдоволь сахара
+	положил — горячий только бесспорно
+	кофе потягивая… босс Итан, тихо
+
+@@message{"target":"message"}
+	глубоко, вздохнул.
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"Итан","voiceFile":"ethan_0187.mp3","target":"message"}
+	«Мы GD тоже — наконец, только такое стало ведь»
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"Итан","voiceFile":"ethan_0188.mp3","target":"message"}
+	«Времена, CR:5 противопоставить может боевая сила была ведь,
+	но… Сейчас, вы только ведь»
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"Итан","voiceFile":"ethan_0189.mp3","target":"message"}
+	«Времена, CR:5 противопоставить может боевая сила была ведь,
+	но… Сейчас, вы только ведь»
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_0_0_0.png","label":"Макс","voiceFile":"max_0161.mp3","target":"message"}
+	«Макс ведь, Макс! Боссю»
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"Итан","voiceFile":"ethan_0190.mp3","target":"message"}
+	«…Ага. Этот внутри самый старичок тебя, забуду разве. Сейчас,
+	эти четверо GD банда, а —»
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_3_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0907.mp3","target":"message"}
+	«Болвана убрать смог, освежился ведь. Ну, солдаты разом
+	исчезли это неудобно ведь. Пулевого щита и члена пользователя
+	низший только один ведь»
+
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_0_0_0.png","label":"Макс","voiceFile":"max_0162.mp3","target":"message"}
+	«Эй. Тот один кто ведь. Эй. Эй»
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1296.mp3","target":"message"}
+	«Но… Итан. Роквелл в других якудза банд нет ведь? Тогда правда
+	голов мало даже, ничего»
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_5_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1297.mp3","target":"message"}
+	«Другие банды с войной не пока, на»
+
+@@message{"target":"message"}
+	«Другие банды с войной не пока, на»
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1298.mp3","target":"message"}
+	«И притом… солдаты пешки если сколько угодно есть ведь, в этой
+	депрессии Роквелле если. Тех кормить синоги, и деньги если
+	есть на»
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_5_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0908.mp3","target":"message"}
+	«И притом… солдаты пешки если сколько угодно есть ведь, этой
+	депрессии Роквелла если. Тех кормить синоги, и деньги если
+	есть на»
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"Итан","voiceFile":"ethan_0191.mp3","target":"message"}
+	«Сейчас то обе ни нет и пришёл. Ха-ха. — Так. Честно это из
+	как делаем же, старик»
+
+@@sestop{}
+// →[rockwell07_01casablanca02:]
+// END

@@ -1,0 +1,454 @@
+//シーンID[ rockwell05_03gdhq09 ]
+@@sound{"volume":1,"file":"BGM_bad19.mp3"}
+@@image{"file":"BG02_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+//;SE:バキン！　～デスクに刺さっていたナイフを引き抜く
+
+@@se{"playCount":0,"ambient":false,"id":"bakin","volume":1,"file":"SE_A1_07137.mp3"}
+
+@@message{"target":"message"}
+	イーサンは、自分の右手をデスクに打ち付けていたナ
+	イフを――
+	その右手の腕力だけで引き抜いて。
+
+@@soundfade{"volume":0,"target":"bakin"}
+@@message{"faceFile":"27_fa_dave_0_3_1_3_1_0.png","label":"デイヴ","voiceFile":"dave_0236.mp3","target":"message"}
+	「うっ！？　き、きさ――」
+
+@@message{"target":"message"}
+	アタマの薄いジジイのくせに――速い……！？
+	イーサンは、ピストルを向けたデイヴの引き金よりも
+	速く身をひるがえすと。
+
+//;SE:ヒュンヒュン　ナイフ回し
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"hun","volume":1,"file":"SE_Weapon_0023.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"hun2","volume":1,"file":"SE_Weapon_0023.mp3"}
+@@wait{"force":false,"time":250}
+@@message{"target":"message"}
+	さっきまで自分の血で汚れていたデスクの上に、子猫
+	のように襟首を捕まえたデイヴを叩きつけ――
+	そのピストルを持った手を、血まみれのナイフで、
+
+@@soundfade{"volume":0,"target":"hun"}
+@@soundfade{"volume":0,"target":"hun2"}
+//;SE:ダンッ！！　板にナイフを突き刺す　痛そうに
+@@se{"playCount":0,"ambient":false,"id":"dan","volume":1,"file":"SE_Action_0006.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"meat","volume":0.45,"file":"SE_RBSE_1322.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"blood","volume":0.5,"file":"SE_A5_13403.mp3"}
+@@image{"file":"damage_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@image{"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"27_fa_dave_0_7_1_3_1_1.png","label":"デイヴ","voiceFile":"dave_0237.mp3","target":"message"}
+	「グ！！　ギ、ッぁあああ！！　ャ、あーッ！！」
+
+@@message{"target":"message"}
+	デイヴの絶叫が煙臭くなってきた空気を震わせる。
+	……デイヴの右手は、血まみれのデスクに――
+	さっきのナイフで、今度は自分が縫い付けられていた。
+
+@@soundfade{"volume":0,"target":"dan"}
+@@soundfade{"volume":0,"target":"meat"}
+@@soundfade{"volume":0,"target":"blood"}
+@@message{"faceFile":"12_fa_ethan_0_1_0_2.png","label":"イーサン","voiceFile":"ethan_0140.mp3","target":"message"}
+	「……ふん――」
+
+@@message{"faceFile":"27_fa_dave_0_5_1_4_1_1.png","label":"デイヴ","voiceFile":"dave_0238.mp3","target":"message"}
+	「く……！　い、痛ええ……！！
+	　た……たのむ！　待て、待て！
+	　まって、待ってくれ！　たのむ！」
+
+@@message{"target":"message"}
+	――気づくと。
+	ケリは、ついてしまっていた。
+	部屋の中で、立って動いているのは３人だけ。
+
+@@message{"target":"message"}
+	この俺と、バクシーと。
+	そして、右手は血まみれだが表情ひとつ変えていない
+	イーサンの野郎、この三人だけだった。
+
+//;↓ニヤニヤ
+@@message{"faceFile":"02_fa_baxy_bad2_3_8_2_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0711.mp3","target":"message"}
+	「おー。おやじ、ピンピンしてんじゃーん。
+	　――おい、ジャンよう。
+	　このおハゲに、なんかハナシがあったんだろ？」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0141.mp3","target":"message"}
+	「……。おまえ、ジャン……。なぜ――」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_1_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1086.mp3","target":"message"}
+	「……！　ケッ、クッソくだらねえ。
+	　なにがＧＤの、ギャングのボスだよ！
+	　こんなクソッタレに――」
+
+@@message{"faceFile":"27_fa_dave_0_4_1_4_1_1.png","label":"デイヴ","voiceFile":"dave_0239.mp3","target":"message"}
+	「う、うう……！　た、たのむ……！
+	　聞いてくれ、ハナシを――
+	　これにはワケが……！！」
+
+//;SE:デスクを蹴飛ばす
+@@se{"playCount":0,"ambient":false,"id":"kick","volume":1,"file":"SE_Weapon_0013.mp3"}
+@@image{"file":"damage_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@image{"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"27_fa_dave_0_7_1_4_1_1.png","label":"デイヴ","voiceFile":"dave_0240.mp3","target":"message"}
+	「ぐあ！　あああ、痛いぃいい……！」
+
+@@soundfade{"volume":0,"target":"kick"}
+@@message{"faceFile":"01_fa_gian_bad1_1_5_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1087.mp3","target":"message"}
+	「こんなカスみてえな野郎にきっちりハメられやがっ
+	　て……！
+	　なにがレッドスカルだ、なにが氷のイーサンだ！」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0142.mp3","target":"message"}
+	「――…………」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_4_3_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1088.mp3","target":"message"}
+	「なんとか言えよ！　この……くそっ、くそ！」
+
+@@message{"target":"message"}
+	……チクショウ！！
+
+@@message{"target":"message"}
+	……俺は、もしこのジジイがまだ生きていたら。
+	……文句を言って、ぶん殴ってやろうと――
+	……とにかく、タダでは済まさねえと思っていた。
+
+@@message{"target":"message"}
+	……だが――クソッ、なんて言えばいい！？
+
+@@message{"faceFile":"01_fa_gian_bad1_1_8_3_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1089.mp3","target":"message"}
+	「なんとか言え、ってんだ！　この……くそじじい！！」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0143.mp3","target":"message"}
+	「……俺は――　……それより、おまえ、なぜ……」
+
+@@message{"faceFile":"27_fa_dave_0_5_1_4_1_1.png","label":"デイヴ","voiceFile":"dave_0241.mp3","target":"message"}
+	「うう、う……！　たのむ、これを抜いてくれ！
+	　たのむ、俺は騙されてたんだ……！
+	　みんな話す！　実は捜査局のやつが――」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_8_1_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1090.mp3","target":"message"}
+	「うるせえ！！」
+
+//;SE:テーブル蹴飛ばす
+@@se{"playCount":0,"ambient":false,"id":"kick2","volume":1,"file":"SE_A5_04108.mp3"}
+@@image{"file":"damage_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@image{"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"27_fa_dave_0_7_1_4_1_1.png","label":"デイヴ","voiceFile":"dave_0242.mp3","target":"message"}
+	「ぐぎ！！　ぃい、痛えええ！！」
+
+@@soundfade{"volume":0,"target":"kick2"}
+//;SE:火事　近い
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":true,"id":"fire","volume":0,"file":"SE_Ambient_0025.mp3"}
+@@soundfade{"time":1500,"volume":0.65,"target":"fire"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	――そんな俺の横で。
+	嵐を嗅ぎつけた狼のように、天井の方に鼻先を向けて
+	いたバクシーが……俺の肩にポンと手をおいた。
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_3_4_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0712.mp3","target":"message"}
+	「――そんなことより聞いてくれよ、オイ。
+	　派手にやりすぎたぜ。
+	　もう、ドアの向こうまで火事の火が来てらあ」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_1_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1091.mp3","target":"message"}
+	「……ッ！　クソ、カッツォ！！
+	　――先にずらかるか」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_7_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0713.mp3","target":"message"}
+	「ごめんね。さっきね、非常階段。ふっ飛ばしたね」
+
+@@soundfade{"time":1000,"volume":0.9,"target":"fire"}
+	そんなハナシをしている間にも――
+	ズタボロに破れたドアの間から、どす黒い火事の煙が
+	火の粉をまきながら部屋に流れ込んできていた。
+
+@@message{"target":"message"}
+	俺は、コロンビの血と脳漿が花を咲かせていた窓のほ
+	うへ向かい――下を見る。……ここは、４階――
+
+@@message{"target":"message"}
+	……こっち側の下は、運河か？
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0714.mp3","target":"message"}
+	「うわあい。後ろは大火事、前は大洪水。
+	　――これ、なーんだ？」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_5_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1092.mp3","target":"message"}
+	「俺たちの有様だろ」
+
+@@se{"playCount":0,"ambient":false,"id":"siri","volume":1,"file":"SE_Action_0009.mp3"}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"glass","volume":1,"file":"SE_Action_0004.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	俺は言い捨て、今度こそ弾切れのピストルの尻で
+	窓ガラスを叩き割った。
+
+//;SE:ガラスを割る。
+
+@@soundfade{"volume":0,"target":"siri"}
+@@soundfade{"volume":0,"target":"glass"}
+	途端に、火災の熱と煙が破れた窓に出口を見つけ――
+	窓に、そこが煙突のように熱い黒煙が押し寄せる。
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_2_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0715.mp3","target":"message"}
+	「ゲホッ！　やべえ、煙もろに吸うと喉が焼けるぜ。
+	　――その下は運河だべ？
+	　てか、今のシーズン水が来てたっけな」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1093.mp3","target":"message"}
+	「……水っぽいものは見えてるな――
+	　もう行くしかねえだろ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0716.mp3","target":"message"}
+	「じゃあどうする。じゃんけんで順番決める？」
+
+@@message{"faceFile":"12_fa_ethan_0_2_0_2.png","label":"イーサン","voiceFile":"ethan_0144.mp3","target":"message"}
+	「――俺が先に行く。
+	　水の音がしたら、お前たちも来い」
+
+//;あっ:またハゲって言っちゃった
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_7_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0717.mp3","target":"message"}
+	「さっすがおやじ、アタマがクールだじぇ。
+	　……あっ」
+
+//;SE:火事の炎
+
+@@image{"file":"BG02_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":1,"target":"fire"}
+@@image{"file":"BG02_15_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":2000}
+	もう、その時には――
+	天井を伝うようにして燃え広がってきていた火災が、
+	このオフィスの中にまで赤黒い炎の舌を伸ばしていた。
+
+@@message{"target":"message"}
+	その熱波と黒煙が、破れた窓から外の青空へと突進し
+	て溢れだしてゆく。
+	その息の詰まる熱と奔流の中に、
+
+@@message{"faceFile":"12_fa_ethan_0_2_0_2.png","label":"イーサン","voiceFile":"ethan_0145.mp3","target":"message"}
+	「お前たちも急げ！」
+
+@@se{"playCount":0,"ambient":false,"id":"bun","volume":1,"file":"SE_Weapon_0025_low.mp3"}
+	イーサンはその大きな身体に似合わない素早さで、窓
+	枠に手をかけ、そのまま――
+	虚空に、飛んだ。一瞬でその姿は見えなくなる。
+
+@@soundfade{"volume":0,"target":"bun"}
+@@message{"faceFile":"01_fa_gian_bad1_1_3_2_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1094.mp3","target":"message"}
+	「……！！　ホントに飛びやがった――」
+
+@@message{"target":"message"}
+	一瞬後、
+
+//;SE:着水　遠くの大きめ
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"water","volume":0.3,"file":"SE_B9_07106.mp3"}
+@@wait{"force":false,"time":1000}
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_2_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0718.mp3","target":"message"}
+	「ゲホ、ゲホッ！
+	　……ドブ川におやじ飛び込む水の音したべ？
+	　いま」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_5_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1095.mp3","target":"message"}
+	「ああ、いくぜ！」
+
+@@soundfade{"volume":0,"target":"water"}
+	俺が窓枠に手をかけたとき。
+	テーブルに打ち付けられていたデイヴが、部屋を舐め
+	る火炎に悲鳴をあげる。
+
+@@message{"faceFile":"27_fa_dave_0_7_1_4_1_1.png","label":"デイヴ","voiceFile":"dave_0243.mp3","target":"message"}
+	「う、うあああ……！！　い、いやだ！！
+	　たのむ、たすけて……！
+	　こいつを抜いてくれ、たのむ……！！」
+
+@@message{"target":"message"}
+	……やかましい。
+	だが、そのおかげで俺は、さっきお役立ちだった例の
+	レバーの存在を思い出し、
+
+//;SE:足音　レバー
+
+@@se{"playCount":0,"ambient":false,"id":"reba","volume":1,"file":"SE_Weapon_0019.mp3"}
+	炎の下を這うようにして、俺は熱くなっていたレバー
+	を握って、また戻ってくる。
+	その俺にデイヴはしつこく、
+
+@@message{"faceFile":"27_fa_dave_0_7_1_4_1_1.png","label":"デイヴ","voiceFile":"dave_0244.mp3","target":"message"}
+	「たのむ！　ラッキードッグ、たのむよお……！！
+	　俺も、連れてって……こいつを外してくれ！」
+
+@@soundfade{"volume":0,"target":"reba"}
+	デイヴは、左手でナイフの柄をつかんで抜こうともが
+	くが……イーサンの鬼神の如き怪力で打ち付けられた
+	それは、右手を貫いたままびくともしない。
+
+@@message{"faceFile":"27_fa_dave_0_4_1_4_1_1.png","label":"デイヴ","voiceFile":"dave_0245.mp3","target":"message"}
+	「たのむ、たのむ！　死にたくねえんだ……！」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_6_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1096.mp3","target":"message"}
+	「知るか」
+
+@@message{"target":"message"}
+	俺が熱い煙の奔流の中、吐き捨てると――
+	バクシーは、そういう鳥のように笑って。
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_2_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0719.mp3","target":"message"}
+	「おー。いいねえイイねえ。今のカオ。
+	　ぐっと来たわー」
+
+@@message{"faceFile":"27_fa_dave_0_5_1_4_1_1.png","label":"デイヴ","voiceFile":"dave_0246.mp3","target":"message"}
+	「う、うう……バクシー、たのむ……！！
+	　俺たちは……ＧＤの仲間じゃねえか！！
+	　たのむ……たのむよぉ……！」
+
+@@message{"target":"message"}
+	その声に、バクシーはまた笑うと。
+
+//;SE:ダン！　テーブルにナイフを刺す
+
+@@se{"playCount":0,"ambient":false,"id":"dan2","volume":1,"file":"SE_Action_0006.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	バクシーは、死体に刺さっていたナイフを引きぬき、
+	それをデイヴの目の前に、テーブルに突き刺す。
+	ヒッ、と声を漏らしたデイヴに――
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0720.mp3","target":"message"}
+	「――昔のお仲間のよしみだ。
+	　やさしいだろォお、俺はよお？」
+
+@@soundfade{"volume":0,"target":"dan2"}
+@@message{"faceFile":"27_fa_dave_0_3_1_4_1_1.png","label":"デイヴ","voiceFile":"dave_0247.mp3","target":"message"}
+	「う、う……？　な、な――」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0721.mp3","target":"message"}
+	「逃げたきゃ、そいつでてめえの腕切りな。
+	　――ヒジのところは他よりやーらけーから。
+	　意外と切りやすいんだぜ」
+
+@@message{"faceFile":"27_fa_dave_0_4_1_4_1_1.png","label":"デイヴ","voiceFile":"dave_0248.mp3","target":"message"}
+	「……な……！　そ、そんな……無理……！」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_5_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1097.mp3","target":"message"}
+	「遊んでんじゃねぇ。さっさと行くぞ！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0722.mp3","target":"message"}
+	「すまんかった」
+
+@@message{"target":"message"}
+	俺は、バクシーのブーツを蹴飛ばし――
+	そして、黒煙が噴き出している窓に手と、足を。
+	……４階。さすがに、ブルっとくる高さだ。
+
+@@message{"faceFile":"01_fa_gian_bad1_1_4_3_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1098.mp3","target":"message"}
+	「クッソぉ……！！　ッ！！」
+
+@@soundfade{"volume":0,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"bun2","volume":1,"file":"SE_LF_0015.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"fire"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf06_uni03_lt.png"}
+	――俺は、下の方でキラキラしている水面にめがけ、
+	足を蹴って……宙に飛んだ。
+	……タマが、ヒュウっとくる落下――
+
+@@message{"target":"message"}
+	……ヤバイ、護岸のコンクリが見える……！
+	……水面は――
+	……いや、待て――
+
+@@message{"target":"message"}
+	……しまった。忘れてた。
+
+@@message{"target":"message"}
+	……俺、泳げねえんだった…………
+
+@@soundfade{"volume":0,"target":"bun2"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"water2","volume":1,"file":"SE_B9_07106.mp3"}
+@@wait{"force":false,"time":2000}
+//;演出　水面から水底へ　真っ暗に
+//;SE:水音　どぼーん　大きめ
+@@soundfade{"time":1000,"volume":0,"target":"water2"}
+@@message{"label":"バクシー","voiceFile":"baxy_0723.mp3","target":"message"}
+	「ヒャフーーーイ！！」
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"water3","volume":1,"file":"SE_B9_07106.mp3"}
+@@wait{"force":false,"time":2000}
+@@soundfade{"time":1000,"volume":0,"target":"water3"}
+@@wait{"force":false,"time":2500}
+//;演出　少し遅らせて　ドボーン
+//;画面切り替え
+//;背景:ロックウェル/GD本部/イーサンの部屋（昼、火災）
+// ▼BG：画像コマンド
+@@image{"file":"BG02_15_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal05_nlp.png"}
+@@se{"playCount":0,"ambient":true,"id":"fire3","volume":0,"file":"SE_Ambient_0025.mp3"}
+@@soundfade{"time":500,"volume":1,"target":"fire3"}
+@@message{"faceFile":"27_fa_dave_0_5_1_4_1_1.png","label":"デイヴ","voiceFile":"dave_0249.mp3","target":"message"}
+	「ひ、ひいい！　う、ウウッ……！！」
+
+@@message{"target":"message"}
+	デイヴは、やっとのことで目の前に刺さっていた
+	肉切りナイフを左手で抜き……
+	ブルブル震える手で、その刃を…………
+
+//;↓逆切れからの、哀れっぽい悲鳴でラストお願いいたします
+@@message{"faceFile":"27_fa_dave_0_7_1_4_1_1.png","label":"デイヴ","voiceFile":"dave_0250.mp3","target":"message"}
+	「あ、うあああ！
+	　畜生、出来るわけねえだろ！！
+	　……た、たすけ、助けてェええ――」
+
+@@soundfade{"time":1000,"volume":0,"target":"fire3"}
+@@se{"playCount":0,"ambient":false,"id":"fire4","volume":1,"file":"SE_Ambient_0036.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"misi2","volume":1,"file":"SE_A5_07227.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"misi","volume":1,"file":"SE_A5_07226.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"frame.png"}
+@@soundfade{"time":1000,"volume":0,"target":"misi2"}
+@@soundfade{"time":1000,"volume":0,"target":"misi"}
+@@se{"playCount":0,"ambient":false,"id":"fire5","volume":1,"file":"SE_Ambient_0037.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"houkai3","volume":1,"file":"SE_Vehicle_0025.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"houkai2","volume":1,"file":"SE_A5_07219_short.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"houkai","volume":1,"file":"SE_A5_07220_b.mp3"}
+@@wait{"force":false,"time":2000}
+//;画面　火炎演出　バリバリ　ガラガラ崩壊
+//;暗転
+//;デイブ死亡
+//;このシーン　ここまでです
+//;次のシーン　ジャンとイーサンの肉体言語　へ
+// →[rockwell05_04canal01:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@soundfade{"time":1000,"volume":0,"target":"fire4"}
+@@soundfade{"time":1000,"volume":0,"target":"fire5"}
+@@soundfade{"time":1000,"volume":0,"target":"houkai3"}
+@@soundfade{"time":1000,"volume":0,"target":"houkai2"}
+@@soundfade{"time":1000,"volume":0,"target":"houkai"}
+@@wait{"force":false,"time":1000}
+@@wait{"force":false,"time":3000}
+@@sestop{}
+// END

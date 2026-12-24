@@ -1,0 +1,204 @@
+//シーンID[ rockwell05_03gdhq03 ]
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@wait{"time":1000,"force":false}
+//;背景:ロックウェル/運河付近
+
+@@image{"y":-14,"file":"BG02_11_03.png","target":"back","flipX":false}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf02_horizontal02_blow.png","reverse":false}
+@@wait{"time":500,"force":false}
+@@message{"target":"message"}
+	ＧＤ本部のビル、その前には――
+	シカゴから駆けつけたマフィアたちの乗ってきた車、
+	そしてトラックが何台も停められていた。
+
+@@message{"target":"message"}
+	入り口の周りには、ここを制圧したマフィアたちが
+	隠す気もなく、マシンガンや散弾銃を手にして――
+	彼らはもう勝ったつもりでいた。
+
+@@message{"target":"message"}
+	だが、そこに。
+
+//;SE:走ってくるトラック
+@@se{"ambient":false,"playCount":0,"volume":0.65,"file":"SE_Vehicle_0037.mp3","id":"tra"}
+@@message{"faceFile":"","target":"message","label":"シカゴマフィア16","voiceFile":""}
+	「ん？　なんだ、あのトラック」
+
+@@message{"faceFile":"","target":"message","label":"シカゴマフィア17","voiceFile":""}
+	「向こう行ってた連中が戻ってきたか。
+	　どっちだろうな？
+	　バクシーだったか、あとは――」
+
+@@message{"faceFile":"","target":"message","label":"デイヴの部下２","voiceFile":""}
+	「ラッキードッグを探しに行ってた部隊か？
+	　……いや、違うぞ。
+	　なんだ、あのトラック……」
+
+@@message{"faceFile":"","target":"message","label":"シカゴマフィア16","voiceFile":""}
+	「ボロボロじゃねえか、あのトラック。
+	　なんだ……？
+	　……！　おい、停まれ！　おい！！」
+
+@@message{"faceFile":"","target":"message","label":"シカゴマフィア17","voiceFile":""}
+	「やべえ、突っ込んで……」
+
+@@message{"faceFile":"","target":"message","label":"デイヴの部下２","voiceFile":""}
+	「撃て、撃っちまえ！！」
+
+@@message{"target":"message"}
+	――突っ込んでくる、ズタボロのトラック。
+	そこに銃口が向けられるが。
+
+@@message{"faceFile":"01_fa_gian_bad1_1_6_6_1_0_0_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_1062.mp3"}
+	「遅え。――やっちまえ！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_10_5_1_0_0_0_0.png","target":"message","label":"バクシー","voiceFile":"baxy_0682.mp3"}
+	「ファァーーーック！　いっぱああああつ！！」
+
+//;SE:ショットガン
+//;6→5
+
+@@sound{"file":"BGM_bad02.mp3","volume":1}
+@@colorflush{"preTime":50,"time":10,"postTime":50,"color":4127195135}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_elephantgun.mp3","id":"shot"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@wait{"time":250,"force":false}
+@@message{"target":"message"}
+	トラックの上で、バクシーのショットガンが火を噴く。
+	――轟音と、龍の吐く炎のような爆炎。
+	そして放たれた鹿撃ち弾の散弾は、
+
+@@soundfade{"target":"shot","volume":0}
+//;SE:車に命中　一発スクラップ
+
+@@se{"ambient":false,"playCount":0,"volume":0.75,"file":"SE_Vehicle_0025.mp3","id":"crash"}
+	前に立っていたヤクザごと、セダンのフロントをグシャ
+	グシャに叩き潰して車体を横転させる。
+	ようやく、マフィアどもが撃ちだした――
+
+@@soundfade{"target":"crash","volume":0}
+//;SE:マシンガン　連打
+//;SE:跳弾　トラックに当たる　タイヤの悲鳴
+@@se{"ambient":false,"playCount":0,"volume":0.4,"file":"SE_Weapon_0036.mp3","id":"machi"}
+@@wait{"time":250,"force":false}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Weapon_0047.mp3","id":"chou"}
+@@wait{"time":150,"force":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Weapon_0047.mp3","id":"chou3"}
+@@wait{"time":150,"force":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Weapon_0046.mp3","id":"chou2"}
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_2_0_0.png","target":"message","label":"マックス","voiceFile":"max_0136.mp3"}
+	「う、うわわ！？　タイヤがああ！？」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_5_0_3_0_0_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_1063.mp3"}
+	「止まるな！　そのままいけえ！！」
+
+@@soundfade{"target":"machi","volume":0}
+@@soundfade{"target":"chou","volume":0}
+@@soundfade{"target":"chou3","volume":0}
+@@soundfade{"target":"chou2","volume":0}
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_2_0_0.png","target":"message","label":"マックス","voiceFile":"max_0137.mp3"}
+	「え、え！？　でも、この先ビル……！
+	　あ、あああ！　ぶ、ブレーキがああ！？
+	　スコッ、スコって――踏んでもきかねえ……！」
+
+@@message{"target":"message"}
+	あっぱれなことに、フロントタイヤが片方破裂したト
+	ラックをマックスは立て直し、走らせ――
+	どうやら、ブレーキのホースも破裂している。
+
+@@message{"target":"message"}
+	ブレーキがイカれ、減速できなくなったトラック。
+	――ぐんぐん、茶色いビルが目の前に迫る。
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_10_1_1_0_0_0_0.png","target":"message","label":"バクシー","voiceFile":"baxy_0683.mp3"}
+	「うぉおおオン！
+	　コニーアイランドのジェットコースター、メじゃね
+	　えぞ！　乗ったことねえけど」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_6_0_1_0_0_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_1064.mp3"}
+	「ハッ！　今度連れてってやるよ！
+	　――生きてたら、な！！」
+
+//;SE:マシンガン
+@@se{"ambient":false,"playCount":0,"volume":0.4,"file":"SE_Weapon_0036.mp3","id":"machi2"}
+@@message{"faceFile":"","target":"message","label":"シカゴマフィア17","voiceFile":""}
+	「く、くそお！　とまれええ！！」
+
+@@message{"faceFile":"","target":"message","label":"デイヴの部下２","voiceFile":""}
+	「あ、あぶねえ、突っ込んでくる！」
+
+@@soundfade{"target":"machi2","volume":0}
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_2_0_0.png","target":"message","label":"マックス","voiceFile":"max_0138.mp3"}
+	「ひっ、びえええ！？
+	　神さまっ！！　こええええええ！！」
+
+@@soundfade{"target":"tra","volume":0}
+//;SE:トラック、クラッシュ
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Vehicle_0026.mp3","id":"crash2"}
+@@soundfade{"volume":0,"target":"crash2","time":1000}
+@@screeneffect{"y":25,"type":"shake2small","time":250,"x":25}
+	マックスのトラックは、道を塞ぐように停められてい
+	たヤクザのセダンにぶち当て、すさまじい衝撃と轟音
+	をひびかせ、横転しそうになりながら――
+
+@@message{"target":"message"}
+	俺とバクシーは、その衝撃で振り落とされそうになる
+	のを必死にしがみついて、耐え……
+	そして。
+
+@@message{"faceFile":"01_fa_gian_bad1_1_5_0_3_0_0_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_1065.mp3"}
+	「マックス、バクシー、飛び降りろ！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_1_0_0_0_0.png","target":"message","label":"バクシー","voiceFile":"baxy_0684.mp3"}
+	「おう！　ハハァ、こえええーーー！」
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_2_0_0.png","target":"message","label":"マックス","voiceFile":"max_0139.mp3"}
+	「むちゃくちゃだ！
+	　てめえええ！　あとでおぼえてろ！」
+
+@@layervisible{"id":"message","visible":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Vehicle_0021.mp3","id":"door"}
+@@wait{"time":500,"force":false}
+@@soundfade{"target":"door","volume":0}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Vehicle_0021.mp3","id":"door2"}
+@@wait{"time":500,"force":false}
+@@soundfade{"target":"door2","volume":0}
+//;SE:車のドア　ガタガタ揺する
+//;開かねえや＝あかねえや
+//;壊けた＝こわけた:方言
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_1_0_0.png","target":"message","label":"マックス","voiceFile":"max_0140.mp3"}
+	「……あ。ドアが。開かねえや。壊けた。
+	　うん」
+
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_2_0_0.png","target":"message","label":"マックス","voiceFile":"max_0141.mp3"}
+	「いやだあああ！　死にたくねえええぇぇぇぇ！！」
+
+@@message{"target":"message"}
+	俺とバクシーは、ビルの入り口めがけて突っ込んでゆく、
+	ブレーキの壊れたトラックから――
+	衝突で速度の落ちていたトラックから飛び降りる。
+
+@@sestop{}
+//;SE:着地、ダメージのあるショック
+//;流用:殴られる声
+//;SE:ゴロゴロ　転がる　殴られる感じ
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Action_0021.mp3","id":"down2"}
+@@image{"y":-14,"file":"gradation_01_rev.png","target":"EFF1","flipX":false}
+@@alphafade{"time":150,"systemAreaVisible":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_A5_10317.mp3","id":"down"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	俺は、アスファルトの上を転がって――
+	その俺の目に……
+	マックスの乗る、ジャガーノートのトラックが。
+
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_2_0_0.png","target":"message","label":"マックス","voiceFile":"max_0142.mp3"}
+	「おがあぢゃああああああん……！！」
+
+@@soundfade{"target":"down","volume":0}
+@@soundfade{"target":"down2","volume":0}
+// →[rockwell05_03gdhq04:]
+// END

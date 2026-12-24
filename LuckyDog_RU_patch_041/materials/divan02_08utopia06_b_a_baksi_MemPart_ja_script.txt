@@ -1,0 +1,86 @@
+//回想パート
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;ジャンの視点へ
+//;ゆっくり目を覚ましかけるジャン
+//;EV▽▽▽bad_ev049
+@@sound{"volume":0,"file":"BGM_bad17.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@image{"file":"bad_ev049_divan02_08utopia06_b_a_baksi_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical01_vrt.png"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	……自分が、小さないびきをしたのに、気づく。
+	……いけねえ、寝ちまったか――
+	……まだ安全かどうかもハッキリしねえ場所で――
+
+@@message{"target":"message"}
+	……起きなきゃ。
+	……そうだ、銃を掃除して、弾を――
+	……俺はアタマの中でもがくが、身体は動かない。
+
+@@message{"target":"message"}
+	俺は自分が寝息を立ててるのに気づく。
+	……ちくしょう、起きねえな俺。
+	……大丈夫か。なんで、こんなに安心しきってんだ？
+
+@@message{"target":"message"}
+	……どんな酒よりもチョコレートよりも、甘い眠気。
+	……俺はその中に沈みながら。
+	ふと、呼吸している鼻と、舌に……何かを感じる。
+
+@@message{"target":"message"}
+	……革に染み込ませたオイルの臭い、火薬の臭い。
+	……そこに――乾いたジーンズのような、汗の匂い。
+	この匂いの中で、俺はガキみたいに安心して……いた。
+
+//;SE:銃を分解
+
+@@message{"target":"message"}
+	……ん…………
+
+@@message{"target":"message"}
+	ボンヤリした、俺の視野の片隅で――
+	バクシーが背中を丸めて、何か手元に集中しているの
+	が見える。……ああ、俺の銃を掃除している、こいつ。
+
+@@message{"target":"message"}
+	……ヒマなのか、この野郎。ハハ……余計なこと。
+
+@@image{"file":"bad_ev049_divan02_08utopia06_b_a_baksi_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	ああ、そうだ、この匂いはあの野郎の、バクシーの……。
+	――クソ。
+	なんで、俺はこんなに安心してんだ……
+
+//;演出　ジャン、眠りに　フェードアウト
+//;SE:銃の分解、清掃
+
+@@image{"file":"bad_ev049_divan02_08utopia06_b_a_baksi_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;EVここまで▲▲▲
+
+
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

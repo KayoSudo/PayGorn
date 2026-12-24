@@ -1,0 +1,280 @@
+//シーンID[ as03_giulio_013 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;ＣＲ：５本部　幽閉状態にあるベルナルドとそのチーム
+//;背景は　ＣＲ：５本部の外観から？　その場合　日中から
+//;背景　ＣＲ：５本部　ベルナルドの電話部屋　あるいは会議室
+//;演出　～いつもの電話のベル、作業音は無し
+
+@@image{"y":-14,"file":"BG10_01_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@sound{"file":"BGM_03.mp3","volume":1}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG10_06_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"target":"message"}
+	ＣＲ：５本部、最奥部にあるひとつの施設。
+	複数の電話回線が引かれ、それに対応した電話機、
+	様々の電気機材が置かれた、その部屋――
+
+@@message{"target":"message"}
+	電線と電気の玉座、筆頭幹部ベルナルドの執務室。
+	普段なら昼夜を問わず電話のベルが鳴り響き、何人も
+	の部下たち、そしてベルナルドがそれに対応する部屋。
+
+@@message{"target":"message"}
+	ＣＲ：５の司令室に当たり、その空間は――
+	しん、と静まり返って、いた。
+	禁煙の部屋に、電線と被覆ゴムの匂いが満ちる中。
+
+//;SE:電話のベル　４回ほど　とる
+
+@@se{"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"id":"Juwaki1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki1"}
+	ひとつの電話機が、鳴った。
+	それをとった部下は、手短に話し――
+	メモをしたボードを持ち、玉座の方へ。
+
+//;↓普通の部下はコマンダンテではなく、隊長・副隊長で
+@@message{"faceFile":"","label":"ベルナルドの部下","voiceFile":"","target":"message"}
+	「――隊長。市街の副隊長からです。
+	　警察署の拘置室で、ベレット氏と合流。
+	　弁護人としてそのまま付き添う、そうです」
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0801.mp3","target":"message"}
+	「わかった。……本部が盗聴されていることはわかっ
+	　ているだろうから、大したことは言わなかっただろ
+	　うが――」
+
+@@message{"faceFile":"","label":"ベルナルドの部下","voiceFile":"","target":"message"}
+	「はい。それでも……
+	　捕まったマヌケは自分だけ、おまけにバイクは盗ま
+	　れた、とベレット氏から伺ったそうです」
+
+@@message{"target":"message"}
+	その報告に……
+	デスクの上で、ベルナルドは両の肘をつき組んだ手の
+	中に額を埋め――ため息のような、安堵の声を漏らす。
+
+@@message{"faceFile":"03_fa_bernardo_4_1_2_3_1_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0802.mp3","target":"message"}
+	「……彼が、逃してくれた……のか。
+	　ベレット氏には臨時ボーナスを差し上げたい気分だよ。
+	　あとは……」
+
+@@message{"faceFile":"03_fa_bernardo_4_1_0_4_4_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0803.mp3","target":"message"}
+	「ジャンとジュリオが、無事だといいが。
+	　……くそ。まさか、ウチが――留守を預かる俺が。
+	　捜査局の三下ごときに籠城するハメになるとはな」
+
+@@message{"faceFile":"","label":"ベルナルドの部下Ｂ","voiceFile":"","target":"message"}
+	「アレッサンドロ顧問からは、未だ連絡はありません。
+	　ここに到着したなら、外で待ち構えているサツの連
+	　中と騒ぎになるはずですが、それも……」
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0804.mp3","target":"message"}
+	「……親父殿が、そうあっさりやられるとは思えん。
+	　おそらく、どこかで官憲に押さえられたか。
+	　何らかの連絡があるといいんだが」
+
+@@message{"faceFile":"","label":"ベルナルドの部下","voiceFile":"","target":"message"}
+	「……カポ、ジャンカルロたちは――
+	　ここに、電話をしてくるでしょうか？
+	　せっかく安全な場所に逃げても……」
+
+@@message{"faceFile":"","label":"ベルナルドの部下","voiceFile":"","target":"message"}
+	「盗聴され、場所が割れてしまっては……」
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_1_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0805.mp3","target":"message"}
+	「ふたりとも、そこまでウカツではないと思う、が。
+	　……ジャンたちの安全を確認したいのも確かだ。
+	　ああ――」
+
+@@se{"id":"SUWARU_1","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"SUWARU_1"}
+	ベルナルドは、眼鏡を外すと……
+	椅子に深く沈み、その顔に大きな手を置き目を塞ぐ。
+	そして、無駄な話をするぞ、という口調で。
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_3_1_0_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0806.mp3","target":"message"}
+	「いつか……そのうち――
+	　手軽に持ち運びできる無線電話が発明されたら、
+	　こんな心配は……」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_0_2_0_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0807.mp3","target":"message"}
+	「まあ、それも盗聴されるようになってしまう、かな
+	　――」
+
+@@message{"target":"message"}
+	ベルナルドが言葉を切ると、部屋の中に重い沈黙。
+	その空気の中……
+	部下の一人がまだ熱いコーヒーをカップに注ぎ、
+
+@@message{"target":"message"}
+	それを隊長の前のデスクに滑らせ、言った。
+
+@@message{"faceFile":"","label":"ベルナルドの部下Ｂ","voiceFile":"","target":"message"}
+	「今回の相手は……捜査局だけ、でしょうか？」
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0808.mp3","target":"message"}
+	「いや、それはないだろう。
+	　……ベレット氏によれば、デイバン港でジャンたち
+	　を襲撃したのはポリスじゃない」
+
+@@message{"faceFile":"03_fa_bernardo_1_1_2_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0809.mp3","target":"message"}
+	「何者かが、捜査局を抱き込んで俺たちＣＲ：５とボ
+	　ンドーネ家を潰そうと、している。
+	　……あやうく、両方ともしてやられそうに――」
+
+@@message{"target":"message"}
+	そこまで言って、ベルナルドは……
+	自分の言葉、自分の考えの中に何かの不備が、ミスが
+	隠れているのに気づいて、口をつぐむ。
+
+@@message{"target":"message"}
+	……今回の敵は、それなりの権力を持った連中だ。
+	……少なくともＧＤギャングのやり口じゃない。
+	……連合の敵対勢力なら、もっと陰湿なやり方をする。
+
+@@message{"target":"message"}
+	……今回の相手は――用意がいいくせに、どこか――
+	……そう。穴がある、というかヌケている。
+	……まあ、そのマヌケに籠城させられているわけだが。
+
+//;SE:電話のベル
+
+@@se{"id":"Phone_Bell2","volume":1,"file":"SE_Electric_0013.mp3","ambient":true,"playCount":0}
+@@image{"y":-14,"file":"BG10_06_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+	そこに。また別の電話機が鳴った。
+	市街の、一般回線からかかってくる電話機の群れの、
+	ひとつが鳴り続けて――男たちの視線を集めた。
+
+//;SE:受話器を取る
+
+@@soundfade{"time":250,"volume":0,"target":"Phone_Bell2"}
+@@se{"id":"Juwaki2","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_06_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki2"}
+	部下の一人がそれを取ると。数言、話してから。
+
+@@message{"faceFile":"","label":"ベルナルドの部下","voiceFile":"","target":"message"}
+	「……隊長。――掃除屋、です」
+
+@@message{"faceFile":"03_fa_bernardo_3_1_1_1_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0810.mp3","target":"message"}
+	「なに？　ラグトリフだと……」
+
+@@message{"target":"message"}
+	掃除屋。ラグトリフ。
+	清掃会社を経営しつつ、ＣＲ：５の“掃除”を一手に
+	引き受ける男だ。
+
+@@message{"target":"message"}
+	……ラグトリフは、ここが包囲されて堂々と全回線が
+	盗聴されていることは知っているだろうか？
+	数秒考えてから、ベルナルドはその電話機を取り。
+
+@@soundfade{"time":1000,"volume":0}
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0811.mp3","target":"message"}
+	「……俺だ――」
+
+@@message{"target":"message"}
+	いつもとは違い、短く言ったベルナルド。
+	それで、ラグトリフが察するかどうか――
+	……だが。受話器の向こうからは。
+
+//;↓ラグトリフは電話の向こう　～今回の事態・盗聴に気づいています　能天気
+//42_fa_rag_0_0_1_1_0_0.png
+@@message{"faceFile":"","label":"ラグトリフ","voiceFile":"rag_0123_phone.mp3","target":"message"}
+	「――もしもし？
+	　悪いけど、今日そっちいけなくなっちゃいましたよ」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_4_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0812.mp3","target":"message"}
+	「……ラグ？」
+
+//42_fa_rag_0_6_1_1_0_0.png
+@@message{"faceFile":"","label":"ラグトリフ","voiceFile":"rag_0124_phone.mp3","target":"message"}
+	「いえ、ラヴ＆ピース・クリーニングカンパニーです。
+	　そのー、今日。そちらの水回りの掃除の日でしょ？
+	　今日は新人のイブとコバーンもいく予定で……」
+
+//42_fa_rag_0_6_0_1_0_0.png
+@@message{"faceFile":"","label":"ラグトリフ","voiceFile":"rag_0125_phone.mp3","target":"message"}
+	「それがですねえ、ちょっと急ぎの仕事入っちゃって」
+
+@@message{"target":"message"}
+	……雰囲気が、変だ。いつものラグトリフじゃない。
+	……クスリでもやってんのか、という能天気さ。
+	……ラグ、気づいてるな。
+
+@@message{"target":"message"}
+	沈黙で答えているベルナルドに、
+
+//;↓車ばっかり　がポイント
+//42_fa_rag_0_6_1_5_0_0.png
+@@message{"faceFile":"","label":"ラグトリフ","voiceFile":"rag_0126_phone.mp3","target":"message"}
+	「デイバン西の幹線道路で、事故があったみたいで。
+	　そっちの片付けしてくれって頼まれちゃって。
+	　いやあ。車ばっかり、何台もスクラップに。はい」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0813.mp3","target":"message"}
+	「……。そうか、急ぎの仕事なら仕方ないな」
+
+//42_fa_rag_0_6_0_1_0_0.png
+@@message{"faceFile":"","label":"ラグトリフ","voiceFile":"rag_0127_phone.mp3","target":"message"}
+	「こっち片付き次第、そちらに伺いますんで。
+	　はい、どうも。それじゃあ――」
+
+//;SE:受話器を置く
+@@se{"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":1000,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_Oku1"}
+@@message{"faceFile":"03_fa_bernardo_4_1_2_3_1_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0814.mp3","target":"message"}
+	「……持つべきものは仲間だな。
+	　ジャンとジュリオは、おそらく――
+	　待ち伏せの網を食い破って、無事、逃げ延びてる」
+
+@@message{"target":"message"}
+	その言葉に、部屋の男たちがおお、とどよめく。
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0815.mp3","target":"message"}
+	「……くそ、今はこちらからは何もしてやれん。
+	　――市街の、ザネリからの連絡は？」
+
+@@message{"faceFile":"","label":"ベルナルドの部下","voiceFile":"","target":"message"}
+	「そちらは、まだ何も」
+
+@@message{"target":"message"}
+	そうか、とベルナルドは答えて――
+	薄暗い電話部屋の高い天井を、見上げた。
+	……とにかく、情報が無さすぎる。
+
+@@message{"target":"message"}
+	だが、カポのジャンがおそらく無事なこと……
+	そのジャンに、地上最高の護衛がついていること。
+	いくつかの、見えない札をベルナルドは思い――
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_3_5_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0816.mp3","target":"message"}
+	「……俺までバカンスに出かけなくて正解だったな」
+
+@@message{"target":"message"}
+	自嘲気味に、ベルナルドは言った。
+	副官ではない一般兵の部下たちは、それに答えず……
+	電話部屋の中に、重い沈黙が再び……満ちた。
+
+//;シーン切り替え
+// →[as03_giulio_014:]
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

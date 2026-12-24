@@ -1,0 +1,277 @@
+//シーンID[ divan01_03freightdpt01 ]
+// 旅の途中で着替えたことにする。バイトか何かした。
+// ルガーの弾はどこでも手に入る。大型散弾は未入手・在庫のみ。
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;シーン切り替え　フェードアウト
+//;別カメラここまで　次シーンから主人公ジャン視点
+//;背景:デイバン/郊外/貨物駅（夜）
+//;SE:動いている貨車　機関車の音
+@@image{"file":"BG03_63_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal03_blow.png"}
+@@sound{"volume":1,"file":"BGM_22.mp3"}
+	――時刻は夜の９時過ぎ。
+
+@@message{"target":"message"}
+	夜行貨物列車の最初の便が、ここ、デイバン郊外に設
+	けられた貨物駅に到着しだす時刻。
+
+@@message{"target":"message"}
+	一般の貨客車両が運行をやめた路線に、夜闇の中、
+	貨車を何両も引いた機関車が進入してくる。
+
+//;SE:機関車　ポイント切り替えなど
+
+@@se{"playCount":0,"ambient":true,"id":"train","volume":0,"file":"SE_S291-69B.mp3"}
+@@soundfade{"time":1500,"volume":1,"target":"train"}
+	複々線の停車場に居並ぶ貨車、そして無人の客車。
+	設置された電灯の光芒が、巨大な虫か何かのような列
+	車の影を深くしている、その闇の中――
+
+//;SE:ゆっくり動いている機関車　重量級
+
+@@message{"target":"message"}
+	西部、ペンシルヴァニアからデイバンに到着した
+	機関車が停車場にその巨体を滑りこませる。
+	軋むレールと鋼鉄の車輪、その耳障りな騒音の中。
+
+@@message{"target":"message"}
+	その機関車が曳く無蓋貨車、そこに積まれていた
+	コンテナと木箱の合間から――
+	周囲の闇よりさらに黒い影が動き、そして。
+
+//;SE:ジャンプ　着地二人
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"jump","volume":1,"file":"SE_LF_0013.mp3"}
+@@wait{"force":false,"time":200}
+@@se{"playCount":0,"ambient":false,"id":"jump2","volume":1,"file":"SE_LF_0014.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"jump2"}
+@@soundfade{"time":500,"volume":0,"target":"jump"}
+@@se{"playCount":0,"ambient":false,"id":"chaku","volume":1,"file":"SE_Footstep_0030.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"chaku"}
+@@wait{"force":false,"time":200}
+@@se{"playCount":0,"ambient":false,"id":"chaku2","volume":1,"file":"SE_Footstep_0030.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"chaku2"}
+	その二つの影、男たちは――
+	まだ動いている貨車から飛び降り、線路の砕石の上に
+	着地、勢いあまってゴロゴロ転がり……
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":true,"id":"step","volume":1,"file":"SE_Footstep_0029.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":true,"id":"step2","volume":1,"file":"SE_Footstep_0032.mp3"}
+	二人の男の、小柄な方が線路にそって、走る。
+	その後を、ぎょっとするほど背の高い別の影が追う。
+	二人は、停車している別の貨車の影に張り付き――
+
+//;SE:砕石の上を走る二人
+
+@@message{"target":"message"}
+	そのまま、二人は――
+	ロックウェルのギャング、ＧＤ団の男たちは――
+	ジャンカルロと、バクシーは暗闇の中を走る。
+
+@@message{"target":"message"}
+	機関車にもぐりこんでただ乗りし、デイバンに入り込
+	む浮浪者たちを警戒している機関車の車掌も、駅の警
+	備員たちも、その二人には全く気づいていなかった。
+
+@@soundfade{"time":500,"volume":0,"target":"step2"}
+@@soundfade{"time":500,"volume":0,"target":"step"}
+//;※　ここから主人公視点にもどります
+//;SE:走る二人、隠れて止まる
+
+@@soundfade{"time":3000,"volume":0,"target":"train"}
+	停車場の貨車の列を縫うようにして走る二人の足は、
+	砕石を避けてレールの上を駆け、停車場を越え――
+	そして、駅沿いのダウンタウンの入り口で……
+
+@@message{"target":"message"}
+	……急に、止まった。同時に二人は、物陰に潜む。
+
+@@soundfade{"time":1000,"volume":0,"target":"train"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_3_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0933.mp3","target":"message"}
+	「……ン。おい、ジャンよう」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1334.mp3","target":"message"}
+	「……シ！　わかってる――ありゃあ……」
+
+@@message{"target":"message"}
+	バクシーと俺は、小屋の影に隠れる。
+	俺たちの目は……
+	待避線に置かれた貨車と、トラックの車列に刺さった。
+
+@@message{"target":"message"}
+	暗闇の中、トラックの周囲で懐中電灯の灯りが動き、
+	その暗い光輪の中で、幾人もの男たちの影が動くのが
+	見えていた。
+
+@@message{"faceFile":"","label":"密売業者","voiceFile":"","target":"message"}
+	「……これで全部だぜ。ブツを確かめてくれ」
+
+//;梱＝こり
+@@message{"faceFile":"","label":"シカゴマフィア27","voiceFile":"","target":"message"}
+	「梱の数はもう数えてあるさ。
+	　代金は――この前の相手に現ナマでいいんだな？」
+
+@@message{"faceFile":"","label":"密売業者","voiceFile":"","target":"message"}
+	「ああ。きっちりたのむぜ、シカゴの旦那」
+
+@@message{"faceFile":"","label":"シカゴマフィア27","voiceFile":"","target":"message"}
+	「ファック、ハハハ！　任せろよ。
+	　俺たちゃ、デイバンのマカロニ野郎とは違うんだ。
+	　これからもきっちり稼がせてやるからな」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1335.mp3","target":"message"}
+	「……酒の密売、か――
+	　……カッツォ、なんでデイバンで――
+	　シカゴ野郎が……」
+
+@@message{"target":"message"}
+	酒の仕切りは……どうなってんだ――
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0934.mp3","target":"message"}
+	「シカゴじゃ、ヤクザは畑で取れるらしいからな。
+	　供給過剰でロックウェルまで来てんだべ？
+	　――デイバンに来てたって不思議じゃねえや」
+
+@@message{"target":"message"}
+	……悪い予想は的中するってやつだ……
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_6_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0935.mp3","target":"message"}
+	「……つか。おやじが言ってた通りだったナァ。潜り
+	　込んだって仕事のクチもないし、ヤクザが好き放題
+	　していてろくなもんじゃねえって」
+
+@@message{"target":"message"}
+	俺たちが潜み、伺い見るその先で――
+	よそ者のシカゴ訛りの男が、大量の密売酒をトラック
+	に積み込ませて……何事もなかったように、取引をする。
+
+@@message{"target":"message"}
+	その光景に――
+
+@@message{"target":"message"}
+	……。くそ、どうなってる……！？
+
+@@message{"target":"message"}
+	いつもなら……デイバンの、こんな目立つ場所で……
+	よそ者があんなデカイ取引をしていたら、５分も経た
+	ないうちにＣＲ：５の地廻りが飛んでくる――
+
+@@message{"target":"message"}
+	はず、だった。銃声や、暴力の音が響くはずだった。
+	……しかし――
+	よそ者は、何の邪魔も入らず取引を終えていた。
+
+@@message{"target":"message"}
+	なにやってんだ、あいつら……！？
+	庭の、デイバンのド真ん中荒らされて――
+	なんで、出てこない……
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0936.mp3","target":"message"}
+	「んー。アレか。
+	　俺らがてくてくロックウェルからここまで来るあい
+	　だによお、デイバンとシカゴは手打ちをしたか――」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0937.mp3","target":"message"}
+	「それとも、ＣＲ：５が潰されちまったか。
+	　どっちだべなあ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_0_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1336.mp3","target":"message"}
+	「……馬鹿な――ありえねえ……！」
+
+@@message{"target":"message"}
+	……クソッタレ、どうなってんだ……？
+	……俺は、やっとのことで戻ったこのデイバンで――
+	……その街の片隅で、ネズミのように隠れたまま。
+
+@@message{"target":"message"}
+	ケリをつけに来たはずのこのデイバンの有様に……
+	よそ者が土足で歩いているこの有様に……
+	自分でもワケがわからないタイプの怒りに煮えていた。
+
+//;↓うっかり、うちの組、と言ってしまった感じでお願いいたします
+@@message{"target":"message"}
+	……何やってんだ、うちの……クソ！
+	ＣＲ：５の連中はよ……！？
+	……ベルナルドたちは何やってる――
+
+//;リップ・ヴァン・ウィンクル:アメリカ版浦島太郎
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_4_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0938.mp3","target":"message"}
+	「なあ、リップ・ヴァン・ウィンクル、よう。
+	　懐かしの故郷に戻った感慨はいいけどさあ……
+	　見ろよ、あいつら――」
+
+@@message{"target":"message"}
+	バクシーが、長い舌をベロンと出して――
+	あのトラックの車列に、ぐいとアゴを向けた。
+	いつの間にか、トラックはエンジンを掛け……
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0939.mp3","target":"message"}
+	「行っちまうぜ。――どうする？
+	　デイバン到着のお祝いに、あいつら潰して車と、酒
+	　でも頂いとく？」
+
+@@se{"playCount":0,"ambient":false,"id":"enjin","volume":0.35,"file":"SE_Vehicle_0002.mp3"}
+	俺は……クソッ、まだアタマが混乱している。
+	――うっかり、生返事をしてしまった俺は。
+	動き出すそのトラックの車列に目を……
+
+@@message{"target":"message"}
+	そして、首を振ってバクシーの野郎に言った。
+
+@@soundfade{"volume":0,"target":"enjin"}
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1337.mp3","target":"message"}
+	「……駄目だ、やめとけ。
+	　あいつらが護衛連れてないわけがねえしな。
+	　それに――状況がわからねえ……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0940.mp3","target":"message"}
+	「そか。それもそうだな。
+	　いまドンパチやっても――コッチ着いたばっかりじゃ
+	　あ、弾の買い足しもできねえしな」
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"track","volume":0.45,"file":"SE_B9_17280.mp3"}
+@@soundfade{"time":2000,"volume":0,"target":"track"}
+@@wait{"force":false,"time":1500}
+@@message{"target":"message"}
+	隠れている俺たちの前で――
+	密造酒をいっぱいに積んだトラックの車列は、ぞろぞ
+	ろと……市街中央のほうへ進んでゆく。
+
+@@soundfade{"time":500,"volume":0,"target":"track"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_4_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0941.mp3","target":"message"}
+	「フツーは、もっと後ろ暗い場所で小分けにしてから
+	　さばくよなあ。
+	　あんな大量に、いっぺんに運んでよ。楽してんな」
+
+@@message{"target":"message"}
+	……どういうこったよ……
+
+@@message{"target":"message"}
+	俺は、気が付くと……
+	歯の奥、乾いた舌が血の味を感じるほどに強く、アゴ
+	と歯を固く、食いしばっていた。
+
+@@message{"target":"message"}
+	トラックの車列が、のろのろと連なって動いてゆくと。
+	さっきのシカゴ野郎が、男たちがみっしり乗ったフォー
+	ドのセダンに乗り込んで、その後を追う。
+
+@@message{"target":"message"}
+	……アタマに血がのぼったまま、喧嘩を売らなくて正
+	解だったか――
+	……それにしたって。クソ、何やってんだ！？
+
+@@message{"target":"message"}
+	……どうなってる、ＣＲ：５…………
+
+@@sestop{}
+// →[divan01_03freightdpt02:]
+// END

@@ -1,0 +1,158 @@
+//シーンID[ prison02_01AM04_giulio_epxx ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	С холлманскими делами
+	пока закончили.
+	Остальные тут же принялись
+
+@@message{"target":"message"}
+	бездельничать
+	и играть на мелочь.
+	Незаметно ускользаю от них…
+
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":0,"file":"SE_Footstep_0013.mp3"}
+@@soundfade{"time":1000,"volume":0.8,"target":"GianStep1"}
+@@wait{"force":false,"time":500}
+//;背景:刑務所/１階通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	В этом корпусе вроде
+	сидят на коротких сроках.
+	У меня тоже короткий,
+
+@@message{"target":"message"}
+	но за плохое поведение —
+	вернее, за побеги —
+	меня держат под усиленным надзором.
+
+@@message{"target":"message"}
+	Кого бы тут расспросить?..
+	Иду, перебирая в голове
+	подходящих собеседников
+
+@@message{"target":"message"}
+	и приглядываясь к парням
+	за решётками.
+	Вдруг…
+
+//;↓いきなりジャンさん登場、戸惑ってる雰囲気で
+//;名前伏せ
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@message{"faceFile":"05_fa_giulio_5_0_1_0_0_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0055.mp3","target":"message"}
+	«А… а-а… Джа… э-э…»
+
+@@message{"target":"message"}
+	Голос из-за решётки,
+	которую я уже миновал.
+	Возвращаюсь на пару шагов.
+
+@@message{"target":"message"}
+	Там высокий парень.
+	За прутьями
+	он особенно бросается в глаза.
+
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Что?.. Кто это?..
+	Вроде где-то видел…
+	Показалось?..
+
+@@message{"faceFile":"05_fa_giulio_5_0_1_1_0_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0056.mp3","target":"message"}
+	«А… это… Как вы…
+	здесь оказались?..»
+
+@@message{"faceFile":"01_fa_gian_4_0_1_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_0214.mp3","target":"message"}
+	«Как?.. Я холлман, так что…»
+
+@@message{"target":"message"}
+	По лицу и глазам видно:
+	он явно не понимает
+	слова «холлман».
+
+@@message{"target":"message"}
+	Красавчик,
+	ничего не скажешь.
+	Даже не знаю…
+
+@@message{"faceFile":"05_fa_giulio_5_0_2_1_4_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0057.mp3","target":"message"}
+	«Джа… Джан…?»
+
+@@message{"faceFile":"01_fa_gian_2_0_10_4_0_0_0.png","label":"Джан","voiceFile":"gian_0215.mp3","target":"message"}
+	«Ну да. А ты кто будешь?»
+
+@@message{"faceFile":"05_fa_giulio_2_0_1_0_2_0_0_0.png","label":"Джулио","voiceFile":"giulio_0058.mp3","target":"message"}
+	«У… м-м…»
+
+@@se{"playCount":0,"ambient":false,"id":"Giulio_Open","volume":1,"file":"SE_RBSE_0262.mp3"}
+	За решёткой парень
+	слегка задирает край рубашки,
+	местами порванной.
+
+@@message{"target":"message"}
+	Чего?..
+	Он что делает?
+
+@@soundfade{"time":1000,"volume":0,"target":"Giulio_Open"}
+@@message{"faceFile":"01_fa_gian_2_0_1_2_0_2_0.png","label":"Джан","voiceFile":"gian_0216.mp3","target":"message"}
+	«Эй, эй… Ого!»
+
+@@message{"target":"message"}
+	Под рубашкой, на боку,
+	татуировка CR:5.
+	На белой коже поверх
+
+@@message{"target":"message"}
+	крепких мышц живота —
+	грубо наколотые буквы…
+
+@@image{"file":"BG01_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_4_0_2_0_0_1_0_0.png","label":"Джан","voiceFile":"gian_0217.mp3","target":"message"}
+	«А-а, понял, свои!
+	Я Джанкарло. Тебя как звать?»
+
+@@message{"target":"message"}
+	На воле его не встречал.
+	Но раз есть татуировка —
+	точно наш.
+
+@@message{"target":"message"}
+	Правда,
+	какой-то рассеянный…
+
+@@message{"faceFile":"05_fa_giulio_5_0_0_1_4_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0059.mp3","target":"message"}
+	«Я… это… Был солдатом…»
+
+@@message{"faceFile":"01_fa_gian_2_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0218.mp3","target":"message"}
+	«Ага, солдатом, значит…
+	Под каким господином капо?..»
+
+@@message{"faceFile":"05_fa_giulio_2_0_1_0_3_0_0_0.png","label":"Джулио","voiceFile":"giulio_0060.mp3","target":"message"}
+	«Меня… повысили до капо…
+	Джулио ди Бондоне…»
+
+@@soundfade{"volume":0,"time":1500}
+@@message{"faceFile":"01_fa_gian_2_0_1_2_2_2_0.png","label":"Джан","voiceFile":"gian_0219.mp3","target":"message"}
+	«Вот как, повысили… Что?!
+	Неужели?!»
+
+//;▽
+//;include::prison01_02PM04_giulio_ep02_and_epxx_commonpart
+//;△
+// →[prison02_02PM01_intro:]
+@@sestop{}
+// END

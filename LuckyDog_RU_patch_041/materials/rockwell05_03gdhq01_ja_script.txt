@@ -1,0 +1,341 @@
+//シーンID[ rockwell05_03gdhq01 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG02_11_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":500}
+//;前のシーンからの続きになります
+//;背景:ロックウェル/運河付近（昼）
+
+@@message{"target":"message"}
+	ロックウェルを暴力で支配するギャング団、ＧＤ。
+
+@@message{"target":"message"}
+	今その周囲に蝟集しているのはＧＤのギャングではな
+	く、シカゴから呼び集められたマフィアの男たち。
+	そして……ＧＤのボス、イーサンを裏切った連中。
+
+@@message{"target":"message"}
+	本部に残っていたギャングたちは、裏切り者の手によっ
+	て早々に死体にされ、あるいは逃げ散って……
+	この本部は、すでに裏切り者の手に落ちていた。
+
+@@message{"target":"message"}
+	そのビルの、最上階。４階のオフィス――
+
+@@wait{"force":false,"time":500}
+//;背景:ロックウェル/GD本部/イーサンの部屋（昼）
+//;デイヴ、電話をしている
+@@sound{"volume":1,"file":"BGM_bad08.mp3"}
+@@image{"file":"BG02_15_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"bell","volume":1,"file":"SE_ld1_00116.mp3"}
+@@wait{"force":false,"time":3500}
+@@soundfade{"time":50,"volume":0,"target":"bell"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"デイヴ","voiceFile":"dave_0206.mp3","target":"message"}
+	「もしもし――
+	　ええ。こちらは予定通りですよ」
+
+//;↓紳士ぶってますが最後に地金
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"デイヴ","voiceFile":"dave_0207.mp3","target":"message"}
+	「あなたのいう容疑者、はこちらで確保してあります。
+	　相変わらず口下手な男ですが……
+	　まあ、ゲロするのも時間の問題でしょう」
+
+@@message{"target":"message"}
+	その事務室、ボス・イーサンのオフィスで――
+	電話を使って誰かと話しているのはイーサンではなく
+	ＧＤ幹部、デイヴィッド・オーウェンだった。
+
+@@message{"target":"message"}
+	数人の手下を引き連れたデイヴは。
+	この部屋の主であるかのように、電話機を片手に、受
+	話器には薄い笑みを浮かべ――歩きながら、話す。
+
+@@message{"faceFile":"27_fa_dave_0_1_0_0_0_0.png","label":"デイヴ","voiceFile":"dave_0208.mp3","target":"message"}
+	「例のブツは、やはりこちらにはありませんな。
+	　思いつくところの場所は、家捜ししましたが。
+	　……ええ。やはり、あの野郎が持っている、かと」
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"デイヴ","voiceFile":"dave_0209.mp3","target":"message"}
+	「あのゴキブリ野郎は、自分のボスすら信用していな
+	　かったようですな、ハハッ。
+	　まあ、あいつも今ごろは――」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_2.png","label":"イーサン","voiceFile":"ethan_0129.mp3","target":"message"}
+	「――ふん…………」
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"デイヴ","voiceFile":"dave_0210.mp3","target":"message"}
+	「ええ、では……。
+	　わかっています、シカゴの客人には――ええ。
+	　彼も、あの帳簿に載っている一人でしょうからね」
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"デイヴ","voiceFile":"dave_0211.mp3","target":"message"}
+	「あとはお任せしますよ。
+	　……では、また連絡を――」
+
+//;SE:受話器を下ろす
+
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"bell_down","volume":1,"file":"SE_Electric_0016.mp3"}
+	切った電話を部下に渡したデイヴは――
+	栄光の人生、その一歩を踏み出すようにして。
+	かつてのボス、イーサンの前に進み出る。
+
+//;SE:デイヴ足音　革靴
+
+@@soundfade{"volume":0,"target":"bell_down"}
+@@se{"playCount":0,"ambient":true,"id":"step","volume":1,"file":"SE_Footstep_0027.mp3"}
+	自分のデスクに座っているイーサン、だったが。
+	その右手は、デスクの上に――
+	その手は、鋭利な飛び出しナイフで貫かれ……
+
+@@message{"target":"message"}
+	デスクの分厚いチーク材に縫い付けられて、いた。
+	そこから溢れだした血がデスクに血溜まりを作ってい
+	たが……イーサンは表情ひとつ変えていない。
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"デイヴ","voiceFile":"dave_0212.mp3","target":"message"}
+	「さて。そろそろしゃべる気分になりましたかね」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_2.png","label":"イーサン","voiceFile":"ethan_0130.mp3","target":"message"}
+	「裏切り者のお前に話すことなど、何も無い」
+
+@@soundfade{"volume":0,"target":"step"}
+	そう答えたイーサンに、かつてのボスに。
+	背後で銃を持ち、見張りについていたデイヴの手下、
+	数人の男たちが不安げな表情をデイヴに向ける。
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"デイヴ","voiceFile":"dave_0213.mp3","target":"message"}
+	「ハハッ、そうですか。
+	　裏切り者の俺と話す気分ではない、ですか。
+	　それなら、それで結構――」
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"デイヴ","voiceFile":"dave_0214.mp3","target":"message"}
+	「バクシーの野郎を潰して、あいつから帳簿を回収す
+	　れば――もうあんたには用はない。
+	　あとは、もっと楽しい場所があんたを待ってるぜ」
+
+@@message{"faceFile":"12_fa_ethan_0_0_0_0.png","label":"イーサン","voiceFile":"ethan_0131.mp3","target":"message"}
+	「ほう。お前にバクシーが殺れるのか」
+
+@@message{"faceFile":"27_fa_dave_0_3_0_3_0_0.png","label":"デイヴ","voiceFile":"dave_0215.mp3","target":"message"}
+	「ああ、簡単さ！　もう今ごろあいつは――
+	　親のあんたより先に、地獄のサタンのケツの下さ！
+	　武器もない、部下もいねえ、あんなやつ……！」
+
+@@message{"faceFile":"27_fa_dave_0_2_0_3_0_0.png","label":"デイヴ","voiceFile":"dave_0216.mp3","target":"message"}
+	「ふざけやがって、あのキチガイ野郎が！
+	　本当だったら俺の手で叩き殺してやりたいが……
+	　まあ、いい。あとはシカゴの連中が――」
+
+@@message{"target":"message"}
+	そこに、
+
+//;SE:ドアをノック
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"knock","volume":1,"file":"SE_Facilities_0025.mp3"}
+@@wait{"force":false,"time":1000}
+@@message{"faceFile":"","label":"デイヴの部下１","voiceFile":"","target":"message"}
+	「……ボス。
+	　シカゴの客人がお見えになっていますが」
+
+@@soundfade{"volume":0,"target":"knock"}
+@@message{"faceFile":"27_fa_dave_0_1_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0217.mp3","target":"message"}
+	「なに？　……チッ、カッペのコロンビか。
+	　――お通ししろ」
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"door","volume":1,"file":"SE_Facilities_0033.mp3"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	部下が報告すると。
+	少し遅れて、その部屋にぞろぞろと一団の男たちが無
+	遠慮に入ってくる。
+
+@@message{"target":"message"}
+	手下の男たちを連れた、シカゴの大物。
+	アウトランダーの幹部、コロンビは不機嫌そうに部屋
+	の中を見、そして……
+
+@@message{"target":"message"}
+	捕らえられているイーサンを見、その目に憎悪と、嘲
+	罵と、そして……。
+	コロンビは、隠せない焦燥を顔ににじませ詰め寄る。
+
+@@soundfade{"volume":0,"target":"door"}
+@@message{"faceFile":"32_fa_colombi_0_1_0_1_0.png","label":"コロンビ","voiceFile":"colombi_0053.mp3","target":"message"}
+	「イーサン、貴様……！」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0132.mp3","target":"message"}
+	「――ほう。そういうことか。
+	　デイヴの手下だけにしては数が多いと思ったが。
+	　おまえも一枚噛んでいたか」
+
+@@message{"target":"message"}
+	コロンビは、イーサンに殴りかかろうとするように詰
+	め寄るが――血の臭い、そして……。
+	テーブルの上で貫かれている手に気づき、後ずさる。
+
+@@message{"faceFile":"32_fa_colombi_0_1_0_1_0.png","label":"コロンビ","voiceFile":"colombi_0054.mp3","target":"message"}
+	「……ふん、いいザマだな！
+	　あのとき、こちらにおとなしく帳簿を渡しておけば
+	　こんな有様にはならなかったろうに、馬鹿が」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0133.mp3","target":"message"}
+	「…………」
+
+@@message{"faceFile":"32_fa_colombi_0_1_0_1_0.png","label":"コロンビ","voiceFile":"colombi_0055.mp3","target":"message"}
+	「今からでも遅くないぞ、なあ？
+	　俺にブツを渡せば……こいつに、口をきいてやる」
+
+@@message{"target":"message"}
+	こいつ、呼ばわりされ、アゴでさされたデイヴが顔を
+	歪めるが……コロンビはかまわず続ける。
+
+@@message{"faceFile":"32_fa_colombi_0_0_0_1_0.png","label":"コロンビ","voiceFile":"colombi_0056.mp3","target":"message"}
+	「腰抜けのニッティや、ボングなどにアレを渡しても
+	　どうにもならんぞ？
+	　帳簿を俺に渡せば……なあ、あれはどこにある？」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0134.mp3","target":"message"}
+	「昨日話したはずだぞ、コロンビ。
+	　俺は持っていないし、ここにも……ない」
+
+@@message{"faceFile":"32_fa_colombi_0_2_0_1_0.png","label":"コロンビ","voiceFile":"colombi_0057.mp3","target":"message"}
+	「クッ……！　じゃあ、どこにあるんだ、ええ！？」
+
+//;SE:木が軋む
+
+@@se{"playCount":0,"ambient":false,"id":"kisi","volume":1,"file":"SE_A5_07227.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"kisi"}
+	コロンビは、イーサンの手を貫いているナイフの柄を
+	つかみ、恫喝するが――その手から、血が溢れる、が。
+	イーサンは目蓋ひとつ、動かさずに言った。
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0135.mp3","target":"message"}
+	「これも言ったはずだ。
+	　帳簿は、回収してきたバクシーが保管している――
+	　どうしても欲しければ、あいつから奪えばいい」
+
+@@message{"faceFile":"32_fa_colombi_0_1_0_1_0.png","label":"コロンビ","voiceFile":"colombi_0058.mp3","target":"message"}
+	「ぐ……！　おい、ミスタ・オーウェン」
+
+@@message{"target":"message"}
+	明らかに格下として扱われ――
+	デイヴの顔に隠せない苛立ちが浮かぶ。
+
+@@message{"faceFile":"32_fa_colombi_0_1_0_1_0.png","label":"コロンビ","voiceFile":"colombi_0059.mp3","target":"message"}
+	「例の、バクシーとかいうクソッタレはまだ始末でき
+	　ておらんのか？　まだ、連絡は入らんのか！？」
+
+@@message{"faceFile":"27_fa_dave_0_1_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0218.mp3","target":"message"}
+	「まあ、時間の問題でしょうな。
+	　あなたの兵隊がきっちり仕事をすればですが」
+
+@@message{"faceFile":"32_fa_colombi_0_1_0_1_0.png","label":"コロンビ","voiceFile":"colombi_0060.mp3","target":"message"}
+	「くそ……　こっちはシカゴから――
+	　ありったけ、４０人も若いもんを連れてきたんだぞ！
+	　どうなってるんだ、クソが！」
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"デイヴ","voiceFile":"dave_0219.mp3","target":"message"}
+	「ご協力には感謝していますよ。
+	　まあ、お待ち下さい――　帳簿を手に入れたら、
+	　真っ先にあなたにお渡しします、約束ですから」
+
+@@message{"faceFile":"32_fa_colombi_0_1_1_1_0.png","label":"コロンビ","voiceFile":"colombi_0061.mp3","target":"message"}
+	「ふん……！　くそ、いまいましい……！
+	　こんなことでは――死んだバッティが哀れだ、せめ
+	　て、せめて……クソッ、ファック！」
+
+@@message{"faceFile":"32_fa_colombi_0_1_1_1_0.png","label":"コロンビ","voiceFile":"colombi_0062.mp3","target":"message"}
+	「もう片方の、あのクソガキ……！
+	　デイバンのラッキードッグ！　あいつは……！
+	　どうなってる、まだ捕まえておらんのか」
+
+@@message{"faceFile":"27_fa_dave_0_1_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0220.mp3","target":"message"}
+	「そちらは、あなたの部下が直々に、ええ。
+	　まだ連絡がないようですな……」
+
+//;↓ポルカ～　売女、クソブタ、とかの最低スラングです
+@@message{"faceFile":"32_fa_colombi_0_3_1_1_0.png","label":"コロンビ","voiceFile":"colombi_0063.mp3","target":"message"}
+	「ポルカ・プッターナ！　くそったれ……！
+	　こんな街……！　クソダメ以下だ、メルダ……！」
+
+@@message{"target":"message"}
+	苛立って、囚われのイーサンに罵倒を続けるコロンビ、
+	その視界の外に動いたデイヴは……。
+	自分の部下に、コソッと命令する。
+
+@@message{"faceFile":"27_fa_dave_0_1_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0221.mp3","target":"message"}
+	「……おい、おまえ。
+	　急いであっちを見てこい、バクシーのねぐらだ。
+	　おかしい、連絡が遅すぎる――まさかな……」
+
+@@message{"faceFile":"","label":"デイヴの部下１","voiceFile":"","target":"message"}
+	「わ、わかりました。工場の方でしたね……」
+
+@@message{"target":"message"}
+	手下の男が行ってしまうと――
+
+@@message{"faceFile":"27_fa_dave_0_3_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0222.mp3","target":"message"}
+	「……まさか、な。
+	　あっちには２０人、送ったんだ。
+	　生きてあそこから出られるわけがない」
+
+@@message{"target":"message"}
+	デイヴは、自分を安心させるようにしてつぶやくと、
+	腕時計を見……。
+
+@@message{"target":"message"}
+	――あの捜査局の男との契約を思い出す。
+
+@@message{"target":"message"}
+	バクシーを殺し、帳簿とイーサンを引き渡す……。
+	そうして、何も知らずにやってきたコロンビは、本拠
+	地から離れたこの街で逮捕、シャバから消す。
+
+@@message{"target":"message"}
+	そうすれば……。
+	晴れて、自分はロックウェルのボスだ……！
+	邪魔なシカゴの連中も、みんな刑務所行きだ。
+
+@@message{"faceFile":"27_fa_dave_0_2_0_2_0_0.png","label":"デイヴ","voiceFile":"dave_0223.mp3","target":"message"}
+	「くそが……！　シブとい野郎だ」
+
+@@message{"target":"message"}
+	デイヴの腹の奥底に、嫌な味の胆汁がにじみだす。
+	……手順をしくじったか……？
+	あのデイバンのガキは、自分で始末すべきだったか？
+
+@@message{"target":"message"}
+	……いや――
+	……あんな薄汚いガキに何が出来る。
+	……何がラッキードッグだ、クソッタレ……。
+
+@@message{"target":"message"}
+	デイヴは、１分も針が動いていない腕時計を見る。
+	――もうサイは投げられている。
+	あの捜査局の男を利用すれば、何の間違いもない。
+
+@@message{"target":"message"}
+	あとは、デイバンで動いているホーナスの野郎がこち
+	らの動きに気づいてこの街に戻って来る前に、守りを
+	固めるか、あるいは先手を打って――
+
+@@message{"target":"message"}
+	ホーナスも、あの捜査局の男に売ってしまうか。
+	あるいは、殺してしまうか。
+	……デイヴは、自分の手札を眺めながら――
+
+@@message{"target":"message"}
+	……囚われのイーサンを、見る。
+	そうだ、自分がもうここのボスだ。
+	その現実が、デイヴの背骨を真っ直ぐにさせていた。
+
+@@sestop{}
+// →[rockwell05_03gdhq02:]
+// END

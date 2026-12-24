@@ -1,0 +1,168 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad23.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+@@soundfade{"time":500,"volume":0,"target":"bun"}
+//;演出　攻撃受け止め　火花
+//;EV▽▽▽bad_ev047
+@@se{"playCount":0,"ambient":false,"id":"gan","volume":1,"file":"SE_Weapon_0051.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"gakin","volume":1,"file":"SE_Action_0013.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":150,"pattern":"amf06_uni07_rt.png"}
+@@image{"file":"bad_ev047_divan02_04town02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni07_rt.png"}
+@@screeneffect{"y":16,"type":"star","time":250,"x":16}
+@@message{"label":"テシカガ","voiceFile":"teshikaga_0045.mp3","target":"message"}
+	「ッ！！　ッと、おおお……！！」
+
+@@soundfade{"time":250,"volume":0,"target":"gan"}
+@@soundfade{"time":250,"volume":0,"target":"gakin"}
+	その黒い影が――
+	ジャンカルロが振り下ろした即死威力の凶器が青年を
+	捉える、その一瞬前に。
+
+//;SE:噛みあう金属　耳障り大きめ
+//;※　ここでイベント画像でしょうか？
+//;※　絵的に、包丁でなく短刀（日本刀の短いやつ）がいいでしょうか？
+@@message{"target":"message"}
+	どんな疾さで動いたのか――ジャンカルロの前に立ち
+	ふさがったテシカガが、その両手で持ったナイフで振
+	り下ろされた凶器を受け止めた。
+
+//;SE:鍔迫り合い
+@@message{"label":"テシカガ","voiceFile":"teshikaga_0046.mp3","target":"message"}
+	「……！　う、うぉ、お！」
+
+@@message{"label":"ジャン","voiceFile":"gian_1472.mp3","target":"message"}
+	「――この野郎」
+
+@@message{"target":"message"}
+	何の感情もない、息を吐いただけのような声。
+	テシカガとヴァルターの命をギリギリ救い、受け止め
+	たナイフ――どこから出たのか、台所の包丁が……
+
+//;SE:金属脆性破壊　ミシ、ピシ……
+@@se{"playCount":0,"ambient":false,"id":"misi","volume":1,"file":"SE_392.mp3"}
+@@colorflush{"color":-134217729,"time":100,"postTime":100,"preTime":100}
+@@soundfade{"time":250,"volume":0,"target":"misi"}
+@@wait{"force":false,"time":750}
+@@message{"label":"テシカガ","voiceFile":"teshikaga_0047.mp3","target":"message"}
+	「あ……やば――」
+
+@@message{"target":"message"}
+	凶器の金属棒を受け、べっこり刃がへこんでいた包丁
+	が次第に……プレスされたように、曲がりだす。
+	――容赦無い力、無機質な暴力。
+
+@@message{"target":"message"}
+	ジャンカルロは二人まとめて潰そうとするように
+	レバーを力任せに――プレスする。
+	包丁も、不安定な姿勢のテシカガも限界だった。
+
+@@message{"label":"ランドルフォ","voiceFile":"randy_0064.mp3","target":"message"}
+	「ひ、ひえっ……！　うわ、わ……」
+
+@@message{"label":"リッカルド","voiceFile":"riccardo_0057.mp3","target":"message"}
+	「ク……！　この、やめ――」
+
+@@message{"target":"message"}
+	仲間を助けようとしたリッカルドも、泥の中に尻もち
+	をついてしまったランドルフォがジャマで動けない。
+	そのリッカルドの背後で。
+
+//;SE:バクシーショットガン　撃鉄
+@@se{"playCount":0,"ambient":false,"id":"hanma","volume":1,"file":"SE_Weapon_0042.mp3"}
+@@message{"label":"バクシー","voiceFile":"baxy_1062.mp3","target":"message"}
+	「ホイ。ザーンネーン」
+
+@@soundfade{"time":500,"volume":0,"target":"hanma"}
+@@message{"label":"リッカルド","voiceFile":"riccardo_0058.mp3","target":"message"}
+	「ぐ……！？　しま、った……」
+
+@@message{"target":"message"}
+	ようやく――
+	リッカルドは、彼らが追跡し、そして一本道なのに
+	尾行を撒いた相手がどこに隠れていたか、気づく。
+
+@@message{"target":"message"}
+	大口径銃の撃鉄を起こした音と、怪鳥が笑うような
+	その声は、上から――
+	レンガの壁によじ登っていた男から、放たれていた。
+
+@@message{"target":"message"}
+	両側の建物の壁を足と腕で突っ張ってよじ登っていた
+	バクシーは、片手でもった大砲のようなショットガン
+	を四人の男たちに――
+
+@@message{"target":"message"}
+	リッカルドとランドルフォ。
+	あと数秒でジャンカルロに頭を叩き割られそうな
+	テシカガとヴァルターにその銃口は向いていた。
+
+@@message{"label":"ジャン","voiceFile":"gian_1473.mp3","target":"message"}
+	「――しぶてえ野郎、だ……。
+	　撃つなよ、バクシー。弾がもったいねえ」
+
+@@message{"label":"バクシー","voiceFile":"baxy_1063.mp3","target":"message"}
+	「あー、あと４発しかねえんだった」
+
+//;SE:ヒュンと落下　泥に着地バクシー
+
+@@se{"playCount":0,"ambient":false,"id":"cyakuchi1","volume":1,"file":"SE_Footstep_0048.mp3"}
+@@wait{"force":false,"time":50}
+@@se{"playCount":0,"ambient":false,"id":"cyakuchi2","volume":1,"file":"SE_Footstep_0048.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":500,"volume":0,"target":"cyakuchi1"}
+@@soundfade{"time":500,"volume":0,"target":"cyakuchi2"}
+@@message{"target":"message"}
+	うそぶいて言った蜘蛛男が、バクシーが――
+	銃口で男たちを狙ったまま、泥の上にその巨体を
+	しなやかに着地させた。
+
+@@message{"label":"テシカガ","voiceFile":"teshikaga_0048.mp3","target":"message"}
+	「あ……っ、あ――そのー……ッ、く……！」
+
+@@message{"target":"message"}
+	包丁を構えているテシカガの手が押し負け……
+	鈍く光る凶器が、その黒髪まで潰してくる。
+	――そこに。
+
+@@message{"label":"ヴァルター","voiceFile":"walther_0061.mp3","target":"message"}
+	「待ってください！　あの、あの……！！　僕たちは……！
+	　敵じゃない、僕たち――」
+
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"label":"ヴァルター","voiceFile":"walther_0062.mp3","target":"message"}
+	「あの港で、あなたの演説を……聞きましたぁッ！」
+
+@@message{"target":"message"}
+	おそらく彼の人生でかつてないほどの、必死な声。
+	その叫びが暗闇をつんざいて――
+	そして。突然に、
+
+@@soundfade{"volume":0,"time":1000}
+//;EVここまで▲▲▲
+
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

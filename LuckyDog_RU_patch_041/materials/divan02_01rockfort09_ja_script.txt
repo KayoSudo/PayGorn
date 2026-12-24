@@ -1,0 +1,298 @@
+//シーンID[ divan02_01rockfort09 ]
+
+@@sound{"volume":1,"file":"BGM_bad08.mp3"}
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+	俺が次の咆哮をアタマの中からハラに落とし、息を吸
+	い込んで――
+	そのとき。
+
+//;SE:クラクション　セダン大きめ　連打　エンジン音
+@@se{"playCount":0,"ambient":false,"id":"cra","volume":0.45,"file":"SE_Vehicle_0007.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"car","volume":0.55,"file":"SE_Vehicle_0027.mp3"}
+@@screeneffect{"y":10,"type":"star","time":150,"x":10}
+@@soundfade{"time":1500,"volume":0,"target":"cra"}
+@@message{"faceFile":"","label":"失業者１","voiceFile":"","target":"message"}
+	「う、うわああ……！　や、やべえ……！！」
+
+@@message{"target":"message"}
+	市街の方から、薄いピンク色のでかいセダンが――
+	ピカピカのキャデラックがクラクションを鳴らし、集
+	まっていた連中を追い散らしながら走ってきた。
+
+@@message{"faceFile":"","label":"失業者２","voiceFile":"","target":"message"}
+	「うわ！　あ、あ、俺らは違……！」
+
+@@soundfade{"time":1000,"volume":0,"target":"car"}
+@@se{"playCount":0,"ambient":false,"id":"bre","volume":0.75,"file":"SE_Vehicle_0017.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":1000,"volume":0,"target":"bre"}
+	その下品な色のセダンは、数人の男やおばさんたちを
+	押しのけるようにハネて、俺が演説している広場の方
+	へ突進、そして――ブレーキ音が響く。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1394.mp3","target":"message"}
+	「……。チッ。おい、係の者」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0991.mp3","target":"message"}
+	「……。アッ。俺か」
+
+@@se{"playCount":0,"ambient":false,"id":"door","volume":1,"file":"SE_Vehicle_0021.mp3"}
+	泥で白いタイヤを汚して止まったそのキャデラックの
+	後部ドアが開くと――
+	そこから、金ピカに白いスーツのヤクザが降り立った。
+
+@@soundfade{"time":500,"volume":0,"target":"door"}
+	同時に他のドアも開いて、スーツ姿やシャツ姿の、い
+	かにもといった強面のヤクザどもがぞろぞろ降りる。
+	高価そうな靴をドロで汚し、ツバを吐いた男が――
+
+@@message{"faceFile":"","label":"アルベルト","voiceFile":"","target":"message"}
+	「おう、てめえらか？
+	　――俺の仕切りで好き勝手やってくれたのはよ？
+	　タダじゃあ死ねねえぞ、てめえら。ああ！？」
+
+@@message{"faceFile":"","label":"バラクーダ組１","voiceFile":"","target":"message"}
+	「なんだぁ、チンピラ２匹だけかよ？
+	　ゴアの兄貴が出向くまでも……」
+
+@@message{"faceFile":"","label":"アルベルト","voiceFile":"","target":"message"}
+	「チッ、靴と車が汚れたぜ。
+	　――おう、あいつら潰して……。……て！？」
+
+@@message{"target":"message"}
+	そのマヌケの親分が、いい仕立てのスーツを着て金歯
+	に葉巻を揺らせていたヤクザが――
+	やっと、バクシーの持っているものに気づいた。
+
+//;SE:バクシーショットガン　装填　構える
+@@se{"playCount":0,"ambient":false,"id":"hanma","volume":1,"file":"SE_Weapon_0042.mp3"}
+@@image{"file":"02_st_baxy_divan_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_1_3_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0992.mp3","target":"message"}
+	「演説中は、お静かにネガイマス」
+
+@@message{"faceFile":"","label":"バラクーダ組１","voiceFile":"","target":"message"}
+	「う、うわ！？　てめ、いきなり――」
+
+@@message{"faceFile":"","label":"アルベルト","voiceFile":"","target":"message"}
+	「やめ、撃つな……！　おい、じゅ、銃を出……」
+
+@@soundfade{"time":500,"volume":0,"target":"hanma"}
+	……煙草が吸いたくなった。
+	そんな手持ち無沙汰の俺の前で――
+	威勢よく現れたシカゴ訛りのヤクザどもは……
+
+@@message{"target":"message"}
+	バクシーのショッガンの銃口にガンを飛ばされ。
+	あわくって、ピンク色のセダンの中に潜り込もうとし
+	て……いた。逃げるのか、銃を出すのか。
+
+@@soundfade{"volume":0,"time":500}
+	だが――遅いし、無駄だ。
+
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;SE:バクシーショットガン
+//;SE:バクシーショットガン
+//;車に着弾、砕けるフロントガラス、車体バラバラ
+@@colorflush{"color":3808428031,"time":100,"postTime":100,"preTime":100}
+@@se{"playCount":0,"ambient":false,"id":"shot","volume":1,"file":"SE_elephantgun.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"crash","volume":0.65,"file":"SE_Vehicle_0025.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"glass","volume":0.6,"file":"SE_A5_09287.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":150,"x":8}
+@@wait{"force":false,"time":250}
+@@soundfade{"time":500,"volume":0,"target":"shot"}
+@@soundfade{"time":1000,"volume":0,"target":"glass"}
+@@soundfade{"time":1000,"volume":0,"target":"crash"}
+@@colorflush{"color":3774873599,"time":50,"postTime":50,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"shot2","volume":1,"file":"SE_elephantgun.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"glass2","volume":0.7,"file":"SE_A1_08154.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"meat","volume":0.7,"file":"SE_ld1_00080.mp3"}
+@@screeneffect{"y":16,"type":"star","time":250,"x":16}
+@@soundfade{"time":1000,"volume":0,"target":"glass2"}
+@@sound{"volume":1,"file":"BGM_bad02.mp3"}
+@@message{"faceFile":"","label":"群衆","voiceFile":"","target":"message"}
+	「う、うわあああ！？」
+
+@@message{"faceFile":"","label":"失業者２","voiceFile":"","target":"message"}
+	「ひっ、ひいいい……！！」
+
+@@soundfade{"time":500,"volume":0,"target":"shot2"}
+@@soundfade{"time":500,"volume":0,"target":"meat"}
+@@message{"faceFile":"","label":"失業者１","voiceFile":"","target":"message"}
+	「あ、あいつら……！　シカゴの親分を殺っち……
+	　ひ、ひえええ……」
+
+@@message{"target":"message"}
+	相変わらず、とんでもねえ音だった。
+	――バクシーがぶちまけたショットガンの散弾は。
+	ピカピカだったセダンを一瞬でスクラップにする。
+
+@@message{"target":"message"}
+	フロントガラスが、中に乗っていた数人の男ごとまと
+	めて粉々になって――
+	残っていた側面のガラスが、バッと真っ赤に染まる。
+
+@@message{"target":"message"}
+	ピンクのボンネットに疫病のような弾痕が穿たれ、歪
+	んだ鉄板の隙間とその穴から蒸気とガスが漏れる。
+	そして――
+
+//;SE:エンスト寸前で動く車
+
+@@se{"playCount":0,"ambient":false,"id":"car2","volume":1,"file":"SE_B7_03041.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"car2"}
+	吹き飛んだ運転手の手と足が、はずみで動かしたか。
+	そのセダンは泥の上をのろのろ、ローで動く。
+	その後部座席から、取り残された男が……
+
+//;SE:ズル　ビチャア
+
+@@soundfade{"time":500,"volume":0,"target":"car2"}
+@@se{"playCount":0,"ambient":false,"id":"zuru","volume":1,"file":"SE_RBSE_0263.mp3"}
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.43,"y":-14,"flipX":false,"file":"BG00_02_red_filter01.png"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"zuru"}
+@@se{"playCount":0,"ambient":false,"id":"bicha","volume":0.65,"file":"SE_A5_13415.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"bicha"}
+	さっきの、ナントカ兄貴のベルトから下だけの死体が
+	臭いハラワタを引きずりながらそこに取り残され――
+	ピカピカの靴といっしょに、血泥の中に転がった。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0993.mp3","target":"message"}
+	「２発も撃っちゃった。モッタイナイ。
+	　――さ。先生どうぞ」
+
+@@soundfade{"time":500,"volume":0,"target":"bicha"}
+//;SE:バクシーショットガン操作　排莢
+
+@@message{"target":"message"}
+	バクシーがあのどでかいショットガンを折り、まだ煙
+	を吐いている空薬莢を２つ、抜き取って――言った。
+	俺は、のろのろ動くあのマヌケのセダンが、
+
+//;SE:エンスト寸前で動く車　＋　火に突っ込む
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"car3","volume":0,"file":"SE_B7_03041.mp3"}
+@@soundfade{"time":1000,"volume":0.55,"target":"car3"}
+@@se{"playCount":0,"ambient":false,"id":"fire2","volume":1,"file":"SE_Ambient_0026.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+@@soundfade{"time":1000,"volume":0,"target":"car3"}
+@@se{"playCount":0,"ambient":true,"id":"fire4","volume":0,"file":"SE_B9_18300.mp3"}
+@@soundfade{"time":500,"volume":0.2,"target":"fire4"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"frame.png"}
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1395.mp3","target":"message"}
+	「ストライク」
+
+@@message{"target":"message"}
+	ちょうど、あの放火されて燃えていた屋台の残骸に、
+	燃えている炎の中に破壊されたフロントを突っ込んだ
+	のを見て――また、息を吸った。
+
+@@soundfade{"time":2500,"volume":0.15,"target":"fire4"}
+@@message{"faceFile":"01_fa_gian_bad1_0_5_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1396.mp3","target":"message"}
+	「――俺はただのチンピラには用はねえ。
+	　命の要らねえやつ、カネで人をぶっ殺せるやつ。
+	　チャカやナイフが使えるやつ、ヤクザが嫌いなやつ！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1397.mp3","target":"message"}
+	「そういうクズどもが居たら、俺んところに来い！
+	　――たっぷり稼いで、死ぬまで暴れさせてやる。
+	　ＤＧ団のジャンカルロとバクシーが、な！！」
+
+@@message{"faceFile":"","label":"失業者１","voiceFile":"","target":"message"}
+	「な、な…………」
+
+@@message{"faceFile":"","label":"失業者２","voiceFile":"","target":"message"}
+	「でぃ、ＤＧ団……？　きいたこともねえ……」
+
+@@message{"faceFile":"","label":"屋台のおばちゃん","voiceFile":"","target":"message"}
+	「ジャン……カルロ……？　まさか――」
+
+@@message{"target":"message"}
+	さっきのマヌケのせいで水が差されたが――
+	集まっていた連中のざわめきは、ケンカでも始まるか
+	のようにまた大きくなった。
+
+@@message{"target":"message"}
+	そして俺は――
+	久々に、大声でしゃべりすぎた。ノドが痛えや。
+	フウ、と息をついた俺の横で。
+
+//;SE:ガソリン引火　爆破　～シューッ　ドカン
+@@soundfade{"time":500,"volume":0,"target":"fire2"}
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"gus","volume":1,"file":"SE_A5_14441.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"gus"}
+@@soundfade{"time":500,"volume":0,"target":"fire4"}
+@@se{"playCount":0,"ambient":false,"id":"bomb","volume":1,"file":"SE_Action_0024.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"fire3","volume":1,"file":"SE_Ambient_0036.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"fire5","volume":0.15,"file":"SE_B9_18300.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"beamcanon.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"beamcanon.png"}
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"frame.png"}
+@@message{"faceFile":"01_fa_gian_bad1_0_2_5_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1398.mp3","target":"message"}
+	「――以上」
+
+@@message{"faceFile":"","label":"群衆","voiceFile":"","target":"message"}
+	「う、うわあああ！！」
+
+@@message{"target":"message"}
+	あのマヌケのセダンが、ガソリンに引火して派手に炎
+	の柱になった。
+	……熱ちい。ガソリンの悪臭に、こげた肉の臭い。
+
+@@soundfade{"time":500,"volume":0,"target":"bomb"}
+@@soundfade{"time":500,"volume":0,"target":"fire3"}
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_2_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0994.mp3","target":"message"}
+	「おー。最近のヤクザは準備がいいなあ。
+	　てめえで火葬までされちまってら」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1399.mp3","target":"message"}
+	「ブッダ拝む宗教だったんだろ。
+	　それより……カーヴォロ、くそ……だあれも来ねえ
+	　な、おい」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0995.mp3","target":"message"}
+	「演説のレベルが高すぎたンデスヨ、せンせい」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1400.mp3","target":"message"}
+	「うるせえ。だったら次はおまえやれ」
+
+@@soundfade{"time":2500,"volume":0,"target":"fire5"}
+	俺はカッツォを吐きながらステージから、木箱の上か
+	ら泥で汚れた路地に飛び降りた。
+
+@@message{"target":"message"}
+	俺が前を向いただけで、そっちの方向から小魚のよう
+	に逃げ散った人々の間を、進んでゆく。
+
+@@message{"target":"message"}
+	クソッタレたモーゼもいたもんだ。
+	――まずは……
+	一歩、だった。このデイバンを踏みつけた一歩。
+
+@@message{"target":"message"}
+	これで……ＣＲ：５は動くだろうか？
+
+@@sestop{}
+@@soundfade{"time":500,"volume":0,"target":"fire5"}
+// →[divan02_01rockfort10:]
+
+// END

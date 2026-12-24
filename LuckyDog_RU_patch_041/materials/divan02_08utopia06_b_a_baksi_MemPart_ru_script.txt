@@ -1,0 +1,96 @@
+//回想パート
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;ジャンの視点へ
+//;ゆっくり目を覚ましかけるジャン
+//;EV▽▽▽bad_ev049
+@@sound{"volume":0,"file":"BGM_bad17.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@image{"file":"bad_ev049_divan02_08utopia06_b_a_baksi_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical01_vrt.png"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	……Сам, маленький храп сделал, замечаю.
+	……Плохо, заснул, что ли—— ……Ещё
+	безопасно ли, не ясно место в——
+
+@@message{"target":"message"}
+	……Надо встать. ……Так вот, пушку
+	почистить, патроны—— ……Я в голове
+	борюсь, но тело не двигается.
+
+@@message{"target":"message"}
+	Я сам себе храп издаю, замечаю. ……Чёрт
+	побери, не встаётся, я. ……В порядке ли.
+	Почему, такспокоен полностью？
+
+@@message{"target":"message"}
+	……Чем любой алкоголь, чем шоколад,
+	слаще сонливость. ……Я в неё погружаясь.
+	Вдруг, дышащий нос и язык, ……что-то
+
+@@message{"target":"message"}
+	чувствую.
+
+@@message{"target":"message"}
+	……Кожу пропитавший маслом запах,
+	пороха запах. ……Там—— сухого
+	джинсового будто, пота запах. В том
+
+@@message{"target":"message"}
+	запахе, я как ребёнокспокоен…… был.
+
+//;SE:銃を分解
+
+@@message{"target":"message"}
+	……Н…………
+
+@@message{"target":"message"}
+	Туманное, моё поле зрения в углу——
+	Бакши спину скрючив, что-то у рук
+	сосредоточен, виден. ……А-а, мою пушку
+
+@@message{"target":"message"}
+	чистит, этот.
+
+@@message{"target":"message"}
+	……Заняться нечем, что ли, этот подонок.
+	Хаха…… лишнее дело.
+
+@@image{"file":"bad_ev049_divan02_08utopia06_b_a_baksi_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	А-а, так вот, этот запах того парня,
+	Бакши……. ——Чёрт. Почему, я так
+	спокоен……
+
+//;演出　ジャン、眠りに　フェードアウト
+//;SE:銃の分解、清掃
+
+@@image{"file":"bad_ev049_divan02_08utopia06_b_a_baksi_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;EVここまで▲▲▲
+
+
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

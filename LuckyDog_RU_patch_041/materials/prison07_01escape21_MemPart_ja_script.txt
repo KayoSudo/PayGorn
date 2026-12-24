@@ -1,0 +1,102 @@
+//回想パート
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@se{"playCount":0,"ambient":true,"id":"FIre_ES21","volume":0,"file":"SE_Ambient_0025.mp3"}
+@@soundfade{"time":1000,"volume":0.2,"target":"FIre_ES21"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_12_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@image{"file":"05_st_giulio_prison_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;↓思考がもどって、青ざめる
+@@message{"faceFile":"05_fa_giulio_5_0_1_0_4_0_0_1_0.png","label":"ジュリオ","voiceFile":"giulio_0169.mp3","target":"message"}
+	「……ぁ、あ……。あ……。ジャ、ン……さ――
+	　し……しま、った」
+
+@@message{"faceFile":"04_fa_luchino_3_5_7_0_3_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0174.mp3","target":"message"}
+	「おい、おい……！　しっかりしろ！
+	　ジャンのやつは一緒じゃないのか？
+	　じゃあ――」
+
+@@message{"faceFile":"06_fa_ivan_4_0_0_0_0_1_0.png","label":"イヴァン","voiceFile":"ivan_0194.mp3","target":"message"}
+	「クソ、ファック……！　なんだあ、そりゃあ！？
+	　て、こたぁジャンの野郎は……」
+
+@@message{"faceFile":"05_fa_giulio_5_0_1_0_4_0_0_1_0.png","label":"ジュリオ","voiceFile":"giulio_0170.mp3","target":"message"}
+	「……あ、ああ……。おれ、は――
+	　しま、った……ジャンさん、を……。
+	　……あいつら、を……ころして、それで……」
+
+@@message{"faceFile":"05_fa_giulio_5_0_1_0_4_0_0_1_0.png","label":"ジュリオ","voiceFile":"giulio_0171.mp3","target":"message"}
+	「……だ、だめだ……！　こんな――
+	　ジャンさんが、あ……ぶない！
+	　俺が……あ、ああ……！　しまった……」
+
+@@se{"playCount":0,"ambient":false,"id":"Giulio_Step","volume":0.7,"file":"SE_Footstep_0033.mp3"}
+@@soundfade{"time":1000,"volume":0.3,"target":"FIre_ES21"}
+@@image{"file":"BG01_12_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":250,"volume":0,"target":"Giulio_Step"}
+//;EV▽▽▽
+//;bad_ev003
+//;↓ひどく後悔。パニック気味
+@@se{"playCount":0,"ambient":false,"id":"Catch_Giulio","volume":1,"file":"SE_LF_0014.mp3"}
+@@image{"file":"bad_ev003_prison07_01escape21.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"label":"イヴァン","voiceFile":"ivan_0195.mp3","target":"message"}
+	「ま、待て、どこ行くんだこのバッカ」
+
+@@message{"label":"ジュリオ","voiceFile":"giulio_0172.mp3","target":"message"}
+	「ジャン、さんを――
+	　さがして、くる……このままじゃ、あぶない。
+	　このままじゃ……駄目だ、だめ、だ……」
+
+@@soundfade{"time":500,"volume":0,"target":"Catch_Giulio"}
+@@message{"label":"ルキーノ","voiceFile":"luchino_0175.mp3","target":"message"}
+	「まて、カッツォ、バカヤロウ……！
+	　こうやってたまたま、合流出来たのに――
+	　これでお前が探しに出たら、この運も水の泡だぞ」
+
+@@message{"label":"ジュリオ","voiceFile":"giulio_0173.mp3","target":"message"}
+	「はな、せ……。おれ、は――」
+
+//;↓本当は俺が探しに行きたいよ
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0159.mp3","target":"message"}
+	「ま、待てジュリオ……！　く……。
+	　――ここに、いろ、いるんだ、動くなジュリオ、
+	　これは……命令だ……！　……頼む――」
+
+@@message{"label":"ジュリオ","voiceFile":"giulio_0174.mp3","target":"message"}
+	「……っ、く……。しか、し――」
+
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0160.mp3","target":"message"}
+	「ジャンもこっちに向かっているかもしれないんだ――
+	　もし、そうなら……。
+	　このチャンスを無駄には出来ん、待つ、しかない」
+
+@@message{"label":"ジュリオ","voiceFile":"giulio_0175.mp3","target":"message"}
+	「……く……。お……おれは、クッ……」
+
+//;EVここまで▲▲▲
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"time":1000,"volume":0,"target":"FIre_ES21"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

@@ -1,0 +1,274 @@
+//シーンID[ divan02_02town02 ]
+
+@@sound{"volume":1,"file":"BGM_bad04.mp3"}
+@@image{"file":"BG03_45_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+	俺たちは、まだ活気のあるその街路を歩いて――
+	歩道に並ぶ店舗のショウウィンドウや商品とは、お互
+	い完全にシカトしあいながら、歩く。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1013.mp3","target":"message"}
+	「なあ、ジャンよう。どこに向かってるんだ？」
+
+@@message{"target":"message"}
+	……。答えられるようなプランはなかった。
+	俺は歩きながら――ひとりごとのように、言う。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1416.mp3","target":"message"}
+	「このデイバンで戦争するなら……
+	　金も情報も、手下も欲しい、が――」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1417.mp3","target":"message"}
+	「この街に存在する俺のツテは、現状全員、敵。
+	　……屋根とメシのアテみたいなもんがないこともな
+	　い……けど。正直、あそこにはあんまり――」
+
+//;↓ふたりとも別の尾行に気づいた
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1418.mp3","target":"message"}
+	「……ああ――」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1014.mp3","target":"message"}
+	「モテモテだな俺たち――今度は車だぜ」
+
+@@message{"target":"message"}
+	今度は二人同時に尾行に気づいた。
+	車が、いつの間にか、俺たちの背後に……いた。
+
+@@message{"target":"message"}
+	そのセダンは、路駐する場所でも探しているように走
+	り、時おり歩道に乗り上げて停車。
+	そして……俺たちの背後、２０ヤードほどの距離を。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_4_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1015.mp3","target":"message"}
+	「間違いねえ、ついてきてるな」
+
+@@message{"target":"message"}
+	バクシーと俺は、路駐している車のリアウィンドウに
+	映り込んだ追跡車両を見る。
+	……ハナから尾行する気がないような、目立つ車だ。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_0_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1016.mp3","target":"message"}
+	「白いイスパノ・スイザか。やだなあ金持ちは」
+
+@@message{"target":"message"}
+	……カタギが乗る車じゃねえな。
+	さっきのお仲間か、新手か――
+
+//;この時点では、巻き添え被害者の心配よりも、今後の自分たちの行動への反感を受けないようにという配慮。
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1017.mp3","target":"message"}
+	「どうするべえ。
+	　ココで仕掛けられるとカタギが流れ弾食らうけど」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1419.mp3","target":"message"}
+	「そいつは上手くない、な。
+	　……横丁に誘い込む――次の角……」
+
+@@message{"target":"message"}
+	俺が、前を向いたままボソリ、言った。
+	その時だった。
+
+//;SE:車のエンジン音後方から接近　レース系高級車
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"car2","volume":0,"file":"SE_Vehicle_0029.mp3"}
+@@soundfade{"time":1000,"volume":0.3,"target":"car2"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":1500,"volume":0,"target":"car2"}
+	……ッと――
+
+@@message{"target":"message"}
+	背後にいた、イスパノ・スイザが――
+	アクセルを踏まれ、ゆるやかに加速をした音が。
+	低く響くエンジンの咆哮が、ビリっと空気を揺らす。
+
+@@message{"target":"message"}
+	ヤバイか――
+	俺は、そしてバクシーは背後を振り返った。
+
+//バクシーの手が、コートの下の鋼鉄装置に伸びる。
+
+@@message{"target":"message"}
+	横っ飛びに路地にすっ飛ぼうと思っていた俺と、
+	銃把に指を掛けたバクシーは――
+	同時に、同じものを見て。街路で顔を見合わせる。
+
+@@soundfade{"volume":0,"target":"enjin"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_2_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1018.mp3","target":"message"}
+	「おい。まんこがクルマ転がしてるわ。めずらしー」
+
+@@message{"target":"message"}
+	……。
+	ありゃ、まさか――
+
+@@message{"target":"message"}
+	そのイスパノ・スイザの運転席の中で、ハンドルを
+	握っているのは……手袋をした、細っこい手指。
+	そして。深い紺色の服と、白と紺のウィンプル頭巾――
+
+@@message{"target":"message"}
+	いわゆるシスター、修道女だった。
+
+@@se{"playCount":0,"ambient":false,"id":"car","volume":0,"file":"SE_Vehicle_0029.mp3"}
+@@soundfade{"time":500,"volume":0.85,"target":"car"}
+	その女が運転するイスパノ・スイザは、首輪をつけら
+	れ調教されたレーシングエンジンの咆哮を響かせなが
+	ら、俺たちを追い抜き――
+
+@@soundfade{"time":1500,"volume":0,"target":"car"}
+	運転席の窓から、白手袋のシスターの腕がさっと出て。
+	白いセダンは、俺たちのいる歩道の少し先に乗り上げ
+	――停車した。
+
+@@message{"target":"message"}
+	……乗っているのは、その運転手の女だけのようだっ
+	た。
+	こっちを向く銃口も、飛び出してくる男どももいない。
+
+@@message{"target":"message"}
+	……やべえ。
+	もしかしたら……
+
+@@message{"target":"message"}
+	俺たちは出来の悪い坊主のように道端に立って、
+	――様子をうかがう。
+	だが、その修道女は車を降りてこない。
+
+@@message{"target":"message"}
+	……まさか、俺たちとは全く関係ない尼さん？
+	……ただ単に、この通りのどこかに用事があった？
+	……それにしては、さっきの手は何かの合図のようで――
+
+@@soundfade{"time":500,"volume":0,"target":"car"}
+//;SE:進んでゆくジャンとバクシー
+
+@@message{"target":"message"}
+	俺がそんなことを考えながら進んでいるうちに――
+	白いイスパノ・スイザの真横まで来た。
+	それを……相手は待っていたようだった。
+
+@@message{"target":"message"}
+	開いていた助手席側の窓を通して……
+	その修道女の視線が、はすっぱな若い女の声が俺たち
+	めがけて、飛んできた。
+
+@@message{"label":"シスター","target":"message"}
+	「――おい、あんたら。
+	　そこの。デカいのと、金髪野郎。おまえだよ」
+
+@@message{"target":"message"}
+	不意に、俺たちに飛んできたその言葉に――
+	俺はベルトに差したルガーに指を引っ掛けたまま、
+	正直、面食らって……
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_8_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1019.mp3","target":"message"}
+	「ワーオ、尼さんだぜシスターだぜ、ジャン。
+	　童貞坊やたちのオナニーが捗るじぇ」
+
+@@message{"target":"message"}
+	バクシーは平常運転。
+
+@@message{"target":"message"}
+	その女は、俺たちと周囲を警戒するように視線を
+	巡らせ――再び、口を開く。
+
+@@message{"label":"シスター","target":"message"}
+	「そっちのあんた。金髪のあんただよ――
+	　もし、あんたの名前が……ジャン、カルロなら」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1420.mp3","target":"message"}
+	「だったら？」
+
+@@message{"label":"シスター","target":"message"}
+	「――神サマから伝言だよ。
+	　つらくなったら、生まれ故郷のことを思い出せ、
+	　ってね。……それだけさ」
+
+@@message{"target":"message"}
+	そのシスターは、そこまで言うと。
+	シフトレバーに手を掛け、ゆっくりとクラッチを解き
+	放ち……その車体を震わせる。
+
+@@message{"target":"message"}
+	な……。
+	……カッツォ、まさか――
+
+@@message{"target":"message"}
+	俺が、肝臓のあたりをぶん殴られた時のような苦い声
+	を吐き捨てると。
+
+//;SE:スポーツカー、走り出す
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"car3","volume":1,"file":"SE_Vehicle_0028.mp3"}
+@@soundfade{"time":3000,"volume":0,"target":"car3"}
+@@wait{"force":false,"time":1500}
+@@message{"target":"message"}
+	スペイン製の高級車は、俺たちなど道端の空き缶のよ
+	うに置き去りにして、走りだし……
+	ハラに響くエンジン音を残して車道を小さくなってゆく。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_2_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1020.mp3","target":"message"}
+	「シスターってのはもっと清廉潔白できれいなシコれ
+	　るおねえさんだとおもっていました。
+	　――ぼくは失望しました、キリスト教徒やめます」
+
+@@message{"target":"message"}
+	カッキオ。いきなりこんな……
+
+@@soundfade{"time":500,"volume":0,"target":"car3"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1021.mp3","target":"message"}
+	「つーかよ。あれも。ジャン。
+	　おめーが言ってた、この街のツテってやつけ？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1421.mp3","target":"message"}
+	「……まあ、そうなるな。
+	　あれも、というか。アレが、だ……デイバンで一番、
+	　ヤバイ相手だ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1022.mp3","target":"message"}
+	「そらエライこっちゃ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1422.mp3","target":"message"}
+	「……。夜になったら、行こう。
+	　昼間は礼拝のカタギどもに迷惑だ――
+	　なんだったら、俺だけでケリをつけてくる」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1023.mp3","target":"message"}
+	「ンモー。またそういうイケズなこと言う。
+	　いまさらだぜ――俺も混ぜろよ。
+	　いっぺん、試してみたかったんだ。ハハァ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1423.mp3","target":"message"}
+	「……尼さん、をか？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1024.mp3","target":"message"}
+	「いえ、とんでもございません――
+	　いやなに。宗教関係者ミンチにしたら、よう。
+	　ホントにバチが当たるのかどうか。試してみっぺ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_5_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1424.mp3","target":"message"}
+	「……やっぱひとりで行くわ」
+
+@@message{"target":"message"}
+	……夜までは、まだ時間がある。
+	さっき、ハラいっぱい食っておいて正解だった。
+	夜まで歩いて、街の様子を偵察できる……
+
+@@message{"target":"message"}
+	俺が、他人には見えないデカくて重い鎖を引きずって
+	歩き出すと……
+	上機嫌な口笛の音がして、バクシーも歩き出した。
+
+@@image{"file":"BG03_45_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":1000}
+@@soundfade{"volume":0,"time":1500}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf03_slant01_lt.png"}
+@@wait{"force":false,"time":2000}
+@@sestop{}
+//;SE:二人の足音　街の雑踏にぎやか
+// →[divan02_03church01:]
+
+// END

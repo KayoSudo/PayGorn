@@ -1,0 +1,384 @@
+//シーンID[ as01_bernardo_006 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;ジャンの部屋
+@@sound{"volume":0,"file":"BGM_17.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG10_03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"01_fa_gian_1_1_8_3_6_1_0.png","label":"Джан","voiceFile":"gian_2941.mp3","target":"message"}
+	«Чёрт…… я слишком мягок…»
+
+@@message{"target":"message"}
+	Вернувшись в комнату, я сел в кресло и
+	схватился за голову.
+
+@@message{"target":"message"}
+	Был маменькиным сынком…… Я — якудза,
+	живущий насилием, грязью и злодеяниями,
+	их босс.
+
+@@message{"target":"message"}
+	А я уже почти забыл об этом…… мальчишка
+	что ли. От отвращения к себе тошнит.
+
+@@message{"faceFile":"01_fa_gian_1_1_4_0_6_1_0.png","label":"Джан","voiceFile":"gian_2942.mp3","target":"message"}
+	«…В последнее время расслабился, потому что зарабатывал как
+	законная фирма……»
+
+@@layervisible{"visible":false,"id":"message"}
+//;ＳＥ　電話リンリン
+@@se{"playCount":0,"ambient":true,"id":"Phone_Bell1","volume":0.8,"file":"SE_Electric_0013.mp3"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	Протягиваю руку к зазвонившему
+	телефону, с лёгким страхом.
+
+@@layervisible{"visible":false,"id":"message"}
+//;ＳＥ　電話取る
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki1","volume":0.5,"file":"SE_A6_14393.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Juwaki1"}
+@@wait{"force":false,"time":750}
+//03_fa_bernardo_2_1_0_0_1_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0470_phone.mp3","target":"message"}
+	«…Джан, это я. …Сейчас мне можно к тебе прийти?»
+
+@@message{"faceFile":"01_fa_gian_2_1_10_2_0_0_0.png","label":"Джан","voiceFile":"gian_2943.mp3","target":"message"}
+	«Бернардо. А-а──»
+
+//;ＳＥ　電話切る
+
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_Oku1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG10_03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@se{"playCount":0,"ambient":false,"id":"Knock1","volume":1,"file":"SE_Facilities_0018.mp3"}
+@@message{"target":"message"}
+	Прежде чем я успел придумать, зачем это,
+	в дверь комнаты постучали.
+
+@@soundfade{"time":500,"volume":0,"target":"Knock1"}
+@@message{"faceFile":"01_fa_gian_1_1_4_1_1_0_0.png","label":"Джан","voiceFile":"gian_2944.mp3","target":"message"}
+	«──Входи»
+
+//;ＳＥ　扉開く
+@@se{"playCount":0,"ambient":false,"id":"Door_Open1","volume":1,"file":"SE_A6_22582.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@image{"file":"03_st_bernardo_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Door_Open1"}
+@@message{"faceFile":"03_fa_bernardo_2_1_1_0_7_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0471.mp3","target":"message"}
+	«Прости, что ночью. Хотел немного поговорить о дальнейших
+	делах.»
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_2945.mp3","target":"message"}
+	«Садись. Виски подойдёт?»
+
+@@se{"playCount":0,"ambient":false,"id":"Suwaru1","volume":1,"file":"SE_Action_0008.mp3"}
+@@image{"file":"BG10_03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Suwaru1"}
+@@message{"target":"message"}
+	Перед ужином я── надеясь,
+	что Бернардо
+	вот так посреди
+
+@@message{"target":"message"}
+	ночи придёт навестить
+	меня, возбуждаясь
+	и всё такое──.
+
+@@message{"target":"message"}
+	А-а, правда расслабился…….
+
+//;ＳＥ　グラスにウヰスキーを注ぐ（氷無し）
+@@se{"playCount":0,"ambient":false,"id":"Sosogu1","volume":1,"file":"SE_Kitchen_0016.mp3"}
+@@message{"target":"message"}
+	О том, что GD атакуют
+	чикагские организации,
+	я слышал в болтовне-докладах.
+
+@@message{"target":"message"}
+	Даже
+	не применяя это
+	к Дэ́йвану, я…….
+
+@@soundfade{"time":1000,"volume":0,"target":"Sosogu1"}
+@@message{"target":"message"}
+	Чёрт, от собственной жалкости в негатив
+	впадаю… А ведь времени и запаса на такое
+	дальше может и не быть…!
+
+@@message{"faceFile":"01_fa_gian_1_1_8_3_6_1_0.png","label":"Джан","voiceFile":"gian_2946.mp3","target":"message"}
+	«Чёрт……»
+
+@@message{"target":"message"}
+	Бернардо, отпивая налитый мною виски,
+	глубоко утонул в диване.
+
+//;ウィスキーを呷ってから
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_7_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0472.mp3","target":"message"}
+	«…………Джан? Что случилось?»
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_2947.mp3","target":"message"}
+	«Нет, это моё… Больше о том: что делать будем……?»
+
+@@message{"target":"message"}
+	На мой неясный вопрос Бернардо слегка
+	потянул уголок рта вбок.
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_3_7_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0473.mp3","target":"message"}
+	«Чикагские якудза предъявят претензии — это было известно с
+	самого начала.»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_7_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0474.mp3","target":"message"}
+	«В то время, год назад── чтобы CR:5 заключить мир с GD,
+	необходима была посредническая организация сильнее обеих.
+	Обязательно необходима.»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_4_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0475.mp3","target":"message"}
+	«И то, что это впустит внешнюю беду, я понимал…… но чтобы
+	выжить в то время, другого средства не было.»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_3_7_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0476.mp3","target":"message"}
+	«Любое худшее действие…… лучше, чем смерть, думал я. И
+	сейчас──»
+
+@@message{"target":"message"}
+	Бернардо с усталым лицом улыбнулся и
+	смотрит на меня.
+
+@@message{"faceFile":"03_fa_bernardo_4_1_2_4_2_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0477.mp3","target":"message"}
+	«──Нет, сейчас по-другому. Лучше, чем потерять тебя, Джана, —
+	нет.»
+
+@@message{"faceFile":"03_fa_bernardo_4_1_3_3_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0478.mp3","target":"message"}
+	«──Ради того, чтобы не потерять тебя, я готов сделать что
+	угодно.»
+
+@@message{"target":"message"}
+	От тех слов я── о том перемирии
+	год назад ── о том,
+	как Бернардо, отдав наживкой
+
+@@message{"target":"message"}
+	свою женщину, пожертвовал
+	ею, устранил заклятого
+	врага и закончил войну…….
+
+@@message{"target":"message"}
+	Абсолютно забыть невозможно,
+	забывать
+	нельзя — о том
+
+@@message{"target":"message"}
+	самом, когда вовлёк
+	незамешанных, —
+	снова вспоминал.
+
+@@message{"target":"message"}
+	Бернардо, ради меня потерявший некогда
+	любимую женщину.
+
+@@message{"target":"message"}
+	Ещё… чувство, будто Бернардо может
+	потерять многое, и я──.
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_1_0_0.png","label":"Джан","voiceFile":"gian_2948.mp3","target":"message"}
+	«Тебе это… хорошо разве……»
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0479.mp3","target":"message"}
+	«Сказал ведь. Мне, если есть ты── всё, брошу.»
+
+@@message{"faceFile":"01_fa_gian_3_1_4_1_1_0_0.png","label":"Джан","voiceFile":"gian_2949.mp3","target":"message"}
+	«………………»
+
+@@message{"target":"message"}
+	Чёрт. …Смеяться не могу. Обычной лёгкой
+	болтовни не выходит…….
+
+@@message{"target":"message"}
+	Вдруг замечаю: Бернардо виски в стакане
+	едва попробовал — наполовину не тронул.
+
+@@message{"faceFile":"01_fa_gian_2_1_10_0_4_0_0.png","label":"Джан","voiceFile":"gian_2950.mp3","target":"message"}
+	«…Ты не очень пьёшь. Устал что ли?»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_0_7_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0480.mp3","target":"message"}
+	«Это── теперь надо связаться с контактным лицом GD──»
+
+@@message{"faceFile":"01_fa_gian_2_1_9_0_4_0_0.png","label":"Джан","voiceFile":"gian_2951.mp3","target":"message"}
+	«Понятно……»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_1_5_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0481.mp3","target":"message"}
+	«Ты пораньше отдыхай. Сон важен. …Прости, что в последнее
+	время не можешь спокойно…»
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_5_0_0.png","label":"Джан","voiceFile":"gian_2952.mp3","target":"message"}
+	«Извинения быстрые у тебя, дурак… Некоторое время ведь
+	спокойно не сможешь?»
+
+@@se{"playCount":0,"ambient":false,"id":"Dakisime1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Dakisime1"}
+	Бернардо скользнул
+	ко мне
+	ближе. Расширил
+
+@@message{"target":"message"}
+	обе руки
+	и обвил моё
+	тело──.
+
+@@message{"faceFile":"03_fa_bernardo_3_1_1_3_2_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0482.mp3","target":"message"}
+	«На сегодня только этого──»
+
+@@message{"target":"message"}
+	Легко, нежно обнял меня и поцеловал в
+	волосы.
+
+@@message{"target":"message"}
+	И затем, будто вдруг вспомнив,
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0483.mp3","target":"message"}
+	«Всё в порядке. …К твоему дню рождения я постараюсь это
+	закончить.»
+
+@@message{"target":"message"}
+	Я на миг задержался с пониманием этих
+	слов.
+
+@@message{"faceFile":"01_fa_gian_3_1_4_2_7_0_0.png","label":"Джан","voiceFile":"gian_2953.mp3","target":"message"}
+	«День рождения……. …А-а, забыл.»
+
+@@message{"target":"message"}
+	День рождения второго
+	— официальное
+	событие организации.
+
+@@message{"target":"message"}
+	Вечеринки и
+	совещания, честно,
+	от слова «день
+
+@@message{"target":"message"}
+	рождения» волнение
+	уже пропало. Надоело,
+	то есть.
+
+@@se{"playCount":0,"ambient":false,"id":"Tatsu1","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"03_st_bernardo_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Отнявший от меня тело Бернардо встаёт.
+
+@@soundfade{"time":500,"volume":0,"target":"Tatsu1"}
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0484.mp3","target":"message"}
+	«Спокойной ночи, мой милый»
+
+//;ＳＥ　扉バタン（出ていく示唆）
+
+@@image{"file":"BG10_03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@se{"playCount":0,"ambient":false,"id":"Door_Close1","volume":1,"file":"SE_ld1_00354.mp3"}
+	Улыбнувшись, ушёл.
+
+@@soundfade{"time":500,"volume":0,"target":"Door_Close1"}
+	──Чувствую, грядут неприятности цунами.
+
+@@message{"target":"message"}
+	Я опустошил свой стакан, а остатки в
+	стакане Бернардо тоже влил в желудок.
+
+@@message{"target":"message"}
+	Вкуса нет──.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf04_cylindrical01_vrt.png"}
+@@message{"target":"message"}
+	Даже подумав «тогда спать»──.
+
+@@message{"target":"message"}
+	Бернардо, связывающийся с
+	GD, Лукино, которого деды
+	правления наверняка допекают
+
+@@message{"target":"message"}
+	невозможными требованиями,
+	и Джулио, готовящий
+	ножи и боеприпасы…….
+
+@@message{"target":"message"}
+	И, а сейчас в квартале удовольствий,
+	перед насилием и бранью,
+	злобойпартнёра, которого
+
+@@message{"target":"message"}
+	нельзя просто так раздавить──
+	и Иван, которому только и
+	остаётся смотреть на это…….
+
+@@message{"target":"message"}
+	Фигуры товарищей в голове кружатся,
+	спать, похоже, не выйдет…….
+
+@@soundfade{"volume":0,"time":250}
+@@image{"file":"BG10_03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf04_cylindrical01_vrt.png"}
+@@message{"faceFile":"01_fa_gian_4_1_2_2_0_0_0_0.png","label":"Джан","voiceFile":"gian_2954.mp3","target":"message"}
+	«То есть, а это…?»
+
+@@message{"target":"message"}
+	Я замечаю лёгкую зацепку.
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_2955.mp3","target":"message"}
+	«Иван, всё в порядке ли……. То есть, Бернардо, почему самому
+	опасному парню доверил……»
+
+@@message{"target":"message"}
+	Квартал удовольствий,
+	хоть немного
+	другая зона,
+
+@@message{"target":"message"}
+	но это сино́ги
+	двоих — Ивана
+	и Лукино.
+
+@@message{"target":"message"}
+	Если окружать чикагских
+	ребят, устроивших беспорядки,
+	то и Лукино с
+
+@@message{"target":"message"}
+	подчинёнными годился бы,
+	нет, скорее наоборот
+	— он больше подходил.
+
+@@message{"target":"message"}
+	Бернардо,
+	почему вспыльчивому
+	Ивану
+
+@@message{"target":"message"}
+	с коротким
+	фитилём──?
+
+@@message{"target":"message"}
+	…Слишком много думаю──?
+
+// →[as01_bernardo_007:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

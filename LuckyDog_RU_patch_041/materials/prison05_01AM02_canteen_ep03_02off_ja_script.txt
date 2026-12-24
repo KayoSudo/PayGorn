@@ -1,0 +1,311 @@
+//シーンID[ prison05_01AM02_canteen_ep03_02off ]
+
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant02_rt.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@wait{"force":false,"time":500}
+//;背景:刑務所/中央通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:ざわめき　哄笑ギャングたち
+
+@@message{"target":"message"}
+	食堂の入り口は――あの、クソッタレた光景。
+	ギャングどもが我が物顔で門番中だ。
+
+@@message{"target":"message"}
+	……その中には……。よし、オッケー。
+	俺の顔を覚えている、因縁つけてきた野郎は混じって
+	いない。イケるな。
+
+@@message{"target":"message"}
+	俺は、ゴマすり野郎そのままのツラと声を作って……。
+
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@message{"faceFile":"01_fa_gian_2_0_0_4_4_0_0.png","label":"ジャン","voiceFile":"gian_0491.mp3","target":"message"}
+	「すいやせ～ん……兄貴達ぃ～。
+	　その、残飯とか残ってねーですかねぇ……？」
+
+@@message{"target":"message"}
+	きょろっと見渡した俺にギャングの一人が気づき、
+	ぎょっとした顔をしたが――
+
+@@message{"label":"囚人54","target":"message"}
+	「アア？　あー……　残飯あさりかよ、クソが……！
+	　何も残ってねーよ！
+	　とっとと失せろマカロニ野郎！」
+
+@@message{"faceFile":"01_fa_gian_2_0_12_3_4_2_0.png","label":"ジャン","voiceFile":"gian_0492.mp3","target":"message"}
+	「そ、そーでしたか、ほんとすんません……！
+	　で、では、失礼しやす～」
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	俺は何も見てませんという顔をしながら、へこへこし、
+	そそくさと食堂、ゴリラ共の巣窟から――
+	……脱出。
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@message{"target":"message"}
+	あんなしょんべんしてるぐらいの時間に思わぬ拾い
+	ものがひとつ。
+
+@@message{"target":"message"}
+	おーおー……いいモン見れたぜ～？
+	しっかし、一歩間違えば……ヤバかった……かな？
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	さっきのアレは……昔でも……今のムショでも……
+	――異様な光景だ。
+
+@@message{"target":"message"}
+	あんなのが、看守にバレたら大事だ。
+	一昨日のギャングだらけの大宴会でも……
+	ソレはなかった。
+
+@@message{"target":"message"}
+	ちらと、あの野郎が不自然に立ち上がった後ろ、
+	隣のお仲間の一人が、速攻で隠した――アレ。
+
+@@message{"target":"message"}
+	……酒。
+	――しかも……上物。
+
+@@message{"target":"message"}
+	武器類は言わずもがな、酒も刑務所じゃご法度だ。
+
+@@message{"target":"message"}
+	シモン爺は密造酒をこさえたりはしているが……
+	あんな大ぴらにやるなんて自殺行為はしねえ。
+
+@@message{"target":"message"}
+	それが……あそこにある。
+	しかも幹部クラスでもない奴が飲めるんなら……
+	アソコには、もっと酒があるはずだ。
+
+@@soundfade{"volume":0,"time":1500}
+@@message{"target":"message"}
+	８番房の近くの食堂に陣取ったギャング……。
+	めったにお目にかかれない上物の酒……。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_gt18.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf05_circle01.png"}
+	あー……嫌な予感がする……。
+
+@@message{"target":"message"}
+	……あの８番房――。
+	あの脱獄に必ずなくてはならないキーアイテムの
+	ひとつ、８番房のトンネル。
+
+@@message{"target":"message"}
+	嫌なシゴトも避けては通れぬ……。
+
+@@message{"target":"message"}
+	その８番房の方の通路にはトイレが、ある。
+	俺は、チラと周囲を警戒し、その方向に行く俺を誰も
+	怪しんでいないのを確かめて――進む。
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep2","volume":0.75,"file":"SE_Footstep_0013.mp3"}
+//;背景:刑務所/１階通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	トイレの前には、損な見張りの仕事で不機嫌丸出しの
+	看守どもが居たが……。
+
+@@message{"target":"message"}
+	食堂の方から来た俺を呼び止め、インネンをつけるほ
+	どヒマで、空気の読めない看守はいないようだった。
+	俺はそのまま通路を進み……。
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical03_hrz.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical03_hrz.png"}
+	８番房のほうから、数人の囚人たちが歩いてきた。
+	俺とすれ違う時も無言で、何か緊張したツラをして食
+	堂の方に、向かう。全員、多分ゴンザレスの手下だ。
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	――……ん？
+
+@@message{"target":"message"}
+	何でアイツらあんな顔がこわばってたんだ……？
+	しかもめっちゃ睨まれて、因縁つけられるのかと
+	思ってちょっとビビっちゃったわ。
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep2"}
+	……さて。
+
+@@message{"target":"message"}
+	――あの穴、８番房のトンネル。
+	あれが使えるかどうかが、今回の計画では最大の
+	ポイント、いわゆるボトルネックというやつだ。
+
+@@message{"target":"message"}
+	……俺は、８番房のある通廊の角で、タバコを出して、
+	そこで一服する下っぱのフリをして……。
+	怪しまれないよう、通廊の向うを見る。
+
+@@soundfade{"volume":0,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Gian_HeartBeat01","volume":1,"file":"SE_Medical_0003.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	――！？
+
+@@soundfade{"time":250,"volume":0,"target":"Gian_HeartBeat01"}
+	見張りが……いやがる！？
+	しかも……ＧＤの野郎じゃねえか！！
+
+@@message{"faceFile":"","label":"囚人56","voiceFile":"","target":"message"}
+	「……ボスのぶんは、どうした？」
+
+@@message{"faceFile":"","label":"囚人57","voiceFile":"","target":"message"}
+	「ああ、さっきのヤツらが運んでった。
+	　今日のぶんは、あれで全部だろ――
+	　俺らも交代してもらって、めし食おうぜ」
+
+@@sound{"volume":0,"file":"BGM_bad14.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	なんてこった……！！
+	俺の切り札は――
+	先に、ギャングのツバがついていやがった……！！
+
+@@message{"target":"message"}
+	……ゴンザレス一味が、ガッチリ押さえていた――！？
+
+@@message{"target":"message"}
+	あの会話だけで充分だ。
+	さっきのアホが飲んでたあの酒は――
+
+@@message{"target":"message"}
+	俺が使おうと思ってた８番房のトンネルを使って
+	運ばれたもの……！！
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……俺は、絶望と怒り、焦燥で目の前が暗くなる。
+	……やけになって、全て放り出したくなる。
+	……駄目だ、落ち着け――まだ……！　まだだ……。
+
+@@message{"target":"message"}
+	……ぐるぐるしている頭のなかで考える。
+
+@@message{"target":"message"}
+	さっきすれ違った奴らは、運んだブツを食堂に持って
+	行く運び屋――
+
+@@message{"target":"message"}
+	……クッソ……
+
+@@message{"target":"message"}
+	……俺の切り札は、ギャングに押さえられていた。
+	……８番房のトンネルは、もう使えない。
+	……いや――今は、使えない。
+
+@@message{"target":"message"}
+	……いや、まてよ――
+
+@@message{"target":"message"}
+	……逆をいえば、あのトンネルは――生きている……！？
+	……ギャングどもが、密輸に使っている？？
+	……ということは――
+
+@@message{"target":"message"}
+	――使える…………
+
+@@message{"target":"message"}
+	切り札は、相手の持ち札の山に入れられちまった。
+	だが――
+	なんとかして、そいつを吐き出させれば……！
+
+@@message{"target":"message"}
+	間違いない。
+	８番房のトンネルはまだ生きていて、しっかり外部と
+	繋がってる。ギャングはそれを知っていて、使ってる。
+
+@@message{"target":"message"}
+	……トンネルを押さえられているのは予定外だった。
+	……だが――
+	……まだ、あの穴がバリバリ使えることはわかった。
+
+@@params{"randomFlg":false,"parameter":{"Memo_Prison_Flag_P_Tunnel_prison05_01AM02_canteen_ep03_02off":"‐${DayPrison}${ActionPrison}食堂：８番房のトンネルを確認"},"global":false}
+@@message{"target":"message"}
+	……少しの計画の変更で――
+	……逆にこのピンチをチャンスにひっくり返せるか――
+	……トンネルについている見張りは少ない――
+
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	過呼吸になりそうなのを、煙草と一緒に大きく吸って……
+	――吐き出す。
+
+@@message{"target":"message"}
+	俺のシノギ、脱獄計画。
+	しかるべき時に、お仲間の幹部四人を全員、きっちり
+	引き連れてここを通りぬけ……。
+
+@@message{"target":"message"}
+	そして、あのトンネルを使って塀の外に、出る。
+	――いったんシャバに出ちまえば、今回の俺のシノギ
+	はそこで終わる。
+
+@@message{"target":"message"}
+	あとは、ベルナルドが手配してくれているお仲間に
+	任せておけば、その週のうちに俺たちはデイバンで
+	乾杯できている……はず、だ。
+
+@@message{"target":"message"}
+	あえてバカでもわかるぐらいに単純化した構想を、
+	頭で思い描き……
+
+@@message{"target":"message"}
+	……脱獄は様々取り除けば至ってシンプル。
+	カードは運次第ってね。
+
+@@message{"target":"message"}
+	俺はタバコの火を手で消し――
+	見張りに怪しまれないうちに退散した。
+
+// →[prison05_02PM01_intro:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

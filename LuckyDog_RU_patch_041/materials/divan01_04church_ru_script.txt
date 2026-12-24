@@ -1,0 +1,196 @@
+//シーンID[ divan01_04church ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1500}
+//;-------------
+//;背景:デイバン/ダウンタウン/教会/外観（夜）
+
+@@image{"file":"BG03_46_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant02_rt.png"}
+@@sound{"volume":1,"file":"BGM_16.mp3"}
+	——Полночь. В одном углу центра Дайвана.
+	В кабинете настоятельницы монастыря
+	Святой Риты ещё горел свет.
+
+//;背景:デイバン/ダウンタウン/教会/礼拝堂（夜）
+
+@@image{"file":"BG03_49_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical03_hrz.png"}
+	Пристроенный сиротский приют, дети,
+	засыпающие там——
+
+//;SE:ぞんざいなノック　ドアを開ける
+
+@@soundfade{"volume":0,"time":1000}
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"knock","volume":1,"file":"SE_Facilities_0021.mp3"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"knock2","volume":1,"file":"SE_Facilities_0021.mp3"}
+	Внезапно. В тишине небрежно прозвучал
+	звук стука в дверь. Тереза бросила туда
+	острый взгляд.
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"volume":0,"target":"knock2"}
+@@soundfade{"volume":0,"target":"knock"}
+@@se{"playCount":0,"ambient":false,"id":"door","volume":1,"file":"SE_A5_01022.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_0_0_0.png","label":"Макс","voiceFile":"max_0178.mp3","target":"message"}
+	«А-а. Э-э, извините-е. Можно на минуточку, не-е?»
+
+@@soundfade{"volume":0,"target":"door"}
+	Топотом вошедший, неучтивый тот
+	мужчина…… крупный, в кожаной куртке, с
+	немецким акцентом мужчина средних
+
+@@message{"target":"message"}
+	лет…… не похож на обывателя, грубиян.
+
+//;テレサ:修道院長。ジャンの育ての親。アレッサンドロ、イーサン、ジェルソミーナ（ジャンの実母。死亡）、カルロ（ジャンの叔父。死亡）とは旧知。
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"step","volume":1,"file":"SE_Footstep_0019.mp3"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"11_st_max_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"volume":0,"target":"step"}
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","label":"Тереза","voiceFile":"teresa_0001.mp3","target":"message"}
+	«……Что вам угодно. Здесь женский монастырь—— Прошу
+	удалиться».
+
+@@sound{"volume":0,"file":"BGM_bad11.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"11_st_max_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"11_fa_max_bad1_0_6_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0179.mp3","target":"message"}
+	«А-а, чё-чё! Прошу-у-у. Так это, только что в Дайван приехал я, а.
+	Внезапно бензин кончился. Ну, грузовик этот——»
+
+//;ノンネ:修道女。ドイツ語
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0180.mp3","target":"message"}
+	«В совершенно тёмном центре встал, вот уже. Тогда и увидел свет
+	отсюда. Прошу, нонна～»
+
+@@message{"faceFile":"11_fa_max_bad1_0_3_0_0_0_0_0_0.png","label":"Макс","voiceFile":"max_0181.mp3","target":"message"}
+	«Поблизости ночной заправки нет, а? Ещё и дорогу если
+	подскажете…… А-а, и ещё. Проголодался я……»
+
+@@message{"faceFile":"14_fa_teresa_0_0_0_1_0.png","label":"Тереза","voiceFile":"teresa_0002.mp3","target":"message"}
+	«……Бензин, если надо, продадим из наших запасов. Уходите. Я уже
+	говорила: здесь женский монастырь——»
+
+@@image{"file":"11_st_max_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0182.mp3","target":"message"}
+	«А-а, извините-извините. ……Так-так, моё везение тоже истрепалось.
+	Из Роквелла выехал сюда, ничего хорошего нет».
+
+//;イーサン関連で心当たり
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","label":"Тереза","voiceFile":"teresa_0003.mp3","target":"message"}
+	«……Роквелл?»
+
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0183.mp3","target":"message"}
+	«И вдобавок, с Джаном этим разминулся ведь. ……В этом широком
+	Дайване их искать, ах! Даже если хранитель-ангел поможет,
+	тяжело……»
+
+//;ジャン、デイバン、心当たり
+//soundfade{"volume":0,"time":1000}
+@@message{"faceFile":"14_fa_teresa_0_0_0_1_0.png","label":"Тереза","voiceFile":"teresa_0004.mp3","target":"message"}
+	«……! Джан……?»
+
+@@message{"target":"message"}
+	Огромный мужчина перед глазами,
+	обессиленный, чесал голову в лохмах. ……О
+	растерянности и потрясении сестры перед
+
+@@message{"target":"message"}
+	глазами он совсем даже и не замечал.
+
+//;これは情報を得ねばなるまい
+//sound{"volume":1,"file":"BGM_bad14.mp3"}
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","label":"Тереза","voiceFile":"teresa_0005.mp3","target":"message"}
+	«――Путешественник. Бензин и еду дадим вам. Дорогу подскажем,
+	сюда……»
+
+@@image{"file":"11_st_max_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"11_fa_max_bad1_0_6_0_0_0_0_0_0.png","label":"Макс","voiceFile":"max_0184.mp3","target":"message"}
+	«О. Понимает, значит, нонна! Хе-хе, всё же мой ангел-хранитель
+	настоящий～»
+
+@@message{"target":"message"}
+	Лицо Терезы, ведшей Макса в другую
+	комнату, глаза…… на дешёвый кулон,
+	украшавший шею Макса, на мгновение
+
+@@message{"target":"message"}
+	направлены…… и потом.
+
+//;通販ペンダントはテレサの副業
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","label":"Тереза","voiceFile":"teresa_0006.mp3","target":"message"}
+	«Да. Вы, похоже, человек везучий——»
+
+@@message{"target":"message"}
+	В глазах Терезы маленькая, но странная
+	улыбка, которую можно было принять за
+	жалость или насмешку, всплыла—— и
+
+@@message{"target":"message"}
+	исчезла. Снова ставшие холодными, как
+	родниковая вода, глаза Терезы,
+
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","label":"Тереза","voiceFile":"teresa_0007.mp3","target":"message"}
+	«Но, похоже, вы потерялись с друзьями. Если угодно, за едой—— в
+	нашем монастыре примем для вас передачу?»
+
+@@image{"file":"11_st_max_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_0_0_0.png","label":"Макс","voiceFile":"max_0185.mp3","target":"message"}
+	«О, это спасёт, но. Только вот. Джан этот, и Бакши, чёрт побери. Оба
+	по части церкви негодяи безнадёжные».
+
+//;イーサンのお気に入りのバクシー、というのも知っているので、つい口が。
+@@message{"faceFile":"14_fa_teresa_0_0_0_1_0.png","label":"Тереза","voiceFile":"teresa_0008.mp3","target":"message"}
+	«……! ……Что вы имеете в виду……»
+
+@@image{"file":"11_st_max_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;どういう、を教会に縁がないコトについてだと勘違い。
+@@message{"faceFile":"11_fa_max_bad1_0_3_0_0_0_0_0_0.png","label":"Макс","voiceFile":"max_0186.mp3","target":"message"}
+	«Ах! Я-то другой, ладно? На родине с мамой исправно в церковь
+	ходил. В последнее время давненько не был, ха-ха-ха, а».
+
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","label":"Тереза","voiceFile":"teresa_0009.mp3","target":"message"}
+	«Вот как. Ваша матушка здорова ли――»
+
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG03_49_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	Тереза развернулась и, повернувшись
+	спиной к Максу, пошла вперёд.
+
+@@message{"target":"message"}
+	……На том лице.
+
+//;↓愛する息子（みたいな）が生きている。それが死地に飛び込んできたことを悲観。
+@@message{"faceFile":"14_fa_teresa_0_0_1_1_0.png","label":"Тереза","voiceFile":"teresa_0010.mp3","target":"message"}
+	«……Джан……»
+
+@@message{"target":"message"}
+	Суровый, и что-то судьбоносное решивший
+	такой цвет всплыл, и зрачки с губами едва
+	заметно дрожали.
+
+@@image{"file":"BG03_49_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":2000}
+@@sestop{}
+// →[divan02_01rockfort01:]
+// END

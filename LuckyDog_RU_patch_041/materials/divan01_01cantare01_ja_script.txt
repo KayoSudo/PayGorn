@@ -1,0 +1,347 @@
+//シーンID[ divan01_01cantare01 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1500}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant02_rt.png"}
+@@wait{"force":false,"time":1000}
+//;背景:デイバン/中心街（夜）
+//;背景:デイバン/中心街/ラ・カンターレ/店内（照明）
+//;本編のルキーノの店と同じ場所。店名が変わった。
+//;SE演出　店の喧騒　嬌声など多め　下品
+@@se{"playCount":0,"ambient":false,"id":"zawa2","volume":0,"file":"SE_Ambient_0005.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"zawa","volume":0,"file":"SE_Ambient_0007.mp3"}
+@@soundfade{"time":1000,"volume":0.6,"target":"zawa2"}
+@@soundfade{"time":1000,"volume":0.35,"target":"zawa"}
+@@image{"file":"BG03_23_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical03_hrz.png"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	そこは廃業したボーリング場の中に作られた、ナイト
+	クラブ。
+
+@@message{"target":"message"}
+	そして、ステージから少し離れた、ホールの上手の方
+	にある貴賓席のあたりは、照明も控えめで空調が効き……
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":3000,"volume":0,"target":"zawa2"}
+@@soundfade{"time":3000,"volume":0,"target":"zawa"}
+@@wait{"force":false,"time":1500}
+//;SE演出　静かな雰囲気に
+
+@@message{"target":"message"}
+	南洋を思わせる観葉植物の鉢の列で飾られ、そして仕
+	切られたボックス席には、ただの金持ちともヤクザと
+	も違う、重い雰囲気の男たちの影があった。
+
+@@se{"playCount":0,"ambient":false,"id":"chair","volume":1,"file":"SE_A6_06173.mp3"}
+	その席のひとつに、ダンサーの女もスタッフも連れず
+	に、男が一人――
+	不健康な太り方をした大柄な男が腰を下ろした。
+
+@@soundfade{"time":500,"volume":0,"target":"chair"}
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"fire","volume":1,"file":"SE_Misc_0005.mp3"}
+	誰もいないその席で、スーツ姿のその肥満男は汗を手
+	でぬぐい飛ばしながら……
+	テーブルの上のシガーをくわえて火をつける。
+
+@@soundfade{"time":1000,"volume":0,"target":"zawa2"}
+@@soundfade{"time":1000,"volume":0,"target":"zawa"}
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@message{"faceFile":"28_fa_honus_0_1_0_2_0_0.png","label":"ホーナス","voiceFile":"honus_0018.mp3","target":"message"}
+	「……ふう。――クソが、つまんねえ店だ。
+	　コットンクラブも退屈だったが……
+	　こっちは変に気取りやがって、胸くそワリイ」
+
+@@soundfade{"time":500,"volume":0,"target":"fire"}
+	シガーの煙と一緒に、下品な言葉を吐き捨てたのはロッ
+	クウェルのギャング、ＧＤ団。その幹部である、ホー
+	ナス・オサリバンだった。
+
+@@message{"target":"message"}
+	ホーナスは手下も連れず、そして酒と女を運ばせるで
+	もなく、その席で不機嫌そうにシガーをふかし、そし
+	て――
+
+@@message{"faceFile":"28_fa_honus_0_1_0_2_0_0.png","label":"ホーナス","voiceFile":"honus_0019.mp3","target":"message"}
+	「ここは、話しても大丈夫なんだろうなあ、え？」
+
+@@message{"target":"message"}
+	ホーナスはほとんど吸ってないシガーをねじ消すと、
+	彼の座るソファの背後側の席、観葉植物で仕切られた
+	後ろの席に向かって、無遠慮な声を投げた。
+
+@@message{"target":"message"}
+	そのホーナスの声に。
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0001.mp3","target":"message"}
+	「……かまわん。人払いはしてある」
+
+@@message{"faceFile":"","label":"バローネ","voiceFile":"barone_0001.mp3","target":"message"}
+	「……ドン・ボンドーネ。
+	　よろしいのですか、あんな野郎とじかに話など――」
+
+//;ミスタ・オサリバン:ホーナスのこと
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0002.mp3","target":"message"}
+	「黙っておれ。
+	　――ミスタ・オサリバン。ロックウェルのことは、
+	　当然耳に入っているだろうが……」
+
+@@message{"target":"message"}
+	その背後の席から、幾人かの男たちの声が返ってくる。
+	その席に座っているのは――
+	いい仕立ての夜会服を着た、イタリア系の男たち。
+
+@@message{"target":"message"}
+	恰幅のいい、だが強面の老人と、それに付き従う同じ
+	イタリア系の男たち。
+	彼らも、どう見てもただの市民、金持ちではない。
+
+@@message{"target":"message"}
+	ざわめいていたそのイタリア人たちを、一声で黙らせ
+	て話を切りだしたのは――
+
+@@message{"target":"message"}
+	東海岸でも名だたる名家、そして有数の資産家である
+	ボンドーネ家の総帥にして、ＣＲ：５役員会理事。
+	コージモ・ボンドーネ。
+
+@@message{"target":"message"}
+	ドン・コージモは……
+	彼の所属するＣＲ：５、その仇敵であるＧＤ団の幹部
+	と話を続ける。
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0003.mp3","target":"message"}
+	「ロックウェルの抗争で、ＧＤ団は壊滅状態になった。
+	　まだボス・イーサンは生きているようだが……
+	　その件。貴様の計画に、支障はないだろうな？」
+
+@@message{"faceFile":"28_fa_honus_0_1_0_2_0_0.png","label":"ホーナス","voiceFile":"honus_0020.mp3","target":"message"}
+	「ハッ、何かと思えば。
+	　こっちは手駒の兵隊、まるっと連れてデイバンに来
+	　てるんだ、ロックウェルがどうなろうが知ったことか」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0004.mp3","target":"message"}
+	「シカゴと組んでいた男は死んだそうだな。
+	　その抗争でアウトランダーの大物もやられている」
+
+@@message{"faceFile":"28_fa_honus_0_0_0_2_0_0.png","label":"ホーナス","voiceFile":"honus_0021.mp3","target":"message"}
+	「デイヴのマヌケが仕掛け損なった、それだけさ。
+	　――あいつが死んでくれて清々したぜ！
+	　イーサンも道連れにしてくれりゃ良かったんだがな」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0005.mp3","target":"message"}
+	「では……。
+	　ロックウェルが、今度の件でこちらに介入してくる
+	　ことは無い。その力はもう無い、ということだな」
+
+@@message{"faceFile":"28_fa_honus_0_3_0_2_0_0.png","label":"ホーナス","voiceFile":"honus_0022.mp3","target":"message"}
+	「ああ。あとイーサンのところに残ってる手駒は……
+	　ファック、クソッタレたキチガイ野郎だけだが。
+	　あいつ一匹じゃあ、何もできんさ」
+
+@@message{"faceFile":"28_fa_honus_0_0_0_2_0_0.png","label":"ホーナス","voiceFile":"honus_0023.mp3","target":"message"}
+	「今度のヤマが片付いたら、俺がイーサンを始末して
+	　あのクソみたいな街を更地にしてやるさ、ハハッ」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0006.mp3","target":"message"}
+	「貴様らの組織のことはどうでもいい。
+	　――面倒事を、こちらに持ち込むなよ？
+	　貴様は、契約したことだけを遂行すればいい」
+
+@@message{"faceFile":"28_fa_honus_0_1_0_1_0_0.png","label":"ホーナス","voiceFile":"honus_0024.mp3","target":"message"}
+	「……へッ。契約、ときたか。
+	　ああ、わかってるさ。
+	　あんたらは、この街を俺たちに払い下げてくれる」
+
+@@message{"faceFile":"28_fa_honus_0_0_0_1_0_0.png","label":"ホーナス","voiceFile":"honus_0025.mp3","target":"message"}
+	「こっちは、あんたらの目の上のたんこぶ野郎をお仲
+	　間にバレないよう、こっそり始末しちまう。
+	　それでどっちも勝ち逃げ――って寸法だったな」
+
+@@message{"faceFile":"28_fa_honus_0_0_0_2_0_0.png","label":"ホーナス","voiceFile":"honus_0026.mp3","target":"message"}
+	「とんでもねえことを考えつくもんだぜ。
+	　まったく」
+
+@@message{"target":"message"}
+	ホーナスがせせら笑うようにして言うと。
+	……背後の席で、聞こえないほどの声でひそひそとイ
+	タリア語の密談が交わされていた。
+
+@@message{"faceFile":"","label":"バローネ","voiceFile":"barone_0002.mp3","target":"message"}
+	「……もう、この先は我々だけで進めたほうが――」
+
+@@message{"faceFile":"","label":"ボナビータ","voiceFile":"buonavita_0001.mp3","target":"message"}
+	「ドン、ご決断を……。
+	　いまなら、ギャングとの抗争ということにして連中
+	　を全員、死体にしてしまえますぞ……？」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0007.mp3","target":"message"}
+	「……。まだ、だ。
+	　この街にはまだ、アレッサンドロめと子飼いどもの
+	　シンパが残っておる」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0008.mp3","target":"message"}
+	「奴らをすり潰し、干上がらせてからでないと……
+	　無用の内乱に巻き込まれる、だけだ。
+	　それに、まだこちらは印章を…………」
+
+@@message{"faceFile":"28_fa_honus_0_1_0_2_0_0.png","label":"ホーナス","voiceFile":"honus_0027.mp3","target":"message"}
+	「……。クソどもが」
+
+@@message{"target":"message"}
+	不機嫌になったホーナスが新しいシガーをつかむと、
+	背後から――
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0009.mp3","target":"message"}
+	「……あの男は――
+	　アレッサンドロは、まだ押さえてあるだろうな？
+	　殺してはおらんな」
+
+@@message{"faceFile":"28_fa_honus_0_1_0_1_0_0.png","label":"ホーナス","voiceFile":"honus_0028.mp3","target":"message"}
+	「ン？　ああ、そっちは心配ない。幽閉先でも
+	　ピンピンしていやがるぜ、あのゴリラ野郎。
+	　――弾傷をテメェで縫い合わせちまうくらいだ」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0010.mp3","target":"message"}
+	「……印章の在り処は、まだ吐いておらんのか？」
+
+@@message{"faceFile":"28_fa_honus_0_0_0_1_0_0.png","label":"ホーナス","voiceFile":"honus_0029.mp3","target":"message"}
+	「あんたらが拷問していい、って言ってくれたんなら
+	　今夜のうちにだって吐かせてやるぜ？
+	　まあ、俺はどっちでも構わんがね」
+
+@@message{"faceFile":"","label":"ボナビータ","voiceFile":"buonavita_0002.mp3","target":"message"}
+	「……あいつも、トスカニーニの印章が自分を守る最
+	　後の盾だとわかっておるのでしょうな。
+	　甘くしておけば、絶対に口を割りませんぞ」
+
+@@message{"faceFile":"","label":"バローネ","voiceFile":"barone_0003.mp3","target":"message"}
+	「……ドン、いっそもう――」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0011.mp3","target":"message"}
+	「まだ、ダメだ。
+	　……そのときは、わしが自分で、やる」
+
+@@message{"faceFile":"28_fa_honus_0_1_0_1_0_0.png","label":"ホーナス","voiceFile":"honus_0030.mp3","target":"message"}
+	「ハッ、へいへい。お楽しみはとっておきますよ」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0012.mp3","target":"message"}
+	「あやつには、コーサ・ノストラの前で宣誓させねば、
+	　ならん……。
+	　組織を、再び正しい姿に――過去の姿に戻す、と」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0013.mp3","target":"message"}
+	「そのときまでは、こちらの手の中で生かしておく。
+	　……印章も、他に奪われなければそれでいい」
+
+@@message{"faceFile":"28_fa_honus_0_0_0_1_0_0.png","label":"ホーナス","voiceFile":"honus_0031.mp3","target":"message"}
+	「イタ公の、オット失礼。
+	　コーサ・ノストラの仁義ってやつも大変ですなあ。
+	　……それはそうと――」
+
+@@message{"faceFile":"28_fa_honus_0_0_0_1_0_0.png","label":"ホーナス","voiceFile":"honus_0032.mp3","target":"message"}
+	「デイバンに、山ほどよその街のヤクザ者引っ張りこ
+	　んじまって、まあ。
+	　庭に入れたら母屋まで取られかねませんぜ、ありゃ」
+
+@@message{"faceFile":"28_fa_honus_0_0_0_1_0_0.png","label":"ホーナス","voiceFile":"honus_0033.mp3","target":"message"}
+	「……そっちもうちに任せてくれれば、ねえ」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0014.mp3","target":"message"}
+	「貴様らは、コーサ・ノストラではない――
+	　デイバンのドブの中を支配するのが、アレッサンド
+	　ロの手下でなければ、こちらは誰でも構わん」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0015.mp3","target":"message"}
+	「下町や通りの縄張りなど、好きにすればいい。
+	　こちらはもっと上の世界の話をしている」
+
+//;↓独り言、ぼそっと
+@@message{"faceFile":"28_fa_honus_0_1_0_2_0_0.png","label":"ホーナス","voiceFile":"honus_0034.mp3","target":"message"}
+	「……。ケッ、ドブと来たか」
+
+@@message{"faceFile":"28_fa_honus_0_1_0_1_0_0.png","label":"ホーナス","voiceFile":"honus_0035.mp3","target":"message"}
+	「なるほど、ね。
+	　じゃあこちらも好きにさせてもらいましょう。
+	　――そちらも、契約ってやつをおねがいしますよ」
+
+@@message{"faceFile":"28_fa_honus_0_1_0_1_0_0.png","label":"ホーナス","voiceFile":"honus_0036.mp3","target":"message"}
+	「あのクソッタレの若造ども。
+	　ＣＲ：５の幹部連中は、本当に抑えてくれて
+	　いるんでしょうなあ？」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0016.mp3","target":"message"}
+	「奴らは、勝手に監獄を脱獄して司法に追われている。
+	　――命令もなく、勝手に脱獄しおった。
+	　その罪は重い。四人とも、裁判まで拘束してある」
+
+@@message{"faceFile":"28_fa_honus_0_0_0_1_0_0.png","label":"ホーナス","voiceFile":"honus_0037.mp3","target":"message"}
+	「なるほど。それならこちらもやりやすい。
+	　――今のＣＲ：５にはもう動けるやつはいない、そ
+	　ういうことで、よろしいですかな」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0017.mp3","target":"message"}
+	「……。ああ、幹部どもは、大丈夫だ。
+	　……ひとり、な――
+	　消息が掴めんやつがいるが、まあ……いい」
+
+@@message{"faceFile":"","label":"バローネ","voiceFile":"barone_0004.mp3","target":"message"}
+	「ドン、それはいったい」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0018.mp3","target":"message"}
+	「……アレッサンドロと、カヴァッリの手駒だ。
+	　あいつは――面倒だ……
+	　監獄で死んでいてくれたら、それでいいのだが」
+
+@@message{"faceFile":"","label":"ボナビータ","voiceFile":"buonavita_0003.mp3","target":"message"}
+	「ああ、いましたなあ。
+	　脱獄の名人、ラッキードッグ、でしたか」
+
+@@message{"faceFile":"28_fa_honus_0_1_0_1_0_0.png","label":"ホーナス","voiceFile":"honus_0038.mp3","target":"message"}
+	「ああ、そいつだったら――」
+
+@@message{"faceFile":"28_fa_honus_0_1_0_1_0_0.png","label":"ホーナス","voiceFile":"honus_0039.mp3","target":"message"}
+	「ムショから出たところで、シカゴの連中が始末したッ
+	　て聞いてるぜ。
+	　あれからハナシもきかねえ、そういうことだろ」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0019.mp3","target":"message"}
+	「……。ならば、それでいい。
+	　話は、終わりだ。ロックウェルの、オサリバン。
+	　何かあったら、いつものところに電話しろ――」
+
+@@message{"faceFile":"28_fa_honus_0_0_0_1_0_0.png","label":"ホーナス","voiceFile":"honus_0040.mp3","target":"message"}
+	「わかってますよ。ハハッ。
+	　そうそう、こっちはカネを頂いているんであんまり
+	　細かいことは言いませんが、ねえ」
+
+@@message{"faceFile":"28_fa_honus_0_3_0_2_0_0.png","label":"ホーナス","voiceFile":"honus_0041.mp3","target":"message"}
+	「ただ……契約のこと、忘れちゃ困りますぜ？
+	　――あの卒中病みの死にぞこない、毒蛇じじい！
+	　カヴァッリを始末するのは……俺だからな？」
+
+@@message{"faceFile":"28_fa_honus_0_0_0_2_0_0.png","label":"ホーナス","voiceFile":"honus_0042.mp3","target":"message"}
+	「やつの一番大切なものといっしょに、な……！」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0020.mp3","target":"message"}
+	「……。わかって、おる。
+	　もう少し、待て。その時はこちらから伝える」
+
+@@se{"playCount":0,"ambient":false,"id":"chair2","volume":1,"file":"SE_A6_06173.mp3"}
+	ボンドーネは、それだけ言うと――
+	ホーナスの背後の席で立ち上がり、取り巻きどもを連
+	れて店の喧騒の中へと歩き、消えていった。
+
+@@soundfade{"time":500,"volume":0,"target":"chair2"}
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"bonStep","volume":1,"file":"SE_Footstep_0027.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"bonStep"}
+@@wait{"force":false,"time":3000}
+@@sestop{}
+// →[divan01_01cantare02:]
+// END

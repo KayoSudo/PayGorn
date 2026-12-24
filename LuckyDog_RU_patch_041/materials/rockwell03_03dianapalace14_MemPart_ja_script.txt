@@ -1,0 +1,128 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_bad02.mp3"}
+@@endif
+//△△△△△
+
+//;EV▽▽▽
+//;bad_ev032
+@@se{"playCount":0,"ambient":false,"id":"arm","volume":1,"file":"SE_RBSE_0252.mp3"}
+@@image{"file":"bad_ev032_rockwell03_03dianapalace14_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	――デイヴの後ろに居た俺の腕を、バクシーの大きな
+	手ががっしりと掴んだ。
+
+@@message{"target":"message"}
+	すげえ握力だった――
+	万力に挟まれたみたいにがっちりと掴まれて、振り
+	ほどく事もできない。
+
+@@soundfade{"volume":0,"target":"arm"}
+@@message{"label":"ジャン","voiceFile":"gian_0852.mp3","target":"message"}
+	「て……てめえ！　なに、しやがる……！
+	　はな、せ……この！」
+
+@@image{"file":"bad_ev032_rockwell03_03dianapalace14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"label":"バクシー","voiceFile":"baxy_0440.mp3","target":"message"}
+	「そンでなあ、デイヴ。おい」
+
+@@message{"label":"デイヴ","voiceFile":"dave_0169.mp3","target":"message"}
+	「……な……んだ？」
+
+@@message{"label":"バクシー","voiceFile":"baxy_0441.mp3","target":"message"}
+	「コイツは、俺の持ちモンだ。
+	　次に断りも無しに勝手にさわりゃがったら――
+	　そンときは殺す、なるべく痛くして殺す」
+
+@@message{"label":"デイヴ","voiceFile":"dave_0170.mp3","target":"message"}
+	「う、うっ……」
+
+@@message{"label":"ジャン","voiceFile":"gian_0853.mp3","target":"message"}
+	「てめえ……このキチガイ野郎……！
+	　何で、俺をあんな場所に――
+	　何で俺をこんなクソダメに連れて来やがった！」
+
+@@image{"file":"bad_ev032_rockwell03_03dianapalace14_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"label":"バクシー","voiceFile":"baxy_0442.mp3","target":"message"}
+	「オウオウ、すっかり元気になったみたいだな。
+	　――よかったよかった。
+	　死なねえように看病してやったかいがあったぜ」
+
+@@message{"target":"message"}
+	な……！？
+	なに……
+
+@@message{"label":"バクシー","voiceFile":"baxy_0443.mp3","target":"message"}
+	「血とゲロとションベンまみれで転がってたのをキレー
+	　にして、傷の手当てまでしてやったんだぜ？
+	　このシケた街にゃ看護婦さんなんていねーからなあ」
+
+@@message{"target":"message"}
+	……こいつ……？？
+	……なんで……？？
+
+@@message{"target":"message"}
+	……あのとき気を失って、死にかけていた俺を？
+	……手当てして、あの部屋に隠していた……？？
+
+@@message{"target":"message"}
+	……クソっ！！　俺のことを……を……！！
+
+@@message{"target":"message"}
+	……ファンクーロ、くそ！
+	――……レイプ……しておいて……！！
+	……何考えてやがんだ、このキチガイ……！？
+
+@@message{"label":"バクシー","voiceFile":"baxy_0444.mp3","target":"message"}
+	「目をさますのは明後日くらいだと思ってたぜ。
+	　やるじゃねぇか」
+
+@@message{"label":"バクシー","voiceFile":"baxy_0445.mp3","target":"message"}
+	「気に入った。
+	　うちに来て俺のおかずでマスかいていいぜ。
+	　あ、でもベティーちゃんはＮＧな」
+
+@@image{"file":"bad_ev032_rockwell03_03dianapalace14_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"バクシー","voiceFile":"baxy_0446.mp3","target":"message"}
+	「あれはおかずじゃなくて観賞用だから」
+
+@@message{"label":"ジャン","voiceFile":"gian_0854.mp3","target":"message"}
+	「……！　ふざけやがって……！！
+	　俺をどうする気だ、答えろポルコ・メルダ！」
+
+//;はよう＝早う
+@@image{"file":"bad_ev032_rockwell03_03dianapalace14_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"バクシー","voiceFile":"baxy_0447.mp3","target":"message"}
+	「イタリア語よくわかんなーい。
+	　なーなーおやじ、通訳してちょ。
+	　あ、そっちのシカゴのおじさまでもＯＫ。はよう」
+
+@@message{"label":"エルネスト","voiceFile":"ernest_0029.mp3","target":"message"}
+	「……！　な、なんだこいつは――」
+
+//;EVここまで▲▲▲
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

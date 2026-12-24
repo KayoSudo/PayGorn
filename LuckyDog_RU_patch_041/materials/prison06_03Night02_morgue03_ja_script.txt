@@ -1,0 +1,430 @@
+//シーンID[ prison06_03Night02_morgue03 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;SE:カチリ
+//;画面　懐中電灯　オン
+@@se{"playCount":0,"ambient":false,"id":"Switch01","volume":1,"file":"SE_Facilities_0011.mp3"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_00_white_filter.png"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical01_vrt.png"}
+@@message{"faceFile":"01_fa_gian_2_0_0_1_0_2_0.png","label":"ジャン","voiceFile":"gian_0601.mp3","target":"message"}
+	「……ッ。……は……ハ、ハハ……」
+
+@@soundfade{"time":250,"volume":0,"target":"Switch01"}
+@@message{"target":"message"}
+	薄暗い豆電球と、凹面鏡のあつめる光。
+	だが、そんな灯りでも目が、心地良く痛む。
+	……光、だ。……見える、いつでも、なんでも。
+
+//;SE:スイッチ　オンオフ　オン
+
+@@se{"playCount":0,"ambient":false,"id":"Switch02","volume":1,"file":"SE_Facilities_0011.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Switch02"}
+@@se{"playCount":0,"ambient":false,"id":"Switch03","volume":1,"file":"SE_Facilities_0011.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":1000,"volume":0,"target":"Switch03"}
+@@message{"target":"message"}
+	……よし。スイッチも壊れていない。
+	……ありがたいことに、落っことしたのにレンズも
+	割れていない。電池も充分にあるようだ。
+
+@@message{"target":"message"}
+	――……
+
+@@message{"target":"message"}
+	屋台で昼過ぎまで売れ残ったオレンジみたいな色の
+	懐中電灯の光芒が――床を、この穴蔵を照らす。
+
+@@message{"target":"message"}
+	このちっぽけな灯り。
+	だが、この光は自分で死のうとしていた俺のアタマに
+	どんなヤクよりバッチリ効いてハイにさせていた。
+
+@@message{"target":"message"}
+	電灯には、さっきまで気味の悪い羽音と粒、そして
+	刺す痛みになって襲ってきていたハエどもが、光に
+	集ったおかげで、開けられるようになった目で……。
+
+@@message{"target":"message"}
+	俺は、光芒の中に浮かび上がる壁と、ストレッチャー
+	の上の死体袋をぼんやり見ながら。
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@message{"target":"message"}
+	床を、懐中電灯の光で掃きながら――探す。
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@message{"target":"message"}
+	…………。あった。
+	……。いや、ごめん。……いた。
+
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	…………。爺さん――
+
+@@message{"target":"message"}
+	シモン爺の、死体袋が床に転がされ、捨てられていた。
+	もうストレッチャーも、台座も、ロッカーボックスも
+	満員なのか、床には他にも死体袋が転がっていた。
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Squat01","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@image{"file":"gradation_01_rev.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	俺は、ひときわ小さな爺さんの袋を見、屈みこむ。
+	ろくに縛られていない袋の口からは、アゴを切られた
+	傷と血が黒い汚れになった老人の顔が――
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Squat01"}
+	……俺の商売相手、そして……。恩人の顔が、あった。
+
+@@message{"target":"message"}
+	……爺さん……。すまねえ――
+
+@@message{"target":"message"}
+	俺が生きてるのは、このシモン爺のおかげだった。
+	俺がアタマおかしくならずにいられるのも――
+	俺が……まだ、ジャンカルロでいられるのも。
+
+@@message{"target":"message"}
+	ぜんぶ…………この爺さんの、遺産だった。
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"Gian_GrabPouch01","volume":1,"file":"SE_RBSE_0252.mp3"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@se{"playCount":0,"ambient":false,"id":"Pouch_Down01","volume":1,"file":"SE_B3_13453.mp3"}
+	俺は、手近にあったストレッチャーの上から、誰かも
+	しらない死体が入った袋を掴み、コンクリの床に落と
+	して、場所をあけた。
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_GrabPouch01"}
+@@soundfade{"time":500,"volume":0,"target":"Pouch_Down01"}
+//;SE:
+@@se{"playCount":0,"ambient":false,"id":"Gian_LiftSimon","volume":1,"file":"SE_RBSE_0244.mp3"}
+	そして、袋詰の爺さんの身体を持ち上げ……。
+	……クソ、ハハハ。
+	チビた爺さんのくせに、やけに重たいや……。
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_LiftSimon"}
+//;SE:ストレッチャーの上に置く
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_SetSimon","volume":0.4,"file":"SE_B2_09211.mp3"}
+	俺は、ストレッチャーの上に爺さんの死体袋を引きず
+	り上げ、載せた。
+	袋のヒモは……絡まっていて――閉じられない。
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_SetSimon"}
+	すまねえ……ハエは、カンベンな。
+	――爺さん。
+	あと少しで、シャバに出られる……ぜ。
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_TreatSimon","volume":1,"file":"SE_RBSE_0244.mp3"}
+	俺は、閉じられない袋を引きずり上げ、爺さんの死に
+	顔だけでも隠そうとする。
+	破れた封筒のような、その袋をひっぱり……。
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_TreatSimon"}
+	その俺の目に、懐中電灯の光の中に、
+
+@@message{"target":"message"}
+	最初、それが何かわからなかった。
+	暗い明かりの中で、白く濁って、黒く汚れて――
+	そして、キラ、と光ったそれは……。
+
+@@message{"target":"message"}
+	……爺さんの脇腹のあたりに、深々と突き刺さってい
+	る……爺さんの命を奪った、割れたコーラのガラスの
+	ビンが……俺の目に、映った。
+
+@@message{"target":"message"}
+	その、血で汚れた無機質な固さに――
+	俺は……アタマの奥底、深くに沈んでしまっていた、
+	あの時の光景を――
+
+@@message{"target":"message"}
+	そして、やりきれない怒りを……思い出す。
+
+@@message{"target":"message"}
+	……くそ、くそ……！
+	クソッタレ、が――！
+
+//;SE:スイッチオフ
+//;真っ黒
+
+@@se{"playCount":0,"ambient":false,"id":"Switch04","volume":1,"file":"SE_Facilities_0011.mp3"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"target":"EFF2","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_01_black_filter.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":250,"volume":0,"target":"Switch04"}
+	ハッとして、懐中電灯のスイッチを切る。
+	もしかしたら、この死体安置所の外に光が漏れて
+	誰かに見つかるかもしれない。
+
+@@message{"target":"message"}
+	それに、電池も切らすわけにはいかない。
+	俺は。
+
+@@message{"target":"message"}
+	再びやってきた暗闇の中で――
+
+@@message{"target":"message"}
+	……クソ……！
+	こんなところで――
+
+@@message{"target":"message"}
+	俺は、自分の歯がギリ！と音を立てたのを感じる。
+	――さっきまでの恐怖が、次第に。
+	――その恐怖を俺におっかぶせたものへの……。
+
+//;SE:イメージシーン画面演出　恐怖から怒りへ　黒クナル
+
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1500,"pattern":"kaiten.png"}
+	――猛烈な怒りへと、憎悪へと、次第に……。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"frame.png"}
+	――薄汚れた恐怖の色が、次第に……。
+	――オイルや、血がどす黒く赤くにじんでいくように。
+	――俺の中のどこかが、どす黒く染まっていって……
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_HeartBeat01","volume":1,"file":"SE_Medical_0003.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf05_circle01.png"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"target":"EFF2","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_01_black_filter.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……こんな――クソが……！
+	俺は死なねえ――
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_HeartBeat01"}
+	仲間を殺され、俺は何も出来なかった――
+	クソみたいな役人に足蹴にされ、ゴミ扱いされ――
+	そして、俺は人生を賭けたバクチに負け――
+
+@@message{"target":"message"}
+	――脱獄計画に失敗、していた。
+	――あのトンネルも発見され、俺は動けずにいて。
+	――そして、もう時間もチャンスもなかった。
+
+@@message{"target":"message"}
+	――組織から、コーサ・ノストラ。
+	――ＣＲ：５から、ボスから与えられていた密命。
+	――幹部全員を連れて脱獄、無事、デイバンに戻る。
+
+@@message{"target":"message"}
+	――俺は、失敗し――――――
+
+@@message{"target":"message"}
+	……カッツォ！
+	くそが――
+
+@@message{"target":"message"}
+	俺は――動いた。
+
+//;SE:ゴソゴソ　服の下、物を動かす。
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_HideLight01","volume":1,"file":"SE_Apparel_0006.mp3"}
+	俺は、大事な懐中電灯をポケットの奥に隠す。
+	そして、服の下からブツを隠すのに使っていた大きな
+	ハンカチを引っ張りだす。
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_HideLight01"}
+//;SE:布を裂く。
+
+@@se{"playCount":0,"ambient":false,"id":"Break_Handkerchief","volume":1,"file":"SE_Apparel_0010.mp3"}
+	そのハンカチを裂いて、片方の切れ端でぐるりと頭を
+	巻いて、髪の毛にハエが潜られないようにする。
+	そして切れ端を口にくわえたまま、
+
+@@soundfade{"time":500,"volume":0,"target":"Break_Handkerchief"}
+//;↓歯ぎしりしながら風味で
+
+@@message{"target":"message"}
+	両の手を、俺のムショライフ全財産を突っ込んである
+	ポケットに伸ばして――
+	そいつらが全部揃っていて、欠けていないのを確認。
+
+@@se{"playCount":0,"ambient":false,"id":"Break_Ciger","volume":1,"file":"SE_Action_0047.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Break_Ciger"}
+	……よし。手に入れた針金も、ブツも、全部ある。
+	俺はムショタバコを１本、真ん中でちぎって――
+	それを耳の穴に突っ込んで虫よけの耳栓にする。
+
+@@sestop{"id":"Break_Ciger"}
+	……クソ、が。
+	……まだ勝負はついてねえ――
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_EqCloth","volume":1,"file":"SE_LF_0010.mp3"}
+	残った布で、掃除をするオッサンのように口と鼻を
+	覆い、シャツを脱いでそれで残っていた首筋を守る。
+	そして、残っていたムショ煙草を口に放り込み、
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_EqCloth"}
+@@se{"playCount":0,"ambient":false,"id":"Gian_EqCiger","volume":1,"file":"SE_Eros_0029.mp3"}
+	噛んだ煙草の葉とツバを手に吐き、きっとファッキン
+	にタバコのヤニで黄色いそれを、手と、目の上の方に
+	塗りたくる――
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_EqCiger"}
+	ヤニの毒のおかげで、ハエどもはさっきほど俺には
+	集って来なくなる。俺は、咳き込むように笑う。
+	俺たちは、こんなものを喫って肺に入れている。
+
+@@message{"target":"message"}
+	……くそ、まだだ、まだ――
+
+@@message{"target":"message"}
+	カードは……
+	俺が仕込んで、後生大事に抱えて、上がり役を狙って
+	いた勝負札は、見事に吹っ飛んじまった。
+
+@@message{"target":"message"}
+	それどころか、バクチのテーブルは胴元と勝ち逃げの
+	ギャングが蹴っ飛ばして転がっていった。
+	だが……。
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_HeartBeat02","volume":1,"file":"SE_Medical_0003.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf05_circle01.png"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"target":"EFF2","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_01_black_filter.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	――逃がすか、クソが……！
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_HeartBeat02"}
+	……ラッキードッグを、ナメんな――見てろ
+
+@@message{"target":"message"}
+	……爺さんは、シノギをやりきった。
+	次は。
+
+@@message{"target":"message"}
+	俺は、呼吸の代わりにつぶやき、そして。
+	……ひどく熱く感じる呼吸に、戻る。
+
+@@message{"target":"message"}
+	腐った空気も、悪意も、全部燃やしつくすような自分
+	の血流を感じながら、俺はそういう時計のように正確
+	なリズムで息を吸い、吐いて――…………。
+
+@@message{"target":"message"}
+	…………待つ。
+
+//;SE:？　ジャンの規則正しい呼吸
+//;↓マスク風、布の下での深い静かな呼吸風でお願いいたします
+@@message{"label":"ジャン","voiceFile":"gian_0602.mp3","target":"message"}
+	「――……はぁー……、ふー……ぅ、はー……。
+	　……ふぅー……、はぁー……、ふー…………」
+
+@@message{"target":"message"}
+	――ゆっくり、呼吸だけを繰り返す。
+
+@@message{"target":"message"}
+	腐った空気、ハエが撒き散らすばい菌だらけの腐臭。
+	その中で、俺は――
+	幾重もの布と、ニコチンのヤニで守られ、呼吸する。
+
+@@message{"target":"message"}
+	暗闇の中、時間はまったくわからない。
+	だが……わかっている。状況は、必ず、動く。
+	しかも――あと少しで、確定でカードが一枚、来る。
+
+@@message{"target":"message"}
+	――……０時、丁度――
+
+@@message{"target":"message"}
+	俺をここに閉じ込めたクソ野郎が、言っていた。
+	今夜０時、日付が変わるその深夜０時。
+	そのとき、この穴蔵の扉が開かれ……動く。
+
+//;※＠　↓　曜日などは、本編などと合わせて調整
+@@message{"target":"message"}
+	週に一度の、死体搬出の日が……来る。
+	そうすれば、必ず“何か”が動く。
+
+@@message{"target":"message"}
+	この刑務所の中には、墓地ってモノはない。
+	ここで出た死体は、専門の業者がこの郡の保安官から
+	依頼を受けて回収して、どこかの墓穴に放り込む。
+
+@@message{"target":"message"}
+	昔は、まだこのマジソン刑務所がヌルかった頃は、
+	週一の死体搬出も、何もなしのほうが多かった。
+	荷車はたいてい、カラで入って、出て行っていた。
+
+@@message{"target":"message"}
+	それが、いまは……こう、だ――これ、何体ある？
+
+@@message{"target":"message"}
+	こいつらを全部、看守どもと委任を受けた保安官助手、
+	そして業者がここから引っ張りだす。
+	そして、きっと穴だらけの書類と参照して――
+
+@@message{"target":"message"}
+	それは間違いなく、１時間やそこらじゃ終わらない。
+	そしてその仕事には――
+	ここに残されていた俺も駆り出される、ハズだ。
+
+@@message{"target":"message"}
+	……その時に、必ず新しいカードは引ける。
+	……もしかしたら、その前に何かが動く。
+	……今は、ブルったりせず“待ち”が俺の手だ。
+
+@@message{"label":"ジャン","voiceFile":"gian_0603.mp3","target":"message"}
+	「――……はぁー……、ふー……ぅ、はー……。
+	　……ふぅー……、はぁー……、ふー…………」
+
+@@message{"target":"message"}
+	自分の呼吸が、熱い。
+	その呼吸と同じ、もっと早いリズムを俺の身体の奥底
+	で刻む心臓の鼓動、血の巡りも、ひどく熱く感じる。
+
+@@message{"target":"message"}
+	さっき、暗闇の恐怖に飲まれていた自分に焼印を押す
+	ような、この熱い呼吸と脈動。
+	そのふたつは、俺のアタマをひどくハッキリさせる。
+
+@@message{"target":"message"}
+	焦るな、今は……待つしかない。
+	新しいカードが――引けるまで。
+
+//;暗転
+// →[prison06_03Night02_morgue04:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

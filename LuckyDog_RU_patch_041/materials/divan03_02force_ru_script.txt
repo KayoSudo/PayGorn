@@ -1,0 +1,442 @@
+//シーンID[ divan03_02force ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;背景:デイバン/ダウンタウン（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_45_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":0,"file":"BGM_bad20.mp3"}
+@@soundfade{"volume":1,"time":1000}
+	Кафе в углу старого города одно. В начале
+	XX века сделанный тот магазин, старый и
+	внутри и стекло закопчены были, но——
+
+@@message{"target":"message"}
+	««Форс»»—— 4 июля означающее название
+	магазина, там не просто подпольная
+	забегаловка или гнездо мелкой шпаны,
+
+@@message{"target":"message"}
+	словно заявляя, латунную вывеску тускло
+	сияла.
+
+//;背景:デイバン/ダウンタウン/ザ・フォース/店内（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_52_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0001.mp3","target":"message"}
+	«……Давно не виделись, Рик. Ты в этот магазин приходишь —
+	сколько прошло, макаронник ты. Хаха»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0142.mp3","target":"message"}
+	«……Прости. В последний раз виделись—— ты в больнице был, да.
+	Ран состояние как, Рон?»
+
+@@se{"playCount":0,"ambient":false,"id":"chair2","volume":1,"file":"SE_A6_06171.mp3"}
+	На стул кафе сел, Риккардо. Перед ним——
+	колясочке сидящий зрелый мужчина, этого
+	магазина хозяин Ронни Ален был.
+
+@@soundfade{"time":500,"volume":0,"target":"chair2"}
+	Хозяин, старый каки-цвета военную куртку
+	надел. И на ногах ещё бинты и шина были
+	наложены. Тот мужчина—— будто трещина
+
+@@message{"target":"message"}
+	улыбку показал.
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0002.mp3","target":"message"}
+	«К Рождеству шину снимут, наверное. ……В следующем году—— с
+	тростью ходить смогу, наверное. Не делай такое лицо, Рик. Я в
+	порядке»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_2_2_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0143.mp3","target":"message"}
+	«……Прости. Тогда—— на митинг, я бы вышел если……»
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0003.mp3","target":"message"}
+	«Ты уже человек профсоюза, да? ——Тогда…… мы тоже были мягки,
+	не ожидал, что……»
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0004.mp3","target":"message"}
+	«В европейской большой войне—— в грязи Марны сражавшиеся мы,
+	как могли…… своей родины армии выстрелят, что»
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0005.mp3","target":"message"}
+	«……Вернулись когда герой, якобы—— чёрт! Это что, и двадцати лет
+	не прошло, мы вернувшиеся ветераны как мусор……! Чёрт
+	побери……»
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0006.mp3","target":"message"}
+	«Что за „бонусная армия“……! Чёртовы, мы просто—— чёрт……»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_1_0_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0144.mp3","target":"message"}
+	«С тех пор…… 14 лет, что ли—— ничего, не изменилось, а……. Эта
+	страна тоже, и мы тоже……»
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0007.mp3","target":"message"}
+	«Я ещё лучше, этот магазин есть—— но боевые товарищи…… в
+	дерьмовой депрессии продолжающейся, стоянки работы тоже нет
+	состояние»
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0008.mp3","target":"message"}
+	«Чем голодать лучше, и к государству обратились если—— ……тот
+	подлиза-подонок, нам штыки направил, стрелял……!»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_2_0_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0145.mp3","target":"message"}
+	«……Прости, Рон. На митинг не вышедшего, труса меня ничего
+	сказать не могу, а»
+
+//;----
+@@image{"file":"BG03_45_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼wasのデフォルトの命令セットはアルファ値がないためunityだと不可視状態に処理される
+//SepiaとSepia_REVには同一のマトリクスを書くこと
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_Sepia","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"back"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Бонус-армейское дело. 1932 июня, первой
+	мировой войны вернувшиеся ветераны
+	пенсию выплаты раньше попросив в
+
+@@message{"target":"message"}
+	столицу марш устроили дело——
+
+@@message{"target":"message"}
+	То дело, генерала Макартура командует
+	армия вернувшихся ветеранов группу
+	подавлением по завершено было.
+
+@@message{"target":"message"}
+	Вернувшиеся ветераны многочисленных
+	убитых и раненых дали……
+
+@@message{"target":"message"}
+	После того случая, всё же…… вернувшимся
+	ветеранам поддержка ни одна, не делалась
+	так и оставалась. Депрессия в тяжёлом
+
+@@message{"target":"message"}
+	положении не только ветераны, что——
+
+@@message{"target":"message"}
+	Общественное мнение вернувшихся
+	ветеранов поддерживало было, но…… им
+	конкретная поддержка производиться
+
+@@message{"target":"message"}
+	начала, 1935 году только было.
+
+//;----
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"back"}
+@@image{"file":"BG03_52_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0009.mp3","target":"message"}
+	«Такое дело лучше бы…… я тоже в грязи Марны умереть бы надо
+	было——»
+
+@@message{"target":"message"}
+	Туда, из глубины магазина одна
+	женщина—— не молодая, но хорошего
+	вкуса платье и фартук надетая Ронни жена
+
+@@message{"target":"message"}
+	кофе поднос несёт.
+
+//;SE:茶器を置く
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"shoki","volume":0.6,"file":"SE_Kitchen_0017.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"shoki"}
+@@wait{"force":false,"time":750}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_0_0_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0146.mp3","target":"message"}
+	«Спасибо, Клара. ——Рон, у тебя она тоже, ребёнок есть. Глупостей
+	говорить не смей»
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0010.mp3","target":"message"}
+	«……Прости. Чёрт, немецкой армии пулемётной позиции перед даже
+	не раненый бессмертный Рон, неужели своим же ранен, что——»
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0011.mp3","target":"message"}
+	«Ранение получишь слабым становишься, видимо……. ——Пей, Рик»
+
+@@message{"target":"message"}
+	Ага, так Риккардо ответил—— старый
+	магазин воздух внутри, медленной
+	струнной музыки такой кофе аромат
+
+@@message{"target":"message"}
+	наполнился и потекло.
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0012.mp3","target":"message"}
+	«……. Итого, Рик. ——По телефону слышал, но…… прежних солдат
+	товарищей собрать, говоришь?»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_1_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0147.mp3","target":"message"}
+	«……Ага. Прошу, Рон. Ты если бонус-армии участвовавших ребят……
+	государством брошенных ребят лицо знаешь, должно»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_2_1_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0148.mp3","target":"message"}
+	«Им…… голос подай, пожалуйста. Малыш Джордж с Марны мужчин
+	собирает, что—— деньгами жизнь бросить могущих мужчин
+	собирает, что»
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0013.mp3","target":"message"}
+	«……. Ты, профсоюзная работа……»
+
+@@message{"target":"message"}
+	Там дото сказав, магазина хозяин Ронни——
+	сзади фарфоровой куклы будто скромно
+	ждавшая жена сказала ей, её в глубину
+
+@@message{"target":"message"}
+	магазина отступить заставил.
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0014.mp3","target":"message"}
+	«……Прости, Рик»
+
+@@message{"target":"message"}
+	Лучший друг Риккардо, тёмной работы руки
+	запачкавшего друга мафией не называя,
+	профсоюзом называя…… всё же, те глаза
+
+@@message{"target":"message"}
+	подозрительно прищурил.
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0015.mp3","target":"message"}
+	«Итальянского профсоюза грубой работы…… прости, я сотрудничать
+	не могу. Боевые товарищи тоже то же——»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_0_1_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0149.mp3","target":"message"}
+	«Не так. Профсоюз ни при чём. ——Расы тоже, организации тоже,
+	государства тоже, идеологии нет. Просто…… деньгами убийство
+	могущих ребят хочу»
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0016.mp3","target":"message"}
+	«……Расы тоже, организации нет? Страну Неверландию воевать
+	намерен, что ли? Противник кто, говори»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_4_2_1_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0150.mp3","target":"message"}
+	«В этом Дайване гнездящиеся якудза. Из других городов пришедшие
+	чёртовы твари. К тому же, Дайвана туалета в углу трясущаяся
+	мафия——»
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0017.mp3","target":"message"}
+	«Всерьёз, что ли……»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_0_1_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0151.mp3","target":"message"}
+	«Их разнесём. Препятствующий кто, полиция ли, что ли—— прошу,
+	Рон. Не сотрудничаешь ли?»
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0018.mp3","target":"message"}
+	«……Ты ещё, так―― надёжный парень, думал я, что случилось?
+	Сейчас ты, как что……»
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0019.mp3","target":"message"}
+	«Будто какой-то болезнью заболел, а. ……Фивер кипящий, так
+	сказать»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_4_0_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0152.mp3","target":"message"}
+	«Может быть, так. ……Я немного с приветом стал»
+
+@@se{"playCount":0,"ambient":false,"id":"bag","volume":1,"file":"SE_LF_0009.mp3"}
+@@soundfade{"volume":0,"time":1000}
+	Риккардо так сказав—— под ногами
+	положенную, холщовую сумку поднял. Её
+	содержимое, Риккардо раскрыл и показал.
+
+@@soundfade{"time":500,"volume":0,"target":"bag"}
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0020.mp3","target":"message"}
+	«……!? Ч-что……! ……Прости, конечно ошеломлён—— что такое,
+	это…… нормальными деньгами не выглядит, а»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_0_1_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0153.mp3","target":"message"}
+	«Ага, не нормальные ведь. Но…… деньги. Следов не оставляющие,
+	хорошее живое наличное. Этим—— мужчин собрать хочу»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_0_1_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0154.mp3","target":"message"}
+	«Деньги если ещё есть. Деньги за людей убивающих мужчин, деньги
+	за жизнь бросающих мужчин. ——Ветеранам многочисленны должны
+	быть»
+
+@@message{"target":"message"}
+	В том мешке, Вальтер как боевые деньги
+	отделил несколько тысяч долларов
+	наличных—— номера выпуска не совпадают
+
+@@message{"target":"message"}
+	старые пачки купюр напиханы были.
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0021.mp3","target":"message"}
+	«……Видимо, источник тех денег лучше не спрашивать надо—— та
+	глава войны, ты не…… будет?»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_1_1_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0155.mp3","target":"message"}
+	«Ага. Но, всё равно—— близко скоро в газетах, по радио, наши
+	имена. Нынешнего моего хозяина имя, хочешь не хочешь
+	видеть-слышать станешь»
+
+@@message{"target":"message"}
+	Магазина хозяин, в инвалидной коляске
+	немного, подумал…… и.
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0022.mp3","target":"message"}
+	«……Понял. Товарищей среди—— в трущобах толкущихся ребят,
+	поговорить попробую»
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0023.mp3","target":"message"}
+	«Работодатель, ты хорошо, да Рик? Марны малыш Джордж,
+	настоящего мужчину собирает, что——»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_0_1_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0156.mp3","target":"message"}
+	«Ага, так хорошо. Противник гнилая тварь якудза тоже дело»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_1_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0157.mp3","target":"message"}
+	«——За каждое нападение вознаграждение заплатим. С голоду
+	помереть лучше, чем вшей кормить»
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0024.mp3","target":"message"}
+	«Понял. Этот магазин как контакт используй. ……Тебе, как связаться
+	можно?»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_1_0_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0158.mp3","target":"message"}
+	«Сейчас, товарищ безопасную телефонную линию готовит. Она
+	подключится, пока——»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_0_0_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0159.mp3","target":"message"}
+	«Я в этот магазин приду. Конечно—— мужчины соберутся если,
+	место сбора другое место используем. Тебе и магазину беспокойств
+	не доставим»
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0025.mp3","target":"message"}
+	«Хорошо будет. Сегодня уже, поговорить пойду. ……Чёрт, а-а……! Я
+	тоже, такие ноги не было если бы——»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_0_2_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0160.mp3","target":"message"}
+	«Ну, бессмертный Рон пришёл бы если надёжно ведь. Но, нынешний
+	ты…… да. Этот магазин, и Клару береги—— ещё, это»
+
+@@se{"playCount":0,"ambient":false,"id":"fuutou","volume":1,"file":"SE_Apparel_0006.mp3"}
+	Так сказав, Риккардо…… куртки изнутри
+	вынутое, газетной бумагой обёрнутое
+	конверт вроде вещь боевого товарища на
+
+@@message{"target":"message"}
+	руку положил.
+
+@@soundfade{"time":500,"volume":0,"target":"fuutou"}
+	То содержимым глядя даже без…… той
+	формой, если однодолларовые купюры 200
+	долларов примерно пачка, что
+
+@@message{"target":"message"}
+	красноречиво говорило.
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0026.mp3","target":"message"}
+	«……! Эй, Рик! Что за——»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_2_2_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0161.mp3","target":"message"}
+	«Тебе беспокойства причиню, ведь. ……Июньский марш, не пойти
+	смог, прости. Вместо того нет, но…… используй»
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0027.mp3","target":"message"}
+	«……Чёрт! Своенравный парень! Всегда так, ты…… этот макаронник.
+	……Хорошо…… спасибо——»
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0028.mp3","target":"message"}
+	«В последнее время налоги не только, закупки тоже тяжело, да…….
+	Я не такое тело было если……»
+
+@@se{"playCount":0,"ambient":false,"id":"chair","volume":1,"file":"SE_A6_06171.mp3"}
+@@image{"file":"08_st_riccardo_002_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"chair"}
+	Риккардо со стула встал когда—— в
+	инвалидной коляске, обидно зубы
+	стиснувшего боевого товарища плечо
+
+@@message{"target":"message"}
+	большой рукой несколько раз, тепло
+	похлопал.
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_0_0_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0162.mp3","target":"message"}
+	«Те деньги за хорошего врача обратись. ——Ещё приду. Кларе
+	привет»
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0029.mp3","target":"message"}
+	«……Спасибо. Кстати—— ты, жена и дочь……?»
+
+@@image{"file":"08_st_riccardo_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;左前＝ひだりまえ
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_2_0_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0163.mp3","target":"message"}
+	«……Ага, Беатрикс сейчас, да—— немного раньше, жены родной дом
+	вернулась. Моя работа слева спереди была, поэтому……»
+
+@@image{"file":"08_st_riccardo_002_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_4_0_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0164.mp3","target":"message"}
+	«Но……. как раз хорошо было»
+
+@@message{"target":"message"}
+	Магазина хозяин, так вот……, только
+	ответив. Вдруг, что-то вспомнил будто
+	инвалидной коляски колесо нажал,
+
+@@message{"target":"message"}
+	магазина стойки к стороне и…… затем
+	вернулся.
+
+@@message{"target":"message"}
+	В той руке…… кожаного чехла из
+	выросший, толстый палка. Старая, и
+	красно-чёрная грязь прилипшая как есть
+
+@@message{"target":"message"}
+	лопатка сжата была.
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_3_0_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0165.mp3","target":"message"}
+	«Это—— ностальгия, а, эй. Ещё держал, что ли»
+
+@@message{"faceFile":"","label":"Ронни","voiceFile":"ronny_0030.mp3","target":"message"}
+	«Для охраны магазина положил было, но. ……Уже я этим
+	размахивать не смогу, похоже. Используй, малыш Джордж»
+
+@@message{"target":"message"}
+	Первого президента юные годы имя
+	увенчанный великий войны вернувшийся
+	Риккардо……
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_2_0_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0166.mp3","target":"message"}
+	«……Спасибо. Рядом топора лучше, это острее край ведь»
+
+@@image{"file":"BG03_52_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	На поле боя грязь и кровь впитавшую
+	военную лопатку приняв, её когда-то будто
+	сжал Риккардо ноздри и языка——
+
+@@soundfade{"volume":0,"time":1500}
+	Еле заметно, но забыть нельзя. Грязь и
+	пороховой дым. Хлор и пикриновой кислоты
+	взрывчатки резкий запах. И кровь и
+
+@@message{"target":"message"}
+	железная ржавчина, будто призрак
+	подкрадываясь, пахла.
+
+@@image{"file":"BG03_52_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@wait{"force":false,"time":500}
+//;シーン終わり　フェードアウト
+//;リッカルドの任務シーン　ここまでです
+// →[divan03_03portoffice:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+@@sestop{}
+// END

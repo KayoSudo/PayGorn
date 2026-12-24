@@ -1,0 +1,167 @@
+//シーンID[ rockwell01_02baksi01 ]
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+//;SE:ジャン足音　バクシーを追う
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+	……撃とうと、殺そうと思えば、いつだって――
+
+@@message{"target":"message"}
+	俺はそのコトバを呪文のように腹の中で繰り返し、
+	荒れた小道を進んでゆくバクシーの姿を、追った。
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	――キチガイ野郎は、道を、ヤブをかき分けて……。
+
+@@soundfade{"time":1500,"volume":0,"target":"GianStep1"}
+	そこには――
+
+//;背景:森林（早朝、曇）
+//;ギャングの車
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	車……？
+
+@@image{"file":"02_st_baxy_prison2_006.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@message{"faceFile":"02_fa_baxy_bad2_0_4_1_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0282.mp3","target":"message"}
+	「……フ、っ……ウ……！　くそが。
+	　しゃらくせえ隠しかたしやがって……――」
+
+@@message{"target":"message"}
+	バクシーがうめくように言って……。
+	俺はようやくそこに大きなフォードの車体が停められ
+	ている理由に、思い当たった。
+
+@@message{"target":"message"}
+	さっきの連中の、か――
+
+@@message{"target":"message"}
+	バクシーは俺の声に応える気など無い様子で――
+	周囲をゾッとするほど冷たい目で警戒し、何秒かのあ
+	いだ、その場に固まってから……動いた。
+
+//;SE:車のドアを開ける
+
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_Vehicle_0021.mp3"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	バクシーは、そのフォードの運転席ドアを開け、
+	中を覗き込み……。
+	そして、やっと僅かに安心したように息をつく。
+
+@@soundfade{"time":500,"volume":0,"target":"door1"}
+//;バクシーはナンバープレートからシカゴのギャングと推測
+@@message{"faceFile":"02_fa_baxy_bad2_0_5_3_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0283.mp3","target":"message"}
+	「……よし、猫一匹いねえ――
+	　……クソ、シカゴのカエル野郎ども……！
+	　見張りも後詰めもおいてねえ、ふざけやがって！」
+
+//;↓罵倒にもいつものキレ、ウィットがないかんじで
+@@message{"faceFile":"02_fa_baxy_bad2_0_6_5_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0284.mp3","target":"message"}
+	「舐め……くさりやがって……！
+	　あの――くされ、まんこ野郎……どもが……。
+	　は……ハァ、ハ……くそ……」
+
+@@se{"playCount":0,"ambient":false,"id":"chi1","volume":0.6,"file":"SE_A5_13418.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@wait{"force":false,"time":150}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	バクシーは罵倒を吐く、が……。
+	そのたびに、脇腹の赤黒い傷口からは押さえている手
+	の隙間からあふれるほどの血が、こぼれ落ちていた。
+
+@@soundfade{"time":500,"volume":0,"target":"chi1"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_6_2_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0285.mp3","target":"message"}
+	「くそ、クソッタ……れ！　ハ、ァ、はあ……。
+	　……こいつら、車に――」
+
+@@se{"playCount":0,"ambient":false,"id":"noru1","volume":1,"file":"SE_LF_0013.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"chi2","volume":0.6,"file":"SE_A5_13418.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@wait{"force":false,"time":150}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	バクシーは、ボタボタと血を滴らせながらそのフォー
+	ドの運転席に潜り込む。
+
+@@soundfade{"time":500,"volume":0,"target":"noru1"}
+@@soundfade{"time":500,"volume":0,"target":"chi2"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	俺は……揺れるフォードの車体を見、ギクッと。
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	こいつ――この車に乗って、ひとりで逃げる気か……。
+	その前に、こいつを殺して車を奪うべきか――
+
+@@message{"target":"message"}
+	……クソ！！　なんで、俺はグズグズ迷ってる！？
+
+@@message{"target":"message"}
+	その俺の前で、中でバクシーが動くたびにフォードは
+	ギシギシと揺れて、そして。
+	――バクシーが、何かを抱えて車から降りてくる。
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Step1","volume":0.75,"file":"SE_Footstep_0033b.mp3"}
+@@image{"file":"02_st_baxy_prison2_006.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"Step1"}
+@@message{"faceFile":"02_fa_baxy_bad2_0_6_2_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0286.mp3","target":"message"}
+	「……くそ、ったれ！　完全に、ハメ……られた。
+	　……パーフェクトな場所で待ち伏せしやがった――
+	　……ファックだ、ジーザスの金玉野郎……」
+
+@@message{"target":"message"}
+	バクシーは、キレのない悪罵をブツブツ漏らし……。
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_4_4_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0287.mp3","target":"message"}
+	「どこで、漏れてやがった……？　クソ！
+	　――くそ……。
+	　もう少しで……殺られてた、く……そが……」
+
+@@se{"playCount":0,"ambient":false,"id":"open1","volume":1,"file":"SE_A6_21568.mp3"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"open1"}
+//;SE:カチャカチャ、注射器とガラス
+
+@@se{"playCount":0,"ambient":false,"id":"kacya1","volume":1,"file":"SE_A6_04113.mp3"}
+	バクシーは、車から持ち出してきたらしきブツを――
+	アルミのケースを開くと、その中から、この場所では
+	ひどく場違いに見える物を取り出す。
+
+@@soundfade{"time":500,"volume":0,"target":"kacya1"}
+	それは……。
+
+@@soundfade{"time":500,"volume":0,"target":"open1"}
+	真新しい、金属のケースが付いた注射器、だった。
+	そのアルミの箱のなかには、真っ白な脱脂綿と――
+	見覚えのある茶色いアンプル――
+
+@@message{"target":"message"}
+	モルヒネのアンプルが何本も並んでいた。
+
+//;選択肢
+//;やっぱりヤク中かよ
+//;麻薬――か
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[やっぱりヤク中かよ:＜rockwell01_02baksi01_a＞]
+// →[麻薬――か:＜rockwell01_02baksi01_b＞]
+@@sestop{}
+// END

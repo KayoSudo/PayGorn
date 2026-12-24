@@ -1,0 +1,178 @@
+//シーンID[ divan02_06cantare06 ]
+
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+//;背景:デイバン/中心街/ラ・カンターレ/通路
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@image{"file":"BG03_22_01.png","y":-200,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@sestop{}
+//;SE:ジャン足音　コンクリ
+//;SE:クラブの喧騒
+
+@@se{"playCount":0,"ambient":false,"id":"zawa","volume":0.85,"file":"SE_Ambient_0005.mp3"}
+	……ケッ。
+
+@@message{"target":"message"}
+	次第に、クラブとやらの喧騒が大きくなってくる。
+	その音に乗って――通路の奥の、冷房で冷やされた空
+	気の残滓が、俺の身体と、鼻を刺激する。
+
+@@message{"target":"message"}
+	……葉巻の煙、シャンパンの匂いが抱きあう中――
+	そこに女の香水と、汗の混じった悪臭が絡んで。
+	俺のすっかり忘れていた世界がそこにあると訴える。
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……。俺は歩きながら――馬鹿なことを考える。
+	もし。もしも……何かが…………
+	何かが、上手くいって――いや。別の流れで……
+
+@@message{"target":"message"}
+	俺が、ＣＲ：５のメンツのままだったのなら。
+	もしかしたら、ここで俺は――
+	あいつらとここで、馬鹿騒ぎをして…………
+
+@@image{"file":"BG03_22_01.png","y":-200,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	カッツォ。くだらねえ。
+
+@@message{"target":"message"}
+	俺はコンクリの壁につばを吐く。
+	そして――通路のその奥、行き止まりになる形で作ら
+	れている、欧州風のドアの方へ真っ直ぐに歩く。
+
+//;SE:喧騒　店の中の音楽もプラス
+
+@@message{"target":"message"}
+	そこには、外の見張り連中よりはお上品な――
+	白いシャツと黒ズボンの、だが中身はヤクザのボーイ
+	が一人、立って……俺の方に怪訝な目を向けていた。
+
+@@message{"target":"message"}
+	そいつは、蔑視と悪意を隠そうともせず……
+	ブラスナックルを握りこんだ拳を俺に見せ、
+
+//;何し:何してやがる　の途中で殴られる
+@@message{"faceFile":"","label":"用心棒","voiceFile":"","target":"message"}
+	「な……ンだあ、おまえ。客か？
+	　――チンピラみてえなカッコしやがって。
+	　クソ、見張りは何し……」
+
+//;SE:バールのようなもの　歯と骨が砕ける
+@@se{"playCount":0,"ambient":false,"id":"hun","volume":1,"file":"SE_Weapon_0025.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"hit","volume":1,"file":"SE_Action_0007.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"bone","volume":1,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":100}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@message{"faceFile":"","label":"用心棒","voiceFile":"","target":"message"}
+	「ッブ！　グ……バ」
+
+@@soundfade{"volume":0,"target":"hun"}
+@@soundfade{"volume":0,"target":"hit"}
+@@soundfade{"volume":0,"target":"bone"}
+//;SE:倒れる
+
+@@se{"playCount":0,"ambient":false,"id":"down","volume":1,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+	――ヤクザだ、っつーの。マヌケ。
+
+@@soundfade{"time":500,"volume":0,"target":"down"}
+	俺は、そのマヌケの口の中にレバーを突き刺して。
+	砕けた歯と血を撒き散らしてそいつが、倒れる。
+	……俺は、自分の馬鹿な考えでイラついていた。
+
+@@soundfade{"volume":0,"time":2500}
+@@se{"playCount":0,"ambient":false,"id":"gacya","volume":0.35,"file":"SE_A6_22582.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical04_hrz.png"}
+@@soundfade{"time":500,"volume":0,"target":"gacya"}
+	俺は、その気取ったドアの金具を握って、開け――
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……っと――
+
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@image{"file":"BG03_23_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	半インチ、ドアを開けた俺の手は、その向こう側に、
+	直ぐ目の前にいる人間の気配に、止まる。
+	向こうにもマヌケな用心棒か、と思ったが……
+
+@@message{"target":"message"}
+	……違う。ドアの隙間からは――
+	黒いシルクのドレスと、真っ白な手袋をした女の手が。
+	そしてシャンデリアの光の乱舞が見えていた。
+
+//;支配人:名前はガブリエーレ・ボンビエリ。若くてハンサム。余裕たっぷり。ゲス。ＮＹ、ボンビエリ組組長の一人息子。
+@@message{"faceFile":"","label":"カンターレ支配人","voiceFile":"","target":"message"}
+	「――困りますねえ。マダム。
+	　もうあなたのステージと、ドレスも用意してあるの
+	　ですよ。今さらやめると言われましても」
+
+@@message{"label":"ナスターシャ","voiceFile":"nastassja_0001.mp3","target":"message"}
+	「そこを退いて。私は帰らせてもらうわ。
+	　……冗談じゃない。
+	　あんな子どもたちを、あんなはしたない格好で」
+
+@@message{"label":"ナスターシャ","voiceFile":"nastassja_0002.mp3","target":"message"}
+	「あれじゃバーレスクどころか、ポルノじゃないの！
+	　……騙された私が馬鹿だったわ。
+	　――とにかく、こんなステージじゃ私は歌わない」
+
+@@message{"faceFile":"","label":"カンターレ支配人","voiceFile":"","target":"message"}
+	「まあまあ、そう言わず。
+	　お客様も、デイバンで最高の歌手と名高いあなたの
+	　歌を楽しみにしておられるのですよ？」
+
+@@message{"faceFile":"","label":"カンターレ支配人","voiceFile":"","target":"message"}
+	「それに、ステージに穴を開けられるのはこちらも困
+	　ります――
+	　出し物のスケジュールは、決まっていますのでね」
+
+@@message{"faceFile":"","label":"カンターレ支配人","voiceFile":"","target":"message"}
+	「――とにかく、マダム。
+	　楽屋にお戻りを。あまり我々を困らせると……」
+
+@@message{"faceFile":"","label":"カンターレ支配人","voiceFile":"","target":"message"}
+	「あなたのお店が、もっと困ることになるかもしれま
+	　せんよ？」
+
+@@message{"label":"ナスターシャ","voiceFile":"nastassja_0003.mp3","target":"message"}
+	「……！　この……豚……！　最低よ……」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG03_22_01.png","y":-200,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	…………
+
+@@message{"target":"message"}
+	……俺は、本当にツイていない。気がする。
+
+@@message{"target":"message"}
+	カッツォ、ストロンツォ！　ファンクーロ！！
+	……俺は――あいつらとケリを付けたいだけ……！
+	なのに――どうして、こう！
+
+@@message{"target":"message"}
+	俺の行く先々で、クソ……！！　ファック！！
+
+@@soundfade{"time":1500,"volume":0,"target":"zawa"}
+// →[divan02_06cantare07:]
+
+// END

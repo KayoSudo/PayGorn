@@ -1,0 +1,509 @@
+//回想パート
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad07.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+@@se{"playCount":0,"ambient":false,"id":"tra3","volume":0,"file":"SE_Vehicle_0036.mp3"}
+@@soundfade{"time":1000,"volume":1,"target":"tra3"}
+//;SE:銃声　トラックをかすめる
+//;EV▽▽▽
+//;bad_ev037
+@@image{"file":"bad_ev037_rockwell05_02baksi02_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf06_uni01_center.png"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"pis2","volume":0.7,"file":"SE_Weapon_0032.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"chou2","volume":1,"file":"SE_Weapon_0047.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"label":"Макс","voiceFile":"max_0110.mp3","target":"message"}
+	«Ко-о-о страшно!! Чёрт побери!»
+
+@@message{"label":"Джан","voiceFile":"gian_1019.mp3","target":"message"}
+	«Хорошо…! Прямо, не останавливайся!»
+
+@@soundfade{"volume":0,"target":"pis2"}
+@@soundfade{"volume":0,"target":"chou2"}
+	Я цепляюсь за кузов грузовика, который
+	несётся, будто двигатель вот-вот
+	взорвётся, — и направляю пистолет на
+
+@@message{"target":"message"}
+	приближающиеся машины якудза.
+
+@@message{"faceFile":"","label":"Чикагская мафия 13","voiceFile":"","target":"message"}
+	«Чёрт! Останови-ись!!»
+
+//;SE　マシンガン　跳弾
+
+@@se{"playCount":0,"ambient":false,"id":"machi","volume":1,"file":"SE_Weapon_0036.mp3"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"kin","volume":0.8,"file":"SE_B9_07108.mp3"}
+@@soundfade{"time":250,"volume":0,"target":"kin"}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"kin2","volume":0.8,"file":"SE_B9_07108.mp3"}
+@@soundfade{"time":250,"volume":0,"target":"kin2"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	Вокруг грузовика свистят пулемётные
+	пули, разрезая воздух. К ним
+	добавляются выстрелы… Несколько пуль
+
+@@message{"target":"message"}
+	впиваются в корпус грузовика, машина
+	качается.
+
+@@message{"label":"Макс","voiceFile":"max_0111.mp3","target":"message"}
+	«А-а-а! Мой грузовик а-а-а!!»
+
+@@message{"target":"message"}
+	Чикагские парни вылезли на дорогу — и
+	там в беспорядке строчат из пулемётов.
+	Я направляю туда грузовик…
+
+@@message{"target":"message"}
+	…!! Чёрт!
+
+@@soundfade{"volume":0,"target":"machi"}
+//;SE:ショットガン　ポンプ装填
+
+@@se{"playCount":0,"ambient":false,"id":"pon","volume":1,"file":"SE_Weapon_0041.mp3"}
+	Один из якудза за седаном двигает
+	помповый дробовик и направляет дуло
+	сюда. То дуло чёрное и неприлично
+
+@@message{"target":"message"}
+	большое —
+
+@@image{"file":"bad_ev037_rockwell05_02baksi02_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Дробь — это опасно. Я по тому парню из
+	пистолета.
+
+@@soundfade{"volume":0,"target":"pon"}
+//;SE:ルガー発射
+//;SE:はずれ　跳弾
+//; 5→4
+
+@@image{"file":"bad_ev037_rockwell05_02baksi02_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@image{"file":"bad_ev037_rockwell05_02baksi02_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"ruga","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"chou3","volume":0.45,"file":"SE_Weapon_0046.mp3"}
+	Промахнулся…!! …Отдача у этой штуки
+	сильная, но — если медленно нажимать
+	на курок, наверное, попаду.
+
+@@message{"target":"message"}
+	Я стреляю по дробовику и по дулу,
+
+@@soundfade{"volume":0,"target":"ruga"}
+@@soundfade{"volume":0,"target":"chou3"}
+//;SE:ルガー発射
+//;SE:あたり　アタマがグシャベシャ
+//; 4→3
+
+@@image{"file":"bad_ev037_rockwell05_02baksi02_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@image{"file":"bad_ev037_rockwell05_02baksi02_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"ruga2","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"blood","volume":0.45,"file":"SE_ld1_00083.mp3"}
+	Прежде чем дробовик выплюнул огонь, у
+	владельца, того мужчины, в лице
+	открылась дыра размером с яблоко — и
+
+@@message{"target":"message"}
+	он так и рухнул на капот.
+
+@@soundfade{"volume":0,"target":"ruga2"}
+@@soundfade{"volume":0,"target":"blood"}
+@@message{"label":"Джан","voiceFile":"gian_1020.mp3","target":"message"}
+	«Ха-х, хороший мальчик!!»
+
+@@message{"label":"Макс","voiceFile":"max_0112.mp3","target":"message"}
+	«Хи-и-и! Э-э, вы там! Не посторонишься — раздавлю в
+	лепёшку-у-у!!»
+
+//;SE:トラックの轟音　安いクラクション連打
+
+@@se{"playCount":0,"ambient":false,"id":"cra","volume":1,"file":"SE_Vehicle_0005.mp3"}
+	Макс вежливо гудит клаксоном
+	грузовика… и вталкивает грузовик в
+	толпу чикагских парней, напуганных
+
+@@message{"target":"message"}
+	кровью товарищей.
+
+@@message{"faceFile":"","label":"Чикагская мафия 13","voiceFile":"","target":"message"}
+	«Опасно! Ч-чёрт-о-о-о!!»
+
+@@message{"faceFile":"","label":"Чикагская мафия 12","voiceFile":"","target":"message"}
+	«Фак! Здесь тоже выставляйте машины!!»
+
+@@message{"target":"message"}
+	Мужчины вразнобой убегают из-под
+	грузовика и прячутся за машинами.
+	Перед ними грузовик Макса несётся
+
+@@message{"target":"message"}
+	вперёд —
+
+@@image{"file":"bad_ev037_rockwell05_02baksi02_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"label":"Джан","voiceFile":"gian_1021.mp3","target":"message"}
+	«Ха-ха!! Получай, мичиганская лягушатина!»
+
+@@message{"target":"message"}
+	Я одним пинком сбрасываю из кузова
+	грузовика одну полную бензина жестяную
+	канистру.
+
+@@soundfade{"volume":0,"target":"cra"}
+//;SE:ブリキ缶
+
+@@se{"playCount":0,"ambient":false,"id":"can","volume":1,"file":"SE_B9_07107.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	С ужасным звуком жестяная канистра
+	катится по дороге — и останавливается
+	между блестящими машинами якудза,
+
+@@message{"target":"message"}
+	будто скучная игральная кость.
+
+@@message{"label":"Джан","voiceFile":"gian_1022.mp3","target":"message"}
+	«Взлети!»
+
+@@soundfade{"volume":0,"target":"can"}
+//;SE:銃をちゃき
+
+@@se{"playCount":0,"ambient":false,"id":"hanma","volume":1,"file":"SE_Weapon_0042.mp3"}
+	Я направляю дуло того „Люгера“ туда,
+	где сзади грузовика всё меньше
+	становится канистра. И курок — способ
+
+@@message{"target":"message"}
+	я понял, теперь не промахнусь.
+
+@@soundfade{"volume":0,"target":"hanma"}
+@@se{"playCount":0,"ambient":false,"id":"ruga3","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"can2","volume":0.95,"file":"SE_B9_07107.mp3"}
+@@soundfade{"time":350,"volume":0,"target":"can2"}
+@@wait{"force":false,"time":500}
+//;SE:ルガー発射
+//;SE:ブリキ缶にヒット
+//; 3→2
+@@message{"label":"Джан","voiceFile":"gian_1023.mp3","target":"message"}
+	«…А?»
+
+@@soundfade{"volume":0,"target":"ruga3"}
+	Грузовик быстро удаляется с места. —
+	Точно попал по полной бензина жестяной
+	канистре, но… Ни огненного столба, ни
+
+@@message{"target":"message"}
+	взрыва — ничего не случилось.
+
+@@message{"target":"message"}
+	Вокруг той крошечной канистры якудза
+	суетятся, садятся в машины,
+	приготавливают пулемёты — а ожидаемая
+
+@@message{"target":"message"}
+	мной картина куда-то делась.
+
+@@message{"label":"Джан","voiceFile":"gian_1024.mp3","target":"message"}
+	«Stronzo! То, что в кино, — враньё, что ли»
+
+@@message{"label":"Макс","voiceFile":"max_0113.mp3","target":"message"}
+	«Хи-э-э! Страшно-о!! Нельзя-а-а! Уже этот город полон
+	чикагской мафией!»
+
+@@message{"label":"Джан","voiceFile":"gian_1025.mp3","target":"message"}
+	«Заткнись, парень, второгодник по жизни!»
+
+@@message{"target":"message"}
+	Когда я кричу Максу — впереди идущего
+	грузовика стало видно, что другие
+	ребята остановили автомобиль и
+
+@@message{"target":"message"}
+	грузовик.
+
+@@image{"file":"bad_ev037_rockwell05_02baksi02_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"label":"Джан","voiceFile":"gian_1026.mp3","target":"message"}
+	«Это оно?! Вклинивайся, Макс!»
+
+@@message{"label":"Макс","voiceFile":"max_0114.mp3","target":"message"}
+	«Но, невозможно, невозможно! Умру, убьют!! Стреляют…»
+
+@@se{"playCount":0,"ambient":false,"id":"machi2","volume":0.5,"file":"SE_Weapon_0036.mp3"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"glass","volume":1,"file":"SE_A5_09287.mp3"}
+//;SE:マシンガン連打
+//;着弾　フロントガラス大破
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"label":"Макс","voiceFile":"max_0115.mp3","target":"message"}
+	«Хи-э-э!! О, выстрелили! Спереди!»
+
+@@message{"label":"Джан","voiceFile":"gian_1027.mp3","target":"message"}
+	«Cazzo!!»
+
+@@soundfade{"volume":0,"target":"machi2"}
+@@soundfade{"volume":0,"target":"glass"}
+//;SE:トラックの屋根、ガラスを殴る
+
+@@message{"target":"message"}
+	— Чикагские парни стали стрелять и
+	спереди. Несколько пулемётных пуль
+	впилось в грузовик, лобовое стекло
+
+@@message{"target":"message"}
+	было всё в трещинах.
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"yane","volume":1,"file":"SE_Facilities_0014.mp3"}
+@@wait{"force":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"yane2","volume":1,"file":"SE_Facilities_0014.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"glass2","volume":1,"file":"SE_B2_09200.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"glass2"}
+	Я разбиваю заднее стекло в дребезги. —
+	Великолепно то, что Макс за рулём ногу
+	с акселератора не отпускал, ему я
+
+@@message{"target":"message"}
+	кричу.
+
+@@soundfade{"time":500,"volume":0,"target":"yane2"}
+@@soundfade{"time":500,"volume":0,"target":"yane"}
+@@message{"label":"Джан","voiceFile":"gian_1028.mp3","target":"message"}
+	«Хорошо, так и вклинивайся!»
+
+@@soundfade{"time":1000,"volume":0,"target":"tra3"}
+@@message{"label":"Макс","voiceFile":"max_0116.mp3","target":"message"}
+	«Врё-шь-о-о!! Чёрт, Scheisse! Тебя потом прибью-у-у!!»
+
+@@se{"playCount":0,"ambient":false,"id":"tra4","volume":1,"file":"SE_Vehicle_0037.mp3"}
+//;SE:トラックのエンジン、吠える
+
+@@message{"target":"message"}
+	Грузовик Макса, издавая звук, будто
+	двигатель вот-вот развалится, штурмует
+	дорогу — чикагские якудза без пощады
+
+@@message{"target":"message"}
+	стреляют.
+
+@@message{"faceFile":"","label":"Чикагская мафия 9","voiceFile":"","target":"message"}
+	«Чёрт, что это они такое!!»
+
+@@message{"faceFile":"","label":"Чикагская мафия 11","voiceFile":"","target":"message"}
+	«Это приятели гангстеров, стреляйте,
+	остановите!!»
+
+@@message{"target":"message"}
+	— Расстояние уже меньше ста ярдов.
+	Пока сосчитаешь один, расстояние
+	сокращается больше чем на двадцать
+
+@@message{"target":"message"}
+	ярдов. Дальше выстрелят — опасно.
+
+//;SE:マシンガン
+
+@@se{"playCount":0,"ambient":false,"id":"machi3","volume":0.35,"file":"SE_Weapon_0002.mp3"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"chou4","volume":1,"file":"SE_Weapon_0047.mp3"}
+@@wait{"force":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"chou5","volume":1,"file":"SE_Weapon_0047.mp3"}
+@@wait{"force":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"chou6","volume":1,"file":"SE_Weapon_0046.mp3"}
+	…Один выстрелил. Но тот, испугавшись
+	врывающегося грузовика, прицелился
+	слабо и высыпал целый магазин в
+
+@@message{"target":"message"}
+	переулок.
+
+//;SE:跳弾
+@@message{"label":"Макс","voiceFile":"max_0117.mp3","target":"message"}
+	«Ко-о-о страшно-о-о!!!»
+
+@@image{"file":"bad_ev037_rockwell05_02baksi02_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_1029.mp3","target":"message"}
+	«Не дам я тебе!!»
+
+@@soundfade{"volume":0,"target":"machi3"}
+@@soundfade{"volume":0,"target":"chou4"}
+@@soundfade{"volume":0,"target":"chou5"}
+@@soundfade{"volume":0,"target":"chou6"}
+//;SE:ルガー発射
+//; 2→1
+@@image{"file":"bad_ev037_rockwell05_02baksi02_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@image{"file":"bad_ev037_rockwell05_02baksi02_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"ruga4","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"blood3","volume":0.4,"file":"SE_A5_13403.mp3"}
+@@message{"faceFile":"","label":"Чикагская мафия 9","voiceFile":"","target":"message"}
+	«Гуа!!»
+
+@@message{"target":"message"}
+	Расстояние — пятьдесят ярдов — Видны
+	налитые кровью глаза чикагских парней,
+	смотрящих на нас, я выстрелил по тому,
+
+@@message{"target":"message"}
+	кто направлял дуло.
+
+@@soundfade{"volume":0,"target":"ruga4"}
+@@soundfade{"volume":0,"target":"blood3"}
+@@se{"playCount":0,"ambient":false,"id":"down","volume":0.2,"file":"SE_A5_10317.mp3"}
+	Расцветя красным цветком в боку, упал.
+	Дальше, ещё один…!
+
+@@message{"target":"message"}
+	Но этот, испугавшись пуль, убежал за
+	машину.
+
+@@message{"label":"Джан","voiceFile":"gian_1030.mp3","target":"message"}
+	«Сейчас, прорвись!!»
+
+@@message{"label":"Макс","voiceFile":"max_0118.mp3","target":"message"}
+	«А-а-а!! Ога-а-дзя-а-а-н!!»
+
+@@soundfade{"volume":0,"target":"down"}
+//;SE:自動車、クラッシュ　派手め
+
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf06_uni01_center.png"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"crash","volume":1,"file":"SE_Vehicle_0026.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"tra4"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	Грузовик Макса с той же скоростью, по
+	инерции прорывается между машинами,
+	которые мафия остановила будто
+
+@@message{"target":"message"}
+	баррикаду, врезается в один „Форд“ и
+	сдувает его.
+
+@@message{"faceFile":"","label":"Чикагская мафия 11","voiceFile":"","target":"message"}
+	«Чёрт!! Ты—»
+
+@@image{"file":"bad_ev037_rockwell05_02baksi02_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+	Один якудза из пистолета целится в
+	проезжающих нас — но я оказался
+	раньше.
+
+@@image{"file":"bad_ev037_rockwell05_02baksi02_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"crash"}
+//;EVここまで▲▲▲
+//;SE:ルガー発射
+//;SE:スライドオープン（実際は聞こえない…）
+//; 1→0
+
+@@image{"file":"bad_ev037_rockwell05_02baksi02_08.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@image{"file":"bad_ev037_rockwell05_02baksi02_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"ruga5","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"meat","volume":1,"file":"SE_ld1_00080.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"blood2","volume":1,"file":"SE_ld1_00083.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@wait{"force":false,"time":10}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+	Голова того сминается в кашу, и
+	розовая кровь, и зубы, будто попкорн,
+	разлетаются.
+
+@@message{"target":"message"}
+	Но — мой пистолет принимает странную
+	форму.
+
+@@soundfade{"volume":0,"target":"ruga5"}
+@@soundfade{"volume":0,"target":"meat"}
+@@soundfade{"volume":0,"target":"blood2"}
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"kara","volume":0.7,"file":"SE_Weapon_0021.mp3"}
+@@wait{"force":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"kara2","volume":0.7,"file":"SE_Weapon_0021.mp3"}
+@@wait{"force":false,"time":750}
+//;SE:カチカチ
+
+@@message{"target":"message"}
+	Merda! Патроны кончились, что ли, у
+	этой штуки —
+
+@@soundfade{"volume":0,"target":"kara"}
+@@soundfade{"volume":0,"target":"kara2"}
+@@image{"file":"bad_ev037_rockwell05_02baksi02_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Я вспоминаю объяснение Макса. Точно —
+	запасных магазинов ещё два. Но прежде
+	чем достать их из кармана…
+
+@@se{"playCount":0,"ambient":false,"id":"machi4","volume":0.3,"file":"SE_Weapon_0036.mp3"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"kaze","volume":0.7,"file":"SE_DSSE0010.mp3"}
+@@colorflush{"color":4110417919,"time":10,"postTime":50,"preTime":50}
+//;SE:マシンガン、ピストル
+
+@@message{"target":"message"}
+	Ребята, прятавшиеся за другой машиной,
+	стреляют. Один из тех выстрелов задел
+	мою голову — на мгновение, будто
+
+@@message{"target":"message"}
+	ударенный, дрожит поле зрения… но.
+
+@@soundfade{"volume":0,"target":"kaze"}
+@@image{"file":"bad_ev037_rockwell05_02baksi02_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//01_fa_gian_bad1_1_3_6_1_0_0_0_0_0.png
+@@message{"label":"Джан","voiceFile":"gian_1031.mp3","target":"message"}
+	«…!! Вот она!!»
+
+@@message{"target":"message"}
+	Я рявкнул в ревущем порывистом ветре.
+	— На дороге видно, как катится труп
+	другого мафиози, не тот, по которому
+
+@@message{"target":"message"}
+	стрелял я.
+
+@@soundfade{"time":1500,"volume":0,"target":"tra"}
+@@soundfade{"volume":0,"target":"machi4"}
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+

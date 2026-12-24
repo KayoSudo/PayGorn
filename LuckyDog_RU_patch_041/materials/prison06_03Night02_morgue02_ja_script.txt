@@ -1,0 +1,148 @@
+//シーンID[ prison06_03Night02_morgue02 ]
+@@layervisible{"visible":false,"id":"message"}
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__prison06_03Night02_morgue02_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+
+//;SE:ゴソ、ゴソ（服ずれ、みじろぎ
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"target":"EFF2","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_01_black_filter.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	……首筋に噛み付いたハエを、何も考えずに手で払う。
+	その拍子に――その動きに。
+	なにか、腹の下で硬いものがずれて、動いた。
+
+@@soundfade{"time":500,"volume":0,"target":"Item_Move01"}
+	その硬いものは、何か。さっぱりわからない。
+	俺は、しゃがんだまま、身じろぎして……。
+	服の下、何かの布の隙間からこぼれたそれを……。
+
+@@message{"target":"message"}
+	小さなビンくらいの大きさの、それを――
+	ごそごそ、脚を動かして……。
+	身体を丸める、じゃまにならないところにずらそうと、
+
+@@soundfade{"time":500,"volume":0,"target":"AMB_Fly01"}
+//;SE:カチ　スイッチオン
+//;演出　閃光描写　～服の下の懐中電灯
+
+@@se{"playCount":0,"ambient":false,"id":"Switch01","volume":1,"file":"SE_Facilities_0011.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"moonmask_inv.png"}
+@@soundfade{"time":1000,"volume":0,"target":"Switch01"}
+	――！？
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Jump01","volume":0.8,"file":"SE_B3_03119.mp3"}
+//;画面演出　光に目が慣れ、ぼんやり
+@@message{"target":"message"}
+	俺は驚いて、跳ね跳び――
+	わけの分からない悲鳴を口から漏らしながら立ち、
+	何かが爆発したそこから、後ずさる。
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Jump01"}
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"target":"EFF2","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_02_yellow_filter.png"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	その何かは――
+
+//;SE:ゴトン　（懐中電灯、落ちる
+//;演出　ライト、落下、ころがる
+//;↓ライトの光で、後半、我に返り始めます
+
+@@se{"playCount":0,"ambient":false,"id":"Light_Down01","volume":1,"file":"SE_Action_0031.mp3"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf03_slant02_rt.png"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF2"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+	――な……
+
+@@message{"target":"message"}
+	地面のコンクリに、何かが、落ちた。
+	その何かから、何かが爆発し、ほとばしっていた。
+	その何かは、悪臭や虫よりも強く、鮮烈に……。
+
+@@soundfade{"time":1000,"volume":0,"target":"Light_Down01"}
+	眩しく、俺の目を刺した。
+	その眩しい光は俺の眼球から、脳ミソまで貫いた。
+	そいつは――消えなかった。
+
+@@message{"target":"message"}
+	俺は、ギクッと――
+	いつものように身体が動いて、どんな弱い動物よりも
+	素早く、その光の元に飛びつき、つかむ。
+
+//;SE:カタリ
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Move01","volume":1,"file":"SE_LF_0013.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Gian_Move01"}
+	その物体の固さと、重さが俺の手に――
+
+@@message{"target":"message"}
+	その感触は、さっきの光と同じぐらい、強く、鋭く、
+	そして固く――手を貫き、腕の筋肉と骨、神経を貫通
+	して、アタマをぶち抜いてくれる。
+
+//;SE:カチャ　スイッチオフ
+//;演出　画面真っ黒なれど……
+//;※＠～　さっきと違い、背景輪郭見える暗さ、など
+
+@@se{"playCount":0,"ambient":false,"id":"Switch02","volume":1,"file":"SE_Facilities_0011.mp3"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"target":"EFF2","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_01_black_filter.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	俺は、そのブツ――
+	懐中電灯のスイッチを、切る。
+	一瞬で周囲は、腐臭がねっとり満ちる暗闇に戻る、
+
+@@soundfade{"time":250,"volume":0,"target":"Switch02"}
+	……が――
+	……俺は、虫を避けるため細めた目を、動かす。
+	今の光で、動いたものは――
+
+@@se{"playCount":0,"ambient":false,"id":"Fly03","volume":0,"file":"SE_A1_06108.mp3"}
+@@soundfade{"time":1000,"volume":0.15,"target":"Fly03"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.75,"y":-14,"flipX":false,"file":"BG00_01_black_filter.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@message{"target":"message"}
+	…………よし、俺一人だ。
+	……この死体安置所の外で、誰かに気づかれたような
+	気配は、無かった。
+
+@@message{"target":"message"}
+	聞こえるのは、ハエどもの食い散らかしパーティーと
+	セックスの饗宴、その羽音だけ。
+	死体たちは、もちろん動きも、気づきもしない。
+
+@@message{"target":"message"}
+	俺は……さっきの一瞬。
+	転がり落ちて偶然スイッチが入った懐中電灯の灯りで
+	見えた、この穴蔵内の位置関係を頭の中に描き直す。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf04_cylindrical02_vrt.png"}
+	閉鎖された扉の方向に背中を向け、自分の身体を壁に
+	して、光が漏れないように丸めた体の内側で――
+	目を痛めないよう、閉じてからまたスイッチを。
+
+@@soundfade{"time":1000,"volume":0,"target":"Fly03"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1500}
+@@sestop{}
+// →[prison06_03Night02_morgue03:]
+// END

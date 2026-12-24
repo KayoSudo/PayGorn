@@ -1,0 +1,209 @@
+//シーンID[ as02_luchino_040 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;ＳＥ　電話リンリン
+@@se{"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_06_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@sound{"file":"BGM_03.mp3","volume":1}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":250,"volume":0,"target":"Phone_Bell1"}
+@@se{"id":"Juwaki1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki1"}
+//;ベルナルドが電話で根回し
+//;↓汚職警官を相手に
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0740.mp3","target":"message"}
+	«…… Это я. Немного времени уделишь, пожалуйста? О, только не
+	клади трубку, если так сделаешь, мой настрой может
+	перемениться……»
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png","reverse":false}
+@@wait{"time":500,"force":false}
+@@se{"id":"Phone_Bell2","volume":1,"file":"SE_Electric_0013.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_06_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":250,"volume":0,"target":"Phone_Bell2"}
+@@se{"id":"Juwaki2","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki2"}
+//;↓有力者の夫人を相手に
+@@message{"faceFile":"03_fa_bernardo_2_1_1_1_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0741.mp3","target":"message"}
+	«── Давно не виделись, да, это я. Простите. Есть кое-что, о чём хочу
+	посоветоваться. Срочно, но о завтрашнем вечернем приёме……»
+
+@@message{"target":"message"}
+	…… В таком темпе он сегодня, что за
+	сколько звонков сделает, интересно, как
+	же.
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png","reverse":false}
+@@wait{"time":500,"force":false}
+@@se{"id":"Phone_Bell3","volume":1,"file":"SE_Electric_0013.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_06_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":250,"volume":0,"target":"Phone_Bell3"}
+@@se{"id":"Juwaki3","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki3"}
+//;ＣＲ：５役員を相手に
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0742.mp3","target":"message"}
+	«Ортолани. Да, по поводу бесчинств гангстеров, правление кадров
+	больше молчать не будет……»
+
+@@message{"target":"message"}
+	Бернардо, похоже, весело ему. Наконец
+	контратака ведь.
+
+@@message{"target":"message"}
+	Ничего не мочь это…… тяжко. Подписывая
+	письмо мэру, я, что у меня есть занятие,
+	которому могу предаться, радовался.
+
+@@se{"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1000,"volume":0,"target":"Juwaki_Oku1"}
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_1_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0743.mp3","target":"message"}
+	«── Ах, Джан! Договорённость достигнута. Прости, но достоинство
+	капо одолжи непременно. Прошу сотрудничества с правлением»
+
+@@message{"faceFile":"01_fa_gian_1_1_1_5_0_0_0.png","label":"Джан","voiceFile":"gian_3664.mp3","target":"message"}
+	«Оу, зови и выбегаю. Джулио, охрану попрошу»
+
+@@message{"faceFile":"05_fa_giulio_2_1_0_0_1_0_0_0.png","label":"Джулио","voiceFile":"giulio_0471.mp3","target":"message"}
+	«Да, Джан, сан……!»
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+//;場面　デイバン市街
+
+@@image{"y":-14,"file":"BG03_45_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	Потому что было решено, что пользы от
+	непосредственных действий кадров в
+	краткосрочной решающей битве больше, и
+
+@@message{"target":"message"}
+	они внесут вклад в победу.
+
+@@message{"target":"message"}
+	Потому что judged, что преимущество
+	непосредственного действия кадров, в
+	краткосрочной решающей битве, вкладом в
+
+@@message{"target":"message"}
+	победу станет.
+
+@@message{"target":"message"}
+	То, что кадры напрямую показывают лицо в
+	городе, больше ожиданий, эффект сдувания
+	беспокойства граждан и причастных имела.
+
+@@message{"faceFile":"06_fa_ivan_1_1_0_0_1_0.png","label":"Иван","voiceFile":"ivan_0610.mp3","target":"message"}
+	«……Далее этим катком дави. Поручаю»
+
+@@message{"faceFile":"48_fa_alvin_0_1_0_1_0_0.png","label":"Алвин","voiceFile":"alvin_0036.mp3","target":"message"}
+	«Да! Братан!»
+
+@@image{"y":-14,"file":"04_st_luchino_after_001.png","flipX":false,"target":"image1","x":400}
+@@image{"y":-14,"file":"06_st_ivan_after_001.png","flipX":false,"target":"image2","x":930}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"06_fa_ivan_2_1_5_0_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0611.mp3","target":"message"}
+	«Думал район дешёвых квартир даунтауна, но…… не попадается. Где
+	прячутся, ловко смешавшись с чистыми людьми, что ли»
+
+@@message{"faceFile":"04_fa_luchino_4_1_1_1_1_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0727.mp3","target":"message"}
+	«Если там не годится, обязательно на нашей территории попадутся.
+	Гангстеры не пьют и женщин не покупают ― такого не бывает»
+
+@@message{"faceFile":"06_fa_ivan_4_1_3_2_0_0_0.png","label":"Иван","voiceFile":"ivan_0612.mp3","target":"message"}
+	«И ещё табак с телефонин? Норман этот парень, снаружи отеля
+	общественным телефоном пользуется, видно ведь……»
+
+//;場面転換
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+	Враг Норман, то, что понял, это большое,
+	мы к нему окружение понемногу сужали.
+
+@@soundfade{"time":1500,"volume":0}
+	В такое время── снова, один доклад,
+	перемену ситуации объявил──.
+
+//;場面転換
+
+@@image{"y":-14,"file":"BG10_06_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+	Я, вернувшийся от переговоров с
+	правлением, встретил место, где
+	подчинённый Бернардо докладывал
+
+@@message{"target":"message"}
+	содержание связи от наблюдательной
+	команды.
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_0_0_0_0.png","label":"Джованни","voiceFile":"giovanni_0053.mp3","target":"message"}
+	«Штрейф, не явившись на работу в полицейский участок, один, в
+	совершенно другой район направляется, похоже»
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_2_0_0_0_0.png","label":"Джованни","voiceFile":"giovanni_0054.mp3","target":"message"}
+	«Перед тем, Штрейф дома принимал звонок»
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0744.mp3","target":"message"}
+	«Собеседник звонка?»
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_2_0_0_0_0.png","label":"Джованни","voiceFile":"giovanni_0055.mp3","target":"message"}
+	«Содержание разговора перехватить не смогли. Источник звонка, не
+	записанный в телефонную книгу новый номер телефона»
+
+@@message{"target":"message"}
+	Невольно, в разговор врываюсь.
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_2_0_0_0.png","label":"Джан","voiceFile":"gian_3665.mp3","target":"message"}
+	«Кто-то Штрейфа вызвал, значит?»
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_1.png","label":"Бернардо","voiceFile":"bernardo_0745.mp3","target":"message"}
+	«Вероятно, да. Несанкционированный пропуск―― ускорь анализ
+	номера телефона. И ещё сейчас Норман где?»
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_2_0_0_0_0.png","label":"Джованни","voiceFile":"giovanni_0056.mp3","target":"message"}
+	«Норман несколько часов назад, у станции Дайван хвост оторвал.
+	Сейчас, ищем»
+
+@@se{"id":"Step1","volume":1,"file":"SE_S181-43.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1000,"volume":0,"target":"Step1"}
+	Туда, ещё один подчинённый Бернардо,
+	вбежал. Что-то написанное бумагу
+	Бернардо протягивает.
+
+@@se{"id":"kami1","volume":1,"file":"SE_Action_0016.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":500,"volume":0,"target":"kami1"}
+	То был, адрес отправного номера телефона.
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_1_6_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0746.mp3","target":"message"}
+	«Это── рядом с дайванским Бронксом, что ли. В тех краях пустых
+	домов много……. Квартиры за станцией,…… Джан?!»
+
+@@sound{"file":"BGM_21.mp3","volume":1}
+@@se{"id":"Dash1","volume":1,"file":"SE_LF_0015.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf02_horizontal03_blow.png","reverse":false}
+@@soundfade{"time":1500,"volume":0,"target":"Dash1"}
+	Я у Бернардо бумагу вырвал, с места
+	выбежал.
+
+// →[as02_luchino_041:]
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@sestop{}
+// END

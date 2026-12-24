@@ -1,0 +1,98 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG02_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+@@message{"faceFile":"01_fa_gian_bad1_1_6_2_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1085.mp3","target":"message"}
+	« … ! ! В р е м я ш о у ! ! »
+
+//;EV▽▽▽bad_ev038
+@@se{"playCount":0,"ambient":false,"id":"Gian_GunSet","volume":1,"file":"SE_LF_0015.mp3"}
+@@sound{"volume":1,"file":"BGM_bad19.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"bad_ev038_rockwell05_03gdhq08_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal03_blow.png"}
+@@message{"label":"Коломби","voiceFile":"colombi_0074.mp3","target":"message"}
+	« Ч — »
+
+@@soundfade{"time":250,"volume":0,"target":"Gian_GunSet"}
+//;SE:ルガー発射
+//;SE:着弾　肉と飛び散る鮮血
+
+@@se{"playCount":0,"ambient":false,"id":"ruga","volume":1,"file":"SE_45luger.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"meat","volume":1,"file":"SE_ld1_00080.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"blood","volume":1,"file":"SE_ld1_00083.mp3"}
+@@image{"file":"bad_ev038_rockwell05_03gdhq08_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":150,"x":16}
+@@image{"file":"bad_ev038_rockwell05_03gdhq08_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	— В ы с т р е л е н н а я м н о ю п у
+	л я … в с о с а л а с ь в о т к р ы т
+	ы й н а с т е ж ь р о т К о л о м б и
+
+@@message{"target":"message"}
+	, п р и г в о ж д ё н н о г о с т р и
+	п т и з о м с м е л ь к а ю щ е й б у
+	х г а л т е р с к о й к н и г о й ,
+
+@@message{"label":"Коломби","voiceFile":"colombi_0075.mp3","target":"message"}
+	« … Г а — »
+
+@@soundfade{"volume":0,"target":"ruga"}
+@@soundfade{"volume":0,"target":"meat"}
+@@soundfade{"volume":0,"target":"blood"}
+@@se{"playCount":0,"ambient":false,"id":"blood2","volume":1,"file":"SE_RBSE_1320.mp3"}
+	Н а г р я з н о м о к н е п о з а д и
+	К о л о м б и — б у х ! — р а с ц в ё
+	л о г р о м н ы й к р а с н ы й ц в е
+
+@@message{"target":"message"}
+	т о к . В ц е н т р е т о г о ц в е т
+	к а з и я л о п р о б и т о е с т е к
+	л о .
+
+@@soundfade{"volume":0,"target":"blood2"}
+@@se{"playCount":0,"ambient":false,"id":"down","volume":1,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	Т е л о К о л о м б и … в м е с т е с
+	д р о б о в и к о м с г н у л о с ь и
+	р у х н у л о .
+
+@@message{"label":"Дейв","voiceFile":"dave_0235.mp3","target":"message"}
+	« Х и … ! У , у в а ! ? П о ч е м у п а т р о н ы — »
+
+@@message{"label":"Итан","voiceFile":"ethan_0139.mp3","target":"message"}
+	« … ! Н у н - т … ! ! »
+
+@@soundfade{"volume":0,"target":"down"}
+@@image{"file":"bad_ev038_rockwell05_03gdhq08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	П р е ж д е ч е м я д в и н у л с я .
+	П р е ж д е ч е м Б а к ш и п р ы г н
+	у л . — И т а н о к а з а л с я б ы с
+
+@@message{"target":"message"}
+	т р е е .
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

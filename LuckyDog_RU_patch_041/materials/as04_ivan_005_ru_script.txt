@@ -1,0 +1,412 @@
+//シーンID[ as04_ivan_005 ]
+
+@@sound{"volume":1,"file":"BGM_08.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;夜の街
+
+@@image{"file":"BG03_28_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+@@message{"target":"message"}
+	Даунтаун, монастырь Святой Риты пройдя,
+	в сторону немного неприличной улицы
+	свернув впереди──.
+
+@@message{"target":"message"}
+	Наследие старого века иного не скажешь
+	городской пейзаж, в который не
+	выделяется, кирпичный трёхэтажный
+
+@@message{"target":"message"}
+	жилой дом.
+
+@@message{"target":"message"}
+	Его первый этаж, в склон частично
+	погрузившийся как, клуб «Бьянканеве»
+	есть.
+
+@@message{"target":"message"}
+	Лампа и краской написанная вывеска
+	только торчит, маленькая пивнушка.
+	Магазин, куда капо CR:5, поклонившись,
+
+@@message{"target":"message"}
+	заходит, прежде не похоже.
+
+@@message{"target":"message"}
+	Но вокруг магазина, на деле, солдаты CR:5
+	незаметно караулят.
+
+@@message{"target":"message"}
+	Но всё же, на этой улице Мерседес
+	остановишь — что-то иносущностное
+	чувство, да…….
+
+@@message{"faceFile":"01_fa_gian_2_1_10_4_0_0_0.png","label":"Джан","voiceFile":"gian_3976.mp3","target":"message"}
+	«…… Не так ведь, да……. Эй, Иван, глянь туда»
+
+@@message{"faceFile":"06_fa_ivan_1_1_0_0_0_0.png","label":"Иван","voiceFile":"ivan_0682.mp3","target":"message"}
+	«Что?»
+
+@@message{"target":"message"}
+	В глубине переулка виднеются очень
+	дорогие Кадиллаки и Роллс-Ройсы и…….
+
+@@message{"faceFile":"01_fa_gian_2_1_4_0_3_0_0.png","label":"Джан","voiceFile":"gian_3977.mp3","target":"message"}
+	«О-о, Альфа-родрейсер же! Супер круто. То Бернардо понравится~»
+
+@@message{"faceFile":"06_fa_ivan_3_1_6_1_5_0_0.png","label":"Иван","voiceFile":"ivan_0683.mp3","target":"message"}
+	«…… Аа, стариков машины, да. Слепые глаза крутят»
+
+@@message{"target":"message"}
+	Внутрь магазина войдя…….
+
+//;背景　店の中
+//;ＳＥ　扉開く。カウベル、小さく鳴る？
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"Door_Open1","volume":1,"file":"SE_A6_22582.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Door_Bell1","volume":1,"file":"SE_A6_25663.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_white01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG10_19_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"Door_Open1"}
+@@soundfade{"time":500,"volume":0,"target":"Door_Bell1"}
+@@message{"faceFile":"","label":"Гробовой дед","voiceFile":"","target":"message"}
+	«Оу, добре пожаловать!»
+
+@@message{"faceFile":"01_fa_gian_2_1_0_4_3_0_0.png","label":"Джан","voiceFile":"gian_3978.mp3","target":"message"}
+	«Здрастеньки, давно не виделись, дедушки. Добрый вечеррр!»
+
+//;↓反抗するとかとんでもない…目上のジジイ相手
+@@message{"faceFile":"06_fa_ivan_1_1_0_0_0_1.png","label":"Иван","voiceFile":"ivan_0684.mp3","target":"message"}
+	«…… Ш-ш. Простите. Добр… вечер. Господам совета старейшин――»
+
+@@message{"target":"message"}
+	…… Каждый раз как, что-то уже
+	одолженного щенка. С таким невинным
+	Иваном сравнивая, этот магазин……
+
+@@message{"target":"message"}
+	…… Ну, какой, наоборот пышный магазин
+	внутри!
+
+@@message{"target":"message"}
+	Из больницы вышедший будто старик. Из
+	гроба ниже то же старик. Размером с
+	Лукино голем-старик.
+
+@@message{"target":"message"}
+	Лоснящийся и здоровый выглядящий
+	старик. ── Стариков сплошняк…….
+
+@@message{"faceFile":"35_fa_vesp_0_1_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0111.mp3","target":"message"}
+	«── Поздно ты, Иван. Кроме меня остаток жизни короткий у всех.
+	Заставлять ждать не дело»
+
+@@message{"target":"message"}
+	За барной стойкой, ухмыляясь, губы
+	исказивший――
+
+@@message{"target":"message"}
+	Когда угодно ангел встречи не странным
+	состав собравшихся среди, ангела встречи
+	крестом за стойкой к хозяину вернуть мог
+
+@@message{"target":"message"}
+	бы строгий, тоже старик хозяин.
+
+@@message{"target":"message"}
+	── Некогда Ивану место кадра уступив
+	ушедший на покой, Веспуччи бывший кадр,
+	это.
+
+//;チキンレース:寿命
+@@message{"faceFile":"","label":"Гробовой дед","voiceFile":"","target":"message"}
+	«Не пропущу мимо слов, а. В куриной гонке
+	не облажайся, ффе-ффе»
+
+//;ヴェスプ爺に頭が上がらないイヴァン。ついクセで
+@@message{"faceFile":"06_fa_ivan_4_1_0_2_4_1_0.png","label":"Иван","voiceFile":"ivan_0685.mp3","target":"message"}
+	«А, и-и, тот, прости……»
+
+//;タメ口でええんやで。
+@@message{"faceFile":"35_fa_vesp_0_1_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0112.mp3","target":"message"}
+	«Как обычно хорошо, Иван――»
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0113.mp3","target":"message"}
+	«Вернёмся к теме. На такой большой только, невоспитанной
+	медленной машине едешь, потому не успеваешь. Да, Иван. Тебе тоже
+	такое надо подумать года――»
+
+@@message{"faceFile":"06_fa_ivan_3_1_3_0_1_1_0.png","label":"Иван","voiceFile":"ivan_0686.mp3","target":"message"}
+	«Ч-ч-чё, у той чисто-белой красавицы где……!»
+
+@@message{"faceFile":"","label":"Голем-дед","voiceFile":"","target":"message"}
+	«У Бентли Веспуччи неприлично. У
+	Мерседеса Ивана невоспитанно. Настоящее
+	качество――»
+
+@@message{"faceFile":"","label":"Гробовой дед","voiceFile":"","target":"message"}
+	«Мерседес хорошая машина, это. Ездоку
+	только соответствовать если, оу»
+
+@@message{"faceFile":"","label":"Глянцевый дед","voiceFile":"","target":"message"}
+	«Нм? Немцу подзаработать дававший
+	простофиля где?»
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0114.mp3","target":"message"}
+	«Хорошо слушай, Иван. Вообще гран-туринг это――»
+
+@@message{"faceFile":"01_fa_gian_2_1_12_3_4_0_0.png","label":"Джан","voiceFile":"gian_3979.mp3","target":"message"}
+	«А-ха-ха-ха-ха»
+
+@@message{"target":"message"}
+	Старики, говорят что взбредёт. Иван тоже
+	синеет, краснеет――
+
+@@message{"target":"message"}
+	Но, как-то── эта нецеремонность, как
+	сказать. Необыденность? Как сказать.
+
+@@message{"target":"message"}
+	Ну, что либо хорошо. Не утомляющий
+	нервов воздух, что-то…… приятно.
+
+@@message{"faceFile":"01_fa_gian_1_1_1_1_0_0_0.png","label":"Джан","voiceFile":"gian_3980.mp3","target":"message"}
+	«Дедуля. Мне быструю одну полную прошу, побыстрее пожалуйста»
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0115.mp3","target":"message"}
+	«Молодым стариков торопить не дело. Тебе тоже когда-нибудь…… ну
+	хорошо»
+
+@@se{"playCount":0,"ambient":false,"id":"Suwaru_1","volume":1,"file":"SE_LF_0009.mp3"}
+	За стол окруживших всех приветствуя, я
+	пятнами покрытую стойку занял. Иван тоже
+	рядом сел.
+
+@@soundfade{"time":500,"volume":0,"target":"Suwaru_1"}
+@@se{"playCount":0,"ambient":false,"id":"Glass_1","volume":1,"file":"SE_A6_05155.mp3"}
+@@message{"target":"message"}
+	Сразу, вкусом вестерна, виски с содовой
+	два. Рядом. Цу-ут по стойке скользя
+	пришли.
+
+@@soundfade{"time":500,"volume":0,"target":"Glass_1"}
+@@message{"faceFile":"06_fa_ivan_4_1_0_0_4_1_0.png","label":"Иван","voiceFile":"ivan_0687.mp3","target":"message"}
+	«Эй, ты! Чёрт! Я ведь ещё не заказывал…»
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0116.mp3","target":"message"}
+	«Что-то недоволен»
+
+@@message{"faceFile":"01_fa_gian_1_1_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_3981.mp3","target":"message"}
+	«Что за капризы говоришь, Иван-чан»
+
+@@message{"faceFile":"06_fa_ivan_2_1_5_3_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0688.mp3","target":"message"}
+	«…… Фак! Виски с содовой что ли. Я не портовый грузчик дядя
+	ведь……»
+
+@@message{"target":"message"}
+	Иван на моём совете старейшин в качестве
+	присутствия, водитель охранник и
+	поддразниваемый одновременно, тяжёлую
+
+@@message{"target":"message"}
+	обязанность несёт.
+
+@@message{"label":"Гробовой дед","target":"message"}
+	«Фу-у, вы поздно, потому здесь перепил.
+	── Джанкарло, Иван, что-нибудь интересное
+	нет ли, расскажите-ка»
+
+@@message{"faceFile":"01_fa_gian_1_1_7_1_1_0_0.png","label":"Джан","voiceFile":"gian_3982.mp3","target":"message"}
+	«Подожди-не, дедушка. Этот выпью, рот увлажнив, потом, не»
+
+//;ヴェスプッチ、の……爺さま:いちおうちょっと遠慮
+@@message{"faceFile":"06_fa_ivan_3_1_0_1_8_0_0.png","label":"Иван","voiceFile":"ivan_0689.mp3","target":"message"}
+	«Фу-у…… ну, первый стакан на плохо не вернётся, наверное. ── Да-а.
+	Веспуччи, этого…… дедушка. Цука, в последнее время? Сердце как?
+	Прежде……»
+
+@@message{"faceFile":"35_fa_vesp_0_1_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0117.mp3","target":"message"}
+	«Сердце? Не знаю-у. Немного, волос на голове поредел лишь степень.
+	Благодаря этому волосы укладывать легче стало и мужественность
+	поднялась»
+
+@@message{"faceFile":"06_fa_ivan_2_1_3_3_1_1_0_0.png","label":"Иван","voiceFile":"ivan_0690.mp3","target":"message"}
+	«Не знаю…… то. …… Волновался зря»
+
+@@message{"faceFile":"","label":"Глянцевый дед","voiceFile":"","target":"message"}
+	«Эй, молодой, закуску принеси-ка. Я ещё
+	буду пить. До дна выбитого пью»
+
+@@message{"faceFile":"01_fa_gian_1_1_1_5_3_0_0.png","label":"Джан","voiceFile":"gian_3983.mp3","target":"message"}
+	«Нм-мо, резвого капо заставлять такое нельзя, о деды…… и так. ──
+	Да-а-ай, на стойке высохшими закусками есть»
+
+@@soundfade{"volume":0,"time":2000}
+@@message{"target":"message"}
+	Совета старейшин переговоры, скажи,
+	таким образом вино полизать поболтать
+	только.
+
+@@message{"target":"message"}
+	── Совета старейшин намерение по, таким
+	местом стало. Старики молча вино
+	наслаждаются, возраст забывая неприлично
+
+@@message{"target":"message"}
+	смеются, бранятся — встреча…… застолье.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_bad20.mp3"}
+@@image{"file":"BG10_19_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Старики нового меня и Ивана
+	существование тоже спокойно забыв, когда
+	брошенными время придёт. Я от Ивана
+
+@@message{"target":"message"}
+	зажжённую сигарету беру.
+
+@@message{"faceFile":"01_fa_gian_1_1_1_2_1_0_0.png","label":"Джан","voiceFile":"gian_3984.mp3","target":"message"}
+	«…… А-а…… сюда прихожу, облегчённо-о»
+
+@@message{"target":"message"}
+	Обычная усталость куда-то улетает. Мёда с
+	лимоном напиток выпил будто настроение.
+
+@@message{"faceFile":"06_fa_ivan_4_1_1_1_0_0_0.png","label":"Иван","voiceFile":"ivan_0691.mp3","target":"message"}
+	«Не так-то размякай. Перед стариками тоже, ты здесь среди капо
+	ведь? …… Ну, то настроение. Понимаю-ке поделать, да»
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_6_0_0.png","label":"Джан","voiceFile":"gian_3985.mp3","target":"message"}
+	«А-а. Сегодня тоже здоров, табак вкусен. До таких дерьмовых
+	стариков долгожителем пробыть тоже не плохо, может, подумается»
+
+@@message{"target":"message"}
+	Ке-ке смеясь стакан наклоняющего меня,
+	лоснящийся и цветом лица хороший
+	дедушка заговаривает.
+
+@@message{"faceFile":"","label":"Глянцевый дед","voiceFile":"","target":"message"}
+	«Итак, в последнее время организация как.
+	…… Бернардо как?»
+
+@@message{"faceFile":"","label":"Гробовой дед","voiceFile":"","target":"message"}
+	«Лукино?»
+
+@@message{"faceFile":"01_fa_gian_2_1_8_4_0_0_0.png","label":"Джан","voiceFile":"gian_3986.mp3","target":"message"}
+	«А, э-э……»
+
+@@message{"target":"message"}
+	Я сегодняшнего дня с полудня к вечеру
+	телефонные звонки вспоминая, CR:5
+	нынешнее состояние старикам объяснял.
+
+@@message{"target":"message"}
+	Полное снятие сухого закона, DOI тёмные
+	дела, никак не виден конец спада. Приток
+	чужих возрастание, обращение наркоты──
+
+@@message{"target":"message"}
+	Может скоро следующая война случится
+	может намёк…… и так далее.
+
+@@message{"target":"message"}
+	Ой да я, по-каповски.
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0118.mp3","target":"message"}
+	«Джулио нижний город обходит…… тот маменькин сын вырос, а»
+
+@@message{"faceFile":"06_fa_ivan_4_1_2_1_6_0_0.png","label":"Иван","voiceFile":"ivan_0692.mp3","target":"message"}
+	«Джулио, этот парень, довольно неплохо делает ведь?»
+
+@@message{"label":"Голем-дед","target":"message"}
+	«Внука по своему хотению двигать не
+	может став, Козимо раздражается,
+	наверное?»
+
+@@message{"faceFile":"","label":"Гробовой дед","voiceFile":"","target":"message"}
+	«Того малого, наконец внуко-отлипление
+	сможет, наверное»
+
+@@message{"target":"message"}
+	Стариков масса то услышав разом смеётся.
+
+@@message{"target":"message"}
+	Того Бондоне старика сопляком обзывать
+	могущий отставников клуб — это…… круто.
+
+@@message{"target":"message"}
+	Ушёл на покой, активы и связи почти
+	отпустив и, эти старики несущие то,
+	очень── неимоверно огромное.
+
+@@message{"faceFile":"01_fa_gian_1_1_0_0_3_0_0.png","label":"Джан","voiceFile":"gian_3987.mp3","target":"message"}
+	«Консультант Алессандро в командировке на Багамы — лечить
+	усталое тело после моего дня рождения, мол. Но всерьёз наполовину
+	игра это»
+
+@@message{"faceFile":"","label":"Голем-дед","voiceFile":"","target":"message"}
+	«Карибский диктаторский режим……»
+
+@@message{"faceFile":"01_fa_gian_3_1_3_0_3_0_0.png","label":"Джан","voiceFile":"gian_3988.mp3","target":"message"}
+	«Угу. Сейчас Союз восточного побережья, тамошних военных к себе
+	подкупает, да. Его инспекция»
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_4_0_0.png","label":"Джан","voiceFile":"gian_3989.mp3","target":"message"}
+	«В последнее время из Южной Америки текущие злодеи тоже
+	увеличились, ма-а~»
+
+@@message{"target":"message"}
+	Содовую набранную на лёд сменив, ещё
+	бездельничая пьём пока текущее
+	положение доклад.
+
+@@message{"target":"message"}
+	Иногда непристойные истории тоже входят.
+
+@@message{"target":"message"}
+	── Ну сегодня …… сегодня «тоже»,
+	особенно важных тем нет, место, да.
+
+@@message{"faceFile":"06_fa_ivan_1_1_0_0_0_0.png","label":"Иван","voiceFile":"ivan_0693.mp3","target":"message"}
+	«Ах, точно. Консультант Кавалли сегодня поздно придёт, похоже. ──
+	На выходе сообщил, говорить забыл ведь»
+
+@@message{"faceFile":"","label":"Глянцевый дед","voiceFile":"","target":"message"}
+	«Тонио же…… радикулит что ли стал?»
+
+@@message{"faceFile":"06_fa_ivan_4_1_2_4_1_0_0.png","label":"Иван","voiceFile":"ivan_0694.mp3","target":"message"}
+	«Так-т…, радостно…… нет, не то, да. Говорят, с мэром встреча
+	затянулась, или»
+
+@@message{"target":"message"}
+	А-а, серьёзно, непринуждённо. Состав
+	этого совета старейшин, я когда мелкой
+	пиля только стал, дедушки сумконоситель,
+
+@@message{"target":"message"}
+	хорошо лица встречавшие собеседники
+	только.
+
+@@message{"target":"message"}
+	── Стариков приручитель Джанкарло,
+	этими людьми натренировался, так слово,
+	бывает же.
+
+@@message{"faceFile":"01_fa_gian_4_1_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3990.mp3","target":"message"}
+	«…… , и»
+
+// →[as04_ivan_006:]
+@@sestop{}
+// END

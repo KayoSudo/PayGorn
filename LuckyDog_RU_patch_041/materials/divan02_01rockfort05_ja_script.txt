@@ -1,0 +1,233 @@
+//シーンID[ divan02_01rockfort05 ]
+
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+@@image{"file":"BG03_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;SE:ひっくり返るテーブル、飛び散る食器など
+//;演出　ざわめき　悲鳴入り
+@@soundfade{"volume":0,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"table","volume":1,"file":"SE_A5_07219_short.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@se{"playCount":0,"ambient":false,"id":"glass","volume":1,"file":"SE_A6_04130.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"shoki","volume":1,"file":"SE_Kitchen_0025.mp3"}
+@@wait{"force":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"glass2","volume":1,"file":"SE_A6_04130.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"","label":"屋台のおばちゃん","voiceFile":"","target":"message"}
+	「あ……！　ああっ、うちの店が……！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0970.mp3","target":"message"}
+	「おっ」
+
+@@soundfade{"volume":0,"target":"close"}
+@@soundfade{"volume":0,"target":"table"}
+@@soundfade{"volume":0,"target":"shoki"}
+@@soundfade{"volume":0,"target":"glass"}
+@@soundfade{"volume":0,"target":"glass2"}
+	…………
+
+@@message{"target":"message"}
+	俺たちが食っている、この屋台の並びで――
+	ひどい音が響いて、そこに罵声と悲鳴が被さっていた。
+
+@@sound{"volume":1,"file":"BGM_bad22.mp3"}
+@@message{"faceFile":"","label":"チンピラ１","voiceFile":"","target":"message"}
+	「汚え手で……さわんじゃねえ、ババア！」
+
+//;SE:蹴飛ばす
+@@se{"playCount":0,"ambient":false,"id":"kick","volume":1,"file":"SE_A5_04108.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"屋台のおばちゃん","voiceFile":"","target":"message"}
+	「や……やめてください、後生ですから……！」
+
+@@message{"faceFile":"","label":"チンピラ２","voiceFile":"","target":"message"}
+	「だったら！　出すもん出しゃあいいんだよッ！」
+
+//;SE:金物を蹴飛ばす
+
+@@soundfade{"volume":0,"target":"kick"}
+@@se{"playCount":0,"ambient":false,"id":"kick2","volume":0.95,"file":"SE_A5_04108.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"nabe2","volume":1,"file":"SE_Vehicle_0025.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"nabe","volume":1,"file":"SE_A5_04118.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"nabe2"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@se{"playCount":0,"ambient":false,"id":"sicyu","volume":0.6,"file":"SE_Water_0001.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"sicyu"}
+	中身の入った鍋かなんかをひっくり返した、音。
+	その鍋を、かごか何かを蹴飛ばしたけたたましい音。
+	そして……耳障りな、ひどい訛りの英語。
+
+@@message{"target":"message"}
+	……ヴァッファンクーロ
+
+@@soundfade{"volume":0,"target":"kick2"}
+@@soundfade{"volume":0,"target":"nabe"}
+	――シカゴという街には、何の恨みも妬みもない。
+	だが……
+	このシカゴ訛り。聞いていると……イラッと来る。
+
+@@message{"target":"message"}
+	ロックウェルで散々聞いて、そして殺しあった音階。
+	そして――
+	デイバンで聞くこの訛りは、また格別だった。
+
+//;SE:木箱をずらす　周囲の喧騒、喧嘩
+
+@@se{"playCount":0,"ambient":false,"id":"box","volume":1,"file":"SE_School_0010.mp3"}
+	俺が木箱を動かしてケツをずらすと――
+	その騒ぎは、ちょうど二つ離れた場所にある屋台の前
+	で行われている光景が音源だとわかる。
+
+@@message{"target":"message"}
+	揚げ物と、パスタか何かの屋台だろうか。
+	ひっくり返された鍋から茹で汁が飛び散るそこに、
+	揚げ物もパスタも撒き散らされ、踏まれていた。
+
+@@soundfade{"volume":0,"target":"box"}
+@@message{"faceFile":"","label":"屋台のおばちゃん","voiceFile":"","target":"message"}
+	「おかねだったら……！
+	　先週、払ったばかりじゃありませんか！
+	　もううちには仕入れのお金も――」
+
+@@message{"faceFile":"","label":"チンピラ１","voiceFile":"","target":"message"}
+	「だったら、その仕入れのゼニだせよババア」
+
+@@message{"faceFile":"","label":"チンピラ２","voiceFile":"","target":"message"}
+	「こんな臭えメシ売ってるイタ公がよ！
+	　誰のおかげで商売できてると思ってんだ、ああ」
+
+@@message{"target":"message"}
+	……どっちも、シカゴ訛りの若造。
+	どっちも、誰かのお下がりらしき、着こなせていない
+	スーツを着た……まだニキビ跡のある、チンピラだ。
+
+@@message{"target":"message"}
+	…………
+
+//;内心ニヤニヤ。ジャンが我慢するわけない。わくわく
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0971.mp3","target":"message"}
+	「ンフー。ごっちそーさんでした。
+	　――食べねえのか、ジャン。冷めちまうぞ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1360.mp3","target":"message"}
+	「……わかってる」
+
+@@message{"target":"message"}
+	市場や、屋台通りではよくある光景なのかもしれない。
+	だが……
+	俺の知っているデイバンでは、ありえない光景。
+
+@@message{"target":"message"}
+	あったとしても、あのバカどもが粋がっているその三
+	分後には、知らせを受けたＣＲ：５の地区担当が若い
+	のを連れてやってきて――
+
+@@message{"target":"message"}
+	バカどもは残りの人生を後悔で過ごすことになる……
+	はず、だったが。
+	――この場には…………
+
+@@message{"target":"message"}
+	地廻りのヤクザが駆けつける気配も。
+	よそ者のチンピラを、かつあげしているガキどもを諌
+	めようとするやつも、何もいなかった――
+
+@@se{"playCount":0,"ambient":false,"id":"table2","volume":0.4,"file":"SE_A5_07219.mp3"}
+	チンピラどもは、この場を支配する暴君のままだ。
+	そうしているあいだにも――
+	他の屋台でも、ものが壊される音が響く。
+
+@@message{"faceFile":"","label":"屋台のおっさん","voiceFile":"","target":"message"}
+	「あ、ああ。大変だあ……」
+
+@@message{"target":"message"}
+	俺たちが食っていた屋台の店主は、オッサンは。
+	この騒ぎを聞きつけると真っ青になって――
+	小銭の入った壺を抱えて、屋台を離れる。
+
+@@soundfade{"volume":0,"target":"table2"}
+	おいと声をかけようとした俺にも気づかず……
+
+@@message{"faceFile":"","label":"屋台のおっさん","voiceFile":"","target":"message"}
+	「すまんが…あんたら、好きに食っててくれ……！」
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"step","volume":1,"file":"SE_S181-43.mp3"}
+@@soundfade{"time":2000,"volume":0,"target":"step"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	オッサンは、全財産らしき売り上げを持って。
+	おそらく命の次に大事だろう、この屋台を放って雑踏
+	の中に逃げていってしまう。
+
+@@message{"target":"message"}
+	俺とバクシーは、無人の屋台で――
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_4_4_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0972.mp3","target":"message"}
+	「……。
+	　アッ。オッサンから釣り、もらってねえ。
+	　クソッなんて時代だ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_5_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1361.mp3","target":"message"}
+	「５セントくらい放っとけよ……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0973.mp3","target":"message"}
+	「６セントです。ボクたちの全財産でした――」
+
+@@message{"target":"message"}
+	……ツンと、俺の鼻孔にガソリンが、臭った。
+	――まずい。俺が顔を上げると、
+
+@@soundfade{"time":500,"volume":0,"target":"step"}
+@@message{"faceFile":"","label":"チンピラ３","voiceFile":"","target":"message"}
+	「カネを払わねえとどうなるか……見とけよ～」
+
+@@message{"faceFile":"","label":"屋台のおばちゃん","voiceFile":"","target":"message"}
+	「やめ……やめてください！　……アアッ」
+
+@@message{"target":"message"}
+	錆びた鎖をぶらつかせていたチンピラが、すがりつく
+	おばさんを蹴飛ばし、そして――
+	もう一匹いた、別のチンピラ。
+
+@@message{"target":"message"}
+	肥満体に坊主頭の、だらしなくシャツを着たチンピラ
+	が持っていたビンの中身を、さっきのおばさんの屋台
+	にぶちまけて、そこに――擦ったマッチを、飛ばす。
+
+@@sestop{}
+//;SE:ガソリン発火　火災
+@@se{"playCount":0,"ambient":false,"id":"fire","volume":1,"file":"SE_Ambient_0037.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"fire2","volume":0.2,"file":"SE_B9_18300.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@image{"file":"BG03_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@message{"faceFile":"","label":"屋台のおばちゃん","voiceFile":"","target":"message"}
+	「ああっ……！　ああ、店が……」
+
+@@message{"faceFile":"","label":"チンピラ３","voiceFile":"","target":"message"}
+	「汚えゴミを消毒してやったぜ、へへ！」
+
+@@message{"target":"message"}
+	おばさんの屋台が、最初は黒煙を上げて――
+	そして、巨大な焚き火のようになって炎を上げる。
+	……周りの男たちは、遠巻きにそれを見るだけ。
+
+@@message{"target":"message"}
+	俺たちよりも切実に、全財産を失ったおばさんの悲痛
+	な泣き声が響く中……
+	さっきのチンピラが声を張り上げて、わめく。
+
+@@message{"faceFile":"","label":"チンピラ１","voiceFile":"","target":"message"}
+	「いいか、てめえら！　クソ貧乏人ども！」
+
+@@message{"faceFile":"","label":"チンピラ１","voiceFile":"","target":"message"}
+	「このシマ仕切ってんのは、俺らの組！
+	　シカゴのバラクーダ組だァ！
+	　俺ら怒らすとどうなるか――ハハッ！！」
+
+// →[divan02_01rockfort06:]
+@@soundfade{"volume":0,"target":"fire"}
+@@soundfade{"time":1000,"volume":0,"target":"fire2"}
+// END

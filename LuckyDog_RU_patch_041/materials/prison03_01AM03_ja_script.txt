@@ -1,0 +1,127 @@
+//シーンID[ prison03_01AM03 ]
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@image{"file":"BG01_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+//;SE:別の行列　たくさんの足音
+@@se{"playCount":0,"ambient":true,"id":"Others_Step01","volume":0,"file":"SE_Footstep_0058.mp3"}
+@@soundfade{"volume":0.5,"target":"Others_Step01"}
+	俺たちとは別の囚人の列が、ぞろぞろと移動していた。
+	その列は、足止めされた俺たちの先頭をかすめるよう
+	にして、やっぱりトボトボぞろぞろと無言で……。
+
+@@message{"target":"message"}
+	長い囚人たちの行列が進んでゆく。
+
+@@message{"target":"message"}
+	あれは……。
+	――たぶん、他の通廊の囚人たちだ。
+	連中にも、数人の武装した看守たちが付いている。
+
+@@message{"faceFile":"","label":"囚人７","voiceFile":"","target":"message"}
+	「……な、なんだ？　外につれてかれてるのか？」
+
+@@message{"target":"message"}
+	俺の近くにいた囚人が、不安そうにボソリつぶやく。
+	俺は、それを見つかっていっしょに殴られたくない
+	ので聞こえなかったふりをして……。
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	――囚人の流れを、見る。
+
+@@message{"target":"message"}
+	囚人たちの列は、階段を降りていき、止まらない。
+	さっきの看守の口ぶりからすると、この棟の囚人たち、
+	すべての階の野郎どもが移動させられているっぽい。
+
+@@message{"target":"message"}
+	俺は、ぞろぞろ進んでゆく囚人たちを見ながら、俺の
+	予想と、カウントが正しければそろそろ……。
+
+@@image{"file":"BG01_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"04_st_luchino_prison_002.png","y":-14,"target":"image1","flipX":false,"x":500}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf05_circle01.png"}
+	ビンゴ！
+	４階の独房に入っているルキーノの姿が――
+
+@@image{"file":"BG01_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+	ほかの囚人たちからはアタマ２つくらい飛び出ている
+	のが見えた。
+
+@@message{"target":"message"}
+	……やっぱり。全員出されてるな、こりゃあ。
+
+@@message{"target":"message"}
+	そして。
+
+@@image{"file":"06_st_ivan_prison_001.png","y":-14,"target":"image1","flipX":false,"x":800}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf05_circle01.png"}
+	列の中には、ムスッとしたあの短気でバk――
+	いえいえ、バカなんて言っちゃダメね。
+	パイセンの姿。
+
+@@image{"file":"BG01_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal04_blow.png"}
+	そして、見覚えどころか見慣れた顔が。
+
+@@image{"file":"03_st_bernardo_prison_002.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf05_circle01.png"}
+	俺に気づいたベルナルドが、ハッとした顔を俺に向け
+	――そしてすぐに目をそらして、小さく頷く。
+
+@@image{"file":"BG01_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf05_circle01.png"}
+	……なんか、ベルナルド……すっげーやつれてないか？
+
+@@message{"target":"message"}
+	イヴァンの方は俺に気づかず、ムスーっとしたツラで
+	行列の中を進んでゆく。
+	……幹部様が全員、外出か――。
+
+@@if{"query":[{"value":"1","name":"Flag_P_Giulio_01","exp":"=="}],"type":"or"}
+//ジュリオと会った
+@@message{"target":"message"}
+	……いや、全員じゃない。
+	ここに収監された幹部、ナイフ使いのジュリオ。
+	……そういや、あの男の姿は見当たらない。
+@@message{"target":"message"}
+	……もしや、あいつだけほかの棟に収監されてるのか？
+@@else
+//ジュリオと会ってない
+@@message{"target":"message"}
+	……全員、じゃない、な。
+@@message{"target":"message"}
+	もうひとりの幹部、ナイフ使いのジュリオも
+	ここに収監されているらしいが……。
+	面識も心当たりもないんじゃ、探しようがない。
+@@endif
+//;SE:大勢の足音　だらしない行進
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	俺は、看守に見とがめられないように目だけ動かして
+	流れてゆく囚人たちを、見張る。
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	と、その時。流れていた囚人たちの列が、途切れた。
+
+@@soundfade{"time":250,"volume":0,"target":"Others_Step01"}
+@@message{"faceFile":"","label":"看守６","voiceFile":"","target":"message"}
+	「……くそ、待たせやがってグズが。
+	　――囚人ども、整列しなおせ！　そこ！
+	　ゆっくり進め、いいかこっちだ！」
+
+// →[prison03_01AM04:]
+@@sestop{}
+// END

@@ -1,0 +1,319 @@
+//シーンID[ as04_ivan_034 ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;カヴァッリの屋敷
+//;夕方
+@@se{"playCount":0,"ambient":false,"id":"AMB_CAVAHOUSE","volume":0,"file":"SE_S041-0600.mp3"}
+@@soundfade{"time":1500,"volume":0.2,"target":"AMB_CAVAHOUSE"}
+@@image{"file":"BG50_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@image{"file":"BG03_42_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+	郊外の丘陵地帯に位置する、顧問カヴァッリの屋敷。
+	ＣＲ：５の生え抜きの兵隊達が、蟻一匹中に通さぬ厳
+	戒態勢を敷いていた。
+
+@@message{"faceFile":"","label":"護衛Ａ","voiceFile":"","target":"message"}
+	「……どうだ、そっちは異常なかったか？」
+
+@@message{"label":"護衛Ｂ","target":"message"}
+	「今のところは。
+	　そろそろ日が落ちる、警戒しろ──」
+
+@@se{"playCount":0,"ambient":false,"id":"HIT_1","volume":0.7,"file":"SE_Action_0007.mp3"}
+@@screeneffect{"y":10,"type":"shake","time":250,"x":10}
+@@soundfade{"time":500,"volume":0,"target":"HIT_1"}
+@@message{"label":"護衛Ｂ","target":"message"}
+	「がッ！？」
+
+@@message{"label":"護衛Ａ","target":"message"}
+	「な……」
+
+@@se{"playCount":0,"ambient":false,"id":"HIT_2","volume":0.7,"file":"SE_Action_0007_b.mp3"}
+@@screeneffect{"y":10,"type":"shake","time":250,"x":10}
+@@soundfade{"time":500,"volume":0,"target":"HIT_2"}
+@@message{"label":"護衛Ａ","target":"message"}
+	「ぅ、あぐッ！！」
+
+@@se{"playCount":0,"ambient":false,"id":"Taoreru_1","volume":1,"file":"SE_Action_0021.mp3"}
+	庭を警邏していた兵隊達は、一撃のもと、昏睡した。
+
+@@soundfade{"time":500,"volume":0,"target":"Taoreru_1"}
+@@soundfade{"time":1000,"volume":0,"target":"AMB_CAVAHOUSE"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+//;屋敷の中
+//ロザーリアの部屋じゃなくてカヴァッリ邸のリビングとかそのへん。
+@@image{"file":"BG10_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_17.mp3"}
+	学園に持ち帰る物の準備を終え、ロザーリアは満足気
+	に、鞄をドアの横に運んだ。
+
+@@message{"target":"message"}
+	すぐ出られるよう制服に着替えると、窓際に寄り、
+	小さな聖書を前に、夕べの祈りを始める。
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_0_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0015.mp3","target":"message"}
+	「──神よ、我らを助けたまえ。
+	　今日おかせし我が罪を悔いて祈ります……」
+
+@@message{"target":"message"}
+	祈りの呟きとともに、窓の外が暮れていく。
+
+@@message{"target":"message"}
+	友人、家族、見知らぬ人々、己の為に、
+	少女は神へと祈りを捧げる。
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_0_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0016.mp3","target":"message"}
+	「わが心なき言葉を、主よ赦しませ……
+	　おのが栄え求めて、なれに帰しまつらざる、
+	　おごれる心を、今くだきませ……」
+
+//;ＳＥ　扉開く
+
+@@se{"playCount":0,"ambient":false,"id":"Door_Open1","volume":1,"file":"SE_Facilities_0046.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@message{"target":"message"}
+	少女の背後で、扉が開いた。
+
+@@soundfade{"time":250,"volume":0,"target":"Door_Open1"}
+@@message{"faceFile":"62_fa_rosalia_0_5_0_0_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0017.mp3","target":"message"}
+	「あ、お車の準備できました？　もう少し……」
+
+@@message{"target":"message"}
+	祈りに組んだ手のまま、少女は振り返り──。
+
+@@message{"faceFile":"62_fa_rosalia_0_1_1_0_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0018.mp3","target":"message"}
+	「あ…………」
+
+@@message{"target":"message"}
+	そこには見覚えのない──いや、一度だけ会ったこと
+	のある、巨躯の老人が立っていた。
+
+@@message{"target":"message"}
+	ロッシは、無言で少女を見下ろした。
+
+@@message{"target":"message"}
+	ロザーリアは、息を呑んだ。
+	──勘の良い少女は、屋敷の厳戒態勢が、その老人に
+	原因があることを薄々察していた。
+
+@@message{"faceFile":"62_fa_rosalia_0_2_0_0_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0019.mp3","target":"message"}
+	「……こんにちは、先日もお会いしましたね、
+	　ロッシさん。いつ、いらっしゃったんですか？
+	　おじい様は、今、出掛けております」
+
+@@message{"target":"message"}
+	ロッシは、答えなかった。
+	その手に握られているのは、鈍色の刃物。
+	ヤスリを研ぎ出して彼が作った、ナイフだった。
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_2_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0020.mp3","target":"message"}
+	「……おじいさまに、恨みがあるのですか？
+	　コーサ・ノストラの、血の復讐を――？」
+
+@@message{"target":"message"}
+	おそるおそる訊ねるロザーリアに、ロッシは首を横に
+	振った。
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_1_0.png","label":"ロッシ","voiceFile":"rossi_0072.mp3","target":"message"}
+	「いや、カヴァッリには恨みはない。恩がある。
+	　ただ……あんたに何かあったら、ＣＲ：５は
+	　本気を出すと思ってね」
+
+@@message{"faceFile":"62_fa_rosalia_0_2_0_0_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0021.mp3","target":"message"}
+	「まあ。
+	　……わたし、悲鳴を出すべきなんでしょうか……」
+
+@@message{"target":"message"}
+	ロッシの予想を裏切り、少女はにっこりと
+	笑ってみせた。
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"ロッシ","voiceFile":"rossi_0073.mp3","target":"message"}
+	「怖くはない、のか」
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_4_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0022.mp3","target":"message"}
+	「私、やくざの娘ですもの。マフィアの孫娘」
+
+@@message{"faceFile":"62_fa_rosalia_0_5_0_4_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0023.mp3","target":"message"}
+	「――こういうふうに、さらわれて殺されそうに
+	　なったことがあります」
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_3_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0024.mp3","target":"message"}
+	「でも……あの時と違って、あなたのこと、
+	　あんまり怖くないわ。何故かしら？」
+
+@@message{"target":"message"}
+	微かな怯えをまといつつも、気丈さを見せる少女の
+	視線に、ロッシは戸惑いの感情を覚える。
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_0_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0025.mp3","target":"message"}
+	「ロッシさん。
+	　何か、わたしにできること……ありませんか？」
+
+@@message{"faceFile":"41_fa_rossi_0_0_1_0_0.png","label":"ロッシ","voiceFile":"rossi_0074.mp3","target":"message"}
+	「何を、言って……」
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_0_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0026.mp3","target":"message"}
+	「あの……。
+	　学園のマリーア先輩とわたしは、仲良しなんです。
+	　小さい頃からの、知り合いで」
+
+@@message{"target":"message"}
+	ロッシは、咄嗟に、息を殺した。
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_3_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0027.mp3","target":"message"}
+	「マリーア先輩は秘密だと言っていましたが……
+	　先輩には、パパとは違う本当のお父さんがいるんで
+	　すって」
+
+@@message{"faceFile":"62_fa_rosalia_0_2_0_0_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0028.mp3","target":"message"}
+	「それで……いつか大好きなパパと、本当のお父さん
+	　を会わせて、二人とも愛してるって言うの、って
+	　……教えてくれました」
+
+@@message{"target":"message"}
+	ロッシは、その手のナイフを、振り捨てそうになった。
+	目の前の少女を切り刻む為のナイフを。
+	動揺が、ロッシを揺らした。
+
+@@message{"target":"message"}
+	制服を着た少女の姿が、数日前に一瞬だけ垣間見た、
+	己の娘と、だぶった。
+
+//;読み:ファミーリア、表記:ＣＲ：５の方
+@@message{"faceFile":"62_fa_rosalia_0_1_0_2_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0029.mp3","target":"message"}
+	「……この間、校門でお会いした後、おじい様に、
+	　ロッシさんのこと、うかがったんです。
+	　“ＣＲ：５の方”だ、と──」
+
+@@message{"faceFile":"41_fa_rossi_0_0_2_1_0.png","label":"ロッシ","voiceFile":"rossi_0075.mp3","target":"message"}
+	「俺は、身内殺し、だ──」
+
+@@message{"target":"message"}
+	ロザーリアは毅然と、首を横に振る。
+	彼女の信頼する祖父は、ロッシについてそんなことは
+	一言も言わなかった。
+
+@@message{"faceFile":"41_fa_rossi_0_0_1_1_0.png","label":"ロッシ","voiceFile":"rossi_0076.mp3","target":"message"}
+	「……どうして、…………」
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_1_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0030.mp3","target":"message"}
+	「……あのね、わたし、両親が死んでしまって……
+	　お父さんのこと覚えていないんです」
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_1_0.png","label":"ロッシ","voiceFile":"rossi_0077.mp3","target":"message"}
+	「……ニコは死んだのか？」
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_2_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0031.mp3","target":"message"}
+	「はい……」
+
+@@message{"target":"message"}
+	そこには、娘を失った父親と、父親を失った娘とが
+	居た。
+
+@@message{"faceFile":"41_fa_rossi_0_0_2_0_0.png","label":"ロッシ","voiceFile":"rossi_0078.mp3","target":"message"}
+	「ひとつだけ、たのむ……」
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_3_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0032.mp3","target":"message"}
+	「なんですか？」
+
+//;弱々しく
+@@message{"faceFile":"41_fa_rossi_0_0_0_1_0.png","label":"ロッシ","voiceFile":"rossi_0079.mp3","target":"message"}
+	「ひとときだけ、抱きしめさせてくれ」
+
+@@message{"target":"message"}
+	少女は、思わぬ望みに瞬きつつも、頷いた。
+
+@@se{"playCount":0,"ambient":false,"id":"Dakisime_1","volume":1,"file":"SE_Apparel_0006.mp3"}
+	ロッシは、腰を落とした。
+	半分しかない大きさの少女の背中に、そっと腕を回す。
+
+@@soundfade{"time":500,"volume":0,"target":"Dakisime_1"}
+	不器用にしか生きられなかった男は、少女を、壊れ物
+	のように腕に抱いた。
+
+@@se{"playCount":0,"ambient":false,"id":"Dakisime_2","volume":1,"file":"SE_Apparel_0006.mp3"}
+	ロザーリアはゆっくりと、ロッシを抱擁し返した。
+
+@@soundfade{"time":500,"volume":0,"target":"Dakisime_2"}
+@@message{"faceFile":"62_fa_rosalia_0_2_0_3_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0033.mp3","target":"message"}
+	「…………パパ――」
+
+@@message{"faceFile":"41_fa_rossi_0_0_2_1_0.png","label":"ロッシ","voiceFile":"rossi_0080.mp3","target":"message"}
+	「ああ。ああ――」
+
+@@se{"playCount":0,"ambient":false,"id":"Hanasu_1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	ロッシは、ロザーリアを腕から離すと、跪いた姿勢の
+	まま、彼女の瞳を見た。
+
+@@soundfade{"time":500,"volume":0,"target":"Hanasu_1"}
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"ロッシ","voiceFile":"rossi_0081.mp3","target":"message"}
+	「……すまん。もう一つ、頼みがある」
+
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG50_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@wait{"force":false,"time":1000}
+//;暗転
+//;背景　廊下？
+
+@@se{"playCount":0,"ambient":true,"id":"IvanStep1","volume":1,"file":"SE_S181-43.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	バタバタと、カヴァッリ家の廊下を靴音が駆けていた。
+
+@@soundfade{"time":1500,"volume":0,"target":"IvanStep1"}
+@@message{"target":"message"}
+	男は獣のように猛っていた。
+	庭で潰された、部下の兵隊の姿に、アタマに
+	血を上らせていた。
+
+@@message{"target":"message"}
+	大振りの軍用拳銃を片手にぶら下げ、
+	居間の扉を勢いよく蹴り開ける──。
+
+@@soundfade{"time":500,"volume":0,"target":"IvanStep1"}
+//;ＳＥ　ドア開く（蹴り開ける）
+//;背景　室内
+
+@@se{"playCount":0,"ambient":false,"id":"DON_1","volume":1,"file":"SE_Facilities_0023.mp3"}
+@@image{"file":"BG10_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+	それはＣＲ：５幹部、イヴァン・フィオーレだった。
+
+@@soundfade{"time":500,"volume":0,"target":"DON_1"}
+@@image{"file":"06_st_ivan_after_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_3_1_1_0_3_1_0.png","label":"イヴァン","voiceFile":"ivan_0833.mp3","target":"message"}
+	「クソァ！！　お嬢、無事か！？」
+
+@@message{"target":"message"}
+	部屋の中にはひとり、ロザーリアの姿があった。
+
+@@message{"target":"message"}
+	ロザーリアは、目を血走らせて室内の状況を確認する
+	イヴァンに、すっと歩み寄り──。
+
+@@message{"target":"message"}
+	強い意志で、その瞳を見た。
+
+@@message{"faceFile":"62_fa_rosalia_0_5_0_4_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0034.mp3","target":"message"}
+	「──イヴァン、お願い。
+	　私をジャンカルロさんのところに連れていって」
+
+// →[as04_ivan_035:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

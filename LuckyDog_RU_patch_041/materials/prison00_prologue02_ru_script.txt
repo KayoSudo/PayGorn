@@ -1,0 +1,319 @@
+//シーンID[ prison00_prologue02 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_bad20.mp3"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":1500}
+//;◆プロローグ
+@@message{"target":"message"}
+	«Ну ты и везунчик!»
+	Так твердит каждый, кто меня знает.
+	Кто не знает — повторяет понаслышке.
+
+@@message{"target":"message"}
+	А мне и правда так везёт?
+	Жизнь удалась, победа в кармане?
+	Да чёрт его знает. Хотя бы вот…
+
+@@message{"target":"message"}
+	Оба моих родителя умерли,
+	когда я ещё едва умел говорить.
+	Вроде бы.
+
+@@message{"target":"message"}
+	Почему «вроде бы»?
+	Да потому, что сам я ничего не помню.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG03_60_01.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+// Unity版では、カラーマトリクス適用対象レイヤの画像を差し替えた際、
+// 差し替え後の画像は初期値で表示され、次に実行されるコマンドから適用を受ける。
+// そのため、色調変化をループ処理する場合は、差し替え前にコマンド停止、
+// 差し替え後に当たらにループ処理コマンドを設置すること。
+@@effect{"wait":false,"patterns":[{"params":{"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"}],"id":"UC_BrightnessUpDown1","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_white01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	Они оба были детьми
+	итальянских иммигрантов.
+
+@@message{"target":"message"}
+	И умерли… точнее, их прикончили,
+	когда я был совсем мелким
+	и ещё двух слов связать не мог.
+
+@@message{"target":"message"}
+	Почему убили обоих — понятия не имею.
+	Может, ограбление.
+	Может, какой-то псих под дурью.
+
+@@message{"target":"message"}
+	Так или иначе,
+	на этом свете остался только я.
+
+@@message{"target":"message"}
+	Я вообще ничего об этом не помню.
+	Говорят, кругом были трупы и кровь,
+	а на мне — ни царапины.
+
+@@message{"target":"message"}
+	Сидел себе и ревел
+	перед мёртвыми родителями.
+
+@@message{"target":"message"}
+	Родителей прикончили,
+	я — сиротинушка без гроша за душой.
+	Ну и что, это называется повезло?
+
+@@message{"target":"message"}
+	Потом меня таскали по маминой родне,
+	из одного дома в другой.
+
+@@message{"target":"message"}
+	В конце концов сдали в приют
+	при монастыре в Дайване.
+	Там я и вырос.
+
+@@effectcommand{"command":"commandStop","id":"UC_BrightnessUpDown1"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG03_46_02.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@effect{"wait":false,"patterns":[{"params":{"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"}],"id":"UC_BrightnessUpDown2","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	Из приюта я помню в основном,
+	как меня отчитывали за всякое…
+
+@@message{"target":"message"}
+	Но ни побоев, ни голодухи,
+	от которой остаются кожа да кости,
+	не было. Это вам не слезливая книжка.
+
+@@message{"target":"message"}
+	Вот тут мне, пожалуй, и правда повезло.
+	А дальше всё пошло наперекосяк.
+	Хотя виноват в основном я сам.
+
+@@message{"target":"message"}
+	В общем, на кривую дорожку я всё-таки
+	свернул. Как в той самой книжке.
+	Так и живу.
+
+@@message{"target":"message"}
+	Бедный сиротка вырос в сорванца,
+	а сорванец — в мелкого бандита.
+
+@@effectcommand{"command":"commandStop","id":"UC_BrightnessUpDown2"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG03_19_05.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@effect{"wait":false,"patterns":[{"params":{"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"}],"id":"UC_BrightnessUpDown3","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	Скатывался я уверенно,
+	и уже в шестнадцать вступил
+	в местную итальянскую мафию — CR:5.
+
+@@message{"target":"message"}
+	От одного её имени
+	плачущие дети ревут ещё громче.
+
+@@message{"target":"message"}
+	И тут, видать, тоже подфартило.
+	Меня не отправили на верную смерть,
+	не прикончили.
+
+@@message{"target":"message"}
+	А из подручного я быстро выбился
+	в полноправные члены семьи.
+
+@@message{"target":"message"}
+	Стал, так сказать, солдатом.
+	Самая мелкая сошка, но уже мафиози.
+
+@@message{"target":"message"}
+	Повезло?
+	По меркам приличных людей —
+	сомнительное достижение.
+
+@@message{"target":"message"}
+	Обзавёлся своей мелкой кормушкой,
+	зарабатывал понемногу.
+
+@@message{"target":"message"}
+	Но всё равно, как в детстве,
+	болтался где придётся.
+	Жил себе бродягой, в своё удовольствие.
+
+@@effectcommand{"command":"commandStop","id":"UC_BrightnessUpDown3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG01_09_01.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@effect{"wait":false,"patterns":[{"params":{"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"}],"id":"UC_BrightnessUpDown4","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	То и дело прокалывался
+	на какой-нибудь пустяковой делишке
+	и загремывал за решётку.
+
+@@message{"target":"message"}
+	Потом выбирался. Потом опять садился.
+	В общем, туда-сюда.
+
+@@message{"target":"message"}
+	Не хвастаюсь, но…
+	из тюрьмы я чаще сбегал,
+	чем выходил на свободу по закону.
+
+@@message{"target":"message"}
+	На этом этапе побеги — уже хобби.
+	Откуда я только не драпал!
+
+@@message{"target":"message"}
+	Оссининг, Риверхилл…
+	И, конечно,
+	наш обожаемый Мэдисон.
+
+@@message{"target":"message"}
+	Понятно, без моих талантов
+	столько раз сбежать бы не вышло.
+	Но и удача тут постаралась — это точно.
+
+@@effectcommand{"command":"commandStop","id":"UC_BrightnessUpDown4"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG10_15_01.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@effect{"wait":false,"patterns":[{"params":{"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"}],"id":"UC_BrightnessUpDown5","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	Может, я и впрямь везучий.
+	Старые шишки в нашей семье, CR:5,
+	почему-то всегда меня жаловали.
+
+@@message{"target":"message"}
+	Так что по сравнению с прочей шпаной
+	мне, пожалуй, живётся неплохо.
+	Что ещё у нас насчёт везения…
+
+@@effectcommand{"command":"commandStop","id":"UC_BrightnessUpDown5"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG03_43_02.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@effect{"wait":false,"patterns":[{"params":{"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"}],"id":"UC_BrightnessUpDown6","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	С детства нахожу кого и что угодно.
+	Сам не понимаю как —
+	раз, и готово.
+
+@@message{"target":"message"}
+	И на земле всякое подбираю.
+	Однажды наступил на кольцо
+	с громадным бриллиантом.
+
+@@message{"target":"message"}
+	А ещё я почти не проигрываю.
+	Куплю билет на скачки —
+	и ведь выигрывает, зараза.
+
+@@message{"target":"message"}
+	Даже если поставлю наобум,
+	почти никогда не промахиваюсь.
+
+@@message{"target":"message"}
+	Стоит заявиться на ипподром
+	или к подпольному букмекеру —
+	все тут же ставят вслед за мной.
+
+@@message{"target":"message"}
+	Коэффициенты летят к чертям.
+	Вот мне и запретили появляться
+	почти во всех конторах.
+
+@@effectcommand{"command":"commandStop","id":"UC_BrightnessUpDown6"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG03_28_03.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@effect{"wait":false,"patterns":[{"params":{"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[1.5,0.6,0.2,0,0,0.3,1.5,0.18,0,0,0.25,0.45,1.5,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"},{"params":{"reverse":true,"matrix":[0.75,0.6,0.2,0,0,0.3,0.75,0.18,0,0,0.25,0.45,0.75,0,0,0,0,0,1,0]},"time":5000,"pattern":"colorMatrix"}],"id":"UC_BrightnessUpDown7","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Ещё как-то раз машина,
+	в которой мы ехали, попала в аварию.
+	От неё осталась груда металла.
+
+@@message{"target":"message"}
+	А меня одного вышвырнуло наружу.
+	И хоть бы царапина.
+
+@@message{"target":"message"}
+	Ни одна моя подружка не залетела.
+	Ни разу не застукал её папаша
+	или муж с ружьём наперевес.
+
+@@message{"target":"message"}
+	Да и бросают меня обычно сами.
+	Красота.
+
+@@effectcommand{"command":"commandStop","id":"UC_BrightnessUpDown7"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@effect{"wait":true,"patterns":[{"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"time":30,"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"image1","alpha":0.5,"y":-14,"flipX":false,"file":"BG50_01_01.png"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	Ну? Везёт же, а?
+	Кстати, раз уж речь об удаче…
+
+@@message{"target":"message"}
+	От матери, чьего лица я даже не помню,
+	мне досталось золотое кольцо.
+	Ношу его на шее, как кулон.
+
+@@message{"target":"message"}
+	Бывало, оставлю его в залог
+	или потеряю в какой-нибудь заварушке.
+
+@@message{"target":"message"}
+	А оно всякий раз возвращается ко мне.
+	Само собой, непонятно как.
+	Наверное, тоже везение.
+
+@@message{"target":"message"}
+	Короче, со стороны
+	я выгляжу редкостным везунчиком.
+	Во всяком случае, говорят, что так.
+
+@@message{"target":"message"}
+	Я и не заметил, как люди
+	прилепили мне дурацкое прозвище.
+	Ах да, имя-то моё…
+
+@@message{"target":"message"}
+	Родители назвали меня Джанкарло.
+	Обычно зовут просто Джан.
+	Ничего особенного. А вот…
+
+@@message{"target":"message"}
+	Другое моё имя…
+
+@@layervisible{"visible":false,"id":"message"}
+// →[prison00_prologue03:]
+// END

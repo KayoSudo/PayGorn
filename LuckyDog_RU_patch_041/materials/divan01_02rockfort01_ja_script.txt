@@ -1,0 +1,352 @@
+//シーンID[ divan01_02rockfort01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;デイバンの下町　貧しくて暗い路地
+//;背景:デイバン/ダウンタウン（夜）
+//;SE:男たちざわざわ　活気なし
+
+@@image{"file":"BG03_45_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@sound{"volume":1,"file":"BGM_17.mp3"}
+	デイバン市街、港に近い鉄道集荷場とその周囲にある
+	住宅街を貫くストリートは、暗い夜闇に沈んでいた。
+	時刻はまだ夜の８時だった……が。
+
+@@message{"target":"message"}
+	所々が消えた街灯の明かりが照らす街路には、行き交
+	う車のヘッドライトもまばらで。
+	大半の店は戸締まりし、シャッターを下ろしていた。
+
+@@message{"target":"message"}
+	住宅やアパートの窓からもれる明かりも暗く。
+	――ほんの数ヶ月前までは、デイバンのダウンタウン
+	の中でも有数の、活気にあふれていたその街区は……
+
+@@message{"target":"message"}
+	今では、鉄道と港を行き来する貨物も減っていた。
+	そこで働いていた人々も大半が職を失って……
+	街はまだ宵の口だというのに乾いて、沈黙していた。
+
+//;SE:港、波の音　小さめ
+//;背景:デイバン/ロックフォート港（夜）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@se{"playCount":0,"ambient":false,"id":"fire","volume":0,"file":"SE_B9_18300.mp3"}
+@@soundfade{"time":1000,"volume":0.2,"target":"fire"}
+	そのストリート、港に面した一角で――
+	サビだらけでひしゃげたドラム缶の中で廃材が燃え、
+	そのわびしい焚き火の周囲で、黒い影が揺れていた。
+
+//;SE:男たちざわめき　活気なし
+@@message{"faceFile":"","label":"失業者１","voiceFile":"","target":"message"}
+	「……カッツォ、くそ。
+	　あしたも港の荷揚げは、なしか。ちくしょう。
+	　どうなってやがんだ……」
+
+@@message{"faceFile":"","label":"失業者２","voiceFile":"","target":"message"}
+	「……仕方ねえよ、うめえハナシは、みーんな。
+	　よそ者ヤクザが持ってっちまった。
+	　ちきしょうめ、くたばっちまえってんだ」
+
+@@message{"faceFile":"","label":"失業者３","voiceFile":"","target":"message"}
+	「聞いた話じゃあ、貨物駅とトラック配車場が景気い
+	　いらしいけどよ。
+	　あっちなら、なんか仕事のクチは……」
+
+@@message{"faceFile":"","label":"失業者２","voiceFile":"","target":"message"}
+	「やめとけ、行くだけ無駄、殴られ損さ。
+	　……ファック、俺らみたいな荷担ぎまでよそ者にい
+	　いとこ取りされちまってるんだぜ」
+
+@@message{"faceFile":"","label":"失業者１","voiceFile":"","target":"message"}
+	「……カーヴォロ……どうしようもねえ。
+	　お役所は何やってんだよ、ちくしょう……」
+
+@@message{"faceFile":"","label":"失業者３","voiceFile":"","target":"message"}
+	「お役所どころか……チッ、くそったれ。
+	　なにやってんだよ、地廻りはよ――
+	　マフィアの旦那方はなんでこんな……」
+
+@@message{"target":"message"}
+	行くあても、明日の仕事もない男たち。
+	彼らが淀んだ息と言葉を吐く焚き火の周囲、そして同
+	じような男たちが集まっている街の一角で――
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":1000,"volume":0,"target":"fire"}
+@@wait{"force":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"WalStep","volume":0.65,"file":"SE_S181-43.mp3"}
+@@wait{"force":false,"time":2000}
+//;※　↓このシーンでは、４人組の名前は伏せて
+//;男　失業者　などにしておく？
+//;SE:男駆け足　
+//;ヴァルター:ベルナルド配下。気弱インテリ系。
+@@soundfade{"time":500,"volume":0,"target":"WalStep"}
+@@image{"file":"07_st_walther_004.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"07_fa_walther_bad1_0_3_0_1_0_0_1.png","label":"失業者","voiceFile":"walther_0001.mp3","target":"message"}
+	「ハッ、は……はあ、は……！　はあ！
+	　ああ、ここかリッカルド。
+	　……ごめん、遅くなっちゃったよ」
+
+//;リッカルド:ルキーノ配下。元兵士の中年。素朴系。
+@@image{"file":"08_st_riccardo_001.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼ボイスから“親父さんのぐあいは、”をカット
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0001.mp3","target":"message"}
+	「ああ、ヴァルター。こっちだ。
+	　……どうだった？」
+
+@@image{"file":"07_st_walther_001.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0002.mp3","target":"message"}
+	「ああ。おかげさまで。
+	　――あっちも景気わるいけど、ここらよりはマシさ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0002.mp3","target":"message"}
+	「おまえの実家は、ヒースの辺だったか。
+	　あっちは、どうだった？」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0003.mp3","target":"message"}
+	「ああ、あっちはまだ、シカゴの連中も来てないみた
+	　いで。治安はよさそうだったよ。
+	　……問題は、こっち。だよね――」
+
+@@message{"target":"message"}
+	かなりの距離を走って、このうらぶれた夜闇の場所に
+	駆けつけてきたその若者は――
+
+@@image{"file":"07_st_walther_004.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_6_1_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0004.mp3","target":"message"}
+	「……やっぱり、切り出せなかった。
+	　病気の母さんが咳き込んでる前で――
+	　来月からは、仕送りが難しい……なんて話はさ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_2_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0003.mp3","target":"message"}
+	「……そうか。厳しい、な――」
+
+@@message{"target":"message"}
+	スーツの上着を着ていないその事務職風の青年は、焚
+	き火にあたっていた屈強なジャケット姿の男に言い、
+	その男も……他人事ではない、というようにうめく。
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0004.mp3","target":"message"}
+	「……ボヤいていても仕方がない。
+	　ヴァルター、今日もたのむ」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_1_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0005.mp3","target":"message"}
+	「うん……。今夜は良いのがあるといいんだけど」
+
+@@se{"playCount":0,"ambient":false,"id":"RicStep","volume":1,"file":"SE_Footstep_0027.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"WalStep2","volume":1,"file":"SE_S181-36.mp3"}
+@@image{"file":"BG03_03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal05_nlp.png"}
+@@message{"target":"message"}
+	事務職風の青年と、ジャケット姿の屈強な男。
+	全く似ていないその二人は、連れ立ち……
+
+//;SE:ガヤガヤ男たち
+@@soundfade{"time":1500,"volume":0,"target":"RicStep"}
+@@soundfade{"time":1500,"volume":0,"target":"WalStep2"}
+@@message{"target":"message"}
+	うらぶれた夜闇の中、所々でドラム缶の火が暗い炎を
+	揺らせ、男たちの影が行き交い、集まる一角――
+
+@@message{"target":"message"}
+	労働者、失業者たちの群れをジャケット姿の男が、
+	かき分けるようにして進み入る――
+
+@@image{"file":"08_st_riccardo_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0005.mp3","target":"message"}
+	「すまん、みんな。ちょっと入れてくれ」
+
+@@message{"faceFile":"","label":"失業者２","voiceFile":"","target":"message"}
+	「……っと。ああ、こりゃ。リコの旦那ぁ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_1_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0006.mp3","target":"message"}
+	「すまん……ああ。もう旦那はよせ。
+	　――グレゴレッティ親分が居なくなっちゃあ、な。
+	　おまえらに手配する仕事どころか……」
+
+@@message{"target":"message"}
+	数ヶ月前までは、集荷場や港の荷降ろし、沖仲仕の仕
+	事の手配師だった、リッカルドというこの男は――
+	労働で鍛えられた大きな手を、ぱん、と鳴らし。
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"pan","volume":1,"file":"SE_Action_0039.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":1500,"volume":0,"target":"pan"}
+//;↓ヴァルター、は声をひかえめ（字が読めないのを隠す）
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_2_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0007.mp3","target":"message"}
+	「いまじゃ、この手までからっぽだ。
+	　……ヴァルター、たのむ」
+
+@@image{"file":"BG03_03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"07_st_walther_004.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@image{"file":"08_st_riccardo_001.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_4_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0006.mp3","target":"message"}
+	「うん。待って……ああ、もう。暗いなぁ」
+
+@@message{"target":"message"}
+	ヴァルターと呼ばれたドイツ系の男――端正な顔を
+	したその白人の青年は、暗がりの中で眉根を寄せ、
+	壁の一角を無造作に覆ういくつもの紙を、見る。
+
+@@message{"faceFile":"","label":"失業者１","voiceFile":"","target":"message"}
+	「ハハッ、兄ちゃん。
+	　今ごろ来たって旨い話は残ってねえぞ」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0007.mp3","target":"message"}
+	「――そうかもね。……ええと、どれ」
+
+//;演出　無造作な張り紙？　紙がカサカサ
+@@se{"playCount":0,"ambient":false,"id":"paper","volume":0.6,"file":"SE_A6_17468.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"paper"}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0008.mp3","target":"message"}
+	「……急募！　高所作業者――電線の回収業務、だってさ。
+	　給与は月末払い……その他の手当は書いてない、ね。
+	　要・電気工事資格――」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0008.mp3","target":"message"}
+	「――資格、か。……他には？」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0009.mp3","target":"message"}
+	「それじゃあ、えっと。
+	　なるべく日付が新しくて、条件のよさそうなの……
+	　は」
+
+@@message{"target":"message"}
+	青年は、壁に貼られた求人の広告を読み上げていた。
+	そこは、新聞などに広告を出せない、出すまでもない
+	零細な仕事が貼りだされる掲示板、だった。
+
+@@message{"target":"message"}
+	屈強そうなジャケット姿の男、リッカルドのほうは
+	難しい単語が読めないのか――
+	青年が読み上げる募集要項に聞き入っている。
+
+@@message{"target":"message"}
+	その二人の周囲に、彼らを待っていたように……
+	同じように、字が読めない失業者たちがおこぼれに
+	あずかろうと、集まってきていた。
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0010.mp3","target":"message"}
+	「こっちはどうかな？　屑鉄回収と、廃車の解体。
+	　工具の持ち込み歓迎。完全歩合制。
+	　額面はなかなかだけど。あ……翌々月末払い、だ」
+
+@@message{"faceFile":"","label":"失業者３","voiceFile":"","target":"message"}
+	「そりゃひでえ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_4_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0009.mp3","target":"message"}
+	「……ストロンツォ。
+	　俺が手配してたら、そんなふざけた紙を貼った業者
+	　は、こってりヤキを入れてやるんだが……」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0011.mp3","target":"message"}
+	「次行こう。ええと……」
+
+//;ちょっと変わった求人広告見て興味が沸いた
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0012.mp3","target":"message"}
+	「……なんだろ、これ？
+	　英語と、フランス語で同じ募集が――」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_3_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0013.mp3","target":"message"}
+	「カンタンな接客業務と送迎のお仕事です。
+	　明るいお店で、初心者でも親切丁寧に指導……
+	　制服支給、体験入店可、給与は先払い有り……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0010.mp3","target":"message"}
+	「なんだ、そりゃあ……」
+
+@@message{"faceFile":"","label":"失業者３","voiceFile":"","target":"message"}
+	「おおぅ、すげえいい話じゃねえか！
+	　本当にそう書いてあるのか！？
+	　なあ、どの紙だ？　どこの店だ、教えてくれよお」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0014.mp3","target":"message"}
+	「ああ、ああ、待って。続き読むから。
+	　……応募条件は１８歳以上……の女性の皆さん。
+	　ミュージックホール、ラ・カンターレ　担当まで」
+
+@@message{"faceFile":"","label":"失業者３","voiceFile":"","target":"message"}
+	「チッ、くそったれ。飲み屋のオンナ募集かよ！
+	　ンなもん、こんなところに貼りやがって」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_4_2_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0011.mp3","target":"message"}
+	「ラ・カンターレ……あの店か――。
+	　シラミ野郎め……この街で好き勝手を……！！」
+
+@@se{"playCount":0,"ambient":false,"id":"paper2","volume":1,"file":"SE_LF_0004.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"paper2"}
+	男は、その広告をごつい手でむしり取ると忌々しそう
+	に丸めて、そのまま焚き火の中に放り込んだ。
+	周囲の男たちにも失望の苦い空気が、広がってゆく。
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_4_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0012.mp3","target":"message"}
+	「……まあ、仕方ない。
+	　ほかに、なにか日銭になりそうなのは？」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_4_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0015.mp3","target":"message"}
+	「……う～ん。
+	　良さそうなのを見つけたら、読み上げるよ。
+	　ええと……。……ん～…………」
+
+//;ちょいと間
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"07_st_walther_001.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0016.mp3","target":"message"}
+	「……。あ、これなんか、どうかな？
+	　ロックフォート港、早朝、朝イチの荷揚げ作業。
+	　ハバナ船のバナナ荷揚げだって」
+
+@@message{"faceFile":"","label":"失業者２","voiceFile":"","target":"message"}
+	「あー。バナナ、なぁ……。
+	　あれァ、きっついぜぇ……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0013.mp3","target":"message"}
+	「……やろう。それは、明日の朝からか？」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0017.mp3","target":"message"}
+	「うん。明日の４時に、ロックフォートの第二埠頭に
+	　現地集合。そこで１０人、選ぶってさ。
+	　給与は昼までに荷揚げして……１ドル２５セント」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0014.mp3","target":"message"}
+	「カッツォ……。
+	　俺の仕切りなら３ドルには……」
+
+@@image{"file":"07_st_walther_004.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_1_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0018.mp3","target":"message"}
+	「……でもこれ、僕には無理っぽい、よね」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_0_2_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0015.mp3","target":"message"}
+	「そう、だな――バナナの房に潰されかねん。
+	　……けど、帳面のシゴトもあるかもしれない。
+	　とりあえず、一緒に行ってみるか」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_6_1_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0019.mp3","target":"message"}
+	「うん、そうするよ。
+	　……あ～ぁ。
+	　苦労して勉強して、大学出たのになぁ……」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_4_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0020.mp3","target":"message"}
+	「……隊のみんな、どうしてるんだろう。
+	　――まさか電話番のシゴトまで無くなっちゃうなん
+	　て」
+
+@@sestop{}
+// →[divan01_02rockfort02:]
+// END

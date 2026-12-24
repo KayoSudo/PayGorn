@@ -1,0 +1,289 @@
+//シーンID[ as01_bernardo_001 ]
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;本編アフターストーリー:ベルナルド
+//;冒頭の日常？活動シーン
+@@image{"y":-14,"file":"BG10_01_01.png","target":"back","flipX":false}
+@@alphafade{"time":1500,"systemAreaVisible":false}
+@@message{"target":"message"}
+	――１９３３年、１０月。
+
+@@message{"target":"message"}
+	デイバン郊外にそびえ立つ、デイバン・シェイディング・
+	ピクチャーズ社こと我らがＣＲ：５本部。
+
+@@sound{"file":"BGM_06.mp3","volume":0}
+@@soundfade{"time":1500,"volume":1}
+@@image{"y":-14,"file":"BG10_02_02.png","target":"back","flipX":false}
+@@alphafade{"time":1500,"systemAreaVisible":false}
+	……書類仕事がうまくなった自分に、心からの感動を
+	覚えたりなんかする、秋の午後の執務室。
+
+@@message{"target":"message"}
+	──なんということでしょう。
+	次々に届けられる書類でグチャグチャだった机の上が、
+	ほんの数時間で整頓できるだなんて！
+
+@@message{"faceFile":"01_fa_gian_3_1_0_1_7_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_2890.mp3"}
+	「──俺、前も、すげー頑張ってたつもりだけどサ。
+	　現状見ると、要領悪かったってーの良くわかるわ～」
+
+@@se{"ambient":false,"playCount":0,"volume":0.6,"file":"SE_A6_17477.mp3","id":"tonton1"}
+	仕上がった書類の束を、トントンやって端を揃える。
+	内容チェックとサインも、多分、完璧だ。
+
+@@soundfade{"volume":0,"target":"tonton1","time":1000}
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_0_0_0_0.png","target":"message","label":"ジョバンニ","voiceFile":"giovanni_0034.mp3"}
+	「お疲れ様です、カポ・デルモンテ。
+	　コーヒーをお淹れしましょうか？」
+
+@@message{"target":"message"}
+	いつも手伝ってくれるベルナルドの部下の一人が、
+	気をきかせて訊ねてくる。
+
+@@se{"ambient":false,"playCount":0,"volume":0.6,"file":"SE_RBSE_0251.mp3","id":"GianStdUP"}
+@@message{"target":"message"}
+	俺は笑顔を返して、立ち上がると、
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_2891.mp3"}
+	「お疲れ。コーヒー、みんなで飲んで休憩しといて。
+	　俺はいいわ。
+	　コレ、ベルナルドのとこに届けてくっから」
+
+@@soundfade{"volume":0,"target":"GianStdUP","time":500}
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_0_0_0_0.png","target":"message","label":"ジョバンニ","voiceFile":"giovanni_0035.mp3"}
+	「書類でしたら、私が……」
+
+@@message{"faceFile":"01_fa_gian_1_1_10_5_3_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_2892.mp3"}
+	「いや、ちょっと散歩してぇ気分なのヨ。
+	　向こうでコーヒーたかるかもだから、気にスンナ。
+	　行ってきまー」
+
+//;ＳＥ　扉閉める、バタン（部屋を出る）
+//;背景　廊下
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Facilities_0020.mp3","id":"DoorOpen01"}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf02_horizontal01.png","reverse":false}
+@@soundfade{"volume":0,"target":"DoorOpen01","time":750}
+@@image{"y":-14,"file":"BG10_12_01.png","target":"back","flipX":false}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@se{"ambient":false,"playCount":0,"volume":0.75,"file":"SE_A5_07204.mp3","id":"DoorClose01"}
+@@message{"target":"message"}
+	本部内に、ベルナルドの仕事部屋は２つある。
+	俺や他幹部と同様の執務室と、彼ならではの業務を
+	請け負っている連絡室だ。
+
+@@soundfade{"volume":0,"target":"DoorClose01","time":750}
+@@message{"target":"message"}
+	俺は腕時計で時間を確認し、夕方前のこの時間なら
+	連絡室だろう……とアタリをつけ歩き出した。
+
+@@layervisible{"id":"message","visible":false}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@wait{"time":750,"force":false}
+//;ＳＥ　扉開く（部屋に入る）
+//;連絡室
+//;ＳＥ　電話のベルが数回鳴っては途切れる
+//;口笛を吹いてから
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Facilities_0020.mp3","id":"DoorOpen02"}
+@@wait{"time":500,"force":false}
+@@se{"ambient":false,"playCount":0,"volume":0.4,"file":"SE_Electric_0013.mp3","id":"Phone_Bell1"}
+@@soundfade{"volume":0.4,"target":"Phone_Bell1","time":1000}
+@@se{"ambient":false,"playCount":0,"volume":0,"file":"SE_S043-1101.mp3","id":"Type01"}
+@@soundfade{"volume":0.65,"target":"Type01","time":1000}
+@@image{"y":-14,"file":"BG10_06_01.png","target":"back","flipX":false}
+@@alphamask{"duration":1000,"systemAreaVisible":false,"pattern":"amf02_horizontal01.png","reverse":false}
+@@wait{"time":500,"force":false}
+@@message{"faceFile":"01_fa_gian_4_1_0_0_3_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_2893.mp3"}
+	「……相変わらず、すっげ」
+
+@@soundfade{"volume":0,"target":"DoorOpen02","time":500}
+@@soundfade{"volume":0.45,"target":"Phone_Bell1","time":500}
+	いつもながらの連絡室の光景に、思わず口笛を吹く。
+
+@@message{"target":"message"}
+	部屋の両サイドの壁際には、ベルナルドが設計した
+	特注の交換台。中心には電話機が並んだ机と、それ
+	に向かう兵隊達。
+
+@@message{"target":"message"}
+	彼ら、専門の兵隊達は全員、イヤーマフのような
+	ヘッドホンという器具をつけていた。
+	あれが、切り替え自在な受話器になっているらしい。
+
+@@message{"target":"message"}
+	皆、机の上の、小型のスタンドマイクに向かって話し
+	かけている。あれは、スイッチ一つで切り替えて全て
+	の電話機に繋げる送話器だそうだ。
+
+@@message{"target":"message"}
+	壁に向かって座る兵隊達は、互いにパネルを回し
+	合っている。連絡事項は、声ではなくあれで筆談
+	で遣り取りする――
+
+@@message{"target":"message"}
+	ここまでぜんぶ、ベルナルドから聞いたハナシ。
+	やってることはわかるが、なにをやってるかわか
+	らない、そんな場所。
+
+@@soundfade{"volume":0,"target":"Type01","time":500}
+@@message{"faceFile":"01_fa_gian_1_1_1_1_1_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_2894.mp3"}
+	「何度見ても、ここはすげーねぇ……ダーリン？」
+
+@@message{"target":"message"}
+	無機質なまでにシステム化された、ＣＲ：５連絡網
+	の中心。俺が扉を閉めて呟く間にも、何本もの電話
+	が同時並列で処理されていく。
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_1_0_0_0.png","target":"message","label":"ベルナルド","voiceFile":"bernardo_0438.mp3"}
+	「……ハニー？」
+
+@@message{"target":"message"}
+	そして、部屋の奥、電話が２台しか載っていない
+	デスクの玉座には──。
+
+@@message{"faceFile":"01_fa_gian_2_1_12_3_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_2895.mp3"}
+	「よぉベルナルド。お届け物でーす」
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_LF_0009.mp3","id":"Tatsu1"}
+@@image{"y":-14,"file":"03_st_bernardo_after_001.png","target":"image1","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"volume":0,"target":"Tatsu1","time":500}
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","target":"message","label":"ベルナルド","voiceFile":"bernardo_0439.mp3"}
+	「やあ、我らがカポ。ご機嫌麗しく――
+	　呼んでくれれば俺が行ったのに」
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_A6_17468.mp3","id":"Kami1"}
+@@soundfade{"volume":0,"target":"Kami1","time":750}
+@@message{"target":"message"}
+	手を上げて書類を見せ、俺は奥の机へ歩いていった。
+	椅子から立ち上がるベルナルドに、書類の束を手渡す。
+
+@@message{"target":"message"}
+	ほとんどの部下はヘッドホンをしているし、
+	送話器のマイクはそこまで感度が良くない。
+	だから、気兼ねなく会話ができる。
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","target":"message","label":"ベルナルド","voiceFile":"bernardo_0440.mp3"}
+	「わざわざ届けに来てくれたのかい？」
+
+@@message{"faceFile":"01_fa_gian_1_1_1_1_1_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_2896.mp3"}
+	「いやあ、俺が来た方が早いからな……それになあ」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_1_0_0_0.png","target":"message","label":"ベルナルド","voiceFile":"bernardo_0441.mp3"}
+	「なんだい？」
+
+@@message{"faceFile":"01_fa_gian_1_1_0_1_1_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_2897.mp3"}
+	「あんた、部屋に呼ぶとな～」
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_2_2_0_0_0.png","target":"message","label":"ベルナルド","voiceFile":"bernardo_0442.mp3"}
+	「なんだい、その目は」
+
+@@message{"target":"message"}
+	合法レイプとセクハラの大っ好きな幹部筆頭に、
+	俺は舌を出しつつ肩をすくめてみせた。
+
+@@message{"faceFile":"03_fa_bernardo_3_1_3_0_0_0_0_0_0.png","target":"message","label":"ベルナルド","voiceFile":"bernardo_0443.mp3"}
+	「ここにカポがお越し下さるのは、大きな喜びですよ」
+
+@@image{"y":-14,"file":"BG10_06_01.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+	俺は、改めて連絡室の中を見回し──。
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_2898.mp3"}
+	「ホント……状況変わったなぁ」
+
+@@layervisible{"id":"message","visible":false}
+@@image{"y":-14,"file":"BG03_18_01.png","target":"image1","flipX":false}
+@@image{"y":-14,"file":"vignette_02.png","target":"EFF1","flipX":false}
+@@image{"y":-14,"file":"BG10_06_01.png","target":"EFF2","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@effect{"wait":true,"target":"image1","patterns":[{"params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]},"time":300,"pattern":"colorMatrix"}],"loop":false,"id":"UC_SepiaUnity","motionBlur":false,"blurAlpha":0.5}
+@@image{"y":-14,"file":"eraser.png","target":"EFF2","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@message{"target":"message"}
+	思わず比べてしまったのは、去年、刑務所から脱走
+	した直後、新米幹部としてベルナルドと組んでた頃
+	のアレ――
+
+@@message{"target":"message"}
+	仮住まいのデイバンホテルの一室、電線ゴチャゴチャ
+	電話機だらけで、まるでおもちゃ箱みたいだった部屋
+	……。
+
+@@message{"target":"message"}
+	そこでベルナルドは──電話の王様姿の彼は、
+	とても輝いていた……。
+
+@@image{"y":-14,"file":"BG10_06_01.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@effect{"wait":true,"target":"image1","patterns":[{"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"time":300,"pattern":"colorMatrix"}],"loop":false,"id":"UC_ColorReset","motionBlur":false,"blurAlpha":0.5}
+@@message{"faceFile":"01_fa_gian_1_1_1_0_3_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_2899.mp3"}
+	「良い方向に、プラスに変わってるのは間違いねーけど
+	　……昔の、スマートにゃ程遠いあの電話部屋が懐かし
+	　かったりもして……」
+
+//;少し笑って
+@@message{"faceFile":"03_fa_bernardo_2_1_1_2_2_0_0_0.png","target":"message","label":"ベルナルド","voiceFile":"bernardo_0444.mp3"}
+	「……あれは大変だから、出来ればもうやりたくない
+	　な」
+
+@@message{"target":"message"}
+	もう今はベルナルドは、本部に入る多数の電話連絡
+	の内、市街に展開する兵隊や店舗からの報告や相談
+	は基本、受けなくなっている。
+
+@@message{"target":"message"}
+	それらは部下に任せて、彼らの情報の管理を補佐
+	するのがベルナルドの仕事。
+	自らとるのは重要な電話だけになっていた。
+
+@@message{"faceFile":"01_fa_gian_1_1_10_1_3_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_2900.mp3"}
+	「……もうやりたくないって、本当け？」
+
+@@message{"target":"message"}
+	なんだかんだ言って、楽しそうだったけどな？
+
+@@message{"faceFile":"03_fa_bernardo_3_1_3_0_2_0_0_0_0.png","target":"message","label":"ベルナルド","voiceFile":"bernardo_0445.mp3"}
+	「フフ……。
+	　ところでジャン、コーヒーでもどうだい？
+	　飴ちゃんもあるよ」
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Facilities_0029.mp3","id":"Hikidasi1"}
+	ベルナルドの机の引き出しには、俺用のロリポップと
+	かチョコレートが常備されている。
+
+@@soundfade{"volume":0,"target":"Hikidasi1","time":500}
+@@message{"faceFile":"01_fa_gian_2_1_12_3_3_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_2901.mp3"}
+	「わーい、ちょーらい、おじさーん。
+	　椅子借りるぜ。休憩休憩～」
+
+@@message{"target":"message"}
+	俺は、届けた書類の確認をするベルナルドの横、
+	いつものごとくコーヒーブレイクを楽しんだ。
+
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png","reverse":false}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG10_06_01.png","target":"back","flipX":false}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_2902.mp3"}
+	「……あ、俺んとこへの電話、全部こっちに回して
+	　くれる？
+	　そろそろイヴァン達から報告入る時間だわ」
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","target":"message","label":"ベルナルド","voiceFile":"bernardo_0446.mp3"}
+	「了解。この電話へ繋げさせよう」
+
+@@message{"target":"message"}
+	ベルナルドが一言二言、部下の一人に指示するのを
+	横目に、勧められたチョコレートを摘む。
+	相変わらずの高級志向、すげーうめー。
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_0_0_0_0_0.png","target":"message","label":"ベルナルド","voiceFile":"bernardo_0447.mp3"}
+	「ふむ、そろそろ日が暮れてきたね……」
+
+// →[as01_bernardo_002:]
+@@sestop{}
+// END

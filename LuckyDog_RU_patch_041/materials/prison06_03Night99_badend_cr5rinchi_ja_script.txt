@@ -1,0 +1,408 @@
+//シーンID[ prison06_03Night99_badend_cr5rinchi ]
+
+@@sound{"volume":1,"file":"BGM_bad21.mp3"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「ブッ、う……。０時に、回収の業者が来るんだ！
+	　……クソが。死体が多すぎるからな。
+	　人出が、雑役の囚人が何人かいるんだが――」
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「クソ、今から戻してすぐ連れ出すのも面倒だが……。
+	　どのみち人手がいるからナァ」
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「……てめえは確かマフィアのチンピラか。
+	　めんどうくせえなあ。くそヤクザが……」
+
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「――仕方ない、こっちだ。こい、キサマもだ」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@se{"playCount":0,"ambient":true,"id":"Entrainment_Step01","volume":1,"file":"SE_Footstep_0058.mp3"}
+@@message{"target":"message"}
+	俺と、完全にブルっている囚人の二人は……。
+	その看守の警棒で脅され、こづかれながら通路を
+	歩かされて、しばらく進むと……
+
+@@soundfade{"time":1500,"volume":0,"target":"Entrainment_Step01"}
+@@soundfade{"volume":0,"time":1500}
+//;階段をあがる演出など？　位置調整？
+//;背景:刑務所/１階通路（夜、消灯）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_09_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「よし……。ここだ、な。
+	　止まれ、俺から離れてそこで立ってろ。
+	　……みょうな真似したら叩き潰すからな」
+
+@@message{"target":"message"}
+	その看守は、雑居房が並ぶ通廊の一角で歩を止め、
+	鉄格子の扉に持っていた鍵を突き刺す。
+	……ここは――俺の知らない雑居房だ……。
+
+@@se{"playCount":0,"ambient":false,"id":"RoomUnlock01","volume":1,"file":"SE_Facilities_0034.mp3"}
+	さっきのこいつの口ぶりからすると――
+	ヤクザもんの俺を、カタギと一緒の房に入れられ
+	ない、という様子だった。
+
+@@soundfade{"time":250,"volume":0,"target":"RoomUnlock01"}
+	……と、すると――
+
+@@layervisible{"visible":false,"id":"message"}
+//;SE:鍵が開く　鉄格子開く
+@@image{"file":"BG01_09_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG01_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG01_02_01.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@effect{"wait":true,"patterns":[{"ease":"Circular","easeType":"easeInOut","time":50,"params":{"matrix":[1,0,0,0,-64,0,1,0,0,-64,0,0,1,0,-64,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_Darkness","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「よっし。おい、チンピラ。おまえはここだ。
+	　――ここに入れ。
+	　他の連中といっしょに、朝には出してやるからな」
+
+//;SE:ジャン足音
+@@message{"faceFile":"","label":"看守７","voiceFile":"","target":"message"}
+	「感謝しろよ。
+	　てめぇらとおなじ、マカロニ野郎の巣穴だ。
+	　ほれ、おとなしくしてろよ！」
+
+//;SE:鉄格子閉まる　鍵閉まる
+
+@@se{"playCount":0,"ambient":false,"id":"Door_Close01","volume":1,"file":"SE_Facilities_0044.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	……俺は、真っ暗な穴蔵のようなその房に入れられ、
+	そして背後で鉄格子が閉められる。
+
+@@soundfade{"time":250,"volume":0,"target":"Door_Close01"}
+@@se{"playCount":0,"ambient":false,"id":"Lock01","volume":1,"file":"SE_Misc_0015.mp3"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":250,"volume":0,"target":"Lock01"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"01_fa_gian_4_0_2_0_4_1_0_0.png","label":"ジャン","voiceFile":"gian_0623.mp3","target":"message"}
+	「……ども、ボン・ジョル……」
+
+//;↓警戒　まだ相手がわからない
+@@message{"faceFile":"","label":"囚人20","voiceFile":"","target":"message"}
+	「…………。どこのもんだ」
+
+@@message{"target":"message"}
+	……闇の中から、ぼそっと声が返ってくる。
+	それは英語だったが――あきらかにイタリア語の、
+	しかもダウンタウンあたりの臭いがしていた。
+
+@@message{"target":"message"}
+	そいつが“お仲間”であることを祈りながら、
+	俺は……
+
+@@message{"faceFile":"01_fa_gian_2_0_10_0_6_2_0.png","label":"ジャン","voiceFile":"gian_0624.mp3","target":"message"}
+	「お兄さん方――カッ・レ・チンクエかい……」
+
+//;おまえは…:ジャンを知ってる→裏切り者がきやがった
+@@message{"faceFile":"","label":"囚人20","voiceFile":"","target":"message"}
+	「……おまえは……」
+
+@@message{"target":"message"}
+	俺は、ＣＲ：５の、本当の身内でしか使わないタイプ
+	の呼び方で、奥の方に声をかけてみる。
+
+//……ふつうだとチッ・レ・チンクエになる――
+
+@@message{"target":"message"}
+	その独特の呼び方に、闇の奥でいくつかの物陰が
+	動いたのがわかった。
+	小さな摩擦音がして、ぱっとマッチの灯りが閃く。
+
+@@se{"playCount":0,"ambient":false,"id":"Fire","volume":0.6,"file":"SE_A5_09267.mp3"}
+@@effect{"wait":true,"patterns":[{"ease":"Circular","easeType":"easeInOut","time":250,"params":{"matrix":[3.2,0,0,0,0,0,2.8,0,0,0,0,0,2.5,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_CandleService","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+//;少し明るくなる雑居房　男たち
+@@image{"file":"BG01_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@soundfade{"time":1000,"volume":0,"target":"Fire"}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@message{"faceFile":"01_fa_gian_2_0_0_0_4_2_0.png","label":"ジャン","voiceFile":"gian_0625.mp3","target":"message"}
+	「……グラツィエ、タンテ……。
+	　すまねえ。ＣＲ：５のお兄さん方かい。
+	　――助かったぜ。……俺は……」
+
+@@message{"faceFile":"","label":"囚人20","voiceFile":"","target":"message"}
+	「……ラッキードッグ、だったかな」
+
+@@sestop{"id":"Fire"}
+	……？　この旦那は、俺のことを知っていた。
+	よく見てみれば――
+	そのいかつい顔には、見覚えがあった。
+
+@@message{"target":"message"}
+	このムショに俺や幹部たちより前から入っていた
+	長期囚で、ＣＲ：５構成員――ベルナルドたちが
+	連絡係に使っていた、信頼できる同胞だ。
+
+@@message{"target":"message"}
+	……こいつら相手に、どこまで話して大丈夫だろうか。
+	……まだ――俺の手札は残っているに違いない。
+	……まだ――俺は諦めていなかった。
+
+@@message{"target":"message"}
+	あのクソ看守、たしか明け方に死体の搬出があるって
+	言ってたな……。
+	――その時には、ここから出されて……
+
+@@message{"target":"message"}
+	それは、まだほかの看守や囚人が動き出す明け方だ。
+	――こいつは、別の切り札になるか？
+
+//俺は、マッチの火が消えて真っ暗になった穴の中で、
+
+@@message{"faceFile":"01_fa_gian_2_0_10_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0626.mp3","target":"message"}
+	「あんたたち、ベルナルドの……。
+	　オルトラーニや、グレゴレッティの兄貴達のことは
+	　知っているよな？　フィオーレ幹部のことも」
+
+@@message{"target":"message"}
+	……もしかしたら、ここにいるＣＲ：５の囚人たちも
+	強力な切り札かもしれない。
+	俺は、闇の中で動かない男たちに声をひそめて言う。
+
+@@message{"faceFile":"01_fa_gian_3_0_4_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0627.mp3","target":"message"}
+	「俺は、あの幹部たちと……もっと上からの命令で動
+	　いてるんだ。
+	　――あんたたちにも、協力してもらえねえかな」
+
+@@message{"faceFile":"","label":"囚人20","voiceFile":"","target":"message"}
+	「もっと、上だと？　何の話だ、それは」
+
+@@message{"faceFile":"01_fa_gian_3_0_4_0_4_0_0.png","label":"ジャン","voiceFile":"gian_0628.mp3","target":"message"}
+	「俺はジャンカルロ、あんたらの知ってる――
+	　そう、ラッキードッグだ。
+	　……俺は、ボスの命令で動いてるんだ」
+
+@@message{"faceFile":"01_fa_gian_3_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0629.mp3","target":"message"}
+	「ここにぶち込まれた幹部たちを全員――
+	　耳を揃えてこのムショから脱獄させる……！
+	　そいつが俺のシノギだ」
+
+@@message{"faceFile":"","label":"囚人20","voiceFile":"","target":"message"}
+	「ほう。そうか」
+
+@@message{"faceFile":"01_fa_gian_3_0_0_0_4_0_0.png","label":"ジャン","voiceFile":"gian_0630.mp3","target":"message"}
+	「どうだい、その時が来たら――
+	　協力してくれないか？　勝負は、今日の朝……。
+	　手を貸してくれたら、あんたたちにも……」
+
+@@message{"faceFile":"01_fa_gian_2_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0631.mp3","target":"message"}
+	「悪いようにはしねえ。
+	　うまく行ったら、あんたたちも連れて――」
+
+@@message{"target":"message"}
+	……こいつらを使えば、力づくのケースや、あるいは
+	盾がいる時にうまくいくかもしれない。
+	俺は、このマフィアたちを口説こうと……。
+
+@@message{"target":"message"}
+	……だが。早く気づくべきだった…………。
+
+@@message{"faceFile":"","label":"囚人21","voiceFile":"","target":"message"}
+	「……あんた、脱獄の名人だってな」
+
+@@message{"target":"message"}
+	今度は、闇の奥で別の男が低い声で言った。
+	……何の高揚感もない――
+	……ボスからの命令と聞いても、なんだこいつら……？
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_3_0_0_0.png","label":"ジャン","voiceFile":"gian_0632.mp3","target":"message"}
+	「ああ。このマジソンからはもう何度も抜けてる。
+	　今度もうまくいくさ、あんたたちが力を……」
+
+//俺がそこまで言った時だった。
+
+//;SE:棍棒フルスイング　殴られる骨
+//;コンクリの上に倒れる
+@@se{"playCount":0,"ambient":false,"id":"Pri_Attack01","volume":0.7,"file":"SE_Action_0007.mp3"}
+@@image{"target":"image1","alpha":0.52,"y":-14,"flipX":false,"file":"BG00_00_white.png"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":12,"type":"star","time":250,"scale":1.5,"x":12}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Gian_Down01","volume":1,"file":"SE_Action_0021.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Noise","volume":0,"file":"SE_A5_15462.mp3"}
+@@soundfade{"time":1500,"volume":0.75,"target":"Noise"}
+	……何が起こったのか、理解できなかった。
+	俺は、強烈な一撃でぶっ倒され、気を失って――
+	そして、コンクリに顔面をぶつけてその激痛で……。
+
+@@soundfade{"time":250,"volume":0,"target":"Pri_Attack01"}
+@@soundfade{"time":250,"volume":0,"target":"Gian_Down01"}
+@@image{"file":"BG01_02_01_bokeh8px.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical01_vrt.png"}
+@@image{"target":"image1","alpha":0.29,"y":-14,"flipX":false,"file":"BG01_02_01.png"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"囚人20","voiceFile":"","target":"message"}
+	「よく回る口だぜ。……そうか、そのお口でなあ」
+
+//message{"label":"ジャン","voiceFile":"gian_dmg_0002b.mp3","target":"message"}
+//「くっ…」
+
+@@message{"target":"message"}
+	……意識を取り戻す。だが……。
+	俺のアゴをぶん殴って砕き、ぶっ倒した棍棒と男の
+	手が再び、俺を痛めつけて――
+
+// ▼▼▼▼ここからジャンさん視点。アゴ砕けた絵ないし
+//;SE:何度か殴る
+//;SE:掴み上げる
+// ▼！ぱんち１
+@@se{"playCount":0,"ambient":false,"id":"DeathPunch01","volume":1,"file":"SE_Weapon_0028.mp3"}
+@@image{"x":659,"y":-26,"file":"BG01_02_01.png","alpha":0.29,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_02_red_filter02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@image{"file":"eraser.png","alpha":0.29,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_02_red_filter02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"label":"ジャン","voiceFile":"gian_dmg_0004.mp3","target":"message"}
+	「がっ…」
+
+@@soundfade{"time":250,"volume":0,"target":"DeathPunch01"}
+@@layervisible{"visible":false,"id":"message"}
+//
+// ▼！ぱんち２
+@@se{"playCount":0,"ambient":false,"id":"DeathPunch02","volume":1,"file":"SE_Weapon_0029.mp3"}
+@@image{"x":618,"y":-2,"file":"BG01_02_01.png","alpha":0.29,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_02_red_filter02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@image{"file":"eraser.png","alpha":0.29,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_02_red_filter02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"ジャン","voiceFile":"gian_dmg_0007.mp3","target":"message"}
+	「ぶぁっ…」
+
+@@soundfade{"time":250,"volume":0,"target":"DeathPunch02"}
+//////////////////
+// ▼！ぱんち３
+@@se{"playCount":0,"ambient":false,"id":"DeathPunch03","volume":1,"file":"SE_A5_10317.mp3"}
+@@image{"x":619,"y":-21,"file":"BG01_02_01.png","alpha":0.29,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_02_red_filter02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+//
+@@image{"file":"BG00_02_red_filter02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":250,"volume":0,"target":"DeathPunch03"}
+//
+@@image{"file":"BG01_02_01_bokeh8px.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"image1","alpha":0.29,"y":-14,"flipX":false,"file":"BG01_02_01.png"}
+@@image{"file":"BG00_02_red_filter02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@image{"target":"EFF3","alpha":0.48,"y":-14,"flipX":false,"file":"damage_01.png"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//
+@@message{"label":"ジャン","voiceFile":"gian_0633.mp3","target":"message"}
+	「ぐ……グハ、ぁ……！　ぁ、あ……？」
+
+//▼SE内蔵ループもの：心音に合わせて視界外周の赤いの強弱
+@@effect{"wait":false,"patterns":[{"params":{"playCount":0,"ambient":false,"file":"SE_Medical_0003_b01.mp3","volume":0.75,"id":""},"pattern":"se"},{"time":125,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1.5,0]},"pattern":"colorMatrix"},{"time":750,"params":{"reverse":true,"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1.5,0]},"pattern":"colorMatrix"},{"time":750,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0.75,0]},"pattern":"colorMatrix"},{"time":125,"params":{"reverse":true,"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0.75,0]},"pattern":"colorMatrix"}],"id":"UC_HaertFullDeath","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"EFF3"}
+@@message{"faceFile":"","label":"囚人20","voiceFile":"","target":"message"}
+	「……うすぎたねえ裏切り者が！
+	　その脂くった口で、ギャングどもに取りいっておしゃ
+	　ぶりしてやがったのか、このポルカ……」
+
+@@message{"faceFile":"","label":"囚人21","voiceFile":"","target":"message"}
+	「のこのこ俺らのところにやってきやがって……！
+	　なにが、ボスの命令、だ。このカマ野郎！」
+
+@@message{"faceFile":"","label":"囚人20","voiceFile":"","target":"message"}
+	「ボスの名前を出しやがって――
+	　てめえの汚い口でついていい嘘じゃねえぞ！」
+
+@@message{"label":"ジャン","voiceFile":"gian_0634.mp3","target":"message"}
+	「ち……ちがう……」
+
+//;SE:殴られる
+@@se{"playCount":0,"ambient":false,"id":"OmakePunch","volume":0.6,"file":"SE_Action_0012.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Gian_ChinCrush","volume":1,"file":"SE_A5_13393.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"囚人20","voiceFile":"","target":"message"}
+	「おおかた、ゴンザレス一味に取りいって――
+	　ココからだしてもらえるとか考えていやがったんだ
+	　ろうが……残念だったな」
+
+@@soundfade{"time":250,"volume":0,"target":"OmakePunch"}
+@@soundfade{"time":250,"volume":0,"target":"Gian_ChinCrush"}
+@@message{"faceFile":"","label":"囚人21","voiceFile":"","target":"message"}
+	「……ムショぐらしが長すぎてコーサ・ノストラをわ
+	　すれちまったか、ラッキードッグよう。
+	　――俺たちを裏切ったら、どうなるか……」
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Blood01","volume":0.6,"file":"SE_A5_13416.mp3"}
+	……違う、やめろ……！！
+	俺は叫んで、弁明しようとしたが――
+	棍棒で砕かれたアゴからは、血泡と悲鳴しか……。
+
+@@soundfade{"time":1500,"volume":0,"target":"Gian_Blood01"}
+@@layervisible{"visible":false,"id":"message"}
+//;SE:殴られる
+//;　流用:
+@@se{"playCount":0,"ambient":false,"id":"FinalPunch","volume":0.8,"file":"SE_Action_0007.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"label":"ジャン","voiceFile":"gian_dmg_0009.mp3","target":"message"}
+	「ぉあ…ぁ、ぁぁ……」
+
+@@soundfade{"time":250,"volume":0,"target":"FinalPunch"}
+@@message{"faceFile":"","label":"囚人20","voiceFile":"","target":"message"}
+	「……クソ、ヴァッファンクーロ……！
+	　グレゴレッティ兄貴はこんなクソ犬を贔屓にしてや
+	　がったんだ、くそったれが」
+
+@@message{"faceFile":"","label":"囚人21","voiceFile":"","target":"message"}
+	「……うちの組ももうだめかもな――」
+
+@@message{"faceFile":"","label":"囚人20","voiceFile":"","target":"message"}
+	「……黙れ！　俺たちの掟は絶対だ……！！
+	　わかるな、ラッキードッグ。
+	　キサマは……ギャングの足を舐めて喜んだ、犬だ」
+
+@@message{"faceFile":"","label":"囚人20","voiceFile":"","target":"message"}
+	「裏切り者には……制裁を――」
+
+@@message{"target":"message"}
+	……失敗した……のか、俺は…………。
+	……誤解だとわめきたくても――
+	……その時には、俺の首には…………。
+
+//;SE:ぎりぎりしまる
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Squeeze","volume":1,"file":"SE_LF_0015.mp3"}
+	砕けたアゴと首にはシーツか何かが巻きつけられ……。
+	そのシーツは、棍棒で拗じられて、じわりと――
+	ゆっくり、俺の呼吸を奪いながら絞まって……。
+
+@@soundfade{"time":1500,"volume":0,"target":"Noise"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@soundfade{"time":500,"volume":0,"target":"Gian_Squeeze"}
+	……俺の意識は、苦痛にまみれながら――落ちた。
+
+@@layervisible{"visible":false,"id":"message"}
+//;酸欠で落ちる　フェードアウト
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":3000,"pattern":"amf05_circle01.png"}
+@@effectcommand{"command":"commandStop","id":"UC_HaertFullDeath"}
+//;ここまで
+// →[GameEnd:]
+@@soundfade{"volume":0,"time":750}
+@@sestop{}
+// END

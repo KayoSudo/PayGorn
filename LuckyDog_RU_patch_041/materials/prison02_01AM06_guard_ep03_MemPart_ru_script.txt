@@ -1,0 +1,155 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+//;車内のノーマンと車外のブルックス所長
+//;背景:刑務所/駐車場（昼）
+// ▼BG：画像コマンド
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+//;EV▽▽▽
+//;bad_ev019
+//;↓ブルックスは虚勢をはりつつ
+@@sound{"volume":1,"file":"BGM_bad11.mp3"}
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_0.png","label":"Брукс","voiceFile":"brooks_0001.mp3","target":"message"}
+	«Кхм… Так вот, насчёт нашего разговора.
+	Завтрашняя партия заключённых
+	точно будет последней?»
+
+@@image{"file":"bad_ev019_prison02_01AM06_guard_ep03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+//;↓ノーマンは涼しい顔で小役人を翻弄
+@@message{"label":"Норман","voiceFile":"norman_0001.mp3","target":"message"}
+	«Разумеется.
+	Вы ведь уже ознакомились с документами».
+
+@@message{"label":"Брукс","voiceFile":"brooks_0002.mp3","target":"message"}
+	«Больше сюда не влезет… Мы и так еле справляемся.
+	Чуть что — начнутся беспорядки или бунт…»
+
+@@message{"label":"Норман","voiceFile":"norman_0002.mp3","target":"message"}
+	«Не беспокойтесь, мистер Брукс.
+	Когда завтра сюда доставят одного человека,
+	дисциплина в Мэдисоне лишь укрепится».
+
+@@message{"label":"Брукс","voiceFile":"brooks_0003.mp3","target":"message"}
+	«Но… он же бандит?
+	Тут сидят и мафиози, в том числе крупные фигуры.
+	Вряд ли они станут сидеть смирно…»
+
+//;↓ゆるやかに脅し風味混入
+@@message{"label":"Норман","voiceFile":"norman_0003.mp3","target":"message"}
+	«Именно поэтому мы — федеральное правительство…»
+
+@@message{"label":"Брукс","voiceFile":"brooks_0004.mp3","target":"message"}
+	«Кх…»
+
+@@message{"label":"Норман","voiceFile":"norman_0004.mp3","target":"message"}
+	«Для охраны и порядка в тюрьме мы предоставили
+	вам даже солдат национальной гвардии штата и оружие.
+	И вы всё ещё сомневаетесь, что справитесь?»
+
+@@message{"label":"Брукс","voiceFile":"brooks_0005.mp3","target":"message"}
+	«Н-нет, я не это имел в виду…»
+
+//;ウォーデン・ブルックス:所長のフルネーム
+@@message{"label":"Норман","voiceFile":"norman_0005.mp3","target":"message"}
+	«Ну разумеется. Мы на вас рассчитываем, мистер…
+	Нет, начальник Брукс».
+
+//;EVここまで▲▲▲
+@@image{"file":"BG01_17_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_0.png","label":"Брукс","voiceFile":"brooks_0006.mp3","target":"message"}
+	«Д-да… Разумеется…»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0006.mp3","target":"message"}
+	«Если вы и ваша тюрьма будете сотрудничать с нами,
+	Федеральным бюро расследований,
+	и наше расследование завершится без помех…»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_0_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0007.mp3","target":"message"}
+	«Я… нет, мы сделаем всё, чтобы эта тюрьма
+	получила федеральный статус.
+	Вы ведь…»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0008.mp3","target":"message"}
+	«Вы же не хотите остаться мелким местным чиновником?
+	Нет, вам по силам и более высокий пост.
+	Не так ли?»
+
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_0.png","label":"Брукс","voiceFile":"brooks_0007.mp3","target":"message"}
+	«Я-я понимаю. Я тоже надеюсь со временем…»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_5_0_0_0_0.png","label":"Норман","voiceFile":"norman_0009.mp3","target":"message"}
+	«Когда Мэдисон станет федеральной тюрьмой,
+	её начальник станет федеральным служащим.
+	Это я гарантирую».
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_2_0_0_0_0.png","label":"Норман","voiceFile":"norman_0010.mp3","target":"message"}
+	«Доход и пенсия сразу вырастут. И не придётся
+	зарабатывать гроши, пряча мелкие махинации
+	и присваивая казённые средства. Ясно, мистер?»
+
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_1.png","label":"Брукс","voiceFile":"brooks_0008.mp3","target":"message"}
+	«М-м…»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_1_0_0_0_0.png","label":"Норман","voiceFile":"norman_0011.mp3","target":"message"}
+	«В захолустной тюрьмишке трудно что-то накопить.
+	А вот на важном посту в федеральном ведомстве…»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0012.mp3","target":"message"}
+	«Можно замахнуться и на карьеру в правительстве.
+	Не так ли? Мы рассчитываем
+	на вас и ваше учреждение».
+
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_0.png","label":"Брукс","voiceFile":"brooks_0009.mp3","target":"message"}
+	«Я-я понял!.. Значит, с завтрашним… с “тем самым”
+	поступать так, как мы договорились?
+	А срок?..»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0013.mp3","target":"message"}
+	«Полагаю, хватит недели.
+	И всё вернётся на круги своя».
+
+@@message{"faceFile":"22_fa_norman_bad1_0_0_0_0_0_0_0.png","label":"Норман","voiceFile":"norman_0014.mp3","target":"message"}
+	«Хотя нет…
+	Кроме вашего повышения. Хе-хе-хе».
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_5_0_0_0_0.png","label":"Норман","voiceFile":"norman_0015.mp3","target":"message"}
+	«Что ж, разрешите откланяться…»
+
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":1,"file":"SE_Vehicle_0022.mp3"}
+@@message{"faceFile":"20_fa_brooks_0_0_0_0_1.png","label":"Брукс","voiceFile":"brooks_0010.mp3","target":"message"}
+	«П-постойте… Вы ведь точно…
+	Это правда?..»
+
+@@soundfade{"time":500,"volume":0,"target":"door2"}
+@@se{"playCount":0,"ambient":false,"id":"engine1","volume":1,"file":"SE_Vehicle_0002.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":1000}
+//;SE:高級車のドアが閉じられる　エンジン始動
+//;ここまで
+// →[prison02_02PM01_intro:]
+@@soundfade{"volume":0,"time":1000}
+@@soundfade{"time":1000,"volume":0,"target":"engine1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

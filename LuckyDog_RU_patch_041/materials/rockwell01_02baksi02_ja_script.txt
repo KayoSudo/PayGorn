@@ -1,0 +1,390 @@
+//シーンID[ rockwell01_02baksi02 ]
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"02_st_baxy_prison2_006.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@message{"target":"message"}
+	バクシーは針をカチカチとガラスにあてながら、
+	その震える手でアンプルの中身を注射器に吸わせ――
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_1_1_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0293.mp3","target":"message"}
+	「……おい、おまえ……なあ、ラッキードッグ、よう」
+
+@@message{"faceFile":"01_fa_gian_4_6_2_0_2_1_0_0.png","label":"ジャン","voiceFile":"gian_0727.mp3","target":"message"}
+	「！？　な……なんだ、よ？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_5_2_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0294.mp3","target":"message"}
+	「おまえ、マフィアならわかる、べ……？
+	　このアンプルのヤクは、１回分か？
+	　こいつ――モルヒネ、なんだろ……」
+
+@@message{"target":"message"}
+	な……？？
+	俺は最初、バクシーが何を俺に言ったのか理解ができ
+	なかったが……理解できても、それは。
+
+@@message{"faceFile":"01_fa_gian_4_6_4_2_1_1_0_0.png","label":"ジャン","voiceFile":"gian_0728.mp3","target":"message"}
+	「し、知るかよ……！　そいつは――」
+
+@@message{"target":"message"}
+	俺は、転がっていたアンプルをチラ見し、
+
+@@message{"faceFile":"01_fa_gian_1_6_9_1_4_1_0.png","label":"ジャン","voiceFile":"gian_0729.mp3","target":"message"}
+	「そいつは……１本で、たしか……。
+	　――くそっ、１回分だよ！
+	　ジャンキーがそれくらってたのを見たことある！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_11_2_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0295.mp3","target":"message"}
+	「そうかい……」
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	バクシーは、何のためらいもなく――
+
+//;SE:ブスリ　軽めの刺さる音
+
+@@se{"playCount":0,"ambient":false,"id":"CHU-SHA","volume":1,"file":"SE_A5_13417.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":50}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	その注射器の針を、脇の傷口の近くに、腹に突き刺す。
+	――そして注射器のポンプを押し……。
+	引き抜いて、また別の場所に刺し、押して……。
+
+@@soundfade{"time":250,"volume":0,"target":"CHU-SHA"}
+@@message{"faceFile":"02_fa_baxy_bad2_0_7_7_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0296.mp3","target":"message"}
+	「……ぐ……！！　ハッ、ぁ……あああ……！！
+	　――ああ……。
+	　クソ、ヤクって効かねえなあオイ、痛えええ……」
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"nageru1","volume":0.85,"file":"SE_Action_0004.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@image{"file":"02_st_baxy_prison2_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	殻になった注射器を、投げ捨てるようにアルミの箱
+	にもどした。ガラスの割れるけたたましい音。
+	俺は、呆然とそれを見ていたことに気づき、ハッと――
+
+@@soundfade{"time":500,"volume":0,"target":"nageru1"}
+@@message{"faceFile":"01_fa_gian_4_6_3_0_2_1_0_0.png","label":"ジャン","voiceFile":"gian_0730.mp3","target":"message"}
+	「……そんなにすぐ効くかよ！
+	　それに――
+	　モルヒネじゃ、血は止まらねぇぜ」
+
+@@image{"file":"02_st_baxy_prison2_006.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_0_0_0_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0297.mp3","target":"message"}
+	「は、ハハハッ、親切だなあ、ラッキードッグよお。
+	　……クソッ。
+	　マジできかねえぞ、ただの水じゃねえのかアレ」
+
+@@se{"playCount":0,"ambient":false,"id":"BaksiStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"BaksiStep1"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"towel1","volume":1,"file":"SE_LF_0009.mp3"}
+	バクシーは吐き捨てるように言うと、フォードの中に
+	戻り……そこから引っ張り出してきた、最近のヤクザの
+	流行りモノ、白いシルクの肩掛けとタオルを持ってくる。
+
+@@soundfade{"time":500,"volume":0,"target":"BaksiStep1"}
+@@soundfade{"time":500,"volume":0,"target":"towel1"}
+//;SE:ブジュ……血と肉
+@@se{"playCount":0,"ambient":false,"id":"chi1","volume":0.6,"file":"SE_A5_13413.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@wait{"force":false,"time":150}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_6_5_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0298.mp3","target":"message"}
+	「ぐあ……！！　く、っそお……！
+	　……せめて、タンポンでもありゃなあ――」
+
+@@soundfade{"time":500,"volume":0,"target":"chi1"}
+@@se{"playCount":0,"ambient":false,"id":"maku1","volume":1,"file":"SE_LF_0010.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	バクシーは、丸めたタオルを傷口に当て……。
+	その上を、例のシルクで腹巻きのようにしてぐるぐる
+	と巻いて……血を、止めようとしていた。
+
+@@soundfade{"time":500,"volume":0,"target":"maku1"}
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"butubutu.png"}
+	……だが。
+	俺が見ている間にも、そのタオルと白かったシルクは
+	ゾッとするようなどす黒い赤に染まってゆく……。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"02_st_baxy_prison2_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_6_6_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0299.mp3","target":"message"}
+	「ハァ……。は、は……ハーッ……！　くそ。
+	　……効かねえな、さっきの。
+	　くそ、ったれ……！　痛え…………」
+
+@@message{"target":"message"}
+	バクシーはうめいて、ケダモノじみた歯の間から血混
+	じりの泡をのぞかせていた、が……。
+	――顔に滲んでいた脂汗は、少し引き始めていた。
+
+//;だんだん薬が効いてきて、意識が混濁気味。
+//;なので同じようなことを何度も言ったりします。
+@@message{"faceFile":"02_fa_baxy_bad2_0_4_4_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0300.mp3","target":"message"}
+	「……いて、えな。……くそ、どこで漏れた――」
+
+@@message{"faceFile":"01_fa_gian_2_6_1_2_7_2_0.png","label":"ジャン","voiceFile":"gian_0731.mp3","target":"message"}
+	「……おい。てめえ、バクシー……。おい……！」
+
+@@image{"file":"02_st_baxy_prison2_006.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_0_11_1_4_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0301.mp3","target":"message"}
+	「……。なんだ、誰……。ああ、ドギーちゃんか」
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"01_fa_gian_2_6_2_1_7_2_0.png","label":"ジャン","voiceFile":"gian_0732.mp3","target":"message"}
+	「……っ、く！　ふざけんな、このキチガイ野郎！
+	　いいから……
+	　この手錠をはずせ、それと……！」
+
+@@message{"target":"message"}
+	目の前のバクシーは、モルヒネをボロクソ言っていた
+	があきらかに――効いてきていた。
+	量が多すぎたのか？　バクシーの目は、顔は……。
+
+@@message{"target":"message"}
+	さっきまで、手負いの野獣そのものだった顔は、目は。
+	……いまでは――
+	ドロリと、とろけたように……眠そうに、なっていた。
+
+@@message{"target":"message"}
+	くそったれ、このキチガイがヤクに沈むまえに……！
+
+@@message{"target":"message"}
+	俺は、今まで忘れていた違和感に――
+	俺の胸にしがみついている異物に、気付いて。
+
+@@message{"target":"message"}
+	今、銃を置くのは気が進まねぇが――クソ！
+
+@@message{"target":"message"}
+	囚人服の前を、手錠の手でガバッと開く。
+
+@@se{"playCount":0,"ambient":false,"id":"basa1","volume":1,"file":"SE_LF_0013.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf04_cylindrical03_hrz.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	――そこに……。
+
+@@soundfade{"time":500,"volume":0,"target":"basa1"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"02_st_baxy_prison2_006.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@sound{"volume":1,"file":"BGM_bad22.mp3"}
+@@message{"faceFile":"01_fa_gian_3_6_6_0_5_1_0.png","label":"ジャン","voiceFile":"gian_0733.mp3","target":"message"}
+	「ちっく……！しょお、何だよコイツは？
+	　このクソッタレ……！！
+	　いつのまにこんな！？　おい、てめえ！」
+
+@@message{"target":"message"}
+	俺の胸板には……。
+	革製の、ホルスターのようなものが頑丈なベルトで
+	括り付けられていた。
+
+@@message{"target":"message"}
+	そこには、銃を突っ込むカップの代わりに、ペーパー
+	バックの本くらいの大きさの平たいバッグが固定され
+	ていて――外れなかった。
+
+@@message{"faceFile":"01_fa_gian_2_6_2_1_7_2_0.png","label":"ジャン","voiceFile":"gian_0734.mp3","target":"message"}
+	「なん……なんだよ、こいつは！？」
+
+@@message{"target":"message"}
+	俺の罵声に、バクシーは……。
+	血でどす黒く染まった布を手で押さえたまま、鎮痛剤
+	が効いたのか……脂汗をにじませた眠そうな顔で、
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_0_2_2_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0302.mp3","target":"message"}
+	「へっ、へへへ。ちゃんと持ってやがったな。
+	　――いい子だぜえ、ワンワンチャン、よぉ……。
+	　そいつのおかげで……おめえも、生き延びた、ろ」
+
+@@message{"faceFile":"01_fa_gian_2_6_1_1_7_2_0.png","label":"ジャン","voiceFile":"gian_0735.mp3","target":"message"}
+	「まさかこれが……連中の言ってた――
+	　帳簿か……！？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_9_2_3_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0303.mp3","target":"message"}
+	「感謝しろよぉ、俺はおめえの恩人……だからよ！」
+
+@@message{"target":"message"}
+	……！？
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_5_2_3_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0304.mp3","target":"message"}
+	「さっき、ヨォ……。もし俺がそいつ持ってたら――
+	　連中はあっちゅーまにシゴト終わらせて。
+	　……おめえもアッサリ、頭ふっとばされてたろーが」
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"saguru1","volume":1,"file":"SE_LF_0009.mp3"}
+@@message{"target":"message"}
+	バクシーは再び痛みがぶり返したかのようにうめき、
+	そして……。
+	車体を血で汚しながら車内を探り始める。
+
+@@soundfade{"time":500,"volume":0,"target":"saguru1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	………――
+
+@@message{"target":"message"}
+	……こいつを始末するなら、今だ。
+	……このキチガイが回復したら、今度こそ俺は……。
+
+@@message{"target":"message"}
+	……だが――畜生、なんで俺は迷っている？
+	……今までだって、脱獄のあとは一人で逃げていた。
+	……今なら、このクルマをかっぱらえば……。
+
+@@se{"playCount":0,"ambient":false,"id":"tejou1","volume":1,"file":"SE_Misc_0017.mp3"}
+	……クソッ、手錠が邪魔だ、コイツを先に――
+
+@@soundfade{"time":500,"volume":0,"target":"tejou1"}
+//;車の中をがさごそ、重く
+@@se{"playCount":0,"ambient":false,"id":"goso1","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_9_2_0_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0305.mp3","target":"message"}
+	「ハ、ハハァ！　ついてるぜえ、クソッタレ。
+	　あのシカゴのケツニキビども、キー挿しっぱなしだ。
+	　……ファック、楽なシゴトしやが、って……」
+
+@@soundfade{"time":500,"volume":0,"target":"goso1"}
+@@message{"faceFile":"02_fa_baxy_bad2_0_11_1_0_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0306.mp3","target":"message"}
+	「……よし、ガスも腹八分目だ――
+	　こいつで……州境までいければ……行け……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_4_5_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0307.mp3","target":"message"}
+	「……くそ、なんで……どう、いう――……」
+
+@@message{"target":"message"}
+	バクシーの呻く声が、フォードの中から漏れて。
+	そして……。
+	ドアからはみ出していたバクシーの身体が……
+
+@@message{"target":"message"}
+	……動かなくなって、いた。
+	……クスリが効いて落ちた、か……？
+	……それとも出血で、こんどこそ――
+
+@@message{"faceFile":"01_fa_gian_4_6_2_2_2_1_0_0.png","label":"ジャン","voiceFile":"gian_0736.mp3","target":"message"}
+	「お……おい……。このキチガイ……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_4_2_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0308.mp3","target":"message"}
+	「……ぐ…………」
+
+@@message{"target":"message"}
+	喉が鳴るような、うめき声しか返ってこなかった。
+	……コイツがこのままクスリで落ちれば――
+	車から引きずり出して、ピストルで、頭を……
+
+@@message{"target":"message"}
+	……だが……もし、新手が来たら――
+	……そうだ、この帳簿を奪い返しに来たら……！？
+	……俺一人で、逃げられるのか……？？
+
+@@message{"target":"message"}
+	……クソッタレ！！　なにをごちゃごちゃと、俺は――
+
+@@message{"target":"message"}
+	俺は、迷ってしまっていた。
+	そして……。
+	――俺のチャンスが、ひとつ終わった音が、した。
+
+//;SE:クルマをぶん殴る　でかい音
+
+@@se{"playCount":0,"ambient":false,"id":"naguru1","volume":1,"file":"SE_Action_0040.mp3"}
+@@colorflush{"color":-100663297,"time":50,"postTime":250,"preTime":100}
+@@message{"target":"message"}
+	……！？
+
+@@soundfade{"time":500,"volume":0,"target":"naguru1"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;もう一発殴る　車内のダッシュボードなど
+//;↓怒りのあまり薬が抜けた
+@@message{"faceFile":"02_fa_baxy_bad2_0_7_5_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0309.mp3","target":"message"}
+	「……クソがぁ！！　クッソォ！！
+	　ファーーーーーーーック！！！
+	　どういうこったよ、クソッタレがぁああ！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_7_2_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0310.mp3","target":"message"}
+	「どこでお漏らししやがった、ウチのクソども……！
+	　なんでこんなヌルい待ち伏せ食らって――
+	　あっさりヤられかけてんだヨォ、俺は！　クソぁああ！」
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……！　く……
+
+@@message{"target":"message"}
+	……手遅れ、だった――
+	フォードの中から這い出してきたバクシーは、さっき
+	の死にかけが何かの擬態だったかのように……。
+
+@@message{"target":"message"}
+	激怒と、そして何かの狂気で身体が膨れ上がっていた。
+	さっきより倍ぐらい膨らんで見える――
+
+@@message{"target":"message"}
+	そのバクシーは、フォードの車体をでかい靴で蹴り、
+
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;クルマを蹴る　轟音
+@@se{"playCount":0,"ambient":false,"id":"kick1","volume":1,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@image{"file":"02_st_baxy_prison2_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_7_5_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0311.mp3","target":"message"}
+	「クソ、クソ！！　どいつだ、クソッタレ！！
+	　シカゴのカエルくちまんこ野郎とキスしたクソは！？
+	　……どいつが、ネタを流しやがった――フゥウ」
+
+@@soundfade{"time":500,"volume":0,"target":"kick1"}
+	猛り狂った狂犬、獣のような息を吐き……。
+	バクシーは、周囲に、この世界に憎悪しか抱いていな
+	い顔を、ギラついた目を突き刺し、そして……
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_5_5_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0312.mp3","target":"message"}
+	「フゥ、ウ……！　――くそ、てめえ……！！」
+
+@@message{"target":"message"}
+	その、焼けた鉄杭のような視線が、俺を突き刺した。
+
+//;↓興奮と冷静の間をいったりきたり
+@@message{"faceFile":"02_fa_baxy_bad2_0_6_5_1_0_2_0_0.png","label":"バクシー","voiceFile":"baxy_0313.mp3","target":"message"}
+	「てめえか？　デイバンの腐れトマト野郎！」
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"01_fa_gian_2_6_2_1_7_2_0.png","label":"ジャン","voiceFile":"gian_0737.mp3","target":"message"}
+	「ハァ！？！　ムチャクチャだ、畜生！」
+
+//;選択肢
+//;俺は知らねぇ
+//;身内の裏切りだろ
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[rockwell01_02baksi02_a:＜俺は知らねぇ＞]
+// →[rockwell01_02baksi02_b:＜身内の裏切りだろ＞]
+@@sestop{}
+// END

@@ -1,0 +1,161 @@
+//シーンID[ divan02_08utopia01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;場面切り替え
+//;背景:デイバン/ロックフォート港/倉庫街（夜）
+//;SEトラックの走る音
+@@se{"playCount":0,"ambient":true,"id":"truck","volume":0,"file":"SE_B9_17280.mp3"}
+@@soundfade{"time":1000,"volume":0.55,"target":"truck"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"Вальтер","voiceFile":"walther_0144.mp3","target":"message"}
+	«Дядя, вдоль той железной дороги едьте»
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0206.mp3","target":"message"}
+	«Да……! Кто это дядя, а!?»
+
+@@message{"faceFile":"07_fa_walther_bad1_0_3_0_2_0_0_0.png","label":"Вальтер","voiceFile":"walther_0145.mp3","target":"message"}
+	«Там направо!»
+
+//;SE:急ブレーキ　ハンドル
+@@se{"playCount":0,"ambient":false,"id":"brake","volume":1,"file":"SE_Vehicle_0017.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@soundfade{"time":500,"volume":0,"target":"brake"}
+@@image{"file":"BG03_09_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"Макс","voiceFile":"max_0207.mp3","target":"message"}
+	«Раньше говорил бы, подонок!»
+
+@@message{"target":"message"}
+	Грузовик, везущий нас, под управлением
+	Макса и по указаниям Вальтера, прибыл в
+	полуночный порт Рокфорт—— в уголок
+
+@@message{"target":"message"}
+	порта, лишённый людских теней и
+	оживления.
+
+@@message{"target":"message"}
+	……Этот серьёзный парень, видевшийся
+	лишь мальчишкой, который паниковал,
+	неожиданно крутой, или острй, тип.
+
+@@message{"target":"message"}
+	Он, делая крюк, указывал маршрут так,
+	чтобы сбросить хвост. Из-за этого машин,
+	следовавших за грузовиком, нет.
+
+@@message{"target":"message"}
+	Там…… южная сторона порта Рокфорт.
+	Причал, где грузовые суда выгружают, и
+	старые склады в ряд стоят район был.
+
+@@message{"target":"message"}
+	Тень огромного чёрного склада, будто
+	упавший надгробный камень. И брошенная
+	толпа контейнеров. В углу той
+
+@@message{"target":"message"}
+	беспорядочной контейнерной площадки.
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_2_0_0_0.png","label":"Вальтер","voiceFile":"walther_0146.mp3","target":"message"}
+	«Здесь остановите»
+
+@@soundfade{"time":1000,"volume":0,"target":"truck"}
+//;SE:トラック停止
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"brake2","volume":1,"file":"SE_Vehicle_0016.mp3"}
+@@wait{"force":false,"time":1500}
+@@soundfade{"time":500,"volume":0,"target":"brake2"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_1.png","label":"Бакши","voiceFile":"baxy_1160.mp3","target":"message"}
+	«О-о-у. Атмосферное место, а»
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1669.mp3","target":"message"}
+	«Вальтер. Твоё задуманное место——»
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"zuri","volume":1,"file":"SE_RBSE_0264.mp3"}
+@@wait{"force":false,"time":750}
+@@soundfade{"time":500,"volume":0,"target":"zuri"}
+@@se{"playCount":0,"ambient":false,"id":"oriru","volume":0.8,"file":"SE_S181-36.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"oriru"}
+@@message{"target":"message"}
+	На мой голос Вальтер слез с кузова
+	грузовика и в темноте, поднимая тень
+	темнее ночного неба, в сторону толпы
+
+@@message{"target":"message"}
+	складов…… взгляд обратил.
+
+@@message{"faceFile":"07_fa_walther_bad1_0_3_0_2_0_0_0.png","label":"Вальтер","voiceFile":"walther_0147.mp3","target":"message"}
+	«……Кажется—— ……а, да! То самое. Сюда, Джан-сан»
+
+@@se{"playCount":0,"ambient":false,"id":"oriru2","volume":1,"file":"SE_LF_0013.mp3"}
+	На тот голос мы гурьбой слезли с кузова
+	грузовика, и Бакши с пассажирского
+	сиденья не спеша выползает. Тот Бакши
+
+@@message{"target":"message"}
+	мне маленько.
+
+@@soundfade{"time":500,"volume":0,"target":"oriru2"}
+@@image{"file":"02_st_baxy_divan_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_1_4_3_3_0_0_0_1.png","label":"Бакши","voiceFile":"baxy_1161.mp3","target":"message"}
+	«В порядке? Легко так следуешь за ним»
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1670.mp3","target":"message"}
+	«……Наверное. У того духу устроить нам ловушку нет, наверное, так»
+
+@@image{"file":"02_st_baxy_divan_002_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_2_3_0_0_0_1.png","label":"Бакши","voiceFile":"baxy_1162.mp3","target":"message"}
+	«Хья-хья-хья. Неизвестно. Человек по внешности не судится, на-а»
+
+@@image{"file":"02_st_baxy_divan_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	Почему-то Бакши весело засмеявшись——
+	после того, как рептилия, ближе к земле,
+	замолчав, в окружающую тьму тихий
+
+@@message{"target":"message"}
+	настороженный взгляд посылал.
+
+//;SE:海、風の中　男たちの足音
+
+@@se{"playCount":0,"ambient":true,"id":"walStep","volume":1,"file":"SE_S181-36.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep","volume":1,"file":"SE_Footstep_0058.mp3"}
+@@image{"file":"BG03_09_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Вальтер, следуя глазами за номерами
+	складов на высоте третьего этажа ряда
+	складов, — неуверенная охотничья собака
+
+@@message{"target":"message"}
+	будто, перед нами идёт, и.
+
+@@soundfade{"time":500,"volume":0,"target":"walStep"}
+@@image{"file":"07_st_walther_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"FukusuStep"}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"Вальтер","voiceFile":"walther_0148.mp3","target":"message"}
+	«……Здесь――»
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1671.mp3","target":"message"}
+	«Этот склад — то самое место, подходящее для логова, что ты
+	говорил?»
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_1_3_0_0_0_1.png","label":"Бакши","voiceFile":"baxy_1163.mp3","target":"message"}
+	«Чуть сквозняков слишком много, нет?»
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"Вальтер","voiceFile":"walther_0149.mp3","target":"message"}
+	«Нет, не здесь. Вглубь——»
+
+@@sestop{}
+// →[divan02_08utopia02:]
+
+
+// END

@@ -1,0 +1,347 @@
+//シーンID[ divan02_07town02 ]
+
+@@sound{"volume":1,"file":"BGM_bad18.mp3"}
+@@image{"file":"BG03_19_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@message{"faceFile":"01_fa_gian_bad1_0_6_1_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1656.mp3","target":"message"}
+	「いいから！　早く出せ、飛ばせマックス！」
+
+//;SE:トラックの屋根を殴る
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0194.mp3","target":"message"}
+	「ちょ！　待てよハナシが見え……ほげえ！」
+
+//;SE:ジャンパンチ
+
+@@se{"playCount":0,"ambient":false,"id":"boko","volume":1,"file":"SE_Weapon_0028.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"ban","volume":1,"file":"SE_Action_0040.mp3"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+	俺が運転席の窓にパンチを突っ込むと――
+	トラックのエンジンが唸り、がくんと車体が揺れた。
+	……そのはずみで、野郎でいっぱいの荷台は、
+
+@@soundfade{"time":500,"volume":0,"target":"boko"}
+@@soundfade{"time":500,"volume":0,"target":"ban"}
+@@message{"faceFile":"10_fa_randy_bad1_0_7_2_4_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0154.mp3","target":"message"}
+	「ぐえ！　せ、狭っ……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_0_1_1_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0118.mp3","target":"message"}
+	「テシカガ、落ちるなよ！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_5_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1657.mp3","target":"message"}
+	「よし、出せ！！」
+
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0195.mp3","target":"message"}
+	「チクショウ！　あとで覚えてやがれ！」
+
+@@message{"target":"message"}
+	トラックはマックスの恨み言をのせて、がくん！と再
+	び揺れ……エンスト寸前で、ゆっくり前に出る。
+
+//;SE:トラック　エンジン回転数上昇　ギアチェンジ
+
+@@se{"playCount":0,"ambient":false,"id":"kasoku","volume":1,"file":"SE_Vehicle_0028.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+	マックスのトラックは、歩道から車道に滑りだすとエ
+	ンジンがぶっ壊れるかと思うくらいにアクセルを踏ま
+	れ――車体を揺らせながら加速する。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1658.mp3","target":"message"}
+	「いいぞ！　そのまま、このアヴェニューを北だ！」
+
+@@se{"playCount":0,"ambient":false,"id":"tataku","volume":1,"file":"SE_ld1_00072.mp3"}
+	俺がトラックの屋根を叩きながら行き先を命じると、
+
+@@soundfade{"time":500,"volume":0,"target":"tataku"}
+@@soundfade{"time":1500,"volume":0,"target":"kasoku"}
+@@message{"faceFile":"07_fa_walther_bad1_0_3_3_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0134.mp3","target":"message"}
+	「……！　ジャンさん、うしろ……！」
+
+@@message{"target":"message"}
+	ヴァルターが俺の腕を揺すって、後方を指差す。
+	そこには――
+	オモチャのような赤い回転灯の瞬きと、白黒の車が。
+
+@@soundfade{"time":500,"volume":0,"target":"kasoku"}
+//;SE:パトカーのサイレン　昔のパトカー
+@@se{"playCount":0,"ambient":true,"id":"siren","volume":0,"file":"SE_siren_C.mp3"}
+@@soundfade{"time":1500,"volume":0.4,"target":"siren"}
+@@message{"faceFile":"01_fa_gian_bad1_0_4_1_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1659.mp3","target":"message"}
+	「チィッ！
+	　――マックス、止まるな行け！」
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0196.mp3","target":"message"}
+	「ぱ、パトカーだとう！？
+	　お、おまえら――なにやらかしゃあがった！？」
+
+@@se{"playCount":0,"ambient":false,"id":"kasoku2","volume":1,"file":"SE_Vehicle_0028.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG03_19_14.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+	それでもあっぱれなことに、マックスはギアを落とし
+	てアクセルを踏み込み、過積載気味のトラックを加速
+	させて行き交う車の列に滑りこませる。
+
+@@soundfade{"time":1500,"volume":0,"target":"kasoku2"}
+@@soundfade{"time":1500,"volume":0.3,"target":"siren"}
+//;↓スピーカ音声に加工？
+@@message{"label":"パトカー","target":"message"}
+	「――あー。前のフォードトラック。
+	　路肩に寄せて、停車しろ。
+	　……そこのトラック！　荷台が一杯のおまえだ！」
+
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0197.mp3","target":"message"}
+	「ひ、ひえええ。やべえ、俺いま免許もってねえ！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1158.mp3","target":"message"}
+	「悪いやつだなー。無免許か」
+
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0198.mp3","target":"message"}
+	「前のトラックごと免許証が燃えちまったんだよ！
+	　くそったれ！」
+
+@@soundfade{"time":500,"volume":0,"target":"kasoku2"}
+@@soundfade{"time":2500,"volume":0.5,"target":"siren"}
+	その間にも、サイレンを鳴らしているパトカーは俺た
+	ちのトラックの真後ろに迫る。
+	サイレンのせいで、ほかの車は避けて道をあける。
+
+@@message{"target":"message"}
+	……まさか、ボーリング場の犯人を追って俺たちを停
+	めるわけではないだろうが――
+	どのみち、捕まったらそれで充分、アウトだ。
+
+//;SE:ルガーを抜く
+
+@@se{"playCount":0,"ambient":false,"id":"nuku","volume":0.5,"file":"SE_Weapon_0043.mp3"}
+	俺はルガーを抜く。
+	ボルトが開いてない、まだタマは入っているはずだ。
+	……その俺に、
+
+@@soundfade{"time":500,"volume":0,"target":"nuku"}
+@@message{"faceFile":"07_fa_walther_bad1_0_3_3_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0135.mp3","target":"message"}
+	「……！　ジャンさん、警官を殺すのはマズイです！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1660.mp3","target":"message"}
+	「わかってる。――忠告サンキュ」
+
+@@soundfade{"time":500,"volume":0,"target":"siren"}
+//;SE:ルガー銃声
+//;SE:車フロントガラス粉砕　車のタイヤの悲鳴
+
+@@se{"playCount":0,"ambient":false,"id":"Luger1","volume":1,"file":"SE_45luger.mp3"}
+@@colorflush{"color":3070230527,"time":10,"postTime":50,"preTime":50}
+@@soundfade{"time":500,"volume":0,"target":"Luger1"}
+@@se{"playCount":0,"ambient":false,"id":"glass","volume":0.15,"file":"SE_A5_09287.mp3"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@se{"playCount":0,"ambient":false,"id":"brake","volume":0.3,"file":"SE_Vehicle_0017.mp3"}
+	俺は、追ってくるパトカーのフロントガラスに。
+	乗っているポリ公ふたりの、そのど真ん中の空間を狙っ
+	て４５口径の鉛球をぶち込んだ。
+
+@@soundfade{"time":500,"volume":0,"target":"glass"}
+@@soundfade{"time":500,"volume":0,"target":"brake"}
+	一瞬で、パトカーのフロントガラスはヒビが走って白
+	く染まり――ブレーキとタイヤが悲鳴を上げた。
+	グラっと揺れたパトカーはそのまま、
+
+//;SE:車の衝突から、電柱に衝突
+
+@@se{"playCount":0,"ambient":false,"id":"crash","volume":0.3,"file":"SE_Vehicle_0026.mp3"}
+@@message{"target":"message"}
+	後続の車にケツをぶち当て、ガクンと前輪を震わせる
+	とそのまま路肩まで突っ込んで――
+	街灯にフロントを突っ込ませて派手な音を立て、停まる。
+
+@@soundfade{"time":1500,"volume":0,"target":"crash"}
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0199.mp3","target":"message"}
+	「な、なんだ！？　何撃った、てめ？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_5_3_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1661.mp3","target":"message"}
+	「いいから走れ！　２つ先の信号で西！
+	　そのストリートをとにかく突っ走れ！！」
+
+@@message{"target":"message"}
+	俺たちの背後で、クラッシュしたパトカーはすぐに見
+	えなくなる。
+	……あいつに無線が積んでなければいいんだが――
+
+@@soundfade{"time":500,"volume":0,"target":"crash"}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0087.mp3","target":"message"}
+	「お上手です、旦那。
+	　あれならポリはふたりともムチウチですむでしょ」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_3_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0136.mp3","target":"message"}
+	「警察を……撃った……」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_7_2_2_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0155.mp3","target":"message"}
+	「このひとムチャクチャだ……やべえよ、やべえ」
+
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0200.mp3","target":"message"}
+	「ああ、この街！　走りづれえ！
+	　なんで……こんなに車が多いんだ金持ちかクソ！」
+
+@@message{"target":"message"}
+	野郎どもの泣きそうな声も、トラックのエンジンとゴ
+	ウゴウと流れてゆく風の中にすっ飛ばされる。
+	座席でブツクサ、ずっと喚いてたマックスは――
+
+//;SE:トラック、ドリフトっぽく左折
+@@se{"playCount":0,"ambient":false,"id":"kasoku3","volume":1,"file":"SE_Vehicle_0028.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal03_blow.png"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@message{"faceFile":"10_fa_randy_bad1_0_6_3_0_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0156.mp3","target":"message"}
+	「う、うわお！？　お、おッ落ち！？」
+
+@@message{"target":"message"}
+	それでも他の車を追い抜き、そして車列に収まったり
+	して中々の運転の腕前を見せながらトラックを走らせる。
+	俺たちを満載したトラックは指示通り曲がり、
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@soundfade{"time":1500,"volume":0,"target":"kasoku3"}
+@@wait{"force":false,"time":1000}
+//;背景:デイバン/ダウンタウン（夜）
+
+@@se{"playCount":0,"ambient":true,"id":"traa","volume":0,"file":"SE_B9_17280.mp3"}
+@@soundfade{"time":1000,"volume":0.45,"target":"traa"}
+@@image{"file":"BG03_45_08.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@soundfade{"time":500,"volume":0,"target":"kasoku3"}
+@@message{"target":"message"}
+	急に街灯が減り、車の流れもまばらになった車道を
+	突っ走ってゆく。
+	……今のところ、ポリや他の車の追跡は……ない。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1662.mp3","target":"message"}
+	「――上出来だ」
+
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0201.mp3","target":"message"}
+	「おい、ジャン！！
+	　このしみッたれた道をどこまで行くんだ！？
+	　こいつ、あんまりガソリン入ってねえんだぞ！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_2_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1159.mp3","target":"message"}
+	「ガソリンぐらいいつもいっぱいにしとけよ。
+	　せこい野郎だ。
+	　スタンドでドル札出さねえやつはちんこも小せえ」
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0202.mp3","target":"message"}
+	「うるせえな！！　お、俺様は小さくねえ！　ねえ！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1663.mp3","target":"message"}
+	「マックス、このまま走らせて――
+	　とりあえず、街から出ろ。
+	　まだ俺たちにはアジトってやつがねえ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1664.mp3","target":"message"}
+	「街の外に隠れるか、ほかの街にシケこんで様子見だ」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0137.mp3","target":"message"}
+	「……。アジト……？」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_1_1_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0119.mp3","target":"message"}
+	「このトラックは処分したほうがいい、ですね。
+	　さっきのパトカーに見られていますし――」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1665.mp3","target":"message"}
+	「そうだな。カッツォ」
+
+@@message{"target":"message"}
+	俺がゴウゴウと流れてゆく風の中に吐き捨てた時、
+	だった。
+
+@@message{"target":"message"}
+	荷台の隅っこで小さくなっていたヴァルターが、
+	急に、揺れるトラックの荷台で身を起こして叫ぶ
+	ように言った。
+
+@@se{"playCount":0,"ambient":false,"id":"gaba","volume":1,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"07_fa_walther_bad1_0_5_3_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0138.mp3","target":"message"}
+	「ジャン、さん！　すみません！！
+	　その、いいですか……！？
+	　――アジトに、使えそうな場所が……」
+
+@@soundfade{"volume":0,"target":"gaba"}
+@@message{"faceFile":"07_fa_walther_bad1_0_5_0_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0139.mp3","target":"message"}
+	「あります！　心当たりが、あります！！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_2_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1666.mp3","target":"message"}
+	「そいつは、デイバンの中か！？」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_5_0_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0140.mp3","target":"message"}
+	「はい、ロックフォート港の……倉庫です！
+	　ワケありの場所で……
+	　その！　使えると！　思います！」
+
+@@message{"target":"message"}
+	――俺もデイバン生まれのデイバン育ち。
+	だが、最近はムショにいるほうが長かった。
+
+@@message{"target":"message"}
+	もしかしたらこいつらのほうが最近の地理には明るい
+	のかも、しれない。
+
+@@message{"target":"message"}
+	俺はカッツォひと吐き分、考えて。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1667.mp3","target":"message"}
+	「よし。ヴァルター！
+	　こいつ、運転しているやつに道案内しろ！」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_5_3_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0141.mp3","target":"message"}
+	「わ……わかりましたァ！」
+
+@@message{"target":"message"}
+	俺はトラックの屋根をぶん殴ってマックスに吠える。
+
+//;SE:拳銃でトラックの屋根ガンガン
+@@se{"playCount":0,"ambient":false,"id":"gan","volume":1,"file":"SE_ld1_00072.mp3"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@message{"faceFile":"01_fa_gian_bad1_0_6_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1668.mp3","target":"message"}
+	「マックス！
+	　今からこいつの道案内で走れ！」
+
+@@soundfade{"time":500,"volume":0,"target":"gan"}
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0203.mp3","target":"message"}
+	「ハァ！？　何だよ今度は！　つか誰だそいつ！？」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_5_3_0_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0142.mp3","target":"message"}
+	「どうも……！
+	　あっ！　次の信号右で！
+	　ロックフォート港に向かってください！」
+
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0204.mp3","target":"message"}
+	「港だぁ？　ンなとこになにが――」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_5_0_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0143.mp3","target":"message"}
+	「そこです、曲がって！」
+
+@@se{"playCount":0,"ambient":false,"id":"buraki","volume":1,"file":"SE_Vehicle_0017.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":1500,"volume":0,"target":"buraki"}
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0205.mp3","target":"message"}
+	「あああ！　もうテメエらみんな死ね！」
+
+@@soundfade{"time":1500,"volume":0,"target":"traa"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+@@soundfade{"time":500,"volume":0,"target":"buraki"}
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+//;SE:トラック急ハンドル　カーブクリア
+//;SE:ギアチェンジ　エンジンふかす
+// →[divan02_08utopia01:]
+
+
+// END

@@ -1,0 +1,390 @@
+//シーンID[ divan02_08utopia02 ]
+
+@@image{"file":"BG03_09_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"07_st_walther_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG03_09_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"gatan","volume":1,"file":"SE_Facilities_0002.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"gatan"}
+	Вальтер берётся за большую железную
+	дверь того склада, чтобы открыть. Ему
+	помогает крупное тело Риккардо, и
+
+//;SE:サビかけ鉄扉　スライド式開く
+//;背景:デイバン/ロックフォート港/臭い倉庫/内部
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":false,"id":"door","volume":1,"file":"SE_A5_07207_b.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":1500,"volume":0,"target":"door"}
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+@@image{"file":"BG03_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	Та железная дверь скользит вбок, и видна
+	ещё более чёрная, чем окружающая тьма,
+	темнота внутри склада…… оттуда запах
+
+@@message{"target":"message"}
+	ржавчины и пыли, старой мочи плывёт.
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_4_1_3_0_0_0_1.png","label":"Бакши","voiceFile":"baxy_1164.mp3","target":"message"}
+	«Замок даже не заперт, а. Ребята из Дайвана неосторожны, эй»
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"Вальтер","voiceFile":"walther_0150.mp3","target":"message"}
+	«Этим складом пользовалась почтовая судоходная компания,
+	обанкротилась…… с тех пор здесь CR:5 пользовалась. Формально —
+	портовый профсоюз, но——»
+
+@@message{"target":"message"}
+	Они—— здесь……
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0120.mp3","target":"message"}
+	«Вспомнил—— Здесь принимали грузы из-за границы…… склады, где
+	некоторое время содержали нелегальных эмигрантов из Европы и
+	Южной Америки»
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"Вальтер","voiceFile":"walther_0151.mp3","target":"message"}
+	«По-простому говоря, как рабочую силу всей семьёй…… ну,
+	распродавали, получается»
+
+@@message{"target":"message"}
+	……Понятно. Причина запаха мочи, дерьма,
+	гниющей грязи понятна. Но CR:5 такой
+	бизнес делала, а.
+
+@@message{"target":"message"}
+	……И всё же……. Я ничего не знал об этих
+	ребятах——
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"Вальтер","voiceFile":"walther_0152.mp3","target":"message"}
+	«Этот бизнес тоже, после ареста руководства банды, в Нью-Йорк
+	оттянули, похоже. ……А, сюда——»
+
+@@message{"target":"message"}
+	Вальтер идёт через тот широкий склад……
+	——В том складе то тут то там валялись
+	деревянные ящики, бывшие вместо домов, и
+
+@@message{"target":"message"}
+	тряпьё было брошено……
+
+@@message{"target":"message"}
+	Куда-то принесённая сломанная мебель
+	была оставлена. Мусор и зловоние мочи как
+	есть были. Вглубь пошёл Вальтер,
+
+//;SE:鉄の扉が動く
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"gata","volume":0.35,"file":"SE_445.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Пытаясь сдвинуть внешнюю панель
+	контейнера, бывшую в углу стены, загремел
+	ею. И в этот раз Риккардо с Тешикагой ему
+
+@@message{"target":"message"}
+	помогают.
+
+@@soundfade{"volume":0,"target":"gata"}
+@@se{"playCount":0,"ambient":false,"id":"key","volume":1,"file":"SE_Facilities_0034.mp3"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"door3","volume":0.5,"file":"SE_Facilities_0003.mp3"}
+	Когда та внешняя панель сдвинулась,
+	там—— спрятанная маленькая железная
+	дверь служебного входа появилась. Вальтер
+
+@@message{"target":"message"}
+	ключом, вынутым из-под жилета, её
+	открывает, и
+
+@@soundfade{"time":500,"volume":0,"target":"door3"}
+@@soundfade{"time":500,"volume":0,"target":"key"}
+//;SE:ドアが開く　吹き込んでくる風
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":true,"id":"wind","volume":0.2,"file":"SE_A3_01001.mp3"}
+@@image{"file":"07_st_walther_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"Вальтер","voiceFile":"walther_0153.mp3","target":"message"}
+	«Хорошо……. Сюда»
+
+@@message{"faceFile":"10_fa_randy_bad1_0_0_3_4_1_0_0_1_0.png","label":"Ландольфо","voiceFile":"randy_0157.mp3","target":"message"}
+	«Эй, там море……»
+
+@@message{"target":"message"}
+	Город снаружи, хоть куда иди, впереди
+	истинная тьма. За той железной дверью
+	врывается холодный морской ветер, там——
+
+@@message{"target":"message"}
+	будто отработанное масло, истинно чёрное
+	море было.
+
+@@message{"target":"message"}
+	Но Вальтер, выйдя из двери, сразу перед
+	глазами к морю несколько шагов. Когда я,
+	эй, голос подать хотел——
+
+//;演出？　ヴァルター立ち絵など、ふっと消える
+@@image{"file":"BG03_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_0_1_0_0_1_0.png","label":"Ландольфо","voiceFile":"randy_0158.mp3","target":"message"}
+	«Э-э, стой»
+
+@@soundfade{"time":1500,"volume":0.4,"target":"wind"}
+//;背景:デイバン/ロックフォート港/海（夜）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":true,"id":"sea","volume":0.2,"file":"SE_Ambient_0079.mp3"}
+@@image{"file":"BG03_08_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf05_circle02.png"}
+	——Там, от стены склада причал выдаётся
+	проход был. Между стеной склада и морем,
+	бетонный проход шириной меньше ярда……
+
+@@message{"target":"message"}
+	в противоположность тьмы тянулся.
+
+@@message{"target":"message"}
+	Морская сторона того прохода —
+	причальная стенка, до поверхности моря
+	несколько ярдов есть. Но Вальтер…… без
+
+@@message{"target":"message"}
+	колебаний, по тому тёмному проходу к
+	левой руке идёт.
+
+@@message{"target":"message"}
+	Когда я, прищурив глаза от свистящего
+	морского ветра, следом иду—— сзади,
+	Бакши, прочих подонков тоже следуют
+
+@@message{"target":"message"}
+	звуки ботинок.
+
+@@message{"target":"message"}
+	Нас вёл Вальтер, по тёмному бетонному
+	проходу, в промежутке между складом и
+	морем, поспешно идёт. И, чира
+
+@@message{"target":"message"}
+	обернувшись, видит, что я следую за ним.
+
+@@message{"faceFile":"07_fa_walther_bad1_0_3_0_2_0_0_0.png","label":"Вальтер","voiceFile":"walther_0154.mp3","target":"message"}
+	«Сюда……! Этот, склад……!»
+
+@@message{"target":"message"}
+	Вальтер прошёл несколько шагов—— и,
+	обернувшись ко мне, среди морского ветра
+	сказал. ……Я тот,
+
+@@message{"target":"message"}
+	М? Что это……
+
+@@message{"target":"message"}
+	Сам вдруг, на открытое место вышел—— и
+	там стою, заметил я. Перед глазами……
+
+@@soundfade{"time":1000,"volume":0,"target":"sea"}
+//;背景:デイバン/ロックフォート港/アジト・ユートピア/外観（夜）
+// ▼BG：画像コマンド
+@@message{"target":"message"}
+	Немного открытый бетонный причал……
+	север и восток — истинно тёмное море. И
+	запад и юг — чернее моря стены складов.
+
+@@message{"target":"message"}
+	В такую тьму обёрнутый, в самом центре
+	того угла…… будто от мира отстал, одно
+	только одиноко стоящее старое складское
+
+@@message{"target":"message"}
+	сооружение было.
+
+@@message{"target":"message"}
+	……Что это такое? В углу причала, будто
+	двор, огорожённый тюремной стеной, как
+	огромный надгробный камень
+
+@@message{"target":"message"}
+	оставленный—— склад.
+
+@@message{"target":"message"}
+	Перед ошарашенным мной, среди морского
+	ветра, Вальтер немного гордым голосом
+	повысил и на меня посмотрел.
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_2_0_0_0.png","label":"Вальтер","voiceFile":"walther_0155.mp3","target":"message"}
+	«Здесь, Джан-сан……! Этот склад если——»
+
+@@message{"target":"message"}
+	Что его рука показывает…… тот
+	изолированный склад. Тёмный и ветром
+	открытый железобетонный склад был.
+
+@@message{"target":"message"}
+	——Следовавший за мной Бакши,
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_1.png","label":"Бакши","voiceFile":"baxy_1165.mp3","target":"message"}
+	«А-а. А-а, понятно. Понял»
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_0_1_0_0_1_0.png","label":"Ландольфо","voiceFile":"randy_0159.mp3","target":"message"}
+	«Эй, Вальтер-подонок. В таком месте идёшь — в море упадёшь, а……?
+	Что, что это такое?»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_3_0_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0121.mp3","target":"message"}
+	«Что……? То. Рядом стоящих складов сплошной ряд не было, что ли»
+
+@@message{"target":"message"}
+	Прежде чем мы с ребятами ошарашенно
+	замерли, включая меня.
+
+@@se{"playCount":0,"ambient":true,"id":"walStep","volume":1,"file":"SE_A4_04057.mp3"}
+	Вальтер поспешно к тому складу
+	приблизился и, подняв голову, крепкую,
+	похоже, его структуру, и ставшую проходом
+
+@@message{"target":"message"}
+	бетонную землю проверил——
+
+@@soundfade{"time":500,"volume":0,"target":"walStep"}
+//image{"file":"07_st_walther_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+//alphafade{"systemAreaVisible":false,"time":500}
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_2_0_0_0.png","label":"Вальтер","voiceFile":"walther_0156.mp3","target":"message"}
+	«Хорошо……! Как в то время, можно»
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_4_1_0_0_1_0.png","label":"Ландольфо","voiceFile":"randy_0160.mp3","target":"message"}
+	«Э? Э-э, э? Эй, Вальтер, неужели. Это твой так называемый
+	тайник…… просто, рокфортский склад, не?»
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_0_2_1_0_0_1_0.png","label":"Ландольфо","voiceFile":"randy_0161.mp3","target":"message"}
+	«В такое место войдём — на следующий день портовые союзные
+	ребята найдут нас, а?»
+
+@@message{"faceFile":"07_fa_walther_bad1_0_4_0_2_0_0_0.png","label":"Вальтер","voiceFile":"walther_0157.mp3","target":"message"}
+	«Не найдут!»
+
+@@message{"target":"message"}
+	Мужчина, быстрым шагом ведя нас,
+	усмехаясь так говорит—— и свою руку в
+	сторону одного из угла складов, направил,
+
+@@message{"target":"message"}
+	взмахнул.
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_2_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1672.mp3","target":"message"}
+	«Это……? Что такое——»
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_0_0_0_0.png","label":"Вальтер","voiceFile":"walther_0158.mp3","target":"message"}
+	«Понятно? Вот именно……! Здесь, есть, но нет места»
+
+@@message{"target":"message"}
+	В темноте—— я, показанный Вальтером
+	самодовольно старый склад смотрю…… и,
+	окружающий его ряд складов, смотрю.
+
+@@message{"target":"message"}
+	В самом углу причала, будто огромный
+	бетонный пирог, там стоящая толпа
+	складов, у самого морского угла
+
+@@message{"target":"message"}
+	построенный тот склад. Я по бетону
+	немного прошёл……
+
+@@message{"target":"message"}
+	Замечаю, в чём суть странности. Этот
+	изолированный склад, со стороны суши
+	другими складами перекрыт. Стены
+
+@@message{"target":"message"}
+	складов, и……
+
+@@message{"target":"message"}
+	Г-образно состыкованные стены складов
+	окружили конец причала и другой
+	конец—— и в той щели, от внешнего мира
+
+@@message{"target":"message"}
+	отрезанный угол причала, этот одинокий
+	склад существовал.
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_0_0_0_0_0_1.png","label":"Бакши","voiceFile":"baxy_1166.mp3","target":"message"}
+	«Башенным кубиком ошиблись, и так и осталось, что ли»
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1673.mp3","target":"message"}
+	«……Не понимаю, о чём речь»
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"Вальтер","voiceFile":"walther_0159.mp3","target":"message"}
+	«Здесь, ветер сильный, поэтому. В тот склад, Джан-сан——»
+
+@@soundfade{"time":1000,"volume":0,"target":"wind"}
+//;SE:足音たくさん
+//;画面演出　いったん黒画面へ
+//;SE:大きな扉開き
+//;背景:デイバン/ロックフォート港/アジト・ユートピア/内部（初期状態、夜、消灯）
+
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":1,"file":"SE_A5_07205.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical03_hrz.png"}
+@@image{"file":"BG03_07_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":1500,"volume":0,"target":"door2"}
+@@soundfade{"volume":0,"time":2500}
+	Вальтер, открыв железную дверь того
+	странного склада——
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_0_0_0_0.png","label":"Вальтер","voiceFile":"walther_0160.mp3","target":"message"}
+	«Все, входите. Закройте дверь»
+
+@@se{"playCount":0,"ambient":false,"id":"close","volume":1,"file":"SE_A5_07206.mp3"}
+@@image{"file":"BG03_07_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":1500,"volume":0,"target":"close"}
+	Немного поколебавшись, нащупав где-то на
+	стене выключатель, Вальтер включает свет.
+	Высокие потолки, несколько лампочек
+
+@@message{"target":"message"}
+	вдруг засияли,
+
+@@soundfade{"volume":0,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"switch","volume":1,"file":"SE_Facilities_0012.mp3"}
+//;背景:デイバン/ロックフォート港/アジト・ユートピア/内部（初期状態、夜、照明）
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":500,"volume":0,"target":"switch"}
+//sound{"volume":0,"file":"BGM_bad16.mp3"}
+//soundfade{"volume":1,"time":1500}
+@@wait{"force":false,"time":750}
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_1.png","label":"Бакши","voiceFile":"baxy_1167.mp3","target":"message"}
+	«Хоу. Неплохо, а. Здесь не воняет»
+
+@@message{"faceFile":"10_fa_randy_bad1_0_0_3_4_1_0_0_1_0.png","label":"Ландольфо","voiceFile":"randy_0162.mp3","target":"message"}
+	«Что это за место……»
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_1_0_1_0_0_0.png","label":"Риккардо","voiceFile":"riccardo_0122.mp3","target":"message"}
+	«Слухи слышал, но…… это здесь, что ли»
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1674.mp3","target":"message"}
+	«Ну что ж. В настроении Рипа Ван Винкля, где-нибудь покажете
+	фокус, что ли»
+
+@@image{"file":"07_st_walther_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_1_0_0_0.png","label":"Вальтер","voiceFile":"walther_0161.mp3","target":"message"}
+	«Простите, я тоже сюда впервые за год пришёл—— но хорошо, никто
+	не использует. Здесь если……»
+
+@@message{"target":"message"}
+	Вальтер с облегчённым лицом—— эту тайну
+	склада, то есть причину, почему так
+	брошена, нам рассказал.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+@@sestop{}
+//;ちょいと間
+// →[divan02_08utopia03:]

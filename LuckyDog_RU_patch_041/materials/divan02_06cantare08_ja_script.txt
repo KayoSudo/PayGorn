@@ -1,0 +1,209 @@
+//シーンID[ divan02_06cantare08 ]
+
+@@image{"file":"BG03_23_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+//;背景:デイバン/中心街/ラ・カンターレ/ステージ
+// ▼BG：画像コマンド
+@@image{"file":"BG03_21_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+//;SE:楽団演奏　ドラムロール
+
+@@se{"playCount":0,"ambient":false,"id":"drum","volume":0.55,"file":"SE_B2_10217.mp3"}
+@@message{"target":"message"}
+	楽団がドラムをリズミカルに叩く中――
+	ラメのスーツに蝶ネクタイの司会者が満面の笑みで
+	ステージの隅に立ち、深々とお辞儀をする。
+
+@@message{"label":"司会者","target":"message"}
+	「紳士淑女の皆様、今宵はこの満足と栄誉の殿堂、
+	　ラ・カンターレにお越しいただきまして光栄です！
+	　次なるショウは……」
+
+@@soundfade{"time":1000,"volume":0,"target":"drum"}
+//;SE:観客のざわめき　下卑　拍手
+
+@@se{"playCount":0,"ambient":false,"id":"hakusyu","volume":0.55,"file":"SE_Ambient_0064.mp3"}
+	２階のバルコニーから、スポットライトがステージに
+	向けられる。そこには……
+	観葉植物の鉢で作られたジャングル、そして……
+
+@@message{"target":"message"}
+	書割で作られた、みすぼらしい小屋、そして棒の
+	先のドクロという陳腐な背景が。その前に……
+	――キューバや南米の子たちだろうか。
+
+@@message{"target":"message"}
+	肌の黒い子たちが、怯えた鳥みたいに身を固くしてい
+	る少女たちの一団がスポットライトに晒されていた。
+	その身を包む衣装というかボロ布は……なるほど。
+
+@@message{"target":"message"}
+	……ストロンツォ。いい趣味だなオイ。
+
+@@message{"faceFile":"07_fa_walther_bad1_0_6_2_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0114.mp3","target":"message"}
+	「バーレスクって触れ込みですが……
+	　こんなの！　ただの人種差別の、見世物だ……」
+
+@@soundfade{"time":1000,"volume":0,"target":"hakusyu"}
+@@message{"label":"司会者","target":"message"}
+	「南洋のジャングル、その奥で無知蒙昧の暮らしを送るあ
+	　われな土人ども！　神にも見捨てられた二本足の動物！！
+	　えっ、神がなぜこいつらを見捨てたか、ですと？」
+
+@@message{"faceFile":"","label":"司会者","voiceFile":"","target":"message"}
+	「それはカンタンです。
+	　――神は御自らに似せて我らをお作りになりました。
+	　色が黒や黄色の、薄汚い神などおりますでしょうか？」
+
+//;SE:どっとわく観客　口笛、拍手　大受け
+
+@@se{"playCount":0,"ambient":false,"id":"hakusyu2","volume":0.95,"file":"SE_Ambient_0086.mp3"}
+@@message{"target":"message"}
+	……こいつら、こんなもんに高い金払って喜んでンのか。
+	カタギは殺さないようにするつもりだったが。
+	ファンクーロ、どうすっかな。
+
+@@message{"target":"message"}
+	大ウケの観客席に、司会者は満面の笑みでお辞儀をし、
+	そしてその手をステージの、哀れな少女たちにサッ
+	とむける――
+
+@@message{"label":"司会者","target":"message"}
+	「ご覧ください、神に見捨てられた証である、この……
+	　たとえ洗っても、鞭打っても消えることのない色！
+	　――さあ！　よく見えるように……踊れ！　……れ？」
+
+@@soundfade{"time":500,"volume":0,"target":"hakusyu2"}
+	その向けた手の先に――
+	怯えて固まっている、褐色の肌の少女たちの前に。
+	いつのまにか、電柱のような巨大な影が……いた。
+
+@@sound{"volume":1,"file":"BGM_bad12.mp3"}
+@@image{"file":"02_st_baxy_divan_002_paint.png","y":-14,"target":"image1","flipX":false,"x":-300}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@effect{"wait":true,"patterns":[{"ease":"Cubic","easeType":"easeOut","time":750,"params":{"$y":0,"$x":950},"pattern":"move"}],"id":"UC_Move_Baxy","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@wait{"force":false,"time":250}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+//;Hi, guys!!
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_2_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1130.mp3","target":"message"}
+	「ハァイ！　ガーイズ！
+	　ジョージ・ワシントンでぇ～す」
+
+@@effectcommand{"command":"commandStop","id":"UC_Move_Baxy"}
+@@message{"faceFile":"","label":"司会者","voiceFile":"","target":"message"}
+	「な、な……！　なんだ、おま――ぐえ……！」
+
+@@image{"file":"BG03_21_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"sode","volume":1,"file":"SE_RBSE_0257.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG03_21_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"gradation_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"volume":0,"target":"sode"}
+	司会者がマイクに叫びかけたとき、その背後の闇から
+	もっと黒い影が、その腕がニュルッと動いて……
+	司会者は悲鳴もたてず、背後の闇に飲まれて消える。
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_3_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0082.mp3","target":"message"}
+	「……ねえ、今どんな気持ち？
+	　薄汚い色付きに殺られちゃうって、どんな気持ち？」
+
+//;SE:小さく　テシカガ専用刺殺
+@@se{"playCount":0,"ambient":false,"id":"blood","volume":0.35,"file":"SE_A5_13411.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":100}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@soundfade{"time":1000,"volume":0,"target":"blood"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG03_21_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"02_st_baxy_divan_002_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+@@se{"playCount":0,"ambient":true,"id":"zawa","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1000,"volume":0.55,"target":"zawa"}
+@@message{"faceFile":"","label":"客１","voiceFile":"","target":"message"}
+	「なんだあ？　コメディアンならさっき出ただろ」
+
+@@message{"faceFile":"","label":"客２","voiceFile":"","target":"message"}
+	「引っ込めノッポ、さっさとダンス始めろ！」
+
+@@message{"target":"message"}
+	まだ、何が起こっているのか――
+	何が起ころうとしているのか、全く気づいていない酔
+	客たちがブーイングを飛ばし始める。
+
+@@message{"target":"message"}
+	だが、バクシーは首と肩をコキコキ鳴らしながら。
+	背後の暗がりから、テシカガの手が渡したマイクを持っ
+	て――目ざとく、俺を見つけてウィンク。
+
+@@image{"file":"02_st_baxy_divan_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1131.mp3","target":"message"}
+	「コメディアン？　アホかおめーは。
+	　パパとママのセッッックス覗きながらマスカキ
+	　してた頃からやり直せや――俺はナァ」
+
+@@image{"file":"02_st_baxy_divan_002_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_2_1_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1132.mp3","target":"message"}
+	「どこからどう見ても歌手だろうが。常識で考えろ」
+
+@@soundfade{"time":1000,"volume":0,"target":"zawa"}
+//;SE:マイクハウリング
+@@se{"playCount":0,"ambient":false,"id":"how","volume":1,"file":"SE_466.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@soundfade{"time":1500,"volume":0,"target":"how"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_0_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1133.mp3","target":"message"}
+	「じゃ、ジョージ・ワシントンの数え歌、始まるよ～。
+	　あ、アアア、アッメ～リカ～！！
+	　このとってもステキな、アッメーリカ～」
+
+@@message{"target":"message"}
+	ひでえオンチ……
+
+@@message{"faceFile":"","label":"客３","voiceFile":"","target":"message"}
+	「な、なんだあいつ……おい……？」
+
+//;アスホー:アスホール。肛門。
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_6_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1134.mp3","target":"message"}
+	「アッメ～リカのエー、は～……アスホーの、Ａ！
+	　アメリカのエムは～……モンキーの、Ｍ！
+	　イーは～……エレクトのＥ！　アールは……」
+
+@@soundfade{"time":500,"volume":0,"target":"how"}
+//;↓最後は、素に戻ってやる気なく
+@@image{"file":"02_st_baxy_divan_006_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_4_4_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1135.mp3","target":"message"}
+	「……ああもう面倒くせえやめた。
+	　俺やっぱりこういうの向いてないわ。
+	　クールなイケメンで売り出すべきだった――」
+
+@@image{"file":"BG03_21_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"客４","voiceFile":"","target":"message"}
+	「おい、なにやってんだ……！
+	　支配人、おい……！　支配人！？」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0083.mp3","target":"message"}
+	「はいはい、はい。お嬢さんたち――
+	　ステージは終わりよ、荷物持って裏口から帰ってね。
+	　はいはい、おつかれ～」
+
+@@message{"target":"message"}
+	ざわめく観客を無視しテシカガはステージの上で怯え
+	る子供たちをなだめて、舞台の裏手に誘導して連れて
+	行ってしまう。
+
+@@sestop{}
+// →[divan02_06cantare09:]
+// END

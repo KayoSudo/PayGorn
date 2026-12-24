@@ -1,0 +1,62 @@
+//回想パート
+//;EV▽▽▽範囲未定:bad_ev091
+//;EVここまで▲▲▲
+//;■このシーンのようす。
+//;部屋で話しているアレッサンドロとジェルソミーナ。
+//;ジェルソミーナは未婚のまま出産。
+//;ジャンは母ジェルソミーナの腕に抱かれて眠っている。
+//;座っているジェルソミーナに、身をかがめ言葉をかけるアレッサンドロ
+//;↓援助を申し出る形で、かつての関係を取り戻そうと試みるサンドロ。
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"bad_ev091_divan02_08utopia06_a_flashback.png","flipX":false,"target":"image1","y":-14}
+@@image{"file":"vignette_02_flashback.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+// 初期値に対する操作→操作後の色でreverseで初期値に戻す→で繰り返し
+@@effect{"wait":false,"patterns":[{"ease":"Cubic","easeType":"easeOut","time":2000,"params":{"matrix":[2,0,0,0,0,0,2,0,0,0,0,0,2,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"ease":"Cubic","easeType":"easeIn","time":2000,"params":{"reverse":true,"matrix":[2,0,0,0,0,0,2,0,0,0,0,0,2,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"ease":"Cubic","easeType":"easeOut","time":2000,"params":{"matrix":[0.5,0,0,0,0,0,0.5,0,0,0,0,0,0.5,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"ease":"Cubic","easeType":"easeIn","time":2000,"params":{"reverse":true,"matrix":[0.5,0,0,0,0,0,0.5,0,0,0,0,0,0.5,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BrightUpDown_flashback","motionBlur":false,"loop":true,"target":"image1"}
+@@sound{"volume":1,"file":"BGM_17.mp3"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@message{"label":"アレッサンドロ","voiceFile":"alex_0001.mp3","target":"message"}
+	「……たのむよ、ジェルソミーナ。
+	　おまえと、そのチビのために、さ。
+	　この俺に――手助け、させちゃあくれねえか？」
+
+@@message{"label":"アレッサンドロ","voiceFile":"alex_0002.mp3","target":"message"}
+	「俺はもう、昔みたいな駆け出しのチンピラじゃねえ。
+	　トスカニーニ一家でもそれなりの顔だし、その。
+	　……カネだって、あの頃よりは……ある、とおもう」
+
+@@message{"label":"アレッサンドロ","voiceFile":"alex_0003.mp3","target":"message"}
+	「俺はもう……あの時のことは気にしちゃ、いねえ。
+	　その、俺が……
+	　そのチビの父親になったって、いい。だから……」
+
+@@message{"label":"ジェルソミーナ","voiceFile":"gelsomina_0001.mp3","target":"message"}
+	「待って……待って、アレックス……
+	　私は……私たちなら、大丈夫、平気だから……
+	　こうして、ジャンと二人で何とか暮らしていける……」
+
+@@message{"faceFile":"","label":"ジェルソミーナ","voiceFile":"gelsomina_0002.mp3","target":"message"}
+	「それに……
+	　これ以上、あなたに迷惑をかけるなんて出来ない、
+	　だから……ごめんなさい、アレックス……」
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@effectcommand{"command":"commandStop","id":"UC_BrightUpDown_flashback"}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+//
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"volume":0,"time":0}
+@@wait{"force":false,"time":2000}

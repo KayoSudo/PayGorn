@@ -1,0 +1,195 @@
+//シーンID[ as03_giulio_030 ]
+@@sound{"volume":1,"file":"BGM_bad17.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":750}
+//;背景　コージモの病室　明るい　部屋に飾り付け？　花　子供の飾り
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":750}
+@@image{"file":"BG10_46_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1500,"pattern":"amf03_slant01_lt.png"}
+// 初期値に対する操作→操作後の色でreverseで初期値に戻す→で繰り返し
+@@effect{"wait":false,"patterns":[{"time":2500,"params":{"matrix":[1.25,0,0,0,0,0,1.25,0,0,0,0,0,1.25,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"time":2500,"params":{"matrix":[1.25,0,0,0,0,0,1.25,0,0,0,0,0,1.25,0,0,0,0,0,1,0],"reverse":true},"pattern":"colorMatrix"},{"time":2500,"params":{"matrix":[0.75,0,0,0,0,0,0.75,0,0,0,0,0,0.75,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"time":2500,"params":{"matrix":[0.75,0,0,0,0,0,0.75,0,0,0,0,0,0.75,0,0,0,0,0,1,0],"reverse":true},"pattern":"colorMatrix"}],"id":"UC_BrightUpDown","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"back"}
+	Больница Святой Клары, на самом верхнем
+	этаже, та палата, —
+
+@@message{"target":"message"}
+	Там, госпитализированный, пациент,
+	старик, уже, выздоровление, перспектива,
+	нет, кровать, прикован, был, но, — Ему,
+
+@@message{"target":"message"}
+	регулярно, посетители, приходят.
+
+@@message{"target":"message"}
+	То, ещё, возраст, не, достигший, детей,
+	группа. —— Недавний, основанный,
+	Бондоне, фонд, помощь, сиротам. Тот,
+
+@@message{"target":"message"}
+	фонд, благодаря, спасённые, дети.
+
+@@message{"target":"message"}
+	Родственников, нет, дети, бедность, в,
+	сироты. Миру, брошенный, как, дети, к,
+	жить, место, учиться, возможность,
+
+@@message{"target":"message"}
+	будущее, давать, для, фонд.
+
+@@message{"target":"message"}
+	Та, палата, на, лежащий, старик, — Дон,
+	Козимо, Бондоне, тот, фонд, почётный,
+	президент, и, активы, почти, всё, фонд,
+
+@@message{"target":"message"}
+	в, вложил, мужчина.
+
+@@message{"target":"message"}
+	Ему, примерно, неделя, в, один, раз.
+	Фонд, благодаря, будущее, получил, жизнь,
+	продлил, дети. Бедность, из, вырванный,
+
+@@message{"target":"message"}
+	будущее, к, взлетать, дети.
+
+@@message{"target":"message"}
+	Та, палата, — Те, дети, старика,
+	свидание, посещать, привычкой,
+	становился.
+
+//;↓ここの子どもたち、男女混合　まだ幼稚園くらい
+//;※　イベント画像など入る場合は、子どもたちは揃いの制服　人種様々で
+//;↓……またか……
+@@message{"label":"Бондоне","voiceFile":"bondone_0182.mp3","target":"message"}
+	«…………»
+
+@@message{"target":"message"}
+	Комната, в, медсестра и врач, и, фонд,
+	сотрудники, пришедший, младенец, группа,
+	скромно, напряжённо, но. Лицо, к, улыбка,
+
+@@message{"target":"message"}
+	расплываясь, … комната, к, маршируют.
+
+@@message{"target":"message"}
+	Дети, комната, в, цветы, украшать, — Они,
+	она, что, усердно, сделано, цветная,
+	бумага, или, ленты, делая, мелками,
+
+@@message{"target":"message"}
+	сообщение, писавший, украшение, ставит,
+	—
+
+@@message{"target":"message"}
+	И. Некоторый, хищник, стая, как,
+	бессильный, старик, окружают.
+
+@@message{"faceFile":"","label":"Мальчик A","voiceFile":"","target":"message"}
+	«Дедушка, здравствуй, … да!»
+
+@@message{"faceFile":"","label":"Девочка A","voiceFile":"","target":"message"}
+	«Сегодня, дедушке, благодарность,
+	говорить, пришли. Козимо, дедушка.
+	Правда, … спасибо!»
+
+@@message{"faceFile":"","label":"Мальчик B","voiceFile":"","target":"message"}
+	«Наших, папа, стать, — спасибо, —!»
+
+@@message{"faceFile":"","label":"Мальчик A","voiceFile":"","target":"message"}
+	«Спасибо, — !!»
+
+@@message{"faceFile":"","label":"Девочка A","voiceFile":"","target":"message"}
+	«Спасибо, — !!»
+
+@@message{"faceFile":"","label":"Девочка B","voiceFile":"","target":"message"}
+	«Спасибо, — !!»
+
+@@message{"faceFile":"","label":"Мальчик A","voiceFile":"","target":"message"}
+	«Дедушка, благодаря, мы. Каждый день,
+	учиться, и, много, играть, — делаем!»
+
+@@message{"faceFile":"","label":"Девочка B","voiceFile":"","target":"message"}
+	«Еда, тоже, много, ешь, да! Дедушка,
+	спасибо, —!»
+
+@@message{"faceFile":"","label":"Девочка A","voiceFile":"","target":"message"}
+	«Дедушка, больна, двигаться, не, может,
+	жалко. Но, мы! Когда-нибудь, свидание,
+	приходить, давай, да!»
+
+//;↓……最悪極まる……
+@@message{"label":"Бондоне","voiceFile":"bondone_0183.mp3","target":"message"}
+	«…………»
+
+@@message{"faceFile":"","label":"Мальчик B","voiceFile":"","target":"message"}
+	«Сегодня, …! Все, вместе, репетиция, —
+	сделано, песня, здесь, дедушке, для,
+	поём!»
+
+@@message{"faceFile":"","label":"Девочка B","voiceFile":"","target":"message"}
+	«Дедушка, очень, люблю! Здоровым, стань,
+	да!»
+
+@@message{"faceFile":"","label":"Девочка A","voiceFile":"","target":"message"}
+	«Тогда, все, — поём, да. …… Раз, два. ……
+	Да!»
+
+//;↓きらきら星　英語版　きーらきらーひかる～
+@@message{"label":"Дети","target":"message"}
+	«Twinkle, Twinkle, Little Star♪ How I
+	wonder what you are♪»
+
+@@message{"label":"Бондоне","voiceFile":"bondone_0184.mp3","target":"message"}
+	«…………»
+
+@@message{"target":"message"}
+	―― Ярко, освежающий, ветер, мягко,
+	текущее, палата, в.
+
+@@message{"target":"message"}
+	Будущее, та, маленькое, тело, целиком,
+	наполненный, младенцы, песни, громко,
+	жизнь, гимн, как, звучит. Та, жизнь,
+
+@@message{"target":"message"}
+	наполненный, мелодия, в, —
+
+@@effectcommand{"command":"commandStop","id":"UC_BrightUpDown"}
+@@image{"file":"BG10_46_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1250}
+@@message{"label":"Бондоне","voiceFile":"bondone_0185.mp3","target":"message"}
+	«…………»
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@effect{"wait":true,"patterns":[{"time":10,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"back"}
+	Почему-то. Усталый, как, старика, глаза.
+	…… Окно, из, виден, далёкий, голубое,
+	небо, стороне, к. …… Песня, в, медленно,
+
+@@message{"target":"message"}
+	закрылся, —
+
+@@layervisible{"visible":false,"id":"message"}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@soundfade{"volume":0,"time":3000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":3000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+//▲▲▲▲▲▲▲▲▲
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":750}
+@@image{"file":"end_as03_giulio_028.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+// →[GameEnd:]
+// END

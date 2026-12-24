@@ -1,0 +1,62 @@
+//回想パート
+
+/▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad07.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽bad_ev048
+//;SE:ボギン！　首の骨粉砕
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":100,"pattern":"dog_left.png"}
+@@image{"file":"bad_ev048_divan02_06cantare04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":100,"pattern":"dog_left.png"}
+@@se{"playCount":0,"ambient":false,"id":"bone","volume":1,"file":"SE_ld1_00259.mp3"}
+@@screeneffect{"y":16,"type":"star","time":250,"x":16}
+@@soundfade{"time":500,"volume":0,"target":"bone"}
+@@message{"faceFile":"","label":"Охранник 2","voiceFile":"","target":"message"}
+	«……Бакш……!»
+
+@@message{"target":"message"}
+	Сила рук и вес тела Бакши, взлетевшего в
+	пустоту, скрутили тело мужчины и
+	отбросили его вихрем—— труп с
+
+@@message{"target":"message"}
+	переломанной шеей под жутким углом
+	кружится в воздухе.
+
+//;SE:バクシー着地　少し遅れて死体落ちる
+@@se{"playCount":0,"ambient":false,"id":"down2","volume":1,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":16,"type":"star","time":250,"x":16}
+@@soundfade{"time":500,"volume":0,"target":"down2"}
+@@message{"label":"Ландольфо","voiceFile":"randy_0130.mp3","target":"message"}
+	«Хик!? Ва-ва!»
+
+@@message{"target":"message"}
+	Бакши, отшвырнув гравий,
+	приземляется—— следом за его спиной,
+	сильно запоздав, падает труп.
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

@@ -1,0 +1,56 @@
+//シーンID[ divan02_01rockfort02 ]
+
+@@image{"file":"BG03_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"09_st_teshikaga_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG03_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"step2","volume":0,"file":"SE_A4_04057.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"step","volume":0,"file":"SE_Footstep_0027.mp3"}
+@@soundfade{"time":1500,"volume":1,"target":"step2"}
+@@soundfade{"time":1500,"volume":1,"target":"step"}
+	そこに。
+	生気のない男たちが、埠頭に溜まる塵芥のように揺れ
+	て流れ、歩いてゆくその中に――
+
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+//;とおりすがりのジャンさんとバクシー
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1343.mp3","target":"message"}
+	「……チッ。しけちまってんなあ、カッツォ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_3_4_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0951.mp3","target":"message"}
+	「そっかあ？
+	　ロックウェルの盛り場に比べりゃ百マシだべ」
+
+//;人混みに消えるジャンさんたち
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":3000,"volume":0,"target":"step"}
+@@soundfade{"time":3000,"volume":0,"target":"step2"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG03_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"09_st_teshikaga_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_3_2_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0025.mp3","target":"message"}
+	「……！　なんだ――誰、だ……」
+
+@@soundfade{"time":500,"volume":0,"target":"step2"}
+@@soundfade{"time":500,"volume":0,"target":"step"}
+@@message{"faceFile":"10_fa_randy_bad1_0_0_3_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0028.mp3","target":"message"}
+	「ん、どうした苦力野郎。ハラでも痛えのか？
+	　幽霊見たような青いツラしやがってよ」
+
+//;ウェンカムイ:アイヌの言葉。悪い神、人に害をなす神
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_3_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0026.mp3","target":"message"}
+	「い、いえ……。
+	　こんな街の中に――
+	　ウェンカムイが居るのか……」
+
+@@sestop{}
+// →[divan02_01rockfort03:]
+// END

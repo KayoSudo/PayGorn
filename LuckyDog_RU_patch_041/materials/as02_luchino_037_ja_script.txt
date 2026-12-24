@@ -1,0 +1,87 @@
+//シーンID[ as02_luchino_037 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;※……申し訳ありません……。
+//;　この辺りの反撃のシーン、構成ですが、全体のボリュームの尺などで調整して、
+//;　追加、あるいはカットの方向を決めたいと思います……。
+//;この辺に入れる前提のＨシーンです。
+@@sound{"file":"BGM_bad17.mp3","volume":1}
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	ストレイフ夫人の後も、デイバンの街では襲撃事件が
+	数軒連続して発生した。
+
+@@message{"target":"message"}
+	一般の店舗の他、ＣＲ：５の役員宅も標的になった。
+	死傷者が出なかったのが不幸中の幸いとはいえ、市民
+	とＣＲ：５の緊張は高まるばかり──。
+
+@@message{"target":"message"}
+	新聞も、外部から流入してくるギャングに対し恐れと
+	怒りを露わにした記事を書きまくっていた。
+
+@@message{"target":"message"}
+	今は幸い、その矛先はＣＲ：５には向けられていない、
+	向けさせないよう対策している。
+	──が、今後どうなるかは、わからなかった……。
+
+@@image{"y":-14,"file":"BG50_01_03.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@wait{"time":250,"force":false}
+@@image{"y":-14,"file":"BG50_01_04.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+//;車
+
+@@message{"target":"message"}
+	それは、俺とルキーノの、三度目の事情聴取の帰り道
+	だった。
+
+@@image{"file":"BG03_28_03.png","flipX":false,"target":"back","y":-14}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	夜半を過ぎた聴取の後、こんな時間なのに車が渋滞に
+	はまりこむ。
+
+@@message{"faceFile":"04_fa_luchino_1_1_1_0_0.png","label":"ルキーノ","voiceFile":"luchino_0687.mp3","target":"message"}
+	「なんだ？　道が妙に詰まってるな」
+
+@@message{"faceFile":"","label":"運転手","voiceFile":"","target":"message"}
+	「この先の工事が、夜までに終わらなかったのかと……
+	　すみません、迂回してみますが、本部まで少々お時
+	　間が掛かるかもしれません」
+
+@@message{"faceFile":"04_fa_luchino_4_1_0_0_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0688.mp3","target":"message"}
+	「そうか。……いや、次の交差点で右だ。
+	　デイバンホテルへ──」
+
+@@message{"faceFile":"01_fa_gian_2_1_3_2_0_0_0.png","label":"ジャン","voiceFile":"gian_3632.mp3","target":"message"}
+	「えっ？」
+
+@@message{"faceFile":"04_fa_luchino_2_1_4_2_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0689.mp3","target":"message"}
+	「レストランで飯を食う。
+	　このままじゃ食いっぱぐれちまう」
+
+@@message{"faceFile":"04_fa_luchino_2_1_4_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0690.mp3","target":"message"}
+	「それと──俺達が食ってる間に、本部に、そのまま
+	　泊まると連絡を入れてくれ。
+	　明日の朝に、着替えの服を。……カポの分も」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_3633.mp3","target":"message"}
+	「…………」
+
+@@message{"faceFile":"","label":"運転手","voiceFile":"","target":"message"}
+	「──了解しました」
+
+@@se{"id":"car_50","volume":1,"file":"SE_Ambient_0051.mp3","ambient":false,"playCount":0}
+	キャデラックが、なめらかに右折した。
+
+// →[as02_luchino_038:]
+@@soundfade{"time":500,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf02_horizontal01.png","reverse":false}
+@@soundfade{"target":"car_50","volume":0}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

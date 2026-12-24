@@ -1,0 +1,220 @@
+//シーンID[ as02_luchino_042 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+@@sound{"file":"BGM_20.mp3","volume":1}
+//;場面転換、別カメラ演出
+//;ＳＥ　銃声
+
+@@se{"id":"MachineGun1","volume":0.75,"file":"SE_Weapon_0002.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":50,"preTime":50,"color":4073508044}
+@@colorflush{"time":50,"postTime":50,"preTime":50,"color":4123839692}
+@@message{"target":"message"}
+	Угроза пулемётом задержала замену
+	магазина Штрейфа на несколько секунд── и
+	течение места определилось.
+
+@@soundfade{"time":250,"volume":0,"target":"MachineGun1"}
+@@image{"y":-14,"file":"BG10_17_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"","label":"Бандит A","voiceFile":"","target":"message"}
+	«Не двигаться! Дуло вверх направь!
+	Встань! …… Так, медленно, сюда направь!»
+
+@@message{"faceFile":"","label":"Бандит B","voiceFile":"","target":"message"}
+	«К-у-у……! Больно-о-о……! Сделали вы,
+	маппо, а-а!»
+
+@@message{"faceFile":"24_fa_streiff_0_2_2_1_1_0.png","label":"Штрайф","voiceFile":"streiff_0104.mp3","target":"message"}
+	«…… Ку,…………»
+
+@@message{"target":"message"}
+	Даже получив рану в бедро, Штрейф, встав
+	из тени прятавшегося шкафчика,
+	бесстрастно на гангстеров смотрит.
+
+@@message{"target":"message"}
+	Этот этаж, похоже было офисом, в отличие
+	от нижних этажей стен комнат нет.
+	Большая часть мебели вынесена, поэтому
+
+@@message{"target":"message"}
+	весь этаж виден, устройство.
+
+@@message{"target":"message"}
+	В том широком пространстве, кроме одного,
+	все дула, в Штрейфа целились.
+
+@@message{"faceFile":"","label":"Бандит A","voiceFile":"","target":"message"}
+	«Хорошо. Пистолет вниз урони. Быстрее»
+
+@@message{"faceFile":"24_fa_streiff_0_0_1_1_1_0.png","label":"Штрайф","voiceFile":"streiff_0105.mp3","target":"message"}
+	«…… Отказываюсь……»
+
+@@message{"faceFile":"","label":"Бандит B","voiceFile":"","target":"message"}
+	«Этот парень!»
+
+@@se{"id":"Pistol1","volume":1,"file":"SE_Weapon_0001.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake","y":12,"time":150,"x":12}
+@@soundfade{"time":1500,"volume":0,"target":"Pistol1"}
+	Пуля разъярённого гангстера задела руку
+	Штрейфа, но всё же Штрейф пистолет,
+	направленный в потолок, не отпустил.
+
+@@message{"faceFile":"","label":"Бандит A","voiceFile":"","target":"message"}
+	«Чёрт, Джонатана убили……! Гордон внизу,
+	Ник цел?»
+
+@@message{"faceFile":"","label":"Бандит C","voiceFile":"","target":"message"}
+	«Проверю!»
+
+@@se{"id":"NoStep1","volume":0.7,"file":"SE_S181-36.mp3","ambient":true,"playCount":0}
+	Туда, цоканья, несколько пар кожаной
+	обуви шаги звучат.
+
+@@soundfade{"time":500,"volume":0,"target":"NoStep1"}
+@@image{"y":-14,"file":"22_st_norman_002.png","flipX":false,"target":"image1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_1_0_0_0.png","label":"Норман","voiceFile":"norman_0286.mp3","target":"message"}
+	«── Сбрось пистолет, дерьмовый щенок. Штрейф»
+
+@@message{"target":"message"}
+	Взамен выходящего гангстера,
+	подчинённых за собой ведя, следователь
+	Норман в этаж входит.
+
+@@message{"target":"message"}
+	С пистолетом в руке появившемуся
+	Норману── Штрейф впервые, от эмоции
+	широко открывает глаза.
+
+@@message{"faceFile":"24_fa_streiff_0_0_3_2_1_0.png","label":"Штрайф","voiceFile":"streiff_0106.mp3","target":"message"}
+	«Всё же,── главный виновник, ты, что ли──»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_4_0_0_0.png","label":"Норман","voiceFile":"norman_0287.mp3","target":"message"}
+	«Ну и что? Тебя это уже не касается. Ты здесь умрёшь. Плачься
+	могильным червям»
+
+@@message{"faceFile":"24_fa_streiff_0_0_0_2_1_0.png","label":"Штрайф","voiceFile":"streiff_0107.mp3","target":"message"}
+	«…… Если бы не так, думал, я──»
+
+@@image{"y":-14,"file":"22_st_norman_001.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+//;↓最後は、つばを吐きかけ
+@@message{"faceFile":"22_fa_norman_bad1_0_6_0_4_0_0_0.png","label":"Норман","voiceFile":"norman_0288.mp3","target":"message"}
+	«Фу…… Ха-ха-ха! Невероятный дурак ты. Действительно один
+	припёрся. Настолько хотел отомстить за жену? Тьфу»
+
+@@message{"faceFile":"24_fa_streiff_0_0_0_2_1_0.png","label":"Штрайф","voiceFile":"streiff_0108.mp3","target":"message"}
+	«── Этим людям приказать атаковать ты приказал, что ли»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_2_1_0_0_0.png","label":"Норман","voiceFile":"norman_0289.mp3","target":"message"}
+	«Ах, именно. Отличная дедукция, инспектор. ── Ты нам
+	противишься. Уже и пистолет держать не можешь, Штрейф»
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_0_4_0_0_0.png","label":"Норман","voiceFile":"norman_0290.mp3","target":"message"}
+	«Только что ты недурно героическим был. За свою гнилую бабу месть
+	немного взял, да? Доволен?»
+
+@@image{"y":-14,"file":"22_st_norman_002.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_1_0_0_0.png","label":"Норман","voiceFile":"norman_0291.mp3","target":"message"}
+	«── Теперь ты, ими месть получить будешь»
+
+@@message{"target":"message"}
+	Окружающих Штрейфа гангстеров глаза,
+	односторонней резни предчувствием,
+	возбуждены были.
+
+@@image{"y":-14,"file":"22_st_norman_001.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"22_fa_norman_bad1_0_3_2_2_0_0_0.png","label":"Норман","voiceFile":"norman_0292.mp3","target":"message"}
+	«Ах, да-да. Кстати. ── Твоя жена, та гнилая сука. Смешная история.
+	После смерти родила ребёнка. В газете видел»
+
+@@message{"faceFile":"24_fa_streiff_0_2_3_2_1_0.png","label":"Штрайф","voiceFile":"streiff_0109.mp3","target":"message"}
+	«…… Ку……?! Ты-ы, ма……!!»
+
+@@image{"y":-14,"file":"22_st_norman_002.png","flipX":false,"target":"image1"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"22_fa_norman_bad1_0_4_2_1_0_0_0.png","label":"Норман","voiceFile":"norman_0293.mp3","target":"message"}
+	«Вы, вредители, так размножились в Соединённых Штатах. Своей
+	насекомьей живучестью. Но…… и этому конец. Умри, дерьмо!»
+
+@@soundfade{"time":1000,"volume":0}
+@@se{"id":"Kamae1","volume":1,"file":"SE_Weapon_0043.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_17_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Kamae1"}
+@@message{"target":"message"}
+	Сказав так, Норман дуло направляет.
+	Только притворялся выстрелить было, но,
+	однако, то стало сигналом──.
+
+//;ＳＥ　連続して発砲音
+
+@@se{"id":"Pistol2","volume":1,"file":"SE_Weapon_0034.mp3","ambient":false,"playCount":0}
+@@se{"id":"MachineGun2","volume":0.75,"file":"SE_Weapon_0002.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":50,"preTime":50,"color":-36909876}
+@@wait{"time":250,"force":false}
+@@colorflush{"time":50,"postTime":100,"preTime":100,"color":-36909876}
+@@soundfade{"time":1000,"volume":0,"target":"Pistol2"}
+	Дулы гангстеров разом огонь изрыгли.
+
+@@soundfade{"time":500,"volume":0,"target":"MachineGun2"}
+	Штрейф быстро отреагировал, свой
+	пистолет на Нормана направить попытался,
+	но──.
+
+@@se{"id":"Pistol3","volume":1,"file":"SE_Weapon_0034.mp3","ambient":false,"playCount":0}
+@@se{"id":"Chi_Bisya1","volume":1,"file":"SE_A5_13403.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":50,"systemAreaVisible":false}
+@@wait{"time":50,"force":false}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":50,"systemAreaVisible":false}
+@@se{"id":"Chi_Bisya2","volume":0.7,"file":"SE_ld1_00083.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":50,"systemAreaVisible":false}
+@@wait{"time":50,"force":false}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":50,"systemAreaVisible":false}
+@@se{"id":"Chi_Bisya3","volume":1,"file":"SE_A5_13403.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","flipX":false,"target":"EFF1"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"butubutu.png","reverse":false}
+@@image{"y":-14,"file":"BG10_17_01.png","flipX":false,"target":"back"}
+@@image{"y":-14,"file":"BG00_03_red_and_black_filter.png","flipX":false,"target":"EFF1"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf01_vertical03_blood.png","reverse":false}
+@@soundfade{"time":1000,"volume":0,"target":"Chi_Bisya1"}
+@@soundfade{"time":1500,"volume":0,"target":"Chi_Bisya2"}
+@@soundfade{"time":1000,"volume":0,"target":"Chi_Bisya3"}
+@@soundfade{"time":500,"volume":0,"target":"Pistol3"}
+	Как доска, гвоздями прибитая, тело
+	Штрейфа всё дырами пронизано──.
+
+@@message{"faceFile":"24_fa_streiff_0_1_3_2_1_0.png","label":"Штрайф","voiceFile":"streiff_0110.mp3","target":"message"}
+	«Гу-а-а-а……!»
+
+@@se{"id":"Taoreru1","volume":0.75,"file":"SE_ld1_00083.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":12,"time":250,"x":12}
+@@soundfade{"time":1000,"volume":0,"target":"Taoreru1"}
+	Штрейф, из всех ран кровь фонтанируя, на
+	пол упал.
+
+@@message{"faceFile":"22_fa_norman_bad1_0_3_0_1_0_0_0.png","label":"Норман","voiceFile":"norman_0294.mp3","target":"message"}
+	«…… Фу, жалкое зрелище! Спасибо, господа. Хорошая работа была.
+	Бонус ожидайте, пожалуйста»
+
+@@message{"target":"message"}
+	Грубый смех гангстеров, вокруг звучит──.
+
+// →[as02_luchino_043:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

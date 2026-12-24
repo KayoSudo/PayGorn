@@ -1,0 +1,340 @@
+//シーンID[ divan02_08utopia02 ]
+
+@@image{"file":"BG03_09_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"07_st_walther_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG03_09_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"gatan","volume":1,"file":"SE_Facilities_0002.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"gatan"}
+	ヴァルターはその倉庫の、でかい鉄扉に手をかけて開
+	こうとする。
+	それを、リッカルドのデカイ身体が手伝って、
+
+//;SE:サビかけ鉄扉　スライド式開く
+//;背景:デイバン/ロックフォート港/臭い倉庫/内部
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":false,"id":"door","volume":1,"file":"SE_A5_07207_b.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":1500,"volume":0,"target":"door"}
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+@@image{"file":"BG03_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	その鉄扉が横に滑り、周囲の暗闇よりもさらに黒い、
+	倉庫の中の暗闇が見え……
+	そこから錆とホコリ、古い小便の臭いが漂ってくる。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_4_1_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1164.mp3","target":"message"}
+	「鍵もかかってねえとはな。
+	　デイバンの連中は用心が悪いな、おい」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0150.mp3","target":"message"}
+	「ここを使っていた郵船会社が倒産して……
+	　それからここは、ＣＲ：５が使っていたんです。
+	　表向きは港湾組合ですが――」
+
+@@message{"target":"message"}
+	やつらが――ここを……
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0120.mp3","target":"message"}
+	「思い出しました――
+	　ここは海外からの荷物……欧州や、南米からの不法
+	　移民をしばらく収容していた倉庫です」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0151.mp3","target":"message"}
+	「ぶっちゃけていえば、労働力として家族ぐるみで……
+	　まあ、売りさばいていたんですね」
+
+@@message{"target":"message"}
+	……なるほど。
+	小便とクソ、腐った垢の臭いの理由がわかった。
+	しかしＣＲ：５がそんなシノギをしていたとは。
+
+@@message{"target":"message"}
+	……やはり……。
+	俺はあいつらのことを何も知らなかった――
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0152.mp3","target":"message"}
+	「このシノギも、組の幹部会が逮捕されてからはニュー
+	　ヨークに取られちゃったみたいですが。
+	　……あ、こっちです――」
+
+@@message{"target":"message"}
+	ヴァルターはその広い倉庫の中を進み……
+	――その倉庫には、ところどころに家代わりにされて
+	いた木箱が転がり、ボロ布が打ち捨てられ……
+
+@@message{"target":"message"}
+	何処かから持ち込まれた、壊れた家具が放置され。
+	ゴミと、小便の悪臭がそのままにされていた。
+	その奥に進んだヴァルターは、
+
+//;SE:鉄の扉が動く
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"gata","volume":0.35,"file":"SE_445.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	壁の一角にあった、コンテナの外板を動かそうとして
+	それをガタガタと鳴らし。
+	今度もリッカルドと、テシカガがそれを手伝う。
+
+@@soundfade{"volume":0,"target":"gata"}
+@@se{"playCount":0,"ambient":false,"id":"key","volume":1,"file":"SE_Facilities_0034.mp3"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"door3","volume":0.5,"file":"SE_Facilities_0003.mp3"}
+	その外板がどかされると、そこには――
+	隠されていた、通用口の小さな鉄扉が現れた。
+	ヴァルターはチョッキの下から出した鍵でそれを開き、
+
+@@soundfade{"time":500,"volume":0,"target":"door3"}
+@@soundfade{"time":500,"volume":0,"target":"key"}
+//;SE:ドアが開く　吹き込んでくる風
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":true,"id":"wind","volume":0.2,"file":"SE_A3_01001.mp3"}
+@@image{"file":"07_st_walther_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0153.mp3","target":"message"}
+	「よし……。こっちです」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_0_3_4_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0157.mp3","target":"message"}
+	「おい、そっち海……」
+
+@@message{"target":"message"}
+	このシャバは、どっちに進んでも先は真っ暗だ。
+	その鉄扉の向こう、寒いほどの海風が吹き込んでくる
+	そこは――廃油溜まりのように、真っ黒な海だった。
+
+@@message{"target":"message"}
+	だがヴァルターは扉を出ると、直ぐ目の前にある海の
+	ほうへ数歩。
+	俺が、おい、と声をかけようとしたとき――
+
+//;演出？　ヴァルター立ち絵など、ふっと消える
+@@image{"file":"BG03_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_0_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0158.mp3","target":"message"}
+	「えっ、ちょ」
+
+@@soundfade{"time":1500,"volume":0.4,"target":"wind"}
+//;背景:デイバン/ロックフォート港/海（夜）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":true,"id":"sea","volume":0.2,"file":"SE_Ambient_0079.mp3"}
+@@image{"file":"BG03_08_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf05_circle02.png"}
+	――そこは、倉庫の壁から埠頭がはみ出した通路。
+	倉庫の壁と海の間に、幅１ヤードもないコンクリの通
+	路が……暗闇の向こうに伸びていた。
+
+@@message{"target":"message"}
+	その通路の海側は、海面まで数ヤードはある岸壁だ。
+	だがヴァルターは……
+	ためらうことなく、その暗い通路を左手の方に進む。
+
+@@message{"target":"message"}
+	俺が吹きすさぶ海風に目を細めながらそのあとをつい
+	て進むと――
+	背後に、バクシー、他の野郎どももついてくる靴音。
+
+@@message{"target":"message"}
+	その俺たちを連れたヴァルターは暗いコンクリの通路、
+	倉庫と海の空隙を足早に、進む。
+	そして、チラと振り返って俺がついてくるのを見。
+
+@@message{"faceFile":"07_fa_walther_bad1_0_3_0_2_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0154.mp3","target":"message"}
+	「こっち……です！　この、倉庫……！」
+
+@@message{"target":"message"}
+	ヴァルターは数歩進んで――
+	そして俺の方を振り返って、海風の中で言った。
+	……その俺は。
+
+@@message{"target":"message"}
+	ん？
+	なんだ、こりゃ……
+
+@@message{"target":"message"}
+	自分がいきなり、開けた場所に進み出て――
+	そこに立っているのに気づいていた。
+	目の前には……
+
+@@soundfade{"time":1000,"volume":0,"target":"sea"}
+//;背景:デイバン/ロックフォート港/アジト・ユートピア/外観（夜）
+// ▼BG：画像コマンド
+@@message{"target":"message"}
+	少し開けたコンクリの埠頭……
+	北と、東側は真っ暗な海。
+	そして西と南側は、海よりも黒い倉庫の壁。
+
+@@message{"target":"message"}
+	そんな暗闇に包まれた、その一角のど真ん中には、
+	……世界から取り残されたように、１棟だけぽつん
+	と建っている古びた倉庫の姿が、あった。
+
+@@message{"target":"message"}
+	……どうなってんだ？
+	ムショの壁で仕切られた運動場みたいな埠頭の片隅に、
+	特大の墓石と言った感じで取り残されている――倉庫。
+
+@@message{"target":"message"}
+	呆気にとられている俺の前で。
+	海風の中、ヴァルターが少し誇らしげな声を張り上げ
+	て俺の方を見た。
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_2_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0155.mp3","target":"message"}
+	「ここです、ジャンさん……！　この倉庫なら――」
+
+@@message{"target":"message"}
+	ヤツが手で指しているのは……その孤立した倉庫。
+	暗闇と風に晒されている鉄骨建ての倉庫、だった。
+	――俺の後をついていたバクシーが、
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1165.mp3","target":"message"}
+	「あー。あー、そういうことか。理解した」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_0_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0159.mp3","target":"message"}
+	「おい、ヴァルターこの野郎。
+	　こんなトコ歩いてたら海に落ちん、ぞ……？
+	　な、なんだあこりゃ？」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_3_0_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0121.mp3","target":"message"}
+	「なんだ……？　あれは。
+	　ひとつづきの倉庫の並びじゃ、なかったのか」
+
+@@message{"target":"message"}
+	俺を含め、野郎どもが呆気にとられるまえで。
+
+@@se{"playCount":0,"ambient":true,"id":"walStep","volume":1,"file":"SE_A4_04057.mp3"}
+	ヴァルターは急ぎ足でその倉庫の方へ近寄り、見上げ
+	頑丈そうなその構造、そして通路になっているコンク
+	リの地面を確かめ――
+
+@@soundfade{"time":500,"volume":0,"target":"walStep"}
+//image{"file":"07_st_walther_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+//alphafade{"systemAreaVisible":false,"time":500}
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_2_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0156.mp3","target":"message"}
+	「よし……！　あの時のままだ、いけます」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_4_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0160.mp3","target":"message"}
+	「え？　えっ、え？　おいヴァルター、まさか。
+	　これがお前の言ってた隠れ家……って、
+	　ただの、ロックフォートの倉庫じゃねえか？」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_0_2_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0161.mp3","target":"message"}
+	「こんなところに入ってたら、次の日には港湾組合の
+	　連中に見つかっちまうぜ？」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_4_0_2_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0157.mp3","target":"message"}
+	「見つからないさ！」
+
+@@message{"target":"message"}
+	俺たちを案内するようにして、早足で歩いていた男は
+	笑うようにしてそう言うと――
+	その手を、倉庫の並ぶ倉庫の一角に向け、振った。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_2_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1672.mp3","target":"message"}
+	「こいつは……？　どうなってんだ――」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0158.mp3","target":"message"}
+	「おわかりですか？　そうなんです……！
+	　ここは、在るけど、無い場所なんです」
+
+@@message{"target":"message"}
+	暗闇の中で――
+	俺は、ヴァルターが得意気に見せたその古びた倉庫を
+	見……そして、その周囲の倉庫の並びを、見る。
+
+@@message{"target":"message"}
+	埠頭の一番角、巨大なコンクリのケーキのようなそこ
+	に立ち並ぶ倉庫の群れの、一番海側の角に建つその倉庫。
+	俺はコンクリの上を少し歩いて……
+
+@@message{"target":"message"}
+	違和感の正体に、気づく。
+	この孤立した倉庫は、陸側をほかの倉庫で塞がれている。
+	倉庫の壁、そして……
+
+@@message{"target":"message"}
+	Ｌ字型に、接合された倉庫の壁面が埠頭の端と別の端
+	を囲んで――その空隙の中に、外界から切り離された
+	埠頭の片隅に、この孤独な倉庫は存在していた。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_0_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1166.mp3","target":"message"}
+	「積み木遊びでミスって、そのまんま、ってやつか」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1673.mp3","target":"message"}
+	「……ハナシが見えねえな」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0159.mp3","target":"message"}
+	「ここだと、風が強いですから。
+	　あの倉庫の中へ、ジャンさん――」
+
+@@soundfade{"time":1000,"volume":0,"target":"wind"}
+//;SE:足音たくさん
+//;画面演出　いったん黒画面へ
+//;SE:大きな扉開き
+//;背景:デイバン/ロックフォート港/アジト・ユートピア/内部（初期状態、夜、消灯）
+
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":1,"file":"SE_A5_07205.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical03_hrz.png"}
+@@image{"file":"BG03_07_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":1500,"volume":0,"target":"door2"}
+@@soundfade{"volume":0,"time":2500}
+	ヴァルターは、その奇妙な倉庫の鉄扉を開くと――
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0160.mp3","target":"message"}
+	「みんな、入って。扉を閉めてください」
+
+@@se{"playCount":0,"ambient":false,"id":"close","volume":1,"file":"SE_A5_07206.mp3"}
+@@image{"file":"BG03_07_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":1500,"volume":0,"target":"close"}
+	少し迷ってから、壁のどこかにあったスイッチを探り
+	あてたヴァルターは、照明をつける。
+	高い天井にあるいくつもの電球がパアッと輝き、
+
+@@soundfade{"volume":0,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"switch","volume":1,"file":"SE_Facilities_0012.mp3"}
+//;背景:デイバン/ロックフォート港/アジト・ユートピア/内部（初期状態、夜、照明）
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":500,"volume":0,"target":"switch"}
+//sound{"volume":0,"file":"BGM_bad16.mp3"}
+//soundfade{"volume":1,"time":1500}
+@@wait{"force":false,"time":750}
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1167.mp3","target":"message"}
+	「ホウ。いいじゃねえか、こっちは臭くねえな」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_0_3_4_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0162.mp3","target":"message"}
+	「なんだここ……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_1_0_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0122.mp3","target":"message"}
+	「うわさに聞いたことはあったが……ここか」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1674.mp3","target":"message"}
+	「さあて。
+	　リップ・ヴァン・ウィンクル気分のところで、種明
+	　かしをしてもらうか」
+
+@@image{"file":"07_st_walther_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_1_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0161.mp3","target":"message"}
+	「すみません、僕もここに来るのが１年ぶりで――
+	　でもよかった、誰も使っていないです。
+	　ここなら……」
+
+@@message{"target":"message"}
+	ヴァルターはホッとした顔で――
+	この倉庫のなぞ、というか、こんな有様で放置されて
+	いる原因を俺たちに話した。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+@@sestop{}
+//;ちょいと間
+// →[divan02_08utopia03:]

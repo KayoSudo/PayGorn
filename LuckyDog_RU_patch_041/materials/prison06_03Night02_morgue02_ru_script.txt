@@ -1,0 +1,215 @@
+//シーンID[ prison06_03Night02_morgue02 ]
+@@layervisible{"visible":false,"id":"message"}
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__prison06_03Night02_morgue02_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+
+//;SE:ゴソ、ゴソ（服ずれ、みじろぎ
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"target":"EFF2","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_01_black_filter.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	…Смахиваю муху,
+	что вцепилась в шею,
+	не думая.
+
+@@message{"target":"message"}
+	И от этого движения…
+	под животом сдвинулось
+	и двинулось
+
+@@message{"target":"message"}
+	что-то твёрдое.
+
+@@soundfade{"time":500,"volume":0,"target":"Item_Move01"}
+	Что это за твёрдое —
+	не понять. Я, присев,
+	шевелюсь… и оно
+
+@@message{"target":"message"}
+	выпадает из-под
+	одежды, из щели
+	в ткани…
+
+@@message{"target":"message"}
+	Небольшое, с бутылёк, —
+	…я вожу ногами…
+	и пытаюсь сдвинуть
+
+@@message{"target":"message"}
+	его туда, где
+	не мешает,
+	свернувшись,
+
+@@soundfade{"time":500,"volume":0,"target":"AMB_Fly01"}
+//;SE:カチ　スイッチオン
+//;演出　閃光描写　～服の下の懐中電灯
+
+@@se{"playCount":0,"ambient":false,"id":"Switch01","volume":1,"file":"SE_Facilities_0011.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"moonmask_inv.png"}
+@@soundfade{"time":1000,"volume":0,"target":"Switch01"}
+	 — !?
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Jump01","volume":0.8,"file":"SE_B3_03119.mp3"}
+//;画面演出　光に目が慣れ、ぼんやり
+@@message{"target":"message"}
+	Я вскакиваю
+	от неожиданности —
+	с непонятным криком
+
+@@message{"target":"message"}
+	встаю и отступаю
+	от того, что вспыхнуло.
+
+@@soundfade{"time":500,"volume":0,"target":"Gian_Jump01"}
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"target":"EFF2","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_02_yellow_filter.png"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Это было —
+
+//;SE:ゴトン　（懐中電灯、落ちる
+//;演出　ライト、落下、ころがる
+//;↓ライトの光で、後半、我に返り始めます
+
+@@se{"playCount":0,"ambient":false,"id":"Light_Down01","volume":1,"file":"SE_Action_0031.mp3"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf03_slant02_rt.png"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF2"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+	 — ч……
+
+@@message{"target":"message"}
+	На бетон упало что-то.
+	От него что-то вырвалось
+	и брызнуло.
+
+@@message{"target":"message"}
+	Это что-то — сильнее
+	и ярче вони
+	и насекомых…
+
+@@soundfade{"time":1000,"volume":0,"target":"Light_Down01"}
+	Слепящее, ударило
+	мне в глаза.
+	Слепящий свет прошёл
+
+@@message{"target":"message"}
+	от глаз до самого
+	мозга. И — не погас.
+
+@@message{"target":"message"}
+	Я вздрагиваю — тело
+	двигается привычно,
+	быстрее любого слабого
+
+@@message{"target":"message"}
+	зверя, — бросаюсь
+	к свету и хватаю.
+
+//;SE:カタリ
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_Move01","volume":1,"file":"SE_LF_0013.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Gian_Move01"}
+	Твёрдость и вес
+	предмета в руке —
+
+@@message{"target":"message"}
+	Это ощущение, как тот
+	свет, сильное, острое
+	и твёрдое, — пронзает
+
+@@message{"target":"message"}
+	руку, мышцы и кости,
+	нервы, и пробивает
+	голову.
+
+//;SE:カチャ　スイッチオフ
+//;演出　画面真っ黒なれど……
+//;※＠～　さっきと違い、背景輪郭見える暗さ、など
+
+@@se{"playCount":0,"ambient":false,"id":"Switch02","volume":1,"file":"SE_Facilities_0011.mp3"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"target":"EFF2","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_01_black_filter.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	Я… у фонарика
+	выключаю кнопку.
+	Вмиг вокруг возвращается
+
+@@message{"target":"message"}
+	темнота, полная
+	липкой вони,
+
+@@soundfade{"time":250,"volume":0,"target":"Switch02"}
+	…но —
+	…я двигаю суженными
+	от насекомых глазами.
+
+@@message{"target":"message"}
+	Что двигалось
+	при свете —
+
+@@se{"playCount":0,"ambient":false,"id":"Fly03","volume":0,"file":"SE_A1_06108.mp3"}
+@@soundfade{"time":1000,"volume":0.15,"target":"Fly03"}
+@@image{"file":"BG01_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.75,"y":-14,"flipX":false,"file":"BG00_01_black_filter.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@message{"target":"message"}
+	…………хорошо, я один.
+	…Снаружи этой
+	мертвецкой никто,
+
+@@message{"target":"message"}
+	кажется, не заметил.
+
+@@message{"target":"message"}
+	Слышно только пир мух
+	и их любовные игрища,
+	шум крыльев.
+
+@@message{"target":"message"}
+	Трупы, конечно,
+	не движутся
+	и не замечают.
+
+@@message{"target":"message"}
+	Я… за тот миг.
+	В свете упавшего
+	и случайно включившегося
+
+@@message{"target":"message"}
+	фонарика я заново
+	рисую в голове
+	расположение этой норы.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf04_cylindrical02_vrt.png"}
+	Спиной к закрытой двери,
+	телом как стеной,
+	чтобы не пробивался свет,
+
+@@message{"target":"message"}
+	свернувшись, — прикрыв
+	глаза, чтобы не болели,
+	снова нажимаю.
+
+@@soundfade{"time":1000,"volume":0,"target":"Fly03"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1500}
+@@sestop{}
+// →[prison06_03Night02_morgue03:]
+// END

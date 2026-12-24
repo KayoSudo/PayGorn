@@ -1,0 +1,106 @@
+//回想パート
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_17.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽
+//;bad_ev043
+//;SE:ジュウ　肉が焼ける
+@@image{"file":"bad_ev042_rockwell06_01casablanca02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@se{"playCount":0,"ambient":false,"id":"ju2","volume":0,"file":"SE_A5_09278.mp3"}
+@@soundfade{"time":500,"volume":0.45,"target":"ju2"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"ju2"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@message{"label":"ジャン","voiceFile":"gian_1170.mp3","target":"message"}
+	「……ッ！　ん、ぐ……」
+
+@@message{"target":"message"}
+	……予想以上、だった。思わず、うめき声が漏れる。
+	……焼けるような痛み、と言うのはこいつのことだ。
+	……切っ先が刺さっただけで、目の前がチカチカする。
+
+//;SE:ジリジリ　肉が焼ける
+@@message{"label":"バクシー","voiceFile":"baxy_0788.mp3","target":"message"}
+	「……っ、と――」
+
+@@message{"target":"message"}
+	……目の前が真っ白になって、そして真っ黒になる。
+	……痛え。焼けて、えぐられる……激痛。
+	……バクシーの手、切っ先はゆっくり、動き――
+
+@@message{"target":"message"}
+	……クッソ、汗じゃなくて涙が出る……！
+	……しかも、くそ――
+	……さすがに、ちんこが縮んで、毛の間に隠れる。
+
+@@message{"label":"ジャン","voiceFile":"gian_1171.mp3","target":"message"}
+	「……キク、な……！　こいつは……」
+
+@@message{"label":"バクシー","voiceFile":"baxy_0789.mp3","target":"message"}
+	「……だろ。よし――」
+
+@@message{"target":"message"}
+	……いったん、焼けた切っ先が離れる。
+	……終わった――違う、ファンクーロ……！
+	……Ｇ、が終わっただけだ。
+
+@@message{"target":"message"}
+	バクシーはもう一度、ロウソクでナイフを炙り。
+	ススと炎で焼いた切っ先を――
+	もう一度、俺の下腹に突き刺す。
+
+//;SE:ジュウウ　焼ける肉
+@@se{"playCount":0,"ambient":false,"id":"ju3","volume":0.55,"file":"SE_A5_09271.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"ju3"}
+@@message{"label":"ジャン","voiceFile":"gian_1172.mp3","target":"message"}
+	「く、あ……！　ッ、フウぅ……」
+
+@@message{"target":"message"}
+	……俺の下腹は、Ｇの焼け跡からにじみ出した血で
+	汚れ、そこに――
+	今度は、切り裂いた線、そして弓型の傷で、Ｄが……
+
+//;SE:ジリジリ
+
+@@message{"target":"message"}
+	焼けた刃でえぐられ、そして――
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+@@wait{"force":false,"time":1500}
+@@image{"file":"BG02_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"02_fa_baxy_bad2_3_1_6_2_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0790.mp3","target":"message"}
+	「……。フゥー…………」
+
+@@message{"target":"message"}
+	バクシーの、熱いため息のような声とともに、
+	その切っ先はやっと俺から離れた。
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

@@ -1,0 +1,280 @@
+//シーンID[ divan02_01rockfort05 ]
+
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+@@image{"file":"BG03_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;SE:ひっくり返るテーブル、飛び散る食器など
+//;演出　ざわめき　悲鳴入り
+@@soundfade{"volume":0,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"table","volume":1,"file":"SE_A5_07219_short.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@se{"playCount":0,"ambient":false,"id":"glass","volume":1,"file":"SE_A6_04130.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"shoki","volume":1,"file":"SE_Kitchen_0025.mp3"}
+@@wait{"force":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"glass2","volume":1,"file":"SE_A6_04130.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"","label":"Хозяйка забегаловки","voiceFile":"","target":"message"}
+	«А……! А-а, мой магазин……!»
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_1_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0970.mp3","target":"message"}
+	«О»
+
+@@soundfade{"volume":0,"target":"close"}
+@@soundfade{"volume":0,"target":"table"}
+@@soundfade{"volume":0,"target":"shoki"}
+@@soundfade{"volume":0,"target":"glass"}
+@@soundfade{"volume":0,"target":"glass2"}
+	…………
+
+@@message{"target":"message"}
+	В том ряду забегаловок, где едим мы——
+	раздался ужасный звук, и поверх него
+	легли ругань и крики.
+
+@@sound{"volume":1,"file":"BGM_bad22.mp3"}
+@@message{"faceFile":"","label":"Шпана 1","voiceFile":"","target":"message"}
+	«Грязными руками…… не трогай, бабка!»
+
+//;SE:蹴飛ばす
+@@se{"playCount":0,"ambient":false,"id":"kick","volume":1,"file":"SE_A5_04108.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Хозяйка забегаловки","voiceFile":"","target":"message"}
+	«По…… Пожалуйста остановитесь, ради
+	бога……!»
+
+@@message{"faceFile":"","label":"Шпана 2","voiceFile":"","target":"message"}
+	«Тогда! Деньги плати, что положено!»
+
+//;SE:金物を蹴飛ばす
+
+@@soundfade{"volume":0,"target":"kick"}
+@@se{"playCount":0,"ambient":false,"id":"kick2","volume":0.95,"file":"SE_A5_04108.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"nabe2","volume":1,"file":"SE_Vehicle_0025.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"nabe","volume":1,"file":"SE_A5_04118.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"nabe2"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@se{"playCount":0,"ambient":false,"id":"sicyu","volume":0.6,"file":"SE_Water_0001.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"sicyu"}
+	Звук опрокинутого котла с содержимым или
+	чего-то. Звук пинка по корзине или
+	чему-то, громкий до визга. И……
+
+@@message{"target":"message"}
+	неприятный, ужасный акцент английский.
+
+@@message{"target":"message"}
+	……Ваффанкуло
+
+@@soundfade{"volume":0,"target":"kick2"}
+@@soundfade{"volume":0,"target":"nabe"}
+	——К городу по имени Чикаго у меня ни
+	ненависти, ни зависти. Но…… этот
+	чикагский акцент. Слушая его……
+
+@@message{"target":"message"}
+	раздражает.
+
+@@message{"target":"message"}
+	В Роквелле наслушался вдоволь, и тон, на
+	котором убивали друг друга. И—— в
+	Дайване этот акцент слышать, опять
+
+@@message{"target":"message"}
+	особенное было.
+
+//;SE:木箱をずらす　周囲の喧騒、喧嘩
+
+@@se{"playCount":0,"ambient":false,"id":"box","volume":1,"file":"SE_School_0010.mp3"}
+	Когда я передвинул деревянный ящик и
+	задвинул задницу—— тот шум, ровно в двух
+	местах от нас забегаловка перед ней
+
+@@message{"target":"message"}
+	происходящее зрелище источник звука,
+	понятно стало.
+
+@@message{"target":"message"}
+	Жареное и паста или что-то забегаловка,
+	наверное. Из опрокинутого котла бульон
+	брызжет там, жареное и паста рассыпаны и
+
+@@message{"target":"message"}
+	топчутся.
+
+@@soundfade{"volume":0,"target":"box"}
+@@message{"faceFile":"","label":"Хозяйка забегаловки","voiceFile":"","target":"message"}
+	«Деньги, если надо……! На прошлой неделе
+	ведь только что платили! У нас уже и на
+	закупку денег——»
+
+@@message{"faceFile":"","label":"Шпана 1","voiceFile":"","target":"message"}
+	«Тогда, те деньги на закупку давай,
+	бабка».
+
+@@message{"faceFile":"","label":"Шпана 2","voiceFile":"","target":"message"}
+	«Этот итальянский тип, который такую
+	вонючую еду продаёт! Кто, по-твоему, даёт
+	тебе возможность торговать, а?»
+
+@@message{"target":"message"}
+	……Оба — чикагские юнцы. Оба — в
+	костюмах, выглядящих как чужая ношеная
+	одежда, не по размеру…… ещё с остатками
+
+@@message{"target":"message"}
+	прыщей, шпана.
+
+@@message{"target":"message"}
+	…………
+
+//;内心ニヤニヤ。ジャンが我慢するわけない。わくわく
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_0_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0971.mp3","target":"message"}
+	«Нфу-у. Спасибо за угощение было. — Не ешь, что ли, Джан. Остынет
+	же».
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_3_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1360.mp3","target":"message"}
+	«……Знаю».
+
+@@message{"target":"message"}
+	На рынке, на улице забегаловок, может,
+	обычное зрелище. Но…… в известном мне
+	Дайване — невозможное зрелище.
+
+@@message{"target":"message"}
+	Даже если бы было, через три минуты
+	после того, как те идиоты начали
+	хорохориться, получив известие, местный
+
+@@message{"target":"message"}
+	ответственный CR:5 с молодёжью пришёл
+	бы——
+
+@@message{"target":"message"}
+	Идиоты остаток жизни в сожалении
+	проводить будут…… должно было быть, но.
+	——В этом месте…………
+
+@@message{"target":"message"}
+	Признаков того, что местные бандиты
+	поспешат сюда. Чужих шпанят,
+	вымогающих мальчишек пытающийся
+
+@@message{"target":"message"}
+	урезонить тип, ничего не было——
+
+@@se{"playCount":0,"ambient":false,"id":"table2","volume":0.4,"file":"SE_A5_07219.mp3"}
+	Шпана, этого места правящим тираном
+	остаётся. Пока так делают—— в других
+	забегаловках тоже звуки ломаемых вещей
+
+@@message{"target":"message"}
+	эхом отдаются.
+
+@@message{"faceFile":"","label":"Хозяин забегаловки","voiceFile":"","target":"message"}
+	«А, а-а. Беда……»
+
+@@message{"target":"message"}
+	Хозяин забегаловки, где ели мы, дядька.
+	Этот шум услышав, бледнея—— горшок с
+	мелочью обняв, забегаловку покинул.
+
+@@soundfade{"volume":0,"target":"table2"}
+	Мне, попытавшемуся позвать «эй», даже не
+	заметив……
+
+@@message{"faceFile":"","label":"Хозяин забегаловки","voiceFile":"","target":"message"}
+	«Прости, ты…… вы, как хотите ешьте……!»
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"step","volume":1,"file":"SE_S181-43.mp3"}
+@@soundfade{"time":2000,"volume":0,"target":"step"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	Дядька, видя всё своё состояние, выручку
+	взяв. Наверное, после жизни самым
+	важным будет, эту забегаловку бросив в
+
+@@message{"target":"message"}
+	толпу убежал.
+
+@@message{"target":"message"}
+	Мы с Бакши, в безлюдной забегаловке——
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_4_4_3_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0972.mp3","target":"message"}
+	«……. Ах. У дядьки сдачи, не получил я. Чёрт, какое время».
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_5_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1361.mp3","target":"message"}
+	«Пять центов примерно отпусти……»
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_3_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0973.mp3","target":"message"}
+	«Шесть центов. Это были наши все сбережения——»
+
+@@message{"target":"message"}
+	……Резко, в мою ноздрю бензин ударил.
+	——Плохо. Когда я поднял лицо,
+
+@@soundfade{"time":500,"volume":0,"target":"step"}
+@@message{"faceFile":"","label":"Шпана 3","voiceFile":"","target":"message"}
+	«Что будет, если денег не заплатишь……
+	смотри-ка～»
+
+@@message{"faceFile":"","label":"Хозяйка забегаловки","voiceFile":"","target":"message"}
+	«Прекрати…… Прекратите! ……А-а!»
+
+@@message{"target":"message"}
+	Шпана, болтавшая ржавую цепь, тётку,
+	вцепившуюся, пнула, и—— ещё одна была,
+	другая шпана.
+
+@@message{"target":"message"}
+	Толстяк с бритой головой, небрежно одетый
+	в рубашку, шпана, бутылку державшая,
+	содержимое в ту тётку забегаловку
+
+@@message{"target":"message"}
+	выплеснула, и туда—— зажжённую спичку,
+	бросила.
+
+@@sestop{}
+//;SE:ガソリン発火　火災
+@@se{"playCount":0,"ambient":false,"id":"fire","volume":1,"file":"SE_Ambient_0037.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"fire2","volume":0.2,"file":"SE_B9_18300.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@image{"file":"BG03_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@message{"faceFile":"","label":"Хозяйка забегаловки","voiceFile":"","target":"message"}
+	«А-а……! А-а, магазин……»
+
+@@message{"faceFile":"","label":"Шпана 3","voiceFile":"","target":"message"}
+	«Грязный мусор продезинфицировал я,
+	хе-хе!»
+
+@@message{"target":"message"}
+	Тёткина забегаловка, сначала чёрный дым
+	поднимая—— и затем, как гигантский
+	костёр, пламя поднимает. ……Окружающие
+
+@@message{"target":"message"}
+	мужчины, издалека лишь смотрят.
+
+@@message{"target":"message"}
+	Чем мы, более настоятельно, всё состояние
+	потерявшей тётки отчаянные рыдания
+	звучат среди…… та шпана голос подняла и
+
+@@message{"target":"message"}
+	вопит.
+
+@@message{"faceFile":"","label":"Шпана 1","voiceFile":"","target":"message"}
+	«Слушайте, вы! Чёртовы бедняки!»
+
+@@message{"faceFile":"","label":"Шпана 1","voiceFile":"","target":"message"}
+	«Этим районом управляет наша банда!
+	Чикагская банда «Барракуда»! Что если нас
+	разозлить—— Ха-ха!!»
+
+// →[divan02_01rockfort06:]
+@@soundfade{"volume":0,"target":"fire"}
+@@soundfade{"time":1000,"volume":0,"target":"fire2"}
+// END

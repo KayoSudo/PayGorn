@@ -1,0 +1,180 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽bad_ev046
+//;↓このシーンから、演説風モードでおねがいいたします
+@@image{"file":"bad_ev046_divan02_01rockfort08.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@sound{"volume":1,"file":"BGM_bad08.mp3"}
+@@message{"label":"Джан","voiceFile":"gian_1381.mp3","target":"message"}
+	«——Бонджорно, синьор, синьора! Чуток пошуметь дам, дайванские
+	господа. Эй, вы……»
+
+@@message{"label":"Джан","voiceFile":"gian_1382.mp3","target":"message"}
+	«Сейчас, какое настроение? Чужих бандитов позором, как хочется
+	делайся!»
+
+@@message{"target":"message"}
+	На мой голос, рявкнувшей той итальянского
+	и английского смеси на, издалека
+	окруживших типы круг…… слегка,
+
+@@message{"target":"message"}
+	зашевелилось, видно было.
+
+@@message{"target":"message"}
+	Я продолжаю.
+
+@@message{"label":"Джан","voiceFile":"gian_1383.mp3","target":"message"}
+	«Перед дерьмовыми шпанами голову опустив идти -- какое это
+	настроение? Им пот и кровь капая заработанные деньги выдирая в
+	лицо плевать -- какое это настроение?»
+
+@@message{"faceFile":"","label":"Толпа","voiceFile":"","target":"message"}
+	«――…………»
+
+//;SE:ざわざわ　ざわめき　少し不穏にボリュームチョイあげ
+@@se{"playCount":0,"ambient":true,"id":"zawa","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1000,"volume":0.6,"target":"zawa"}
+@@message{"label":"Джан","voiceFile":"gian_1384.mp3","target":"message"}
+	«Ну, вы сникшие это нечего не поделаешь. ——Но. Ваши отцы,
+	матери как были?»
+
+@@message{"label":"Джан","voiceFile":"gian_1385.mp3","target":"message"}
+	«Ваши деды, как были!? Бандитам голову опустив вымогательству
+	подвергались ли? ——Не так, да? Не так ведь»
+
+//;SE:ざわざわ　罵声がまじりだす
+@@message{"label":"Джан","voiceFile":"gian_1386.mp3","target":"message"}
+	«Известная мне Дайван—— гораздо гордости высокой и, история есть
+	и, носовой хрящ не сломленный жёсткий город должен был быть, да.
+	Эй, эй. Эй?»
+
+@@message{"faceFile":"","label":"Толпа","voiceFile":"","target":"message"}
+	«…………!»
+
+@@se{"playCount":0,"ambient":false,"id":"bato","volume":0.45,"file":"SE_Ambient_0087.mp3"}
+	——Сначала, призраками как будто
+	молчаливые типы. Постепенно……
+	зашевелились начали. Мне ругань тоже
+
+@@message{"target":"message"}
+	летать начала. ……Хорошо.
+
+@@message{"label":"Джан","voiceFile":"gian_1387.mp3","target":"message"}
+	«Ой-ой, сначала сказать следовало было, да-а. Я—— Джанкарло тут!
+	Этот город, Дайван разгромить пришёл я……!»
+
+//;SE:ざわめきボリュームアップ
+
+@@message{"target":"message"}
+	Я там до рявкнув после—— один вздох,
+	подумал. В этом городе подручных собирать
+	если наших организация……
+
+@@message{"target":"message"}
+	В Роквелле GD если—— неудобно было. То
+	если я тоже, чужак бандит есть. Я вокруг,
+	собравшихся типов смотря пока……
+
+@@message{"label":"Бакши","voiceFile":"baxy_0989.mp3","target":"message"}
+	«……М-м?»
+
+@@message{"target":"message"}
+	В этой сцене боку в, безразлично нос
+	ковырявшего Бакши на мои глаза
+	остановились.
+
+@@message{"target":"message"}
+	——Зеркало смотря вставив, порядок
+	ошибчатый татуировка…… DG.
+
+@@message{"target":"message"}
+	Я, следующий один вздох в всё решил уже.
+
+@@message{"label":"Джан","voiceFile":"gian_1388.mp3","target":"message"}
+	«Мы—— Dog Grave……!! Собачьей могилы банда, Джанкарло тут!!
+	Бэд Дог Джанкарло, запомните!»
+
+@@message{"label":"Бакши","voiceFile":"baxy_0990.mp3","target":"message"}
+	«О-о. Новая команда образование, серьёзно, а-а»
+
+@@message{"label":"Джан","voiceFile":"gian_1389.mp3","target":"message"}
+	«Мы, этот Дайван разгромим……! Города изнанке в вашей крови
+	сосать и робеть, мафию и чужих бандитов вместе с тобой, да!!»
+
+@@message{"target":"message"}
+	Когда я там до рявкнув, один такт
+	пропустив—— собравшихся типов круг,
+	камень убрали насекомые как будто
+
+@@message{"target":"message"}
+	зашевелился, и вдруг гневный голос и крик
+	поднялись начали.
+
+@@message{"target":"message"}
+	Из него, отчаянная ругань на меня
+	прилетает.
+
+@@message{"faceFile":"","label":"Безработный 1","voiceFile":"","target":"message"}
+	«А-а-а, ты……! Только что с—— сможешь ли,
+	такое……»
+
+@@message{"label":"Джан","voiceFile":"gian_1390.mp3","target":"message"}
+	«А-а, смогу, да. Просто. ——Если хочешь…… ты тоже малость
+	вовлечься не хочешь ли, зарабатывать дам, да?»
+
+@@message{"faceFile":"","label":"Безработный 1","voiceFile":"","target":"message"}
+	«Хи-и……»
+
+@@message{"label":"Джан","voiceFile":"gian_1391.mp3","target":"message"}
+	«Что случилось? Что случилось, что случилось? Зарабатывать кто
+	хочет? Жизнь в ставку с риском заработать кто хочет?!»
+
+@@message{"label":"Джан","voiceFile":"gian_1392.mp3","target":"message"}
+	«Наших товарищами стать кто хочет?! С нами вместе чёртовых
+	бандитов раздавить и в реку Дайван вбросить, раков обед сделать кто
+	хочет?!»
+
+@@message{"label":"Джан","voiceFile":"gian_1393.mp3","target":"message"}
+	«Гербовые зазнавшиеся бандиты раздавив—— вместо них
+	мужчинами стать кто хочет? Перед смертью один приработок сделать
+	отбросы есть? Нет ли?»
+
+@@soundfade{"time":1000,"volume":0,"target":"bato"}
+@@soundfade{"time":1000,"volume":1,"target":"zawa"}
+//;SE:群衆ざわめき　ヒートアップ
+
+@@se{"playCount":0,"ambient":false,"id":"bato2","volume":0.8,"file":"SE_Ambient_0087.mp3"}
+	Довольно, шум раскрутился пришёл.
+	——Подстрекай если, ещё сядут. Дайван
+	яички полностью не увяли, что ли.
+
+@@soundfade{"time":1000,"volume":0,"target":"bato2"}
+@@soundfade{"time":1000,"volume":0,"target":"zawa"}
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

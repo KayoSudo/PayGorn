@@ -1,0 +1,95 @@
+//シーンID[ as02_luchino_037 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;※……申し訳ありません……。
+//;　この辺りの反撃のシーン、構成ですが、全体のボリュームの尺などで調整して、
+//;　追加、あるいはカットの方向を決めたいと思います……。
+//;この辺に入れる前提のＨシーンです。
+@@sound{"file":"BGM_bad17.mp3","volume":1}
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	После госпожи Штрейф, в городе Дайване
+	нападения несколько домов подряд
+	происходили.
+
+@@message{"target":"message"}
+	Помимо обычных магазинов, дома
+	руководящего состава CR:5 тоже стали
+	мишенями. Хоть погибших и раненых не
+
+@@message{"target":"message"}
+	вышло и это несчастье в счастье,
+	напряжение граждан и CR:5 только
+	растёт──.
+
+@@message{"target":"message"}
+	Газеты тоже, против притекающих извне
+	гангстеров страх и гнев показав, статьи
+	писали без остановки.
+
+@@message{"target":"message"}
+	Сейчас, к счастью, то копьё не на CR:5
+	направлено, не направлять меры
+	принимаем. ── Но, что будет дальше, не
+
+@@message{"target":"message"}
+	понималось…….
+
+@@image{"y":-14,"file":"BG50_01_03.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@wait{"time":250,"force":false}
+@@image{"y":-14,"file":"BG50_01_04.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+//;車
+
+@@message{"target":"message"}
+	То было, наш с Лукино, третий раз допроса
+	на обратном пути.
+
+@@image{"file":"BG03_28_03.png","flipX":false,"target":"back","y":-14}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	После допроса, перешедшего за полночь, в
+	такое время машина в пробку застряла.
+
+@@message{"faceFile":"04_fa_luchino_1_1_1_0_0.png","label":"Лукино","voiceFile":"luchino_0687.mp3","target":"message"}
+	«Что? Дорога странно забита»
+
+@@message{"faceFile":"","label":"Шофёр","voiceFile":"","target":"message"}
+	«Работы впереди, похоже, до ночи не
+	закончили…… Простите, объеду. До штаба
+	может занять время»
+
+@@message{"faceFile":"04_fa_luchino_4_1_0_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0688.mp3","target":"message"}
+	«Вот как. …… Нет, на следующем перекрёстке направо. К отелю
+	„Дайван“──»
+
+@@message{"faceFile":"01_fa_gian_2_1_3_2_0_0_0.png","label":"Джан","voiceFile":"gian_3632.mp3","target":"message"}
+	«Э?»
+
+@@message{"faceFile":"04_fa_luchino_2_1_4_2_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0689.mp3","target":"message"}
+	«В ресторане поедим. А так без еды останемся»
+
+@@message{"faceFile":"04_fa_luchino_2_1_4_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0690.mp3","target":"message"}
+	«И── пока мы едим, в штаб сообщи, что там же переночуем. Завтра
+	утром сменную одежду. …… И капо тоже»
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3633.mp3","target":"message"}
+	«…………»
+
+@@message{"faceFile":"","label":"Шофёр","voiceFile":"","target":"message"}
+	«── Понял»
+
+@@se{"id":"car_50","volume":1,"file":"SE_Ambient_0051.mp3","ambient":false,"playCount":0}
+	Кадиллак плавно повернул направо.
+
+// →[as02_luchino_038:]
+@@soundfade{"time":500,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf02_horizontal01.png","reverse":false}
+@@soundfade{"target":"car_50","volume":0}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

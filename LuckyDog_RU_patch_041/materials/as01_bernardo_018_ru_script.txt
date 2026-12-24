@@ -1,0 +1,161 @@
+//シーンID[ as01_bernardo_018 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;エレベーター
+
+@@se{"playCount":0,"ambient":false,"id":"Elevator_Close","volume":0.6,"file":"SE_ld1_00185.mp3"}
+@@image{"file":"BG10_13_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	Дверь закрылась — и мы в замкнутой
+	камере. Тесное пространство на двоих.
+
+@@soundfade{"time":500,"volume":0,"target":"Elevator_Close"}
+	Опять начнёт приставать? — чуть напрягся
+	я. Но Бернардо…
+
+@@se{"playCount":0,"ambient":false,"id":"Ber_Wear","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@message{"target":"message"}
+	Не нажав кнопку лифта, он посмотрел
+	вверх, закрыл глаза и — бух — упёрся в
+	стену.
+
+@@soundfade{"time":500,"volume":0,"target":"Ber_Wear"}
+@@sound{"volume":0,"file":"BGM_gt17.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"03_st_bernardo_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"03_fa_bernardo_2_1_1_3_2_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0549.mp3","target":"message"}
+	«— Спасибо. Ты выручаешь, Джан.»
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_3008.mp3","target":"message"}
+	«Что сталось…»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_0_2_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0550.mp3","target":"message"}
+	«Думаю о том, что впереди начнётся тяжёлое и муторное время, — и
+	всерьёз… я рад, что ты рядом…»
+
+@@message{"faceFile":"01_fa_gian_1_1_0_1_1_0_0.png","label":"Джан","voiceFile":"gian_3009.mp3","target":"message"}
+	«Вот как…»
+
+@@message{"faceFile":"03_fa_bernardo_4_1_2_2_2_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0551.mp3","target":"message"}
+	«Если бы тебя не было… даже представить страшно — волосы
+	выпадут.»
+
+@@message{"faceFile":"01_fa_gian_1_1_1_1_1_0_0.png","label":"Джан","voiceFile":"gian_3010.mp3","target":"message"}
+	«Это да, беда —»
+
+@@message{"target":"message"}
+	Бернардо грустно улыбнулся и
+	спросительно смотрел.
+
+@@image{"file":"03_st_bernardo_after_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0552.mp3","target":"message"}
+	«…Ты всё ещё веришь мне?»
+
+@@message{"target":"message"}
+	— Что ты опять заводишь одно и то же.
+
+@@message{"faceFile":"01_fa_gian_1_1_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_3011.mp3","target":"message"}
+	«Ещё спрашиваешь. …Настойчивость свою и нудность оставь только
+	для постели.»
+
+@@image{"file":"03_st_bernardo_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"03_fa_bernardo_2_1_1_5_2_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0553.mp3","target":"message"}
+	«Нудный?.. Это жестоко. Я стараюсь от души…»
+
+@@message{"target":"message"}
+	Бернардо улыбнулся как обычно и, словно
+	вспомнив, нажал кнопку этажа.
+
+//;ＳＥ　エレベーターの動作音
+
+@@se{"playCount":0,"ambient":true,"id":"Elevator_Move","volume":0,"file":"SE_Facilities_0008_a.mp3"}
+@@soundfade{"time":500,"volume":0.3,"target":"Elevator_Move"}
+//▼move繰り返しのほうが繋ぎ目の目立たない揺れができる
+@@effect{"wait":false,"patterns":[{"time":100,"params":{"$y":5,"$x":0},"pattern":"move"},{"time":100,"params":{"$y":-5,"$x":0},"pattern":"move"},{"time":100,"params":{"$y":5,"$x":0},"pattern":"move"},{"time":100,"params":{"$y":-5,"$x":0},"pattern":"move"}],"id":"UC_MoveY_Loop","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@message{"target":"message"}
+	Ящик запертой комнаты дрогнул и тронулся
+	—
+
+@@effectcommand{"command":"commandStop","id":"UC_MoveY_Loop"}
+@@message{"faceFile":"01_fa_gian_1_1_10_0_3_0_0.png","label":"Джан","voiceFile":"gian_3012.mp3","target":"message"}
+	«…Заткнись. Всё равно в ближайшее время эротикой заняться не
+	получится — грей свои фантазии в одиночку.»
+
+@@message{"faceFile":"03_fa_bernardo_3_1_3_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0554.mp3","target":"message"}
+	«Принято. Буду томить на медленном.»
+
+@@message{"target":"message"}
+	Ах, страшно представить постель после
+	того, как всё закончится… Что он со мной
+	сделает…
+
+@@message{"faceFile":"01_fa_gian_1_1_7_1_2_0_0.png","label":"Джан","voiceFile":"gian_3013.mp3","target":"message"}
+	Дурак…
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_0_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0555.mp3","target":"message"}
+	Ф-ф…
+
+@@message{"target":"message"}
+	В замкнутой каморке, где оставалось пять
+	секунд, — мы смеялись как влюблённые.
+
+@@soundfade{"time":500,"volume":0,"target":"Elevator_Move"}
+//;ＳＥ　エレベーター到着、チン
+
+@@se{"playCount":0,"ambient":false,"id":"Chin1","volume":0.6,"file":"SE_ld1_00186.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Elevator_Open","volume":0.6,"file":"SE_ld1_00185.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical04_hrz.png"}
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Тихий звонок прибытия, остановка на «G».
+	Двери лифта на первом этаже открылись
+	сами.
+
+@@soundfade{"time":500,"volume":0,"target":"Chin1"}
+@@soundfade{"time":500,"volume":0,"target":"Elevator_Open"}
+	Бернардо развернулся спиной —
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_6_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0556.mp3","target":"message"}
+	«…Дальше будет довольно муторно — верь мне. Я этих ублюдков
+	аккуратно упакую и спущу в канаву.»
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0557.mp3","target":"message"}
+	«Ловушка уже установлена. Поэтому, Джан…»
+
+@@message{"faceFile":"01_fa_gian_1_1_1_1_0_0_0.png","label":"Джан","voiceFile":"gian_3014.mp3","target":"message"}
+	«Понимаю: и то, что Бетти Грейбл такая сексуальная, и то, что
+	бутерброд за завтраком падает намазанной стороной вниз, — всё
+	твоих рук дело.»
+
+//;↓にっこり
+@@message{"faceFile":"03_fa_bernardo_3_1_3_2_5_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0558.mp3","target":"message"}
+	«Это ложное обвинение.»
+
+@@se{"playCount":0,"ambient":false,"id":"BeStep1","volume":1,"file":"SE_A4_04054.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"BeStep1"}
+	Не оборачиваясь, Бернардо ушёл.
+
+@@soundfade{"volume":0,"time":1000}
+	Что ж —
+
+@@message{"faceFile":"01_fa_gian_3_1_0_0_5_0_0.png","label":"Джан","voiceFile":"gian_3015.mp3","target":"message"}
+	«Начало тяжёлого времени —»
+
+@@message{"target":"message"}
+	Я развернулся — связаться с дедом и
+	Лукино, готовящими встречу Эрнесто.
+
+// →[as01_bernardo_019:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

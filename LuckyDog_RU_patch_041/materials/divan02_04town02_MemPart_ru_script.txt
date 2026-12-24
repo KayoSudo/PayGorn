@@ -1,0 +1,198 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad23.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+@@soundfade{"time":500,"volume":0,"target":"bun"}
+//;演出　攻撃受け止め　火花
+//;EV▽▽▽bad_ev047
+@@se{"playCount":0,"ambient":false,"id":"gan","volume":1,"file":"SE_Weapon_0051.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"gakin","volume":1,"file":"SE_Action_0013.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":150,"pattern":"amf06_uni07_rt.png"}
+@@image{"file":"bad_ev047_divan02_04town02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni07_rt.png"}
+@@screeneffect{"y":16,"type":"star","time":250,"x":16}
+@@message{"label":"Тешикага","voiceFile":"teshikaga_0045.mp3","target":"message"}
+	«Цц!! Цто, о-о-о……!!»
+
+@@soundfade{"time":250,"volume":0,"target":"gan"}
+@@soundfade{"time":250,"volume":0,"target":"gakin"}
+	Та чёрная тень—— Джанкарло опустил
+	мгновенно смертоносное орудие убийства
+	юношу захватит тот, миг перед.
+
+//;SE:噛みあう金属　耳障り大きめ
+//;※　ここでイベント画像でしょうか？
+//;※　絵的に、包丁でなく短刀（日本刀の短いやつ）がいいでしょうか？
+@@message{"target":"message"}
+	С какой быстротой двинулся—— Джанкарло
+	перед встал преградил Тешикага, своими
+	обеими руками державший ножом
+
+@@message{"target":"message"}
+	опускаемое орудие убийства принял.
+
+//;SE:鍔迫り合い
+@@message{"label":"Тешикага","voiceFile":"teshikaga_0046.mp3","target":"message"}
+	«……! У, у-о, о!»
+
+@@message{"label":"Джан","voiceFile":"gian_1472.mp3","target":"message"}
+	«——Этот тип»
+
+@@message{"target":"message"}
+	Никаких чувств нет, выдохнул только как
+	будто голос. Тешикага и Вальтера жизни
+	впритык спас, принявший нож—— оттуда
+
+@@message{"target":"message"}
+	вышел, кухонный тесак……
+
+//;SE:金属脆性破壊　ミシ、ピシ……
+@@se{"playCount":0,"ambient":false,"id":"misi","volume":1,"file":"SE_392.mp3"}
+@@colorflush{"color":-134217729,"time":100,"postTime":100,"preTime":100}
+@@soundfade{"time":250,"volume":0,"target":"misi"}
+@@wait{"force":false,"time":750}
+@@message{"label":"Тешикага","voiceFile":"teshikaga_0047.mp3","target":"message"}
+	«А…… плохо——»
+
+@@message{"target":"message"}
+	Оружия убийства металлический прут
+	приняв, вдавленно лезвие вмятиной было
+	нож постепенно…… прессованный как
+
+@@message{"target":"message"}
+	будто, согнулся начал. ——Нещадная сила,
+	бездушное насилие.
+
+@@message{"target":"message"}
+	Джанкарло двое вместе раздавить пытаясь
+	как будто рычаг изо всех сил—— прессует.
+	Нож тоже, нестабильной позе Тешикага
+
+@@message{"target":"message"}
+	тоже предел был.
+
+@@message{"label":"Ландольфо","voiceFile":"randy_0064.mp3","target":"message"}
+	«Хи, хи-э……! Ува, ва……»
+
+@@message{"label":"Риккардо","voiceFile":"riccardo_0057.mp3","target":"message"}
+	«Ку……! Этот, прекрати——»
+
+@@message{"target":"message"}
+	Товарищей спасти пытался Риккардо тоже,
+	в грязи на задницу севший Ландольфо
+	помехой был не мог двинуться. Тот
+
+@@message{"target":"message"}
+	Риккардо сзади.
+
+//;SE:バクシーショットガン　撃鉄
+@@se{"playCount":0,"ambient":false,"id":"hanma","volume":1,"file":"SE_Weapon_0042.mp3"}
+@@message{"label":"Бакши","voiceFile":"baxy_1062.mp3","target":"message"}
+	«Хой. Жа-а-аль».
+
+@@soundfade{"time":500,"volume":0,"target":"hanma"}
+@@message{"label":"Риккардо","voiceFile":"riccardo_0058.mp3","target":"message"}
+	«Гу……!? Про-опа-а-ал……»
+
+@@message{"target":"message"}
+	Наконец—— Риккардо, они преследовали, и
+	одноколейной дороге а хотя хвост
+	стряхнули противник где прятался,
+
+@@message{"target":"message"}
+	заметил.
+
+@@message{"target":"message"}
+	Крупнокалиберного ружья курок
+	поднявший звук и, странной птицы
+	смеющейся как будто тот голос, сверху——
+
+@@message{"target":"message"}
+	кирпичной стены карабкался мужчина,
+	оттуда, были выпущены.
+
+@@message{"target":"message"}
+	Обеих сторон зданий стены ногами и
+	руками упираясь карабкавшийся Бакши,
+	одной рукой державший пушечный как
+
+@@message{"target":"message"}
+	будто дробовик четырём мужчинам——
+
+@@message{"target":"message"}
+	Риккардо и Ландольфо. И ещё несколько
+	секунд в Джанкарло голова разбита будет
+	как будто Тешикаге и Вальтеру то дуло
+
+@@message{"target":"message"}
+	направлено было.
+
+@@message{"label":"Джан","voiceFile":"gian_1473.mp3","target":"message"}
+	«——Живучий тип, да……. Не стреляй, Бакши. Патронов жалко».
+
+@@message{"label":"Бакши","voiceFile":"baxy_1063.mp3","target":"message"}
+	«А-а, только 4 патрона осталось ведь было».
+
+//;SE:ヒュンと落下　泥に着地バクシー
+
+@@se{"playCount":0,"ambient":false,"id":"cyakuchi1","volume":1,"file":"SE_Footstep_0048.mp3"}
+@@wait{"force":false,"time":50}
+@@se{"playCount":0,"ambient":false,"id":"cyakuchi2","volume":1,"file":"SE_Footstep_0048.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":500,"volume":0,"target":"cyakuchi1"}
+@@soundfade{"time":500,"volume":0,"target":"cyakuchi2"}
+@@message{"target":"message"}
+	Нахально сказал паук-мужчина, Бакши——
+	дулом мужчин целясь так, на грязь то
+	гигантское тело изящно приземлил.
+
+@@message{"label":"Тешикага","voiceFile":"teshikaga_0048.mp3","target":"message"}
+	«А……т, а—— тот……т, ку……!»
+
+@@message{"target":"message"}
+	Нож держащий Тешикага рука
+	проиграла…… тускло блестящее орудие
+	убийства, его чёрные волосы до раздавило
+
+@@message{"target":"message"}
+	пришло. ——Там.
+
+@@message{"label":"Вальтер","voiceFile":"walther_0061.mp3","target":"message"}
+	«Подождите пожалуйста! Тот, тот……!! Мы……! Не враги, мы——»
+
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"label":"Вальтер","voiceFile":"walther_0062.mp3","target":"message"}
+	«В том порту, ваша речь…… Слышали-ы!!!»
+
+@@message{"target":"message"}
+	Вероятно его жизни в когда-либо прежде
+	больше не было, отчаянный голос. Тот крик
+	тьму пронзил—— и вдруг. Внезапно,
+
+@@soundfade{"volume":0,"time":1000}
+//;EVここまで▲▲▲
+
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

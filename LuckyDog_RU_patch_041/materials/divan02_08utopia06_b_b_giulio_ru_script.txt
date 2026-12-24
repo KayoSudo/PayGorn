@@ -1,0 +1,110 @@
+//シーンID[ divan02_08utopia06_b_b_giulio ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1500}
+//;ジャンの夢の中予知夢的な感じです
+//;ボイスはdivan20_06rockfort04_aから持ってくる。夢加工。とぎれとぎれに。
+@@se{"playCount":0,"ambient":true,"id":"Dream_DokiDoki","volume":0,"file":"SE_Medical_0003_slow_2.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"Dream_DokiDoki"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"giuliodream.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"vignette_white01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_white01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+// 初期値に対する操作→操作後の色でreverseで初期値に戻す→で繰り返し
+@@effect{"wait":false,"patterns":[{"time":2500,"params":{"matrix":[1.5,0,0,0,0,0,1.5,0,0,0,0,0,1.5,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"time":2500,"params":{"reverse":true,"matrix":[1.5,0,0,0,0,0,1.5,0,0,0,0,0,1.5,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"time":2500,"params":{"matrix":[0.75,0,0,0,0,0,0.75,0,0,0,0,0,0.75,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"time":2500,"params":{"reverse":true,"matrix":[0.75,0,0,0,0,0,0.75,0,0,0,0,0,0.75,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BrightUpDown","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"image1"}
+//
+@@image{"file":"eraser.png","flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":2500}
+	То дуло——
+
+@@message{"target":"message"}
+	Будто невидимый колышек череп Джулио
+	целясь, пронзало. Угроза или
+	предупреждение не было, тот прицел——
+
+@@message{"target":"message"}
+	На курок положенный палец, силы на
+	монету сдвинуть достаточно вложил только,
+	ударник капсюль пули ударит, взрывчатка
+
+@@message{"target":"message"}
+	взорвётся. Пулю калибра .45 дозвуковой
+	скоростью вылетев, и——
+
+@@message{"target":"message"}
+	——Того прицела впереди находящегося
+	человека убьёт.
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	……Что это, этот пейзаж……
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	Я дуло люгера—— Джулио, в ту голову,
+	направив курку палец положил.
+
+@@message{"label":"Джулио","voiceFile":"giulio_0304_dream.mp3","target":"message"}
+	«……а, а…… Джан, са…………н……»
+
+@@message{"target":"message"}
+	……Глаза Джулио, меня видели. Страха
+	тоже, ненависти тоже, моления тоже,
+	печали тоже, радости тоже, ничего нет.
+
+@@message{"target":"message"}
+	Просто…… меня смотрящие глаза——
+
+//;画面演出　まばたき、アジトの中　ゆっくりまた閉じる
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":1000,"volume":0,"target":"Dream_DokiDoki"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@effectcommand{"command":"commandStop","id":"UC_BrightUpDown"}
+@@effect{"wait":true,"patterns":[{"time":10,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_DefaultColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG03_07_03_bokeh8px.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical01_vrt.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":100,"pattern":"amf04_cylindrical02_vrt.png"}
+@@image{"file":"BG03_07_03_bokeh8px.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":100,"pattern":"amf04_cylindrical01_vrt.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":100,"pattern":"amf04_cylindrical02_vrt.png"}
+@@image{"file":"BG03_07_03_bokeh8px.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf04_cylindrical01_vrt.png"}
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@effectcommand{"command":"commandStop","id":"UC_DefaultColor"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	……Что? ……Тупо так, я……
+
+@@message{"target":"message"}
+	……Сон видел будто, кажется. ……Во сне,
+	прежние пейзажи—— Джулио,
+	появился…… ……Сон……? Я, Джулио,
+
+@@message{"target":"message"}
+	пушку……
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical01_vrt.png"}
+@@message{"target":"message"}
+	……Такого, никогда не делал…… ……А-а,
+	если в Дайване того найду—— ……Я……
+	того, выстрелю…… ли, наверное…………
+
+@@sestop{}
+@@params{"randomFlg":false,"parameter":{"Memo_Daivan_Flag_P_VegasEnd_01_divan02_08utopia06_b_b_giulio":"‐Сон: взгляд"},"global":false}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":2000}
+// →[divan03_01cantare01:]
+// END

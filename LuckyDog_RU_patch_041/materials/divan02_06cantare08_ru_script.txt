@@ -1,0 +1,243 @@
+//シーンID[ divan02_06cantare08 ]
+
+@@image{"file":"BG03_23_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+//;背景:デイバン/中心街/ラ・カンターレ/ステージ
+// ▼BG：画像コマンド
+@@image{"file":"BG03_21_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+//;SE:楽団演奏　ドラムロール
+
+@@se{"playCount":0,"ambient":false,"id":"drum","volume":0.55,"file":"SE_B2_10217.mp3"}
+@@message{"target":"message"}
+	Пока оркестр ритмично бьёт в барабаны——
+	конферансье в блёстках и бабочке с полной
+	улыбкой стоит в углу сцены и глубоко
+
+@@message{"target":"message"}
+	кланяется.
+
+@@message{"label":"Конферансье","target":"message"}
+	«Дамы и господа, в этот вечер для нас
+	честь, что вы пришли в этот храм
+	наслаждений и славы, „Ла Кантере“!
+
+@@message{"label":"Конферансье","target":"message"}
+	Следующее шоу……»
+
+@@soundfade{"time":1000,"volume":0,"target":"drum"}
+//;SE:観客のざわめき　下卑　拍手
+
+@@se{"playCount":0,"ambient":false,"id":"hakusyu","volume":0.55,"file":"SE_Ambient_0064.mp3"}
+	С балкона второго этажа на сцену
+	направляется свет прожекторов. Там……
+	джунгли из горшков с декоративными
+
+@@message{"target":"message"}
+	растениями, и……
+
+@@message{"target":"message"}
+	Сделанный из картона банальный фон:
+	жалкая лачуга и череп на палке. Перед
+	ним…… ——дети с Кубы и Южной Америки,
+
+@@message{"target":"message"}
+	наверное.
+
+@@message{"target":"message"}
+	Девочки с тёмной кожей, группа девочек,
+	робко затвердевших, как испуганные
+	птицы, была выставлена под свет
+
+@@message{"target":"message"}
+	прожекторов. Обёрнутые в их тела одеяния,
+	или тряпье…… понято.
+
+@@message{"target":"message"}
+	……Стронцо. Хороший вкус, эй.
+
+@@message{"faceFile":"07_fa_walther_bad1_0_6_2_2_0_0_1.png","label":"Вальтер","voiceFile":"walther_0114.mp3","target":"message"}
+	«Бурлеск, заявляли…… Такое! Просто расистское представление,
+	зрелище……»
+
+@@soundfade{"time":1000,"volume":0,"target":"hakusyu"}
+@@message{"label":"Конферансье","target":"message"}
+	«Дикіе туземцы джунглей Южных морей,
+	живущие в невежестве! Двуногие
+	животные, брошенные самим богом!! Э-э,
+
+@@message{"label":"Конферансье","target":"message"}
+	почему бог их бросил, спрашиваете?»
+
+@@message{"faceFile":"","label":"Конферансье","voiceFile":"","target":"message"}
+	«Проще простого. ——Бог создал нас по
+	своему образу. Бывают ли грязные боги
+	чёрного или жёлтого цвета?»
+
+//;SE:どっとわく観客　口笛、拍手　大受け
+
+@@se{"playCount":0,"ambient":false,"id":"hakusyu2","volume":0.95,"file":"SE_Ambient_0086.mp3"}
+@@message{"target":"message"}
+	……Эти ребята, за такое платят большие
+	деньги и радуются. Хотя мирных не убивать
+	собирался. Функуло, что делать.
+
+@@message{"target":"message"}
+	Восторженной аудитории конферансье с
+	полной улыбкой кланяется, и затем свою
+	руку быстро обращает к сцене, к жалким
+
+@@message{"target":"message"}
+	девочкам——
+
+@@message{"label":"Конферансье","target":"message"}
+	«Взгляните, доказательство брошенности
+	богом, этот…… цвет, который хоть мой,
+	хоть бей — не смоется! ——Ну же! Чтобы
+
+@@message{"label":"Конферансье","target":"message"}
+	лучше видно было…… Танцуйте! ……А?»
+
+@@soundfade{"time":500,"volume":0,"target":"hakusyu2"}
+	На конце той направленной руки—— перед
+	коричневыми девочками, затвердевшими от
+	страха, незаметно огромная тень, будто
+
+@@message{"target":"message"}
+	телеграфный столб,…… была.
+
+@@sound{"volume":1,"file":"BGM_bad12.mp3"}
+@@image{"file":"02_st_baxy_divan_002_paint.png","y":-14,"target":"image1","flipX":false,"x":-300}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@effect{"wait":true,"patterns":[{"ease":"Cubic","easeType":"easeOut","time":750,"params":{"$y":0,"$x":950},"pattern":"move"}],"id":"UC_Move_Baxy","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@wait{"force":false,"time":250}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+//;Hi, guys!!
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_2_0_0_0_0_1.png","label":"Бакши","voiceFile":"baxy_1130.mp3","target":"message"}
+	«Ха-а-ай! Га-а-айз! Джордж Вашинтон это я-а»
+
+@@effectcommand{"command":"commandStop","id":"UC_Move_Baxy"}
+@@message{"faceFile":"","label":"Конферансье","voiceFile":"","target":"message"}
+	«Ч-чё……! Что ты—— гхэ……!»
+
+@@image{"file":"BG03_21_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"sode","volume":1,"file":"SE_RBSE_0257.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG03_21_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"gradation_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"volume":0,"target":"sode"}
+	Когда конферансье закричал в микрофон,
+	из тьмы за его спиной ещё более чёрная
+	тень, её рука скользнула—— и конферансье,
+
+@@message{"target":"message"}
+	не успев закричать, был поглощён тьмой
+	позади и исчез.
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_3_0_0_0_0_1_0.png","label":"Тешикага","voiceFile":"teshikaga_0082.mp3","target":"message"}
+	«……Эй, как ощущения? Что тебя сейчас грязный цветной
+	прикончит, какие ощущения?»
+
+//;SE:小さく　テシカガ専用刺殺
+@@se{"playCount":0,"ambient":false,"id":"blood","volume":0.35,"file":"SE_A5_13411.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":100}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@soundfade{"time":1000,"volume":0,"target":"blood"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG03_21_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"02_st_baxy_divan_002_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+@@se{"playCount":0,"ambient":true,"id":"zawa","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1000,"volume":0.55,"target":"zawa"}
+@@message{"faceFile":"","label":"Посетитель 1","voiceFile":"","target":"message"}
+	«Что такое а? Комик уже вышел раньше,
+	нет?»
+
+@@message{"faceFile":"","label":"Посетитель 2","voiceFile":"","target":"message"}
+	«Убирайся, здоровяк, побыстрее танец
+	начинай!»
+
+@@message{"target":"message"}
+	Ещё ничего не понявшие—— что
+	происходит, что сейчас произойдёт,
+	совершенно не осознающие пьяницы
+
+@@message{"target":"message"}
+	начинают освистывать.
+
+@@message{"target":"message"}
+	Но Бакши, покрутив шеей и плечами, из
+	тьмы позади взял микрофон, переданный
+	рукой Тешикаги,—— остро заметил меня и
+
+@@message{"target":"message"}
+	подмигнул.
+
+@@image{"file":"02_st_baxy_divan_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_3_0_0_0_1.png","label":"Бакши","voiceFile":"baxy_1131.mp3","target":"message"}
+	«Комик? Дурак ты, что ли. Начни сначала с тех пор, когда,
+	подсматривая секс папы и мамы, мастурбировал—— я-то»
+
+@@image{"file":"02_st_baxy_divan_002_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_2_1_0_0_0_1.png","label":"Бакши","voiceFile":"baxy_1132.mp3","target":"message"}
+	«С какой стороны ни глянь, певец я. Думай здраво»
+
+@@soundfade{"time":1000,"volume":0,"target":"zawa"}
+//;SE:マイクハウリング
+@@se{"playCount":0,"ambient":false,"id":"how","volume":1,"file":"SE_466.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@soundfade{"time":1500,"volume":0,"target":"how"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_0_0_0_0_0_1.png","label":"Бакши","voiceFile":"baxy_1133.mp3","target":"message"}
+	«Тогда, считалочка Джорджа Вашингтона начинается～. А-а, ААА,
+	Аме～ри～ка～!! Эта очень милая Аме～рика～»
+
+@@message{"target":"message"}
+	Ужасный фальшивец……
+
+@@message{"faceFile":"","label":"Посетитель 3","voiceFile":"","target":"message"}
+	«Ч-что это за тип…… эй……?»
+
+//;アスホー:アスホール。肛門。
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_6_3_0_0_0_1.png","label":"Бакши","voiceFile":"baxy_1134.mp3","target":"message"}
+	«Аме～рики э～й, это…… Ассхола А! Америки эм～…… манки М! И～……
+	элетри Э! Ар это……»
+
+@@soundfade{"time":500,"volume":0,"target":"how"}
+//;↓最後は、素に戻ってやる気なく
+@@image{"file":"02_st_baxy_divan_006_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_4_4_3_0_0_0_1.png","label":"Бакши","voiceFile":"baxy_1135.mp3","target":"message"}
+	«……А-а, уже нудно, бросил. Я всё-таки к такому не гожусь. Надо
+	было как крутого красавчика продавать——»
+
+@@image{"file":"BG03_21_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"Посетитель 4","voiceFile":"","target":"message"}
+	«Эй, что ты делаешь……! Управляющий,
+	эй……! Управляющий?!»
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_1_0.png","label":"Тешикага","voiceFile":"teshikaga_0083.mp3","target":"message"}
+	«Да-да, да. Девушки—— представление окончено, вещи берите и
+	через чёрный ход домой возвращайтесь. Да-да, молодцы～»
+
+@@message{"target":"message"}
+	Игнорируя шумящих зрителей, Тешикага
+	успокаивает на сцене испуганных детей и
+	ведёт их за кулисы.
+
+@@sestop{}
+// →[divan02_06cantare09:]
+// END
