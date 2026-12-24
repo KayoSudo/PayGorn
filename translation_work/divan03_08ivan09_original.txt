@@ -1,0 +1,263 @@
+//シーンID[ divan03_08ivan09 ]
+
+
+@@image{"file":"BG03_35_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"smoke.png"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__divan03_08ivan09_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+@@se{"playCount":0,"ambient":false,"id":"goro","volume":1,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":16,"type":"star","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"chou","volume":1,"file":"SE_Weapon_0047.mp3"}
+@@wait{"force":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"chou2","volume":1,"file":"SE_Weapon_0046.mp3"}
+	俺は、イヴァンの手錠をした手で引きずられ、コンク
+	リの床を転がる。
+	やばかった、俺たちの居た場所を銃弾が切り裂く。
+
+//;SE:跳弾
+@@soundfade{"time":500,"volume":0,"target":"goro"}
+@@soundfade{"time":500,"volume":0,"target":"ran2"}
+@@soundfade{"time":500,"volume":0,"target":"chou"}
+@@soundfade{"time":500,"volume":0,"target":"chou2"}
+@@message{"faceFile":"01_fa_gian_bad1_0_3_2_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1829.mp3","target":"message"}
+	「……イヴァン……！！　て、てめえは――」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_3_5_2_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0236.mp3","target":"message"}
+	「ま……まじ、かよ……。
+	　マジで、てめえ……ジャン、なのかよぉ……！」
+
+@@message{"target":"message"}
+	さっき、ズタ袋のようにリンチされていたイヴァンが。
+	だが、その口から――
+	血ヘドとは別の、黒い痛みを吐きながら……言う。
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_2_4_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0237.mp3","target":"message"}
+	「ジャン……！　おまえ、生きて――」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1830.mp3","target":"message"}
+	「……うるせえ……！　くそ、ストロンツォ……！」
+
+//;SE:ルガー構える
+@@se{"playCount":0,"ambient":false,"id":"jaki","volume":1,"file":"SE_Weapon_0041.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0238.mp3","target":"message"}
+	「……！！　……く――」
+
+@@soundfade{"time":500,"volume":0,"target":"jaki"}
+@@message{"faceFile":"01_fa_gian_bad1_0_4_3_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1831.mp3","target":"message"}
+	「……く！　この……クソ……！！」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_0_2_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0239.mp3","target":"message"}
+	「――ああ……やれよ……」
+
+@@message{"target":"message"}
+	俺に銃口を向けられたイヴァンは――
+	ギクッとした顔で、ガチャッと手錠の鎖を鳴らしたが。
+	……その顔にあった牙が、力ない目とともに消える。
+
+@@message{"target":"message"}
+	……なぜだ？　なんで俺をそんな目で見る！？
+
+@@message{"target":"message"}
+	…………クソッタレ！！　イヴァン！！！
+
+@@message{"target":"message"}
+	……てめえええ……！！
+
+//;SE:ルガー銃声　１発目　鎖をちぎって跳弾
+//;演出　千切れる鎖
+@@se{"playCount":0,"ambient":false,"id":"Luger","volume":1,"file":"SE_45luger.mp3"}
+@@colorflush{"color":-184549377,"time":50,"postTime":50,"preTime":50}
+@@soundfade{"time":500,"volume":0,"target":"Luger"}
+@@se{"playCount":0,"ambient":false,"id":"chou3","volume":1,"file":"SE_Weapon_0047.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"chan","volume":1,"file":"SE_A5_07220.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"chan2","volume":1,"file":"SE_A5_07220.mp3"}
+@@soundfade{"time":250,"volume":0,"target":"chan2"}
+@@soundfade{"time":250,"volume":0,"target":"chan"}
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0240.mp3","target":"message"}
+	「……ッ、痛ぇ！？　え、え……？
+	　おい――
+	　な……なん、で……」
+
+@@soundfade{"time":500,"volume":0,"target":"chou3"}
+@@message{"faceFile":"01_fa_gian_bad1_0_3_3_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1832.mp3","target":"message"}
+	「……ハッ、はあ、は……！　ファック！！」
+
+@@message{"target":"message"}
+	――俺は。
+	イヴァンを、撃った。
+	その手を縛めていた、手錠の鎖を吹き飛ばし。
+
+//;SE:打ち込まれるピストル　複数　跳弾
+@@sound{"volume":1,"file":"BGM_bad19.mp3"}
+@@message{"faceFile":"01_fa_gian_bad1_0_5_0_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1833.mp3","target":"message"}
+	「今は……あいつら！　ホーナスどもだ！！
+	　てめえの身くらい、自前でなんとかしろ……！」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_5_2_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0241.mp3","target":"message"}
+	「くっ……そ！！　わかってらぁ……！！」
+
+//;SE:撃ち込まれるピストル
+
+@@se{"playCount":0,"ambient":false,"id":"ran3","volume":0.5,"file":"SE_Weapon_0034.mp3"}
+	イヴァンは、とつぜん自由になった両手を一瞬、見、
+	血がこびりついた、もう役立たずの鉄の輪をしたまま
+	身を伏せ、周囲をナイフのような目でうかがう。
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_3_1_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0242.mp3","target":"message"}
+	「あった……！！　ファック！」
+
+@@message{"target":"message"}
+	イヴァンは、銃弾の飛び交う中を――
+	その一瞬の合間を縫って跳んで、木箱の一つに置かれて
+	いた拳銃を、ニッケル仕上げの銀色の銃を引っつかむ。
+
+@@soundfade{"time":500,"volume":0,"target":"ran3"}
+@@message{"faceFile":"06_fa_ivan_bad1_1_0_0_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0243.mp3","target":"message"}
+	「……！！」
+
+@@message{"target":"message"}
+	――……
+
+@@message{"target":"message"}
+	銃を手にしたイヴァンが、一瞬……
+	俺の方を見た。ひどく、長く感じる瞬間――
+	それが終わったとき、イヴァンは拳銃に装填。
+
+//;SE:コルト４５のスライド　装填
+@@message{"faceFile":"06_fa_ivan_bad1_1_5_5_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0244.mp3","target":"message"}
+	「てめえ……！　死ねやクソデブ！！」
+
+//;SE:４５口径　２連発
+@@se{"playCount":0,"ambient":false,"id":"ban","volume":1,"file":"SE_Weapon_0001.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@soundfade{"time":1500,"volume":0,"target":"ban"}
+@@se{"playCount":0,"ambient":false,"id":"blood","volume":1,"file":"SE_ld1_00083.mp3"}
+@@message{"faceFile":"","label":"ギャング３","voiceFile":"","target":"message"}
+	「ギャ！　があアアア！」
+
+@@message{"target":"message"}
+	イヴァンの銃撃で、向こうの木箱の陰で撃ちまくって
+	いたギャングの一匹が悲鳴を上げて動かなくなる。
+	俺はそのスキに、もう片方の手に、
+
+@@soundfade{"time":500,"volume":0,"target":"blood"}
+//;SE:カララ……！　金属の棒がコンクリをこする
+
+@@message{"target":"message"}
+	ベルトのケツに突っ込んで差してあったタイヤレバー
+	をひっつかんで――疾走った。
+	レバーの先端がコンクリを噛んで、小さな火を飛ばす。
+
+//;SE:ジャンのダッシュ
+//;演出？　高速ダッシュ　倉庫の別の場所？
+@@se{"playCount":0,"ambient":false,"id":"step","volume":1,"file":"SE_S181-18.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG03_35_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"smoke.png"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":150,"pattern":"amf02_horizontal03_blow.png"}
+@@message{"faceFile":"","label":"ギャング１","voiceFile":"","target":"message"}
+	「ちっくしょおお！　痛えぇ、なんだあこれえ……！」
+
+@@message{"faceFile":"","label":"ギャング３","voiceFile":"","target":"message"}
+	「てめえも撃て、クソが……！　……アッ！？」
+
+//;SE:ジャンのダッシュ
+
+@@message{"target":"message"}
+	俺の走った先に――
+	あぶねえ、俺とイヴァンの横手に回り込もうとしてい
+	たギャングが、２匹。
+
+@@message{"target":"message"}
+	片方は、さっきの爆弾で焼かれた足から煙を上げなが
+	ら悲鳴を上げ……
+	もう片方のクソが、こっちにショットガンを向ける。
+
+@@soundfade{"time":500,"volume":0,"target":"step"}
+@@se{"playCount":0,"ambient":false,"id":"bun","volume":1,"file":"SE_Weapon_0025_low.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":150,"pattern":"amf06_uni04_lt.png"}
+@@image{"file":"BG03_35_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"smoke.png"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":150,"pattern":"amf06_uni04_lt.png"}
+	俺は、左手に持っていたレバーをぶん回して――
+
+@@soundfade{"time":500,"volume":0,"target":"bun"}
+//;SE:頭蓋骨折　肉もグシャ
+@@se{"playCount":0,"ambient":false,"id":"bou","volume":1,"file":"SE_A5_04118.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"meat","volume":1,"file":"SE_A4_11169.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"meat2","volume":1,"file":"SE_ld1_00080.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"ギャング３","voiceFile":"","target":"message"}
+	「グブッ！」
+
+@@soundfade{"time":500,"volume":0,"target":"meat2"}
+@@soundfade{"time":500,"volume":0,"target":"meat"}
+@@soundfade{"time":500,"volume":0,"target":"bou"}
+@@se{"playCount":0,"ambient":false,"id":"down","volume":1,"file":"SE_Action_0021.mp3"}
+	ショットガン野郎の引き金より先に、そいつの頭、耳
+	のあたりを横からフルスイング。
+	気色の悪い、何かの砕けて埋まる音、感触。
+
+@@message{"faceFile":"","label":"ギャング１","voiceFile":"","target":"message"}
+	「ぅあ、くぁ、アッ……！　やめ……」
+
+@@soundfade{"time":500,"volume":0,"target":"down"}
+//;SE:ルガー銃声　２発目　お肉着弾
+
+@@se{"playCount":0,"ambient":false,"id":"ruga2","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"meat3","volume":1,"file":"SE_ld1_00080.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"blood2","volume":1,"file":"SE_A5_13404.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	足が火事だった野郎は、両手を振って俺に懇願するが
+	……ルガーの４５口径は、イヤイヤしていたそいつの
+	両手ごと、ヤクザの顔面をぶち抜いて砕く。
+
+@@soundfade{"time":500,"volume":0,"target":"meat3"}
+@@soundfade{"time":500,"volume":0,"target":"ruga2"}
+@@soundfade{"time":500,"volume":0,"target":"blood2"}
+@@message{"faceFile":"28_fa_honus_0_2_1_3_0_1.png","label":"ホーナス","voiceFile":"honus_0096.mp3","target":"message"}
+	「あ、あそこだあ！！　ぶちころせ！！」
+
+//;SE:銃撃　連射
+
+@@se{"playCount":0,"ambient":false,"id":"ran5","volume":0.5,"file":"SE_Weapon_0034.mp3"}
+	クッソ……！　まだいやがるのか……
+
+//;ホーナスはジャンの顔知ってる。GDの隠れ家にいたのは知らない。
+@@message{"faceFile":"28_fa_honus_0_5_1_3_0_1.png","label":"ホーナス","voiceFile":"honus_0097.mp3","target":"message"}
+	「……！？　あ、あの金髪、野郎……！！
+	　まさか――
+	　……な！　なんで、てめえがここにぃいいい！？」
+
+//;SE:銃撃　連射
+
+@@message{"target":"message"}
+	しかしヤバイ、相手が多すぎる……。
+	イヴァンも撃っているが――あいつ弾はあと何発だ？
+	マズい、バクシーはどこに…………
+
+@@message{"target":"message"}
+	俺が、口までせり上がってきた苦いものを感じながら……
+
+@@soundfade{"time":500,"volume":0,"target":"ran5"}
+@@sestop{}
+// →[divan03_08ivan10:]
+// END

@@ -1,0 +1,401 @@
+//シーンID[ divan07_02ivan ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+//;■イヴァンの子分だったランドルフォはＣＲ５を抜け、ジャンが組織したＤＧ団の一員となった。
+//;ランドルフォはＤＧ団の武器を調達するため、イヴァンが武器や物資を隠していた倉庫からそれらを拝借することにした。
+//;イヴァン視点のシーンから
+//;SE演出　ガタガタ　きしみながらスライドする鉄の引き戸
+//;照明が入って、浮かび上がる倉庫の中
+//;背景:デイバン/ダウンタウン/どこかのイヴァン倉庫（ガランとした場所、暗め）
+@@image{"file":"BG03_56_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"gradation_01_rev.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0320.mp3","target":"message"}
+	「く……そっ！　まさか、ここも……
+	　ファック、ファーック！」
+
+//;SE:カチ　ライト点灯　～少し明るくなる倉庫の中
+
+@@se{"playCount":0,"ambient":false,"id":"SWITCH_1","volume":1,"file":"SE_Facilities_0011.mp3"}
+@@image{"file":"BG03_56_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@sound{"volume":1,"file":"BGM_gt18.mp3"}
+	イヴァン・フィオーレは焦り、そして激昂寸前だった。
+	――彼の隠し倉庫のひとつ……
+	フリージア、の暗号で管理されていたその倉庫。
+
+@@soundfade{"time":500,"volume":0,"target":"SWITCH_1"}
+	そこの入り口の鍵は、やはり壊されていた。
+	そして……イヴァンが万が一に備えて武器と、車を用
+	意していたその倉庫の中には…………
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_5_2_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0321.mp3","target":"message"}
+	「クッソ！！　また……やられた、ファーック！！」
+
+//;SE:ドラム缶をキック
+
+@@se{"playCount":0,"ambient":false,"id":"KICK_1","volume":0.7,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":15,"type":"star","time":200,"x":15}
+	イヴァンの靴が、放置されていたドラム缶を蹴飛ばす。
+	そのひどい音が……貨物が持ち去られ、カラの箱だけ
+	がポツポツ散乱している倉庫の中にむなしく、響く。
+
+@@soundfade{"time":500,"volume":0,"target":"KICK_1"}
+@@se{"playCount":0,"ambient":false,"id":"IvanStep1","volume":1,"file":"SE_S181-48.mp3"}
+	イヴァンはファックと憎悪の言葉を吐き散らしながら、
+	ガランとした倉庫の中を行き来し……
+
+@@soundfade{"time":1500,"volume":0,"target":"IvanStep1"}
+	彼が苦労して、組織に――ＣＲ：５に見つからないよ
+	う細心の注意を払って集めておいた武器が、その箱が
+	綺麗になくなっているのを見て、バリバリ髪をかく。
+
+@@soundfade{"time":500,"volume":0,"target":"IvanStep1"}
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_0_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0322.mp3","target":"message"}
+	「なんで、くそっ……！　……ン……！？」
+
+@@message{"target":"message"}
+	そのイヴァンの目が――
+	さっき蹴飛ばしたドラム缶、その上に置かれていた一
+	枚の紙に、小石で重しをされた紙切れに突き刺さる。
+
+//;◯フェルトペンの歴史を調べる。当時普及していないようであれば絵の具の筆書きに変更。
+
+@@message{"target":"message"}
+	その紙には、油性インクの太ペンで大きく、
+	　Borrow this
+	――お借りします、と書きなぐってあった。
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0323.mp3","target":"message"}
+	「あ……ンの、野郎おお……！！
+	　なにが……！」
+
+//;SE:ドラム缶キック
+@@se{"playCount":0,"ambient":false,"id":"KICK_2","volume":0.75,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":10,"type":"star","time":150,"x":10}
+@@message{"faceFile":"06_fa_ivan_bad1_1_5_2_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0324.mp3","target":"message"}
+	「お借りしますだ、クソッタレ、ファック！！
+	　ふざけやがってえええ！！
+	　これで……クソッ！！　３ヶ所めだ、がああ！」
+
+@@soundfade{"time":500,"volume":0,"target":"KICK_2"}
+	――また、だった。
+
+@@message{"target":"message"}
+	イヴァンの隠し倉庫。
+	万が一のときには、そこに秘匿した車や武器で組織に
+	反逆することすら予定していたイヴァン。
+
+@@message{"target":"message"}
+	そのイヴァンの切り札の物資が、武器が……
+	あれからたったの数日間ほどで――
+	イヴァンがジャンカルロと遭遇、助け出されたあの日。
+
+@@message{"target":"message"}
+	あの日から、ほぼ毎日のようにイヴァンの隠し倉庫は
+	荒らされ、貴重な武器が持ち去られてしまっていた。
+	隠し倉庫の場所を知っているのはイヴァンと――
+
+@@message{"target":"message"}
+	そして一部の部下だけ、だった。
+	まさか、ここに来て部下にまで裏切られるとは！
+	しかも、隠し倉庫を知っている腹心の部下に！
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_1_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0325.mp3","target":"message"}
+	「クッソ……！
+	　やべえ、くそ！　これじゃあ何も出来ねえ――」
+
+@@message{"target":"message"}
+	イヴァンは傷ついた獣のように唸り、行き来する。
+	しかも……
+	無断で拝借、いや、盗まれているのは――
+
+@@se{"playCount":0,"ambient":false,"id":"AlvinStep1","volume":0.15,"file":"SE_Footstep_0026.mp3"}
+	武器やガソリン、車だけではなかった。
+
+@@soundfade{"time":250,"volume":1,"target":"AlvinStep1"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@image{"file":"06_st_ivan_suit_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"AlvinStep1"}
+//;SE:走ってくる足音　男一人
+//;↓イヴァンの右腕　アルくん登場。名前はアルヴィン・ルスト。
+@@message{"faceFile":"48_fa_alvin_0_2_2_1_2_0.png","label":"アル","voiceFile":"alvin_0001.mp3","target":"message"}
+	「……！　ハッ、は……！　はあ、ハ……！
+	　あ……兄貴、大変だ……！　ファック！」
+
+@@image{"file":"06_st_ivan_suit_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_bad1_1_3_0_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0326.mp3","target":"message"}
+	「ずーっと大変だよクソッタレ！
+	　で？　おまえの方は――」
+
+@@message{"faceFile":"48_fa_alvin_0_2_2_1_2_0.png","label":"アル","voiceFile":"alvin_0002.mp3","target":"message"}
+	「そ、それが……ハ、ハア、ハア……」
+
+@@message{"target":"message"}
+	かなりの距離を突っ走ってきたらしい若者が、イヴァ
+	ンの腹心の部下の一人、アルが――
+	荒い呼吸と顔の汗を地面に落としながら、言う。
+
+@@message{"faceFile":"48_fa_alvin_0_2_2_1_2_0.png","label":"アル","voiceFile":"alvin_0003.mp3","target":"message"}
+	「グレゴのやつに連絡、したんですが……
+	　あいつンところの若い衆、半分以上が連絡……
+	　取れなく、なっちまってます……！」
+
+@@image{"file":"06_st_ivan_suit_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0327.mp3","target":"message"}
+	「ぐ……！　また、かよ……！？」
+
+//;おっ死んだ＝おっちんだ
+@@message{"faceFile":"48_fa_alvin_0_0_0_1_2_0.png","label":"アル","voiceFile":"alvin_0004.mp3","target":"message"}
+	「グレゴのハナシじゃあ、なんか――
+	　兄貴がおっ死んだか行方不明で揉めてたところを、
+	　札びら切って、男どもを連れてったやつがいるって」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_0_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0328.mp3","target":"message"}
+	「ファック……！　じゃあ――
+	　グレゴんトコの、カチコミに使える野郎どもは……」
+
+@@message{"faceFile":"48_fa_alvin_0_0_0_1_2_0.png","label":"アル","voiceFile":"alvin_0005.mp3","target":"message"}
+	「その札びら野郎に、連れてかれちまったみたいっす。
+	　兄貴は戻ってきた、って――
+	　野郎どもに言ってるんですが、どうも……」
+
+@@message{"faceFile":"48_fa_alvin_0_0_2_1_2_0.png","label":"アル","voiceFile":"alvin_0006.mp3","target":"message"}
+	「その野郎に先手を打たれてるみたいで。
+	　その……えっと、すんません、兄貴。
+	　兄貴がしばらくいないあいだ……その」
+
+@@image{"file":"06_st_ivan_suit_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_0_0_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0329.mp3","target":"message"}
+	「かまわねえ。最初にヘマこいたのは俺だ。
+	　それで？」
+
+@@message{"faceFile":"48_fa_alvin_0_0_2_1_2_0.png","label":"アル","voiceFile":"alvin_0007.mp3","target":"message"}
+	「シマも、シマのシノギもあがりも、組の上の連中が
+	　俺らに何も言わねえで持ってっちまって……
+	　あげくに、ゴッサムのやつらがそこに入りゃがって」
+
+@@message{"faceFile":"48_fa_alvin_0_0_0_0_2_0.png","label":"アル","voiceFile":"alvin_0008.mp3","target":"message"}
+	「俺らシノギがなくなってカラッケツだったんす。
+	　こりゃもう無理ってところにその野郎が、札びら
+	　切ってきやがったもんで――」
+
+@@image{"file":"06_st_ivan_suit_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_1_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0330.mp3","target":"message"}
+	「……ファック。
+	　武器どころか兵隊までコソドロされるとはな」
+
+@@message{"faceFile":"48_fa_alvin_0_0_0_1_2_0.png","label":"アル","voiceFile":"alvin_0009.mp3","target":"message"}
+	「いま、仲間内に回状まわして――
+	　兄貴は無事だって、戻ってきたって触れ回ってます。
+	　それで戻るやつもいると思うんスけど……」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_0_3_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0331.mp3","target":"message"}
+	「それに期待しても仕方がねえ、クソ。
+	　……ゼニがねえときは、どうしようもねえからな。
+	　それで？　アル――」
+
+@@image{"file":"06_st_ivan_suit_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_0_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0332.mp3","target":"message"}
+	「そのコソドロ野郎の尻尾はつかめたか？」
+
+@@message{"faceFile":"48_fa_alvin_0_1_1_1_2_0.png","label":"アル","voiceFile":"alvin_0010.mp3","target":"message"}
+	「……あ。は、はい！　すみません、そうでした。
+	　……忘れてた。
+	　そ、その。そいつ、札びら野郎……！」
+
+//;イヴァンはランドルフォを腹心の独りだと思っている。
+//;アルはランドルフォがイヴァンにそこまで買われているとは考えてない。
+@@message{"faceFile":"48_fa_alvin_0_0_0_1_2_0.png","label":"アル","voiceFile":"alvin_0011.mp3","target":"message"}
+	「やっぱり、俺らの身内……い、いえ。
+	　――俺らと兄貴を、裏切った野郎みたいです。
+	　兄貴は知らねえツラと名前だと思いますが……」
+
+@@message{"target":"message"}
+	イヴァンの弟分、アルが――
+	その重要情報、彼らとイヴァンを裏切ったクソッタレ
+	の名前を、頭のなかから引っ張り出して言おうとした、
+
+@@se{"playCount":0,"ambient":true,"id":"JackStep1","volume":0.15,"file":"SE_Footstep_0026.mp3"}
+	そこに……
+
+@@soundfade{"time":250,"volume":1,"target":"JackStep1"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@image{"file":"06_st_ivan_suit_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;SE:走ってくる男　ドタドタ大男
+@@message{"faceFile":"","label":"イヴァンの子分","voiceFile":"","target":"message"}
+	「た……た！　大変だああ、兄貴ぃいいい！」
+
+@@message{"target":"message"}
+	イヴァンの下に戻ってきていた子分の一人が、夜道で
+	ばったり顔を合わせたら後悔したくなるような凶悪な
+	面構えの筋肉質のやくざ者が駆け込んできた。
+
+@@soundfade{"time":500,"volume":0,"target":"JackStep1"}
+@@message{"faceFile":"","label":"イヴァンの子分","voiceFile":"","target":"message"}
+	「たた、た！　大変で――」
+
+//;SE:ビンタ連発
+@@image{"file":"06_st_ivan_suit_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"06_fa_ivan_bad1_1_5_0_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0333.mp3","target":"message"}
+	「だから！　ずっと大変なんだよ！！
+	　今度はなんだ！？」
+
+//;花街＝はなまち
+@@message{"faceFile":"","label":"イヴァンの子分","voiceFile":"","target":"message"}
+	「ひ、ひいいい！　す、すんません……！
+	　そ、その。エライこってス！
+	　俺らのシマに、花街がカチコミ食らって――」
+
+@@image{"file":"06_st_ivan_suit_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0334.mp3","target":"message"}
+	「なにぃ！？　どこの通りだ？」
+
+@@message{"faceFile":"48_fa_alvin_0_2_1_1_1_0.png","label":"アル","voiceFile":"alvin_0012.mp3","target":"message"}
+	「おいジャック！　しっかりしろよ！
+	　俺らのシマは、いまじゃＮＹの街っ子が入
+	　り込んでハナクソなすってんだろうが」
+
+@@message{"faceFile":"","label":"イヴァンの子分","voiceFile":"","target":"message"}
+	「あっそうか」
+
+//;SE:ビンタ連発　パンチ
+@@image{"file":"06_st_ivan_suit_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"06_fa_ivan_bad1_1_5_2_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0335.mp3","target":"message"}
+	「だから！　どこの通りだよ！？　このタコ！
+	　あとアル、テメエは黙ってろ！」
+
+@@message{"faceFile":"48_fa_alvin_0_0_0_2_1_0.png","label":"アル","voiceFile":"alvin_0013.mp3","target":"message"}
+	「す、すんません……！」
+
+@@message{"faceFile":"","label":"イヴァンの子分","voiceFile":"","target":"message"}
+	「そ、そそ、その。
+	　……アッパーサイドの、３番街――
+	　ブリュワー通りの、娼館がやられてます！」
+
+@@image{"file":"06_st_ivan_suit_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_0_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0336.mp3","target":"message"}
+	「く……！　あんなおキレイなシマで荒事かよ！？
+	　シィイット！　クソ！
+	　仕方がねえ……！」
+
+@@message{"target":"message"}
+	イヴァンは、空っぽにされた倉庫とドラム缶の上の書
+	き置きに炎を吹き出すような顔と目を向け――
+	折檻されてしょげている子分たちに檄を飛ばした。
+
+@@image{"file":"06_st_ivan_suit_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"06_fa_ivan_bad1_1_5_0_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0337.mp3","target":"message"}
+	「アル！　ジャック！
+	　三番街のブリュワー通りだな？
+	　俺たちだけでも行くぞ、ついてこい！」
+
+@@message{"faceFile":"48_fa_alvin_0_2_1_1_1_0.png","label":"アル","voiceFile":"alvin_0014.mp3","target":"message"}
+	「あっ、は……はい！　おいジャック」
+
+@@message{"faceFile":"","label":"イヴァンの子分","voiceFile":"","target":"message"}
+	「お、おうう！」
+
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep1"}
+//;SE:走るイヴァンたち
+//;背景:デイバン/ダウンタウン/裏通り（夜）
+
+@@image{"file":"BG03_50_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	イヴァンと二人の子分は、空っぽの倉庫から外へ。
+	薄暗い街灯が照らす裏通りへと走り――
+	イヴァンは、そこに停めてあった純白の大型車へと。
+
+@@soundfade{"time":500,"volume":0,"target":"FukusuStep1"}
+//;SE:メルセデスのドアをひらく
+
+@@se{"playCount":0,"ambient":false,"id":"Car_Door_OPEN","volume":1,"file":"SE_Vehicle_0021.mp3"}
+@@message{"target":"message"}
+	暗がりの中で巨大な真珠のように輝くメルセデスに駆
+	け寄ってそのドアを開く。
+	子分たちは顔を見合わせてうなずき、
+
+@@soundfade{"time":500,"volume":0,"target":"Car_Door_OPEN"}
+@@message{"faceFile":"","label":"イヴァンの子分","voiceFile":"","target":"message"}
+	「三番街まで走るべ」
+
+@@message{"faceFile":"48_fa_alvin_0_1_1_1_1_0.png","label":"アル","voiceFile":"alvin_0015.mp3","target":"message"}
+	「アホか！　夜が明けちまわあ！
+	　兄貴、俺らはどこかでタクシー拾いますんで！」
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"06_fa_ivan_bad1_1_5_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0338.mp3","target":"message"}
+	「アホはおめえだあああ！
+	　――さっさと後ろに乗れ！　はやく！」
+
+@@se{"playCount":0,"ambient":false,"id":"MERCEDES_1","volume":1,"file":"SE_Vehicle_0018.mp3"}
+	イヴァンは子分たちに怒声を吐きながらも、キーを捻っ
+	てメルセデスのエンジンを起動する。
+	暗闇に吠える直列８気筒エンジンの重低音の中、
+
+@@soundfade{"time":1500,"volume":0,"target":"MERCEDES_1"}
+@@message{"faceFile":"48_fa_alvin_0_2_1_0_1_0.png","label":"アル","voiceFile":"alvin_0016.mp3","target":"message"}
+	「えっ、え？　その、兄貴ぃい！？
+	　俺らが、あの。その、この……
+	　ヴァルキリー、乗っちゃってもいいンすか」
+
+//;土禁＝ドキン
+@@message{"faceFile":"","label":"イヴァンの子分","voiceFile":"","target":"message"}
+	「や、でも、その、この車って、兄貴の宝物の土禁の
+	　……」
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"06_fa_ivan_bad1_1_5_2_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0339.mp3","target":"message"}
+	「うっせえええ！　さっさと乗らねえとぶっ飛ばすぞ！
+	　……ファック。
+	　こいつはな――もう俺の車じゃ、ねえんだ……！」
+
+//;SE:メルセデスのドア
+
+@@se{"playCount":0,"ambient":false,"id":"Car_Door_CLOSE","volume":1,"file":"SE_Vehicle_0023.mp3"}
+	子分たちが、おそるおそる、だが飛び込むようにして
+	メルセデスの後席に潜り込むと。
+	イヴァンはシルクを滑らせるような操作で発進――
+
+@@soundfade{"time":500,"volume":0,"target":"Car_Door_CLOSE"}
+@@se{"playCount":0,"ambient":false,"id":"kasoku1","volume":1,"file":"SE_Vehicle_0027.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf05_circle01.png"}
+@@image{"file":"BG03_50_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+	純白に輝く巨体を、薄暗い路地に進めていった。
+
+@@soundfade{"time":1000,"volume":0,"target":"kasoku1"}
+//;イヴァンのシーン　ここまで
+//;シーン切り替え
+// →[divan07_03sportingdist01:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

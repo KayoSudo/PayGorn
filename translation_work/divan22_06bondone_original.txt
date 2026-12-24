@@ -1,0 +1,461 @@
+//シーンID[ divan22_06bondone ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;■ＤＧ団本拠地を襲撃したが、自らの望む結末を得られなかったジュリオは屋敷に引きこもる。
+//;逃亡したジャンと彼が持つＣＲ５ボスの紋章を取り返すため、イヴァンはジュリオの再起を期し、屋敷を訪れた。
+//;背景:デイバン/高級住宅街/ボンドーネ邸/外観（夜）
+//;演出　屋敷の周囲にいくつも車のヘッドライトなど？
+//;SE:男たちのざわざわ　クラクションいくつか
+@@image{"file":"BG50_01_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+	その夜――
+	屋敷の主、そしてデイバンのイタリア系資産家たちの
+	王であったドン・ボンドーネが失踪した屋敷には……
+
+@@message{"target":"message"}
+	突然のドン・ボンドーネの不在により、見捨てられた
+	形になった投資家たちや実業家、そしてイタリア系の
+	人々が押しかけ、互いに言い争っていた。
+
+@@message{"target":"message"}
+	ボンドーネ家からの投資や資金の借り入れが出来ねば
+	明日にでも危機的な状況に陥る彼ら――
+	その合間を、新聞記者たちが無遠慮に動き回る。
+
+@@se{"playCount":0,"ambient":false,"id":"mercedes","volume":1,"file":"SE_Vehicle_0020.mp3"}
+	そんな連中が無造作に車を並べる屋敷の前に。
+
+@@soundfade{"time":1000,"volume":0,"target":"mercedes"}
+	そこに居並ぶ車とは、明らかに格の違う大型の高級車
+	が静かにエンジンを轟かせながら進み、停まる。
+	メルセデスの、輝くような純白のその車から。
+
+@@sestop{"id":"mercedes"}
+@@se{"playCount":0,"ambient":false,"id":"IvanCarDoorOpen","volume":1,"file":"SE_Vehicle_0021.mp3"}
+@@message{"target":"message"}
+	こちらも、純白そして黒のコンプレートに身を包んだ
+	青年が――運転席から、自分が運転してきた高級車から
+	降り立ち、周囲にゴミでも見るような視線を向けていた。
+
+@@soundfade{"time":250,"volume":0,"target":"IvanCarDoorOpen"}
+@@se{"playCount":0,"ambient":false,"id":"IvanTouchDown","volume":1,"file":"SE_Footstep_0027_a.mp3"}
+@@message{"faceFile":"06_fa_ivan_bad1_0_0_0_0_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0411.mp3","target":"message"}
+	「……ふん――」
+
+@@soundfade{"time":250,"volume":0,"target":"IvanTouchDown"}
+	――明らかに、カタギではない。
+	集まっていた連中は、今まで口々に喚いていた悪罵を
+	そっと飲み込んで……道を開ける。
+
+//;SE:アスファルトの上を進むイヴァン
+@@se{"playCount":0,"ambient":true,"id":"ivanStep1","volume":1,"file":"SE_Footstep_0027.mp3"}
+	その青年は……
+	ＣＲ：５幹部、イヴァン・フィオーレは止める者もい
+	ない雑踏を割って、無言で進み――
+
+@@message{"target":"message"}
+	ボンドーネ屋敷の門をくぐって、その奥にある豪奢な、
+	それでいてほとんど明かりが消えて墓地のように静
+	まり返った屋敷の中へと進んでいった。
+
+@@soundfade{"time":1000,"volume":0,"target":"ivanStep1"}
+@@se{"playCount":0,"ambient":false,"id":"BondoneMansionDoor","volume":1,"file":"SE_A5_01022.mp3"}
+//;シーン切り替え
+//;背景:デイバン/高級住宅街/ボンドーネ邸/ホール
+// ▼BG：画像コマンド
+@@image{"file":"BG03_38_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical03_hrz.png"}
+//;SE:絨毯の上を歩く革靴
+
+@@soundfade{"time":500,"volume":0,"target":"BondoneMansionDoor"}
+	屋敷に残っていたボーイが、おそるおそる開けた巨大
+	な扉を抜け、イヴァンは無言で屋敷の中を進む。
+	鮮やかな色彩の絨毯を踏んでいた彼の足音が……
+
+@@sestop{"id":"BondoneMansionDoor"}
+	……フッと、止まる。
+	そのイヴァンの前には――
+
+//;執事のベレット、女兵士のチエコ　登場
+//;ベレットはベテランの執事＆護衛＆若様教育係の強キャラおじいさん
+//;チエコは日系人の女性
+//;イヴァンはアポなしできています。
+//;ベレットとチエコはイヴァンがジュリオを始末しに来たかと警戒中
+@@message{"faceFile":"47_bellett_0_1_0_0.png","label":"ベレット","voiceFile":"bellett_0004.mp3","target":"message"}
+	「――これはこれは。貴方様は、たしか……
+	　コマンダンテ・フィオーレ。
+	　ようこそ、ボンドーネの屋敷へ」
+
+//;↓チエコもベテランの護衛です
+@@message{"faceFile":"","label":"チエコ","voiceFile":"","target":"message"}
+	「――ＣＲ：５の方が、何用でしょうか……」
+
+@@message{"target":"message"}
+	老人だが、凛々とした体格の執事。
+	そしてスーツを着た赤毛の、秘書のような若い女。
+	――その二人が、門番のように立ちはだかっていた。
+
+@@message{"target":"message"}
+	イヴァンは、その二人をチラと見……
+	――老執事の方は、油断のならない危険な相手。
+	――女の方は、スーツの下に拳銃をのんだプロ。
+
+@@message{"target":"message"}
+	それを見て取ったイヴァンは、だが。
+
+@@message{"faceFile":"06_fa_ivan_bad1_0_2_0_0_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0412.mp3","target":"message"}
+	「アポなしで悪ぃな。
+	　――ジュリオの野郎に用があるんだ。
+	　ちょっと通してくれねえか」
+
+@@message{"target":"message"}
+	あっさり言ってのけて、何も持っていない手を見せる
+	ようにして両の手を小さく、広げ――
+	そして歩きだそうとしたイヴァンに、
+
+@@message{"faceFile":"47_bellett_0_0_0_0.png","label":"ベレット","voiceFile":"bellett_0005.mp3","target":"message"}
+	「――お待ちを。ドン・フィオーレ。
+	　もし……あなた方の掟とやらで、坊ちゃまに何かな
+	　さるというのでしたら――」
+
+//;まことに申し訳ないのですが:ここで殺す
+@@message{"faceFile":"47_bellett_0_0_0_0.png","label":"ベレット","voiceFile":"bellett_0006.mp3","target":"message"}
+	「ここをお通しするわけにはまいりません。
+	　貴方様にはこのまま、お戻り頂くか……
+	　それも叶わぬ場合は、まことに申し訳ないのですが」
+
+@@message{"faceFile":"","label":"チエコ","voiceFile":"","target":"message"}
+	「……あの男が逃げ出した今――
+	　この屋敷のあるじは、若旦那様だ。
+	　害をなすとあれば、それなりの対応をする」
+
+@@message{"target":"message"}
+	慇懃に、だが――
+	決して引くことのない決意を、明らかな敵意と侮蔑の
+	化粧で伝えた執事と女兵士。
+
+@@soundfade{"volume":0,"time":2500}
+@@message{"faceFile":"06_fa_ivan_bad1_0_2_0_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0413.mp3","target":"message"}
+	「――ＣＲ：５の幹部、マッド・ドッグ。
+	　ナイフ使いのジュリオに用がある。
+	　このクッソ忙しい、面倒なときに……」
+
+@@message{"faceFile":"06_fa_ivan_bad1_0_3_2_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0414.mp3","target":"message"}
+	「ジュリオの野郎だけ遊んでるとか冗談じゃねえ。
+	　――組の用事、シゴトの話に来たんだよ」
+
+@@message{"faceFile":"","label":"チエコ","voiceFile":"","target":"message"}
+	「……な……」
+
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+//;↓屋敷の奥によびかけで
+@@message{"faceFile":"06_fa_ivan_bad1_0_5_0_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0415.mp3","target":"message"}
+	「……おいっ！　ジュリオ！　てめえこのやろう！
+	　いつまでこんなところで腐ってやがる！
+	　ジュリオ！　聞こえてんだろ、おい……おいぃ！」
+
+@@message{"faceFile":"06_fa_ivan_bad1_0_5_5_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0416.mp3","target":"message"}
+	「テメエがしゃっきりしねえと、ジャンのやろうが
+	　このデイバンから逃げちまうぞーー！
+	　出てこいや、ゴルァーー！！」
+
+@@message{"target":"message"}
+	イヴァンが、屋敷の奥につながる暗闇の中に大声を張
+	り上げると……
+	女兵士はスーツのフトコロに手を伸ばし――
+
+@@message{"faceFile":"47_bellett_0_0_0_0.png","label":"ベレット","voiceFile":"bellett_0007.mp3","target":"message"}
+	「チエコ、およしなさい。もう……」
+
+@@message{"faceFile":"","label":"チエコ","voiceFile":"","target":"message"}
+	「し、しかし……！」
+
+@@message{"target":"message"}
+	……だが、そのときには。
+
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;ジュリオ登場　立ち絵など
+//;↓ジャンさんの名前が聞こえたんで無意識に動いてきた　まだよわい幽霊状態
+@@message{"faceFile":"05_fa_giulio_bad1_0_0_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0342.mp3","target":"message"}
+	「…………」
+
+@@message{"faceFile":"","label":"チエコ","voiceFile":"","target":"message"}
+	「……な！？
+	　わ、若旦那様、いけませんお下がりを……！」
+
+@@message{"target":"message"}
+	ジュリオは……
+	幽鬼のように、何の前触れも音もなくその場にいきな
+	り姿を現していたジュリオは――
+
+@@message{"target":"message"}
+	使用人のあいだを、煙か何かのように力なく、音もな
+	くすり抜けて……
+	イヴァンの前に、立っていた。
+
+@@message{"faceFile":"06_fa_ivan_bad1_0_2_0_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0417.mp3","target":"message"}
+	「……けっ――シケたツラしやがって」
+
+//;↓１週間ぶりに口を動かしました
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0343.mp3","target":"message"}
+	「……。ジャ……あ……
+	　……ジャ、さん、が――
+	　なん……だって……」
+
+@@message{"faceFile":"06_fa_ivan_bad1_0_3_0_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0418.mp3","target":"message"}
+	「聞こえたンだろ。
+	　ジャンの野郎がデイバンから逃げる……かもしれね
+	　えが、ちっとマズイ雲行きだ」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0344.mp3","target":"message"}
+	「……ジャ、んさん、が……」
+
+//;血眼ンなって:ちまなこンなって
+@@message{"faceFile":"06_fa_ivan_bad1_0_2_0_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0419.mp3","target":"message"}
+	「いま、な。デイバン中をポリとヤクザ連中が血眼ン
+	　なってガサ入れしてまわってやがる。
+	　ジャンの野郎は丸裸だ、仲間もいねえ――」
+
+@@message{"faceFile":"06_fa_ivan_bad1_0_7_0_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0420.mp3","target":"message"}
+	「下手すりゃ、ジャンの野郎。
+	　明日にでも見つかって晒し者にされちまう。
+	　そのまえに……行くぞ、ジュリオ」
+
+@@image{"file":"05_st_giulio_white_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_2_2_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0345.mp3","target":"message"}
+	「……おれ、が――
+	　俺は……ジャ、ン……さんに。
+	　見捨て、られた……んだ」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_2_2_2_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0346.mp3","target":"message"}
+	「撃って、も……
+	　殺しても、もらえなかった……
+	　ジャンさんは……もう、俺を……」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_4_2_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0347.mp3","target":"message"}
+	「もう……おれは…………」
+
+@@message{"target":"message"}
+	ジュリオの声が……
+	肺の中の空気を吐ききってしまったかのように、細く
+	なって消えてしまう。
+
+@@message{"target":"message"}
+	その身体も、萎れたようにがくり、揺れて……
+	この中では抜きん出て高いジュリオの背丈すらも、白
+	い泥のようになって――
+
+@@image{"file":"BG03_38_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;SE:ガシッ！　つかみかかる
+@@image{"file":"05_st_giulio_white_004.png","y":-14,"target":"image2","flipX":false,"x":880}
+@@image{"file":"06_st_ivan_white_003.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"gashi1","volume":1,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":15,"type":"star","time":150,"x":15}
+@@soundfade{"time":750,"volume":0,"target":"gashi1"}
+@@sound{"volume":1,"file":"BGM_bad06.mp3"}
+@@message{"faceFile":"06_fa_ivan_bad1_0_5_2_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0421.mp3","target":"message"}
+	「ファック！　この……バッカやろうが！」
+
+@@message{"target":"message"}
+	そのジュリオを、彼の胸ぐらを――
+	イヴァンの両の手が捕まえて引き寄せ、揺すり。
+	ジュリオの身体、顔と首をイヴァンは強く揺さぶった。
+
+@@message{"faceFile":"47_bellett_0_0_0_1.png","label":"ベレット","voiceFile":"bellett_0008.mp3","target":"message"}
+	「……！　坊ちゃま――」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_3_2_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0348.mp3","target":"message"}
+	「あ、あ……？」
+
+@@message{"target":"message"}
+	ジュリオの顔、目が……
+	生気を失って淀んでいたその目が、突然の衝撃で揺れ
+	て――宙に、そしてイヴァンのほうに向いた。
+
+@@message{"faceFile":"06_fa_ivan_bad1_0_5_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0422.mp3","target":"message"}
+	「ジュリオてめえ！！
+	　あいつが……ジャンの野郎が！！」
+
+@@image{"file":"06_st_ivan_white_004.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"06_fa_ivan_bad1_0_5_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0423.mp3","target":"message"}
+	「そこらの馬の骨なんぞに……！
+	　ポリやヤクザなんぞにとっ捕まってクビ晒されても
+	　いいってのか！？　ええ？」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_3_2_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0349.mp3","target":"message"}
+	「……ぅ、あ……」
+
+@@message{"faceFile":"06_fa_ivan_bad1_0_5_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0424.mp3","target":"message"}
+	「あいつを電気椅子なんぞで丸焼きにさせる気か！？
+	　クソみてえなヤクザのトロフィーにする気か！？
+	　ジュリオ！　おめーはそれでいいのか！」
+
+//;↓やっと、凍りついてた感情が動き出す
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_3_2_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0350.mp3","target":"message"}
+	「お……俺、は――」
+
+@@image{"file":"06_st_ivan_white_004.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_bad1_0_5_0_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0425.mp3","target":"message"}
+	「今は、こんな有様になっちまったが……！
+	　あいつは、ジャンは――
+	　俺たちの仲間だっただろうが！？」
+
+@@message{"faceFile":"06_fa_ivan_bad1_0_6_2_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0426.mp3","target":"message"}
+	「そのジャンを……放っておく気か？
+	　――俺は、そんなの冗談じゃあねえ！
+	　ジャンとのことは……」
+
+@@message{"faceFile":"06_fa_ivan_bad1_0_3_0_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0427.mp3","target":"message"}
+	「俺たちの手でケリを付ける……！
+	　それがスジってもんじゃねえのか？
+	　ジュリオ、テメェは……どうなんだ！？」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_5_3_2_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0351.mp3","target":"message"}
+	「……っ、う……ぅ、俺、は…………
+	　あのひと、と……
+	　ジャン、さんと……本当は……ずっと――」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_2_2_2_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0352.mp3","target":"message"}
+	「なのに……どうして、こんな…………」
+
+@@image{"file":"06_st_ivan_white_001.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;↓自分も無力感でガックリいきそう
+@@message{"faceFile":"06_fa_ivan_bad1_0_2_2_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0428.mp3","target":"message"}
+	「……そいつは、みんなおんなじだ。
+	　ジャンに、あのクソったれたムショから出してもらっ
+	　たオレたち、みんな……同じだ」
+
+@@image{"file":"06_st_ivan_white_003.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"06_fa_ivan_bad1_0_3_0_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0429.mp3","target":"message"}
+	「だから……！！
+	　ジャンのことは、俺たちで終わらせるんだ！
+	　掟も、誇りも名誉ももう関係ねえ」
+
+@@message{"faceFile":"06_fa_ivan_bad1_0_3_5_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0430.mp3","target":"message"}
+	「コイツは……
+	　俺たちと、ジャンのハナシだ……！
+	　ポリもヤクザも――関係ねえ！　そうだろ？」
+
+//;↓自分の絶望を言葉にして、覚悟完了
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_2_2_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0353.mp3","target":"message"}
+	「……俺は……あのひと、と…………
+	　いきたかった……　でも、もう……
+	　――わかった。イヴァン、すまない……」
+
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"target":"image2","flipX":false,"x":880}
+@@image{"file":"06_st_ivan_white_001.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;チッコ:チエコの愛称
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_0_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0354.mp3","target":"message"}
+	「チッコ。車の用意を、頼む。
+	　……ベレット、留守を頼むぞ――」
+
+@@message{"faceFile":"47_bellett_0_0_0_0.png","label":"ベレット","voiceFile":"bellett_0009.mp3","target":"message"}
+	「……坊ちゃま。
+	　かしこまりましてございます」
+
+//;↓どうか坊ちゃまを……　の言葉が途中で詰まったかんじで
+@@message{"faceFile":"47_bellett_0_0_0_0.png","label":"ベレット","voiceFile":"bellett_0010.mp3","target":"message"}
+	「コマンダンテ・フィオーレ。先ほどは失礼を。
+	　……どうか――」
+
+@@message{"faceFile":"06_fa_ivan_bad1_0_2_0_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0431.mp3","target":"message"}
+	「ああ――車だったら俺のに乗っていけばいい。
+	　行くぜ、ジュリオ。急がねえと。
+	　クッソ面倒なことになる」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0355.mp3","target":"message"}
+	「……わかった」
+
+@@se{"playCount":0,"ambient":true,"id":"IvanStep2","volume":0.5,"file":"SE_Footstep_0059.mp3"}
+@@image{"file":"BG03_38_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"target":"image2","flipX":false,"x":880}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"GiuStep1","volume":0.7,"file":"SE_Footstep_0059.mp3"}
+@@image{"file":"BG03_38_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":2500,"volume":0,"target":"IvanStep2"}
+@@soundfade{"time":2500,"volume":0,"target":"GiuStep1"}
+	イヴァンがあごをグイ、とこすって背を向け、歩き出
+	すと――
+	ジュリオも二人の使用人をチラと見、その後を追う。
+
+//;SE:絨毯の上の足音　二人　急ぎ足
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"06_fa_ivan_bad1_0_2_1_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0432.mp3","target":"message"}
+	「……もうハナシしてもかまわねえな。ジャンの
+	　野郎が、っつーかアレッサンドロ親父が、だな。
+	　面倒なお荷物をジャンに持たせちまってる」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0356.mp3","target":"message"}
+	「……ボスも、無事か。
+	　荷物とは――」
+
+@@message{"faceFile":"06_fa_ivan_bad1_0_2_3_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0433.mp3","target":"message"}
+	「……親父、何をトチ狂ったか――
+	　ジャンと会ったときに、組のエンブレム、をな。
+	　あの指輪を渡しちまったらしい」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_3_0_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0357.mp3","target":"message"}
+	「……トスカニーニの、紋章を……？
+	　なぜ……あれは組織のボスが代々――
+	　……あ……まさ、か…………」
+
+@@message{"faceFile":"06_fa_ivan_bad1_0_2_2_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0434.mp3","target":"message"}
+	「親父は親父なりに――
+	　二言はねえって男を張りたかったのかもな。
+	　……俺たちを逃がすとき、そういう約束だったんだ」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_5_3_0_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0358.mp3","target":"message"}
+	「じゃあ……ボス、デル・サルトは――」
+
+@@message{"faceFile":"06_fa_ivan_bad1_0_3_2_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0435.mp3","target":"message"}
+	「だが……今のジャンは、俺たちの敵、ギャングだ。
+	　その野郎に印章をこのまま持って行かれちまったら
+	　俺たちゃコーサ・ノストラの笑いモンだぜ」
+
+//;↓ジュリオ的にはその未来がハッピーエンド。嬉ション出そう。
+@@message{"faceFile":"05_fa_giulio_bad1_0_4_2_2_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0359.mp3","target":"message"}
+	「……それ、なら――
+	　ジャンさんが印章をもって名乗りを上げたら。
+	　なら……あのひとが、コーサ・ノストラの後継者、だ」
+
+//;↓というジュリオの都合は知らないので。そうなるとマズイのニュアンス。会話の噛み合わないふたり。
+@@message{"faceFile":"06_fa_ivan_bad1_0_6_0_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0436.mp3","target":"message"}
+	「……そういうこった。
+	　だから、ジャンの野郎は――意地でも、絶対に！
+	　絶対に、オレたちの手で押さえるんだ……！」
+
+@@message{"target":"message"}
+	イヴァンが、低く、吠えるように言い放つと。
+	二人の男は、コーサ・ノストラ、ＣＲ：５の幹部であ
+	るイヴァンとジュリオは――
+
+@@message{"target":"message"}
+	鉄のように押し黙ったまま、急ぎ足で屋敷の門の方へ
+	進んでいった。
+
+// →[divan23_01police:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

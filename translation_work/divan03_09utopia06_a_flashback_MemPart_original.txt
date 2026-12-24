@@ -1,0 +1,104 @@
+//回想パート
+
+//;■このシーンのようす。
+//;ジェルソミーナが仕事に行っている間、ジャンは修道院併設の孤児院（託児も可）に預けられている。
+//;アレッサンドロの中でのイーサンの印象は“ジェルソミーナと子を捨てた男”。
+//;イーサンがデイバンに戻ったと知ったアレッサンドロ。怒り心頭。イーサンを殺したい気持ち高まる。
+//;殺し合いの前にジャン（いろいろこじらせた頭で考えた結果“俺の子供（になる予感）”）の顔を見に来たロマンチスト・サンドロをテレサが冷たく諭す。
+//;まさかおまえ、自分は悪くないと思ってるんじゃなかろうね？　と。
+//;EV▽▽▽範囲未定:bad_ev092
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"bad_ev092_divan03_09utopia06_a_flashback.png","flipX":false,"target":"image1","y":-14}
+@@image{"file":"vignette_02_flashback.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+// 初期値に対する操作→操作後の色でreverseで初期値に戻す→で繰り返し
+@@effect{"wait":false,"patterns":[{"ease":"Cubic","easeType":"easeOut","time":2000,"params":{"matrix":[2,0,0,0,0,0,2,0,0,0,0,0,2,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"ease":"Cubic","easeType":"easeIn","time":2000,"params":{"reverse":true,"matrix":[2,0,0,0,0,0,2,0,0,0,0,0,2,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"ease":"Cubic","easeType":"easeOut","time":2000,"params":{"matrix":[0.5,0,0,0,0,0,0.5,0,0,0,0,0,0.5,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"ease":"Cubic","easeType":"easeIn","time":2000,"params":{"reverse":true,"matrix":[0.5,0,0,0,0,0,0.5,0,0,0,0,0,0.5,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BrightUpDown_flashback","motionBlur":false,"loop":true,"target":"image1"}
+@@sound{"volume":1,"file":"BGM_17.mp3"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf04_cylindrical06_slt_rt.png"}
+@@wait{"force":false,"time":500}
+@@message{"label":"アレッサンドロ","voiceFile":"alex_0004.mp3","target":"message"}
+	「……今日は、そのチビのつらを見に来ただけだ。
+	　悪いが、俺は忙しいんでな。
+	　ここでお前のお説教を聞きたい気分じゃねえんだ」
+
+//;↓このシーンのテレサは子供を起こさないよう、終始声を荒げる事はありません。
+@@message{"label":"テレサ","voiceFile":"teresa_0091.mp3","target":"message"}
+	「声が大きいわよ、アレックス。
+	　……ジャンが起きてしまうわ、せっかく眠ったのに。
+	　それで？　忙しいって、どこかへお出かけかしら？」
+
+@@message{"label":"アレッサンドロ","voiceFile":"alex_0005.mp3","target":"message"}
+	「決まってる……！
+	　イーサンの野郎を探し出して……ケリをつける。
+	　あの野郎、こそこそデイバンに戻ってきやがって！」
+
+@@message{"label":"アレッサンドロ","voiceFile":"alex_0006.mp3","target":"message"}
+	「今ごろ、どの面を下げてジェルソミーナとこのチビ
+	　に会いに来たんだ、あいつ……！
+	　とにかく……あいつだけは許せねえ、生かしておけん」
+
+@@message{"label":"テレサ","voiceFile":"teresa_0092.mp3","target":"message"}
+	「ふん。吠えるのもいいけど――
+	　じゃあ、なに？
+	　奪われたジェルソミーナは、あなたの妻だったの？」
+
+@@message{"label":"アレッサンドロ","voiceFile":"alex_0007.mp3","target":"message"}
+	「……！　なっ……そ、そりゃ」
+
+@@message{"label":"テレサ","voiceFile":"teresa_0093.mp3","target":"message"}
+	「あなた、ジェルソミーナと婚約してたかしら？
+	　指輪を買ってあげた？　二人で住む家を用意した？
+	　彼女に、愛してるって一度でも言ったことがあって？」
+
+@@message{"label":"アレッサンドロ","voiceFile":"alex_0008.mp3","target":"message"}
+	「……お、俺は……ずっと、あの子と――」
+
+//;唐変木＝とうへんぼく
+//;↓淡々となじる
+@@message{"label":"テレサ","voiceFile":"teresa_0094.mp3","target":"message"}
+	「彼女に何一つしてあげられなかった唐変木が。
+	　“イーサンに奪われた”なんて、どの面下げて。
+	　聞いているこっちが恥ずかしくなってくるわね」
+
+@@message{"label":"テレサ","voiceFile":"teresa_0095.mp3","target":"message"}
+	「責任も取らずに逃げ出したイーサンもクソだけど。
+	　……ふふ。
+	　まあ、あなたたち二人はお似合いよ。アレックス」
+
+@@message{"label":"テレサ","voiceFile":"teresa_0096.mp3","target":"message"}
+	「殺し合いでも何でも好きにしなさいな」
+
+@@message{"label":"アレッサンドロ","voiceFile":"alex_0009.mp3","target":"message"}
+	「ぐ……ぐぬ、ぬ……」
+
+@@message{"label":"テレサ","voiceFile":"teresa_0097.mp3","target":"message"}
+	「そろそろジェルソミーナが戻るわ。
+	　――もう、行って。アレックス。
+	　今、あの子と会ってもお互いつらいだけでしょう」
+
+@@message{"label":"アレッサンドロ","voiceFile":"alex_0010.mp3","target":"message"}
+	「…………わかったよ。……ジャン、まだ寝てるか。
+	　テレサ、そのちびを……たのむな――」
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@effectcommand{"command":"commandStop","id":"UC_BrightUpDown_flashback"}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+//
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"volume":0,"time":0}
+@@wait{"force":false,"time":2000}
+//;EVここまで▲▲▲
+

@@ -1,0 +1,299 @@
+//シーンID[ as01_bernardo_019 ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;３日目　混乱する現場　事件はそこら中で起こっている
+//;ＳＥ　足音
+//;背景　廊下
+@@se{"playCount":0,"ambient":false,"id":"Chin1","volume":0.6,"file":"SE_ld1_00186.mp3"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Elevator_Open","volume":0.6,"file":"SE_ld1_00185.mp3"}
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical04_hrz.png"}
+@@message{"target":"message"}
+	上の階に戻った俺を、ベルナルドの部下が青い顔で
+	呼び止める。
+
+@@soundfade{"time":500,"volume":0,"target":"Elevator_Open"}
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_1_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0036.mp3","target":"message"}
+	「カポ・デルモンテ、市街からの緊急連絡です。
+	　グレゴレッティ幹部から──」
+
+@@message{"faceFile":"01_fa_gian_3_1_1_0_4_0_0.png","label":"ジャン","voiceFile":"gian_3016.mp3","target":"message"}
+	「……俺の執務室に回してくれ、すぐに出る！」
+
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_Footstep_0022.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+	きしむみたいな嫌な予感がした。俺は自分の部屋へと
+	駆け出していく、連絡室ではなく俺の部屋なら秘密の
+	会話が出来る──。
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@se{"playCount":0,"ambient":false,"id":"Door_Open1","volume":0.55,"file":"SE_Facilities_0014.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;背景　ジャンの執務室
+
+@@image{"file":"BG10_02_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Door_Open1"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Box_Open","volume":0.8,"file":"SE_445.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Box_Open"}
+@@message{"target":"message"}
+	兵隊は、部屋の壁に埋め込まれた箱を開き、いつもと
+	違う線を引っ張ってきて電話機に繋ぐ。
+
+@@sestop{"id":"Box_Open"}
+	お辞儀すると、話を聞かないよう部屋から走り去って
+	いった。
+
+@@message{"target":"message"}
+	俺は急いで受話器を耳に──。
+
+//04_fa_luchino_1_1_2_0_1.png
+@@message{"faceFile":"","label":"ルキーノ","voiceFile":"luchino_0455_phone.mp3","target":"message"}
+	「──どうなってんだ！？」
+
+@@message{"faceFile":"01_fa_gian_3_1_1_0_5_0_0.png","label":"ジャン","voiceFile":"gian_3017.mp3","target":"message"}
+	「そりゃこっちの台詞だ、どうした！？　今どこだ？」
+
+//04_fa_luchino_5_1_0_0_0_1_0_0.png
+@@message{"faceFile":"","label":"ルキーノ","voiceFile":"luchino_0456_phone.mp3","target":"message"}
+	「……デイバン駅だ。俺と顧問が着く前から、
+	　特急ホームに別の集団がみっしりだ──！」
+
+@@message{"faceFile":"01_fa_gian_2_1_9_1_1_0_0.png","label":"ジャン","voiceFile":"gian_3018.mp3","target":"message"}
+	「──！？」
+
+//;表記:私兵、読み:トルッパ
+//04_fa_luchino_5_1_6_1_0_1_0_0.png
+@@message{"faceFile":"","label":"ルキーノ","voiceFile":"luchino_0457_phone.mp3","target":"message"}
+	「黒服ども、役員会の私兵たちだ！
+	　あいつら、駅員や市警とトラブルを起こしやがっ
+	　て、そこに俺達が着いて──」
+
+//04_fa_luchino_2_1_5_0_3_1_0_0.png
+@@message{"faceFile":"","label":"ルキーノ","voiceFile":"luchino_0458_phone.mp3","target":"message"}
+	「カヴァッリ顧問は、自発的に、任意で市警に引っ張
+	　られた。そうでもしないと市警がカンシャク起こし
+	　そうでな──」
+
+//;表記:私兵、読み:トルッパ
+@@message{"faceFile":"01_fa_gian_2_1_1_1_7_1_0.png","label":"ジャン","voiceFile":"gian_3019.mp3","target":"message"}
+	「役員会の私兵が、なんで！？」
+
+//04_fa_luchino_4_1_6_4_4_0_0_0_0.png
+@@message{"faceFile":"","label":"ルキーノ","voiceFile":"luchino_0459_phone.mp3","target":"message"}
+	「それも俺の台詞だ！　尋ねても“シカゴのドンを
+	　お出迎えするよう役員会から命じられた”としか
+	　言わん──」
+
+//04_fa_luchino_1_1_1_0_1.png
+@@message{"faceFile":"","label":"ルキーノ","voiceFile":"luchino_0460_phone.mp3","target":"message"}
+	「あいつら、俺達のような“一家”じゃない。
+	　兄貴も親もいないからな。正規の幹部と兵隊を、
+	　ここぞとばかりに見下してきやがる──」
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_1_0.png","label":"ジャン","voiceFile":"gian_3020.mp3","target":"message"}
+	「まさか──役員会が、幹部会を裏切ったのか？」
+
+@@message{"target":"message"}
+	それは、考えられる最悪のパターンだった。
+
+//04_fa_luchino_2_1_5_0_3_1_0_0.png
+@@message{"faceFile":"","label":"ルキーノ","voiceFile":"luchino_0461_phone.mp3","target":"message"}
+	「わからん──意図も見えん。
+	　ジャン、もうすぐエルネストの列車が到着する。
+	　どうすりゃ良い──？」
+
+@@message{"faceFile":"01_fa_gian_3_1_1_0_5_1_0.png","label":"ジャン","voiceFile":"gian_3021.mp3","target":"message"}
+	「……その場で待機してくれ、こちらからすぐ、確認
+	　して連絡する！」
+
+//;ＳＥ　電話切る、チン
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_oku1","volume":0.6,"file":"SE_A6_14396.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	どういうことだ──？
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_oku1"}
+@@message{"target":"message"}
+	電話を切り、とにかく連絡室で情報を確認しようと振り
+	向いた俺の目の前──。
+
+@@soundfade{"volume":0,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"Door_Open2","volume":0.75,"file":"SE_Facilities_0047.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	ノックもなしに、扉が開いた。
+
+@@soundfade{"time":500,"volume":0,"target":"Door_Open2"}
+@@se{"playCount":0,"ambient":false,"id":"BonGee_Step01","volume":0.7,"file":"SE_S182-05.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"BonGee_Step01"}
+	ずかずかと、俺の執務室に入ってくる、老人とオッサ
+	ン達。見覚えは──ある。
+
+@@sestop{"id":"BonGee_Step01"}
+	役員会の面々だ。
+	先頭は、おなじみの重役ボンドーネ。
+
+@@sound{"volume":0,"file":"BGM_bad05.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@message{"faceFile":"36_fa_bondone_0_1_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0144.mp3","target":"message"}
+	「ご機嫌麗しゅう、カポ・デルモンテ。
+	　気持ちの良い朝ですな──」
+
+@@message{"target":"message"}
+	続いて、役員達が、ふてぶてしく俺に挨拶する。
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_4_0_0.png","label":"ジャン","voiceFile":"gian_3022.mp3","target":"message"}
+	「何の用だ。アポなしに、許可も取らずカポの自室に
+	　足を踏み入れて、……役員会は、どういうことだ？
+	　デイバン駅で何をしている！？」
+
+@@message{"target":"message"}
+	今日は一体、何回、“どういうことだ”って口にしたっ
+	けな──？
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0145.mp3","target":"message"}
+	「……それはこちらも同じですな」
+
+@@message{"faceFile":"01_fa_gian_3_1_1_0_5_0_0.png","label":"ジャン","voiceFile":"gian_3023.mp3","target":"message"}
+	「忘れるな。ＣＲ：５という組織の、俺は二代目。
+	　あんたらは──なんだ？　どちらが上だ？
+	　質問に答えろ！」
+
+@@message{"faceFile":"01_fa_gian_2_1_1_0_7_0_0.png","label":"ジャン","voiceFile":"gian_3024.mp3","target":"message"}
+	「なんで駅に、アンタらの兵隊が居る。しかも市警と
+	　トラブルを起こしたな、かばったカヴァッリ顧問は
+	　市警に連行された。どういうつもりだ！？」
+
+@@message{"target":"message"}
+	だが俺の詰問にも、役員達は涼しい顔で──。
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0146.mp3","target":"message"}
+	「――シカゴのエルネスト・ボング氏から、今回の問
+	　題について、我ら役員会に連絡があった」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0147.mp3","target":"message"}
+	「よって、こちらが話し合いのため、デイバンにお呼
+	　びした──」
+
+@@message{"target":"message"}
+	なにィ──。
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0148.mp3","target":"message"}
+	「ボング氏の歓待と協議はこちらでする。
+	　──幹部会は自分たちの仕事をしていろ、これ以上、
+	　問題を増やしてくれるな」
+
+//;怒り
+@@message{"faceFile":"01_fa_gian_3_1_5_0_5_0_0.png","label":"ジャン","voiceFile":"gian_3025.mp3","target":"message"}
+	「勝手なことを……！！」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0149.mp3","target":"message"}
+	「今回の問題を引き起こしたのは、幹部会の若者達の
+	　勝手な行動だ。我ら役員会が幹部会を補い、助けて
+	　やっておるのだ」
+
+@@message{"faceFile":"01_fa_gian_4_1_4_2_1_0_0_0.png","label":"ジャン","voiceFile":"gian_3026.mp3","target":"message"}
+	「役員会の決議はこっちに届いてねえ！
+	　昨日の幹部会決議、シカゴへの対策を幹部会と顧問
+	　で行う旨は、きっちり通達した筈だぜ！」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0150.mp3","target":"message"}
+	「連絡が前後したようだな──」
+
+@@message{"faceFile":"01_fa_gian_3_1_1_0_6_0_0.png","label":"ジャン","voiceFile":"gian_3027.mp3","target":"message"}
+	「そんな弁明がカポに通用すると思ってるのか！」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0151.mp3","target":"message"}
+	「フン、こちらからも質問がある――。
+	　組織の予算と一部の会社の権利が、無断で、しかも
+	　使途不明のまま動かされているのを掴んでいる」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0152.mp3","target":"message"}
+	「この件、役員会への報告がまだのようだが！？」
+
+@@message{"target":"message"}
+	俺は、それが何を指しているのか、そもそも事実か否
+	かの判断がつかず、咄嗟に黙る。
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0153.mp3","target":"message"}
+	「──それを動かしているのは、幹部オルトラーニ。
+	　もしやこの危機的状況に、マネーゲームか？
+	　それとも高跳び用の資金でも集めているのか」
+
+@@message{"faceFile":"01_fa_gian_4_1_5_0_2_1_0_0.png","label":"ジャン","voiceFile":"gian_3028.mp3","target":"message"}
+	「………………」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0154.mp3","target":"message"}
+	「それを把握してもおらず、カポの地位がよくもつと
+	　まりますな」
+
+@@message{"target":"message"}
+	このハンプティ・ダンプティは、俺の神経を逆撫でし
+	ようとしているのだ。
+	つまり、落ち着け、俺。
+
+@@message{"target":"message"}
+	コイツを塀の上から落っことすチャンスは今じゃない
+	──まだ先だ。
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_5_0_0.png","label":"ジャン","voiceFile":"gian_3029.mp3","target":"message"}
+	「……ベルナルドは、今、おまわりとナシをつけてる。
+	　それが終わったら、幹部会議だ。説明の場を設ける、
+	　そこに役員の傍聴を許そう」
+
+@@message{"faceFile":"36_fa_bondone_0_1_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0155.mp3","target":"message"}
+	「……フ…………」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_2_0_0_0.png","label":"ジャン","voiceFile":"gian_3030.mp3","target":"message"}
+	「アレッサンドロ親父がシカゴに、和議の算段をつけ
+	　に行ってる、それが無事に終わるまでエルネストを
+	　黙らせようと、幹部会では──」
+
+@@message{"target":"message"}
+	話している途中で、俺は気付いた。
+
+@@message{"target":"message"}
+	ボンドーネを始めとした役員達、──こいつら、俺の
+	ハナシ聞く気ねえな……と。
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0156.mp3","target":"message"}
+	「その、デル・サルトだが。シカゴで行方不明、連絡
+	　途絶というではないか。どうせまた女の尻を追いか
+	　けているのだろうが──」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0157.mp3","target":"message"}
+	「カポは二代に渡って無責任が過ぎるな。
+	　迷惑を掛けるところばかり良く似ておる。
+	　これは組織にとっても問題だ……」
+
+@@message{"target":"message"}
+	――俺も、薔薇の粛清の真似事をするべきか？
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0158.mp3","target":"message"}
+	「……そろそろ列車が到着する時間だ。
+	　以上、ボング氏の問題はこちらで処理する、幹部会
+	　は手出し無用──」
+
+@@se{"playCount":0,"ambient":false,"id":"Door_Close1","volume":0.55,"file":"SE_S051-5601.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Door_Close1"}
+	言いたい放題言って、役員達は俺の部屋を出ていった。
+
+// →[as01_bernardo_020:]
+@@sestop{}
+// END

@@ -1,0 +1,238 @@
+//シーンID[ divan11_08cr5leaders ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":1,"file":"BGM_17.mp3"}
+@@image{"file":"BG50_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;■ジャンの捕縛に失敗したルキーノ。
+//;ＤＧ団は新たな通信方法を編み出し、再び襲撃を繰り返す。
+//;ＤＧ団の通信を割り出せず困惑するベルナルドとルキーノの会話。
+//;背景:デイバン/デイバンホテル/外観（夕）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_14_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@wait{"force":false,"time":500}
+//;背景:デイバン/デイバンホテル/ベルナルドの電話部屋（夕）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_18_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//;演出SE　電話のベル　いくつか
+//;ベルナルド登場
+//;↓電話にて部下からの報告、厳しい決断
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_5_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0257.mp3","target":"message"}
+	「……わかった。
+	　これ以上は張り付いていてもムダだな。
+	　いったん、市街からは撤退しろ。全員だ」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_1_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0258.mp3","target":"message"}
+	「……そうだ。
+	　ドッグ・グレイブのやつらは、ジャンは――
+	　たった１日で、こちらの裏をかいてきた」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_0_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0259.mp3","target":"message"}
+	「あちらの手の内がわかるまでは、傍受も攻撃も
+	　中止する。……ああ、わかっている。
+	　交換台には俺から連絡をしておく。以上だ」
+
+//;受話器を置く
+
+@@se{"playCount":0,"ambient":false,"id":"juwaki1","volume":1,"file":"SE_Electric_0015.mp3"}
+	この電話と電流の玉座。
+	ＣＲ：５の連絡室の主、ベルナルドは部下への指示を
+	告げた受話器を下ろし……
+
+@@soundfade{"time":500,"volume":0,"target":"juwaki1"}
+	疲労がにじみ出した息を、深く吐いた。
+	そのベルナルドのデスクに肘をついていた大柄な男が、
+	この部屋は禁煙だったのを思い出して舌打ちし、
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_1_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0328.mp3","target":"message"}
+	「……チ。
+	　昨日の夜は、このテーブルに俺たちのチップが
+	　山盛りになってたような気がしたんだが、な」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_1_0_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0329.mp3","target":"message"}
+	「あっという間にひっくり返されちまった、か。
+	　ジャンの野郎。
+	　とんだイカサマ、いや……バクチ打ちだったわけだ」
+
+@@se{"playCount":0,"ambient":false,"id":"megane1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"megane1"}
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_2_0_0_0_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0260.mp3","target":"message"}
+	「……ああ。あいつは、そうさ――昔から……」
+
+@@message{"target":"message"}
+	ベルナルドは、疲れた目から眼鏡を外し……
+	なにか、遠い昔を思い出すようにして言う。
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_2_0_0_0_0_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0261.mp3","target":"message"}
+	「ジャンは、とんでもなくツイてる男だった。
+	　……ハハハ、ウソみたいだが――」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_2_1_0_0_0_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0262.mp3","target":"message"}
+	「アイツは、賭け事が好きじゃなかった。
+	　バクチは簡単に勝てすぎて、つまらない、と。
+	　勝ちすぎて胴元に睨まれると面倒だ、ってね」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_0_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0330.mp3","target":"message"}
+	「……マジかよ。
+	　賭場の連中から聞いてはいたが……。
+	　お前まで、そんなこと――」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_2_5_0_0_0_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0263.mp3","target":"message"}
+	「ああ、大マジさ。
+	　俺は……」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_2_0_0_0_0_0_1.png","label":"ベルナルド","voiceFile":"bernardo_0264.mp3","target":"message"}
+	「あいつの兄貴分だった頃に――
+	　この目で、それを何度も見てきた。
+	　ラッキードッグの伝説は伊達じゃないのさ」
+
+@@message{"target":"message"}
+	ベルナルドは、シルクでレンズを拭いた眼鏡を
+	再び顔に戻し……
+	そのガラスよりも冷たくなった目で、そして舌で。
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_3_0_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0265.mp3","target":"message"}
+	「だが、今回の反撃はツキとかそんなものじゃない。
+	　ジャンは――ドッグ・グレイブは、完全に俺たちの
+	　ウラをかいてきた。実力で、ね」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_3_1_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0266.mp3","target":"message"}
+	「……ヤツらが、襲撃の時に連絡を取り合っているの
+	　は確かなんだが――
+	　公衆電話の網には、まったく引っかからなくなった」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_2_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0267.mp3","target":"message"}
+	「……伝令を使っていたらあれほど早くは動けない。
+	　現状……ジャンたちがどうやって通信しているのか
+	　さっぱりわからない、お手上げだ」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_0_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0331.mp3","target":"message"}
+	「……あいつらが公衆電話を使わなくなった、という
+	　ことは――こちらの傍受に気づいた……
+	　それがわかる能力のあるやつが向こうに居るんだな」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_0_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0268.mp3","target":"message"}
+	「そうなる、な……
+	　――それがわかる能力のあるやつといったら……
+	　限られてる」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_5_3_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0269.mp3","target":"message"}
+	「想像したくもないが――
+	　俺の下で諜報の仕事をしていた男たちを一度
+	　洗い直したほうが良さそうだ」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_0_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0332.mp3","target":"message"}
+	「昨日、だがな。ヤケに出来る野郎どもがドッグ・
+	　グレイブにそろっていやがると思ったら――
+	　とんだ笑い話だ……」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_5_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0333.mp3","target":"message"}
+	「俺のシノギの――現場の、労務者を仕切ってた
+	　親方のひとりが、ジャンについていやがった……。
+	　組織に刃向かって、な。くそ……」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_0_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0270.mp3","target":"message"}
+	「現場の親方？
+	　小銭で失業者を集めて使う、あの仕事の？
+	　そんな連中、刺青すらもらっていないだろう」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_5_2_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0334.mp3","target":"message"}
+	「俺はその刺青も入れていない下っ端に殺されかけた。
+	　……いや――もっと悪い。
+	　情けまでかけられて……クソ、借りを作っちまった」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_3_2_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0335.mp3","target":"message"}
+	「俺たちは、てっきり……
+	　幹部候補クラスの連中が裏切っていると思っていた。
+	　ハハッ、そりゃあ見つからないはずだ」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_2_0_2_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0271.mp3","target":"message"}
+	「ふふ……だな――。
+	　それより、イヴァンは？」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_0_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0336.mp3","target":"message"}
+	「ああ、こっちはイヴァンと連絡が取れてな。
+	　――直接は話せなかったが……
+	　あいつはあいつで、苦戦しちまってるらしいぜ」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0272.mp3","target":"message"}
+	「そうか、イヴァンもジャンを追っているのか――」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_2_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0337.mp3","target":"message"}
+	「ああ。正直な話……
+	　このデイバンで、戦争に使える荒くれをいちばん
+	　集められるのは――あいつ、イヴァンだ」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_5_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0273.mp3","target":"message"}
+	「……だろうな。
+	　もし、あいつが俺たちに敵対していたら――
+	　こっちはジャンどころじゃなかった、な」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_5_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0338.mp3","target":"message"}
+	「まったくだ。
+	　そのイヴァンだが……やはり、昔の犬で苦労している。
+	　兵隊とか武器を、ジャンに横取りされているそうだ」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_5_1_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0274.mp3","target":"message"}
+	「……ファック。
+	　なんてこった、ドッグ・グレイブの軍隊じみた火力
+	　はイヴァンの倉庫が、火元か……」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_4_0_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0339.mp3","target":"message"}
+	「イヴァンも、昔の手下に裏切られてヤケドを
+	　している。
+	　……な？」
+
+@@message{"target":"message"}
+	手をひらひらさせてみせたルキーノ。
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_2_5_2_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0275.mp3","target":"message"}
+	「はは……
+	　まさか、俺たち全員――
+	　昔の飼い犬に手を噛まれるとはね」
+
+@@message{"target":"message"}
+	ベルナルドはその動きに向けた目を……
+	書類と埃が積もったデスクの上に落とす。
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_2_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0276.mp3","target":"message"}
+	「……その飼い犬に――子飼いの部下たちに――
+	　しばらくエサをやれなかったのは俺たちの責任だ。
+	　……逃げられても、仕方がない」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_3_0_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0340.mp3","target":"message"}
+	「だが、何事もなく戻ってきた部下が大半だぜ。
+	　……裏切った連中は――カッツォ。
+	　ジャンの野郎に、いったいいくら積まれたんだか」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_1_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0277.mp3","target":"message"}
+	「……。
+	　……カネじゃないのかも、な」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_0_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0341.mp3","target":"message"}
+	「ン？　なんだって」
+
+//;イヴァンはジャンと再会後、役員会の手を逃れるためＣＲ５へ戻らず潜伏中。
+//;ベルナルド、ルキーノから協力を要請中。
+@@message{"faceFile":"03_fa_bernardo_bad1_0_3_0_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0278.mp3","target":"message"}
+	「……いや――なんでもない。
+	　ルキーノ、イヴァンとの交渉はこれまで通り頼む」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_4_0_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0342.mp3","target":"message"}
+	「ああ、まかせろ」
+
+// →[divan11_09laputa:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

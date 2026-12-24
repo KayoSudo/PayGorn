@@ -1,0 +1,11 @@
+//★カーチェイス後、失血死：ゲームオーバー
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"divan11_14chase04_c_badend"},"global":false}
+// ▼ラッキー値変動
+@@params{"randomFlg":false,"parameter":{"LuckyPoint":"-20"},"global":false}
+@@call{"clearAfter":false,"id":"__LuckyProcess"}
+// ▼▼[divan11_14chase04_c_badend]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__divan11_14chase04_c_badend"}
+// ▽次のシーン：ゲームオーバー画面
+@@call{"clearAfter":true,"id":"__GameOver"}

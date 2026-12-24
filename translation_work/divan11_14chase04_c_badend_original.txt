@@ -1,0 +1,48 @@
+//シーンID[ divan11_14chase04_c_badend ]
+
+@@image{"file":"BG03_30_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical02_vrt.png"}
+//;演出　フェードアウト画面のまま
+//;SE:走ってる車の音　フェードインして、またフェードアウト
+
+@@message{"target":"message"}
+	……俺は――
+
+@@message{"target":"message"}
+	……ああ、どこかに落ちていってるこの感覚。
+	……そういうことか。
+	……やっと、来るべきものが来やがった……か……
+
+//;SE:涼しい金属音　チリーン……
+//;画面演出　真っ暗な中に、ジャンさんのリングがカットイン
+@@se{"playCount":0,"ambient":false,"id":"chirin1","volume":0.2,"file":"SE_S053-4700.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf05_circle01.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf05_circle01.png"}
+@@image{"file":"ring.png","flipX":false,"target":"back","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	……あの、リング。
+	……いつも持ってたのに、無くしたあの輪っか。
+	……今、どこにあるんだっけなぁ……
+
+//;リングもフェードアウト
+@@message{"target":"message"}
+	……ああ、そうだった――
+
+@@message{"target":"message"}
+	……バクシーの野郎が、今でも………………
+
+@@soundfade{"time":1500,"volume":0,"target":"chirin1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+// →[GameEnd:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

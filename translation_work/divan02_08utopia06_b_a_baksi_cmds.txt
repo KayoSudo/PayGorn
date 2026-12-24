@@ -1,0 +1,74 @@
+//シーンID[ divan02_08utopia06_b_a_baksi ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;ココからバクシー視点
+//;SE:鉄扉　開く　ゆっくり
+//;背景:デイバン/ロックフォート港/アジト・ユートピア/内部（初期状態、夜、照明）
+@@se{"playCount":0,"ambient":false,"id":"open","volume":0.6,"file":"SE_A5_07205.mp3"}
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical03_hrz.png"}
+@@soundfade{"volume":0,"target":"open"}
+@@se{"playCount":0,"ambient":false,"id":"BakStep","volume":1,"file":"SE_Footstep_0027.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"BakStep"}
+@@image{"file":"02_st_baxy_divan_002_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1197.mp3","target":"message"}
+
+@@image{"file":"02_st_baxy_divan_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1198.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;SE:バクシー足音　ゆっくり
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_2_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1199.mp3","target":"message"}
+
+@@se{"playCount":0,"ambient":false,"id":"hukuro","volume":0.5,"file":"SE_Kitchen_0007.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"hukuro"}
+
+//;SE:ソファに座る　ゆっくり
+
+@@se{"playCount":0,"ambient":false,"id":"suwaru","volume":1,"file":"SE_Action_0008.mp3"}
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+
+//;うっかり勃起
+@@soundfade{"time":500,"volume":0,"target":"suwaru"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_0_2_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1200.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+//;SE:ルガーをジャキン
+//;ちょいと間
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"jaki","volume":1,"file":"SE_Weapon_0041.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"jaki"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":2000}
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__divan02_08utopia06_b_a_baksi_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+
+@@wait{"force":false,"time":1000}
+@@soundfade{"volume":0,"time":1500}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1500,"pattern":"amf04_cylindrical01_vrt.png"}
+@@wait{"force":false,"time":2000}
+@@sestop{}
+// →[divan03_01cantare01:]
+// END

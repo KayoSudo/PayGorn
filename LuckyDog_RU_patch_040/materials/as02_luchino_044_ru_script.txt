@@ -1,0 +1,196 @@
+//シーンID[ as02_luchino_044 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;ノーマンを始末した後
+
+@@se{"id":"Sinbun1","volume":1,"file":"SE_A6_17469.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf03_slant01_lt.png","reverse":true}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf03_slant01_lt.png","reverse":true}
+@@soundfade{"time":1500,"volume":0,"target":"Sinbun1"}
+@@sound{"file":"BGM_17.mp3","volume":1}
+	Специальный репортаж первым начал
+	„Дайван Трибьюн“.
+
+//▼wasのデフォルトの命令セットはアルファ値がないためunityだと不可視状態に処理される
+//SepiaとSepia_REVには同一のマトリクスを書くこと
+@@image{"y":-14,"file":"BG03_45_01.png","flipX":false,"target":"image1"}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@effect{"wait":true,"patterns":[{"time":50,"pattern":"colorMatrix","params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]}}],"id":"UC_Sepia","loop":false,"motionBlur":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	«„Бесчинства гангстеров, целивших в
+	Дайван, предотвращены сотрудничеством
+	Следственного управления и городской
+
+@@message{"target":"message"}
+	полиции“»
+
+@@message{"target":"message"}
+	«„Наша газета проследит детали этого
+	происшествия и следы трагических
+	героев――“»
+
+@@message{"target":"message"}
+	«„Вторжение гангстеров в Дайван,
+	начавшееся с нападения на кадра местной
+	мафии CR:5“»
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@image{"y":-14,"file":"BG10_44_01.png","flipX":false,"target":"image1"}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@effect{"wait":true,"patterns":[{"time":50,"pattern":"colorMatrix","params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]}}],"id":"UC_Sepia2","loop":false,"motionBlur":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+	«„В последующих нападениях на
+	гражданских пули настигли даже невинную
+	беременную женщину“»
+
+@@message{"target":"message"}
+	«„Новое федеральное следственное
+	управление с ранней стадии отнеслось
+	серьёзно и направило в Дайван отличного
+
+@@message{"target":"message"}
+	следователя――“»
+
+@@message{"target":"message"}
+	«„Следователь Норман, направленный
+	управлением, в сотрудничестве с полицией
+	Дайвана блестяще выявил банду
+
+@@message{"target":"message"}
+	преступников“»
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@effect{"wait":true,"patterns":[{"time":50,"pattern":"colorMatrix","params":{"reverse":true,"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]}}],"id":"UC_Sepia_REV","loop":false,"motionBlur":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@message{"faceFile":"06_fa_ivan_1_1_0_1_0_1.png","label":"Иван","voiceFile":"ivan_0613.mp3","target":"message"}
+	«………… Эй. Это,……»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_2_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0747.mp3","target":"message"}
+	«Ну потерпи, читай дальше»
+
+@@image{"y":-14,"file":"BG10_17_01.png","flipX":false,"target":"image1"}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@effect{"wait":true,"patterns":[{"time":50,"pattern":"colorMatrix","params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]}}],"id":"UC_Sepia3","loop":false,"motionBlur":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	«„Однако при аресте из-за сильного
+	сопротивления гангстеров в районе Бронкса
+	Дайвана произошла перестрелка“»
+
+@@message{"target":"message"}
+	«„В перестрелке все гангстеры погибли, а
+	со стороны управления и полиции погибли
+	шестеро ―― жестоко и сурово“»
+
+@@message{"target":"message"}
+	«„В этой перестрелке следователь Норман и
+	четверо его подчинённых трагически
+	погибли при исполнении――“»
+
+@@message{"target":"message"}
+	«„Также сотрудничавший со Следственным
+	управлением старший инспектор городской
+	полиции Штрейф в это время погиб при
+
+@@message{"target":"message"}
+	исполнении“»
+
+@@message{"target":"message"}
+	«„Ранее не сообщалось, но―― погибший
+	старший инспектор Штрейф был также
+	родственником жертв прежнего
+
+@@message{"target":"message"}
+	происшествия“»
+
+@@message{"target":"message"}
+	«„Госпожа Штрейф, погибшая в нападении
+	на гражданских, была его женой“»
+
+@@message{"target":"message"}
+	«„Госпожа Штрейф после смерти родила
+	девочку. Чудесно спасённый младенец был
+	счастьем в несчастье, но――“»
+
+@@message{"target":"message"}
+	«„В итоге младенец ныне осиротел. Оба
+	родителя потеряны из-за злодеяний
+	гангстеров“»
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@image{"y":-14,"file":"BG03_19_04.png","flipX":false,"target":"image1"}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@effect{"wait":true,"patterns":[{"time":50,"pattern":"colorMatrix","params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]}}],"id":"UC_Sepia4","loop":false,"motionBlur":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"y":-14,"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	«„Вторжение гангстеров остановлено
+	геройским следователем Норманом. Мир
+	вернулся в Дайван ценою больших жертв“»
+
+@@message{"target":"message"}
+	«„Наша газета выражает соболезнования и
+	уважение жертвам происшествия и героям,
+	включая следователя Нормана“»
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@effect{"wait":true,"patterns":[{"time":50,"pattern":"colorMatrix","params":{"reverse":true,"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]}}],"id":"UC_Sepia_REV2","loop":false,"motionBlur":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"y":-14,"file":"BG10_08_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":1000,"systemAreaVisible":false,"pattern":"amf01_vertical01.png","reverse":true}
+@@message{"faceFile":"05_fa_giulio_3_1_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0472.mp3","target":"message"}
+	«Ах…… хорошо, разве…… не лучше ли»
+
+@@message{"faceFile":"06_fa_ivan_3_1_6_1_4_0_0.png","label":"Иван","voiceFile":"ivan_0614.mp3","target":"message"}
+	«В каком-то смысле, похвалить до смерти – вот это, что ли……»
+
+@@message{"faceFile":"04_fa_luchino_1_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0742.mp3","target":"message"}
+	«Если Норман мёртв и так это сделано было, дальше Следственное
+	управление расследовать не сможет ведь»
+
+@@message{"faceFile":"03_fa_bernardo_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0748.mp3","target":"message"}
+	«Пока что, так суммировать лучше всего подумал. ── Теперь и на
+	другие газеты подкуп подействует»
+
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@image{"y":-14,"file":"BG50_01_01.png","flipX":false,"alpha":0.6,"target":"EFF1"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	Содержание того специального репортажа,
+	каждая газета наперебой последовала.
+
+@@message{"target":"message"}
+	Граждане, деятельности Федерального
+	следственного управления аплодисменты и
+	хлопки отправляли, и оставшегося сироту
+
+@@message{"target":"message"}
+	Штрейфа думая, слёзы сочувствия лили.
+
+@@message{"target":"message"}
+	Граждане, правды происшествия не зная──
+	благодаря манипуляции информацией
+	Бернардо, этой весной скрытая война,
+
+@@message{"target":"message"}
+	временное завершение увидела.
+
+// →[as02_luchino_045:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

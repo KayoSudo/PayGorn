@@ -1,0 +1,12 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"divan04_02town02_b_rag"},"global":false}
+// ☆フラグ操作
+@@params{"randomFlg":false,"parameter":{"Flag_P_RagGian":"=1"},"global":false}
+// ▼ラッキー値変動
+@@params{"randomFlg":false,"parameter":{"LuckyPoint":"+10"},"global":false}
+@@call{"clearAfter":false,"id":"__LuckyProcess"}
+// ▼▼[divan04_02town02_b_rag]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__divan04_02town02_b_rag"}
+// ▽次のシーン
+@@call{"clearAfter":true,"id":"__divan04_03bernardo01_CTRL"}

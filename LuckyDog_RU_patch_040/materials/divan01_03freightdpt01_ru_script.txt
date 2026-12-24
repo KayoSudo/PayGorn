@@ -1,0 +1,330 @@
+//シーンID[ divan01_03freightdpt01 ]
+// 旅の途中で着替えたことにする。バイトか何かした。
+// ルガーの弾はどこでも手に入る。大型散弾は未入手・在庫のみ。
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;シーン切り替え　フェードアウト
+//;別カメラここまで　次シーンから主人公ジャン視点
+//;背景:デイバン/郊外/貨物駅（夜）
+//;SE:動いている貨車　機関車の音
+@@image{"file":"BG03_63_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal03_blow.png"}
+@@sound{"volume":1,"file":"BGM_22.mp3"}
+	――Время было уже за девять вечера.
+
+@@message{"target":"message"}
+	Время прибытия первого ночного товарного
+	поезда на грузовую станцию, устроенную в
+	пригороде Дайвана.
+
+@@message{"target":"message"}
+	На линии, где пассажирские вагоны с
+	людьми уже не ходили, в ночной темноте
+	въезжал локомотив, тянувший за собой
+
+@@message{"target":"message"}
+	множество товарных вагонов.
+
+//;SE:機関車　ポイント切り替えなど
+
+@@se{"playCount":0,"ambient":true,"id":"train","volume":0,"file":"SE_S291-69B.mp3"}
+@@soundfade{"time":1500,"volume":1,"target":"train"}
+	Товарные вагоны выстроились вдоль
+	нескольких путей на станции, и пустые
+	пассажирские. Свет установленных
+
+@@message{"target":"message"}
+	фонарей в той темноте ещё больше
+	углублял тени поезда, похожего на
+	гигантское насекомое,——
+
+//;SE:ゆっくり動いている機関車　重量級
+
+@@message{"target":"message"}
+	Локомотив, прибывший из Пенсильвании на
+	западе, скользнул своим гигантским телом
+	на станцию. Среди скрипа рельсов и
+
+@@message{"target":"message"}
+	стальных колёс, этого неприятного шума.
+
+@@message{"target":"message"}
+	Из открытого товарного вагона, который
+	тянул этот локомотив, между стоявшими
+	там контейнерами и деревянными
+
+@@message{"target":"message"}
+	ящиками—— нет, тени даже чернее
+	окружающей тьмы двинулись, и вдруг.
+
+//;SE:ジャンプ　着地二人
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"jump","volume":1,"file":"SE_LF_0013.mp3"}
+@@wait{"force":false,"time":200}
+@@se{"playCount":0,"ambient":false,"id":"jump2","volume":1,"file":"SE_LF_0014.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"jump2"}
+@@soundfade{"time":500,"volume":0,"target":"jump"}
+@@se{"playCount":0,"ambient":false,"id":"chaku","volume":1,"file":"SE_Footstep_0030.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"chaku"}
+@@wait{"force":false,"time":200}
+@@se{"playCount":0,"ambient":false,"id":"chaku2","volume":1,"file":"SE_Footstep_0030.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"chaku2"}
+	Те две тени, мужчины—— прыгнули с ещё
+	двигавшегося вагона на щебень путей и, от
+	инерции кувыркнувшись несколько раз……
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":true,"id":"step","volume":1,"file":"SE_Footstep_0029.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":true,"id":"step2","volume":1,"file":"SE_Footstep_0032.mp3"}
+	Маленький из двух мужчин побежал вдоль
+	путей. За ним, с пугающим ростом,
+	кинулась другая тень. Двое прижались
+
+@@message{"target":"message"}
+	спинами к тени другого стоявшего
+	вагона——
+
+//;SE:砕石の上を走る二人
+
+@@message{"target":"message"}
+	Так, двое—— гангстеры банды GD из
+	Роквелла—— Джанкарло и Бакши бежали в
+	темноте.
+
+@@message{"target":"message"}
+	Кондуктор локомотива, стороживший
+	бродяг, забирающихся на локомотив зайцем
+	в Дайван, и охранники станции совсем не
+
+@@message{"target":"message"}
+	заметили этих двоих.
+
+@@soundfade{"time":500,"volume":0,"target":"step2"}
+@@soundfade{"time":500,"volume":0,"target":"step"}
+//;※　ここから主人公視点にもどります
+//;SE:走る二人、隠れて止まる
+
+@@soundfade{"time":3000,"volume":0,"target":"train"}
+	Ноги двоих, бегущих меж товарных вагонов
+	станции, избегая щебня, по рельсам
+	пронеслись через станцию—— и вдруг, у
+
+@@message{"target":"message"}
+	въезда в центр города вдоль станции……
+
+@@message{"target":"message"}
+	……Резко остановились. Одновременно оба
+	спрятались в тени.
+
+@@soundfade{"time":1000,"volume":0,"target":"train"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_3_3_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0933.mp3","target":"message"}
+	«……Н. Эй, Джан».
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_3_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1334.mp3","target":"message"}
+	«……Тс! Знаю―― там……»
+
+@@message{"target":"message"}
+	Мы с Бакши спрятались в тени хижины.
+	Наши взгляды…… впились в вагоны на
+	запасном пути и в колонну грузовиков.
+
+@@message{"target":"message"}
+	В темноте вокруг грузовиков двигались
+	огоньки фонарей, и в их тёмных кругах
+	виднелись тени нескольких мужчин.
+
+@@message{"faceFile":"","label":"Контрабандист","voiceFile":"","target":"message"}
+	«……Вот и всё. Проверяйте товар».
+
+//;梱＝こり
+@@message{"faceFile":"","label":"Чикагский мафиози 27","voiceFile":"","target":"message"}
+	«Ящики уже посчитаны. Деньги — тому
+	парню, как условлено, наличными, верно?»
+
+@@message{"faceFile":"","label":"Контрабандист","voiceFile":"","target":"message"}
+	«Ага. Как следует прошу, синьор из
+	Чикаго».
+
+@@message{"faceFile":"","label":"Чикагский мафиози 27","voiceFile":"","target":"message"}
+	«Фак, ха-ха-ха! Положитесь на меня. Мы не
+	такие, как дайванские макаронники. И
+	дальше будем прилично зарабатывать на
+
+@@message{"faceFile":"","label":"Чикагский мафиози 27","voiceFile":"","target":"message"}
+	этом».
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_3_3_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1335.mp3","target":"message"}
+	«……Контрабанда спиртного, значит―― ……Чёрт, почему в
+	Дайване―― эти чикагские……»
+
+@@message{"target":"message"}
+	Распределение спиртного…… как теперь
+	обстоит дело——
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0934.mp3","target":"message"}
+	«В Чикаго, видать, бандиты на полях растут. Перепроизводство, вот и
+	до Роквелла добрались, да? — Чему удивляться, что и в Дайван
+	пришли».
+
+@@message{"target":"message"}
+	……Плохие предчувствия сбываются, вот
+	что……
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_6_3_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0935.mp3","target":"message"}
+	«……Кстати. Как отец говорил, так и было. Забрался сюда, а работы
+	никакой, бандиты что хотят то и творят, никуда не годится».
+
+@@message{"target":"message"}
+	Впереди, где мы, прячась, следили——
+	чужак с чикагским акцентом велел
+	загружать в грузовик огромное количество
+
+@@message{"target":"message"}
+	контрабандного спиртного…… и как ни в
+	чём не бывало совершал сделку.
+
+@@message{"target":"message"}
+	На это зрелище——
+
+@@message{"target":"message"}
+	……Чёрт, что происходит?!
+
+@@message{"target":"message"}
+	Обычно…… в Дайване, в таком заметном
+	месте…… если бы чужаки проводили такую
+	крупную сделку, не прошло бы и пяти
+
+@@message{"target":"message"}
+	минут, как прилетели бы местные из
+	CR:5——
+
+@@message{"target":"message"}
+	должно было быть. Звуки выстрелов,
+	насилия должны были раздаваться.
+	……Однако―― чужаки, без всяких помех,
+
+@@message{"target":"message"}
+	завершили сделку.
+
+@@message{"target":"message"}
+	Что делают эти……?! Дайван, прямо в
+	сердце нашего сада, разоряют—— почему
+	не выходят?!
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0936.mp3","target":"message"}
+	«Хм-м. Что, это. Пока мы пешком топали из Роквелла сюда, часом,
+	Дайван с Чикаго помирились что ли——»
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_0_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0937.mp3","target":"message"}
+	«Или CR:5 раздавлены. Как знать».
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_0_1_0_0_1_0_0.png","label":"Джан","voiceFile":"gian_1336.mp3","target":"message"}
+	«……Глупости―― не может быть……!»
+
+@@message{"target":"message"}
+	……Чёрт побери, что же происходит……?
+	……Я, едва вернувшись в Дайван—— ……в
+	углу этого города прятался, как мышь.
+
+@@message{"target":"message"}
+	На этот вид Дайвана, куда я пришёл свести
+	счёты…… на то, что чужаки топчут по нему
+	ногами…… кипел гнев такого типа, что сам
+
+@@message{"target":"message"}
+	не понимал.
+
+//;↓うっかり、うちの組、と言ってしまった感じでお願いいたします
+@@message{"target":"message"}
+	……Что делают наши…… Чёрт! Люди
+	CR:5……?! ……Что там Бернардо делает——
+
+//;リップ・ヴァン・ウィンクル:アメリカ版浦島太郎
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_4_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0938.mp3","target":"message"}
+	«Эй, Рип Ван Винкл, слушай. Тоска по родному городу — это хорошо,
+	но…… Посмотри на них——»
+
+@@message{"target":"message"}
+	Бакши высунул длинный язык —— и резко
+	подбородком указал на колонну тех
+	грузовиков. Неприметно грузовики уже
+
+@@message{"target":"message"}
+	завели двигатель……
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_3_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0939.mp3","target":"message"}
+	«Уедут же. — Как поступим? В честь прибытия в Дайван прихлопнем
+	их и заберём машину и вино?»
+
+@@se{"playCount":0,"ambient":false,"id":"enjin","volume":0.35,"file":"SE_Vehicle_0002.mp3"}
+	Я…… Чёрт, голова ещё мутилась.
+	——Невольно дав вялое согласие, я
+	посмотрел на начинавшую движение
+
+@@message{"target":"message"}
+	колонну грузовиков……
+
+@@message{"target":"message"}
+	И покачал головой и сказал Бакши.
+
+@@soundfade{"volume":0,"target":"enjin"}
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_3_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1337.mp3","target":"message"}
+	«……Нельзя, не надо. У них, конечно, есть охрана. И—— ситуация
+	непонятна……»
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_0_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0940.mp3","target":"message"}
+	«Так. Это тоже верно. Если сейчас устроить пальбу—— едва
+	добрались, патронов докупить не успеем».
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"track","volume":0.45,"file":"SE_B9_17280.mp3"}
+@@soundfade{"time":2000,"volume":0,"target":"track"}
+@@wait{"force":false,"time":1500}
+@@message{"target":"message"}
+	Прямо перед нами, прячущимися——
+	грузовики, полные самогонного вина,
+	вереницей…… двинулись в сторону центра
+
+@@message{"target":"message"}
+	города.
+
+@@soundfade{"time":500,"volume":0,"target":"track"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_4_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0941.mp3","target":"message"}
+	«Обычно-то, в более тёмном месте делят на мелкие партии, а потом
+	сбывают. А тут столько сразу тащат. Живут легко».
+
+@@message{"target":"message"}
+	……Что это значит……
+
+@@message{"target":"message"}
+	Я, оказывается…… так крепко, до привкуса
+	крови на сухом языке, стиснул челюсти и
+	зубы.
+
+@@message{"target":"message"}
+	Когда колонна грузовиков медленно, один
+	за другим, тронулась. Тот чикагский тип
+	сел в «Форд»-седан, битком набитый
+
+@@message{"target":"message"}
+	людьми, и погнался следом.
+
+@@message{"target":"message"}
+	……Было ли правильным, с кровью,
+	поднявшейся к голове, не навязывать
+	драку―― ……Но всё равно. Чёрт, что они
+
+@@message{"target":"message"}
+	делают?!
+
+@@message{"target":"message"}
+	……Что с CR:5, что происходит…………
+
+@@sestop{}
+// →[divan01_03freightdpt02:]
+// END

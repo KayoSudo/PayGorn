@@ -1,0 +1,72 @@
+//シーンID[ divan23_08suburb03_b ]
+
+@@sound{"volume":1,"file":"BGM_bad17.mp3"}
+//;背景:デイバン/町外れ（昼、降雪、積雪）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;※置いてゆく
+
+@@message{"target":"message"}
+	……くだらねえな。
+
+@@message{"target":"message"}
+	何を思って、あの男はこいつを俺に渡したのか。
+	――約束、男の意地、それともあの場の命乞いか。
+	なんにしたって、もう……俺には。
+
+//;SE:紐がしゅるしゅる
+
+@@se{"playCount":0,"ambient":false,"id":"syuru1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"syuru1"}
+@@soundfade{"volume":0,"time":1500}
+	俺はポケットに手をつっこみ。
+	そこに入れてあった、どこぞで拾ってそのままだった
+	黒い紐を一本、引っ張り出す。
+
+@@message{"target":"message"}
+	指輪の輪っかに、その紐を通して、くくって。
+	……周囲を見た俺の目は。
+	雪の道路脇に並んで立つ、墓標じみた電信柱を見つけ、
+
+//;SE:雪の中を数歩
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_A4_06085.mp3"}
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+	その電信柱から飛び出ていた足場ボルトに、紐を
+	かけて金色の指輪をぶら下げた。
+	そいつは、風の中でオモチャのように揺れる。
+
+@@params{"randomFlg":false,"parameter":{"Memo_Daivan_Flag_P_DeadEnd_divan23_08suburb03_b":"‐相続放棄"},"global":false}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1897.mp3","target":"message"}
+	「……そいつ、置いてっちまっていいのか。
+	　けっこうなお宝なんだろォ？
+	　まあ、おまえがいらねえんならそれでいい」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2807.mp3","target":"message"}
+	「こうしておけば、俺たちを追っかけてきた連中の
+	　どいつかが見つけるだろ。
+	　そうしたら、そいつが次のボスだ。……ハハ」
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep2","volume":1,"file":"SE_Footstep_0031.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"BakStep1","volume":1,"file":"SE_A4_06085.mp3"}
+	――行こう。
+	俺とバクシーは、どちらともなく言って。
+	もう、あの指輪のことなど見もせずに歩き出した。
+
+@@soundfade{"time":1500,"volume":0,"target":"GianStep2"}
+@@soundfade{"time":1500,"volume":0,"target":"BakStep1"}
+	雪にけぶる、この坂道を下った先へ……
+	俺たちを待ち構えている銃口と、追い詰められた殺意
+	の充満している、デイバンの出口へ――
+
+// →[divan23_09downtown:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

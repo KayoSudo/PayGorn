@@ -1,0 +1,330 @@
+//シーンID[ as04_ivan_034 ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;カヴァッリの屋敷
+//;夕方
+@@se{"playCount":0,"ambient":false,"id":"AMB_CAVAHOUSE","volume":0,"file":"SE_S041-0600.mp3"}
+@@soundfade{"time":1500,"volume":0.2,"target":"AMB_CAVAHOUSE"}
+@@image{"file":"BG50_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@image{"file":"BG03_42_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+	В пригородной холмистой местности
+	расположенный советника Кавалли
+	особняк. CR:5 прирождённые солдаты
+
+@@message{"target":"message"}
+	муравья одного внутрь не пропускающий
+	строгий режим развернули.
+
+@@message{"faceFile":"","label":"Охранник A","voiceFile":"","target":"message"}
+	«…… Как там, та сторона аномальностей не
+	было ли?»
+
+@@message{"label":"Охранник B","target":"message"}
+	«Пока нет. Скоро солнце сядет, бдительны
+	будь──»
+
+@@se{"playCount":0,"ambient":false,"id":"HIT_1","volume":0.7,"file":"SE_Action_0007.mp3"}
+@@screeneffect{"y":10,"type":"shake","time":250,"x":10}
+@@soundfade{"time":500,"volume":0,"target":"HIT_1"}
+@@message{"label":"Охранник B","target":"message"}
+	«Га!?»
+
+@@message{"label":"Охранник A","target":"message"}
+	«Н……»
+
+@@se{"playCount":0,"ambient":false,"id":"HIT_2","volume":0.7,"file":"SE_Action_0007_b.mp3"}
+@@screeneffect{"y":10,"type":"shake","time":250,"x":10}
+@@soundfade{"time":500,"volume":0,"target":"HIT_2"}
+@@message{"label":"Охранник A","target":"message"}
+	«У, агу!!»
+
+@@se{"playCount":0,"ambient":false,"id":"Taoreru_1","volume":1,"file":"SE_Action_0021.mp3"}
+	Сад патрулировавшие солдаты одним
+	ударом под коматозное состояние впали.
+
+@@soundfade{"time":500,"volume":0,"target":"Taoreru_1"}
+@@soundfade{"time":1000,"volume":0,"target":"AMB_CAVAHOUSE"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+//;屋敷の中
+//ロザーリアの部屋じゃなくてカヴァッリ邸のリビングとかそのへん。
+@@image{"file":"BG10_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_17.mp3"}
+	Академию в унести вещи подготовку
+	закончив, Розария довольным видом сумку
+	двери рядом к перенесла.
+
+@@message{"target":"message"}
+	Сразу выйти можно чтобы форменную
+	одежду переодевшись, окна край к подойдя
+	маленькую библию перед вечер молитву
+
+@@message{"target":"message"}
+	начала.
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_0_0_0.png","label":"Розалия","voiceFile":"rosalia_0015.mp3","target":"message"}
+	«── Боже, нас спаси. Сегодня творимые мной грехи покаявшись
+	молимся……»
+
+@@message{"target":"message"}
+	Молитвы бормотания вместе, окна снаружи
+	смеркалось идёт.
+
+@@message{"target":"message"}
+	Друзей семью незнакомых людей себя
+	ради, девочка Богу молитву подносила.
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_0_0_0.png","label":"Розалия","voiceFile":"rosalia_0016.mp3","target":"message"}
+	«Моих сердца без слова, Господи прости…… своей славы ища, тебе
+	вернуть не могу самодовольное сердце, сейчас сокруши……»
+
+//;ＳＥ　扉開く
+
+@@se{"playCount":0,"ambient":false,"id":"Door_Open1","volume":1,"file":"SE_Facilities_0046.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@message{"target":"message"}
+	Девочки за спиной двери открылась.
+
+@@soundfade{"time":250,"volume":0,"target":"Door_Open1"}
+@@message{"faceFile":"62_fa_rosalia_0_5_0_0_0_0.png","label":"Розалия","voiceFile":"rosalia_0017.mp3","target":"message"}
+	«А, машина подготовка готова ли? Ещё чуть……»
+
+@@message{"target":"message"}
+	Молитве соединёнными руками так же
+	девочка обернулась──。
+
+@@message{"faceFile":"62_fa_rosalia_0_1_1_0_0_0.png","label":"Розалия","voiceFile":"rosalia_0018.mp3","target":"message"}
+	«А…………»
+
+@@message{"target":"message"}
+	Там незнакомый── нет однажды только
+	встретившееся гигантское тело старика
+	стояло.
+
+@@message{"target":"message"}
+	Росси безмолвно девочку сверху вниз
+	смотрел вниз.
+
+@@message{"target":"message"}
+	Розария дыхание проглотила. ── Хорошей
+	интуиции девочка особняка строгий режим
+	тому старику причине есть что смутно
+
+@@message{"target":"message"}
+	догадывалась.
+
+@@message{"faceFile":"62_fa_rosalia_0_2_0_0_0_0.png","label":"Розалия","voiceFile":"rosalia_0019.mp3","target":"message"}
+	«…… Здравствуйте, на днях тоже встретились, да, господин Росси.
+	Когда пришли? Дедушка сейчас выходит»
+
+@@message{"target":"message"}
+	Росси не ответил. Его руке сжатый то
+	тусклого цвета нож. Напильник заточив он
+	сделал нож был.
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_2_0_0.png","label":"Розалия","voiceFile":"rosalia_0020.mp3","target":"message"}
+	«…… Дедушке обида есть ли? Коза Ностра кровной мести──?»
+
+@@message{"target":"message"}
+	Боязливо спрашивающей Розарии, Росси
+	голову бок к покачал.
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_1_0.png","label":"Росси","voiceFile":"rossi_0072.mp3","target":"message"}
+	«Нет, Кавалли обиды нет. Благодарность есть. Просто…… тебе
+	что-нибудь если, CR:5 всерьёз выйдет подумал»
+
+@@message{"faceFile":"62_fa_rosalia_0_2_0_0_0_0.png","label":"Розалия","voiceFile":"rosalia_0021.mp3","target":"message"}
+	«Ой. …… Мне кричать должно ли……»
+
+@@message{"target":"message"}
+	Росси предположение обманув, девочка
+	никкори улыбкой показала.
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"Росси","voiceFile":"rossi_0073.mp3","target":"message"}
+	«Страшно не, ли»
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_4_0_0.png","label":"Розалия","voiceFile":"rosalia_0022.mp3","target":"message"}
+	«Я якудза дочь же. Мафии внучка»
+
+@@message{"faceFile":"62_fa_rosalia_0_5_0_4_0_0.png","label":"Розалия","voiceFile":"rosalia_0023.mp3","target":"message"}
+	«── Такой образом похищена убита лицо когда-то было»
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_3_0_0.png","label":"Розалия","voiceFile":"rosalia_0024.mp3","target":"message"}
+	«Но…… тогда не как в, твоё дело не особо страшно. Почему же?»
+
+@@message{"target":"message"}
+	Слабый страх обёрнута будучи тем не менее
+	бодрости показывающей девочки взгляду в
+	Росси смущения чувство запомнил.
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_0_0_0.png","label":"Розалия","voiceFile":"rosalia_0025.mp3","target":"message"}
+	«Господин Росси. Что-нибудь мне можно сделать…… нет ли?»
+
+@@message{"faceFile":"41_fa_rossi_0_0_1_0_0.png","label":"Росси","voiceFile":"rossi_0074.mp3","target":"message"}
+	«Что говоришь……»
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_0_0_0.png","label":"Розалия","voiceFile":"rosalia_0026.mp3","target":"message"}
+	«А……. Академии госпожи Марии-сенпай и я близкие дружки это.
+	Малых лет с знакомые и»
+
+@@message{"target":"message"}
+	Росси сразу дыхание убил.
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_3_0_0.png","label":"Розалия","voiceFile":"rosalia_0027.mp3","target":"message"}
+	«Госпожа Мария-сенпай секрет это говорила, но…… сенпай у папы
+	не тот настоящий отец есть, говорит»
+
+@@message{"faceFile":"62_fa_rosalia_0_2_0_0_0_0.png","label":"Розалия","voiceFile":"rosalia_0028.mp3","target":"message"}
+	«Потому…… когда-нибудь любимого папу и настоящего отца
+	встретим, обоих люблю скажу, так…… рассказала»
+
+@@message{"target":"message"}
+	Росси той руке нож отбросить едва не
+	стал. Перед девочку разрезать ради нож.
+	Смущение Росси поколебало.
+
+@@message{"target":"message"}
+	Форму одетую девочки фигура несколько
+	дней назад мгновение только мелькнувшая
+	своя дочь с совпала.
+
+//;読み:ファミーリア、表記:ＣＲ：５の方
+@@message{"faceFile":"62_fa_rosalia_0_1_0_2_0_0.png","label":"Розалия","voiceFile":"rosalia_0029.mp3","target":"message"}
+	«…… Этот раз школьных ворот в встретились после дедушке
+	господину Росси дело спрашивала. „CR:5 человек“ и──»
+
+@@message{"faceFile":"41_fa_rossi_0_0_2_1_0.png","label":"Росси","voiceFile":"rossi_0075.mp3","target":"message"}
+	«Я,своих убийство, да──»
+
+@@message{"target":"message"}
+	Розария решительно голову бок к покачала.
+	Её доверяющий дедушка Росси о таком ни
+	слова не говорил.
+
+@@message{"faceFile":"41_fa_rossi_0_0_1_1_0.png","label":"Росси","voiceFile":"rossi_0076.mp3","target":"message"}
+	«…… Почему…………»
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_1_0_0.png","label":"Розалия","voiceFile":"rosalia_0030.mp3","target":"message"}
+	«…… А знаешь я родители умерли и…… отца дело не помню»
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_1_0.png","label":"Росси","voiceFile":"rossi_0077.mp3","target":"message"}
+	«…… Нико умер ли?»
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_2_0_0.png","label":"Розалия","voiceFile":"rosalia_0031.mp3","target":"message"}
+	«Да……»
+
+@@message{"target":"message"}
+	Там дочь потерявший отец и отца
+	потерявшая дочь были.
+
+@@message{"faceFile":"41_fa_rossi_0_0_2_0_0.png","label":"Росси","voiceFile":"rossi_0078.mp3","target":"message"}
+	«Одно только прошу……»
+
+@@message{"faceFile":"62_fa_rosalia_0_1_0_3_0_0.png","label":"Розалия","voiceFile":"rosalia_0032.mp3","target":"message"}
+	«Что такое?»
+
+//;弱々しく
+@@message{"faceFile":"41_fa_rossi_0_0_0_1_0.png","label":"Росси","voiceFile":"rossi_0079.mp3","target":"message"}
+	«Некоторое время только обнять позволь»
+
+@@message{"target":"message"}
+	Девочка неожиданному желанию моргнув
+	тем не менее кивнула.
+
+@@se{"playCount":0,"ambient":false,"id":"Dakisime_1","volume":1,"file":"SE_Apparel_0006.mp3"}
+	Росси пояс опустил. Половина только
+	величины девочки спину к тихо руку обвил.
+
+@@soundfade{"time":500,"volume":0,"target":"Dakisime_1"}
+	Неуклюже только жить смог мужчина
+	девочку хрупкое будто руку в обнял.
+
+@@se{"playCount":0,"ambient":false,"id":"Dakisime_2","volume":1,"file":"SE_Apparel_0006.mp3"}
+	Розария медленно Росси в ответ обняла.
+
+@@soundfade{"time":500,"volume":0,"target":"Dakisime_2"}
+@@message{"faceFile":"62_fa_rosalia_0_2_0_3_0_0.png","label":"Розалия","voiceFile":"rosalia_0033.mp3","target":"message"}
+	«………… Папа――»
+
+@@message{"faceFile":"41_fa_rossi_0_0_2_1_0.png","label":"Росси","voiceFile":"rossi_0080.mp3","target":"message"}
+	«Аа. Аа――»
+
+@@se{"playCount":0,"ambient":false,"id":"Hanasu_1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Росси Розарию руку из отпустив
+	коленопреклонённый позе так же её глаза
+	смотрел.
+
+@@soundfade{"time":500,"volume":0,"target":"Hanasu_1"}
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"Росси","voiceFile":"rossi_0081.mp3","target":"message"}
+	«…… Прости. Ещё одну просьбу есть»
+
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG50_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@wait{"force":false,"time":1000}
+//;暗転
+//;背景　廊下？
+
+@@se{"playCount":0,"ambient":true,"id":"IvanStep1","volume":1,"file":"SE_S181-43.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Бата-бата Кавалли дома коридором
+	каблуков звук бежал.
+
+@@soundfade{"time":1500,"volume":0,"target":"IvanStep1"}
+@@message{"target":"message"}
+	Мужчина зверь будто неистовствовал. Саду
+	в раздавленных подчинённых солдат
+	фигурой в голову в кровь поднял было.
+
+@@message{"target":"message"}
+	Большой армейский пистолет одной руке
+	свисая гостиной двери силой пинком
+	открыл──。
+
+@@soundfade{"time":500,"volume":0,"target":"IvanStep1"}
+//;ＳＥ　ドア開く（蹴り開ける）
+//;背景　室内
+
+@@se{"playCount":0,"ambient":false,"id":"DON_1","volume":1,"file":"SE_Facilities_0023.mp3"}
+@@image{"file":"BG10_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+	То CR:5 кадр Иван Фиоре был.
+
+@@soundfade{"time":500,"volume":0,"target":"DON_1"}
+@@image{"file":"06_st_ivan_after_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_3_1_1_0_3_1_0.png","label":"Иван","voiceFile":"ivan_0833.mp3","target":"message"}
+	«Чёрт!! Госпожа жива ли!?»
+
+@@message{"target":"message"}
+	Комнаты внутри одна Розарии фигура была.
+
+@@message{"target":"message"}
+	Розария глаза кровью покраснив комнаты
+	ситуацию проверяющего Ивана к суетно
+	подошла──。
+
+@@message{"target":"message"}
+	Сильной воли с те глаза смотрела.
+
+@@message{"faceFile":"62_fa_rosalia_0_5_0_4_0_0.png","label":"Розалия","voiceFile":"rosalia_0034.mp3","target":"message"}
+	«── Иван, пожалуйста. Меня Джана к отведи»
+
+// →[as04_ivan_035:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

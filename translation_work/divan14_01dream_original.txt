@@ -1,0 +1,55 @@
+//シーンID[ divan14_01dream ]
+
+@@image{"file":"BG04_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+// ボケ
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"blurY":4,"blurX":4},"pattern":"blur"}],"id":"UC_Blur","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"back"}
+//;シーン切り替え
+//;黒画面から
+//;夢をみている。
+//;背景:砂漠。ガウスぼかし。画面隅暗く
+@@message{"target":"message"}
+	………………。
+
+//;背景:砂漠
+
+@@layervisible{"visible":false,"id":"message"}
+@@sound{"volume":0,"file":"BGM_bad04.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	……？
+
+@@message{"target":"message"}
+	………なんだ、ここ………？
+
+@@layervisible{"visible":false,"id":"message"}
+@@effect{"wait":true,"patterns":[{"time":1500,"params":{"reverse":true,"blurX":4,"blurY":4},"pattern":"blur"}],"id":"UC_BlurREV","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"back"}
+@@wait{"force":false,"time":750}
+@@message{"target":"message"}
+	火星の想像図みたいな、岩と砂と……
+	なんか、生えてんのか？アレ――
+	それ以外は……マジで何にもない……。
+
+@@message{"target":"message"}
+	……砂漠……？
+
+@@message{"target":"message"}
+	見上げていると、重力をすっ飛ばされてそのまま
+	すぽーんと吸い込まれてしまいそうな……青空。
+
+@@message{"target":"message"}
+	何もない……。
+	誰もいない……。
+	俺はこんなところで……。
+
+//;選択肢
+//;バクシーは……
+//;砂漠でひとりきり、か……
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[divan14_02baksi01:＜バクシーは……＞]
+// →[divan14_01dream_a_desert:＜砂漠でひとりきり、か……＞]
+// END

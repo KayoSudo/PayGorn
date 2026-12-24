@@ -1,0 +1,93 @@
+//シーンID[ divan06_05lawyer02 ]
+
+@@sound{"volume":1,"file":"BGM_gt09.mp3"}
+@@image{"file":"BG03_64_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"09_st_teshikaga_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@soundfade{"volume":0,"time":1500}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_5_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0224.mp3","target":"message"}
+
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;SE:信号筒もえる　シュバアアア
+
+@@se{"playCount":0,"ambient":false,"id":"singodan1","volume":0.5,"file":"SE_A1_04076.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"frame.png"}
+@@image{"file":"BG03_64_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@soundfade{"time":500,"volume":0,"target":"singodan1"}
+
+@@soundfade{"volume":0,"time":1500}
+@@wait{"force":false,"time":500}
+//;背景:デイバン/ダウンタウン（夜、照明）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_45_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:雑踏、車の渋滞
+//;SE:公衆電話　受話器あげる　コイン１個
+@@se{"playCount":0,"ambient":false,"id":"juwaki1","volume":1,"file":"SE_A6_14393.mp3"}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0225.mp3","target":"message"}
+
+@@soundfade{"time":500,"volume":0,"target":"juwaki1"}
+//;SE:ダイアル　市内局番
+
+@@se{"playCount":0,"ambient":false,"id":"dial1","volume":1,"file":"SE_ld1_00115.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"dial1"}
+
+//;ガム噛みはじめでちょっと歯ごたえ
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_3_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0226.mp3","target":"message"}
+
+//;ここのヴァルター、電話の向こう処理
+//07_fa_walther_bad1_0_1_1_0_0_0_0.png
+@@message{"faceFile":"","label":"ヴァルター","voiceFile":"walther_0308_phone.mp3","target":"message"}
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_1_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0227.mp3","target":"message"}
+
+//;三百代言＝さんびゃくだいげん:弁護士をののしっていう語
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0228.mp3","target":"message"}
+
+//07_fa_walther_bad1_0_2_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ヴァルター","voiceFile":"walther_0309_phone.mp3","target":"message"}
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_5_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0229.mp3","target":"message"}
+
+//07_fa_walther_bad1_0_1_1_0_0_0_0.png
+@@message{"faceFile":"","label":"ヴァルター","voiceFile":"walther_0310_phone.mp3","target":"message"}
+
+//07_fa_walther_bad1_0_1_2_0_0_0_0.png
+@@message{"faceFile":"","label":"ヴァルター","voiceFile":"walther_0311_phone.mp3","target":"message"}
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_2_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0230.mp3","target":"message"}
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0231.mp3","target":"message"}
+
+//;SE:受話器を置く
+
+@@se{"playCount":0,"ambient":false,"id":"juwaki2","volume":1,"file":"SE_A6_14396.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@image{"file":"09_st_teshikaga_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+
+@@soundfade{"time":500,"volume":0,"target":"juwaki2"}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_3_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0232.mp3","target":"message"}
+
+@@se{"playCount":0,"ambient":false,"id":"idou1","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@soundfade{"time":1500,"volume":0,"target":"idou1"}
+
+//;テシカガ一味の襲撃シーン　ここまで
+//;シーン切り替え
+// →[divan07_01cr5officer:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

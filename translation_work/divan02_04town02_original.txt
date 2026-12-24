@@ -1,0 +1,166 @@
+//シーンID[ divan02_04town02 ]
+
+
+@@image{"file":"BG03_50_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@message{"target":"message"}
+	彼が追っていた、泥道に残された二人分の足跡は、
+	冷や汗が吹き出たテシカガの顔、その目の前で――
+	突然に、ぷっつりと二人分そろって、消えていた。
+
+@@message{"target":"message"}
+	まるでここから空に飛び上がったか、消えてしまった
+	かのように……
+	足跡は、そこでぷっつり途切れ……
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_2_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0043.mp3","target":"message"}
+	「やられた、止め足だ――やばい」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_0_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0062.mp3","target":"message"}
+	「トメアシ？　なんだってんだよ、おい。
+	　こんな一本道で足跡見失ったのかよ」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_3_0_2_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0044.mp3","target":"message"}
+	「ヒグマが……追われている時にやるんだ。
+	　急に立ち止まって、自分の足跡を踏みながら――
+	　後ろに下がってから隠れて……知らない追手を……」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_3_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0058.mp3","target":"message"}
+	「……。ん……」
+
+@@message{"target":"message"}
+	最後尾にいた青年が、ふっと、自分の首筋に何か――
+	ゾッとするものを感じて振り返った。
+	そこに。
+
+//;SE:上空から落下
+//;※　イベント画像など？　殺す気まんまんで振りかぶるジャンさん
+//;構図的にヴァルター視点？
+@@se{"playCount":0,"ambient":false,"id":"rakka1","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf03_slant03_blow.png"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf03_slant03_blow.png"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@sound{"volume":1,"file":"BGM_bad23.mp3"}
+@@message{"faceFile":"07_fa_walther_bad1_0_6_3_1_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0059.mp3","target":"message"}
+	「ヒッ……！！　ィ……」
+
+@@soundfade{"time":250,"volume":0,"target":"rakka1"}
+	そこには――
+	どこから現れたのか。漆黒の影、闇よりもさらに黒い
+	煤色に染まった影の色の男が、いた。
+
+@@message{"target":"message"}
+	闇の中で、そこだけ日差しが当たっているような金の髪。
+	それが音もなく揺れ――
+	男が手にしている長い凶器が……
+
+//;SE:フルスイング
+@@se{"playCount":0,"ambient":false,"id":"bun","volume":0.85,"file":"SE_A5_10315.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@message{"target":"message"}
+	トラックのタイヤを外す時の黒光りするレバーが、
+	ヴァルターの頭蓋めがけて何の躊躇いもなく――
+	悪意すらなく。ただ純粋な殺意で……振り下ろされた。
+
+@@message{"faceFile":"07_fa_walther_bad1_0_5_5_1_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0060.mp3","target":"message"}
+	「う、うわあああ！！　あ……！」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_6_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0063.mp3","target":"message"}
+	「わ、わっ！？　な、な！！」
+
+@@message{"target":"message"}
+	その金属のレバーが、ヴァルターの頭蓋を叩き裂いて
+	脳漿を飛び散らせる――
+	その瞬間、だった。
+
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__divan02_04town02_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+//;SE:チャキ　レバーが離れる
+@@se{"playCount":0,"ambient":false,"id":"jaki","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"BG03_50_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_2_2_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0049.mp3","target":"message"}
+	「お、お……？　く、はぁ……」
+
+@@soundfade{"time":500,"volume":0,"target":"jaki"}
+	さっきまでの、無機質な殺意と暴力が……
+	とつぜん、何事もなかったようにふっと消え。
+	二人を潰す寸前だったタイヤレバーが、離れる。
+
+@@image{"file":"02_st_baxy_divan_001.png","y":-14,"target":"image1","flipX":false,"x":900}
+@@image{"file":"07_st_walther_004.png","y":-14,"target":"image2","flipX":false,"x":370}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1064.mp3","target":"message"}
+	「オイオイオイ。聞いたかよ、ジャン」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1474.mp3","target":"message"}
+	「フン。それで？
+	　――なんで、俺たちの後をコソコソつけてやがった」
+
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@image{"file":"07_st_walther_003.png","y":-14,"target":"image2","flipX":false,"x":370}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;↓恐怖とあこがれでテンパリ　目はグルグル
+@@message{"faceFile":"07_fa_walther_bad1_0_5_3_1_0_0_2.png","label":"ヴァルター","voiceFile":"walther_0063.mp3","target":"message"}
+	「あっあのっ！　僕たち港で、ロックフォートで――
+	　あなたたちがやったことを見て……！
+	　演説を聞いて、その……感動！！　しました、僕は！」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_5_0_2_0_0_2.png","label":"ヴァルター","voiceFile":"walther_0064.mp3","target":"message"}
+	「そ、その……！！　僕たちを！！
+	　あなたの仲間に、いえ……手下にしてくださいッ！！」
+
+@@image{"file":"02_st_baxy_divan_002.png","y":-14,"target":"image1","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_8_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1065.mp3","target":"message"}
+	「ホホウ、ホーウ。――せーンせえ～。だってさ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1475.mp3","target":"message"}
+	「……カッツォ。じゃあてめえら。
+	　なんで、あの場で出てこなかった？」
+
+@@image{"file":"07_st_walther_004.png","y":-14,"target":"image2","flipX":false,"x":370}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_1_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0065.mp3","target":"message"}
+	「そ……！　それは、その」
+
+@@image{"file":"BG03_50_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"08_st_riccardo_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0059.mp3","target":"message"}
+	「俺らは……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1066.mp3","target":"message"}
+	「あらやだ。クマが喋ったよオイ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_2_0_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0060.mp3","target":"message"}
+	「俺ら、負け犬が染み付いちまってて――
+	　あんたたちのやったことと、言ったことが最初は
+	　理解できなかった、頭がこんがらがってた……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_1_0_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0061.mp3","target":"message"}
+	「気がついた時は……
+	　あんたたちは、行っちまってて――
+	　どうやって話そうかと、後をつけてたんだ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_0_0_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0062.mp3","target":"message"}
+	「すまなかった、謝る……。
+	　だから、たのむ。港であんたたちが言ってたように、
+	　俺らを……使ってくれ、稼がせてくれ……！」
+
+@@sestop{}
+// →[divan02_04town03:]
+
+// END

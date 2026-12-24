@@ -1,0 +1,114 @@
+//シーンID[ divan23_01police ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;最初は黒画面から
+//;SEと音楽から　～クリスマスのジングルベル
+//;曲は可能なら、クラシックベースのパレード曲など
+//;演出　黒画面に降っている雪から
+//;背景:デイバン/中心街（朝、降雪、積雪）
+
+@@image{"y":-14,"file":"BG03_19_03.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@sound{"file":"BGM_bad14.mp3","volume":1}
+@@message{"target":"message"}
+	その日は――デイバン市街は、
+	昨夜から降り続いた雪、そして例年より早くやってきた
+	寒波によって覆われ、真冬のような光景の中……
+
+@@message{"target":"message"}
+	街は……久々に、市民たちの活気で賑わいを見せていた。
+	その賑わいに花を添えているのが、市庁舎からあった
+	大手デパート商品券の、無料配布のニュースだった。
+
+@@message{"target":"message"}
+	商品券がこの日曜日、今日から市庁舎で配布されると
+	あってデイバン市街の道路は雪も合わさり、朝から手
+	ひどい渋滞にみまわれていた。
+
+//;SE:渋滞クラクション　警官のホイッスル
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Vehicle_0005.mp3","id":"Klaxon"}
+	さらに……その渋滞に輪をかけたのが、デイバン市警
+	が各所で行っている検問だった。
+
+@@message{"target":"message"}
+	ウワサではあのギャング団、ドッグ・グレイブのボス。
+	バッドドッグ・ジャンカルロが市街から逃亡するのを
+	防ぎ、こんどこそ捕らえるため……と。
+
+@@message{"target":"message"}
+	だがその検問に、同じくジャンカルロの首を狙うニュー
+	ヨークのマフィアたちが引っかかって騒ぎになり――
+	デイバン市街の交通網は窒息寸前だった。
+
+@@soundfade{"volume":0,"target":"Klaxon","time":500}
+@@message{"faceFile":"","target":"message","label":"警官１","voiceFile":""}
+	「……警部補、市庁舎からまた――
+	　数ヶ所の検問に、解除の要請です。
+	　このままだと感謝祭の貨物が運べないと……」
+
+@@message{"faceFile":"","target":"message","label":"警官２","voiceFile":""}
+	「……本部からです！
+	　今度はミッドタウン南５番の検問でゴッサムのヤク
+	　ザどもが引っかかって騒ぎを起こしてるようです」
+
+@@message{"faceFile":"24_fa_streiff_0_2_1_1_0_0.png","target":"message","label":"ストレイフ","voiceFile":"streiff_0022.mp3"}
+	「……ファック。
+	　ドッグ・グレイブらしい連中の動きは、無しか。
+	　引っかかるのはよそ者ヤクザばかりだ」
+
+@@message{"target":"message","label":"警官２"}
+	「……あ！　新しい連絡です！
+	　南５番検問で、発砲！　ヤクザどもが
+	　検問に銃撃、突破しようとした模様です！」
+
+@@message{"faceFile":"24_fa_streiff_0_1_0_1_0_0.png","target":"message","label":"ストレイフ","voiceFile":"streiff_0023.mp3"}
+	「……ファッキン。
+	　応援をそちらに向かわせろ！！
+	　くそヤクザどもが、今ごろバタバタと――」
+
+@@message{"faceFile":"","target":"message","label":"警官１","voiceFile":""}
+	「この雪です、もしバッドドッグ一味が逃走しようと
+	　しても満足に車を動かせませんや。
+	　市外への道路を重点的に押さえればよろしいのでは」
+
+@@message{"faceFile":"24_fa_streiff_0_0_2_1_0_0.png","target":"message","label":"ストレイフ","voiceFile":"streiff_0024.mp3"}
+	「……長距離バスは全部、運休だったな？
+	　くそ、市外北側と中央通りの検問は撤収、中央通り
+	　の班は駅周辺の警戒に回せ」
+
+@@message{"faceFile":"24_fa_streiff_0_0_1_1_0_0.png","target":"message","label":"ストレイフ","voiceFile":"streiff_0025.mp3"}
+	「あとの警官は……今ごろジャンカルロを探してる、
+	　間抜けなヤクザどもを押さえにかかれ。
+	　身分証持ってない奴は全員ブタ箱行きにしろ」
+
+@@message{"faceFile":"","target":"message","label":"警官１","voiceFile":""}
+	「了解です、各部署に通達します」
+
+@@message{"faceFile":"","target":"message","label":"警官２","voiceFile":""}
+	「……そういえば警部補――ヤクザと言えば。
+	　ＣＲ：５の動きが、妙に静かなのですが……
+	　あちらへの警戒はどうします？」
+
+//;↓裏ではＣＲ：５と連絡とり合ってる人
+@@message{"faceFile":"24_fa_streiff_0_0_2_1_0_0.png","target":"message","label":"ストレイフ","voiceFile":"streiff_0026.mp3"}
+	「……。奴らも馬鹿じゃない。
+	　この騒ぎの中に手を突っ込んでやけどするような
+	　ことはしないさ。あの連中は……」
+
+@@message{"faceFile":"24_fa_streiff_0_2_1_1_0_0.png","target":"message","label":"ストレイフ","voiceFile":"streiff_0027.mp3"}
+	「……ファック。
+	　掟だかなんだかしらんが、やつらのゴタゴタは奴ら
+	　の中で処理させる――いつもどおりな」
+
+//;SE:渋滞のクラクション　ウェイト少し
+// →[divan23_02divanhotel:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"id":"message","visible":false}
+@@wait{"time":250,"force":false}
+// END

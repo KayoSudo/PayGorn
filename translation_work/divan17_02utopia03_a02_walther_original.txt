@@ -1,0 +1,415 @@
+//シーンID[ divan17_02utopia03_a02_walther ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+//;ヴァルターの人生再スタート失敗
+//;背景:デイバン/ダウンタウン（ブランデンブルグ街、夜、雨）
+//;SE:雨降り
+
+@@se{"playCount":0,"ambient":true,"id":"AMB_RAIN_A02_04","volume":0,"file":"SE_Rain_Loop1.mp3"}
+@@soundfade{"time":1000,"volume":0.5,"target":"AMB_RAIN_A02_04"}
+@@image{"file":"BG03_45_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	その地区は、古くからブランデンブルク街、と呼ばれて
+	いた。名前の通り、ドイツ系の住人が多くすむその地区。
+	前世紀からある古い屋敷や倉庫が立ち並び――
+
+@@message{"target":"message"}
+	通りや街角にはこれも昔ながらのアパートが立ち並ぶ。
+	その静かな住宅街に……
+	雨の深夜、一台のタクシーが停まり――客を降ろす。
+
+//;SE:タクシーのドア、　走り去る車
+
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_Vehicle_0023.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"door1"}
+	雨の中、降りた男は……
+	雨具がわりのコートを着た青年、両手に何かのバッグ
+	を下げた男――
+
+@@message{"target":"message"}
+	この街で生まれ、育った青年。
+	ヴァルター・ノイラートはほぼ半年ぶりに生まれ故郷
+	であるこの地区に戻ってきた。
+
+@@se{"playCount":0,"ambient":true,"id":"WalStep1","volume":1,"file":"SE_Footstep_0056.mp3"}
+	そして、彼の足は実家のあるアパートに向かう。
+	４階建ての、古めいたその建物。彼の一家と同じく昔
+	からのドイツ系が寄り添い暮らすアパートだった。
+
+@@message{"target":"message"}
+	ヴァルターは、真っ暗な夜雨の中、周囲を見回し……
+	そして、周囲に人の気配がないのを確かめ。
+	彼は、階段を登って――自分の、生まれた部屋へ。
+
+@@soundfade{"time":1500,"volume":0,"target":"WalStep1"}
+@@soundfade{"time":1500,"volume":0.1,"target":"AMB_RAIN_A02_04"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG03_59_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	電灯も何もない、真っ暗な廊下の奥で――
+	彼は目当ての、そして久しぶりにみる実家のドアを見、
+	ホッとした表情でその内金に手をかけた。
+
+@@se{"playCount":0,"ambient":false,"id":"chime1","volume":0.65,"file":"SE_Facilities_0018.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"chime1"}
+//;SE:ドアの内金　カンカン　カン
+//;↓ファーター、ムッター　～ドイツ語のパパとママです
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_4_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0569.mp3","target":"message"}
+	「……ファーター、ムッター。
+	　……僕です、ヴァルターです。
+	　夜遅く、ごめんなさい。……戻りました」
+
+//;SE:ドアの内金　カンカン　カン
+
+@@image{"file":"BG03_59_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"key1","volume":0.7,"file":"SE_Misc_0021.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"key1"}
+@@message{"target":"message"}
+	二度目の打ち金を鳴らそうとしたとき、古びたドア
+	の向こうで、掛け金を外す音がして――アパートの
+	ドアが、ゆっくり開いた。
+
+//;SE:ドアが開く
+//;背景:デイバン/ドイツ人街/ノイラート家（夜）
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":1,"file":"SE_Facilities_0033.mp3"}
+@@image{"file":"BG03_59_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"door2"}
+@@wait{"force":false,"time":250}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@message{"faceFile":"","label":"オットー","voiceFile":"otto_0001.mp3","target":"message"}
+	「……兄さん！　兄さんじゃないか！
+	　どうしたんだい、こんな夜遅くに……？」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_4_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0570.mp3","target":"message"}
+	「やあ、オットー。
+	　ごめん、こんな時間に――……ただいま」
+
+@@message{"target":"message"}
+	ヴァルターを出迎えたのは……
+	彼より４つ下の弟、オットーだった。
+	薄暗い電球の下、弟は驚き、顔を輝かせ。
+
+@@message{"faceFile":"","label":"オットー","voiceFile":"otto_0002.mp3","target":"message"}
+	「ハハ、おかえりだ、兄さん！
+	　でも……どうしたんだよ？　急に、さ。
+	　最近、電話もくれなかったじゃないか」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_4_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0571.mp3","target":"message"}
+	「……。うん、ちょっとね。
+	　すまない、仕事が……いろいろあって。
+	　ごめん、しばらく仕送りもできなかった……」
+
+@@message{"faceFile":"","label":"オットー","voiceFile":"otto_0003.mp3","target":"message"}
+	「そんなの、いいんだよ。
+	　今はぼくが、パートタイマーで働いてるんだ。
+	　おっと、そんなことより入って、入って――」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_3_0_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0572.mp3","target":"message"}
+	「えっ……パートって――
+	　オットーおまえ、大学は……」
+
+@@message{"faceFile":"","label":"オットー","voiceFile":"otto_0004.mp3","target":"message"}
+	「……うん。今、少し休んでるんだ」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_3_3_4_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0573.mp3","target":"message"}
+	「そんな……！　すまない、僕のせいで……」
+
+@@message{"faceFile":"","label":"オットー","voiceFile":"otto_0005.mp3","target":"message"}
+	「兄さんのせいじゃないよ。休んでるだけさ。
+	　でも、大丈夫だよ。
+	　最近は母さんの具合もいいし――」
+
+@@message{"target":"message"}
+	弟が、しおれてしまったびしょ濡れの兄をドアの内側
+	に招き入れようとした、その時だった。
+
+//;SE:床を歩く音、少しぎこちない
+@@message{"faceFile":"","label":"ノイラート","voiceFile":"neurathmr_0001.mp3","target":"message"}
+	「……ば、ヴァルター、なのか……」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_0_0_1_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0574.mp3","target":"message"}
+	「あ、ああ。父さん……
+	　ごめん、遅くに――ただい……。……な！？」
+
+//;SE:銃を構える
+
+@@message{"target":"message"}
+	家の奥から、よろめくように歩いてきた寝間着姿の老
+	人、ヴァルターの父親――
+	その手には、古びた猟銃が握られ、震えていた。
+
+@@message{"target":"message"}
+	その銃口は――
+
+@@se{"playCount":0,"ambient":false,"id":"kamae1","volume":0.6,"file":"SE_Weapon_0043.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"kamae1"}
+@@message{"faceFile":"07_fa_walther_bad1_0_3_3_1_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0575.mp3","target":"message"}
+	「と……父さん、いったい……！？」
+
+@@message{"faceFile":"","label":"ノイラート","voiceFile":"neurathmr_0002.mp3","target":"message"}
+	「だまれ……！　この、背徳ものめ、罰当たりめ……！
+	　なにしに……今ごろ、戻ってきた？
+	　まさか、オットーまで仲間に……」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_5_3_1_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0576.mp3","target":"message"}
+	「！？　な、なにを……違う、違うんだ！
+	　僕は、ただ――」
+
+@@message{"faceFile":"","label":"オットー","voiceFile":"otto_0006.mp3","target":"message"}
+	「な、な！？　父さん、落ち着いて！
+	　なんで銃なんか……！」
+
+@@message{"faceFile":"","label":"ノイラート","voiceFile":"neurathmr_0003.mp3","target":"message"}
+	「だまれ……！　わしだって、新聞くらいは読むんだ！
+	　いま、この街がどんな有様か……
+	　ヤクザどもが、平和なデイバンをめちゃくちゃに！」
+
+@@message{"faceFile":"","label":"ノイラート","voiceFile":"neurathmr_0004.mp3","target":"message"}
+	「ヴァルター、おまえもそのヤクザの……！
+	　腐れた罰当たりの、イタリア野郎どもの……！
+	　マフィアの下で、汚らわしい悪事を……」
+
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"","label":"ノイラート","voiceFile":"neurathmr_0005.mp3","target":"message"}
+	「そんなおまえが、なぜいまさら戻ってきた！？
+	　帰れ、出て行け……！
+	　オットーまで……巻き込むな！」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_5_3_1_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0577.mp3","target":"message"}
+	「ち……違う！　父さん、違う……！
+	　何を言ってるんだ、父さん……
+	　僕はもう、マフィアとは関係なんて――」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_3_2_1_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0578.mp3","target":"message"}
+	「今日は、ただ……
+	　今まで仕送りも出来なくって、迷惑を……！
+	　だからせめて、このお金を――」
+
+@@se{"playCount":0,"ambient":false,"id":"hukuro1","volume":1,"file":"SE_LF_0009.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"hukuro1"}
+	ヴァルターが手に持っていた、２つのズック袋を差し
+	出そうとする、と……
+	それと交差するように、猟銃の銃口が彼に向いた。
+
+@@message{"faceFile":"","label":"ノイラート","voiceFile":"neurathmr_0006.mp3","target":"message"}
+	「か……カネ、だと？　くっ……！
+	　そんな……イタ公の下で、ヤツらのけつを舐めて稼
+	　いだような汚いカネをもちこむ、な……！」
+
+//;↓心のなかでパリーン
+@@message{"faceFile":"07_fa_walther_bad1_0_3_3_1_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0579.mp3","target":"message"}
+	「……！！　そ、そん……な――
+	　だ、だから……
+	　僕は、もうマフィアとは……ちがう、んだ……」
+
+@@message{"faceFile":"","label":"ノイラート","voiceFile":"neurathmr_0007.mp3","target":"message"}
+	「だったら……！　そんなカネ、どこで稼いだ！？
+	　この……うそつきめ！
+	　おまえの……ヴァルター、おまえのせいで……」
+
+@@message{"faceFile":"","label":"ノイラート","voiceFile":"neurathmr_0008.mp3","target":"message"}
+	「マフィアの手下になったお前のせいで、うちが、家族
+	　が、まわりの連中に陰でなんと言われているか……！
+	　みんな、みんな……」
+
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+//;↓実は９割方正解で、ヴァルターをえぐる
+@@message{"faceFile":"","label":"ノイラート","voiceFile":"neurathmr_0009.mp3","target":"message"}
+	「おまえのせいだ、ヴァルター……！
+	　イタ公の下で、人様を殺してかき集めたような汚れ
+	　たカネをもって……この、人間のくずめ！」
+
+//;↓心のなかで　ブツッ　～ブチッとキレるのではなく　ブツッと何かが切れた
+@@message{"faceFile":"07_fa_walther_bad1_0_1_3_4_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0580.mp3","target":"message"}
+	「…………」
+
+@@message{"faceFile":"","label":"ノイラート","voiceFile":"neurathmr_0010.mp3","target":"message"}
+	「わしが何も知らんとでもおもったか！？
+	　さっさと……ここから出て行け！
+	　そんな、汚い盗賊のカネと足跡で……」
+
+@@message{"faceFile":"","label":"ノイラート","voiceFile":"neurathmr_0011.mp3","target":"message"}
+	「十字架があるこの家を、そんなもので汚したら……
+	　ゆるさんぞ！
+	　いけ……出て行け……！」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_4_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0581.mp3","target":"message"}
+	「……僕が――」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_4_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0582.mp3","target":"message"}
+	「……進学もあきらめて――
+	　１セントでも多く稼ごうと、汚い仕事に手を染めて
+	　いたあのときは……あんた、は――」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_5_4_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0583.mp3","target":"message"}
+	「……僕が、仕送りを送るたび――
+	　ホクホク喜んで、オットーの学費がもっといる、と
+	　いつも言っていたの、に…………」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_6_3_2_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0584.mp3","target":"message"}
+	「なのに……
+	　いまの僕が、汚いと……いう、のか…………」
+
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"","label":"ノイラート","voiceFile":"neurathmr_0012.mp3","target":"message"}
+	「だ……黙れ……！　お前なんぞ息子と思わん！
+	　さっさと……
+	　イタ公のところに戻って、野垂れ死にしてしまえ！」
+
+//;演出:ふっと、ジャンさんを思い出す
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0585.mp3","target":"message"}
+	「――……」
+
+@@se{"playCount":0,"ambient":false,"id":"te1","volume":1,"file":"SE_Apparel_0006.mp3"}
+	ヴァルターの手が、ズック袋を下げたまま――
+	ゆっくり、雨のしずくが垂れるように動いて。
+	彼のベルトの後ろに挟まれた、拳銃へ伸びた……
+
+@@soundfade{"time":500,"volume":0,"target":"te1"}
+//……その手が、動く寸前。
+@@message{"faceFile":"","label":"ノイラート婦人","voiceFile":"neurathms_0001.mp3","target":"message"}
+	「……ヴァルター……！　おお、おお……！」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_3_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0586.mp3","target":"message"}
+	「……ムッター……」
+
+@@message{"faceFile":"","label":"ノイラート婦人","voiceFile":"neurathms_0002.mp3","target":"message"}
+	「おねがい……！　いまは、今は……！
+	　出ていってちょうだい！
+	　……お願い、父さんを人殺しにしないで……！」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_4_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0587.mp3","target":"message"}
+	「……かあさ……ん――
+	　…………
+	　――ごめん、よ」
+
+@@se{"playCount":0,"ambient":false,"id":"WalStep2","volume":1,"file":"SE_Footstep_0057.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"WalStep2"}
+	よろ、っとヴァルターの身体が動き。
+	開いていたドア、その内側からの風に押されるように
+	して、彼は暗いアパートの廊下に出……
+
+//;SE:勢い良く閉められるドア
+
+@@se{"playCount":0,"ambient":false,"id":"door3","volume":1,"file":"SE_ld1_00354.mp3"}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@soundfade{"time":1000,"volume":0,"target":"door3"}
+	目の前で、ドアが無情に閉じられると。
+	……そのまま、ヴァルターは暗い廊下に雨だれだけを
+	残して、その場を立ち去る。
+
+//;SE:足跡　よろめくヴァルター
+
+@@message{"target":"message"}
+	だが、その背後で。
+
+//;SE:ドアが開く　小走り足音
+@@se{"playCount":0,"ambient":false,"id":"door4","volume":0.6,"file":"SE_Action_0040.mp3"}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@soundfade{"time":1000,"volume":0,"target":"door4"}
+@@message{"faceFile":"","label":"ノイラート","voiceFile":"neurathmr_0013.mp3","target":"message"}
+	「……やめろ、オットー！　もどれ、もどらんか！」
+
+@@se{"playCount":0,"ambient":false,"id":"mobStep1","volume":1,"file":"SE_Footstep_0022.mp3"}
+@@message{"faceFile":"","label":"オットー","voiceFile":"otto_0007.mp3","target":"message"}
+	「兄さん……！　待って、ヴァルター……！」
+
+@@soundfade{"time":500,"volume":0,"target":"mobStep1"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0588.mp3","target":"message"}
+	「…………」
+
+@@message{"faceFile":"","label":"オットー","voiceFile":"otto_0008.mp3","target":"message"}
+	「待ってよ……！　ごめん、兄さん……
+	　父さんは、その……街が不景気で、事件ばっかりで、
+	　しかも母さんの具合が悪くって――」
+
+@@message{"faceFile":"","label":"オットー","voiceFile":"otto_0009.mp3","target":"message"}
+	「だから、少しまいってるんだよ。
+	　今夜は、その……機嫌が悪かっただけだ、よ……
+	　だから、その……ごめん……兄さん……」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0589.mp3","target":"message"}
+	「……。いいさ、もう――気にしていない」
+
+@@message{"target":"message"}
+	ヴァルターは、周囲の雨と湿った空気を断絶したよう
+	な乾いた声でそう言うと――
+	だが、その目にわずかな揺らぎを浮かべて、弟を見。
+
+@@se{"playCount":0,"ambient":false,"id":"watasu1","volume":1,"file":"SE_LF_0009.mp3"}
+	そして――
+	手に持っていたズック袋のひとつを弟に渡す。
+	つい、それを受け取ってしまったオットーに、
+
+@@soundfade{"time":500,"volume":0,"target":"watasu1"}
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_4_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0590.mp3","target":"message"}
+	「……そいつは、おまえにやるよ。
+	　それで――大学に戻りなよ」
+
+@@message{"faceFile":"","label":"オットー","voiceFile":"otto_0010.mp3","target":"message"}
+	「な……？　兄さん、いったい――」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0591.mp3","target":"message"}
+	「街の誰かに、僕のことを聞かれたら……
+	　マフィアの抗争で、死んだ、と。
+	　そう言っておけば、いい…………」
+
+@@message{"faceFile":"","label":"オットー","voiceFile":"otto_0011.mp3","target":"message"}
+	「そんな……！
+	　ね、ねえ、また……時間がたったらさ。
+	　父さんも、機嫌が直ったら、また……」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0592.mp3","target":"message"}
+	「……いいな？　僕は、もう死んだ――」
+
+@@soundfade{"volume":0,"time":2500}
+@@se{"playCount":0,"ambient":false,"id":"WalStep3","volume":1,"file":"SE_Footstep_0057.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":2000,"volume":0,"target":"WalStep3"}
+	ヴァルターはそれだけ言い、弟に背を向けると。
+	――あとは、背後にもう何もないかのように歩き、真っ
+	暗な破孔じみた、アパートの階段に……消えた。
+
+@@message{"faceFile":"","label":"オットー","voiceFile":"otto_0012.mp3","target":"message"}
+	「……！　ヴァルター……！」
+
+@@soundfade{"time":1000,"volume":0.5,"target":"AMB_RAIN_A02_04"}
+@@image{"file":"BG03_45_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1000}
+//;シーン切り替え　陰々鬱々フェードアウト
+// →[divan17_02utopia03_a03_randy:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{"id":"door1"}
+@@sestop{"id":"WalStep1"}
+@@sestop{"id":"chime1"}
+@@sestop{"id":"key1"}
+@@sestop{"id":"door2"}
+@@sestop{"id":"kamae1"}
+@@sestop{"id":"hukuro1"}
+@@sestop{"id":"te1"}
+@@sestop{"id":"WalStep2"}
+@@sestop{"id":"door3"}
+@@sestop{"id":"door4"}
+@@sestop{"id":"mobStep1"}
+@@sestop{"id":"watasu1"}
+@@sestop{"id":"WalStep3"}
+// END

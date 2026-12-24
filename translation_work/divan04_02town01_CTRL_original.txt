@@ -1,0 +1,15 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"divan04_02town01"},"global":false}
+// ▼▼[divan04_02town01]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__divan04_02town01"}
+//ON
+@@if{"query":[{"value":1,"name":"Flag_P_RagGian","exp":"=="}],"type":"or"}
+@@call{"id":"__divan04_03bernardo01_CTRL","clearAfter":true}
+//OFF
+@@else
+@@call{"id":"__divan04_02town02_CTRL","clearAfter":true}
+@@endif
+// ▽分岐
+// selectlabel{"label":"＜P_RagGian == ON＞","call":"__divan04_03bernardo01_CTRL"}
+// selectlabel{"label":"＜P_RagGian == OFF＞","call":"__divan04_02town02_CTRL"}

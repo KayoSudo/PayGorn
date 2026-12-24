@@ -1,0 +1,153 @@
+//シーンID[ divan17_01giulio ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1500}
+//;■屋敷に幽閉中のジュリオ。精神的にアレ。
+//;画面演出　新聞が画面にいくつもカットイン？
+//;演出SE　新聞の輪転機　ガシャシャシャシャ……
+@@sound{"volume":1,"file":"BGM_bad22.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"NewsPaper01","volume":1,"file":"SE_A6_17469.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG03_01_01.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+@@soundfade{"time":500,"volume":0,"target":"NewsPaper01"}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	『ギャング団、ドッグ・グレイブに迫る最大の危機！』
+	『バッドドッグ死亡説に迫る！』
+	『マフィア問題を放置した市議会の責任は重い！』
+
+@@message{"target":"message"}
+	『これはもう、体制とギャングの戦争ですよ――』
+	『デイバンの駅の場所も知らない、よそ者の警官たちや
+	州軍のボンクラ、失礼、木偶の坊たちがデイバンに？』
+
+@@se{"playCount":0,"ambient":false,"id":"NewsPaper02","volume":1,"file":"SE_A6_17469.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG03_19_04.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"NewsPaper02"}
+	『果たして彼らに、市街に潜むギャングたちの摘発や
+	逮捕が出来るのでしょうか？　いや、それは難しい。
+	事態はさらに悪化するのではないかと……』
+
+@@message{"target":"message"}
+	『マフィアとギャングの戦争に、バッジと銃を掲げた
+	第三勢力が参戦しても、これは火に油を注ぐだけで街
+	の治安をさらに悪化させる！と事情通は語る……』
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"giulio_room02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.4,"y":-14,"flipX":false,"file":"BG00_01_black.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;新聞演出
+@@message{"target":"message"}
+	この屋敷、そしてボンドーネ家の跡取りである青年、
+	ジュリオ・ディ・ボンドーネは――
+
+@@se{"playCount":0,"ambient":false,"id":"radio1","volume":0.65,"file":"SE_Electric_0001.mp3"}
+@@message{"target":"message"}
+	彼の自室に、幽閉されていた。
+	……マジソン刑務所を脱獄し、仲間たちとともに
+	ここデイバンに連行されて以来ずっと――
+
+//;演出SE　ラジオのチューニング、あう　別の番組
+//;↓自称識者　平和ボケおじさん
+@@message{"faceFile":"","label":"ラジオ","voiceFile":"radio_0006.mp3","target":"message"}
+	「――デイバン・ニューズアワー。
+	　みなさんこんにちは、お昼のニュースです。
+	　本日は、今朝からお伝えしておりますように……」
+
+@@soundfade{"time":1500,"volume":0,"target":"radio1"}
+@@message{"faceFile":"","label":"ラジオ","voiceFile":"radio_0007.mp3","target":"message"}
+	「デイバン市の危機的状況と、この事態に全く対応が
+	　取れていなかった官憲の怠慢。それらに――
+	　ついに鉄槌が下される、そのお知らせです」
+
+@@message{"faceFile":"","label":"ラジオ","voiceFile":"radio_0008.mp3","target":"message"}
+	「……本日、デイバン市議会とローレンツ市長は声明
+	　を発表いたしました――」
+
+@@message{"faceFile":"","label":"ラジオ","voiceFile":"radio_0009.mp3","target":"message"}
+	「……デイバン市議会は、満場一致で議案を可決。
+	　その議決により、デイバンにはびこり毎日のように
+	　暴力事件を起こすギャング、マフィアに対して……」
+
+@@message{"faceFile":"","label":"ラジオ","voiceFile":"radio_0010.mp3","target":"message"}
+	「……法の執行により、容赦のない制圧と拘束を行う
+	　べく新体制で治安維持を行う議決がなされました。
+	　これにより……」
+
+@@message{"label":"ラジオ","voiceFile":"radio_0011.mp3","target":"message"}
+	「マフィアとの癒着が疑われていたデイバン市警の
+	　バックス署長は対策委員会に召喚され、そののち
+	　罷免、場合によっては起訴される模様です……」
+
+@@message{"faceFile":"","label":"ラジオ","voiceFile":"radio_0012.mp3","target":"message"}
+	「また市長は、市警だけでは巨大化した暴力組織への
+	　対応に限界があるとして、州警察に応援を要請。
+	　デイバン市のギャングを包囲、制圧すると発表……」
+
+@@message{"faceFile":"","label":"ラジオ","voiceFile":"radio_0013.mp3","target":"message"}
+	「また連邦捜査局も今回の事態を重く見、デイバンの
+	　担当官であるホーマー捜査官にチームを編成させ、
+	　凶悪犯の検挙に全力を挙げるよう指示を……」
+
+@@message{"faceFile":"","label":"ラジオ","voiceFile":"radio_0014.mp3","target":"message"}
+	「州知事は今回のデイバン市議会の議決について全面
+	　的な支援を表明……一刻も早く市民が平和な日常を
+	　取り戻すため、州軍の出動も視野に――」
+
+//;演出SE　ラジオのチューニング、外れたまま　ノイズへ
+@@soundfade{"volume":0,"time":1500}
+@@se{"playCount":0,"ambient":false,"id":"radio2","volume":0.5,"file":"SE_Electric_0001.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Clock","volume":0,"file":"SE_clock_sec.mp3"}
+@@soundfade{"time":5000,"volume":0.15,"target":"Clock"}
+@@message{"target":"message"}
+	――デイバン市上空を飛び交う、ラジオの
+	長波放送を拾っていたラジオが……
+
+@@message{"target":"message"}
+	ダイヤル操作を放置され、ノイズだけを唸り続ける
+	暗闇の中……
+
+@@soundfade{"time":1500,"volume":0,"target":"radio2"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"global":false,"parameter":{"StandardPlay":"=1"}}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__divan17_01giulio_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+//;シーン切り替え　フェードアウト
+//;このシーン　ここまでです。
+// →[divan17_02utopia01:]
+// END

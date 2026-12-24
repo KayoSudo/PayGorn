@@ -1,0 +1,161 @@
+//シーンID[ rockwell04_02casablanca06_01 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;背景:ロックウェル/市街（夜）
+//;昼間　どこか薄暗い　埃っぽい？
+
+@@image{"file":"BG02_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@wait{"force":false,"time":750}
+@@message{"target":"message"}
+	Роквелл города ——
+
+@@wait{"force":false,"time":750}
+//;背景:ロックウェル/酒場（夜、照明）
+// ▼BG：画像コマンド
+@@image{"file":"BG02_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@wait{"force":false,"time":750}
+@@message{"target":"message"}
+	GD кадры класса совещания и прочего
+	использует, тот магазин. Тот, клиентов
+	отпустивший магазин внутри —— один
+
+@@message{"target":"message"}
+	мужчина, бушевал.
+
+//;SE:酒をどくどく注ぐ
+@@layervisible{"visible":false,"id":"message"}
+@@sound{"volume":0,"file":"BGM_bad11.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"drink","volume":1,"file":"SE_Kitchen_0016.mp3"}
+@@wait{"force":false,"time":2500}
+@@soundfade{"volume":0,"target":"drink"}
+@@wait{"force":false,"time":3000}
+@@se{"playCount":0,"ambient":false,"id":"cup","volume":1,"file":"SE_ld1_00072.mp3"}
+@@soundfade{"volume":0,"target":"cup"}
+@@soundfade{"volume":0,"target":"cup2"}
+@@message{"faceFile":"27_fa_dave_0_4_1_3_0_0.png","label":"Дейв","voiceFile":"dave_0173.mp3","target":"message"}
+	«……! Чёрт, чёрт, Иисус, Фак! ……Пу, у, угу……! Ха-а!»
+
+@@soundfade{"volume":0,"target":"drink"}
+	Гангстер банды, GD кадра —— Дэвид Оуэн
+	бушевал. Сакэ силой, желудок в
+	вливал…… стоная,
+
+@@message{"faceFile":"27_fa_dave_0_4_1_3_0_0.png","label":"Дейв","voiceFile":"dave_0174.mp3","target":"message"}
+	«Чёрт-ц, дурачишься ведь Бакши парень……! И! Чёрт, чёрт-ц, тот
+	дед тоже! Чёрт! ……Убью тебя ——!»
+
+@@message{"target":"message"}
+	Гнев и отчаяние и, и…… страх. Дейв,
+	каких-то полдня назад до его замысла
+	по двигался, тот должен был мир ——
+
+@@message{"target":"message"}
+	То, мгновенно развалилось было. Мира
+	всё, его уничтожить враг, яд стал
+	было……
+
+@@message{"faceFile":"27_fa_dave_0_5_1_3_0_0.png","label":"Дейв","voiceFile":"dave_0175.mp3","target":"message"}
+	«……Чёрт! Бакши парень! Тот парень…… бухгалтерию куда спрятал
+	——»
+
+@@message{"faceFile":"","label":"Подчинённый Дейва 1","voiceFile":"","target":"message"}
+	«Неужели…… босс. Мы засаду ждали
+	дело, раскрыто было ведь а»
+
+@@message{"faceFile":"27_fa_dave_0_4_1_3_0_0.png","label":"Дейв","voiceFile":"dave_0176.mp3","target":"message"}
+	«Бред……! Тот дурак мой план заметить не может…… не!
+	……Чёрт-ц, удачливый парень ведь!»
+
+@@message{"target":"message"}
+	Вокруг в, незаметно дистанцию взяв
+	дожидаются гангстеры, все…… усталое
+	выражение глаз углублении прятали.
+
+@@message{"target":"message"}
+	Может быть, проигравшей стороне
+	примкнул не что ли, такое лицо, все
+	делали.
+
+@@message{"faceFile":"27_fa_dave_0_5_0_3_1_0.png","label":"Дейв","voiceFile":"dave_0177.mp3","target":"message"}
+	«Плохо, плохо ведь……! Так будет если —— бухгалтерию, Чикаго
+	парням передать не если…… здесь, я убит буду……»
+
+@@message{"faceFile":"","label":"Подчинённый Дейва 1","voiceFile":"","target":"message"}
+	«Плохо ведь, босс……. Коломби босс
+	Чикаго из солдат позовёт мол
+	распаляется и ——»
+
+@@message{"faceFile":"","label":"Подчинённый Дейва 1","voiceFile":"","target":"message"}
+	«Так не оставить если……»
+
+@@message{"faceFile":"27_fa_dave_0_4_1_3_1_0.png","label":"Дейв","voiceFile":"dave_0178.mp3","target":"message"}
+	«Ку……! Чёрт, чёрт-ц! Всё, тот чёртов дед вина ведь! Чёрт! Мой
+	план весь, прахом ведь!»
+
+//;SE:電話のベル。少し遠く
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG02_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"bell","volume":0.25,"file":"SE_ld1_00116.mp3"}
+@@wait{"force":false,"time":3500}
+@@soundfade{"time":50,"volume":0,"target":"bell"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	Тогда, телефона звонок где-то
+	прозвучал но —— Дейв от то также уши
+	затыкая будто сакэ глушил. Тот его
+
+@@message{"target":"message"}
+	рядом к,
+
+@@message{"faceFile":"","label":"Подчинённый Дейва 2","voiceFile":"","target":"message"}
+	«……Тот, босс. Телефон —— боссу,
+	разговор есть мол…… говорит но？»
+
+@@message{"faceFile":"27_fa_dave_0_4_0_3_0_0.png","label":"Дейв","voiceFile":"dave_0179.mp3","target":"message"}
+	«Что? Где кто это!? Неужели Хонаса парень, теперь……»
+
+@@message{"faceFile":"","label":"Подчинённый Дейва 2","voiceFile":"","target":"message"}
+	«Нет, другой похоже ведь. ……То,
+	собеседник не называется но ——»
+
+@@message{"faceFile":"27_fa_dave_0_5_1_3_0_0.png","label":"Дейв","voiceFile":"dave_0180.mp3","target":"message"}
+	«А？ Дурачишься не, такой телефон режь ведь!»
+
+@@message{"faceFile":"","label":"Подчинённый Дейва 2","voiceFile":"","target":"message"}
+	«Нет, то, то……。Тот ——»
+
+@@message{"target":"message"}
+	Телефон взятый подчинённый, тот трубка
+	противоположной из переданное слово……
+	гокури, слюну проглотив. Рту бритва
+
+@@message{"target":"message"}
+	внутри будто тоном, сказал.
+
+@@message{"label":"Подчинённый Дейва 2","target":"message"}
+	«Этот…… боссу, разговор —— бухгалтерии
+	деле, мистер Оуэн к…… мол»
+
+@@soundfade{"volume":0,"time":500}
+@@message{"faceFile":"27_fa_dave_0_4_2_3_0_0.png","label":"Дейв","voiceFile":"dave_0181.mp3","target":"message"}
+	«Что…… молчит？ Что, то кто!? Почему бухгалтерии дело……
+	……Э-эй, телефон принеси! Быстрее!»
+
+@@message{"target":"message"}
+	Телефон передал подчинённый, тот
+	собеседник другому передать могу дело
+	в облегчённое лицо…… глубины из,
+
+@@message{"target":"message"}
+	кабель волоча телефонный аппарат
+	принёс.
+
+@@sestop{}
+// →[rockwell04_02casablanca06_02:]
+// END

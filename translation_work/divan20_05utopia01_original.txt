@@ -1,0 +1,377 @@
+//シーンID[ divan20_05utopia01 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;■ジャンはＤＧ解散を告げたが、解散を受け入れない一部の構成員がＤＧ団乗っ取りを企て、本拠地を襲撃する。
+//;ジュリオもまた、単身ＤＧ本拠地へ向かっていた。自らの中で理想化された、かつてのジャンを取り戻すために。
+//;背景:デイバン/ロックフォート港/アジト・ユートピア/内部（昼）
+// ▼BG：画像コマンド
+@@sound{"volume":1,"file":"BGM_22.mp3"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;演出SE　物を壊す音　男たちの罵声とざわめき
+@@se{"playCount":0,"ambient":false,"id":"hakai1","volume":0.5,"file":"SE_A1_08143.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":500,"volume":0,"target":"hakai1"}
+@@message{"faceFile":"","label":"ＤＧギャングＢ","voiceFile":"","target":"message"}
+	「ファック、くそが……！
+	　どうなってんだ、カネなんてどこにもねえ！？
+	　ゴミしかねえじゃねえか、おおい！？」
+
+@@message{"faceFile":"","label":"ＤＧギャングＡ","voiceFile":"","target":"message"}
+	「おいおい、本当に……
+	　ここにあのバッドドッグがいたってのかよ？
+	　酒もヤクも、金も……なにもねえじゃねえか」
+
+//;↓武器のトラックを見つけてあるんですまし顔
+@@message{"faceFile":"","label":"ベイト","voiceFile":"bait_0047.mp3","target":"message"}
+	「……資金は全部持ち去ったか、別の場所に隠してあ
+	　るのかもしれんな。
+	　今のうちに、ほかのアジトも探させるか」
+
+@@message{"faceFile":"","label":"ＤＧギャングＡ","voiceFile":"","target":"message"}
+	「そうだな……
+	　いや、いっそジャンカルロの野郎を、だ。
+	　マフィアより先に見つけてとっ捕まえちまうか」
+
+@@message{"faceFile":"","label":"ＤＧギャングＡ","voiceFile":"","target":"message"}
+	「いろいろお喋りしてもらったほうが早いかも、な」
+
+@@message{"faceFile":"","label":"ベイト","voiceFile":"bait_0048.mp3","target":"message"}
+	「なるほど。いい手かもしれないな。
+	　もし、あの野郎がからっけつでも――
+	　生きたままマフィアどもに売り飛ばせば……ん？」
+
+//;SE:男たちのざわめき　半分罵声
+//;演出SE　鉄板を高速切り　キン！　カキン！！　２回
+//;画面　ジュリオのナイフが２回、カッティング
+
+@@se{"playCount":0,"ambient":false,"id":"hyu1","volume":1,"file":"SE_Action_0020.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":100,"pattern":"knife_L_a.png"}
+@@soundfade{"time":500,"volume":0,"target":"hyu1"}
+@@se{"playCount":0,"ambient":false,"id":"cut1","volume":1,"file":"SE_Weapon_0017.mp3"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@soundfade{"time":500,"volume":0,"target":"cut1"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":100,"pattern":"knife_R_c.png"}
+@@se{"playCount":0,"ambient":false,"id":"cut2","volume":1,"file":"SE_Weapon_0017.mp3"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1000,"volume":0,"target":"cut2"}
+	ギャングたちが略奪の興奮と、空振りになった失望に
+	騒ぎ、酒も入って騒ぎがほとんど罵声になってゆく中。
+	活動家のリーダーが、ふと、違和感に顔をしかめる。
+
+@@message{"faceFile":"","label":"ベイト","voiceFile":"bait_0049.mp3","target":"message"}
+	「なんだ……？」
+
+@@message{"target":"message"}
+	……あんなところにも、出入り口があったのか？
+
+//;鉄の扉、きしんで開く　ギイイイイ……　不気味
+
+@@se{"playCount":0,"ambient":false,"id":"kisimu1","volume":1,"file":"SE_ALice_SE184_beta_rev.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"kisimu1"}
+	ただの壁、錆びた鋼板だったところが――
+	元から、そこが切り抜かれていたように、扉の形に四
+	角くズレて、風でゆっくりと動いていた。
+
+@@message{"target":"message"}
+	鋼板が、紙のように――
+	人の背丈ほど縦方向に、人の通れるほどの幅を横方向
+	に２ヶ所、切られた鋼板がゆっくり軋んで……
+
+//;SE:鉄板、地面に倒れる　バシィイイン
+@@se{"playCount":0,"ambient":false,"id":"toukai1","volume":1,"file":"SE_RBSE_0211.mp3"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":2000,"volume":0,"target":"toukai1"}
+@@message{"faceFile":"","label":"ＤＧギャングＡ","voiceFile":"","target":"message"}
+	「な……！？　なんだ、おい……？」
+
+@@message{"target":"message"}
+	つい数秒前までは壁だった、鋼板。
+	それが紙のように切られ、風になぶられ地面に倒れた
+	そのけたたましい音に……男たちはぎょっとし、
+
+@@message{"target":"message"}
+	わめいていた哄笑と罵声のあいだを、その四角い穴か
+	ら吹き込んだ暗い海風が……びょう、と吹いてなぶっ
+	ていって――ギャングたちは……
+
+@@soundfade{"volume":0,"time":500}
+@@message{"faceFile":"","label":"ＤＧギャングＣ","voiceFile":"","target":"message"}
+	「……おい、あれ――」
+
+@@se{"playCount":0,"ambient":true,"id":"GiuStep1","volume":0,"file":"SE_Footstep_0027.mp3"}
+@@soundfade{"time":500,"volume":0.7,"target":"GiuStep1"}
+	見えない水の中に沈められたかのように、男たちは罵
+	声を飲み込んだ。
+	その、奇妙な沈黙の中に。
+
+@@soundfade{"time":500,"volume":0,"target":"GiuStep1"}
+//;SE:ジュリオ、数歩　コンクリの上
+//;ジュリオ登場　立ち絵など
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_bad1_0_0_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0217.mp3","target":"message"}
+	「――…………」
+
+@@message{"target":"message"}
+	一人の青年が――
+	あまりに、この場所には場違いで不似合いな青年が――
+	凛々しい白のスーツに身を包んだ、美しい青年が――
+
+@@message{"target":"message"}
+	その身体を包む白い服以外は、何も持っていないその
+	青年が、ゆっくりと……
+	ギャングたちが蝟集する倉庫の中に、進み出る。
+
+@@message{"faceFile":"","label":"ベイト","voiceFile":"bait_0050.mp3","target":"message"}
+	「な……なんだ、おまえ――」
+
+@@message{"target":"message"}
+	びょう、と。
+	その、氷のような冷たい顔立ちの青年。
+	彼の内側から吹いているような風が、巻き起こる。
+
+@@message{"target":"message"}
+	……一瞬でも気圧されてしまっていた男たちは。
+	ギャングたちは、相手が手ぶらの、ただひとりの若者、
+	背は高いが細い体つきと、その顔に――
+
+@@message{"faceFile":"","label":"ＤＧギャングＢ","voiceFile":"","target":"message"}
+	「なんだ、てめえ？　おい、ガキぃ！
+	　口がきけねえのか、なんとか言えや、おい！」
+
+@@message{"faceFile":"","label":"ＤＧギャングＣ","voiceFile":"","target":"message"}
+	「へへ、どうしたんだ坊や？
+	　道にでも迷っちまったのか、ヨォ。
+	　……おら、なんとかいえや！」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0218.mp3","target":"message"}
+	「……きさまら、か――」
+
+@@message{"target":"message"}
+	その青年――
+	ジュリオが、吹きすさぶ風すら凍らせそうな声で、小
+	さく言ったその言葉。
+
+@@message{"target":"message"}
+	それに……ギャングたちは気づいていなかった。
+	氷で彫った像のように、静かにそこに立つ彼の姿に、
+	ギャングたちは次第に……凶暴な罵声を吐き始める。
+
+@@message{"faceFile":"","label":"ＤＧギャングＡ","voiceFile":"","target":"message"}
+	「このガキ、まさか……
+	　ドッグ・グレイブの幹部じゃねえのか？
+	　おい、てめえ！　なんとか言わねえか！」
+
+@@message{"faceFile":"","label":"ベイト","voiceFile":"bait_0051.mp3","target":"message"}
+	「まて、もしかしたら……
+	　おい、みんな！　こいつを見てくれ！
+	　みんなの中に……」
+
+//;↓ジュリオのスイッチ、オン
+@@message{"faceFile":"","label":"ベイト","voiceFile":"bait_0052.mp3","target":"message"}
+	「ジャンカルロの野良犬野郎を見たことがあるやつは
+	　いないか？　誰か？
+	　もしかしたら、こいつがジャンカルロじゃあ――」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_3_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0219.mp3","target":"message"}
+	「……。ジャン、カルロ…………
+	　おまえ――
+	　そうか。そういうことか」
+
+//;SE:ジュリオ、動く
+
+@@se{"playCount":0,"ambient":true,"id":"GiuStep2","volume":1,"file":"SE_Footstep_0027.mp3"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	不意に、その青年が――
+	ジュリオが、動いた。
+	黒い宝石のような彼の革靴が、コンクリを踏む。
+
+@@message{"faceFile":"","label":"ベイト","voiceFile":"bait_0053.mp3","target":"message"}
+	「ぬ……！　おい、動くな！」
+
+//;SE:銃口が狙う　複数
+
+@@se{"playCount":0,"ambient":false,"id":"kamae1","volume":0.6,"file":"SE_Weapon_0043.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"kamae2","volume":0.8,"file":"SE_Weapon_0043.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"kamae1"}
+@@soundfade{"time":1500,"volume":0,"target":"kamae2"}
+	動き出したその青年の胸に、顔面に、弾丸を飲んだ銃
+	口がいくつも、向けられる。
+	だが――ジュリオは、何事もなかったように、数歩。
+
+@@soundfade{"time":1500,"volume":0,"target":"GiuStep2"}
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_0_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0220.mp3","target":"message"}
+	「……おまえたちが、そうか。
+	　ドッグ・グレイブ――
+	　ジャンさんを、担ぎ上げて……ギャング、なんかに」
+
+@@message{"faceFile":"","label":"ＤＧギャングＡ","voiceFile":"","target":"message"}
+	「な、な……？
+	　てめえ、何を言ってやがる。……おい、動くな！」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_2_2_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0221.mp3","target":"message"}
+	「……おまえたちの、せいで――」
+
+@@message{"faceFile":"","label":"ＤＧギャングＢ","voiceFile":"","target":"message"}
+	「へ……へへ！　高そうなおべべ、着てんじゃねえか。
+	　カネのたっぷり詰まった財布ももってんだろ？
+	　おら、ここでバラされたくなかったら――」
+
+@@se{"playCount":0,"ambient":false,"id":"step1","volume":1,"file":"SE_Footstep_0047.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"step1"}
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	ギャングのひとり、完全にジュリオを舐めきっていた
+	男が、拳銃を握った手と、虫のように動く手を突き出
+	しながらジュリオの前に……出た。
+
+@@message{"target":"message"}
+	その男の銃口と手、酒で腐った息がジュリオの顔をな
+	ぶろうとした――
+	……が。
+
+@@soundfade{"volume":0,"time":500}
+//;演出SE　ジュリオナイフ出現　一閃
+//;SE:断ち切られる肉と骨
+@@se{"playCount":0,"ambient":false,"id":"hyu3","volume":1,"file":"SE_Action_0020.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":50,"pattern":"knife_L_a.png"}
+@@soundfade{"time":500,"volume":0,"target":"hyu3"}
+@@se{"playCount":0,"ambient":false,"id":"cut3","volume":1,"file":"SE_A5_13401.mp3"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1500,"volume":0,"target":"cut3"}
+@@message{"faceFile":"","label":"ＤＧギャングＢ","voiceFile":"","target":"message"}
+	「……っ、い――」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_2_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0222.mp3","target":"message"}
+	「……フ…………」
+
+@@message{"faceFile":"","label":"ベイト","voiceFile":"bait_0054.mp3","target":"message"}
+	「な……ッ！？」
+
+@@message{"target":"message"}
+	ギャングたちの目には、見えていなかった。
+	ジュリオの顔を、その白い襟首を捕まえようとした男
+	の手首が、銃を握っていた手、もろとも――
+
+//;SE:地面に落ちる手首　ボテッ　落ちる銃ガシャン
+
+@@se{"playCount":0,"ambient":false,"id":"boto","volume":1,"file":"SE_A5_10317.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"boto"}
+	コンクリの床に落ちて、転がった。
+	――奇妙な、沈黙。
+	そして……一瞬、遅れて。
+
+//;演出SE　動脈出血　ブシュウウウ
+@@se{"playCount":0,"ambient":false,"id":"busya1","volume":1,"file":"SE_ld1_00083.mp3"}
+@@image{"file":"blood_04.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"busya1"}
+@@message{"faceFile":"","label":"ＤＧギャングＢ","voiceFile":"","target":"message"}
+	「ひ……！？　ヒッ、ひぁアアアアア！」
+
+@@message{"target":"message"}
+	手首の先を切り落とされた男の両手から、今になって
+	噴水のように鮮血が吹き出していた。
+	男は、それを止めることも出来ず悲鳴をほとばしらせ、
+
+@@message{"faceFile":"","label":"ＤＧギャングＢ","voiceFile":"","target":"message"}
+	「い、っい……！　いやだあああ……アッ、ア！！」
+
+@@message{"faceFile":"","label":"ＤＧギャングＡ","voiceFile":"","target":"message"}
+	「な、な！？　まさかてめえ、このガキ！！」
+
+@@message{"faceFile":"","label":"ＤＧギャングＣ","voiceFile":"","target":"message"}
+	「ボス、こいつヤッパを……！」
+
+@@image{"file":"05_st_giulio_white_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;↓悪い方向にテンション上がってきた
+@@message{"faceFile":"05_fa_giulio_bad1_0_4_2_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0223.mp3","target":"message"}
+	「……ふ……ハ――」
+
+//;SE:バタフライナイフ　アクション　シャキン　カシャン
+
+@@se{"playCount":0,"ambient":false,"id":"knife1","volume":1,"file":"SE_Weapon_0020.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf07_flash03_slash.png"}
+@@soundfade{"time":1000,"volume":0,"target":"knife1"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_white_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"target":"message"}
+	いつの間に――
+	その青年の手には、Ｙの形をしたバタフライナイフが。
+	角ばった刃のナイフがその手で――もてあそばれていた。
+
+@@message{"target":"message"}
+	そして……氷のようだったその青年の顔に――
+	――笑みが。
+	その手のナイフで刻んだような笑みが、浮かんでいた。
+
+@@message{"faceFile":"","label":"ＤＧギャングＢ","voiceFile":"","target":"message"}
+	「ヒッ、ひ……た、たすけ……！　あ、アア……」
+
+@@message{"faceFile":"","label":"ベイト","voiceFile":"bait_0055.mp3","target":"message"}
+	「ま、まさかこいつが――」
+
+@@message{"faceFile":"","label":"ＤＧギャングＡ","voiceFile":"","target":"message"}
+	「こ、こいつ……ドッグ・グレイブの……！？
+	　う……撃て、ぶっ放せ！！
+	　殺しちまえええ！」
+
+@@message{"target":"message"}
+	ギャングたちのボスが叫んで、背後の手下たちに怒声
+	を飛ばした。
+	その男は、自分がもっていたマシンガンをかまえ――
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"kamae4","volume":0.7,"file":"SE_Weapon_0043.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"kamae4"}
+@@message{"faceFile":"","label":"ＤＧギャングＣ","voiceFile":"","target":"message"}
+	「く、くそ……！　カチコミかよ、ファック！！
+	　たった一人でアホがぁあ！」
+
+@@message{"faceFile":"","label":"活動家Ａ","voiceFile":"","target":"message"}
+	「ま、まて……！　離れろ、同士討ちになる！」
+
+//;SE:銃を装填　構える　複数
+
+@@se{"playCount":0,"ambient":false,"id":"kamae5","volume":0.7,"file":"SE_Weapon_0043.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"kamae3","volume":0.7,"file":"SE_Weapon_0043.mp3"}
+	男たちの怒声、罵声が爆発し、無数の銃口が弾丸を装
+	填されて、そこだけ光り輝いているような白衣の青年
+	に狙いをつけた。
+
+@@soundfade{"time":500,"volume":0,"target":"kamae5"}
+@@soundfade{"time":500,"volume":0,"target":"kamae3"}
+	だが、ジュリオは――
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_4_0_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0224.mp3","target":"message"}
+	「……ひさしぶり、だ――」
+
+@@message{"target":"message"}
+	――渇いていた唇が、冷たい水を舐めたときのような
+	声を、ぼそりとその唇から漏らして。
+	その手の中で、踊るように回されていたナイフが……
+
+// →[divan20_05utopia02:]
+@@sestop{}
+// END

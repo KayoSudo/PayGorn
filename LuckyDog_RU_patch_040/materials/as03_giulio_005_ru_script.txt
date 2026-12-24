@@ -1,0 +1,174 @@
+//シーンID[ as03_giulio_005 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+//;－－－
+//;＃シーン３　ＣＲ：５本部　ベルナルドと部下たち
+//;背景/ＣＲ：５本部/ベルナルド執務室/夜の照明あり
+//;SE:電話のベル　タイプライター　～事務室の作業音
+@@image{"file":"BG10_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	Пригород Дайвана, западные холмы. Один
+	из холмов, покрытых низкими деревьями и
+	редкой травой, ――
+
+@@message{"target":"message"}
+	Там тянутся десятки служебных дорог, а
+	внутри ограды, опоясывающей холм, стоят,
+	словно бетонная крепость, здания и
+
+@@message{"target":"message"}
+	огромный склад, выстроенные, как
+	восточные шахматные фигуры.
+
+@@message{"target":"message"}
+	DSP ―― «Дайван Шейдинг Пикчерз».
+	Киностудия, созданная для маскировки
+	персонала и активов CR:5, и её
+
+@@message{"target":"message"}
+	штаб-квартира ― это фасад тех самых
+	зданий.
+
+@@se{"playCount":0,"ambient":true,"id":"TypeWriter1","volume":0.85,"file":"SE_S043-1101.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Phone_Bell1_Alex","volume":0.75,"file":"SE_Electric_0013.mp3"}
+@@image{"file":"BG10_05_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Bernardo_TakePhone_Alex","volume":0.75,"file":"SE_A6_14393.mp3"}
+@@soundfade{"time":250,"volume":0,"target":"Phone_Bell1_Alex"}
+@@message{"target":"message"}
+	Электрический трон, командный пункт
+	CR:5. В кабинете старшего капо Бернардо
+	Ортолани, по сравнению с обычным, было
+
+@@message{"target":"message"}
+	заметно тише ― звенит колокольчик,
+	щёлкает печатание.
+
+@@soundfade{"time":250,"volume":0,"target":"Bernardo_TakePhone_Alex"}
+@@se{"playCount":0,"ambient":false,"id":"Phone_Bell2_Luchino","volume":0.35,"file":"SE_Electric_0014.mp3"}
+//;↓ベルナルド、電話の向こうのオヤジ、アレッサンドロ顧問と会話です
+@@message{"faceFile":"03_fa_bernardo_2_2_1_1_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0762.mp3","target":"message"}
+	«……Понял, Консильери. Тогда возвращение ― завтра днём, да? К
+	тому времени, ну, в точности……»
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell2_Luchino"}
+@@message{"faceFile":"03_fa_bernardo_2_2_1_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0763.mp3","target":"message"}
+	«Джан и Джулио тоже, как мы полагаем, прибудут. Да, снаружи-то
+	шумно. Собрание и обед в штаб-квартире. Да…… берегите себя ――»
+
+//;SE:受話器を置く
+
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_Oku1","volume":1,"file":"SE_Electric_0015.mp3"}
+	Бернардо, положив трубку после звонка из
+	Нью-Йорка от покойного босса, советника
+	Алессандро, ――. Сделав паузу, доложил
+
+@@message{"target":"message"}
+	подчинённый.
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_Oku1"}
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_0_0_0_0.png","label":"Джованни","voiceFile":"giovanni_0057.mp3","target":"message"}
+	«Команданте. Только что…… из Майами, от капо Грегоретти, отчёт.
+	Там всё по плану, кажется, хорошо»
+
+@@message{"faceFile":"03_fa_bernardo_2_2_1_2_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0764.mp3","target":"message"}
+	«Понял. Значит ―― дон Веспуччи, как я понимаю, в хорошей форме»
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_0_0_0_0.png","label":"Джованни","voiceFile":"giovanni_0058.mp3","target":"message"}
+	«Да, капо Грегоретти сообщил. Советник Веспуччи съел две тарелки
+	крабов, три бутылки пива, доволен, говорят»
+
+@@message{"faceFile":"03_fa_bernardo_2_2_1_2_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0765.mp3","target":"message"}
+	«Eccellente. Этот человек ― благодетель CR:5 и Дайвана. Пусть здесь
+	набирается сил и снова……»
+
+@@message{"faceFile":"03_fa_bernardo_2_2_1_3_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0766.mp3","target":"message"}
+	«……. Да, Иван и Лукино ещё в Майами. Оба вкалывали без
+	передышки, хороший случай»
+
+@@soundfade{"time":125,"volume":0,"target":"TypeWriter1"}
+@@message{"faceFile":"43_fa_zanni_0_0_0_0_0_0.png","label":"Дзанни","voiceFile":"zanni_0054.mp3","target":"message"}
+	«Прошу прощения, но, Команданте, ―― вы-то сами давно отпуск не
+	брали? В Майами, конечно, сложно, но где-нибудь на неделю……»
+
+@@message{"faceFile":"03_fa_bernardo_2_2_2_1_2_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0767.mp3","target":"message"}
+	«Я, сидя здесь, чувствую себя спокойнее всего. И…… завтра, Джан
+	возвращается. Три месяца, Джулио тоже ―― вместе со мной»
+
+@@message{"faceFile":"03_fa_bernardo_2_2_2_1_5_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0768.mp3","target":"message"}
+	«На том самом, колумбийском руднике, снова завалят работой»
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_0_0_0_0.png","label":"Джованни","voiceFile":"giovanni_0059.mp3","target":"message"}
+	«Пояснение, что сделка с еврейским торговым домом. Равви
+	Бенджамин завтра прибудет в Дайван, место встречи ― они укажут
+	――»
+
+@@message{"faceFile":"03_fa_bernardo_2_2_1_0_2_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0769.mp3","target":"message"}
+	«Эх, Джану и Джулио не повезло, но…… сразу после возвращения
+	ждут куча дел, от которых живот заболит. Но, к сожалению, это
+	нельзя передоверить»
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_1_0_0_0.png","label":"Джованни","voiceFile":"giovanni_0060.mp3","target":"message"}
+	«Но, если рудник уладится…… это здорово, правда? Даже если доля
+	нашего и их компаний ― пятьдесят на пятьдесят, чистая годовая
+	прибыль ―― э, то есть, точно»
+
+@@message{"faceFile":"03_fa_bernardo_2_2_1_2_2_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0770.mp3","target":"message"}
+	«На деле же, половину отдадим правительству Колумбии, значит ――
+	четверть, да. И всё равно…… это большая сумма, что страшно
+	подумать о контроле Казначейства»
+
+@@message{"faceFile":"03_fa_bernardo_2_2_1_1_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0771.mp3","target":"message"}
+	«Но и это ―― после того, как здесь уладим. Завтра, после
+	возвращения Джан и компании, да……»
+
+@@message{"faceFile":"43_fa_zanni_0_0_0_0_0_0.png","label":"Дзанни","voiceFile":"zanni_0055.mp3","target":"message"}
+	«……Так. Завтрашняя встреча с капо по расписанию, в первом зале
+	штаб-квартиры, будет хорошо?»
+
+@@message{"faceFile":"03_fa_bernardo_3_2_3_0_2_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0772.mp3","target":"message"}
+	«Ага. ―― Если ничего. Джулио, корабль торгового дома Бондоне,
+	конечно, не опоздает, да. По плану, продвигайте»
+
+@@message{"faceFile":"43_fa_zanni_0_0_0_0_0_0.png","label":"Дзанни","voiceFile":"zanni_0056.mp3","target":"message"}
+	«Понял»
+
+@@se{"playCount":0,"ambient":true,"id":"TypeWriter2","volume":1,"file":"SE_S043-1101.mp3"}
+	Бернардо, глядя на расписание на столе,
+	которое шло по плану, сняв очки, смотрел
+	двумя глазами…… немного усталый, но
+
+@@message{"target":"message"}
+	довольный, кивал.
+
+@@message{"faceFile":"03_fa_bernardo_2_2_1_0_1_0_0_1.png","label":"Бернардо","voiceFile":"bernardo_0773.mp3","target":"message"}
+	«……Джана хотелось бы ещё немного отдохнуть. Ничего не
+	поделаешь. В конце концов, быть капо ― трудная работа……»
+
+@@message{"target":"message"}
+	И ―― его, Джан, подчинённых столько
+	труда…… и сладкого, что ли.
+
+@@message{"target":"message"}
+	Это он, не произнося вслух, про себя,
+	тихо повторял старший капо Ортолани.
+	Чуть-чуть закрыв глаза, он отдохнул
+
+@@message{"target":"message"}
+	уставшими глазами и мозгом……
+
+//;シーン切り替え
+// →[as03_giulio_006:]
+@@soundfade{"volume":0,"time":1000}
+@@soundfade{"time":1000,"volume":0,"target":"TypeWriter2"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

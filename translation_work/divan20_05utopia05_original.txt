@@ -1,0 +1,341 @@
+//シーンID[ divan20_05utopia05 ]
+
+@@image{"file":"BG03_07_06.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"target":"image1","flipX":false,"x":360}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG03_07_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	テシカガの姿は、床の汚穢の中に崩れ落ちた。
+	そして……
+	ピクリ、とも動かなくなる。
+
+@@message{"faceFile":"07_fa_walther_bad1_0_5_3_4_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0638.mp3","target":"message"}
+	「あ、あ……！　て、テシカガ！」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0575.mp3","target":"message"}
+	「ひ、ひえっ……！　こ、この野郎……！」
+
+//;SE:コルトにマガジン装填　スライド閉鎖
+@@message{"faceFile":"08_fa_riccardo_bad1_0_4_3_1_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0409.mp3","target":"message"}
+	「……く……！　逃げろ――」
+
+@@se{"playCount":0,"ambient":false,"id":"kamae1","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"kamae1"}
+	リッカルドは、持っていたコルトに弾倉を突っ込みそ
+	の銃口を……
+	よろめき、向き直ったジュリオに向ける。
+
+@@message{"target":"message"}
+	だが、リッカルドの目は――
+	今、彼の手の中の弾丸では目の前の怪物を殺せない、
+	とわかっている絶望の色が揺れていた。
+
+@@message{"faceFile":"10_fa_randy_bad1_0_6_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0576.mp3","target":"message"}
+	「な、なんなんだこいつはよぉ……！？」
+
+@@message{"target":"message"}
+	ランドルフォも銃身の短いリボルバーを抜いたが、
+	ジュリオは――
+	そのふたつの銃口など、見てもいなかった。
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_2_0_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0244.mp3","target":"message"}
+	「……おまえら、が――
+	　ジャンさんを、ギャングなんかに、した……
+	　連中、か……」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_6_3_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0639.mp3","target":"message"}
+	「……あ、あんたが――
+	　マッドドッグ・ジュリオ……か……」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_2_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0245.mp3","target":"message"}
+	「おまえたちを殺せ、ば……
+	　ジャン、さんは――自由に、なれる……」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_7_2_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0577.mp3","target":"message"}
+	「な……なにいってんだ、てめ……！
+	　よくも、テシカガを……！！」
+
+//;SE:接近するジュリオ
+
+@@se{"playCount":0,"ambient":true,"id":"GiuStep1","volume":0.65,"file":"SE_Footstep_0056.mp3"}
+@@image{"file":"BG03_07_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	ジュリオは男たちの方に――
+	銃口を向けている、ランドルフォたちの方に進む。
+
+@@soundfade{"time":1500,"volume":0,"target":"GiuStep1"}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_3_2_0_0_2_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0366.mp3","target":"message"}
+	「ぐ……ぅ……がッ…………」
+
+//;SE:また倒れる
+
+@@se{"playCount":0,"ambient":false,"id":"taoreru1","volume":0.5,"file":"SE_Action_0021.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"bisya1","volume":0.5,"file":"SE_ld1_00083.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@soundfade{"time":1000,"volume":0,"target":"taoreru1"}
+@@soundfade{"time":1000,"volume":0,"target":"bisya1"}
+	テシカガの黒い身体が、震えながら起き上がろうとし
+	た……が。
+	その身体は力尽きたように、また汚れた地面に倒れた。
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_4_3_1_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0410.mp3","target":"message"}
+	「く……！　こんなバケモノが、ＣＲ：５に――
+	　なんで、貴様……
+	　いまごろ、出てきた……！」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_0_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0246.mp3","target":"message"}
+	「……。だまれ…………」
+
+@@se{"playCount":0,"ambient":true,"id":"GiuStep2","volume":0.65,"file":"SE_Footstep_0056.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"cut.png"}
+@@image{"file":"BG03_07_06.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"cut.png"}
+@@soundfade{"time":1000,"volume":0,"target":"GiuStep2"}
+	ジュリオの刃が、血で汚れた切っ先が――
+	最初はお前だ、というようにリッカルドの目を刺すよ
+	うにして、向けられ……そのまま、数歩。
+
+@@soundfade{"volume":0,"time":1000}
+//;演出SE　前触れなしでいきなり　蹴破られるドア
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_Action_0040.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":1,"file":"SE_A1_08143.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@soundfade{"time":1000,"volume":0,"target":"door1"}
+@@soundfade{"time":1000,"volume":0,"target":"door2"}
+@@image{"file":"05_st_giulio_white_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_3_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0247.mp3","target":"message"}
+	「……！？」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG03_07_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"11_st_max_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@sound{"volume":1,"file":"BGM_bad19.mp3"}
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_2_0_0.png","label":"マックス","voiceFile":"max_0366.mp3","target":"message"}
+	「うおおおおお！！」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_5_3_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0640.mp3","target":"message"}
+	「おじさん！？」
+
+@@message{"target":"message"}
+	突然、何の前触れもなく――
+	倉庫の一角、誰もがそこがドアだとは思っていなかっ
+	た隠し扉が蹴破られると。
+
+@@se{"playCount":0,"ambient":false,"id":"kamae2","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"kamae2"}
+@@message{"target":"message"}
+	そこから現れた巨漢が、マックスの吠える顔が現れた。
+	その両手には、マシンガンが握られ――
+	ヤケクソのような怒声とともに、その銃口が……吠えた。
+
+@@image{"file":"BG03_07_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;演出SE　マックス一斉射撃
+@@se{"playCount":0,"ambient":false,"id":"MachineGun1","volume":0.7,"file":"SE_Weapon_0036.mp3"}
+@@colorflush{"color":4060086271,"time":50,"postTime":100,"preTime":100}
+@@colorflush{"color":4076863487,"time":50,"postTime":150,"preTime":100}
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_2_0_0.png","label":"マックス","voiceFile":"max_0367.mp3","target":"message"}
+	「このぉ！！　俺達の本拠地で……
+	　何してやがるぅぅぅぅおおおおーーーー！！」
+
+@@colorflush{"color":4093640703,"time":50,"postTime":150,"preTime":100}
+@@message{"faceFile":"05_fa_giulio_bad1_0_2_3_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0248.mp3","target":"message"}
+	「……！　く……！」
+
+//;演出SE　ジュリオ回避モード
+
+@@se{"playCount":0,"ambient":false,"id":"dash1","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG03_07_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@soundfade{"time":1500,"volume":0,"target":"MachineGun1"}
+@@soundfade{"time":1000,"volume":0,"target":"dash1"}
+	リッカルドたちをナイフの射程に捉えていたジュリオ
+	の身体が――フッとブレて、その場から消えた。
+	マックスの射弾を躱したジュリオ。……だが。
+
+@@image{"file":"11_st_max_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_2_0_0.png","label":"マックス","voiceFile":"max_0368.mp3","target":"message"}
+	「逃げろおお！　てめえら逃げろおお！！」
+
+@@se{"playCount":0,"ambient":false,"id":"MachineGun2","volume":0.7,"file":"SE_Weapon_0036.mp3"}
+@@colorflush{"color":4043309055,"time":50,"postTime":150,"preTime":100}
+@@image{"file":"BG03_07_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":15,"type":"star","time":150,"x":15}
+	マックスはろくすっぽ狙いもせず、ユートピアの中に
+	マシンガンの弾をばらまいていた。
+	その、狙ってもいないメチャクチャな射撃は――
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_2_2_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0249.mp3","target":"message"}
+	「……！　カッツォ……」
+
+@@message{"target":"message"}
+	最初の弾を躱し、跳ぼうとしていたジュリオに。
+	全く予測できないその弾道は、ジュリオを再び、跳ね
+	跳んで回避させるしか無いところに降り注ぐ。
+
+@@soundfade{"time":1500,"volume":0,"target":"MachineGun2"}
+//;SE:ジュリオ投擲　アイスピック
+//;SE:マシンガン射撃　空中衝突の火花、跳弾
+@@se{"playCount":0,"ambient":false,"id":"hyu1","volume":1,"file":"SE_A1_07141.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@soundfade{"time":500,"volume":0,"target":"hyu1"}
+@@se{"playCount":0,"ambient":false,"id":"MachineGun3","volume":0.7,"file":"SE_Weapon_0036.mp3"}
+@@image{"file":"BG03_07_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"kin1","volume":0.6,"file":"SE_ld1_00067.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"kin2","volume":1,"file":"SE_A5_09287.mp3"}
+@@soundfade{"time":400,"volume":0,"target":"kin2"}
+@@colorflush{"color":-117440513,"time":50,"postTime":250,"preTime":100}
+@@soundfade{"time":500,"volume":0,"target":"kin1"}
+@@message{"faceFile":"05_fa_giulio_bad1_0_2_2_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0250.mp3","target":"message"}
+	「……？　くそ……」
+
+@@soundfade{"time":1500,"volume":0,"target":"MachineGun3"}
+	ジュリオが、吠えるマックスの口の中を狙って投げた
+	アイスピックの錐は――
+	だが、全く狙っていないマックスの弾丸と空中で衝突。
+
+@@message{"target":"message"}
+	火花を散らして、虚空に消えた。
+	一瞬、そのあり得ない確率の幸運にジュリオの顔が、
+	その目が歪んだ。
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_6_3_1_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0411.mp3","target":"message"}
+	「……！　こっちだ、走れ！！」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_6_1_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0578.mp3","target":"message"}
+	「う、うおおおお！」
+
+@@se{"playCount":0,"ambient":false,"id":"dash3","volume":1,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@soundfade{"time":500,"volume":0,"target":"dash3"}
+	その一瞬を逃さなかったリッカルドは、仲間を連れて
+	走り、マックスの援護射撃の中を走って――
+	自分たちも、暗闇の中に数発の銃弾を送る。
+
+//;SE:４５口径　２発　リボルバー１発
+
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":1,"file":"SE_Weapon_0001.mp3"}
+@@colorflush{"color":3489660927,"time":100,"postTime":150,"preTime":50}
+@@soundfade{"time":1500,"volume":0,"target":"Pistol1"}
+@@se{"playCount":0,"ambient":false,"id":"katsugu1","volume":1,"file":"SE_LF_0015.mp3"}
+	リッカルドが走りざまに、倒れていた黒いテシカガの
+	身体を持ち上げ、手慣れた動きで担ぎ上げる。
+	その仲間に声をかけたヴァルターは、
+
+@@soundfade{"time":500,"volume":0,"target":"katsugu1"}
+@@message{"faceFile":"07_fa_walther_bad1_0_5_3_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0641.mp3","target":"message"}
+	「テシカガ……！　おい、大丈夫……ぅ……！？」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_3_3_1_0_0_2_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0367.mp3","target":"message"}
+	「……めんぼく、ない……
+	　自分は、もう……」
+
+@@se{"playCount":0,"ambient":false,"id":"bicya1","volume":1,"file":"SE_A5_13413.mp3"}
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"butubutu.png"}
+@@image{"file":"BG03_07_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":1000,"volume":0,"target":"bicya1"}
+	テシカガの身体、黒い服は、あふれた血でさらに黒く。
+	そして……鮮やかな色に見えたのは、その脇腹から溢
+	れ出ている腸の……色だった。
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_4_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0579.mp3","target":"message"}
+	「あ、あああ。おま……中身が……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_4_2_1_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0412.mp3","target":"message"}
+	「……！　走れ……！」
+
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG03_07_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;SE:４５口径　２発
+
+@@message{"target":"message"}
+	リッカルドは、致命傷を負ったテシカガを担いだまま
+	走り、仁王立ちのマックスの方へ、走った。
+	四人の男たちは、弾倉を替えたマックスの前を抜け、
+
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep1"}
+@@image{"file":"11_st_max_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_2_0_0.png","label":"マックス","voiceFile":"max_0369.mp3","target":"message"}
+	「ここは……俺様が食い止める！！
+	　――お前たちは先に行けええ……！」
+
+//;SE:マシンガン発射
+
+@@se{"playCount":0,"ambient":false,"id":"MachineGun4","volume":1,"file":"SE_Weapon_0036.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+	マックスは背後の扉を男たちがくぐった、その前で。
+	その扉を塞ぐように立ちはだかってマシンガンを撃ち
+	まくる。
+
+@@message{"target":"message"}
+	正直、恐怖と興奮で半分泣いていたマックスの目はジュ
+	リオを捉えていなかったが――
+	その狙ってもいない射撃は、
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_2_0_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0251.mp3","target":"message"}
+	「……く…………」
+
+@@message{"target":"message"}
+	逆に、ジュリオを制圧して物陰に釘付けにする。
+	弾の切れた方のマシンガンを捨てたマックスは、もう
+	片方の銃で全弾をぶちまけながら――
+
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_2_0_0.png","label":"マックス","voiceFile":"max_0370.mp3","target":"message"}
+	「シャイセ！　おらあああ！来いよこンなろおおお！
+	　ジャンの野郎が来るまでは……！
+	　この俺様が相手してやらああああ！！」
+
+@@soundfade{"volume":0,"time":250}
+@@message{"faceFile":"05_fa_giulio_bad1_0_0_3_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0252.mp3","target":"message"}
+	「…………」
+
+@@soundfade{"time":500,"volume":0,"target":"MachineGun4"}
+@@image{"file":"BG03_07_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	マックスは撃ちながら、仲間たちが逃げた扉へと後退。
+	そして真っ黒なその穴をくぐって――
+	その巨体からは信じられない速さで自分も逃げ去った。
+
+@@message{"target":"message"}
+	急に――
+	銃声の嵐が消え、死の沈黙が戻った闇の中。
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_3_2_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0253.mp3","target":"message"}
+	「……ジャンさん、が――来るのか…………」
+
+@@message{"target":"message"}
+	ジュリオの唇が震え――
+	そしてその足が、マックスたちが逃げた暗い穴のよう
+	な扉の方へ進んでいった。
+
+//;画面切り替え　真っ暗
+//;SE:泥道に踏み出すジュリオ
+// →[divan20_05utopia06:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@sestop{}
+// END

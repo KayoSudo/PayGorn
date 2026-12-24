@@ -1,0 +1,78 @@
+//シーンID[ divan04_02town02_a_nostalgia ]
+
+@@image{"y":-14,"flipX":false,"file":"BG03_19_01.png","target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+	そうだ。
+
+@@message{"target":"message"}
+	デイバンに戻ってから、景色の端々から出てきては肋
+	骨の内側とかアタマん中の隅っこらへんをウロチョロ
+	しやがる、そういうやつに似た感覚。
+
+@@message{"target":"message"}
+	そう、だ。
+	この気配は、アイツの――
+	あいつと居るときの――
+
+@@message{"voiceFile":"gian_1997.mp3","label":"ジャン","target":"message","faceFile":"01_fa_gian_bad1_0_2_3_3_0_0_1_0_0.png"}
+	「……ベルナルド……？」
+
+@@params{"global":false,"parameter":{"Memo_Daivan_Flag_P_DivanEnd_05_divan04_02town02_a_nostalgia":"‐アイツの気配"},"randomFlg":false}
+@@message{"target":"message"}
+	よくわからない、一瞬にして湧き上がる期待じみた
+	何かを胸に感じ、まるでスローモーションのような
+	時間の中、背後を振り向く――
+
+@@se{"id":"AMB_town","volume":0,"file":"SE_Ambient_0016.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":3000,"volume":0.5,"target":"AMB_town"}
+@@image{"y":-14,"flipX":false,"file":"BG00_01_black.png","target":"back"}
+@@alphamask{"systemAreaVisible":false,"pattern":"amf02_horizontal03_blow.png","duration":500,"reverse":false}
+@@image{"y":-14,"flipX":false,"file":"BG03_19_01.png","target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+@@message{"target":"message"}
+	……！？
+
+@@message{"target":"message"}
+	だが……
+	そこには――誰もいなかった。
+
+@@message{"target":"message"}
+	目に見えるのは、この街でシノギやってる金持ち連中
+	の姿と、渋滞で動かない車の列。
+	電話をかけまくる前の光景と一緒。
+
+@@message{"target":"message"}
+	さっきまで感じていた気配は……
+	いなくなっていた。
+
+@@message{"target":"message"}
+	……カッツオ……！
+
+@@message{"target":"message"}
+	俺は何を期待していた……？！
+	こんな所にひょっこりベルナルドがいるとか……！
+
+@@message{"target":"message"}
+	クソッ……タレ……！
+
+@@message{"target":"message"}
+	さっきあんなコトを思い出したから……だからだ。
+	だから……アイツがいるかもなんて、くだらない事を
+	――思っただけ。
+
+@@message{"target":"message"}
+	もう一度、俺は口の中で小さく悪態をつきながら騒が
+	しい雑踏の中へ紛れた。
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+// →[divan04_03bernardo01:]
+@@soundfade{"time":1500,"volume":0.5,"target":"AMB_town"}
+@@soundfade{"time":1500,"volume":0}
+@@image{"y":-14,"flipX":false,"file":"BG00_01_black.png","target":"back"}
+@@alphafade{"time":1500,"systemAreaVisible":false}
+@@sestop{}
+@@wait{"time":1500,"force":false}
+@@sestop{}
+// END

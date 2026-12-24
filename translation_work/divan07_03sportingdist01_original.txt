@@ -1,0 +1,260 @@
+//シーンID[ divan07_03sportingdist01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:デイバン/花街（夜、暗めの街灯）
+//;SE:ピストル数発　割れるガラスなど　騒乱
+
+@@image{"file":"BG03_30_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	三番街、ブリュワー通り。
+	デイバンの歓楽街の奥にある、いわゆる花街――
+	密造酒を出すカフェと、娼館が立ち並ぶストリート。
+
+@@message{"target":"message"}
+	ふだんは、ときおり起こる酔客の罵声や女たちの嬌声
+	が響いて、そしてすぐ消えるような……
+	夜通し、ひっそりと商売を続けるその通りに、
+
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+//;SE:ぶん殴り　壊れる家具
+//;背景:デイバン/花街/バー/店内
+//;↓マフィアのカウントはここから新規　～別にカウント？
+@@se{"playCount":0,"ambient":false,"id":"hakai1","volume":0.65,"file":"SE_A5_07219.mp3"}
+@@image{"file":"BG03_33_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":1000,"volume":0,"target":"hakai1"}
+@@message{"faceFile":"","label":"マフィア５","voiceFile":"","target":"message"}
+	「う、うわ……！　や、やめ――」
+
+@@soundfade{"time":500,"volume":0,"target":"hakai1"}
+//;SE:ぶん殴り　複数
+
+@@se{"playCount":0,"ambient":false,"id":"PUNCH_1","volume":1,"file":"SE_Action_0009.mp3"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+	いわゆる善良な市民であるところの客と、その相手を
+	していたオンナたちは先に逃げ出していたが、その娼
+	館をシマに、シノギにしていたヤクザたちは――
+
+@@soundfade{"time":500,"volume":0,"target":"PUNCH_1"}
+@@message{"faceFile":"","label":"マフィア６","voiceFile":"","target":"message"}
+	「て、てめえら……！　どこの――」
+
+//;SE:固いものでぶん殴る　顔面破壊
+
+@@se{"playCount":0,"ambient":false,"id":"PUNCH_2","volume":0.5,"file":"SE_Action_0012.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"BONE_1","volume":1,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":50}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+	女たちの身体を、酒を楽しんでいたマフィアたち。
+	彼らは何の前触れもなく急襲してきたギャングたちの
+	暴力に、一方的に――ぶちのめされ、叩き出される。
+
+@@soundfade{"time":500,"volume":0,"target":"PUNCH_2"}
+@@soundfade{"time":500,"volume":0,"target":"BONE_1"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@wait{"force":false,"time":500}
+//;SE:ぶん殴り　壊れる家具
+//;背景:デイバン/花街（夜、暗めの街灯）
+@@image{"file":"BG03_30_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+@@image{"file":"10_st_randy_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"ＤＧギャング１","voiceFile":"","target":"message"}
+	「おう、ランディ！
+	　何匹か逃しちまったが――
+	　シラミ野郎の親分はきっちり捕まえたぜえ」
+
+@@image{"file":"10_st_randy_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"10_fa_randy_bad1_0_4_0_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0287.mp3","target":"message"}
+	「おっしゃ。ごくろー、さん。
+	　――そいつら引きずり出して、ここに並べてくれ」
+
+@@message{"target":"message"}
+	花街の道路に、両側を娼館と酒場が囲むその小径には
+	数台のトラックと、そして――
+	今年発売されたばかりの新型フォードが停まっていた。
+
+@@message{"target":"message"}
+	そのピカピカの、黒檀のように黒く輝くフォードのフ
+	ロントグリルに尻を預けてもたれていた男が――
+	キザな服を着た男、ランドルフォがちっと歯を鳴らす。
+
+@@message{"target":"message"}
+	その肩には、リッカルドに無理を言って持ち出した大
+	型のブローニング自動小銃が担がれ……
+	彼の姿を、まがい物のキリストのようにしていた。
+
+@@message{"faceFile":"","label":"ＤＧギャング２","voiceFile":"","target":"message"}
+	「オラァ！　キリキリ歩けよ、色男さんよ」
+
+//;SE:ぶん殴り
+
+@@message{"target":"message"}
+	ランドルフォが余裕の笑みを浮かべる先に――
+	この小道にある娼館、店から引きずり出されてきたヤ
+	クザたちが……
+
+@@message{"target":"message"}
+	ＣＲ：５のフィオーレ幹部が消えてしまったあと、こ
+	こを根城にしていたＮＹのマフィア。
+	コーサ・ノストラ、パスコリ一家の男たちが……
+
+@@message{"faceFile":"","label":"マフィア５","voiceFile":"","target":"message"}
+	「ぐ、ぐあ……」
+
+@@message{"faceFile":"","label":"マフィア６","voiceFile":"","target":"message"}
+	「て……てめえら……！　ただじゃすまさねえ」
+
+@@message{"target":"message"}
+	酒を飲み、あるいは女で楽しんでいた姿のまま手ひど
+	く打ちのめされ――
+	薄汚れた小径の泥の上に引きずり出されていた。
+
+@@message{"target":"message"}
+	その数は……ランドルフォの指が弾くように数えて、
+	きっちり１０人。
+
+@@message{"target":"message"}
+	その大半は、服もろくに着ていなかった。
+	逃げられないよう裸で、下着を奪われ縮こまった陰茎
+	と下半身をさらされた、惨めな有様のヤクザたち。
+
+@@message{"target":"message"}
+	その背後には――
+
+@@message{"faceFile":"","label":"ＤＧギャング１","voiceFile":"","target":"message"}
+	「ハハア！　いいザマだなあ、おい。
+	　どうした、いつもみたいにイキってみろよ、お？
+	　ゴッサムの、こわーい旦那がたよう」
+
+@@message{"target":"message"}
+	凶悪な形の棍棒や、バイクのチェーンを手に持ったこ
+	れまた凶悪な面構えのギャングたちが――
+	ドッグ・グレイブ団のギャングたちが居並んでいた。
+
+@@message{"target":"message"}
+	そのギャングたちは自分たちが急襲し、引きずり出し
+	たマフィアの男たちにひき歪んだ笑みを向け。そして。
+	血の臭いのする声を小径にはりあげる。
+
+@@message{"faceFile":"","label":"ＤＧギャング２","voiceFile":"","target":"message"}
+	「ランディ、こいつが……
+	　この細っこいボウヤが、ここの仕切りみてえだぜ」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_4_0_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0288.mp3","target":"message"}
+	「そうか、でかした。
+	　――おい、自己紹介させてやれ」
+
+@@message{"target":"message"}
+	ランドルフォが肩に担いだ自動小銃をぽんぽん手でな
+	でながら笑うと……
+
+@@message{"faceFile":"","label":"ＤＧギャング１","voiceFile":"","target":"message"}
+	「オラッ、立てよ色男」
+
+@@se{"playCount":0,"ambient":false,"id":"tatsu1","volume":0.8,"file":"SE_LF_0013.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+	ギャングたちが、捕虜になったマフィアの一人を捕ま
+	え、引きずり立たせる。
+	その男は、細身の青年は――
+
+@@soundfade{"time":500,"volume":0,"target":"tatsu1"}
+	裸に剥かれたヤクザたちとは違い、いい仕立ての服を、
+	艶やかな生地のコンプレートを着ていた。
+	もっとも、泥と暴力がその服を台無しにしていたが。
+
+//;パスコリ:ＮＹの大物マフィアの系列。強気。
+@@message{"faceFile":"","label":"パスコリ","voiceFile":"","target":"message"}
+	「……くっ、放せよ。……ストロンツォ。
+	　くそ、おまえが……
+	　まさか、あの――バッドドッグ・ジャンカルロか？」
+
+@@message{"target":"message"}
+	捕らえられたＮＹマフィアの青年は、だが。
+	周囲のギャングと、それを率いるランドルフォに
+	向かいツバするような目と、言葉を投げる。
+
+@@image{"file":"10_st_randy_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_4_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0289.mp3","target":"message"}
+	「ハァ？　何言ってんの、おまえ。
+	　……そっか、ジャンさんは有名なんだなあ。
+	　つーか！　先におまえの自己紹介しろよ、色男」
+
+@@message{"faceFile":"","label":"パスコリ","voiceFile":"","target":"message"}
+	「ふん……！　チンピラが……
+	　――田舎者のお前らでも聞いたことはあるだろ。
+	　俺はな、コーサ・ノストラの、パスコリだ」
+
+@@message{"faceFile":"","label":"パスコリ","voiceFile":"","target":"message"}
+	「オジキに頼まれてこんな魚くせえ街に来ちまったが
+	　ＮＹじゃあ五大ファミリーの……一角だ。
+	　ハハッ、それが……ギャングの捕虜か、世も末だぜ」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_0_2_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0290.mp3","target":"message"}
+	「今日の酒のツマミはオイルサーディンか、おめー。
+	　よく回る舌だな、おい」
+
+//;↓ちょっと気圧されてる
+@@message{"faceFile":"","label":"ＤＧギャング１","voiceFile":"","target":"message"}
+	「……。ランディ、こいつだ。まちがいねえ。
+	　ＮＹの、大物――ガンビーノ一家の、系列だぜ……」
+
+@@message{"target":"message"}
+	ランドルフォの耳元で、ひとりのギャングが報告する。
+	イヴァンの下で働いていた男、そして今はＤＧに参加
+	した古株の男が――ランドルフォに警告する。
+
+@@message{"faceFile":"","label":"ＤＧギャング１","voiceFile":"","target":"message"}
+	「どうするよ、おい。
+	　ガンビーノ一家といやあ、東海岸でも……」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_7_1_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0291.mp3","target":"message"}
+	「どうもこうもねえよ。……ファック」
+
+@@se{"playCount":0,"ambient":false,"id":"kamae1","volume":1,"file":"SE_Weapon_0043.mp3"}
+	ランドルフォはつまらなさそうに吐き捨てると、担い
+	でいた自動小銃を構え――
+	そのいかつい銃口でコーサ・ノストラの男を、指す。
+
+@@soundfade{"time":500,"volume":0,"target":"kamae1"}
+@@message{"faceFile":"","label":"パスコリ","voiceFile":"","target":"message"}
+	「……！　お、おい、撃つなよ……おいい？」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_2_2_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0292.mp3","target":"message"}
+	「だったら。捕虜らしく、口の利き方に気をつけな。
+	　――おまえら、この花街のシノギ。
+	　ＣＲ：５の、どいつから買ったんだ？　言えよ」
+
+//;SE:ブローニングの遊底　ジャキン！
+
+@@message{"target":"message"}
+	ランドルフォの声と、それにシンクロした自動小銃の
+	遊底が引かれ、弾倉のライフル弾が装填されたその音
+	にさすがのＮＹのマフィアも顔が青ざめた。
+
+@@message{"faceFile":"","label":"パスコリ","voiceFile":"","target":"message"}
+	「っ、ま……！　まて、落ち着けよ、あんた……
+	　俺は、その――
+	　オジキに言われて、このシマに入っただけで」
+
+@@message{"faceFile":"","label":"パスコリ","voiceFile":"","target":"message"}
+	「デイバンのお仲間のことは、何も知らねえんだ。
+	　……本当だ、だから……
+	　その物騒なものを降ろしてくれ、な、取引しようぜ」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_2_4_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0293.mp3","target":"message"}
+	「ハァ？　何言っちゃってんの、こいつ。
+	　というか、まさかおまえ。
+	　俺たちと対等のつもりなの？　馬鹿なの？死ぬの？」
+
+// →[divan07_03sportingdist02:]
+@@sestop{}
+// END

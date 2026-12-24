@@ -1,0 +1,99 @@
+//シーンID[ divan23_08suburb03_a ]
+
+@@sound{"volume":1,"file":"BGM_bad17.mp3"}
+//;背景:デイバン/町外れ（昼、降雪、積雪）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;指輪を持っていくコース
+
+@@message{"target":"message"}
+	……ファンクーロ
+
+@@se{"playCount":0,"ambient":false,"id":"nigiru1","volume":0.5,"file":"SE_A1_07139.mp3"}
+@@soundfade{"time":750,"volume":0,"target":"nigiru1"}
+	グッと握った手の中で、やけに重量感のある指輪が何
+	か熱を持っているかのように――
+	俺の腹の中をグルグルとかき回していた。
+
+@@message{"target":"message"}
+	アレッサンドロがコイツを手放したということは。
+	こいつを、俺なんぞに渡しちまったということは。
+	……くそったれ。
+
+@@message{"target":"message"}
+	あの男の思惑が何であろうと。
+	俺は、自分がとんでもなく厄介なお宝を渡されて、そ
+	いつをアメ玉もらったガキみたいに握ってる――
+
+@@message{"target":"message"}
+	……捨てちまったほうが楽だとはわかっていた。
+	……置いていったほうが身のためだとはわかっていた。
+	だが――
+
+//;↓ニヤリ！とおねがいいたします
+@@message{"faceFile":"01_fa_gian_bad1_0_1_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2803.mp3","target":"message"}
+	「……まだ、終わらせる気はねえ、ってことか」
+
+//;※　～その後の画像や展開などで調整
+//;～ジャンさんは指輪をどこに？　どの指、紐で吊るす、ポケットなど
+
+@@message{"target":"message"}
+	俺はその指輪を、手の指に――
+	……くそ、ブカブカじゃねえか。
+	いろいろ試して、しっくり来たのは親指だった。
+
+@@image{"file":"02_st_baxy_divan_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1894.mp3","target":"message"}
+	「ホーウ。いいねえ、いいねえ。
+	　ギャングの次は、マフィアのボスか。
+	　やっぱ、おめーといると退屈しねえなあ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1895.mp3","target":"message"}
+	「――最高だろ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2804.mp3","target":"message"}
+	「……アホか。ンな面倒くせえもんにはならねえよ。
+	　ただ――
+	　こうしておけば、あいつらは……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2805.mp3","target":"message"}
+	「ＣＲ：５の連中は、俺をてめえらの手で捕まえて始
+	　末しねえと月末のツケ払いもできねえ、だろ？
+	　――あいつらにはもう少し、もがいてもらうさ」
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_Footstep_0031.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal03_blow.png"}
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@image{"file":"BG50_01_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	俺は、もう一度……
+	振り返って、雪とスモッグにかすんでいるあの街を。
+	……デイバンの街を見、その光景に向けて。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2806.mp3","target":"message"}
+	「コイツが欲しかったら――
+	　ロックウェルまで取りに来い……！！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_0_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1896.mp3","target":"message"}
+	「ヒャッヒャヒャ。そうこなくっちゃなあ」
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep2","volume":1,"file":"SE_Footstep_0031.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"BakStep1","volume":1,"file":"SE_A4_06085.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"GianStep2"}
+@@soundfade{"time":1000,"volume":0,"target":"BakStep1"}
+//;SE:雪の中、歩き出す二人
+//;※　～本編の流れに合流します　ハッピーエンド進行へ
+// →[divan23_09downtown:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

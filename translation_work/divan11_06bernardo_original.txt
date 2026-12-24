@@ -1,0 +1,248 @@
+//シーンID[ divan11_06bernardo ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;フェードアウト　シーン、場面切り替え
+//;■ここまでのあらすじ。
+//;ベルナルド隊によって通信手段を押さえられたジャンは、盗聴を逆手に取ってルキーノを誘い出す。
+//;ルキーノとの邂逅を経たのち、ジャン一党は新たな通信手段を用いてＣＲ５への襲撃を再開。
+//;背景:デイバン/デイバンホテル/外観（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_14_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+@@wait{"force":false,"time":500}
+//;背景:デイバン/デイバンホテル/ベルナルドの電話部屋（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_18_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_2_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0240.mp3","target":"message"}
+	「……そうか。ジャン、あいつが……そうか」
+
+//;↓ザネリは電話の向こう
+//43_fa_zanni_0_0_0_0_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0013_phone.mp3","target":"message"}
+	「――はい、間違い……ありません。
+	　最初はわからなかったんですが、あの声はそうです、
+	　その……すみません」
+
+//3_fa_zanni_0_0_1_1_1_0.png
+@@message{"label":"ザネリ","voiceFile":"zanni_0014_phone.mp3","target":"message"}
+	「――昔、隊長が連れて、手をかけていたあの男。
+	　ジャンカルロ、でした」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_5_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0241.mp3","target":"message"}
+	「ジャンが……自分で出てきたか」
+
+//43_fa_zanni_0_0_0_2_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0015_phone.mp3","target":"message"}
+	「そのジャンカルロに、アンジェロがやられました。
+	　殺されはしませんでしたが、しばらく動けないかと
+	　……」
+
+//43_fa_zanni_0_0_1_2_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0016_phone.mp3","target":"message"}
+	「――デイバンの各地で、ドッグ・グレイブのものと
+	　思われる襲撃が頻発しています。
+	　……あいつは、ジャンカルロは――」
+
+//43_fa_zanni_0_0_0_2_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0017_phone.mp3","target":"message"}
+	「――自分たちの通話網が押さえられていると、まだ
+	　気づいていないんでしょうか？
+	　昨日、かなりの人数を殲滅したはずなのに……」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0242.mp3","target":"message"}
+	「そちらはジョバンニが追っている。
+	　ドッグ・グレイブが襲撃の連絡に公衆電話を使った
+	　ら今度こそ……やつらの通信担当を押さえられる」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_3_2_1_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0243.mp3","target":"message"}
+	「……ジャンには悪いが――
+	　これ以上、デイバンで好きにはさせんよ。
+	　耳と、目を塞いで……俺の手で捕まえてやる……」
+
+@@message{"target":"message"}
+	ベルナルドが、重苦しい声で。
+	受話器に、いや、自分に言い聞かせるように言った、
+	……そこに。
+
+//;SE:電話のベル
+//;ザネリのほうと通話中の受話器に向かって
+@@se{"playCount":0,"ambient":false,"id":"bell1","volume":1,"file":"SE_Electric_0013.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0244.mp3","target":"message"}
+	「ジョバンニからだ。
+	　ザネリ、このまま通話しながら待機だ」
+
+//;SE:受話器を取る
+//;ジョバンニから着信の電話
+@@soundfade{"time":250,"volume":0,"target":"bell1"}
+@@se{"playCount":0,"ambient":false,"id":"juwaki1","volume":1,"file":"SE_A6_14393.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_1_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0245.mp3","target":"message"}
+	「俺だ。
+	　――ジョバンニ、見つけたか？」
+
+@@soundfade{"time":500,"volume":0,"target":"juwaki1"}
+	ベルナルドは、交換台に派遣してしたジョバンニから
+	の電話に――
+	勝ち勝負にチップを積むときの声で、言った。
+
+@@message{"target":"message"}
+	……だが。
+
+//;↓ジョバンニ、電話の向こうです
+//44_fa_giovanni_0_0_0_2_1_0_0_0.png
+@@message{"faceFile":"","label":"ジョバンニ","voiceFile":"giovanni_0014_phone.mp3","target":"message"}
+	「――そ、それが……隊長。
+	　申し訳ありません、その……なにか、変です」
+
+//03_fa_bernardo_bad1_0_3_0_1_0_0_0_0.png
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_2_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0246.mp3","target":"message"}
+	「なんだ？　はっきり報告しろ。
+	　ドッグ・グレイブのやつらは電話を使ったはずだ、
+	　公衆電話のナンバーを押さえたんじゃないのか」
+
+//44_fa_giovanni_0_0_1_2_1_0_0_0.png
+@@message{"faceFile":"","label":"ジョバンニ","voiceFile":"giovanni_0015_phone.mp3","target":"message"}
+	「――それが……おかしい、んです隊長……！
+	　今日の襲撃地点付近の公衆電話からの発信は、ここ
+	　で全部チェックしていたんですが――」
+
+//44_fa_giovanni_0_1_0_1_1_0_0_0.png
+@@message{"faceFile":"","label":"ジョバンニ","voiceFile":"giovanni_0016_phone.mp3","target":"message"}
+	「――その……公衆電話、使われていません！
+	　あっても、一般市民からの警察への通報だけです、
+	　やつら……電話を、使ってないようです！」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_3_3_1_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0247.mp3","target":"message"}
+	「……な？　バカな……」
+
+@@message{"target":"message"}
+	ベルナルドは、ジョバンニからの報告に――
+	数呼吸のあいだ、固まってしまって時間を無駄にする。
+	そして……ハッとして、
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_1_1_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0248.mp3","target":"message"}
+	「どういうことだ……？
+	　電話を使わずに、部隊を動かしている……だと？
+	　いったい、どうやって――」
+
+@@se{"playCount":0,"ambient":false,"id":"chizu1","volume":1,"file":"SE_A6_17468.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"chizu1"}
+	ベルナルドは、机の上に広げられているデイバンの地
+	図に、様々の記号とラインが引かれた作戦地図に鉤爪
+	のようになった手を伸ばす。
+
+@@message{"target":"message"}
+	つい、２４時間ほど前には――
+	昨日の段階では、ドッグ・グレイブの通信網と基地の
+	システムを解明、それを押さえたはずだったのに。
+
+@@message{"target":"message"}
+	たった一日で、ＣＲ：５の敵はまったく別の手段を使
+	いだしていた――進化を、していた。
+	ベルナルドは自身の油断、慢心を突きつけられる。
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_5_2_1_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0249.mp3","target":"message"}
+	「この規模の襲撃を、通信無しで実行できるはずがな
+	　い……カッツォ！
+	　……ジャン！　いったいどうやって……」
+
+//44_fa_giovanni_0_0_0_1_1_0_0_0.png
+@@message{"faceFile":"","label":"ジョバンニ","voiceFile":"giovanni_0017_phone.mp3","target":"message"}
+	「――連中、こちらに通信を押さえられたのに気づ
+	　いて別の通信手段に切り替えたんでしょうか……
+	　まさか無線機……」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_3_0_1_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0250.mp3","target":"message"}
+	「……いや、ありえない。
+	　ど田舎の平原ならともかく――
+	　こんなビルだらけのデイバンで無線なんて無理だ」
+
+//44_fa_giovanni_0_0_0_2_1_0_0_0.png
+@@message{"faceFile":"","label":"ジョバンニ","voiceFile":"giovanni_0018_phone.mp3","target":"message"}
+	「――そ、そうですね……
+	　では……ドッグ・グレイブはどうやって……」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_5_1_1_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0251.mp3","target":"message"}
+	「わからん……！　ファンクーロ……！」
+
+//;SE:テーブルを叩く　中パンチ
+
+@@se{"playCount":0,"ambient":false,"id":"tataku1","volume":1,"file":"SE_ld1_00072.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@soundfade{"time":1500,"volume":0,"target":"tataku1"}
+	ベルナルドは、勝利の方法が書き込まれていた地図を
+	拳で叩き――
+	そして、待機させておいたザネリに命令を飛ばす。
+
+//;ザネリとの電話のほう
+@@message{"faceFile":"03_fa_bernardo_bad1_0_3_0_1_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0252.mp3","target":"message"}
+	「……ザネリ！　ドッグ・グレイブの襲撃を偵察させてい
+	　るチームからの報告は受けているな？
+	　奴らが公衆電話を使っていないかどうか確認しろ！」
+
+//43_fa_zanni_0_2_2_2_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0018_phone.mp3","target":"message"}
+	「――は、はい、了解です……！
+	　しかし、その……ドッグ・グレイブに、偵察チーム
+	　をあまり接近させると、その」
+
+//43_fa_zanni_0_0_1_2_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0019_phone.mp3","target":"message"}
+	「アンジェロのように見つかってやられる兵隊が……
+	　これ以上、仲間を失うと偵察に支障が――でます」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_2_3_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0253.mp3","target":"message"}
+	「く……そう、だったな。すまん、ザネリ。
+	　――こちらも、万全ではなかったな。
+	　仕方がない、ルキーノに兵隊を出してもらうか……」
+
+//43_fa_zanni_0_0_1_2_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0020_phone.mp3","target":"message"}
+	「――フィオーレ幹部の兵隊がつかえれば……
+	　デイバン全域を見張ることも充分可能なのですが。
+	　すみません……その……」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_5_3_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0254.mp3","target":"message"}
+	「……わかっているさ。
+	　今の俺たちは体の半分しか動かせないのと同じだ。
+	　――ジョバンニ、ザネリ」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_3_0_3_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0255.mp3","target":"message"}
+	「ドッグ・グレイブの新しい通信手段を、探れ。
+	　それがわかるまでは――
+	　ヤツらへの反撃は停止だ……」
+
+//44_fa_giovanni_0_0_0_0_1_0_0_0.png
+@@message{"faceFile":"","label":"ジョバンニ","voiceFile":"giovanni_0019_phone.mp3","target":"message"}
+	「――了解です」
+
+//43_fa_zanni_0_0_0_3_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0021_phone.mp3","target":"message"}
+	「――了解です」
+
+//;ザネリ、ジョバンニ、両方の電話切る
+@@se{"playCount":0,"ambient":false,"id":"juwaki2","volume":1,"file":"SE_Electric_0015.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"juwaki2"}
+@@message{"faceFile":"03_fa_bernardo_bad1_0_2_5_3_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0256.mp3","target":"message"}
+	「……あっというまに攻守が逆転か――
+	　……フ、ハハ。
+	　……やってくれる、な。……ジャン……」
+
+//;フェードアウト　シーン切り替え
+// →[divan11_07town:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

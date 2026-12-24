@@ -1,0 +1,382 @@
+//シーンID[ divan06_04lawyer01 ]
+
+
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;シーン切り替え
+//;背景:デイバン/中心街（夜、遠くに火災の明かり）
+//;演出SE　街のざわめき渋滞　そこに遠目の消防車
+
+@@image{"file":"BG03_19_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	その夜の、デイバン市街の騒乱。
+	それはこの街の中央、経済の中心であるこの中央市街
+	にまで浸透し、そして――それは消えることなく続く。
+
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"siren1","volume":0,"file":"SE_siren_C.mp3"}
+@@soundfade{"time":1000,"volume":0.3,"target":"siren1"}
+@@wait{"force":false,"time":500}
+//;黒画面　少しウェイト
+//;SE:遠くの消防車　パトカー
+//;ミラー:悪徳弁護士。初登場。このあとすぐ殺害。
+@@image{"file":"BG03_19_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"","label":"ミラー","voiceFile":"","target":"message"}
+	「……ふん、いまいましい。
+	　バックスの間抜けだけでは抑えられんか？
+	　――いっそ、捜査局にこちらから……」
+
+@@message{"target":"message"}
+	デイバン市警の責任者、バックス署長との話はさてお
+	きたっぷりと食事を楽しみ、特上の赤ワインとその後
+	に重ねた酒でほろ酔いになった大物弁護士は――
+
+@@se{"playCount":0,"ambient":true,"id":"mobStep1","volume":1,"file":"SE_Footstep_0027.mp3"}
+	路上に停めてあった、自分のキャデラックの方へと。
+
+@@message{"faceFile":"","label":"ミラー","voiceFile":"","target":"message"}
+	「全く、貧乏人が嫌な思いをしようが、我々の知った
+	　こっちゃないというのに。市民の苦情やらで、市長
+	　にちょいと突かれたぐらいでひよりよって……」
+
+@@message{"faceFile":"","label":"ミラー","voiceFile":"","target":"message"}
+	「まあ……いい。バックスにはＮＹのマフィア５人を
+	　釈放させたし。後は、忌々しいローレンツの野郎に
+	　は弁護士会から圧力を……」
+
+@@soundfade{"time":1000,"volume":0,"target":"siren1"}
+@@soundfade{"time":500,"volume":0,"target":"mobStep1"}
+//;SE:街路を歩く革靴。
+
+@@message{"target":"message"}
+	その高級車の運転席と助手席には、運転手と護衛の頭
+	が影になって見えていた。
+	ミラー弁護士はその車のガラスを叩いて合図する。
+
+@@se{"playCount":0,"ambient":false,"id":"tataku1","volume":0.65,"file":"SE_Facilities_0022.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"tataku1"}
+@@message{"faceFile":"","label":"ミラー","voiceFile":"","target":"message"}
+	「おい、馬鹿野郎。寝てるのかこの間抜け。
+	　俺だ、開けろ」
+
+//;↓テシカガ部下の活動家。車中では表示名を運転手に。
+@@message{"faceFile":"","label":"運転手","voiceFile":"","target":"message"}
+	「――……」
+
+//;SE:車のドアがひらく　二つ、タイミングずらし
+
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_Vehicle_0021.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"door1"}
+	車を降りた運転手が、無言で後部座席のドアを開ける。
+	ミラー弁護士は使えないその運転手に舌打ちしながら
+	キャデラックの後部座席に乗り込んだ。
+
+//;SE:車のドアが閉まる
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":1,"file":"SE_Vehicle_0024.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"door2"}
+@@message{"faceFile":"","label":"ミラー","voiceFile":"","target":"message"}
+	「……出せ。
+	　ああ、家には戻らなくていい。
+	　今夜はアパートのほうだ」
+
+@@se{"playCount":0,"ambient":false,"id":"engine1","volume":1,"file":"SE_Vehicle_0033.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+	上機嫌のミラーが命令すると、運転手はいつも通り無
+	言で、ゆっくり車を発進させる。
+	その車内で、ミラーはタバコに火を灯し――
+
+@@se{"playCount":0,"ambient":false,"id":"hi1","volume":1,"file":"SE_Misc_0005.mp3"}
+	囲っている女の部屋のことを思い、にやけた彼の顔、
+	その顔が……
+
+@@soundfade{"time":500,"volume":0,"target":"hi1"}
+@@soundfade{"time":1500,"volume":0,"target":"engine1"}
+@@message{"faceFile":"","label":"ミラー","voiceFile":"","target":"message"}
+	「……な――」
+
+@@soundfade{"volume":0,"time":1500}
+@@se{"playCount":0,"ambient":false,"id":"picya1","volume":0.7,"file":"SE_A5_13417.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	何かの違和感に、しかめられた。
+	座席が冷たい、というか……濡れている……？
+	コンプレートの尻に、汚泥のような冷たさが染み込む。
+
+@@soundfade{"time":500,"volume":0,"target":"picya1"}
+@@message{"target":"message"}
+	それと同時に、キャデラックの車内に充満している
+	悪臭に大物弁護士は気がついて……
+	その顔から、一瞬で血の気が引いた。
+
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical03_blood.png"}
+	吐き気のするその悪臭は……新鮮な、血の臭いだった。
+
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"ミラー","voiceFile":"","target":"message"}
+	「……な、なんだこれは！？　おい、おまえら――」
+
+@@sound{"volume":1,"file":"BGM_gt09.mp3"}
+@@message{"target":"message"}
+	助手席に座っていた護衛の影が、後部座席を振り返った。
+	――それはミラーの知っている護衛の男ではなく。
+	帽子を目深に被った、丸眼鏡の……東洋人、だった。
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0208.mp3","target":"message"}
+	「やあ、こんばんは。いい夜ですねえ」
+
+@@message{"faceFile":"","label":"ミラー","voiceFile":"","target":"message"}
+	「な……！？　な、何だ貴様は！？
+	　い、いったい……お、おい！　停めろ、おろせ！」
+
+@@message{"target":"message"}
+	だが――運転手はキャデラックを幹線道路に進め、そ
+	のまま滑らかに加速させてゆく。
+	その運転手も、帽子の下はミラーの知らない顔だった。
+
+@@message{"faceFile":"","label":"ミラー","voiceFile":"","target":"message"}
+	「き、きさまら……！　何のつもりだ？
+	　わ、私が誰だと――」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_2_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0209.mp3","target":"message"}
+	「ミラー＆ブラウン弁護士事務所の主任、ミラーさん。
+	　――はじめまして。
+	　いやあ、いい車だ。稼いでいる方は違いますねえ」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0210.mp3","target":"message"}
+	「ＮＹのコーサ・ノストラ。
+	　シカゴからきているアウトランダー。
+	　マフィアどもの尻拭いをする有名弁護士――」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0211.mp3","target":"message"}
+	「その前は、恐慌対策の補助金を不正受給する手続き。
+	　その斡旋でかなり儲けていましたねえ、先生。
+	　そのおかげで……」
+
+//;↓プチ正義感のある活動家さん
+@@message{"label":"活動家４","target":"message"}
+	「資本家のブタに飼われたエセ人権屋が……！
+	　貴様のせいで、補助金が受け取れずに自殺したり……
+	　餓死した子供だっているんだぞ……！」
+
+@@message{"target":"message"}
+	運転手に偽装していた活動家が、吐き捨てるように
+	言い、キャデラックを幹線道路から――
+	郊外に向かう側道の方へと進める。
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_2_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0212.mp3","target":"message"}
+	「まあ、そういうわけです。
+	　この先、自分がどうなるかぐらいは――
+	　インテリのあなたなら、説明不要でしょう」
+
+@@message{"faceFile":"","label":"ミラー","voiceFile":"","target":"message"}
+	「ぐ、ぶ……な、な……！　ま、まて……！
+	　……？　ひ……ひ、ひぎいいい！？」
+
+@@message{"target":"message"}
+	ようやく……ミラー弁護士は、気がついた。
+	後部座席を赤黒く、ベッタリと汚し……そして車内に
+	血の悪臭をバラまいているものに――
+
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__divan06_04lawyer01_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+
+//;場面転換　フェードアウト
+//;背景:デイバン/郊外/幹線道路（夜）
+// ▼BG：画像コマンド
+@@wait{"force":false,"time":500}
+@@image{"file":"BG03_64_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:遠くを走るトラックの車列。
+
+@@message{"target":"message"}
+	そこは、デイバンの西側に広がる荒れ地。
+	そこを手の甲の動脈のように走っている幾本もの州道、
+	それが交差するインターチェンジだった。
+
+@@message{"target":"message"}
+	そこにキャデラックが乗り捨てられ――
+	不気味なシルエットのトラックが、内装が血まみれに
+	なったその高級車に寄り添うようにして停まっていた。
+
+//;メフィストはテシカガの偽名のひとつ
+@@message{"faceFile":"","label":"活動家４","voiceFile":"","target":"message"}
+	「……そろそろ車列が動き出すぞ、同志メフィスト」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0216.mp3","target":"message"}
+	「ああ、了解だ。
+	　こっちも――準備、できた」
+
+//;SE:ロープがきつく閉まる　ぎりぎり
+
+@@se{"playCount":0,"ambient":false,"id":"simeru1","volume":1,"file":"SE_A1_07139_b.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"simeru1"}
+	テシカガはひと仕事終えた笑みと声で答えると――
+	太いマニラロープ、そして鎖で縛り上げた大きな荷物
+	を引きずって……道路脇にしゃがみこんだ。
+
+//;↓このミラーさん、気道を切られていてまともに喋れません
+@@message{"faceFile":"","label":"ミラー","voiceFile":"","target":"message"}
+	「ヒュ……ひ、ひぅう……」
+
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical03_blood.png"}
+	その荷物は――
+	鎖と、そしてロープでスーツ姿の身体を縛り上げ
+	られたミラー弁護士、だった。
+
+@@message{"target":"message"}
+	その顔と、首筋は汚物と乾いた血で汚れ――
+	首の真ん中に、注意深く気道まで切開された傷が
+	ぽっかりと黒い穴を開けていた。
+
+@@se{"playCount":0,"ambient":false,"id":"motsu1","volume":1,"file":"SE_LF_0013.mp3"}
+@@image{"file":"BG03_64_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"motsu1"}
+	その傷と口から、壊れた笛のような音を漏らすことし
+	かできない男の体を、テシカガは持ち上げ……
+	その顔を、デイバンの夜景の方に向ける。
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.3,"y":-14,"flipX":false,"file":"BG00_03_red_and_black.png"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	そこには……街のきらめきに混じって、暗い丘の影の
+	一角をほんのりオレンジ色に染めている、遠い火事が
+	燃え盛っているのが見てとれた。
+
+@@message{"faceFile":"","label":"ミラー","voiceFile":"","target":"message"}
+	「……フー、フうううー……」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_2_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0217.mp3","target":"message"}
+	「そう、ご名答。あれ、あなたのお屋敷です。
+	　事務所も燃えているはずですが……
+	　ここからだと見えませんねえ、ざんねん残念」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0218.mp3","target":"message"}
+	「ああ、奥さんとお子さんたちは外に出してから火を
+	　つけさせましたのでご安心を。
+	　明日からスカンピンで路頭に迷っていただきますが」
+
+//;痛いし苦しいし家族は心配だし涙が出ちゃうけど声が出ません
+@@message{"faceFile":"","label":"ミラー","voiceFile":"","target":"message"}
+	「ひふうううう……！　ふううううううう……！」
+
+@@se{"playCount":0,"ambient":false,"id":"katsugu1","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"BG03_64_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"katsugu1"}
+	だが、テシカガたちはその言葉になっていない懇願を
+	完全に無視して――
+	哀れな犠牲者を担ぎ、トラックの影から、動く。
+
+@@message{"target":"message"}
+	テシカガたちが這い寄ったのは……
+	デイバン市から西に向かうコンボイ、大型トラックの
+	車列だった。
+
+@@message{"target":"message"}
+	貨物コンテナを積んだそのトラックはペンシルヴァニア
+	のナンバープレートをつけていた。
+	そしてコンテナには、オハイオ州クリーブランドの文字。
+
+@@message{"target":"message"}
+	そのトラックの車列は、交通整理の信号待ちをして――
+	そして、青の信号と手旗の合図で、先頭車両から順に
+	ゆっくりと動きはじめていた。
+
+@@se{"playCount":0,"ambient":false,"id":"sibaru1","volume":1,"file":"SE_LF_0009.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"sibaru1"}
+	テシカガは、弁護士の胴体を縛った鎖、そこから伸び
+	たロープを持って――
+	最後尾のトラック、その荷台のフックに縛り付ける。
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_2_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0219.mp3","target":"message"}
+	「このトラックは、夜を徹して突っ走って――
+	　明日の朝にはエリー湖に到着予定の貨物便だよ。
+	　いい旅を、弁護士のセンセイ」
+
+@@message{"faceFile":"","label":"ミラー","voiceFile":"","target":"message"}
+	「……！　ふぅぐっ……？　ふー！　ふうううう！」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0220.mp3","target":"message"}
+	「貨物トラックだからそんなにスピードは出ません。
+	　途中には信号も街も、スタンドもありませんし。
+	　――よかったですねえ」
+
+@@message{"target":"message"}
+	テシカガがニッコリ笑うと……
+	首に縄がかからないよう、注意深く縛られた弁護士を
+	括り付けられた最後尾のトラックが動き出す。
+
+//;SE:動き出す大型トラック　＋　ズルズル引きずられる
+
+@@se{"playCount":0,"ambient":true,"id":"truck1","volume":0,"file":"SE_B9_17280.mp3"}
+@@soundfade{"time":500,"volume":0.5,"target":"truck1"}
+@@se{"playCount":0,"ambient":false,"id":"hikizuru1","volume":1,"file":"SE_B3_13451.mp3"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	風がうなるような、悪徳弁護士の悲鳴。
+	アスファルトの上を縛られたそのスーツ姿が引きずられ、
+	鎖と衣服と人体が道路で削られる、嫌な音を立てた。
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0221.mp3","target":"message"}
+	「ゆっくり楽しみなよ――死は逃げないからねえ」
+
+@@message{"faceFile":"","label":"ミラー","voiceFile":"","target":"message"}
+	「……！　ひ、ひゅう……ぅぅう……」
+
+@@soundfade{"time":1500,"volume":0,"target":"hikizuru1"}
+//;SE:トラック加速
+@@soundfade{"time":500,"volume":0,"target":"truck1"}
+@@se{"playCount":0,"ambient":false,"id":"truck2","volume":1,"file":"SE_Vehicle_0027.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG03_64_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@soundfade{"time":2000,"volume":0,"target":"truck2"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"09_st_teshikaga_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0222.mp3","target":"message"}
+	「さて、戻ろうか同志」
+
+@@message{"faceFile":"","label":"活動家４","voiceFile":"","target":"message"}
+	「ああ、同志メフィスト。
+	　――ああ、痛快だ！　資本家の豚への制裁！
+	　君の活動に参加して、本当に良かったよ」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0223.mp3","target":"message"}
+	「まだまだ。革命はこれからさ。
+	　新しいインターナショナルをこの地に――」
+
+@@message{"faceFile":"","label":"活動家４","voiceFile":"","target":"message"}
+	「もちろんだ！　ああ……
+	　資本主義の断末魔が聞こえるようじゃないか。
+	　ざまあみろ、金持ちどもめ……！」
+
+@@message{"target":"message"}
+	遠くの火事の照り返しが顔に移ったような――
+	興奮した活動家にほほ笑みを向け、そして。
+	テシカガはデイバンの夜景に切れ目のような目を。
+
+// →[divan06_05lawyer02:]
+@@sestop{}
+// END

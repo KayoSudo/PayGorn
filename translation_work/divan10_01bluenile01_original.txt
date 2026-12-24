@@ -1,0 +1,199 @@
+//シーンID[ divan10_01bluenile01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+//;背景:デイバン/中心街（朝）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_19_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+	数日間に渡るドッグ・グレイブ団の襲撃と暴虐によっ
+	て街に居座っていたマフィア、そしてＣＲ：５の役員
+	たちは警戒と恐怖と戦慄に晒され続けていた。
+
+@@message{"target":"message"}
+	その襲撃に疲弊していたのはマフィアたちだけではな
+	く――デイバン市警、そして消防もたびかさなる出動、
+	そして犯人の痕跡すらつかめない徒労に疲弊していた。
+
+@@message{"target":"message"}
+	だが、ドッグ・グレイブの襲撃は夜間だけ――
+	コーサ・ノストラ、アウトランダーのマフィアたちも
+	そう思い込み、そして……
+
+@@message{"target":"message"}
+	デイバンを照らし出した朝陽とともに警戒を緩め、あ
+	る者は休息しようと……また、ある者はこのデイバン
+	から逃げ出し、安全な場所へ移動しようとしていた。
+
+@@message{"target":"message"}
+	そんなデイバンの――いつもと変わらない、朝。
+	だが、その朝陽の下で…………
+
+//;場面切り替え　フェードアウト
+//;※　ランドルフォとビッグボスの会談シーン
+//;SE:遠くの渋滞　雑踏
+//;背景:デイバン/花街/サロン・ブルーナイル（朝）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_31_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	サロン・ブルーナイル。
+
+//;↓めっちゃ苦手な相手＆どヤクザの大物相手です
+@@message{"faceFile":"10_fa_randy_bad1_0_5_1_0_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0326.mp3","target":"message"}
+	「そ、その。
+	　このたびは、取り持ち……してくださって、その。
+	　ありがと、ざっした！　その……オジキ」
+
+@@message{"target":"message"}
+	ランドルフォが、あきらかに緊張に乾き、うまく動か
+	ない口を無理やり動かして――
+	大きなテーブルについた客人に礼を言い、頭を下げる。
+
+@@message{"target":"message"}
+	その客人は――
+	大きなテーブルがただのトレイに見えるほどの巨体、
+	そして太った身体を包んだ白と黒のコンプレート。
+
+//;SE:酒器　酒を注ぐ
+
+@@se{"playCount":0,"ambient":false,"id":"sosogu1","volume":1,"file":"SE_Kitchen_0016.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	その巨漢の老人は……
+	テーブルにあったブランデーのボトルをつまむと、ひ
+	どく小さく見えるグラスに酒を注いだ。
+
+@@soundfade{"time":500,"volume":0,"target":"sosogu1"}
+//;マルモン:クレオの叔父。黒人ギャングの大物
+@@message{"faceFile":"","label":"マルモン","voiceFile":"marmont_0001.mp3","target":"message"}
+	「……ふん。何でもいいが――叔父貴はやめろ。
+	　おまえのようなへなへなのマカロニ野郎なんぞに、
+	　かわいいクレオをやるわけにはいかん」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_0_0_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0327.mp3","target":"message"}
+	「は……はえ、えっと、その。スンマセン……
+	　その、マルモンの大旦那。
+	　今日は――ありがとうございました」
+
+@@message{"target":"message"}
+	マルモンの大旦那――
+	ＮＹの黒人ギャングの大物、通称“バロン”。
+	彼は、手酌した酒で大きな唇を湿らせると。
+
+@@message{"faceFile":"","label":"マルモン","voiceFile":"marmont_0002.mp3","target":"message"}
+	「ラビ・ベニヤミンには、このあと念を押しておく。
+	　――おまえたちがさっきの約束を守るあいだは、
+	　俺たちはデイバンでは、何もせん、よ」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_1_0_4_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0328.mp3","target":"message"}
+	「は、はい。モチロンっす、いえ、もちろんです。
+	　ユダヤの大親分さんのほうにも、どうかよしなに……
+	　俺たちドッグ・グレイブは――」
+
+@@message{"target":"message"}
+	そこまで言ってランドルフォはごくっとつばを飲み。
+	……下手を打ってこの会談で失敗したら――
+
+@@message{"target":"message"}
+	ユダヤの大物と、その仲介をしてくれる大旦那。
+	二人の大物を怒らせてしまったら、ランドルフォ自身
+	の生命どころか、ドッグ・グレイブ団がひねり潰される。
+
+@@message{"target":"message"}
+	そんな危険で、重要な相手を前にランドルフォは、
+
+@@message{"faceFile":"10_fa_randy_bad1_0_0_6_4_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0329.mp3","target":"message"}
+	「さっき、お伝えしたとおりです。
+	　ドッグ・グレイブはこのデイバンの外ではいかなる
+	　シノギも、抗争も、しない……です」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_2_0_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0330.mp3","target":"message"}
+	「俺たちの目的は、このデイバンに巣食っていやがる
+	　マフィアどもをあぶり出して、殺す――
+	　それだけです」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_0_4_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0331.mp3","target":"message"}
+	「ユダヤの親分方、ブラックの旦那方に火の粉が飛ぶ
+	　ことは絶対ないように、やります――」
+
+@@message{"faceFile":"","label":"マルモン","voiceFile":"marmont_0003.mp3","target":"message"}
+	「誓えるのか」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_6_0_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0332.mp3","target":"message"}
+	「……ボスの、バッドドッグ・ジャンカルロの右腕の
+	　この俺が、ボスの名前にかけて誓います……！
+	　ですんで、大旦那、どうか……」
+
+@@message{"target":"message"}
+	顔中を汗塗れにして、もしかしたらそこに緊張であふ
+	れさせた涙も混ぜながら言葉をつなぐランドルフォに。
+	彼の前の、黒人の大物は大きな手を振って、
+
+@@message{"faceFile":"","label":"マルモン","voiceFile":"marmont_0004.mp3","target":"message"}
+	「わかった、わかった。
+	　このデイバンの中で、俺たちの持ち物と家族に手を
+	　出さんのなら……あとは好きにやるといい」
+
+@@message{"faceFile":"","label":"マルモン","voiceFile":"marmont_0005.mp3","target":"message"}
+	「俺たちも、ユダヤの組織も――
+	　ドッグ・グレイブが契約を守るうちは、静観する。
+	　マフィアから泣きつかれても、なにもせんよ」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_1_3_0_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0333.mp3","target":"message"}
+	「ありがとうございます……ッ！　オジキ！
+	　……あっ」
+
+@@message{"faceFile":"","label":"マルモン","voiceFile":"marmont_0006.mp3","target":"message"}
+	「ふん。きんたまのシワを伸ばして、やるがいい。
+	　――イタ公どうしの殺し合いをな。
+	　それともうひとつの話……」
+
+@@message{"faceFile":"","label":"マルモン","voiceFile":"marmont_0007.mp3","target":"message"}
+	「武器と、車がほしいんだったな？」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_6_2_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0334.mp3","target":"message"}
+	「はい。もちろん……
+	　カネは洗濯済みの、実弾があります」
+
+@@message{"faceFile":"","label":"マルモン","voiceFile":"marmont_0008.mp3","target":"message"}
+	「ハハッ、クレオに小遣いをせびっていたような男が
+	　言うじゃあないか。
+	　――いいだろう。あとで、使える口座を伝える」
+
+@@message{"faceFile":"","label":"マルモン","voiceFile":"marmont_0009.mp3","target":"message"}
+	「まずそこに２万、今週中に入れろ。
+	　そうしたら……また、ここでハナシをしてやる。
+	　今度は俺じゃあなくて、商売の担当者が、な」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_1_3_0_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0335.mp3","target":"message"}
+	「……！　ありがと、ござっす！！
+	　２万っすね、戻ったらすぐに支度を――」
+
+@@message{"faceFile":"","label":"マルモン","voiceFile":"marmont_0010.mp3","target":"message"}
+	「ふん、どこでスポンサーを見つけたのやら。
+	　まあいい。
+	　小僧どもの火遊びは、やかましくてかなわんが」
+
+//;ブーブー:車のこと
+@@message{"faceFile":"","label":"マルモン","voiceFile":"marmont_0011.mp3","target":"message"}
+	「俺の枕元でやられん限りは、構わんさ……
+	　花火とブーブーは売ってやろう。
+	　――派手にやれよ、ちんぽが取り柄のヤサ男」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_1_4_0_0_0_1_1_0.png","label":"ランドルフォ","voiceFile":"randy_0336.mp3","target":"message"}
+	「は……はい！　ど、どうも……」
+
+//;シーン切り替え
+// →[divan10_01bluenile02:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

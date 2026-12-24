@@ -1,0 +1,202 @@
+//シーンID[ divan20_05utopia03 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+//;背景:デイバン/ロックフォート港/アジト・ユートピア/外観（夕）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;SE:走る四人
+//;SE:ユートピアの銃声　まばらに
+//彼らは立ち並ぶ倉庫の間を抜けて走り、海側へ走って
+//いた。
+//se{"playCount":0,"ambient":false,"id":"Pistol1","volume":0.35,"file":"SE_Weapon_0033.mp3"}
+//colorflush{"color":-218103809,"time":50,"postTime":100,"preTime":100}
+//se{"playCount":0,"ambient":false,"id":"Pistolx1","volume":0.35,"file":"SE_Weapon_0033.mp3"}
+//image{"file":"BG03_05_01.png","y":-14,"flipX":false,"target":"back"}
+//image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"gradation_01.png"}
+//alphafade{"systemAreaVisible":false,"time":500}
+//ようやく、廃倉庫が立ち並ぶ埠頭まで走りついた彼ら
+//の耳に……親の声より聞き慣れた銃声が。
+//soundfade{"time":1000,"volume":0,"target":"Pistolx1"}
+//soundfade{"time":1000,"volume":0,"target":"Pistol1"}
+//急ぎそこにあった、ユートピアの鉄扉の取っ手をつか
+//み――
+//リッカルドの手が、そこを引き開けようとしたとき。
+
+//;演出　加工SE　ベイトの断末魔ボイス
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_3_1_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0401.mp3","target":"message"}
+	「……な……？　なんだ……！？」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_2_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0342.mp3","target":"message"}
+	「……ぅ……！　これは――」
+
+@@message{"target":"message"}
+	リッカルドは取っ手から離した手でコルトを抜き、テ
+	シカガは……首筋を、真っ黒で冷たい何かで撫でられ
+	たように、ギクッと身をこわばらせた。
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_2_2_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0343.mp3","target":"message"}
+	「……この感じ――まさか」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0570.mp3","target":"message"}
+	「お、おい、今の悲鳴っつーか……この中、か？」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_3_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0633.mp3","target":"message"}
+	「……銃声が、止んだ……よ？　いったい――」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_0_1_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0402.mp3","target":"message"}
+	「……！　行くぞ……！」
+
+@@message{"target":"message"}
+	コルトを構えたリッカルドが――
+	鉄扉の横の壁に避けながら、扉の継ぎ目を蹴った。
+
+//;SE:鉄扉、蹴破る勢い　開く
+
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_Action_0040.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":1,"file":"SE_A1_08143.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":1000,"volume":0,"target":"door1"}
+@@soundfade{"time":1000,"volume":0,"target":"door2"}
+	けたたましい音がして、鉄扉が滑り、開くと。
+	その中から――
+	ユートピアだった場所から、何かが。
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_3_0_2_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0344.mp3","target":"message"}
+	「……！　うわっ……！？」
+
+@@message{"target":"message"}
+	その中から……は、何も出てこなかった。
+	銃声も、男たちの罵声や悲鳴も。逃げ出す足音も。
+	がらんどうの暗闇だけが、その中に――
+
+@@se{"playCount":0,"ambient":false,"id":"sagaru1","volume":1,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":10,"type":"shake","time":150,"x":10}
+@@soundfade{"time":1500,"volume":0,"target":"sagaru1"}
+	だが、テシカガだけは……
+	その扉の奥から、何か見えない奔流でも溢れてきたか
+	のようにその場から飛び退って――
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_2_2_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0345.mp3","target":"message"}
+	「……ウェン、カムイ…………」
+
+@@message{"target":"message"}
+	……仲間たちも、テシカガの声、そして手が震えてい
+	るのを初めて、目にしていた。
+	テシカガの手指は、肩から下げた古本の束へ伸びた。
+
+@@message{"target":"message"}
+	そこに――
+
+//;SE:よろよろ歩く男
+@@se{"playCount":0,"ambient":false,"id":"aruku1","volume":1,"file":"SE_LF_0009.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"aruku1"}
+@@message{"faceFile":"07_fa_walther_bad1_0_3_3_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0634.mp3","target":"message"}
+	「……！？　だ……誰だ……！」
+
+@@se{"playCount":0,"ambient":true,"id":"mobStep1","volume":0.65,"file":"SE_Footstep_0028.mp3"}
+	倉庫の奥、ユートピアの中から――
+	よろよろと、一人の男が歩き、彼らの方に進んで来て
+	いた。ヴァルターの声が飛ぶと、
+
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+@@image{"file":"BG03_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"gradation_01.png"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;↓死にかけ　……コロシテ……
+@@message{"faceFile":"","label":"ベイト","voiceFile":"bait_0061.mp3","target":"message"}
+	「……ゥ……ぁ、アア……ィ…………」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_3_1_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0403.mp3","target":"message"}
+	「お、おまえは……」
+
+@@soundfade{"time":1500,"volume":0,"target":"mobStep1"}
+	よろめき、歩いてきたのは……
+	服が切り裂かれ……いや、服だけでは……なかった。
+	身体から血まみれになった服の残骸と、そして。
+
+//;SE:血がぼたぼた
+
+@@se{"playCount":0,"ambient":false,"id":"chi1","volume":0.6,"file":"SE_A5_13418.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+@@soundfade{"time":1000,"volume":0,"target":"chi1"}
+	身体から削ぎ取られた、そしてぎりぎり切り落とされ
+	ていない皮膚、脂肪と筋をむき出しにされるまで剥が
+	れた皮を……
+
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"","label":"ベイト","voiceFile":"bait_0062.mp3","target":"message"}
+	「……ぎ……ぃ、イ……ァ、ア…………」
+
+@@message{"target":"message"}
+	身体中の皮膚を、オレンジの皮のように削がれてぶら
+	下げ、そこから鮮血を……そして悲鳴にもならない声
+	を溢れさせながら歩いてきた活動家が――
+
+@@image{"file":"BG03_05_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"gradation_01.png"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"ベイト","voiceFile":"bait_0063.mp3","target":"message"}
+	「……ァ、ア……グブ…………」
+
+//;SE:倒れる　血で湿っぽい音
+@@se{"playCount":0,"ambient":false,"id":"taoreru1","volume":1,"file":"SE_Action_0021.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"taoreru1"}
+@@se{"playCount":0,"ambient":false,"id":"bisya1","volume":1,"file":"SE_ld1_00083.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":100}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":1500,"volume":0,"target":"bisya1"}
+@@message{"faceFile":"10_fa_randy_bad1_0_6_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0571.mp3","target":"message"}
+	「う……ぅわあああ！？　な、なああ！？」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_2_2_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0346.mp3","target":"message"}
+	「……。ばか、が――」
+
+@@message{"target":"message"}
+	その無残な人間の残骸が、彼らの前で力尽き、倒れる。
+	死体になったその男に、彼らの目が向き、そして。
+	…………四人の、目が――
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_4_3_1_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0404.mp3","target":"message"}
+	「……！　誰、か……いる……」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_2_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0347.mp3","target":"message"}
+	「……みんな――
+	　まわれ、右。……逃げろ、振り返るな。
+	　ここは……駄目、だ。……逃げろ――」
+
+@@se{"playCount":0,"ambient":false,"id":"TeStep1","volume":1,"file":"SE_Footstep_0027.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"TeStep1"}
+	テシカガは――
+	小脇に古本の束を抱えたまま、何かに引き寄せられる
+	ようにして、倉庫の中に……一歩、二歩。進む。
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_3_1_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0405.mp3","target":"message"}
+	「……ジャンさん、じゃないぞ……誰だ――」
+
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep2","volume":1,"file":"SE_Footstep_0058.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	リッカルドも、コルトの自動拳銃の銃口を倉庫の中に
+	向けたまま、テシカガを援護するように、中へ。
+	ヴァルターとランドルフォも、
+
+@@soundfade{"time":2500,"volume":0,"target":"FukusuStep2"}
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0572.mp3","target":"message"}
+	「お……おい、おい……テシカガ、おいって。
+	　どうなってんだよ……」
+
+//;倉庫の中に進む四人
+// →[divan20_05utopia04:]
+@@sestop{}
+// END

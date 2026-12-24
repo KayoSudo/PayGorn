@@ -1,0 +1,441 @@
+//シーンID[ prison07_01escape16 ]
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":true,"id":"Riot_Voice04","volume":0,"file":"SE_Ambient_0087.mp3"}
+@@soundfade{"time":1500,"volume":0.05,"target":"Riot_Voice04"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;画面・演出は　ジュリオを捜索するジャンなどから
+//;背景:刑務所/運動場（夜、暴動）
+//;演出は、刑務所の暴動　散発的な銃声
+//;↓別カメラシーンです
+//;SE:走っている３人
+//;↓ルキーノは看守変装モード
+@@se{"playCount":0,"ambient":true,"id":"LuchinoStep1","volume":0,"file":"SE_Footstep_0046.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"IvanStep1","volume":0,"file":"SE_Footstep_0032.mp3"}
+@@soundfade{"time":500,"volume":0.75,"target":"LuchinoStep1"}
+@@soundfade{"time":500,"volume":0.65,"target":"IvanStep1"}
+@@wait{"force":false,"time":1000}
+@@se{"playCount":0,"ambient":true,"id":"FIre_ES16","volume":0,"file":"SE_Ambient_0025.mp3"}
+@@soundfade{"time":1000,"volume":0.2,"target":"FIre_ES16"}
+@@image{"file":"BG01_12_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"LuchinoStep1"}
+@@soundfade{"time":500,"volume":0,"target":"IvanStep1"}
+@@wait{"force":false,"time":500}
+// ↓走ってる間に帽子落とした
+@@message{"faceFile":"04_fa_luchino_5_5_2_0_3_0_0_0.png","label":"Лукино","voiceFile":"luchino_0166.mp3","target":"message"}
+	«…Вот оно!
+	—Это тот грузовик,
+	о котором говорил Джан.»
+
+@@message{"faceFile":"06_fa_ivan_2_0_5_0_1_1_0_0.png","label":"Иван","voiceFile":"ivan_0186.mp3","target":"message"}
+	«Ха, он и правда существует.
+	…Дальше — даже возьмём его,
+	чёрт, ворота не откроются.»
+
+@@message{"faceFile":"03_fa_bernardo_3_0_1_0_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0153.mp3","target":"message"}
+	«…При этом бунте вывод тел, наверное, не идёт…
+	А если налететь на ворота этим грузовиком —
+	пробьём?»
+
+@@message{"faceFile":"06_fa_ivan_2_0_5_0_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0187.mp3","target":"message"}
+	«Прежде нас расстреляют
+	надзиратели.
+	Но… чёрт, другого выхода нет.»
+
+@@message{"faceFile":"04_fa_luchino_4_5_0_0_4_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0167.mp3","target":"message"}
+	«…Тс-с, тише —
+	у грузовика
+	кто-то вышел.»
+
+@@message{"target":"message"}
+	На голос Лукино
+	мужчины в тени
+	от здания —
+
+@@message{"target":"message"}
+	Бернардо, Иван
+	и Лукино в
+	тесной
+
+@@message{"target":"message"}
+	надзирательской —
+	пригибаются.
+
+@@message{"target":"message"}
+	Грузовик, который
+	они разглядывают, —
+	припаркан у
+
+@@message{"target":"message"}
+	погрузочного
+	выхода
+	сзади
+
+@@message{"target":"message"}
+	корпуса
+	камер, с
+	надетым на
+
+@@message{"target":"message"}
+	кузов
+	тентом.
+
+@@message{"target":"message"}
+	У кабины и
+	вокруг…
+
+@@message{"target":"message"}
+	двигаются
+	силуэты.
+
+@@se{"playCount":0,"ambient":true,"id":"Engine","volume":0,"file":"SE_A1_03063.mp3"}
+@@soundfade{"time":1000,"volume":0.15,"target":"Engine"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+@@message{"faceFile":"","label":"Водитель","voiceFile":"","target":"message"}
+	«…Тьфу, не смешно!
+	Мне никто не
+	говорил про бунт…
+
+@@message{"faceFile":"","label":"Водитель","voiceFile":"","target":"message"}
+	Не шутка.
+	Остаться тут?
+	Домой меня!»
+
+@@message{"faceFile":"","label":"Надзиратель H","voiceFile":"","target":"message"}
+	«П-подожди… Вывоз,
+	ну, невозможен —
+	но сейчас
+
+@@message{"faceFile":"","label":"Надзиратель H","voiceFile":"","target":"message"}
+	нельзя уходить!
+	Как я открою
+	ворота?!
+
+@@message{"faceFile":"","label":"Надзиратель H","voiceFile":"","target":"message"}
+	Заключённые
+	на воле
+	и бродят...!»
+
+@@message{"label":"Водитель","target":"message"}
+	«Не неси глупости,
+	господин надзиратель!
+	Нас в бунт
+
+@@message{"label":"Водитель","target":"message"}
+	затянет — ты
+	ответишь? Ага,
+	не возьмёшься!»
+
+@@message{"faceFile":"","label":"Надзиратель H","voiceFile":"","target":"message"}
+	«Сюда заключённые
+	не придут, мы
+	держим… Так что
+
+@@message{"faceFile":"","label":"Надзиратель H","voiceFile":"","target":"message"}
+	не двигайся
+	сам! Жди.»
+
+@@message{"target":"message"}
+	Бернардо, Лукино
+	и Иван, скрытые
+	в темноте,
+
+@@message{"target":"message"}
+	словно сдерживают
+	друг друга.
+	Их лица
+
+@@message{"target":"message"}
+	в поту, глаза
+	устремлены —
+
+@@message{"faceFile":"","label":"Водитель","voiceFile":"","target":"message"}
+	«Ч-чёрт, это
+	не шутка...!
+	Откройте ворота,
+
+@@message{"faceFile":"","label":"Водитель","voiceFile":"","target":"message"}
+	Иисус, фак!
+	Да хватит, остаться
+	тут?!»
+
+@@message{"faceFile":"","label":"Надзиратель H","voiceFile":"","target":"message"}
+	«Эй, стой,
+	подожди!
+	Без связи
+
+@@message{"faceFile":"","label":"Надзиратель H","voiceFile":"","target":"message"}
+	к воротам
+	подойдёшь —
+	расстреляют...!
+
+@@message{"faceFile":"","label":"Надзиратель H","voiceFile":"","target":"message"}
+	Чёрт, все
+	как один...!»
+
+@@message{"target":"message"}
+	Грузовик
+	хрипло
+	рычит.
+
+@@message{"target":"message"}
+	В кабине
+	водитель
+	и надзиратель
+
+@@message{"target":"message"}
+	кричат друг
+	на друга —
+	о людях
+
+@@message{"target":"message"}
+	в тени
+	и не
+	догадываются.
+
+@@message{"faceFile":"03_fa_bernardo_3_0_1_0_1_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0154.mp3","target":"message"}
+	«…Этот грузовик
+	уезжает через
+	ворота…?»
+
+@@message{"faceFile":"04_fa_luchino_5_5_3_0_0_1_0_0.png","label":"Лукино","voiceFile":"luchino_0168.mp3","target":"message"}
+	«И тогда его
+	неплохо
+	уграбить.»
+
+@@message{"faceFile":"06_fa_ivan_2_0_5_0_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0188.mp3","target":"message"}
+	«Стой, сколько постов у ворот — неизвестно.
+	В худшем случае, чёрт. — С той вышки
+	прострелят — и хана нам.»
+
+@@message{"target":"message"}
+	…Что ж, что
+	делать? Бернардо
+	и Лукино
+
+@@message{"target":"message"}
+	переглядываются —
+	и
+	посматривают
+
+@@message{"target":"message"}
+	на Ивана,
+	устремлённого
+	на ворота.
+
+@@message{"faceFile":"06_fa_ivan_3_0_0_1_2_1_0.png","label":"Иван","voiceFile":"ivan_0189.mp3","target":"message"}
+	«…М, кстати, давно уже
+	не стреляют, а? С той вышки,
+	проклятой…»
+
+@@message{"target":"message"}
+	Иван покрутил
+	шеёй во тьме —
+	и в этот миг.
+
+@@soundfade{"time":1000,"volume":0,"target":"Engine"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@soundfade{"time":1500,"volume":0.2,"target":"Riot_Voice04"}
+@@image{"file":"BG01_12_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+//;SE:暴動の騒ぎ　半分悲鳴　～後ろにジュリオ
+//;↓ここの囚人は、ＧＤの負け組のその他大勢囚人たちで
+//;↓背後に仲間を瞬殺惨殺した殺人鬼が……
+@@message{"faceFile":"","label":"Заключённый 81","voiceFile":"","target":"message"}
+	«…Ис-ис…!»
+
+@@message{"faceFile":"","label":"Заключённый 82","voiceFile":"","target":"message"}
+	«П-помо…! Помо-огите…!»
+
+@@screeneffect{"y":9,"type":"shake","time":250,"x":9}
+@@message{"faceFile":"06_fa_ivan_4_0_0_0_0_1_0.png","label":"Иван","voiceFile":"ivan_0190.mp3","target":"message"}
+	«Э-эх, беда...!
+	Сюда лезет
+	какой-то идиот!»
+
+@@message{"faceFile":"04_fa_luchino_4_5_6_4_4_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0169.mp3","target":"message"}
+	«Что… Cazzo,
+	нас найдут.»
+
+@@message{"target":"message"}
+	Но заключённые,
+	шатающиеся
+	к ним, —
+
+@@message{"target":"message"}
+	их
+	спотыкающиеся
+	ноги
+
+@@message{"target":"message"}
+	и
+	распахнутые
+	глаза…
+
+@@message{"target":"message"}
+	Скорее не
+	бунтовщиков,
+	а
+
+@@message{"faceFile":"","label":"Заключённый 81","voiceFile":"","target":"message"}
+	«…Ч-чёрт, там
+	монстр…!»
+
+@@message{"faceFile":"","label":"Заключённый 82","voiceFile":"","target":"message"}
+	«Не-не подходи,
+	не сюда… не
+	подходи!»
+
+@@message{"faceFile":"06_fa_ivan_3_0_3_0_3_1_0.png","label":"Иван","voiceFile":"ivan_0191.mp3","target":"message"}
+	«Это наш разговор...! Чёрт...!
+	Прикрою им рты —»
+
+@@message{"target":"message"}
+	Иван,
+	скрипя
+	зубами,
+
+@@message{"target":"message"}
+	собирается
+	двинуться —
+	и Бернардо,
+
+@@message{"target":"message"}
+	что-то
+	заметив,
+	останавливает
+
+@@message{"target":"message"}
+	его —
+	и в этот
+	момент…
+
+//;SE:空気を切る　肉が裂ける
+@@se{"playCount":0,"ambient":false,"id":"Giulio_Swing","volume":0.8,"file":"SE_Action_0030.mp3"}
+@@soundfade{"time":1500,"volume":0.1,"target":"Riot_Voice04"}
+@@image{"file":"BG00_02_red_filter02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"knife_R_a.png"}
+@@soundfade{"time":1500,"volume":0,"target":"Giulio_Swing"}
+@@se{"playCount":0,"ambient":false,"id":"Pri81_Hit","volume":0.7,"file":"SE_ld1_00080.mp3"}
+@@message{"faceFile":"","label":"Заключённый 81","voiceFile":"","target":"message"}
+	«…Гух…!! Гаха…!»
+
+@@soundfade{"time":1500,"volume":0,"target":"Pri81_Hit"}
+@@image{"file":"BG01_12_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+@@se{"playCount":0,"ambient":false,"id":"Pri81_Down","volume":0.65,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"06_fa_ivan_3_0_4_0_5_1_0.png","label":"Иван","voiceFile":"ivan_0192.mp3","target":"message"}
+	«Ч-что за…»
+
+@@soundfade{"time":500,"volume":0,"target":"Pri81_Down"}
+@@se{"playCount":0,"ambient":false,"id":"PriX1_Down","volume":0.85,"file":"SE_A5_10317.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"PriX2_Down","volume":0.6,"file":"SE_B3_13451.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Riot_Voice04"}
+@@screeneffect{"y":5,"type":"star","time":250,"x":5}
+	Заключённые,
+	мчавшиеся
+	сюда и
+
+@@message{"target":"message"}
+	шатающиеся.
+	Один из
+	них, потом
+
+@@message{"target":"message"}
+	ещё
+	несколько —
+	внезапно
+
+@@message{"target":"message"}
+	складываются
+	пополам
+	и
+
+@@message{"target":"message"}
+	валятся.
+
+@@soundfade{"time":500,"volume":0,"target":"PriX1_Down"}
+@@soundfade{"time":500,"volume":0,"target":"PriX2_Down"}
+@@message{"faceFile":"","label":"Заключённый 82","voiceFile":"","target":"message"}
+	«И-и-и-и! А… ги…!»
+
+//;SE:肉が潰れる
+@@se{"playCount":0,"ambient":false,"id":"Pri82_Hit","volume":1,"file":"SE_A5_13410.mp3"}
+@@message{"target":"message"}
+	Последний
+	обернулся,
+	чтобы
+
+@@message{"target":"message"}
+	крикнуть, —
+	и череп
+	ему…
+
+@@message{"target":"message"}
+	рот
+	разорвало
+	чем-то,
+
+@@message{"target":"message"}
+	верх
+	головы
+	загнулся
+
+@@message{"target":"message"}
+	назад —
+	мгновенная
+	смерть.
+
+@@soundfade{"time":500,"volume":0,"target":"Pri82_Hit"}
+@@image{"file":"BG01_12_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Pri82_Down","volume":1,"file":"SE_A5_10317.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"06_fa_ivan_3_0_6_0_1_1_0.png","label":"Иван","voiceFile":"ivan_0193.mp3","target":"message"}
+	«…!! Фак, ч… что?!»
+
+@@soundfade{"time":500,"volume":0,"target":"Pri82_Down"}
+@@message{"target":"message"}
+	За миг
+	тела
+	мужчин,
+
+@@message{"target":"message"}
+	разорванных,
+	как глина,
+	упали
+
+@@message{"target":"message"}
+	лицами в
+	землю,
+	разбрасывая
+
+@@message{"target":"message"}
+	кровь.
+	— Среди них
+	стоит
+
+@@message{"target":"message"}
+	один
+	заключённый…
+
+@@message{"faceFile":"03_fa_bernardo_3_0_7_1_6_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0155.mp3","target":"message"}
+	«Не может быть…!
+	Джу… лио…?!»
+
+@@soundfade{"time":1000,"volume":0,"target":"FIre_ES16"}
+// →[prison07_01escape17:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

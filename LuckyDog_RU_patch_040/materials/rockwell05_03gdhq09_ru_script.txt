@@ -1,0 +1,580 @@
+//シーンID[ rockwell05_03gdhq09 ]
+@@sound{"volume":1,"file":"BGM_bad19.mp3"}
+@@image{"file":"BG02_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+//;SE:バキン！　～デスクに刺さっていたナイフを引き抜く
+
+@@se{"playCount":0,"ambient":false,"id":"bakin","volume":1,"file":"SE_A1_07137.mp3"}
+
+@@message{"target":"message"}
+	И т а н в ы р в а л н о ж , п р и г в
+	о з д и в ш и й е г о п р а в у ю р у
+	к у к с т о л у , — о д н о й л и ш ь
+
+@@message{"target":"message"}
+	с и л о й п р а в о й р у к и .
+
+@@soundfade{"volume":0,"target":"bakin"}
+@@message{"faceFile":"27_fa_dave_0_3_1_3_1_0.png","label":"Дейв","voiceFile":"dave_0236.mp3","target":"message"}
+	« У х ! ? Т , т ы — »
+
+@@message{"target":"message"}
+	А в е д ь л ы с ы й д е д — б ы с т р
+	ы й … ! ? И т а н р а з в е р н у л т
+	е л о б ы с т р е е , ч е м Д е й в у
+
+@@message{"target":"message"}
+	с п е л с п у с т и т ь к у р о к п и
+	с т о л е т а , —
+
+//;SE:ヒュンヒュン　ナイフ回し
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"hun","volume":1,"file":"SE_Weapon_0023.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"hun2","volume":1,"file":"SE_Weapon_0023.mp3"}
+@@wait{"force":false,"time":250}
+@@message{"target":"message"}
+	Д е й в а , с х в а ч е н н о г о з а
+	в о р о т , б у д т о к о т ё н к а ,
+	ш в ы р н у л н а с т о л , т о л ь к
+
+@@message{"target":"message"}
+	о ч т о з а п а ч к а н н ы й е г о с
+	о б с т в е н н о й к р о в ь ю , — и
+	р у к у е г о , д е р ж а щ у ю п и с
+
+@@message{"target":"message"}
+	т о л е т , к р о в а в ы м н о ж о м
+	,
+
+@@soundfade{"volume":0,"target":"hun"}
+@@soundfade{"volume":0,"target":"hun2"}
+//;SE:ダンッ！！　板にナイフを突き刺す　痛そうに
+@@se{"playCount":0,"ambient":false,"id":"dan","volume":1,"file":"SE_Action_0006.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"meat","volume":0.45,"file":"SE_RBSE_1322.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"blood","volume":0.5,"file":"SE_A5_13403.mp3"}
+@@image{"file":"damage_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@image{"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"27_fa_dave_0_7_1_3_1_1.png","label":"Дейв","voiceFile":"dave_0237.mp3","target":"message"}
+	« Г у ! ! Г и - и - а - а - а ! ! А - а - а - а т ! ! »
+
+@@message{"target":"message"}
+	К р и к Д е й в а с о т р я с а е т у
+	ж е д ы м я щ и й с я в о з д у х . …
+	П р а в а я р у к а Д е й в а — н а к
+
+@@message{"target":"message"}
+	р о в а в о м с т о л е … т е м с а м
+	ы м н о ж о м т е п е р ь п р и ш и т
+	о н с а м .
+
+@@soundfade{"volume":0,"target":"dan"}
+@@soundfade{"volume":0,"target":"meat"}
+@@soundfade{"volume":0,"target":"blood"}
+@@message{"faceFile":"12_fa_ethan_0_1_0_2.png","label":"Итан","voiceFile":"ethan_0140.mp3","target":"message"}
+	« … Х м п ф — »
+
+@@message{"faceFile":"27_fa_dave_0_5_1_4_1_1.png","label":"Дейв","voiceFile":"dave_0238.mp3","target":"message"}
+	« К у … ! И , б о л ь н о - о … ! ! Т а … п о ж а л у й с т а
+	! П о д о ж д и , п о д о ж д и ! П о д о ж д и , п о д о ж д
+	и м е н я ! П о ж а л у й с т а ! »
+
+@@message{"target":"message"}
+	— Н е у с п е л я о п о м н и т ь с я
+	. В с ё у ж е к о н ч е н о . В к о м
+	н а т е с т о я т и д в и г а ю т с я
+
+@@message{"target":"message"}
+	л и ш ь т р о е .
+
+@@message{"target":"message"}
+	Я и Б а к ш и . И п а р е н ь И т а н
+	, ч ь я п р а в а я р у к а в к р о в
+	и , н о в ы р а ж е н и я л и ц а н и
+
+@@message{"target":"message"}
+	ч у т ь н е и з м е н и л , — т о л ь
+	к о э т и т р о е и б ы л и .
+
+//;↓ニヤニヤ
+@@message{"faceFile":"02_fa_baxy_bad2_3_8_2_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0711.mp3","target":"message"}
+	« О - у . С т а р и к , ж и в е х о н е к в е с ь . — Э й , Д
+	ж а н . У т е б я ж е к э т о м у л ы с о м у р а з г о в о р
+	б ы л , а ? »
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"Итан","voiceFile":"ethan_0141.mp3","target":"message"}
+	« … … . Т ы , Д ж а н … П о ч е м у — »
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_1_3_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1086.mp3","target":"message"}
+	« … ! Т ц , д е р ь м о н и к ч ё м н о е . Ч т о е щ ё з а G
+	D , б о с с г а н г с т е р о в ! Т а к о м у ч ё р т о в у —
+	»
+
+@@message{"faceFile":"27_fa_dave_0_4_1_4_1_1.png","label":"Дейв","voiceFile":"dave_0239.mp3","target":"message"}
+	« У , у у … ! Т а , п о ж а л у й с т а … ! П о с л у ш а й ,
+	р а з г о в о р — у э т о г о п р и ч и н а е с т ь … ! ! »
+
+//;SE:デスクを蹴飛ばす
+@@se{"playCount":0,"ambient":false,"id":"kick","volume":1,"file":"SE_Weapon_0013.mp3"}
+@@image{"file":"damage_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@image{"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"27_fa_dave_0_7_1_4_1_1.png","label":"Дейв","voiceFile":"dave_0240.mp3","target":"message"}
+	« Г у а ! А - а - а , б о л ь н о - о - о … ! »
+
+@@soundfade{"volume":0,"target":"kick"}
+@@message{"faceFile":"01_fa_gian_bad1_1_5_0_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1087.mp3","target":"message"}
+	« Т а к о м у о т б р о с а б у д т о п а р н ю к р е п к о о
+	т д е л а н … ! Ч т о т а к о е К р а с н ы й Ч е р е п , ч т
+	о т а к о е Л е д я н о й И т а н ! »
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"Итан","voiceFile":"ethan_0142.mp3","target":"message"}
+	« — … … … … »
+
+@@message{"faceFile":"01_fa_gian_bad1_1_4_3_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1088.mp3","target":"message"}
+	« С к а ж и ч т о - н и б у д ь ! Э т о т … ч ё р т , ч ё р т
+	! »
+
+@@message{"target":"message"}
+	… Ч ё р т п о б е р и ! !
+
+@@message{"target":"message"}
+	… Я в е д ь , е с л и э т о т д е д е
+	щ ё ж и в , с о б и р а л с я н а г о
+	в о р и т ь е м у ж а л о б и х о р о
+
+@@message{"target":"message"}
+	ш е н ь к о в м а з а т ь — … В о в с
+	я к о м с л у ч а е , д а р о м е г о
+	н е о т п у щ у , д у м а л я .
+
+@@message{"target":"message"}
+	… Н о — ч ё р т , к а к с к а з а т ь
+	- т о ! ?
+
+@@message{"faceFile":"01_fa_gian_bad1_1_8_3_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1089.mp3","target":"message"}
+	« С к а ж и ч т о - н и б у д ь , г о в о р ю т е б е ! Э т о
+	т … ч ё р т о в д е д ! ! »
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"Итан","voiceFile":"ethan_0143.mp3","target":"message"}
+	« … Я — … Л у ч ш е т о г о , т ы , п о ч е м у … »
+
+@@message{"faceFile":"27_fa_dave_0_5_1_4_1_1.png","label":"Дейв","voiceFile":"dave_0241.mp3","target":"message"}
+	«Уу, уу…! Пожалуйста, вытащи это! Меня обманули…! Всё
+	расскажу! Человек из DOI —»
+
+@@message{"faceFile":"01_fa_gian_bad1_1_8_1_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1090.mp3","target":"message"}
+	« З а т к н и с ь ! ! »
+
+//;SE:テーブル蹴飛ばす
+@@se{"playCount":0,"ambient":false,"id":"kick2","volume":1,"file":"SE_A5_04108.mp3"}
+@@image{"file":"damage_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@image{"file":"eraser.png","flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"27_fa_dave_0_7_1_4_1_1.png","label":"Дейв","voiceFile":"dave_0242.mp3","target":"message"}
+	« Г у г и ! ! И и , б о л ь н о - о - о ! ! »
+
+@@soundfade{"volume":0,"target":"kick2"}
+//;SE:火事　近い
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":true,"id":"fire","volume":0,"file":"SE_Ambient_0025.mp3"}
+@@soundfade{"time":1500,"volume":0.65,"target":"fire"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	— Р я д о м с о м н о й Б а к ш и , б
+	у д т о в о л к , у ч у я в ш и й б у
+	р ю , н а п р а в и л м о р д у к п о
+
+@@message{"target":"message"}
+	т о л к у … и п о л о ж и л м н е р у
+	к у н а п л е ч о .
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_3_4_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0712.mp3","target":"message"}
+	« — С л у ш а й л у ч ш е м е н я , э й . М ы с л и ш к о м с
+	и л ь н о р а с ш у м е л и с ь . У ж е о г о н ь п о ж а р а
+	д о ш ё л д о д в е р е й . »
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_1_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1091.mp3","target":"message"}
+	« … Т ц ! Ч ё р т , C a z z o ! ! — С н а ч а л а с в а л и в
+	а е м о т с ю д а . »
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_7_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0713.mp3","target":"message"}
+	« П р о с т и . Т о л ь к о ч т о в е д ь п о ж а р н у ю л е
+	с т н и ц у … с д у л о . »
+
+@@soundfade{"time":1000,"volume":0.9,"target":"fire"}
+	П о к а м ы т а к р а з г о в а р и в
+	а е м — и з щ е л и р а з о д р а н н
+	о й д в е р и в к о м н а т у п р о т
+
+@@message{"target":"message"}
+	е к а е т т ё м н ы й д ы м п о ж а р
+	а , р а з б р а с ы в а я и с к р ы .
+
+@@message{"target":"message"}
+	Я н а п р а в и л с я к о к н у , г д
+	е к р о в ь и м о з г и К о л о м б и
+	р а с п у с т и л и ц в е т о к , — и
+
+@@message{"target":"message"}
+	с м о т р ю в н и з . … З д е с ь ч е
+	т в ё р т ы й э т а ж —
+
+@@message{"target":"message"}
+	… С э т о й с т о р о н ы в н и з у ,
+	к а н а л ч т о л и ?
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_3_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0714.mp3","target":"message"}
+	« У у а и . С з а д и б о л ь ш о й п о ж а р , в п е р е д и
+	б о л ь ш о е н а в о д н е н и е . — Э т о , н у ч т о ? »
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_5_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1092.mp3","target":"message"}
+	« Н а ш е п о л о ж е н и е в е д ь . »
+
+@@se{"playCount":0,"ambient":false,"id":"siri","volume":1,"file":"SE_Action_0009.mp3"}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"glass","volume":1,"file":"SE_Action_0004.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	Б р о с и в э т о , я н а к о н е ц з
+	а д н е й ч а с т ь ю п у с т о г о п
+	и с т о л е т а р а з б и л о к о н н
+
+@@message{"target":"message"}
+	о е с т е к л о .
+
+//;SE:ガラスを割る。
+
+@@soundfade{"volume":0,"target":"siri"}
+@@soundfade{"volume":0,"target":"glass"}
+	Т о т ч а с ж а р п о ж а р а и д ы м
+	н а ш л и в ы х о д в р а з б и т о м
+	о к н е — в о к н о , б у д т о в д ы
+
+@@message{"target":"message"}
+	м о в у ю т р у б у , х л ы н у л г о
+	р я ч и й ч ё р н ы й д ы м .
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_2_1_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0715.mp3","target":"message"}
+	«Гех! Плохо, дым напрямую — горло сгорит. — Внизу канал ведь?
+	В этом сезоне вода была?»
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_3_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1093.mp3","target":"message"}
+	« … Ч т о - т о п о х о ж е е н а в о д у в и д н о — у ж е т
+	о л ь к о и д т и и о с т а ё т с я . »
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0716.mp3","target":"message"}
+	« Т о г д а ч т о д е л а т ь . К а м е н ь - н о ж н и ц ы -
+	б у м а г а — п о р я д о к о п р е д е л и м ? »
+
+@@message{"faceFile":"12_fa_ethan_0_2_0_2.png","label":"Итан","voiceFile":"ethan_0144.mp3","target":"message"}
+	« — Я п о й д у п е р в ы м . У с л ы ш а в з в у к в о д ы ,
+	и в ы п р ы г а й т е . »
+
+//;あっ:またハゲって言っちゃった
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_7_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0717.mp3","target":"message"}
+	« В о т э т о с т а р и к , г о л о в а у н е г о х о л о д н
+	а я в е д ь . … А х »
+
+//;SE:火事の炎
+
+@@image{"file":"BG02_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":1,"target":"fire"}
+@@image{"file":"BG02_15_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":2000}
+	У ж е в т о т м о м е н т — п о ж а р
+	, р а с п р о с т р а н я в ш и й с я
+	п о п о т о л к у , д о с а м о й с е
+
+@@message{"target":"message"}
+	р е д и н ы э т о г о о ф и с а п р о
+	т я н у л к р а с н о - ч ё р н ы й я
+	з ы к п л а м е н и .
+
+@@message{"target":"message"}
+	Т а в о л н а ж а р а и ч ё р н ы й д
+	ы м п р о р ы в а ю т с я в р а з о р
+	в а н н о е о к н о к г о л у б о м у
+
+@@message{"target":"message"}
+	н е б у и п е р е л и в а ю т с я н а
+	р у ж у . В с е р е д и н у т о г о д
+	у ш н о г о ж а р а и с т р е м и т е
+
+@@message{"target":"message"}
+	л ь н о г о п о т о к а ,
+
+@@message{"faceFile":"12_fa_ethan_0_2_0_2.png","label":"Итан","voiceFile":"ethan_0145.mp3","target":"message"}
+	« В ы т о ж е с п е ш и т е ! »
+
+@@se{"playCount":0,"ambient":false,"id":"bun","volume":1,"file":"SE_Weapon_0025_low.mp3"}
+	И т а н с о с к о р о с т ь ю , н е п
+	о д х о д я щ е й е г о б о л ь ш о м
+	у т е л у , п о л о ж и л р у к у н а
+
+@@message{"target":"message"}
+	о к о н н у ю р а м у и т а к и п о л
+	е т е л — в п у с т о т у . В м г н о
+	в е н и е е г о ф и г у р а и с ч е з
+
+@@message{"target":"message"}
+	л а .
+
+@@soundfade{"volume":0,"target":"bun"}
+@@message{"faceFile":"01_fa_gian_bad1_1_3_2_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1094.mp3","target":"message"}
+	« … ! ! П о - н а с т о я щ е м у п о л е т е л в е д ь — »
+
+@@message{"target":"message"}
+	С п у с т я м г н о в е н и е ,
+
+//;SE:着水　遠くの大きめ
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"water","volume":0.3,"file":"SE_B9_07106.mp3"}
+@@wait{"force":false,"time":1000}
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_2_1_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0718.mp3","target":"message"}
+	« Г е х о , г е х о ! … З в у к в о д ы , к а к с т а р и к в
+	к а н а л п р ы г н у л , б ы л в е д ь ? Т о л ь к о ч т о .
+	»
+
+@@message{"faceFile":"01_fa_gian_bad1_1_5_0_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1095.mp3","target":"message"}
+	« А - а , и д ё м ! »
+
+@@soundfade{"volume":0,"target":"water"}
+	К о г д а я п о л о ж и л р у к у н а
+	о к о н н у ю р а м у , Д е й в , п р
+	и г в о ж д ё н н ы й к с т о л у , з
+
+@@message{"target":"message"}
+	а к р и ч а л в п л а м я , л и ж у щ
+	е е к о м н а т у .
+
+@@message{"faceFile":"27_fa_dave_0_7_1_4_1_1.png","label":"Дейв","voiceFile":"dave_0243.mp3","target":"message"}
+	« У , у а - а - а … ! ! И , н е х о ч у ! ! П о ж а л у й с т
+	а , с п а с и … ! Э т о в ы т а щ и м н е , п о ж а л у й с т
+	а … ! ! »
+
+@@message{"target":"message"}
+	… Ш у м н о . Н о б л а г о д а р я е
+	м у я в с п о м н и л о с у щ е с т в
+	о в а н и и т о г о с а м о г о р ы ч
+
+@@message{"target":"message"}
+	а г а , к о т о р ы й т о л ь к о ч т
+	о б ы л п о л е з е н , и
+
+//;SE:足音　レバー
+
+@@se{"playCount":0,"ambient":false,"id":"reba","volume":1,"file":"SE_Weapon_0019.mp3"}
+	Б у д т о п о л з к о м п о д п л а м
+	е н е м , я с х в а т и л н а г р е в
+	ш и й с я р ы ч а г и с н о в а в е р
+
+@@message{"target":"message"}
+	н у л с я . К о м н е Д е й в н а з о
+	й л и в о —
+
+@@message{"faceFile":"27_fa_dave_0_7_1_4_1_1.png","label":"Дейв","voiceFile":"dave_0244.mp3","target":"message"}
+	« П о ж а л у й с т а ! Л а к и - Д о г , п о ж а л у й с т а
+	… ! ! И м е н я з а б е р и … с н и м и э т о с м е н я ! »
+
+@@soundfade{"volume":0,"target":"reba"}
+	Д е й в л е в о й р у к о й х в а т а
+	е т с я з а р у к о я т к у н о ж а и
+	п ы т а е т с я в ы т а щ и т ь е ё ,
+
+@@message{"target":"message"}
+	н о … т о т н о ж , в б и т ы й с и л
+	о й , б у д т о д ь я в о л ь с к о й
+	, И т а н а , п р о н з и в п р а в у
+
+@@message{"target":"message"}
+	ю р у к у , н и с м е с т а н е д в и
+	ж е т с я .
+
+@@message{"faceFile":"27_fa_dave_0_4_1_4_1_1.png","label":"Дейв","voiceFile":"dave_0245.mp3","target":"message"}
+	« П о ж а л у й с т а , п о ж а л у й с т а ! У м и р а т ь н
+	е х о ч у в е д ь … ! »
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_6_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1096.mp3","target":"message"}
+	« Н е з н а ю . »
+
+@@message{"target":"message"}
+	Я , в ы б р о с и в э т о в с е р е д
+	и н у г о р я ч е г о п о т о к а д ы
+	м а , — Б а к ш и с м е ё т с я , б у
+
+@@message{"target":"message"}
+	д т о п т и ц а .
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_2_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0719.mp3","target":"message"}
+	« О - у . Х о р о ш а , х о р о ш а в е д ь . Э т а м о р д а
+	с е й ч а с . П р я м о п р о б и л о в е д ь . »
+
+@@message{"faceFile":"27_fa_dave_0_5_1_4_1_1.png","label":"Дейв","voiceFile":"dave_0246.mp3","target":"message"}
+	« У , у у … Б а к ш и , п о ж а л у й с т а … ! ! М ы в е д ь
+	… т о в а р и щ и п о G D , д а ! ! П о ж а л у й с т а … п о
+	ж а л у й с т а ж е … ! »
+
+@@message{"target":"message"}
+	Н а э т о т г о л о с Б а к ш и о п я
+	т ь с м е ё т с я и .
+
+//;SE:ダン！　テーブルにナイフを刺す
+
+@@se{"playCount":0,"ambient":false,"id":"dan2","volume":1,"file":"SE_Action_0006.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	Б а к ш и в ы д е р н у л н о ж , т о
+	р ч а в ш и й в т р у п е , и в о т к
+	н у л е г о в с т о л п е р е д г л а
+
+@@message{"target":"message"}
+	з а м и Д е й в а . Д е й в у , и з д
+	а в ш е м у х и с с , —
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_3_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0720.mp3","target":"message"}
+	« — Р а д и с т а р о г о т о в а р и щ а . Д о б р ы й я в е
+	д ь , а ? »
+
+@@soundfade{"volume":0,"target":"dan2"}
+@@message{"faceFile":"27_fa_dave_0_3_1_4_1_1.png","label":"Дейв","voiceFile":"dave_0247.mp3","target":"message"}
+	« У , у у … ? Ч т о , ч — »
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_1_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0721.mp3","target":"message"}
+	«Хочешь бежать — тем и отрежь руку. — Локоть мягче остального.
+	Легко режется ведь.»
+
+@@message{"faceFile":"27_fa_dave_0_4_1_4_1_1.png","label":"Дейв","voiceFile":"dave_0248.mp3","target":"message"}
+	« … Ч … ! Т а , т а к о е … н е в о з м о ж н о … ! »
+
+@@message{"faceFile":"01_fa_gian_bad1_1_5_1_4_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1097.mp3","target":"message"}
+	« Н е и г р а й с я . Б ы с т р о и д ё м ! »
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_3_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0722.mp3","target":"message"}
+	« С о р я н . »
+
+@@message{"target":"message"}
+	Я п и н к о м о т б р о с и л б о т и
+	н о к Б а к ш и — и , в о к н о , о т
+	к у д а и з в е р г а е т с я ч ё р н
+
+@@message{"target":"message"}
+	ы й д ы м , р у к у и н о г и . … Ч е
+	т в ё р т ы й э т а ж . В с ё ж е в ы
+	с о т а — д р о ж ь б е р ё т .
+
+@@message{"faceFile":"01_fa_gian_bad1_1_4_3_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1098.mp3","target":"message"}
+	« Ч ё р т - о … ! ! Т ц ! ! »
+
+@@soundfade{"volume":0,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"bun2","volume":1,"file":"SE_LF_0015.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"fire"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf06_uni03_lt.png"}
+	— Я , ц е л я с ь в м е р ц а ю щ у ю
+	в н и з у п о в е р х н о с т ь в о д
+	ы , о т т о л к н у л с я н о г о й …
+
+@@message{"target":"message"}
+	и п о л е т е л в в о з д у х . … В с
+	ё в н у т р и у х а е т о т п а д е н
+	и я —
+
+@@message{"target":"message"}
+	… П л о х о , н а б е р е ж н о й б е
+	т о н в и д е н … ! … П о в е р х н о
+	с т ь в о д ы — … Н е т , п о д о ж д
+
+@@message{"target":"message"}
+	и —
+
+@@message{"target":"message"}
+	… Ч ё р т . З а б ы л .
+
+@@message{"target":"message"}
+	… Я в е д ь п л а в а т ь н е у м е ю
+	… … … …
+
+@@soundfade{"volume":0,"target":"bun2"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"water2","volume":1,"file":"SE_B9_07106.mp3"}
+@@wait{"force":false,"time":2000}
+//;演出　水面から水底へ　真っ暗に
+//;SE:水音　どぼーん　大きめ
+@@soundfade{"time":1000,"volume":0,"target":"water2"}
+@@message{"label":"Бакши","voiceFile":"baxy_0723.mp3","target":"message"}
+	« Х я ф у - у - и ! ! »
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"water3","volume":1,"file":"SE_B9_07106.mp3"}
+@@wait{"force":false,"time":2000}
+@@soundfade{"time":1000,"volume":0,"target":"water3"}
+@@wait{"force":false,"time":2500}
+//;演出　少し遅らせて　ドボーン
+//;画面切り替え
+//;背景:ロックウェル/GD本部/イーサンの部屋（昼、火災）
+// ▼BG：画像コマンド
+@@image{"file":"BG02_15_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal05_nlp.png"}
+@@se{"playCount":0,"ambient":true,"id":"fire3","volume":0,"file":"SE_Ambient_0025.mp3"}
+@@soundfade{"time":500,"volume":1,"target":"fire3"}
+@@message{"faceFile":"27_fa_dave_0_5_1_4_1_1.png","label":"Дейв","voiceFile":"dave_0249.mp3","target":"message"}
+	« Х и , х и и ! У , у у … ! ! »
+
+@@message{"target":"message"}
+	Д е й в с т р у д о м в ы т а щ и л л
+	е в о й р у к о й в о т к н у т ы й п
+	е р е д г л а з а м и н о ж д л я м я
+
+@@message{"target":"message"}
+	с а … д р о ж а щ е й р у к о й — т о
+	л е з в и е … … … …
+
+//;↓逆切れからの、哀れっぽい悲鳴でラストお願いいたします
+@@message{"faceFile":"27_fa_dave_0_7_1_4_1_1.png","label":"Дейв","voiceFile":"dave_0250.mp3","target":"message"}
+	« А , у а - а - а ! А х т ы , н е с м о г у я в е д ь ! ! … С
+	п а - с и , с п а с и - и - и - т е — »
+
+@@soundfade{"time":1000,"volume":0,"target":"fire3"}
+@@se{"playCount":0,"ambient":false,"id":"fire4","volume":1,"file":"SE_Ambient_0036.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"misi2","volume":1,"file":"SE_A5_07227.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"misi","volume":1,"file":"SE_A5_07226.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"frame.png"}
+@@soundfade{"time":1000,"volume":0,"target":"misi2"}
+@@soundfade{"time":1000,"volume":0,"target":"misi"}
+@@se{"playCount":0,"ambient":false,"id":"fire5","volume":1,"file":"SE_Ambient_0037.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"houkai3","volume":1,"file":"SE_Vehicle_0025.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"houkai2","volume":1,"file":"SE_A5_07219_short.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"houkai","volume":1,"file":"SE_A5_07220_b.mp3"}
+@@wait{"force":false,"time":2000}
+//;画面　火炎演出　バリバリ　ガラガラ崩壊
+//;暗転
+//;デイブ死亡
+//;このシーン　ここまでです
+//;次のシーン　ジャンとイーサンの肉体言語　へ
+// →[rockwell05_04canal01:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@soundfade{"time":1000,"volume":0,"target":"fire4"}
+@@soundfade{"time":1000,"volume":0,"target":"fire5"}
+@@soundfade{"time":1000,"volume":0,"target":"houkai3"}
+@@soundfade{"time":1000,"volume":0,"target":"houkai2"}
+@@soundfade{"time":1000,"volume":0,"target":"houkai"}
+@@wait{"force":false,"time":1000}
+@@wait{"force":false,"time":3000}
+@@sestop{}
+// END

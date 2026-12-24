@@ -1,0 +1,338 @@
+//シーンID[ divan20_01bondone ]
+
+@@image{"flipX":false,"y":-14,"file":"BG00_01_black.png","target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;最初は黒画面から
+//;背景:デイバン/高級住宅街（昼）
+// ▼BG：画像コマンド
+@@image{"flipX":false,"y":-14,"file":"BG03_37_01.png","target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sound{"file":"BGM_bad22.mp3","volume":1}
+	デイバン市街の西側、丘陵地帯に広がる高級住宅街。
+	その丘は、上にいくほど立ち並ぶ屋敷は大きくなり、
+	そしてその数もまばらになってゆく。
+
+@@message{"target":"message"}
+	敷地の中に人口の森が広がる、そんな富豪たちの屋敷。
+	その中でもひときわ大きい、丘の一角を高い壁で仕切
+	り城塞のように周囲を見下ろしている、その屋敷――
+
+@@image{"flipX":false,"y":-14,"file":"BG00_01_black.png","target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+@@image{"flipX":false,"y":-14,"file":"BG03_40_01.png","target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	前世紀からこの地で栄えてきた財閥、ボンドーネ家。
+	その屋敷に――
+	招かざる客が、訪れていた。
+
+//;背景:デイバン/高級住宅街/ボンドーネ邸/応接間（昼）
+// ▼BG：画像コマンド
+@@image{"flipX":false,"y":-14,"file":"BG03_39_01.png","target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@message{"voiceFile":"bondone_0122.mp3","target":"message","faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ"}
+	「――バッドドッグのアジトを突き止めた、だと？」
+
+@@message{"voiceFile":"norman_0188.mp3","target":"message","faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン"}
+	「ええ。ジャンカルロが隠れている、巣穴です。
+	　連中はこの街の廃屋や倉庫などにギャングを集めて
+	　ネグラを転々としていましたが……」
+
+@@message{"voiceFile":"norman_0189.mp3","target":"message","faceFile":"22_fa_norman_bad1_0_3_0_3_0_0_0.png","label":"ノーマン"}
+	「あの野良犬めが仲間といっしょに隠れ潜んでいたア
+	　ジトを、ついに突き止めましてね……」
+
+@@message{"voiceFile":"gardelli_0053.mp3","target":"message","faceFile":"37_fa_gardelli_0_0_0_0_0.png","label":"ガルデルリ"}
+	「……ジャンカルロ一味のねぐらは、こちらもずっと
+	　探していたのだぞ。
+	　だが、やつは尻尾を出さなかった――」
+
+@@message{"voiceFile":"gardelli_0054.mp3","target":"message","faceFile":"37_fa_gardelli_0_0_1_1_0.png","label":"ガルデルリ"}
+	「おまえはどうやってそれを突き止めた？
+	　その場所が本当にアジトだという確証は？」
+
+@@message{"voiceFile":"norman_0190.mp3","target":"message","faceFile":"22_fa_norman_bad1_0_2_1_0_0_0_0.png","label":"ノーマン"}
+	「デイバンには新聞社がいくつかありますが……」
+
+@@message{"target":"message"}
+	ノーマンは、応接間のテーブルに無造作に置かれてい
+	たいくつもの新聞に嘲罵の視線を向けながら――
+	天気の話でもするように、言った。
+
+@@message{"voiceFile":"norman_0191.mp3","target":"message","faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン"}
+	「その中でもとくに低俗なデイバン・サンライズ紙。
+	　――そこの記事はやけにドッグ・グレイブ寄りでな
+	　おかつ、特ダネを拾うのが他紙よりも早い」
+
+@@message{"voiceFile":"norman_0192.mp3","target":"message","faceFile":"22_fa_norman_bad1_0_2_2_0_0_0_0.png","label":"ノーマン"}
+	「こちらは、そこに目をつけましてね。
+	　サンライズ紙のデスクを事情聴取したところ――」
+
+@@message{"voiceFile":"bondone_0123.mp3","target":"message","faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ"}
+	「ふん、別件逮捕、か。貴様らのやりそうなことだ」
+
+@@message{"voiceFile":"norman_0193.mp3","target":"message","faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン"}
+	「その記者と取引しまして、ね。
+	　ドッグ・グレイブ幹部との癒着を自白しまして」
+
+@@message{"voiceFile":"norman_0194.mp3","target":"message","faceFile":"22_fa_norman_bad1_0_2_2_0_0_0_0.png","label":"ノーマン"}
+	「ドッグ・グレイブ幹部が、どうやらこの街の港を根
+	　城にしているらしい、というところまで聞き出して、
+	　あとはこちらで調べ上げました――」
+
+//;SE:紙を取り出す
+
+@@se{"ambient":false,"volume":1,"file":"SE_A6_17468.mp3","playCount":0,"id":"kami1"}
+@@soundfade{"volume":0,"target":"kami1","time":750}
+	そう言ってノーマンは、スーツの上着の隠しから折り
+	たたんであった青焼きの複写紙を取り出した。
+	広げられたそこには……どこかの港の地図と、記入。
+
+@@message{"voiceFile":"norman_0195.mp3","target":"message","faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン"}
+	「その港にある新規の印刷会社の設立日がちょうどギャ
+	　ングどもが活動を始めた時期と一致します。
+	　しかも……」
+
+@@message{"voiceFile":"norman_0196.mp3","target":"message","faceFile":"22_fa_norman_bad1_0_2_2_0_0_0_0.png","label":"ノーマン"}
+	「この不景気に、その会社は登録税を現金で即納して
+	　いる――港の廃倉庫を事業所にするような会社が、です。
+	　いわゆる、身奇麗すぎて臭い」
+
+@@message{"voiceFile":"norman_0197.mp3","target":"message","faceFile":"22_fa_norman_bad1_0_3_0_0_0_0_0.png","label":"ノーマン"}
+	「いかがです？
+	　これでもまだ、こちらからの提案に魅力を感じては
+	　いただけませんか？」
+
+@@message{"voiceFile":"norman_0198.mp3","target":"message","faceFile":"22_fa_norman_bad1_0_2_5_0_0_0_0.png","label":"ノーマン"}
+	「とはいえ――ビジネスの相手は、ほかにもおります
+	　ので」
+
+@@message{"target":"message"}
+	もう、侮蔑と嘲笑の色を隠そうともしていないその男
+	の顔と声に……
+	ドン・ボンドーネはひび割れた岩のような表情で、だが。
+
+@@message{"voiceFile":"bondone_0124.mp3","target":"message","faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ"}
+	「……貴様の望みは、なんだ」
+
+@@message{"voiceFile":"norman_0199.mp3","target":"message","faceFile":"22_fa_norman_bad1_0_2_2_1_0_0_0.png","label":"ノーマン"}
+	「――たいしたことではありませんよ。
+	　私の望みはただ一つ。
+	　ジャンカルロの、死。それだけです」
+
+@@message{"target":"message"}
+	吐き捨てるように言った言葉に、ドン・ボンドーネの
+	沈黙が――だが同意の無言が返される。
+
+@@message{"voiceFile":"norman_0200.mp3","target":"message","faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン"}
+	「捜査局は、ここデイバンではほとんど手駒を動員で
+	　きないですし、御存知の通りデイバン市警と我々は
+	　犬猿の仲だ――」
+
+@@message{"voiceFile":"norman_0201.mp3","target":"message","faceFile":"22_fa_norman_bad1_0_3_0_0_0_0_0.png","label":"ノーマン"}
+	「だが、あなたなら……イタリア系の大物ならば、市
+	　警に圧力をかけて動員させることも可能なはずです、
+	　ギャングのアジト摘発のためにね」
+
+@@message{"voiceFile":"norman_0202.mp3","target":"message","faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン"}
+	「バックス署長は懲戒寸前で、下手をすれば自分が刑
+	　務所の地獄行きだ。
+	　星をあげられるならなんでもするはずですよ」
+
+@@message{"voiceFile":"norman_0203.mp3","target":"message","faceFile":"22_fa_norman_bad1_0_3_2_0_0_0_0.png","label":"ノーマン"}
+	「共通の敵ジャンカルロの抹殺。
+	　そして、あなたの御令孫の……
+	　脱獄事件の容疑を白紙に――――いかがですか？」
+
+@@message{"target":"message"}
+	再び、ドン・ボンドーネの沈黙。
+	その大物の顔と、無礼な捜査局員の顔を交互に見てい
+	たガルデルリ――
+
+@@message{"target":"message"}
+	そのガルデルリの目が、応接間の窓の外に見える明る
+	い庭園に向き、そして……
+	幽霊でも見たかのように、その顔がこわばった。
+
+@@message{"voiceFile":"gardelli_0055.mp3","target":"message","faceFile":"37_fa_gardelli_0_0_3_0_1.png","label":"ガルデルリ"}
+	「……。ドン・ボンドーネ。
+	　御令孫が、庭から……こちらを、その――」
+
+@@message{"target":"message"}
+	この声に、ドン・ボンドーネもチラと顔を動かして窓
+	の外を見る。そこには……
+
+@@message{"target":"message"}
+	木立の影から、ガラス越しにこちらを見ている青年の
+	姿が、黒い何かの旗のようなジュリオの姿が映る。
+
+@@message{"voiceFile":"bondone_0125.mp3","target":"message","faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ"}
+	「……捨て置け。
+	　庭に出ることは、許可している。
+	　それより……」
+
+@@message{"voiceFile":"bondone_0126.mp3","target":"message","faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ"}
+	「エインズワースとか言ったな、捜査局員」
+
+@@message{"voiceFile":"bondone_0127.mp3","target":"message","faceFile":"36_fa_bondone_0_1_0_0_0.png","label":"ボンドーネ"}
+	「よかろう、デイバン市警に圧力をかけてやる。
+	　あの野良犬を逃さぬよう……その現場に、わしの手
+	　駒を送って、包囲もしてやる――」
+
+@@message{"voiceFile":"bondone_0128.mp3","target":"message","faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ"}
+	「その港と、アジトの場所を言え。
+	　それで取引成立だ」
+
+@@se{"ambient":false,"volume":1,"file":"SE_Apparel_0006.mp3","playCount":0,"id":"sasidasu1"}
+@@soundfade{"volume":0,"target":"sasidasu1","time":1500}
+	ノーマンは……
+	指に手挟んでいた青焼きの複写紙を、すいと目の前の
+	老人に差し出した。
+
+@@message{"target":"message"}
+	その紙は、目で合図されたガルデルリが受け取り――
+	そして開かれた紙に、彼らの視線が落ちた。
+	その複写紙に印字されていたのは……
+
+@@message{"target":"message"}
+	――ロックフォート港北の、倉庫街の一角。
+
+@@message{"voiceFile":"norman_0204.mp3","target":"message","faceFile":"22_fa_norman_bad1_0_2_0_0_0_0_0.png","label":"ノーマン"}
+	「デイバン市警が動くときには、こちらも捜査員を引
+	　き連れて現場に向かわせてもらいますよ。
+	　今回の捜査を指揮するのは――捜査局の、私です」
+
+@@message{"voiceFile":"norman_0205.mp3","target":"message","faceFile":"22_fa_norman_bad1_0_2_2_1_0_0_0.png","label":"ノーマン"}
+	「クライド一味やデリンジャー、マフィアどもよりも
+	　はるかに狡猾で卑怯なギャング、悪の先導者……
+	　ジャンカルロを仕留めるのは、この私だ」
+
+@@message{"voiceFile":"gardelli_0056.mp3","target":"message","faceFile":"37_fa_gardelli_0_0_1_0_0.png","label":"ガルデルリ"}
+	「……電気椅子に送らずに、その場で殺す気か。
+	　ふん、あのギャングめにどれだけ後ろ暗いところを
+	　握られておるのやら。必死だな」
+
+@@message{"voiceFile":"bondone_0129.mp3","target":"message","faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ"}
+	「……もういい、さがれ。
+	　デイバン市警は、すぐにでも動かす。
+	　おまえも、復讐の用意をしておくがいい」
+
+@@message{"voiceFile":"norman_0206.mp3","target":"message","faceFile":"22_fa_norman_bad1_0_3_0_0_0_0_0.png","label":"ノーマン"}
+	「そいつはどうも。
+	　……では――お互いの人生の癌を取り除ける、それ
+	　を祈っていますよ。ドン・ボンドーネ」
+
+//;SE:扉開かれる　閉まる
+
+@@se{"ambient":false,"volume":1,"file":"SE_ld1_00354.mp3","playCount":0,"id":"door1"}
+@@soundfade{"volume":0,"target":"door1","time":1500}
+	黒服の私兵に連れられて、捜査局員が行ってしまう。
+	――静かで、重い。だが、どす黒い血の色と臭いが
+	する予兆が充満してきている部屋の中で――
+
+@@message{"voiceFile":"bondone_0130.mp3","target":"message","faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ"}
+	「……なるほどな。港の倉庫だったか。
+	　ガルデルリ、市警に連絡してやれ」
+
+@@message{"voiceFile":"bondone_0131.mp3","target":"message","faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ"}
+	「――ガルデルリ、うちの私兵と、おまえたち役員会
+	　が動員できる、ありったけの兵隊を……だせ」
+
+@@message{"voiceFile":"bondone_0132.mp3","target":"message","faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ"}
+	「その場にいるジャンカルロを殺すのは当然……
+	　もし、アレッサンドロもいた場合は――
+	　わかっているな？　死人に口なしだ」
+
+@@message{"voiceFile":"gardelli_0057.mp3","target":"message","faceFile":"37_fa_gardelli_0_0_0_0_1.png","label":"ガルデルリ"}
+	「……！　わ、わかりました。
+	　あの男が生きて戻ったら……
+	　裏切り者になるのは、我々ですからね――」
+
+@@message{"voiceFile":"gardelli_0058.mp3","target":"message","faceFile":"37_fa_gardelli_0_0_2_0_1.png","label":"ガルデルリ"}
+	「もう二度と、薔薇の粛清のようなことは……
+	　……な……！？」
+
+@@message{"target":"message"}
+	何気なく、窓の外を見たガルデルリの顔が。
+	再び、ジュリオの姿を見たガルデルリの目と顔が、幽
+	霊どころか死神を見たときのようにこわばった。
+
+@@image{"flipX":false,"y":-14,"file":"BG03_41_01.png","target":"back"}
+@@image{"flipX":false,"y":-14,"file":"05_st_giulio_white_001.png","target":"image1"}
+@@image{"flipX":false,"y":-14,"file":"vignette_01.png","target":"EFF1"}
+@@image{"flipX":false,"y":-14,"file":"vignette_01.png","target":"EFF2"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+	その窓には……
+	いつの間に動いたのか、この屋敷の跡取りの青年が。
+	ジュリオが身を寄せるようにして立ち……
+
+@@message{"target":"message"}
+	無言で――そういう影か、何かの黒いシミのようにガ
+	ラス窓のすぐ前に、立ち……
+	そして、彼の祖父の姿をじっと、その目で。
+
+@@message{"target":"message"}
+	何の感情も映していない、夜の井戸の底か、濡れたガ
+	ラス玉のような目を……
+	瞬きすらせずに、部屋の中に向けていた。
+
+@@image{"flipX":false,"y":-14,"file":"BG03_39_01.png","target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"voiceFile":"gardelli_0059.mp3","target":"message","faceFile":"37_fa_gardelli_0_0_0_0_1.png","label":"ガルデルリ"}
+	「……その、御令孫を部屋に下げさせますか……？」
+
+@@message{"voiceFile":"bondone_0133.mp3","target":"message","faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ"}
+	「……ふん。あやつは、勘がいいからな。
+	　あの野良犬の話をしているのに気づいて寄ってきた、
+	　それだけだ――」
+
+@@message{"voiceFile":"bondone_0134.mp3","target":"message","faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ"}
+	「安心しろ。
+	　この部屋の窓は、二重の防音になっておる。
+	　だが……あやつは唇を読む――」
+
+@@se{"ambient":false,"volume":1,"file":"SE_LF_0010.mp3","playCount":0,"id":"ugoku1"}
+@@soundfade{"volume":0,"target":"ugoku1","time":1500}
+	ドン・ボンドーネは小さく手を動かし、ガルデルリを
+	動かし――ジュリオに背を向けた自分で、その彼の視
+	線をさえぎる場所にガルデルリを動かす。
+
+@@message{"voiceFile":"bondone_0135.mp3","target":"message","faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ"}
+	「……まかせたぞ。
+	　これが、我々の――誇りあるコーサ・ノストラの、
+	　我らの歴史が生き残るか否かの決戦と知れ」
+
+@@message{"voiceFile":"bondone_0136.mp3","target":"message","faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ"}
+	「……あの忌まわしい親子を……地獄に叩き落とせ」
+
+@@message{"target":"message"}
+	重苦しく吐き捨てたドン・ボンドーネに、ガルデルリ
+	は深々とお辞儀をし――
+	そして、窓の外の青年にぞっとしたような目を向け、
+
+//;SE:ドア開く　立ち去る　閉じるドア
+
+@@se{"ambient":false,"volume":1,"file":"SE_ld1_00354.mp3","playCount":0,"id":"door2"}
+@@soundfade{"volume":0,"target":"door2","time":1500}
+	ガルデルリは、足早に部屋を出てゆく。
+	ひとり、残ったドン・ボンドーネは――
+	苦い、そしてここで初めて見せる顔を……
+
+@@message{"voiceFile":"bondone_0137.mp3","target":"message","faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ"}
+	「……。ばか、め…………」
+
+@@message{"target":"message"}
+	弱った老人のような目を、窓の外にいる青年に。
+	ガラスに手を触れるようにして立っている彼の孫、ジュ
+	リオに向けて、そしてつぶやき……
+
+@@se{"ambient":false,"volume":1,"file":"SE_ld1_00354.mp3","playCount":0,"id":"door3"}
+@@soundfade{"volume":0,"target":"door3","time":1500}
+@@soundfade{"time":1500,"volume":0}
+	ドン・ボンドーネも、黒服の私兵を引き連れて応接間
+	をあとにする。
+	無人になったその部屋、そのガラス窓の前で――
+
+// →[divan20_02giulio:]
+@@sestop{}
+// END

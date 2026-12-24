@@ -1,0 +1,328 @@
+//シーンID[ divan05_05doppio02 ]
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1500}
+@@message{"faceFile":"","label":"シカゴマフィア36","voiceFile":"","target":"message"}
+	「……！？　な、なんだ、止まったぞ……？」
+
+@@message{"faceFile":"","label":"シカゴマフィア35","voiceFile":"","target":"message"}
+	「や……野郎……！　逃げやがった、か――」
+
+@@message{"target":"message"}
+	突然。一瞬で――
+	鋼鉄と炎、弾丸の嵐が……急に、ふっと消えた。
+	マフィアたちは、血走った目でお互いを、見……
+
+@@message{"target":"message"}
+	おそるおそる、隠れていた場所から外の世界を見る。
+	この銃撃で、塞がれた道路でクラクションを鳴らして
+	いた車は、運転手たちは車を捨てて逃げ……
+
+@@message{"target":"message"}
+	夜のストリートには、遠くの喧騒が響くだけの、
+	不気味なほどの静けさが……満ちていた。
+	マフィアの一人が毒づきながら立ち上がり、
+
+@@image{"file":"BG03_29_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"gradation_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"tatsu1","volume":1,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":10,"type":"shake","time":250,"x":10}
+@@soundfade{"time":1500,"volume":0,"target":"tatsu1"}
+@@message{"faceFile":"","label":"シカゴマフィア37","voiceFile":"","target":"message"}
+	「くそったれがああ！　クソギャングども！
+	　おい！　追いかけてあいつらを皆殺しだ！」
+
+@@message{"faceFile":"","label":"シカゴマフィア36","voiceFile":"","target":"message"}
+	「ま、まてよ……！　あぶねえ、動くと――」
+
+@@message{"target":"message"}
+	その男たちの目に――
+	銃撃で無残な破孔にされた店のウィンドウ、その真っ
+	黒な穴から……
+
+@@message{"faceFile":"","label":"シカゴマフィア35","voiceFile":"","target":"message"}
+	「な……！」
+
+//;SE:ピンを抜く（カチッ）　燃える導火線
+
+@@se{"playCount":0,"ambient":false,"id":"pin1","volume":1,"file":"SE_S121-0612.mp3"}
+@@colorflush{"color":3338665983,"time":100,"postTime":150,"preTime":50}
+@@soundfade{"time":1500,"volume":0,"target":"pin1"}
+	真っ黒な誰かの手の影が、オレンジほどの大きさの何
+	かを、店の中に投げ込んだのが、見えた。
+	それは――レバーがはじけ飛び、信管が燃え……
+
+//;SE:木の床の上　落ちて転がる手榴弾　燃える導火線
+
+@@se{"playCount":0,"ambient":false,"id":"korogaru1","volume":0.5,"file":"SE_B3_01039.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+@@image{"file":"BG03_29_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"gradation_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"doukasen1","volume":1,"file":"SE_Weapon_0048.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"korogaru1"}
+	それは。通称パイナップル。軍用の手榴弾だった。
+
+@@message{"faceFile":"","label":"シカゴマフィア35","voiceFile":"","target":"message"}
+	「う！　うぁあああ！！」
+
+@@soundfade{"time":500,"volume":0,"target":"doukasen1"}
+//;SE演出　手榴弾爆発（短く鋭い　バン！と金属的）
+
+@@se{"playCount":0,"ambient":false,"id":"bomb1","volume":1,"file":"SE_RBSE_0219.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"beamcanon.png"}
+@@se{"playCount":0,"ambient":false,"id":"bomb2","volume":0.5,"file":"SE_RBSE_0217.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"beamcanon.png"}
+@@se{"playCount":0,"ambient":true,"id":"fire1","volume":1,"file":"SE_Ambient_0025.mp3"}
+@@image{"file":"BG03_29_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@sound{"volume":1,"file":"BGM_bad08.mp3"}
+	店の中で爆発した手榴弾は――
+	その爆発の衝撃と、飛び散らせた鉄片でカフェの店内
+	を巻き込んだ人体ごと引き裂いて震わせる。
+
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@message{"faceFile":"","label":"シカゴマフィア37","voiceFile":"","target":"message"}
+	「ひ、ひぎゃあああ！」
+
+@@message{"faceFile":"","label":"シカゴマフィア36","voiceFile":"","target":"message"}
+	「あぐ、あ、あ……！」
+
+@@soundfade{"time":500,"volume":0,"target":"bomb1"}
+@@soundfade{"time":500,"volume":0,"target":"bomb2"}
+	即死した男、破片で身体をえぐられ悲鳴を上げる男。
+	爆発で鼓膜をやられてのたうち回る男。
+	その無残な爆発の痕――さらに、そこへ……
+
+//;演出SE　火が飛んでくる　瞬発導火線　シュバアア！　
+@@se{"playCount":0,"ambient":false,"id":"doukasen2","volume":1,"file":"SE_Weapon_0048.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@wait{"force":false,"time":100}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"","label":"シカゴマフィア38","voiceFile":"","target":"message"}
+	「くそっ！！　どこだああ！　チンピラがあ！
+	　……あ、あ！？」
+
+//;演出SE　手榴弾爆発　火炎成分強め
+//;※　画面演出？　この辺から店内火災風味？
+//;※　SE演出　火が燃えている音が続く、あるいは適度に再生
+@@soundfade{"time":500,"volume":0,"target":"doukasen2"}
+@@se{"playCount":0,"ambient":false,"id":"bomb3","volume":1,"file":"SE_RBSE_0207.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"moonmask_inv.png"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@image{"file":"BG03_29_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@message{"faceFile":"","label":"シカゴマフィア38","voiceFile":"","target":"message"}
+	「ぎ、ギ！？　ギャアアーーーッ」
+
+@@soundfade{"time":2000,"volume":0,"target":"bomb3"}
+	第二波の手榴弾が、店内と、男たちの上に炎の雨を
+	飛び散らせた。
+	強撚性の白燐を撒き散らす、焼夷手榴弾。
+
+@@message{"target":"message"}
+	その猛毒の火に数人の男が焼かれ、血の凍るような絶
+	叫を上げて転がり……店の中に火の手を撒き散らす。
+	一瞬で、この場の地獄に火炎が上書きされる。
+
+@@message{"faceFile":"","label":"シカゴマフィア36","voiceFile":"","target":"message"}
+	「く……くそがああ！！
+	　火っ、火を消せ！　丸焦げになっちまう！」
+
+@@message{"faceFile":"","label":"シカゴマフィア39","voiceFile":"","target":"message"}
+	「馬鹿野郎、それより……！　くる、来るぞ！」
+
+@@message{"target":"message"}
+	だが、まだ無傷で銃を持っていた十数人の男たちは、
+	目を刺す爆煙の中で怒声を上げ、手にした銃口を血走っ
+	た視線とともにさまよわせる。
+
+@@soundfade{"time":1000,"volume":0.5,"target":"fire1"}
+@@se{"playCount":0,"ambient":false,"id":"ugoku1","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG03_29_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+	その爆煙の向こうで――
+	不意に、真っ黒い大きな影が……動いた。
+	それは、黒い旋風のように走って――そして。
+
+@@soundfade{"time":500,"volume":0,"target":"ugoku1"}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_6_0_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0211.mp3","target":"message"}
+	「……突撃ィ！！」
+
+@@message{"target":"message"}
+	煙の中で、魔神のように大きな黒い影が吼えた。
+	その黒い影は、引き連れた真っ黒い影たちとともに店
+	の中になだれ込んで、そして――
+
+//;SE:スコップ殴り（鈍い刃で撲殺＆斬殺　痛そう）
+@@se{"playCount":0,"ambient":false,"id":"gatsun1","volume":1,"file":"SE_Action_0007.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"goki1","volume":1,"file":"SE_ld1_00261.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"","label":"シカゴマフィア36","voiceFile":"","target":"message"}
+	「ぐブッ！！」
+
+@@soundfade{"time":500,"volume":0,"target":"gatsun1"}
+@@soundfade{"time":500,"volume":0,"target":"goki1"}
+	マフィアの一人が、バットで打たれたボールのように
+	吹っ飛んで……カウンターのガラス片を巻き込んでど
+	こかに消える。
+
+@@message{"target":"message"}
+	その男が立っていた場所には……
+	どす黒い鮮血と脳漿でぎらりと濡れたスコップの刃が、
+	それを握った、魔神のような巨体が――
+
+@@message{"target":"message"}
+	浸透部隊のリーダー、元兵士たちの隊長。
+	リッカルドの長躯と、石にヒビが入ったような
+	無表情な目と顔が、あった。
+
+@@message{"faceFile":"","label":"シカゴマフィア39","voiceFile":"","target":"message"}
+	「て、てめえらあああ！」
+
+@@message{"faceFile":"","label":"シカゴマフィア40","voiceFile":"","target":"message"}
+	「犬のクソどもがああ！　やっちま……」
+
+@@message{"target":"message"}
+	ピストルをリッカルドに向けたヤクザが叫び――
+	だが、その指が引き金を引く前に。
+	リッカルドの身体が、右腕がぐるん、と動く。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"global":false,"parameter":{"StandardPlay":"=1"}}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__divan05_05doppio02_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+
+@@soundfade{"time":500,"volume":0,"target":"furu2"}
+@@se{"playCount":0,"ambient":false,"id":"gatsun4","volume":1,"file":"SE_Action_0007.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"goki4","volume":1,"file":"SE_ld1_00261.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG03_29_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"シカゴマフィア43","voiceFile":"","target":"message"}
+	「ひっ……！　ひあああ……！
+	　にげ……にげろおお……！」
+
+@@message{"target":"message"}
+	混戦は、ほんの数十秒で一方的な虐殺に変わる。
+	その血と、火焔の惨劇の中から……
+	命からがら、数人のヤクザが這うように逃げ出すが。
+
+//;SE:走る男立ち
+
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep2","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@soundfade{"time":2000,"volume":0,"target":"FukusuStep2"}
+	その男たちは、店の裏口の方へとお互いを押しのける
+	ようにして走り……
+	だが細い通路で団子になったところへ背後から、
+
+//;SE:ピストル連射　５発ほど
+@@se{"playCount":0,"ambient":false,"id":"Pistol4","volume":1,"file":"SE_Weapon_0033.mp3"}
+@@colorflush{"color":3271557119,"time":100,"postTime":100,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"Pistol5","volume":1,"file":"SE_Weapon_0033.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical03_blood.png"}
+@@se{"playCount":0,"ambient":false,"id":"Pistol6","volume":1,"file":"SE_Weapon_0033.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Pistol7","volume":1,"file":"SE_Weapon_0033.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"Pistol4"}
+@@image{"file":"BG03_29_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"Pistol5"}
+@@soundfade{"time":500,"volume":0,"target":"Pistol6"}
+@@soundfade{"time":500,"volume":0,"target":"Pistol7"}
+@@message{"faceFile":"","label":"元兵士３","voiceFile":"","target":"message"}
+	「……どうだ、撤退は難しいだろ。チンピラども。
+	　リトル・ジョージ、こっちは――
+	　片付いたぜ」
+
+@@message{"faceFile":"","label":"元兵士４","voiceFile":"","target":"message"}
+	「浸透班、被害……なし！
+	　ハハッ、ドイツの小僧どもに比べたら。
+	　こんなんでカネもらっていいのかよ、ハハァ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_1_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0214.mp3","target":"message"}
+	「――撤収するぞ。
+	　射撃班に合図をしてくれ、行こう」
+
+@@se{"playCount":0,"ambient":false,"id":"fuku1","volume":1,"file":"SE_LF_0010.mp3"}
+	リッカルドは、血と臓物の悪臭、そこに硝煙が絡んだ
+	惨劇の舞台をサッと見、生き残りがないのを確認。
+	そして死体の服でスコップの汚れを拭う。
+
+@@soundfade{"time":500,"volume":0,"target":"fuku1"}
+	その周囲では……
+
+@@soundfade{"time":1000,"volume":0.7,"target":"fire"}
+@@soundfade{"time":1000,"volume":0.7,"target":"fire2"}
+//;SE:火災のSEなど
+
+@@message{"target":"message"}
+	投げ込まれた焼夷手榴弾の火が、店内の可燃物、そし
+	て死体に燃え移って――
+	店の中は赤黒い炎で熱く、焦がされていたが……
+
+@@message{"target":"message"}
+	元兵士の男たちは、その火を全く気にもしていない。
+	この程度では窒息しないと、全体に火が回って火災に
+	なるには、まだ時間がかかるとわかっている様子だった。
+
+@@message{"target":"message"}
+	死体のスーツを焦がしている火を、馴染みのジタンに
+	移していた元兵士が――
+	店の外からの発光信号に目を細め、言った。
+
+@@message{"faceFile":"","label":"元兵士４","voiceFile":"","target":"message"}
+	「……射撃班、応答。
+	　行こうぜ、リック」
+
+@@image{"file":"08_st_riccardo_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_2_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0215.mp3","target":"message"}
+	「……ああ。――……ふ、ハハハ」
+
+@@message{"target":"message"}
+	乾いた笑いを漏らしたリッカルドに、仲間の目が動く。
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_1_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0216.mp3","target":"message"}
+	「なんでもない。……やっぱり、と思ってな。
+	　１４年、経っても――
+	　同じだったな、あのころと……同じだ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_4_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0217.mp3","target":"message"}
+	「身体が忘れないもんだな、こういうのは――」
+
+@@soundfade{"time":1000,"volume":0,"target":"fire"}
+@@soundfade{"time":1000,"volume":0,"target":"fire2"}
+//;フェードアウト
+// →[divan05_05doppio03:]
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@sestop{}
+@@wait{"force":false,"time":250}
+// END

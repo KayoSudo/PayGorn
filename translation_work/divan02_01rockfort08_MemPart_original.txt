@@ -1,0 +1,175 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽bad_ev046
+//;↓このシーンから、演説風モードでおねがいいたします
+@@image{"file":"bad_ev046_divan02_01rockfort08.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@sound{"volume":1,"file":"BGM_bad08.mp3"}
+@@message{"label":"ジャン","voiceFile":"gian_1381.mp3","target":"message"}
+	「――ブォンジョルノ、シニョーレ、シニョーラ！
+	　ちょっと騒がせるぜ、デイバンの旦那がた。
+	　なあ、あんたら……」
+
+@@message{"label":"ジャン","voiceFile":"gian_1382.mp3","target":"message"}
+	「いま、どんな気分だ？
+	　よそ者のヤクザ風情に、好き放題やられてよぉ！」
+
+@@message{"target":"message"}
+	俺の声に、吠えたそのイタリア語と英語のミックスに
+	遠巻きにしていた連中の輪が……
+	かすかに、ざわっと動くのが見えた。
+
+@@message{"target":"message"}
+	俺は続ける。
+
+@@message{"label":"ジャン","voiceFile":"gian_1383.mp3","target":"message"}
+	「クソみたいなチンピラの前でうつむいて歩くのはど
+	　んな気分だ？　そいつらに汗水たらして稼いだ銭を
+	　むしられてツバ吐かれるのは、どんな気分だ？」
+
+@@message{"faceFile":"","label":"群衆","voiceFile":"","target":"message"}
+	「――…………」
+
+//;SE:ざわざわ　ざわめき　少し不穏にボリュームチョイあげ
+@@se{"playCount":0,"ambient":true,"id":"zawa","volume":0,"file":"SE_Ambient_0012.mp3"}
+@@soundfade{"time":1000,"volume":0.6,"target":"zawa"}
+@@message{"label":"ジャン","voiceFile":"gian_1384.mp3","target":"message"}
+	「まあ、あんたらがしょぼくれてるのは仕方ねえ。
+	　――だがな。
+	　あんたらの親父は、おふくろさんはどうだった？」
+
+@@message{"label":"ジャン","voiceFile":"gian_1385.mp3","target":"message"}
+	「あんたらの爺さんは、どうだった！？
+	　ヤクザ相手にうつむいてかつあげされてたのか？
+	　――違うだろ？　違うよなあ」
+
+//;SE:ざわざわ　罵声がまじりだす
+@@message{"label":"ジャン","voiceFile":"gian_1386.mp3","target":"message"}
+	「俺の知っているデイバンは――
+	　もっと誇り高くて、歴史があって、鼻っ柱の折れね
+	　えタフな街だったはずだぜ。なあ、なあ。なあ？」
+
+@@message{"faceFile":"","label":"群衆","voiceFile":"","target":"message"}
+	「…………！」
+
+@@se{"playCount":0,"ambient":false,"id":"bato","volume":0.45,"file":"SE_Ambient_0087.mp3"}
+	――最初は、幽霊みたいに黙りこくってた連中が。
+	次第に……ざわつきはじめる。
+	俺に罵声も飛び始めた。……よし。
+
+@@message{"label":"ジャン","voiceFile":"gian_1387.mp3","target":"message"}
+	「おっと、最初に言っておけばよかったナァ。
+	　俺は――ジャンカルロだ！
+	　この街を、デイバンを叩き潰しに来たぜ……！」
+
+//;SE:ざわめきボリュームアップ
+
+@@message{"target":"message"}
+	俺はそこまで吠えてから――
+	一呼吸、考えた。
+	この街で手下を集めるなら俺たちの組織が……
+
+@@message{"target":"message"}
+	ロックウェルのＧＤだと――不都合だった。
+	それだと俺も、よそ者ヤクザだ。
+	俺はぐるり、集まった連中を見ながら……
+
+@@message{"label":"バクシー","voiceFile":"baxy_0989.mp3","target":"message"}
+	「……ん？」
+
+@@message{"target":"message"}
+	このステージの脇で、やる気なく鼻をほじっていたバ
+	クシーに俺の目がとまる。
+
+@@message{"target":"message"}
+	――鏡を見ながら入れて、順序を間違えた刺青……
+	ＤＧ。
+
+@@message{"target":"message"}
+	俺は、次の一呼吸で全てを決めていた。
+
+@@message{"label":"ジャン","voiceFile":"gian_1388.mp3","target":"message"}
+	「俺たちは――ドッグ・グレイブ……！！
+	　犬の墓団の、ジャンカルロだ！！
+	　バッドドッグ・ジャンカルロ、覚えておけ！」
+
+@@message{"label":"バクシー","voiceFile":"baxy_0990.mp3","target":"message"}
+	「おー。新チーム結成、まじかー」
+
+@@message{"label":"ジャン","voiceFile":"gian_1389.mp3","target":"message"}
+	「俺たちは、このデイバンを叩き潰す……！
+	　街の裏っ側であんたらの血ィ吸って日和ってる、マ
+	　フィアとよそ者ヤクザも一緒になァ！！」
+
+@@message{"target":"message"}
+	俺がそこまで吠えて、一拍おくと――
+	集まっていた連中の輪が、石をどかされた虫みたいに
+	ざわついて、そして怒声と叫びが上がりだす。
+
+@@message{"target":"message"}
+	その中から、ヤケクソな罵声が俺に飛んで来る。
+
+@@message{"faceFile":"","label":"失業者１","voiceFile":"","target":"message"}
+	「あ、あんた……！　さっきから――
+	　できんのかよ、そんな……」
+
+@@message{"label":"ジャン","voiceFile":"gian_1390.mp3","target":"message"}
+	「ああ、出来るさ。カンタンだ。
+	　――なんなら……
+	　お前もいっちょ乗るか、稼がせてやるぜ？」
+
+@@message{"faceFile":"","label":"失業者１","voiceFile":"","target":"message"}
+	「ひっ……」
+
+@@message{"label":"ジャン","voiceFile":"gian_1391.mp3","target":"message"}
+	「どうした？　どうしたどうした？
+	　稼ぎてえやつは？　命をタマに稼ぎたいやつは！？」
+
+@@message{"label":"ジャン","voiceFile":"gian_1392.mp3","target":"message"}
+	「俺たちの仲間になりたいやつは！？
+	　俺たちと一緒にクソヤクザ潰してデイバン川に叩き
+	　込んで、ザリガニの餌にしてえやつは！？」
+
+@@message{"label":"ジャン","voiceFile":"gian_1393.mp3","target":"message"}
+	「紋付きの威張り腐ったヤクザどもを叩き潰して――
+	　そいつらに変わって男になりてえヤツらは？
+	　死ぬ前に一稼ぎしたいクズは？　いねえのか？」
+
+@@soundfade{"time":1000,"volume":0,"target":"bato"}
+@@soundfade{"time":1000,"volume":1,"target":"zawa"}
+//;SE:群衆ざわめき　ヒートアップ
+
+@@se{"playCount":0,"ambient":false,"id":"bato2","volume":0.8,"file":"SE_Ambient_0087.mp3"}
+	だいぶ、騒ぎがヒートアップしてきた。
+	――煽れば、まだ乗ってくる。
+	デイバンのキンタマは完全に萎びてねえ、か。
+
+@@soundfade{"time":1000,"volume":0,"target":"bato2"}
+@@soundfade{"time":1000,"volume":0,"target":"zawa"}
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

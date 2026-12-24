@@ -1,0 +1,13 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"divan14_01dream"},"global":false}
+// ▼ラッキー値変動
+@@params{"randomFlg":false,"parameter":{"LuckyPoint":"+10"},"global":false}
+@@call{"clearAfter":false,"id":"__LuckyProcess"}
+// ▼▼[divan14_01dream]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__divan14_01dream"}
+// ▽選択肢
+@@select{}
+@@selectlabel{"label":"バクシーは……","call":"__divan14_02baksi01_CTRL"}
+@@selectlabel{"label":"砂漠でひとりきり、か……","call":"__divan14_01dream_a_desert_CTRL"}
+@@endselect

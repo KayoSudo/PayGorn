@@ -1,0 +1,180 @@
+//シーンID[ divan99_01rockwellend01 ]
+@@sound{"volume":1,"file":"BGM_bad17.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Wind","volume":0,"file":"SE_wind_1.mp3"}
+@@soundfade{"time":3000,"volume":0.3,"target":"Wind"}
+@@image{"file":"BG50_01_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;■ジャンとバクシーがデイバンを脱出するシーン。
+//;脱出前にジャンを仕留めようとするＣＲ５幹部たち
+//;ジュリオは遠距離からジャンを照準する――
+//;■ジュリオが撃てないまま、ジャンとバクシー脱出
+//;演出　二人、笑いながら
+//;SE:風の音　弱め
+//;画面　遠距離、足跡を連ねて進んでいるジャンとバクシー
+//;↓最初は規則正しく、抑えた呼吸
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snipe00_tgt.png","y":-280,"flipX":false,"target":"snipe_tgt"}
+@@image{"file":"snipe01_atm.png","y":-14,"flipX":false,"target":"snipe_atm"}
+@@image{"file":"snipe02_sight.png","y":-120,"flipX":false,"target":"snipe_sight"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_2_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0373.mp3","target":"message"}
+	「……フ……スー……　スー……ハァ…………」
+
+//;演出　ジャンさんの首筋にピッタリ合う
+//;↓息を止め、狙いを定める
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_2_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0374.mp3","target":"message"}
+	「……ス……　フッ…………」
+
+//;画面、しばらくそこで停め　撃ったら必中の照準
+//;↓呼吸が乱れ始めるジュリオ、画面、照準もわずかにブレる
+@@effect{"wait":false,"patterns":[{"pattern":"path","easeType":"easeIn","time":1500,"params":{"to":{"$y":60,"$x":80},"cp":{"$y":[24],"$x":[32]}},"ease":"Cubic"},{"pattern":"path","easeType":"easeOut","time":3000,"params":{"to":{"$y":-60,"$x":-80},"cp":{"$y":[-24],"$x":[-32]}},"ease":"Cubic"},{"pattern":"path","easeType":"easeIn","time":1500,"params":{"to":{"$y":20,"$x":20},"cp":{"$y":[8],"$x":[12]}},"ease":"Cubic"},{"pattern":"path","easeType":"easeOut","time":1500,"params":{"to":{"$y":-40,"$x":-40},"cp":{"$y":[-16],"$x":[-24]}},"ease":"Cubic"},{"pattern":"path","easeType":"easeIn","time":3000,"params":{"to":{"$y":40,"$x":60},"cp":{"$y":[16],"$x":[36]}},"ease":"Cubic"},{"pattern":"path","easeType":"easeOut","time":1500,"params":{"to":{"$y":-40,"$x":40},"cp":{"$y":[-16],"$x":[24]}},"ease":"Cubic"},{"pattern":"path","easeType":"easeIn","time":3000,"params":{"to":{"$y":80,"$x":-60},"cp":{"$y":[32],"$x":[-36]}},"ease":"Cubic"},{"pattern":"path","easeType":"easeOut","time":1500,"params":{"to":{"$y":-40,"$x":40},"cp":{"$y":[-16],"$x":[24]}},"ease":"Cubic"},{"pattern":"path","easeType":"easeIn","time":3000,"params":{"to":{"$y":0,"$x":-60},"cp":{"$y":[-4],"$x":[-36]}},"ease":"Cubic"},{"pattern":"path","easeType":"easeOut","time":2000,"params":{"to":{"$y":-20,"$x":0},"cp":{"$y":[-8],"$x":[4]}},"ease":"Cubic"},{"pattern":"path","easeType":"easeIn","time":1500,"params":{"to":{"$y":-60,"$x":-80},"cp":{"$y":[-24],"$x":[-32]}},"ease":"Cubic"},{"pattern":"path","easeType":"easeOut","time":3000,"params":{"to":{"$y":60,"$x":80},"cp":{"$y":[24],"$x":[32]}},"ease":"Cubic"},{"pattern":"path","easeType":"easeIn","time":1500,"params":{"to":{"$y":20,"$x":20},"cp":{"$y":[8],"$x":[12]}},"ease":"Cubic"},{"pattern":"path","easeType":"easeOut","time":1500,"params":{"to":{"$y":-40,"$x":-40},"cp":{"$y":[-16],"$x":[-24]}},"ease":"Cubic"},{"pattern":"path","easeType":"easeIn","time":3000,"params":{"to":{"$y":40,"$x":60},"cp":{"$y":[16],"$x":[36]}},"ease":"Cubic"},{"pattern":"path","easeType":"easeOut","time":1500,"params":{"to":{"$y":-40,"$x":40},"cp":{"$y":[-16],"$x":[24]}},"ease":"Cubic"},{"pattern":"path","easeType":"easeIn","time":3000,"params":{"to":{"$y":80,"$x":-60},"cp":{"$y":[32],"$x":[-36]}},"ease":"Cubic"},{"pattern":"path","easeType":"easeOut","time":1500,"params":{"to":{"$y":-40,"$x":40},"cp":{"$y":[-16],"$x":[24]}},"ease":"Cubic"},{"pattern":"path","easeType":"easeIn","time":3000,"params":{"to":{"$y":0,"$x":-60},"cp":{"$y":[-4],"$x":[-36]}},"ease":"Cubic"},{"pattern":"path","easeType":"easeOut","time":2000,"params":{"to":{"$y":-20,"$x":0},"cp":{"$y":[-8],"$x":[4]}},"ease":"Cubic"}],"id":"UC_Sway_tgt_Path","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"snipe_tgt"}
+@@effect{"wait":false,"patterns":[{"pattern":"move","easeType":"easeIn","time":1500,"params":{"$y":10,"$x":12},"ease":"Cubic"},{"pattern":"move","easeType":"easeOut","time":3000,"params":{"$y":-10,"$x":-12},"ease":"Cubic"},{"pattern":"move","easeType":"easeIn","time":1500,"params":{"$y":2,"$x":2},"ease":"Cubic"},{"pattern":"move","easeType":"easeOut","time":1500,"params":{"$y":-5,"$x":-5},"ease":"Cubic"},{"pattern":"move","easeType":"easeIn","time":3000,"params":{"$y":5,"$x":7},"ease":"Cubic"},{"pattern":"move","easeType":"easeOut","time":1500,"params":{"$y":-5,"$x":5},"ease":"Cubic"},{"pattern":"move","easeType":"easeIn","time":3000,"params":{"$y":10,"$x":-7},"ease":"Cubic"},{"pattern":"move","easeType":"easeOut","time":1500,"params":{"$y":-5,"$x":5},"ease":"Cubic"},{"pattern":"move","easeType":"easeIn","time":3000,"params":{"$y":0,"$x":-7},"ease":"Cubic"},{"pattern":"move","easeType":"easeOut","time":2000,"params":{"$y":-2,"$x":0},"ease":"Cubic"},{"pattern":"move","easeType":"easeIn","time":1500,"params":{"$y":-10,"$x":-12},"ease":"Cubic"},{"pattern":"move","easeType":"easeOut","time":3000,"params":{"$y":10,"$x":12},"ease":"Cubic"},{"pattern":"move","easeType":"easeIn","time":1500,"params":{"$y":2,"$x":2},"ease":"Cubic"},{"pattern":"move","easeType":"easeOut","time":1500,"params":{"$y":-5,"$x":-5},"ease":"Cubic"},{"pattern":"move","easeType":"easeIn","time":3000,"params":{"$y":5,"$x":7},"ease":"Cubic"},{"pattern":"move","easeType":"easeOut","time":1500,"params":{"$y":-5,"$x":5},"ease":"Cubic"},{"pattern":"move","easeType":"easeIn","time":3000,"params":{"$y":10,"$x":-7},"ease":"Cubic"},{"pattern":"move","easeType":"easeOut","time":1500,"params":{"$y":-5,"$x":5},"ease":"Cubic"},{"pattern":"move","easeType":"easeIn","time":3000,"params":{"$y":0,"$x":-7},"ease":"Cubic"},{"pattern":"move","easeType":"easeOut","time":2000,"params":{"$y":-2,"$x":0},"ease":"Cubic"}],"id":"UC_Sway_atm","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"snipe_atm"}
+@@effect{"wait":false,"patterns":[{"pattern":"move","easeType":"easeIn","time":1500,"params":{"$y":20,"$x":25},"ease":"Cubic"},{"pattern":"move","easeType":"easeOut","time":3000,"params":{"$y":-20,"$x":-25},"ease":"Cubic"},{"pattern":"move","easeType":"easeIn","time":1500,"params":{"$y":5,"$x":5},"ease":"Cubic"},{"pattern":"move","easeType":"easeOut","time":1500,"params":{"$y":-10,"$x":-10},"ease":"Cubic"},{"pattern":"move","easeType":"easeIn","time":3000,"params":{"$y":10,"$x":15},"ease":"Cubic"},{"pattern":"move","easeType":"easeOut","time":1500,"params":{"$y":-10,"$x":10},"ease":"Cubic"},{"pattern":"move","easeType":"easeIn","time":3000,"params":{"$y":20,"$x":-15},"ease":"Cubic"},{"pattern":"move","easeType":"easeOut","time":1500,"params":{"$y":-10,"$x":10},"ease":"Cubic"},{"pattern":"move","easeType":"easeIn","time":3000,"params":{"$y":0,"$x":-15},"ease":"Cubic"},{"pattern":"move","easeType":"easeOut","time":2000,"params":{"$y":-5,"$x":0},"ease":"Cubic"},{"pattern":"move","easeType":"easeIn","time":1500,"params":{"$y":-20,"$x":-25},"ease":"Cubic"},{"pattern":"move","easeType":"easeOut","time":3000,"params":{"$y":20,"$x":25},"ease":"Cubic"},{"pattern":"move","easeType":"easeIn","time":1500,"params":{"$y":5,"$x":5},"ease":"Cubic"},{"pattern":"move","easeType":"easeOut","time":1500,"params":{"$y":-10,"$x":-10},"ease":"Cubic"},{"pattern":"move","easeType":"easeIn","time":3000,"params":{"$y":10,"$x":15},"ease":"Cubic"},{"pattern":"move","easeType":"easeOut","time":1500,"params":{"$y":-10,"$x":10},"ease":"Cubic"},{"pattern":"move","easeType":"easeIn","time":3000,"params":{"$y":20,"$x":-15},"ease":"Cubic"},{"pattern":"move","easeType":"easeOut","time":1500,"params":{"$y":-10,"$x":10},"ease":"Cubic"},{"pattern":"move","easeType":"easeIn","time":3000,"params":{"$y":0,"$x":-15},"ease":"Cubic"},{"pattern":"move","easeType":"easeOut","time":2000,"params":{"$y":-5,"$x":0},"ease":"Cubic"}],"id":"UC_Sway_sight","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"snipe_sight"}
+@@message{"faceFile":"05_fa_giulio_bad1_0_5_0_1_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0375.mp3","target":"message"}
+	「……ッ……ハッ……　ハ、ハァ……フッ……ッ……」
+
+//;画面　ジャンさんに合わせた照準、ためらってブレる
+@@message{"faceFile":"05_fa_giulio_bad1_0_5_0_2_0_0_2.png","label":"ジュリオ","voiceFile":"giulio_0376.mp3","target":"message"}
+	「はっ、ハァ……！　ハッ、は……フ……ゥ……」
+
+//;大きくブレた照準、今度はビタッとバクシーの首筋に
+//;だがその照準、わずかに停まったあと、またブレて――ジャンさんに再び。
+//;↓ジュリオ、完全に迷い。過呼吸気味に……
+@@message{"faceFile":"05_fa_giulio_bad1_0_6_3_2_0_0_2.png","label":"ジュリオ","voiceFile":"giulio_0377.mp3","target":"message"}
+	「……ッ……！　フ、は……ッ、はあ、はあ……！
+	　あ……あ……！　は……！　はあ、はあ、は……！」
+
+//;↓ここはもう、声……せつなく
+@@message{"faceFile":"05_fa_giulio_bad1_0_6_2_2_0_0_2.png","label":"ジュリオ","voiceFile":"giulio_0378.mp3","target":"message"}
+	「は……ぁ、ああ…………！」
+
+@@se{"playCount":0,"ambient":false,"id":"sight1","volume":0.3,"file":"SE_Weapon_0043.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+@@effectcommand{"command":"commandStop","id":"UC_Sway_tgt_Path"}
+@@effectcommand{"command":"commandStop","id":"UC_Sway_atm"}
+@@effectcommand{"command":"commandStop","id":"UC_Sway_sight"}
+@@image{"file":"BG03_69_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":1000,"volume":0,"target":"sight1"}
+//;画面　大きくブレて、外れる照準、降ろされるライフル
+//;※画面　何事もなく、笑って歩いてゆくジャンさんとバクシー
+//;ここから、再び急速ズームアウト
+//;↓今回のジュリオの総括的な。
+@@message{"faceFile":"05_fa_giulio_bad1_0_2_2_2_0_0_2.png","label":"ジュリオ","voiceFile":"giulio_0379.mp3","target":"message"}
+	「……だ……駄目、だ――
+	　撃て……な、い……………………」
+
+//;↓うん、そうだね。撃ちたくないもんな。
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_1_0_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0431.mp3","target":"message"}
+	「――もういい……ジュリオ」
+
+//;画面切り替え　ぐるんと回す　そこからカットインへ
+//;※イベント画像　雪原で並び立つ、正装のＣＲ：５幹部四人
+//;ジュリオだけライフル？　あるいは全員、武装？
+//;↓撃たない理由ができた。安堵しているが表に出さないよう事務的な口調。
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_0_3_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0432.mp3","target":"message"}
+	「……丘を越えられた。
+	　あの向こうはウッドブリッジだ。
+	　デイバンから出られて、しまったよ――」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_5_0_2_0_0_2.png","label":"ジュリオ","voiceFile":"giulio_0380.mp3","target":"message"}
+	「……は、ァ……あ……あ……」
+
+//;↓こうなったら撃てないからね。仕方ないね。
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_1_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0419.mp3","target":"message"}
+	「デイバンの外で連中を殺すと、あとが面倒だ。
+	　むこうは、よその組の縄張りだからな――」
+
+//;↓撃てないもんなー。しょーがないなー。次ケンカになったら負けねぇ。
+@@message{"faceFile":"06_fa_ivan_bad1_0_7_3_3_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0444.mp3","target":"message"}
+	「ファック。ここまで追いかけてきてよ。
+	　――結局、逃しちまったか」
+
+//;↓ジャンさんころして俺もしぬ。つもりだったがそもそもジャンさん撃てない。
+@@message{"faceFile":"05_fa_giulio_bad1_0_2_3_2_0_0_2.png","label":"ジュリオ","voiceFile":"giulio_0381.mp3","target":"message"}
+	「……撃てな、かった……ジャン、さんを――」
+
+//;↓あー心中できなかったーあー
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_3_2_0_0_2.png","label":"ジュリオ","voiceFile":"giulio_0382.mp3","target":"message"}
+	「ジャンさん、が……行って、しまった…………」
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":1000,"volume":0.85,"target":"Wind"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@image{"file":"BG03_69_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal05_nlp.png"}
+@@wait{"force":false,"time":500}
+//;SE:風がビョウと吹く、再び吹雪の気配
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_1_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0420.mp3","target":"message"}
+	「カッツォ、また吹雪いて――荒れるぜ、こいつは」
+
+@@soundfade{"time":3500,"volume":0,"target":"Wind"}
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_5_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0433.mp3","target":"message"}
+	「……そう、だな。
+	　俺たちも引き上げよう。
+	　ボスに……親父に、報告しないとな」
+
+@@message{"faceFile":"06_fa_ivan_bad1_0_2_1_3_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0445.mp3","target":"message"}
+	「……どーすんだよ、これから、よォ。
+	　俺たち、代紋なしじゃあチンピラと変わらねえぜ」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_3_0_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0434.mp3","target":"message"}
+	「ああ。そうだ――
+	　だから……ジャンと、ケリをつける。
+	　今度は、こちらが全部……頂くさ。全部……」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_2_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0421.mp3","target":"message"}
+	「今度は、貸し借りなし――
+	　ジャン……今度は、今度こそ……終わらせる」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_0_2_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0383.mp3","target":"message"}
+	「……じゃ、あ――
+	　俺たちは……ジャン、さんを…………？」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_0_1_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0435.mp3","target":"message"}
+	「ああ。次で……終わらせる。
+	　今度は、デイバンの守りも、他との抗争もない。
+	　――ジャンと俺たちの、殺し合いだ……」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_4_0_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0422.mp3","target":"message"}
+	「どちらかが生き残る……どちらかを殺して、な。
+	　――安心しろよ、ジュリオ。
+	　そんなに待たずに済む、はずさ……」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_2_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0436.mp3","target":"message"}
+	「すぐに――また、ジャンは……この街に、くる。
+	　……来なかったら。
+	　今度は、こっちから会いに行くさ」
+
+@@message{"faceFile":"06_fa_ivan_bad1_0_1_3_3_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0446.mp3","target":"message"}
+	「代紋、取り戻さねえとな。
+	　……ロックウェル、か。
+	　クソ、シケた鉄火場になりそうだぜ」
+
+//;↓ここは、ぼそり……耐えきれず、独り言で……
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_2_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0437.mp3","target":"message"}
+	「……待って、いてくれ――ジャン…………」
+
+@@soundfade{"time":500,"volume":0,"target":"Wind"}
+@@image{"file":"BG50_01_06.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:吹きすさぶ風
+//;画面演出　並び立つ四人　そのまま吹雪でフェード　画面切り替え
+//;フェードアウトへ　黒画面
+//;↓ジュリオ、独占欲がボッと胸の奥で点火……　カニバリズム的芳香……
+@@message{"faceFile":"05_fa_giulio_bad1_0_4_4_3_1_0_0.png","label":"ジュリオ","voiceFile":"giulio_0384.mp3","target":"message"}
+	「……ジャン、さん……今度は、あなたを――」
+
+//;黒画面で吹雪SE　BGMなどがフェード
+// →[divan99_01rockwellend02:]
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":500}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

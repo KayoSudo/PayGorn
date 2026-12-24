@@ -1,0 +1,401 @@
+//シーンID[ divan23_05downtown03 ]
+
+@@image{"file":"BG50_01_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:デイバン/ダウンタウン/路地裏（昼、積雪、降雪）
+//;前作OPで表示される懐かしの。にしようかどうしようか
+@@image{"file":"BG03_51_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+	さっきの商店街と比べると、別の世界だ。
+	通りには人の姿はなく……
+	氷と雪で、建物の奥、人間まで凍っちまった世界。
+
+//;SE:雪の中を進む二人
+
+@@se{"playCount":0,"ambient":true,"id":"BakStep1","volume":1,"file":"SE_A4_06085.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":0.5,"file":"SE_A5_01007.mp3"}
+	人通りが少ないせいで、靴の上まで雪の積もった下町
+	の道を俺とバクシーは、クマみたいに歩いてとにかく
+	前に進む。
+
+@@message{"target":"message"}
+	その俺たちの真横で、何の前触れもなく。
+
+@@soundfade{"volume":0,"target":"BakStep1"}
+@@soundfade{"volume":0,"target":"GianStep1"}
+@@soundfade{"volume":0,"time":1000}
+//;SE:木の戸板が開く　バタン！
+
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":0.7,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":1500,"volume":0,"target":"door1"}
+	廃屋かと思っていたボロ屋の戸板が開いて、俺とバク
+	シーの手を瞬時に銃のグリップに走らせる。
+	だが……その木戸の奥にいたのは、
+
+@@sound{"volume":1,"file":"BGM_bad12.mp3"}
+@@message{"faceFile":"","label":"おばちゃん１","voiceFile":"","target":"message"}
+	「ああ！
+	　ギャングの親分さんだね！　生きてたのかい！！」
+
+@@message{"target":"message"}
+	……年季の入ったエプロンを付けた、おっかさん。
+	俺とバクシー二人を合わせたよりも太いウエストの、
+	タフそうな……下町の、おっかさん……だった。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_5_0_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1876.mp3","target":"message"}
+	「のわ？」
+
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":0.7,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@soundfade{"time":1500,"volume":0,"target":"door2"}
+	……なんだ？？
+	ばん！！と銃声のような音を立てて、また別の扉が開
+	けられる。
+
+@@message{"faceFile":"","label":"おばちゃん２","voiceFile":"","target":"message"}
+	「おほー。いい男じゃあないか、バッドドッグ！
+	　あたしゃはじめて見たよ！
+	　いいねえ、そっちのデカい兄さんはなんだい」
+
+@@message{"faceFile":"","label":"おっさん１","voiceFile":"","target":"message"}
+	「おい、のろけてんじゃねえぞ！
+	　いまはそれどころじゃねえんだ。
+	　ヤマイヌの旦那！　デイバンを出るんだってな！？」
+
+@@message{"faceFile":"","label":"おばちゃん１","voiceFile":"","target":"message"}
+	「あんたらギャングはクソッタレだけど！
+	　バッドドッグの旦那、アンタはあたしら貧乏人の恩
+	　人だよ！」
+
+@@message{"faceFile":"","label":"おばちゃん２","voiceFile":"","target":"message"}
+	「ゴキブリ野郎どもを街から追い出してくれて、あり
+	　がとうよ！　このギャング野郎！
+	　迷惑だから、この町で死ぬんじゃあないよ！」
+
+@@message{"target":"message"}
+	な……なんだ……？
+
+//;SE:ざわめき、歓声　だんだん大きくなる
+
+@@se{"playCount":0,"ambient":false,"id":"door3","volume":1,"file":"SE_Facilities_0040.mp3"}
+@@image{"file":"BG03_51_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"door3"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"door4","volume":1,"file":"SE_A6_06171.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"door4"}
+	次々と、あばら家の窓、扉が開かれる。
+	――そこから、銃口がこっちを狙っていたほうがまだ、
+	俺は驚かなかった。
+
+@@message{"target":"message"}
+	その扉や窓からこっちに向けられたのは……
+
+@@message{"faceFile":"","label":"おっさん２","voiceFile":"","target":"message"}
+	「アンタのおかげで夜逃げしないですんだよぅ！
+	　もう俺ぁ神様なんぞに祈らねえ！
+	　バッドドッグ、あんたのおかげだあ！」
+
+@@message{"label":"おばちゃん１","target":"message"}
+	「このへんの貧乏人はみんな、あんたの味方さ！
+	　ポリ公やヤクザなんかにヤラれんじゃないよ、
+	　感謝祭までには街から出ていっておくれ！」
+
+//;SE:ざわめき、歓声
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1877.mp3","target":"message"}
+	「……。こいつら。
+	　貧乏すぎてアタマおかしくなってんのけ？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_1_4_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2786.mp3","target":"message"}
+	「……わからん。
+	　だが、フカシや嫌がらせじゃあなさそうだ」
+
+@@message{"target":"message"}
+	……あばら家から、歓声、そして罵声といっしょに
+	こちらに向けられている笑顔、破顔、笑顔……
+	みんな、薄汚れた服の、下町の人間だ。
+
+@@message{"target":"message"}
+	そのおっさん、おばさんが……
+	縁もゆかりもない俺とバクシーに歓声をあげ、感謝の
+	言葉を、そして俺たちの無事を祈って、いた。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_1_0_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1878.mp3","target":"message"}
+	「……俺ら。何かやらかしたっぺか？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_4_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2787.mp3","target":"message"}
+	「……俺は記憶力に自信があるほうだが。
+	　わからん、全然わからん……」
+
+@@message{"target":"message"}
+	そこに――
+	立ち並ぶボロアパートの隙間から、小さな影が。
+	さっきの浮浪児よりいくぶん年上のガキが、
+
+//;SE:雪の上を走る　子供
+@@message{"faceFile":"","label":"浮浪児２","voiceFile":"","target":"message"}
+	「ヘイ、バッドドッグ！
+	　――こっちだ。
+	　あんたらのために車を準備してある」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2788.mp3","target":"message"}
+	「さっきからハナシが見えねえな。
+	　感謝祭まであと３日あるだろうが。
+	　ハッピームードが早すぎんじゃねえか」
+
+@@message{"faceFile":"","label":"浮浪児２","voiceFile":"","target":"message"}
+	「みんな、あんたらに恩義があるんだよ。
+	　その借りを返さねえままじゃあ……」
+
+@@message{"faceFile":"","label":"浮浪児２","voiceFile":"","target":"message"}
+	「感謝祭のターキーがノドを通らねえ、とさ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_3_3_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1879.mp3","target":"message"}
+	「こきゃあがる。
+	　どうする、ジャンよう。
+	　正直俺、こういうノリ苦手だわ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2789.mp3","target":"message"}
+	「そういう、皿のニンジン押し付けるようなことは
+	　止めたほうがいいぜ」
+
+@@message{"target":"message"}
+	……乗ってやる。
+	もう罠とか気にしてる場合じゃねえ。
+
+@@message{"faceFile":"","label":"浮浪児２","voiceFile":"","target":"message"}
+	「へへっ。それでこそオトコマエってもんさ。
+	　ツイて来な、バッドドッグ！」
+
+@@se{"playCount":0,"ambient":false,"id":"pan1","volume":1,"file":"SE_Action_0005.mp3"}
+@@colorflush{"color":-67108865,"time":100,"postTime":100,"preTime":100}
+@@soundfade{"time":1500,"volume":0,"target":"pan1"}
+	俺がバクシーのズボン、固い革と筋肉の感触を平手で
+	ひっぱたくと……
+	それがクラッカーの合図だったかのように、また歓声。
+
+@@message{"faceFile":"","label":"おっさん２","voiceFile":"","target":"message"}
+	「ヤクザなんぞにやられんじゃねえぞう！」
+
+@@message{"faceFile":"","label":"おばちゃん２","voiceFile":"","target":"message"}
+	「明日の朝刊、楽しみにしてるからね！
+	　バッドドッグ、デイバンから姿を消す！ってね」
+
+@@message{"faceFile":"","label":"おばちゃん１","voiceFile":"","target":"message"}
+	「あんたらにいい風が吹きますように！
+	　ほら、さっさといっちまいな！
+	　こんな汚い街は、マカロニ野郎に任せてさ！」
+
+@@message{"target":"message"}
+	……歓声、景気のいい罵声、愛情のにじむ悪態。
+
+@@message{"target":"message"}
+	まさか、そんなものが俺たちの背中を押すなどとは
+	思ってもみなかった俺とバクシーは……
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_3_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1880.mp3","target":"message"}
+	「なんだこのふんいき」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2790.mp3","target":"message"}
+	「は……ハハッ、いいじゃねえか！
+	　野菜クズと腐った卵が飛んでくるよりは、よ！」
+
+@@se{"playCount":0,"ambient":true,"id":"BakStep2","volume":0.85,"file":"SE_A4_06086.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":true,"id":"GianStep2","volume":1,"file":"SE_Footstep_0046.mp3"}
+@@image{"file":"BG50_01_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+	チラ、と数度。無言で顔を見合わせ……走る。
+
+@@soundfade{"time":2000,"volume":0,"target":"BakStep2"}
+@@soundfade{"time":2000,"volume":0,"target":"GianStep2"}
+	ガキの後をつけて走った俺たちの前に。
+
+//;背景:デイバン/スラム（昼、降雪、積雪、トラック？）
+
+@@image{"file":"BG03_60_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	エンジンルームと、荷台後ろのマフラーからもくもく
+	と白い蒸気を立ち上らせている一台のトラックが、いた。
+	その光景といっしょに……
+
+@@message{"target":"message"}
+	この凍った空気の中でも、ツンと鼻に来る魚の臭い。
+	――トラックは、魚の詰まった樽を満載していた。
+	その運転席から、見知らぬおっさんの破顔が突き出し、
+
+@@message{"faceFile":"","label":"魚屋のおっさん","voiceFile":"","target":"message"}
+	「いよう！　バッドドッグの大将！
+	　まってたぜえ、さあ！　うしろに！
+	　魚くせえ荷台ですまねぇけどよ、乗ったのった」
+
+@@message{"faceFile":"","label":"浮浪児２","voiceFile":"","target":"message"}
+	「あのおっさんには、ハナシは付けてある。
+	　あんたらはあのトラックにのってくれ。
+	　そうすりゃ、デイバンの外まで……」
+
+@@message{"faceFile":"","label":"浮浪児２","voiceFile":"","target":"message"}
+	「そいつが無理でも、イケるところまで行くぜ。
+	　あのおっさんも、あんたに救われたクチだからな」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2791.mp3","target":"message"}
+	「やっぱりハナシが見えねえな。
+	　俺たちは好き勝手、ヤクザをミンチにしただけだ。
+	　あんたらに感謝される筋合いはねえんだが」
+
+@@message{"faceFile":"","label":"魚屋のおっさん","voiceFile":"","target":"message"}
+	「なにを～。いまさら水くせえ。
+	　あんたらがポストに大金、投げ込んでくれたおかげ
+	　でよお……！　グシッ、ちくしょおめ」
+
+@@message{"target":"message"}
+	ポストに？大金？？
+
+//;トラフィカンテ:魚屋のおっさんの名前
+@@message{"faceFile":"","label":"魚屋のおっさん","voiceFile":"","target":"message"}
+	「こちとらあ、大事な娘を身売りさせずにすんでよお。
+	　それどころか、来月には嫁に出せらあ！
+	　あんたらのためならこの塩鱈のトラフィカンテ！」
+
+@@message{"label":"魚屋のおっさん","target":"message"}
+	「行き先がサタンの尻の下だってあんたらを乗せて
+	　突っ込んでいってやらあちくしょうめ！
+	　さあ乗ったのった」
+
+@@message{"target":"message"}
+	さすが魚屋、舌が回る。
+	俺は、半分ぽかんとしてそのオッサンの弁舌に呑まれ
+	てしまって……その俺のケツを、
+
+//;SE:ジャンさんのけつを、ぽんとたたく
+
+@@se{"playCount":0,"ambient":false,"id":"tataku1","volume":0.75,"file":"SE_Action_0038.mp3"}
+@@colorflush{"color":3489660927,"time":100,"postTime":150,"preTime":100}
+@@soundfade{"time":500,"volume":0,"target":"tataku1"}
+	バクシーのでかい手が、叩いた。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1881.mp3","target":"message"}
+	「とりあえず、乗るべ。
+	　街中で、通りの１本２本でもこいつでクリアできりゃ
+	　だいぶ楽になるぜ」
+
+@@se{"playCount":0,"ambient":false,"id":"noru1","volume":1,"file":"SE_LF_0013.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"noru1"}
+	……だな。
+	俺は頷いて、エンジンかけっぱなしのそのトラックへ
+	駆け寄る。汚穢と錆と、魚の鱗だらけの荷台へ……
+
+//;SE:トラックの荷台へ乗り込む二人　揺れる
+@@se{"playCount":0,"ambient":false,"id":"dosa1","volume":0.7,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":1500,"volume":0,"target":"dosa1"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_8_3_3_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1882.mp3","target":"message"}
+	「よっと！　ヒャア。
+	　オカ育ちの俺にはたまんねえな、この臭い」
+
+@@message{"target":"message"}
+	安心しろ。この町育ちの俺でも、やべえわ。
+
+@@message{"faceFile":"","label":"魚屋のおっさん","voiceFile":"","target":"message"}
+	「乗ったか？　乗ったな？　よおし！
+	　そしたら、上からシートかぶってくんな」
+
+@@message{"target":"message"}
+	……また、そのシートというしろものが。
+	ふだんなら触るどころか、見るのもエンガチョなかん
+	じの……魚の怨念が染み付いたような、帆布。
+
+//;SE:硬い布をガサガサ
+
+@@se{"playCount":0,"ambient":false,"id":"gasa1","volume":1,"file":"SE_LF_0014.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"gasa1"}
+@@message{"target":"message"}
+	だが、乗りかかった船とはこいつのことだ。
+	俺は半分凍りついたその布を引っ張って、塩漬けの
+	魚が詰まった樽の上に、引きずり出す。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_3_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1883.mp3","target":"message"}
+	「……やっぱ海沿いの街は駄目だな。
+	　やべえ。
+	　……めっちゃ、ロックウェルに帰りたいです」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2792.mp3","target":"message"}
+	「帰れると……いいな！
+	　……おっさん、出していいぜ！」
+
+@@message{"faceFile":"","label":"魚屋のおっさん","voiceFile":"","target":"message"}
+	「おうよ！　まかせとけ。
+	　このまま、表通りに出て……そっから。
+	　山の手の通りぞいに街のハシまで、いくぞ！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1884.mp3","target":"message"}
+	「……つか、この魚類。
+	　おっさん、感謝祭セールの商売中じゃねえのか。
+	　大丈夫か俺らなんぞ運んでヨゥ」
+
+@@message{"label":"魚屋のおっさん","target":"message"}
+	「へへっ、このサカナもな！
+	　あんたらがくれたカネで仕入れが出来てよぅ、
+	　ちくしょうめ」
+
+@@message{"faceFile":"","label":"魚屋のおっさん","voiceFile":"","target":"message"}
+	「あんたらを送り届けたら、きっちり商売するさ！
+	　郊外の田舎じゃ、こういう魚がよく売れるんだわ」
+
+@@message{"target":"message"}
+	エッチェレンテ。そうでなくっちゃなあ。
+
+@@se{"playCount":0,"ambient":false,"id":"engine1","volume":1,"file":"SE_Vehicle_0002.mp3"}
+@@message{"target":"message"}
+	俺は、臭い帆布を引き寄せて自分と、バクシーの
+	身体をタルの間に隠す。
+	少ししてトラックのエンジンが唸って……
+
+@@soundfade{"time":1000,"volume":0,"target":"engine1"}
+@@se{"playCount":0,"ambient":false,"id":"kasoku1","volume":1,"file":"SE_Vehicle_0027.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+	ガクン、トラックは揺れて動き出した。
+
+@@soundfade{"time":2500,"volume":0,"target":"kasoku1"}
+//;背景:黒
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_0_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1885.mp3","target":"message"}
+	「……しっかし、ジャン。
+	　おめー、いつのまに義賊ごっこなんかしてたんだ。
+	　さすがの俺も気づかんかったぜ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_0_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2793.mp3","target":"message"}
+	「だから、全然知らねえんだって。
+	　……わけわからんが――」
+
+@@message{"target":"message"}
+	貧しい連中の歓喜と感謝を否定して、このチャンスを
+	ドブに捨てるのも馬鹿らしい。
+	俺たちは、降ってわいたイイ引きのカード……
+
+@@message{"target":"message"}
+	下町の連中の勘違いくさい歓喜に守られながら……
+
+//;SE:トラック、雪道走る
+
+@@image{"file":"BG50_01_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@message{"target":"message"}
+	塩漬けの魚と鱗と臭いで満タンのトラックの荷台で、
+	今に俺を見つけて挽き潰そうとしているデイバンの
+	市街をゆっくり、だが……
+
+@@message{"target":"message"}
+	確実に、そして歩くのより１０倍は速い速度で、
+	なにごともなかったように抜けて……いった。
+	……これは――
+
+@@message{"target":"message"}
+	……もしかすると、もしかする……か？
+
+// →[divan23_05downtown04:]
+@@sestop{}
+// END

@@ -1,0 +1,95 @@
+//シーンID[ prison01_02PM01_intro ]
+//params{"randomFlg":false,"global":false,"parameter":{"TextControl_Bernardo_EP01":"=0"}}
+//params{"randomFlg":false,"global":false,"parameter":{"TextControl_Luchino_EP01":"=0"}}
+//params{"randomFlg":false,"global":false,"parameter":{"TextControl_Ivan_EP01":"=1"}}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@sound{"volume":0,"file":"BGM_06.mp3"}
+@@soundfade{"volume":1,"time":1500}
+	Ну что ж…
+
+@@message{"target":"message"}
+	В тюрьме часов нет.
+	Время здесь отсчитывают
+	только голод
+
+@@message{"target":"message"}
+	да угол солнечных лучей.
+	По ним и прикидываю.
+
+@@message{"target":"message"}
+	До ужина — чуть меньше двух часов.
+	Потом зэков опять выстроят
+	в толчее и набьют ими столовую.
+
+@@message{"target":"message"}
+	И нам, холлманам, до конца ужина
+	продохнуть будет некогда.
+	Пока этого не случилось…
+
+@@message{"target":"message"}
+	Может, стоит действовать,
+	пока ещё могу ходить свободно?
+
+//▼１回めの行動で
+//ベルナルド
+//ルキーノ
+//イヴァン
+//それぞれに会った場合でト書きと選択肢変化
+
+@@if{"query":[{"value":1,"name":"TextControl_Bernardo_EP01","exp":"=="}],"type":"or"}
+//ベルナルドに会った
+@@message{"target":"message"}
+	Бернардо… С адвокатом
+	я ему ничем не помогу.
+	Только распишусь в бесполезности.
+
+@@message{"target":"message"}
+	Поищу кого-нибудь другого.
+@@endif
+//----
+
+@@if{"query":[{"value":1,"name":"TextControl_Luchino_EP01","exp":"=="}],"type":"or"}
+//ルキーノに会った
+@@message{"target":"message"}
+	У Лукино я только что
+	получил «средства на дело».
+	Явлюсь опять —
+
+@@message{"target":"message"}
+	сойду за мальчика-попрошайку.
+	Лучше к кому-нибудь ещё.
+@@endif
+//----
+
+@@if{"query":[{"value":1,"name":"TextControl_Ivan_EP01","exp":"=="}],"type":"or"}
+//イヴァンに会った
+@@message{"target":"message"}
+	Кстати, Иван ушёл
+	по коридору к прогулочному двору.
+	Значит, теперь «работает» снаружи?..
+@@message{"target":"message"}
+	Тюрьма — это всё, что за стеной.
+	Не помешает выяснить,
+	как там обстоят дела
+
+@@message{"target":"message"}
+	на рабочей площадке
+	за пределами корпуса.
+@@endif
+@@message{"target":"message"}
+	Ну и что же мне делать?..
+
+@@params{"randomFlg":false,"parameter":{"ActionPrison":"Ход 2 / "},"global":false}
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[prison01_02PM02_bernardo_ep02:＜ベルナルド＞]
+// →[prison01_02PM03_luchino_ep02:＜ルキーノ＞]
+// →[prison01_02PM04_giulio_ep02:＜ジュリオ＞]
+// →[prison01_02PM05_ivan_ep02:＜イヴァン＞]
+// →[prison01_02PM06_guard_ep02:＜看守＞]
+
+// END

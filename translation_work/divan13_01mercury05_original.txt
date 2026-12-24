@@ -1,0 +1,323 @@
+//シーンID[ divan13_01mercury05 ]
+
+@@sound{"volume":1,"file":"BGM_bad19.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"ame1","volume":0,"file":"SE_Rain_Loop1.mp3"}
+@@soundfade{"time":1000,"volume":0.5,"target":"ame1"}
+//;背景:デイバン/中心街（夜、雨）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_19_11.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@wait{"force":false,"time":500}
+//;演出　遠くの交通事故の音
+//;停電で、明かりが消えて暗くなる背景
+@@se{"playCount":0,"ambient":false,"id":"jiko1","volume":0.5,"file":"SE_Vehicle_0026.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"jiko1"}
+@@image{"file":"BG03_19_09.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG03_19_11.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG03_19_09.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"ボンビエリ組Ａ","voiceFile":"","target":"message"}
+	「う、うわ……！？　なんだ、停電――」
+
+//;SE:建物中、遠くの銃声が続く
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":0.3,"file":"SE_Weapon_0034.mp3"}
+@@image{"file":"BG03_19_09.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"","label":"ボンビエリ組Ｂ","voiceFile":"","target":"message"}
+	「お、おい！？　中から銃声がしてんぞ！？」
+
+@@message{"target":"message"}
+	突然、街灯も、そしてホテルの照明も消え……
+	雨が深くしている夜闇の中で、見張りの男たちは
+	うろたえ、そしてその耳に銃声が響いて――
+
+@@soundfade{"time":1000,"volume":0,"target":"Pistol1"}
+@@message{"faceFile":"","label":"ボンビエリ組Ｇ","voiceFile":"","target":"message"}
+	「おい、どうなってんだ！？　電気が……」
+
+@@message{"target":"message"}
+	ホテルの入り口で雨を避けていたマフィアたちも、
+	真っ暗な屋内ではなく、まだ外の明かりが見える
+	雨の中にぞろぞろ走り出してくる。
+
+@@message{"target":"message"}
+	その男たちの群れの中――
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0298.mp3","target":"message"}
+	「――よし……」
+
+//; ここまでリック名前伏せ
+
+@@message{"target":"message"}
+	ひときわ大柄な、トレンチコートを着た男が。
+	先ほど、ウィスキーを振る舞っていた男が――
+	雨の中、かぶっていた帽子を投げ捨て、そして。
+
+//;SE:スコップを取り出す　カチャリ
+
+@@se{"playCount":0,"ambient":false,"id":"kacya1","volume":0.6,"file":"SE_Weapon_0019.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"kacya1"}
+	その男は、コートの下から……
+	軍隊で使う、片手持ちのスコップを取り出していた。
+	そのスコップの、研がれた刃が濡れて、重く光る。
+
+@@message{"faceFile":"","label":"ボンビエリ組Ａ","voiceFile":"","target":"message"}
+	「おい！　誰か懐中電灯！
+	　車の連中が持ってるはず……　……ブッ！！」
+
+//;SE:スコップ攻撃　顔面叩き割り
+//;SE:雨の中ぶっ倒れ
+@@se{"playCount":0,"ambient":false,"id":"schop1","volume":1,"file":"SE_Action_0007.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"gucya1","volume":1,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"butubutu.png"}
+@@soundfade{"time":1000,"volume":0,"target":"schop1"}
+@@soundfade{"time":1500,"volume":0,"target":"gucya1"}
+@@image{"file":"BG03_19_09.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"taoreru1","volume":1,"file":"SE_Action_0021.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"bisya1","volume":1,"file":"SE_ld1_00083.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":1000,"volume":0,"target":"taoreru1"}
+@@soundfade{"time":1500,"volume":0,"target":"bisya1"}
+@@message{"faceFile":"","label":"ボンビエリ組Ｂ","voiceFile":"","target":"message"}
+	「う、うわ……！？　な、なあああ！？
+	　てめ……！　なに――」
+
+@@image{"file":"08_st_riccardo_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;↓ここから、通常のリッカルドに
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0299.mp3","target":"message"}
+	「……いい雨だな」
+
+@@message{"target":"message"}
+	一人の男が、顔面を深々とスコップの歯で叩き割られ、
+	血と脳漿をどぼどぼこぼしながら雨の中に沈む。
+	悲鳴を上げたマフィアが見る中、
+
+@@message{"target":"message"}
+	その大柄な男は、着ていたトレンチコートも投げ捨て
+	るように脱ぎ、そして――
+	明らかに、ＮＹのマフィアではないその姿を、
+
+@@message{"target":"message"}
+	ドッグ・グレイブのギャング、リッカルドがその姿を
+	マフィアたちの中で、出現させる。
+	投げられたコートをぶつけられ、怯んだ男を。
+
+//;SE:スコップ攻撃　脳天にスコーン　複雑骨折
+@@se{"playCount":0,"ambient":false,"id":"schop2","volume":1,"file":"SE_Action_0007.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"gucya2","volume":1,"file":"SE_ld1_00259.mp3"}
+@@colorflush{"color":3204448255,"time":100,"postTime":150,"preTime":50}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"faceFile":"","label":"ボンビエリ組Ｂ","voiceFile":"","target":"message"}
+	「ブッ、ぐ…………」
+
+@@message{"faceFile":"","label":"ボンビエリ組Ｇ","voiceFile":"","target":"message"}
+	「ク、クソッ……！　ギャングだ、カチコミ！」
+
+@@message{"faceFile":"","label":"ボンビエリ組Ｈ","voiceFile":"","target":"message"}
+	「ぶ、ぶっ殺せ！」
+
+@@message{"target":"message"}
+	降りしきる雨の中、マフィアたちはリッカルドの
+	周囲から飛び散るように逃げ……
+	そして、銃を掴みだそうと。
+
+@@message{"target":"message"}
+	雨で濡れて重く、固くなった普段着のコートの前を
+	開こうとして、慌てふためく。
+	そこに……
+
+@@soundfade{"time":500,"volume":0,"target":"schop2"}
+@@soundfade{"time":500,"volume":0,"target":"gucya2"}
+//;SE:ピストルをかまえる
+@@se{"playCount":0,"ambient":false,"id":"kamae1","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_2_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0300.mp3","target":"message"}
+	「――アミアンを思い出すな」
+
+@@soundfade{"time":500,"volume":0,"target":"kamae1"}
+//;SE:４５口径　冷静に３発　１発
+@@se{"playCount":0,"ambient":false,"id":"Pistol11","volume":1,"file":"SE_Weapon_0040.mp3"}
+@@colorflush{"color":3120562175,"time":100,"postTime":150,"preTime":50}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Pistolx11","volume":1,"file":"SE_Weapon_0040.mp3"}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@se{"playCount":0,"ambient":false,"id":"Pistol2","volume":1,"file":"SE_Weapon_0040.mp3"}
+@@colorflush{"color":3120562175,"time":100,"postTime":150,"preTime":50}
+@@message{"faceFile":"","label":"ボンビエリ組Ｇ","voiceFile":"","target":"message"}
+	「うが……！！　あ、あ……」
+
+@@soundfade{"time":500,"volume":0,"target":"Pistolx11"}
+@@soundfade{"time":500,"volume":0,"target":"Pistol11"}
+@@soundfade{"time":500,"volume":0,"target":"Pistol2"}
+	リッカルドはホルスターから出したコルトの自動拳銃
+	をマフィアたちに向け――
+	キーでも押すように、４５口径の弾丸を放ってゆく。
+
+//;SE:４５口径　１発
+
+@@se{"playCount":0,"ambient":false,"id":"Pistol3","volume":1,"file":"SE_Weapon_0040.mp3"}
+@@colorflush{"color":3137339391,"time":100,"postTime":150,"preTime":50}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"bisya2","volume":1,"file":"SE_ld1_00083.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":100}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	雨の中で、三人の男たちがもんどり打ち、のけぞって
+	ぶっ倒れて、黒い水たまりを血の赤で汚す。
+	逃げようとした男も、脊髄を撃ち抜かれて倒れ――
+
+@@soundfade{"time":500,"volume":0,"target":"Pistol3"}
+@@soundfade{"time":500,"volume":0,"target":"bisya2"}
+@@image{"file":"BG50_01_08.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","alpha":0.5,"flipX":false,"target":"EFF1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;↓少し遠く、車の方
+@@message{"faceFile":"","label":"ボンビエリ組Ｉ","voiceFile":"","target":"message"}
+	「……な、なんだぁ！？　クソ、銃声だ！」
+
+@@message{"faceFile":"","label":"ボンビエリ組Ｊ","voiceFile":"","target":"message"}
+	「ボスがあぶねえ、急げ……！」
+
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":0.45,"file":"SE_Vehicle_0021.mp3"}
+@@message{"target":"message"}
+	夜の雨にかすんだ、少し離れた街路で。
+	マフィアたちの乗った車から怒声が、そして
+	ドアが開けられる音が響いてきていた。
+
+@@soundfade{"time":500,"volume":0,"target":"door1"}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_1_2_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0301.mp3","target":"message"}
+	「――…………」
+
+//;SE:コルト４５　マガジンチェンジ
+
+@@se{"playCount":0,"ambient":false,"id":"kamae2","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@image{"file":"BG03_19_09.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"kamae2"}
+@@message{"target":"message"}
+	リッカルドは、そちらに顔を向け――
+	何事もなかったように、手の中の拳銃のマガジンを
+	交換する。
+
+@@message{"target":"message"}
+	その、雨で細められた目に……
+	怒声を上げながら車から出、走ろうとする男たち、
+	その姿が映り――その目に見えない、遠くで。
+
+//;SE:ボトッ　濡れた地面に落ちる
+
+@@se{"playCount":0,"ambient":false,"id":"pin1","volume":1,"file":"SE_S121-0612.mp3"}
+@@colorflush{"color":-154350388,"time":50,"postTime":250,"preTime":100}
+@@message{"target":"message"}
+	車のドア、その外側のノブの間にひっかけられていた
+	手榴弾が落っこち……ピンが抜かれていたそれから、
+	撃発レバーがはじけ飛んで、信管を叩く。
+
+@@soundfade{"time":500,"volume":0,"target":"pin1"}
+//;SE:ピィーン！　金属が弾ける
+
+@@message{"target":"message"}
+	その信管は――あらかじめ、短く切られていた。
+
+//;SE:信管に点火　シュバッ！
+//;演出SE　車列の真ん中、手榴弾の爆発　ボム！！
+//;～　ガソリンと違って、火はほとんど出ない感じで
+@@se{"playCount":0,"ambient":false,"id":"bomb1","volume":1,"file":"SE_RBSE_0206.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":100,"pattern":"moonmask_inv.png"}
+@@image{"file":"BG03_19_09.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"beamcanon.png"}
+@@message{"faceFile":"","label":"ボンビエリ組Ｉ","voiceFile":"","target":"message"}
+	「ギャ！！」
+
+@@message{"target":"message"}
+	怒り狂ったスズメバチの群れのように駆け出そうと
+	していたマフィアたちの背後で……
+	軍用の破砕手榴弾が破裂、鉄片と衝撃波を飛ばす。
+
+@@soundfade{"time":1500,"volume":0,"target":"bomb1"}
+@@se{"playCount":0,"ambient":false,"id":"gusa1","volume":1,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"butubutu.png"}
+@@message{"faceFile":"","label":"ボンビエリ組Ｊ","voiceFile":"","target":"message"}
+	「うあ、ああああ……！？」
+
+@@soundfade{"time":500,"volume":0,"target":"gusa1"}
+@@image{"file":"BG03_19_09.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	その爆発と、破片を食らって……
+	男たちは雨に濡れた街路に吹き飛ばされ、あるいは
+	怯えたように倒れ……悲鳴とうめき声が広がる。
+
+@@message{"target":"message"}
+	そこに――
+
+@@se{"playCount":0,"ambient":true,"id":"RicStep1","volume":1,"file":"SE_Footstep_0056.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf05_circle01.png"}
+//;演出SE　懐中電灯の光
+//;SE:近づいてくるリッカルドの足音
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0302.mp3","target":"message"}
+	「…………」
+
+@@message{"target":"message"}
+	……大柄な、男が――
+	ベルトに懐中電灯の灯りをひっかけ、両の手には
+	スコップと、コルト４５を持った男が……
+
+//;演出SE　懐中電灯の光
+//;SE:近づいてくるリッカルドの足音　こわい
+
+@@image{"file":"BG03_19_09.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf05_circle01.png"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf05_circle01.png"}
+@@message{"target":"message"}
+	ものも言わずに、ゆっくりと――
+	雨で小川のようになった街路を踏みながら、
+	だが一歩づつ、恐慌に陥った男たちの方に……
+
+@@image{"file":"BG03_19_09.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……進む。
+
+@@soundfade{"time":1000,"volume":0,"target":"RicStep1"}
+@@message{"faceFile":"","label":"ボンビエリ組Ｊ","voiceFile":"","target":"message"}
+	「ひ、ッ……ひい！　う、あああ……！」
+
+@@image{"file":"08_st_riccardo_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;↓感情無く、こわい感じでお願いいたします
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0303.mp3","target":"message"}
+	「……ジャンさんの――」
+
+//;ヴァンデッタ:復讐。イタリア語
+@@message{"faceFile":"08_fa_riccardo_bad1_0_4_0_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0304.mp3","target":"message"}
+	「……ヴァンデッタ　――だ……」
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":1000,"volume":0,"target":"ame1"}
+//;フェードアウト　雨の音とともにゆっくりめ？
+// →[divan13_01mercury06:]
+@@se{"playCount":0,"ambient":false,"id":"gusa_final","volume":1,"file":"SE_A5_10315_a.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf03_slant03_blow.png"}
+@@soundfade{"volume":0,"time":1000}
+@@wait{"force":false,"time":1000}
+@@sestop{}
+// END

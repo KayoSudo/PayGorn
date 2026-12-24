@@ -1,0 +1,103 @@
+//シーンID[ divan19_01bernardo01 ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;■しばらくぶりのベルナルド。
+//;ここまでのあいだにジャンは行方不明だったアレッサンドロと邂逅
+//;裏切りの真相を知り、ＣＲ５ボスの証となる指輪を譲り受けます。
+//;ジャンはＤＧ団の解散を決意、最後にベルナルドに電話をかけます。
+//;EV▽▽▽範囲未定:bad_ev078:01-03のどこかに
+//;EVここまで▲▲▲
+//;背景:デイバン/中心街（昼）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":true,"id":"AMB_DIVAN","volume":0,"file":"SE_Ambient_0041.mp3"}
+@@soundfade{"time":1500,"volume":0.25,"target":"AMB_DIVAN"}
+@@sound{"volume":0,"file":"BGM_03.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG03_19_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;演出SE　街のざわめき　にぎやかさ
+@@message{"target":"message"}
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+//;背景:デイバン/デイバンホテル/外観（昼）
+// ▼BG：画像コマンド
+@@soundfade{"time":750,"volume":0,"target":"AMB_DIVAN"}
+@@image{"file":"BG03_14_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+//;背景:デイバン/デイバンホテル/ベルナルドの電話部屋
+//;SE:いくつもの電話のベル　タイプライターの音
+
+@@image{"file":"BG03_18_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+
+@@message{"faceFile":"43_fa_zanni_0_0_0_2_0_0.png","label":"ザネリ","voiceFile":"zanni_0030.mp3","target":"message"}
+
+@@message{"faceFile":"43_fa_zanni_0_0_1_2_0_0.png","label":"ザネリ","voiceFile":"zanni_0031.mp3","target":"message"}
+
+//;バクシーが討ち漏らしを片付けてたりしています。
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_1_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0315.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+//;SE:電話のベル　少しお上品
+
+@@se{"playCount":0,"ambient":true,"id":"bell1","volume":1,"file":"SE_Electric_0014.mp3"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0316.mp3","target":"message"}
+
+@@message{"faceFile":"43_fa_zanni_0_0_0_0_0_0.png","label":"ザネリ","voiceFile":"zanni_0032.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+//;SE:受話器を上げる
+//;↓この専用電話の相手はボスか偉い人だけなので
+@@soundfade{"time":250,"volume":0,"target":"bell1"}
+@@se{"playCount":0,"ambient":false,"id":"juwaki1","volume":1,"file":"SE_A6_14393.mp3"}
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_1_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0317.mp3","target":"message"}
+
+@@soundfade{"time":500,"volume":0,"target":"juwaki1"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+//それを悟ったベルナルドの顔が、髪が、一瞬後。
+//ゾワッとこわばり、そして。
+
+@@soundfade{"volume":0,"time":500}
+//;↓ジャンからだ！
+@@message{"faceFile":"03_fa_bernardo_bad1_0_3_3_1_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0318.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"03_fa_bernardo_bad1_0_4_0_1_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0319.mp3","target":"message"}
+
+@@message{"faceFile":"","label":"ベルナルドの部下","voiceFile":"","target":"message"}
+
+@@message{"faceFile":"43_fa_zanni_0_2_0_3_0_0.png","label":"ザネリ","voiceFile":"zanni_0033.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+@@image{"file":"BG03_18_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_ld1_00354.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"door1"}
+@@wait{"force":false,"time":1000}
+//;SE:男たち、退去　ドアが閉まる
+// →[divan19_01bernardo02:]
+@@sestop{}
+// END

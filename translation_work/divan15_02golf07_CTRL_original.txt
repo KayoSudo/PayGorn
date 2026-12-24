@@ -1,0 +1,17 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"divan15_02golf07"},"global":false}
+// ▼▼[divan15_02golf07]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__divan15_02golf07"}
+// ▼条件分岐
+
+//ON
+@@if{"query":[{"value":1,"name":"Flag_P_EnsureRing_01","exp":"=="}],"type":"or"}
+@@call{"id":"__divan15_02golf07_a_flashback_CTRL","clearAfter":true}
+//OFF
+@@else
+@@call{"id":"__divan16_01sportingdist_CTRL","clearAfter":true}
+@@endif
+// ▽分岐
+// selectlabel{"label":"＜P_EnsureRing_01 == ON＞","call":"__divan15_02golf07_a_CTRL"}
+// selectlabel{"label":"＜P_EnsureRing_01 == OFF＞","call":"__divan16_01sportingdist_CTRL"}

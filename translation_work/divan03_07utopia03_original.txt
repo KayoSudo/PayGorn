@@ -1,0 +1,225 @@
+//シーンID[ divan03_07utopia03 ]
+
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+	……スウッと。
+	俺と、バクシーの顔から緩んでいた笑みが、消えた。
+	俺達は同時に、倉庫の入り口の方を見る。
+
+//;SE:鉄扉　ノック　離れて２回
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"knock","volume":1,"file":"SE_Facilities_0024.mp3"}
+@@wait{"force":false,"time":1500}
+@@soundfade{"time":500,"volume":0,"target":"knock"}
+@@message{"label":"ヴァルター","voiceFile":"walther_0224.mp3","target":"message"}
+	「……ジャンカルロさん、僕たちです……！」
+
+@@message{"target":"message"}
+	鉄扉の向こうから、確かめるようなノックの音に続い
+	てあの若い真面目君の声が響いてきた。
+	俺はチラとバクシーを見、
+
+@@se{"playCount":0,"ambient":false,"id":"tatsu","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"02_st_baxy_divan_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"tatsu"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_3_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1226.mp3","target":"message"}
+	「……んしょ、と」
+
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	バクシーは腰を上げると――
+	ゆらりと、だが風で流されるように素早く動き。
+	扉からの死角となる位置に、身を潜めた。
+
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0239.mp3","target":"message"}
+	「えっ、え」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1775.mp3","target":"message"}
+	「盾にしたりしねえから安心しろって。
+	　――ヴァルターか？」
+
+@@message{"label":"ヴァルター","voiceFile":"walther_0225.mp3","target":"message"}
+	「はい。他のみんなも……います。
+	　……ランディも、連れてきました」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1776.mp3","target":"message"}
+	「ランディ……ランドルフォ、か？
+	　あいつ、どうして――」
+
+@@message{"target":"message"}
+	……こいつが、アレか。
+	幽霊のウワサをすると、本当に出るってやつか。
+	俺は、その野郎の名前と面を思い出し――
+
+@@message{"target":"message"}
+	そして。鉄扉の向こうに言った。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1777.mp3","target":"message"}
+	「――大丈夫だ。入ってくれ」
+
+//;SE:開く鉄扉
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"door","volume":1,"file":"SE_A5_07205.mp3"}
+	俺の言葉に、一呼吸遅れて。
+	鉄扉が開かれ、そこから男たちの黒い影が入ってくる。
+	ごうっと、重油と鉄サビ臭い風もいっしょに。
+
+@@soundfade{"time":500,"volume":0,"target":"door"}
+//;SE:歩く男たち
+
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep","volume":1,"file":"SE_Footstep_0058.mp3"}
+@@soundfade{"time":2000,"volume":0,"target":"FukusuStep"}
+@@message{"target":"message"}
+	あのチョッキ男、ヴァルターがその男たちの先頭に立って
+	なにか誇らしげな――足取りで進んでくる。
+	だが。奴の目は、冷たく……濁っていた。
+
+@@image{"file":"07_st_walther_001_paint.png","y":-14,"target":"image3","flipX":false,"x":280}
+@@image{"file":"10_st_randy_003_paint.png","y":-14,"flipX":false,"target":"image2"}
+@@image{"file":"09_st_teshikaga_001_paint.png","y":-14,"target":"image1","flipX":false,"x":960}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_5_0_0_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0151.mp3","target":"message"}
+	「遅くなりました、ジャンカルロ・ニシパ」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_0_1_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0201.mp3","target":"message"}
+	「あ、あの……。そのっ、俺……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1778.mp3","target":"message"}
+	「戻ったか。おつかれ、だ。
+	　……あのおっさん、は？」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0226.mp3","target":"message"}
+	「はい、リッカルドは――
+	　人集めで、いま昔の仲間とあっているはずです。
+	　彼の戻りは遅くなるかと」
+
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"07_st_walther_001_paint.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@wait{"force":false,"time":250}
+@@image{"file":"02_st_baxy_divan_002.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1227.mp3","target":"message"}
+	「働きモンだなあ、ハハハァ」
+
+@@image{"file":"07_st_walther_003_paint.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"07_fa_walther_bad1_0_3_3_3_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0227.mp3","target":"message"}
+	「わ……！」
+
+@@message{"target":"message"}
+	いきなり、ぬうっと死角から現れたバクシーの姿に
+	ヴァルターはギクッとして。
+	そして、視線をチラと背後に。そこには……
+
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"10_st_randy_003_paint.png","y":-14,"target":"image2","flipX":false,"x":480}
+@@image{"file":"09_st_teshikaga_001_paint.png","y":-14,"target":"image1","flipX":false,"x":800}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"10_fa_randy_bad1_0_5_2_0_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0202.mp3","target":"message"}
+	「……だ、だから！　俺は、ただ――
+	　ジャンさんに、ジャンの旦那にハナシがあって！」
+
+@@message{"target":"message"}
+	……俺に？
+	眉と目が、ピクッと動いた俺の前で。
+	ヴァルターが冷たく濁った目のまま、言う。
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0228.mp3","target":"message"}
+	「僕とテシカガも、任務を済ませましたので報告を――
+	　ただ、その前に……　その、ジャンカルロさん」
+
+//;ときどきランドル“フ”とまちがえる
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_5_0_0_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0152.mp3","target":"message"}
+	「自分たちがここに戻ってきたら、ですね。
+	　このヒトが。ランドルフさんが――
+	　入り口のあたりでウロウロしてまして」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_0_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0203.mp3","target":"message"}
+	「そ、そんなんじゃねえ！　俺は、ただ……」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0153.mp3","target":"message"}
+	「みずくさいじゃないですか、ねえ。
+	　ですからこうして、一緒に連れてきた次第で――」
+
+@@message{"target":"message"}
+	テシカガはニコニコ、アジア人らしい笑みを浮かべて
+	話していた、が……
+	その手は、ランドルフォの肩をしっかり抱えて、いた。
+
+@@message{"target":"message"}
+	……なるほど。
+	一度、逃げた仲間が戻ってきたんで……
+	こいつらとしては、一応、警戒はしているわけだ。
+
+@@message{"target":"message"}
+	……さて、俺は。
+	冷酷なギャングのボスは、どうする。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1779.mp3","target":"message"}
+	「放してやれよ、テシカガ。仲間、だろ」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_0_3_0_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0204.mp3","target":"message"}
+	「……えっ」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0154.mp3","target":"message"}
+	「……。はい」
+
+@@se{"playCount":0,"ambient":false,"id":"te","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"10_st_randy_003_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"te"}
+	俺の言葉に、テシカガは意外にもニコニコした顔のま
+	ま、ぱっとランドルフォから手を離して、一歩後ろに
+	下がる。だが、その片手は電話帳を触ったまま――
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1780.mp3","target":"message"}
+	「――ランドルフォ、なんで戻った？
+	　まさか、金が足りないとか言うんじゃないだろうな」
+
+@@soundfade{"volume":0,"time":1500}
+@@message{"faceFile":"10_fa_randy_bad1_0_5_0_0_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0205.mp3","target":"message"}
+	「ち、違うって！！　い、いえ、違います……！
+	　お……俺……」
+
+@@image{"file":"10_st_randy_004_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_2_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0206.mp3","target":"message"}
+	「俺っち、見たんです……！
+	　――フィオーレ兄貴の車……間違いねえ！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1781.mp3","target":"message"}
+	「……なに？」
+
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+	無意識のうちに……
+	俺のケツはソファから浮いて、身体が動いていた。
+	汗まみれの顔でこわばっているランドルフォに、
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_2_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1782.mp3","target":"message"}
+	「あいつの……車？　どういうこった――」
+
+@@message{"target":"message"}
+	俺は詰め寄って、その肩を両手で掴んでいた。
+	その俺の手の中で……
+	ランドルフォは、ゴクッと息を呑んで……言った。
+
+@@image{"file":"10_st_randy_003_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"10_fa_randy_bad1_0_5_0_0_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0207.mp3","target":"message"}
+	「兄貴の使ってた、隠し倉庫の前に……
+	　間違いない、あのメルセデスは兄貴の車だ……！」
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// →[divan03_07utopia04:]
+
+// END

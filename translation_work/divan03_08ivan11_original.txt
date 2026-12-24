@@ -1,0 +1,206 @@
+//シーンID[ divan03_08ivan11 ]
+
+@@sound{"volume":1,"file":"BGM_bad19.mp3"}
+@@image{"file":"BG03_35_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"smoke.png"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@wait{"force":false,"time":500}
+//;背景:デイバン/倉庫街（夜）
+
+@@image{"file":"BG03_34_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@soundfade{"time":2500,"volume":0,"target":"FukusuStep"}
+	倉庫から逃げ出したホーナス一味は、けつまずくよう
+	な勢いと有様で通りに逃げ出し……
+	そして、停めてあった車の方へ群がった。
+
+@@soundfade{"time":500,"volume":0,"target":"FukusuStep"}
+@@message{"faceFile":"","label":"ギャング４","voiceFile":"","target":"message"}
+	「く、くそっ！？　見張りはどこ行きゃがった！？」
+
+@@message{"faceFile":"","label":"ギャング５","voiceFile":"","target":"message"}
+	「あ、あれ……？　やべえ、ボス！
+	　メルセデスのキーがなくなってます……！」
+
+@@message{"faceFile":"28_fa_honus_0_3_1_3_0_1.png","label":"ホーナス","voiceFile":"honus_0105.mp3","target":"message"}
+	「なにぃ！？　クッソァァァッ！
+	　俺のランチアを動かせ、早く！
+	　イタ公がこっちまできちまうぞ！！」
+
+@@message{"target":"message"}
+	最初、純白のメルセデスに駆け寄ったホーナスは、忌々
+	しそうにそのタイヤを蹴飛ばし、セダンとトラック
+	の方へ走る。
+
+@@message{"target":"message"}
+	トラックとセダンは、何事もなかったように路地の片
+	隅に並んで停まっていた。
+	だが、こちらにも見張りの姿はない――
+
+//;SE:車のドア、続いて開き、閉じられる。
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"open","volume":1,"file":"SE_Vehicle_0022.mp3"}
+@@wait{"force":false,"time":200}
+@@se{"playCount":0,"ambient":false,"id":"open2","volume":1,"file":"SE_Vehicle_0021.mp3"}
+@@wait{"force":false,"time":1500}
+@@soundfade{"volume":0,"target":"open2"}
+@@soundfade{"volume":0,"target":"open"}
+@@se{"playCount":0,"ambient":false,"id":"closed","volume":1,"file":"SE_Vehicle_0024.mp3"}
+@@wait{"force":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"closed2","volume":1,"file":"SE_Vehicle_0023.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"volume":0,"target":"closed2"}
+@@soundfade{"volume":0,"target":"closed"}
+@@message{"faceFile":"28_fa_honus_0_3_0_3_0_1.png","label":"ホーナス","voiceFile":"honus_0106.mp3","target":"message"}
+	「急げ、早くしねえかクソ！！」
+
+@@message{"faceFile":"","label":"ギャング４","voiceFile":"","target":"message"}
+	「は、はい……！　く、く……。……え？」
+
+//;SE:キーを差し込む、デコンプ引く
+@@se{"playCount":0,"ambient":false,"id":"key","volume":0.6,"file":"SE_Misc_0015.mp3"}
+@@message{"faceFile":"","label":"ギャング４","voiceFile":"","target":"message"}
+	「……ボス、なんだか臭く――ねえですか？」
+
+@@soundfade{"volume":0,"target":"key"}
+@@message{"faceFile":"28_fa_honus_0_5_0_3_0_1.png","label":"ホーナス","voiceFile":"honus_0107.mp3","target":"message"}
+	「ハア！？　ンなことはどうだっていい、出せ！」
+
+@@message{"target":"message"}
+	そして――
+	ホーナスのセダンに乗れなかった男たちは、溺れかけ
+	木の板に掴まる遭難者のようにトラックに群がる。
+
+@@message{"faceFile":"","label":"ギャング６","voiceFile":"","target":"message"}
+	「早く、早く出せ！」
+
+@@message{"target":"message"}
+	荷台に男たちを満載したトラック、その運転席で。
+	ギャングの一人がキーを回し、デコンプを引く。
+	そして……助手席の男が。
+
+@@message{"faceFile":"","label":"ギャング５","voiceFile":"","target":"message"}
+	「……お、おい、まて、やっぱ臭え……！
+	　ガソリン臭ぇぞ！？」
+
+@@message{"faceFile":"","label":"ギャング７","voiceFile":"","target":"message"}
+	「うるせえ……！　車なんだからあたりメェだろ！
+	　クソッ、かかれポンコツがあ！」
+
+@@message{"target":"message"}
+	トラックの運転席のギャングは――
+	パネルの電灯がポッと点灯したのを見るなり、左足の
+	クラッチを目一杯踏み込んだ。そしてキーを……
+
+//;SE:割れるガラス管　パリン
+
+@@se{"playCount":0,"ambient":false,"id":"glass","volume":0.4,"file":"SE_Action_0004.mp3"}
+@@soundfade{"time":250,"volume":0,"target":"glass"}
+	……回そうとしたその男は、足元……
+	そこに、ガソリンがぶちまけられていることを気にも
+	せず、そして……
+
+@@message{"target":"message"}
+	クラッチペダルの下に仕掛けられていたガラスのアン
+	プルが踏まれて砕けたことに――気づかなかった。
+
+@@soundfade{"volume":0,"time":1500}
+	その男の足元で、
+
+//;SE:薬品反応　シュバー　～倉庫でジャンが使ったのと同じ
+
+@@se{"playCount":0,"ambient":false,"id":"kemu","volume":0.55,"file":"SE_A5_09270.mp3"}
+	ガラス管の中身の濃硫酸が漏れ出し、ガラス管をぐる
+	ぐる巻きにしていた紙リボンに染み込んだ塩素酸カリ
+	ウムと猛烈な反応を起こした。
+
+@@soundfade{"time":500,"volume":0,"target":"kemu"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"beamcanon.png"}
+//;演出　夜のデイバンの街路　トラック大爆発
+//;SE:ガソリン爆発
+
+@@se{"playCount":0,"ambient":false,"id":"fire","volume":1,"file":"SE_Ambient_0036.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"bomb","volume":1,"file":"SE_RBSE_0207.mp3"}
+@@wait{"force":false,"time":750}
+@@se{"playCount":0,"ambient":true,"id":"fire4","volume":0.7,"file":"SE_Ambient_0025.mp3"}
+@@wait{"force":false,"time":750}
+@@image{"file":"BG03_34_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.36,"y":-14,"flipX":false,"file":"BG00_03_red_and_black.png"}
+@@alphafade{"systemAreaVisible":false,"time":2500}
+	トラックの車内と荷台、そしてセダンの周囲にたっぷ
+	りまかれていたガソリンは――
+	一瞬で引火し、どす黒い火炎ですべてを飲み込んだ。
+
+//;SE:ごうごうと燃えるトラック
+@@message{"faceFile":"","label":"ギャング７","voiceFile":"","target":"message"}
+	「ぎ……ガアアーーーッ……！！」
+
+@@message{"faceFile":"","label":"ギャング４","voiceFile":"","target":"message"}
+	「うあ、あ！！　ブぁあ……！！」
+
+@@message{"target":"message"}
+	トラックの運転席がガソリンの爆発で赤黒く染まり、
+	同じく炎に飲まれた荷台からも絶叫がほとばしった。
+	火炎に焼かれた喉から、壊れた笛のような悲鳴が――
+
+@@message{"target":"message"}
+	同じく、ガソリンの炎で車内を舐められ燃え上がった
+	セダンの中でも、人間の形をした炎がもがき……
+	そして、
+
+//;SE:セダンのドア乱暴に開く
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":1000,"volume":0,"target":"fire"}
+@@soundfade{"time":1000,"volume":0,"target":"bomb"}
+@@se{"playCount":0,"ambient":false,"id":"door","volume":1,"file":"SE_Vehicle_0022.mp3"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"down","volume":1,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@message{"faceFile":"28_fa_honus_0_5_1_3_0_1.png","label":"ホーナス","voiceFile":"honus_0108.mp3","target":"message"}
+	「が、があああ！　くそ、く！　クソァアア！」
+
+@@message{"target":"message"}
+	スーツのところどころが燃え焦げているホーナスがド
+	アを開けて地面に転がり、這いずって逃げる。
+	ホーナスは焦げている自分の頭をかきむしり、
+
+@@soundfade{"volume":0,"target":"down"}
+@@soundfade{"volume":0,"target":"door"}
+@@message{"faceFile":"28_fa_honus_0_3_1_3_0_1.png","label":"ホーナス","voiceFile":"honus_0109.mp3","target":"message"}
+	「ぐ……！　腐れ……イタ公があああ……！」
+
+@@message{"target":"message"}
+	……逃げられたのは――
+	ホーナス一人だけ、だった。
+
+@@message{"target":"message"}
+	トラックの荷台から、燃えている腕と顔が見えていた
+	が、それも炎に舐められ形が消える。
+	セダンの方は、燃料タンクに引火し、
+
+//;SE:ガソリン爆発
+@@se{"playCount":0,"ambient":false,"id":"fire3","volume":1,"file":"SE_Ambient_0036.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"fire2","volume":1,"file":"SE_Ambient_0037.mp3"}
+@@image{"target":"EFF1","alpha":0.74,"y":-14,"flipX":false,"file":"BG00_03_red_and_black.png"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@message{"faceFile":"28_fa_honus_0_5_1_3_0_1.png","label":"ホーナス","voiceFile":"honus_0110.mp3","target":"message"}
+	「ひ、ひえええ！　くそ、があああ……！
+	　……い、ヴァンのやろおお！
+	　おぼえてやがれ、くそ、クソがああ……！」
+
+@@soundfade{"time":1000,"volume":0,"target":"fire4"}
+@@soundfade{"time":1000,"volume":0,"target":"fire3"}
+@@soundfade{"time":1000,"volume":0,"target":"fire2"}
+@@message{"target":"message"}
+	ホーナスは、こげた服と髪を必死にはたきながら赤黒
+	い爆炎が照らしている街路を、這いずるようにして――
+	暗がりへと、虫けらのように逃げていった。
+
+// →[divan03_08ivan12:]
+
+@@sestop{}
+// END

@@ -1,0 +1,259 @@
+//シーンID[ divan08_01cr5officer01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+//;■ジャンとイヴァンの邂逅後。ジャンたちの襲撃に困り果てた役員会がベルナルドとルキーノを使ってジャン一党に反撃を図る。
+//;背景:デイバン/デイバンホテル/外観（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_14_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+	デイバンホテル。
+	デイバン市の中央市街の北側に建つその歴史ある
+	ホテル、その最上階……
+
+//;背景:デイバン/デイバンホテル/ラウンジ（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_16_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	デイバンホテルの最上階ホール。
+	街と港まで一望できるその豪華なホールに、
+	宿泊客たちの姿はなかった。
+
+//;SE:エレベーター到着　開くドア　少し遠目
+
+@@se{"playCount":0,"ambient":false,"id":"bell1","volume":0.5,"file":"SE_ld1_00186.mp3"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"elevator1","volume":0.5,"file":"SE_Facilities_0007.mp3"}
+@@image{"file":"BG00_00_white_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical04_hrz.png"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"bell1"}
+@@soundfade{"time":1000,"volume":0,"target":"elevator1"}
+	そのホールの奥、観葉植物とカーテンに半ば隠されて
+	いるエレベーターボックスから、到着のベル、そして
+	絨毯を進むいくつもの足音が静かに、響く。
+
+//;SE:絨毯の上の足音　複数
+@@se{"playCount":0,"ambient":true,"id":"mobStep1","volume":0.4,"file":"SE_Footstep_0059.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":150}
+@@se{"playCount":0,"ambient":true,"id":"mobStep2","volume":0.6,"file":"SE_S182-05.mp3"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"mobStep3","volume":0.7,"file":"SE_Footstep_0059.mp3"}
+@@message{"faceFile":"","label":"黒服１","voiceFile":"","target":"message"}
+	「――オルトラーニ、グレゴレッティの両名を連行い
+	　たしました」
+
+@@soundfade{"time":1500,"volume":0,"target":"mobStep1"}
+@@soundfade{"time":1500,"volume":0,"target":"mobStep2"}
+@@soundfade{"time":1500,"volume":0,"target":"mobStep3"}
+	黒服に身を固めた男の報告に、ホールにいた男たち、
+	コンプレートに身を固めた役員会の私兵たちが小さく
+	合図を送り――黒服たちの一団は、前に進む。
+
+@@message{"faceFile":"","label":"私兵","voiceFile":"","target":"message"}
+	「……そっちだ。そこに立たせろ」
+
+@@message{"target":"message"}
+	私兵の一人が、犬に合図でもするようにして手を振る。
+	黒服と、スーツの下に銃を呑んだ護衛たちに囲まれる
+	ようにして連れてこられたのは……
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_0_0_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0212.mp3","target":"message"}
+	「……。ふん――」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_2_0_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0206.mp3","target":"message"}
+	「……カッツォ。ようやくお出ましか」
+
+@@message{"target":"message"}
+	このデイバンホテルに幽閉されていた、二人の男。
+	ＣＲ：５の幹部、ベルナルド・オルトラーニ。
+	そして同じく幹部の、ルキーノ・グレゴレッティ。
+
+@@message{"target":"message"}
+	二人は、エレベーターでお互いの顔を見てから――
+	何も言葉をかわさずとも、お互いの、そして組織の状
+	況への認識が同じなのを察し、そして沈黙。
+
+@@message{"target":"message"}
+	こうして――
+	二人は、彼らの組織の裁判の法廷である、このホテル
+	の最上階ホールまで連行されてきていた。
+
+@@message{"target":"message"}
+	ベルナルドとルキーノが並ばされ、足を止めたその先
+	には……
+	この裁判の判事である老人たちの姿が、あった。
+
+//;↓ベルナルドとルキーノ、事件後カヴァッリと初めて面会。ふたりとも、カヴァッリは味方という認識。
+@@message{"faceFile":"03_fa_bernardo_bad1_1_3_3_3_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0213.mp3","target":"message"}
+	「……カヴァッリ殿……！」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_2_0_4_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0207.mp3","target":"message"}
+	「ご無事でしたか……」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0056.mp3","target":"message"}
+	「……ふん――」
+
+//;↓カヴァッリ。役員会の反逆に巻き込まれた可愛い部下を助けられなかったうえに、孫娘の誘拐があってかなり疲労。
+@@message{"faceFile":"34_fa_cavalli_0_1_0_3_1_0.png","label":"カヴァッリ","voiceFile":"cavalli_0001.mp3","target":"message"}
+	「…………」
+
+@@message{"target":"message"}
+	豪奢なソファに、巨体を深々と沈めているボンドーネ
+	の総帥と、そのかたわらで萎れたように小さく見えて
+	いるカヴァッリ幹部。
+
+@@message{"target":"message"}
+	ＣＲ：５現役の大物、二人。
+	その背後には、護衛の私兵たちがずらりと壁を作って
+	居並んでいた。
+
+@@message{"target":"message"}
+	ベルナルドたちは、その光景を見……
+
+@@message{"target":"message"}
+	違和感に目を細めていたが、何も言わない。
+	その彼らに――
+	ドン・ボンドーネが小さく手を動かし、言った。
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0057.mp3","target":"message"}
+	「……そこに掛けろ。オルトラーニ。グレゴレッティ」
+
+//;↓ベルナルドとルキーノ、雰囲気が違うことを察して押しています。
+@@message{"faceFile":"04_fa_luchino_bad1_1_2_0_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0208.mp3","target":"message"}
+	「おや。何かと思えば――
+	　被疑者の俺たちに、腰を下ろせ、ですか？
+	　どういう風の吹き回しかな、ドン・ボンドーネ」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_1_0_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0214.mp3","target":"message"}
+	「こちらはてっきり、とうとう死刑判決かと思ってこ
+	　の場に来たのですが――
+	　今宵は、役員会のみなさんがご不在の様子」
+
+@@message{"faceFile":"","label":"私兵","voiceFile":"","target":"message"}
+	「口を慎め、ポルコ・メルダ！」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_2_2_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0209.mp3","target":"message"}
+	「ほう」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_3_0_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0215.mp3","target":"message"}
+	「下っ端風情が俺たちを豚呼ばわりとは――。
+	　われわれの名誉はまだ、回復されていないのですね」
+
+@@message{"faceFile":"34_fa_cavalli_0_1_0_3_1_0.png","label":"カヴァッリ","voiceFile":"cavalli_0002.mp3","target":"message"}
+	「……。かけてくれ、ふたりとも。
+	　すまん……。話が、ある――」
+
+@@message{"target":"message"}
+	恩人であるカヴァッリ老の、絞り出すような声に。
+	ベルナルドとルキーノはちらと目を動かしてから……
+	背後にあるソファに、注意深く腰を下ろした。
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_2_2_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0210.mp3","target":"message"}
+	「……どういうことだ。
+	　役員会のペンギンどもが今日はお留守だぜ？」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_1_0_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0216.mp3","target":"message"}
+	「わかっている。いつもの……
+	　ぎゃあぎゃあ喚かれるだけの糾弾会ではなさそう、
+	　だな……」
+
+@@message{"target":"message"}
+	二人が小さく、言葉をかわすと――
+	年老いても、なお萎んでいない巨体をソファに沈めて
+	いたドン・ボンドーネが。ゆっくりと身を起こす。
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0058.mp3","target":"message"}
+	「――先に言っておく。
+	　貴様ら両名、いや、ＣＲ：５幹部会どもへの容疑は
+	　晴れるどころか、いっそう疑わしいものとなった」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0059.mp3","target":"message"}
+	「命令無視による、勝手な脱獄計画と実行。
+	　それによる組織への被害。
+	　さらには、敵対組織との癒着――他にも、ある」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_2_5_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0211.mp3","target":"message"}
+	「そいつはもう聞き飽きたぜ。
+	　――ここに連れてこられて……何回やった？
+	　裁判ごっこのお遊戯会を」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_1_1_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0217.mp3","target":"message"}
+	「俺の知る限り３回だな。
+	　……いま、ドン・ボンドーネが仰った我々への容疑、
+	　それを糾弾していた役員会のみなさんが――」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_1_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0218.mp3","target":"message"}
+	「本日は、お姿が見えませんが。これはいったい？」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0060.mp3","target":"message"}
+	「貴様らは、この場で処刑されるのがふさわしい――
+	　オメルタに背いた、裏切り者の容疑がかかっている
+	　のだ、それを……忘れるな」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_1_0_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0212.mp3","target":"message"}
+	「だったら。
+	　どうして俺たちにこの場で息をさせている？
+	　さっさとハジけばいいだろう？」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_3_0_1_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0219.mp3","target":"message"}
+	「それに、イヴァンは、ジュリオは――！」
+
+@@message{"faceFile":"34_fa_cavalli_0_1_0_3_1_0.png","label":"カヴァッリ","voiceFile":"cavalli_0003.mp3","target":"message"}
+	「まあ、待て。……それも、今から話す。
+	　それより、これがお前たちが無罪の証を立て――
+	　生き残る、最後のチャンス……じゃ」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_2_3_0_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0213.mp3","target":"message"}
+	「なんですって？」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0061.mp3","target":"message"}
+	「――カヴァッリが言ったとおりだ。
+	　貴様ら、ＣＲ：５幹部会は重罪を犯した。
+	　本来ならオメルタのもとに、処刑するところだ」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0062.mp3","target":"message"}
+	「もちろん、今回の事件には、現在も行方不明のまま
+	　の奴め、アレッサンドロの関与も……疑われる」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_1_2_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0220.mp3","target":"message"}
+	「……。やはり、ボスはまだ――」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_2_1_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0214.mp3","target":"message"}
+	「……カッツォ、役員のペンギンどもがやかましいと
+	　おもったら――そういうことかよ……」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0063.mp3","target":"message"}
+	「貴様らには、自分たちのしでかしたことの――
+	　始末を、つけてもらおう。
+	　貴様らの愚かさと、その罪は……」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0064.mp3","target":"message"}
+	「……貴様らの、血で――あがなうが、いい」
+
+//;↓無力感と絶望感……
+@@message{"faceFile":"34_fa_cavalli_0_1_1_4_1_0.png","label":"カヴァッリ","voiceFile":"cavalli_0004.mp3","target":"message"}
+	「……ぁ、あ……」
+
+@@message{"target":"message"}
+	ドン・ボンドーネは背後にいた私兵たちに小さく手を
+	振って、用意してあったものを持ってこさせる。
+
+//;SE:新聞紙を束でバサバサ
+
+@@se{"playCount":0,"ambient":false,"id":"sinbunsi1","volume":1,"file":"SE_A6_17469.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"sinbunsi1"}
+	それは――
+	デイバン、そしてＮＹや東海岸で発刊されて
+	いる新聞の束だった。
+
+// →[divan08_01cr5officer02:]
+@@sestop{}
+// END

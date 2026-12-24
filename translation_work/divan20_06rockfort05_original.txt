@@ -1,0 +1,206 @@
+//シーンID[ divan20_06rockfort05 ]
+
+@@sound{"file":"BGM_bad06.mp3","volume":1}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;■ジュリオにさらわれないルート。
+//;SE:遠くから響いてくるパトカーサイレン　複数
+
+@@se{"ambient":true,"playCount":0,"volume":0,"file":"SE_siren_A.mp3","id":"siren1"}
+@@soundfade{"volume":0.3,"target":"siren1","time":1000}
+@@wait{"time":250,"force":false}
+@@se{"ambient":true,"playCount":0,"volume":0,"file":"SE_siren_B.mp3","id":"siren2"}
+@@soundfade{"volume":0.3,"target":"siren2","time":1000}
+@@wait{"time":500,"force":false}
+@@message{"target":"message"}
+	……ッ！？　しまっ……た――
+
+@@image{"y":-14,"file":"BG50_01_07.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+	ジュリオが、何か迷いで喉をつまらせ、言った。
+	その声の向こうに……
+	サイレンの音が、いくつも重なって響いてきていた。
+
+@@message{"target":"message"}
+	俺と、ジュリオの意識が一瞬、そちらに向いたとき。
+
+@@soundfade{"volume":0,"target":"siren1","time":500}
+@@soundfade{"volume":0,"target":"siren2","time":1000}
+@@soundfade{"time":1500,"volume":0}
+@@image{"y":-14,"file":"BG03_03_07.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_LF_0015.mp3","id":"gaba1"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@soundfade{"volume":0,"target":"gaba1","time":1500}
+//;↓ダウンから意識回復　でもＨＰは赤ゲージ
+@@message{"faceFile":"02_fa_baxy_bad2_1_7_2_1_0_2_0_0.png","target":"message","label":"バクシー","voiceFile":"baxy_1741.mp3"}
+	「……ぐ……がぁああああああ……！！」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_3_1_0_0_2.png","target":"message","label":"ジュリオ","voiceFile":"giulio_0332.mp3"}
+	「……ッ！？」
+
+@@sound{"file":"BGM_bad05.mp3","volume":1}
+//;SE:ガシッと捕まえる　パンチっぽく
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Action_0009.mp3","id":"gashi1"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@soundfade{"volume":0,"target":"gashi1","time":1500}
+	ピクリとも動かなかったバクシーが、吼えて。
+	腕が、手が、ナイフを構えたまま凍りついていたジュ
+	リオを捕らえ――
+
+//;SE:投げ飛ばし、と言うかキック
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Action_0007.mp3","id":"kick1"}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","target":"EFF1","flipX":false}
+@@alphafade{"time":100,"systemAreaVisible":false}
+@@wait{"time":100,"force":false}
+@@image{"y":-14,"file":"eraser.png","target":"EFF1","flipX":false}
+@@alphafade{"time":150,"systemAreaVisible":false}
+@@soundfade{"volume":0,"target":"kick1","time":1500}
+@@message{"faceFile":"05_fa_giulio_bad1_0_2_3_1_0_0_2.png","target":"message","label":"ジュリオ","voiceFile":"giulio_0333.mp3"}
+	「……ぐ！！」
+
+//;↓うぜえー！　を攻撃ボイス、絶叫風味で
+@@message{"faceFile":"02_fa_baxy_bad2_1_7_5_1_0_2_0_0.png","target":"message","label":"バクシー","voiceFile":"baxy_1742.mp3"}
+	「……ぅ……ぜええええええ……！！」
+
+@@message{"target":"message"}
+	死体のように転がっていたバクシーは動く方の足で、
+	ブーツでジュリオの身体をひっかけ、蹴り、そして――
+	腕力に任せてジュリオを投げ飛ばしていた。
+
+@@message{"target":"message"}
+	あ、あ……！？
+
+//;SE:投げられる風切り
+//;SE:薄い鉄板にぶち当たる　そのまま崩れるガラクタ
+
+@@se{"ambient":false,"playCount":0,"volume":0.5,"file":"SE_A5_10315.mp3","id":"nageru1"}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Action_0007.mp3","id":"don1"}
+@@image{"y":-14,"file":"BG00_00_white.png","target":"back","flipX":false}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":true}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":true}
+@@image{"y":-14,"file":"BG50_01_07.png","target":"back","flipX":false}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_RBSE_0227.mp3","id":"ban1"}
+@@se{"ambient":false,"playCount":0,"volume":0.5,"file":"SE_A1_08143.mp3","id":"hakai1"}
+@@colorflush{"preTime":100,"time":100,"postTime":250,"color":-83886081}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@soundfade{"volume":0,"target":"nageru1","time":1500}
+@@soundfade{"volume":0,"target":"don1","time":1500}
+@@soundfade{"volume":0,"target":"ban1","time":1500}
+@@soundfade{"volume":0,"target":"hakai1","time":1500}
+@@message{"target":"message"}
+	ジュリオの身体は――
+	返り血と、そして自分の血で赤く汚れた白いスーツ姿
+	が投げ飛ばされ……ボロ布のように力なく、ジュリオは。
+
+@@message{"target":"message"}
+	廃倉庫の壁にぶち当たって、その壁ごと崩れて暗がり
+	の中に見えなくなった。
+	……あとには、真っ黒な破孔だけが――
+
+//;SE:パトカーの群れ　近づいてくる
+@@image{"y":-14,"file":"BG03_03_07.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"02_fa_baxy_bad2_1_6_2_1_0_2_0_0.png","target":"message","label":"バクシー","voiceFile":"baxy_1743.mp3"}
+	「は……ァ、あ……クソ……！
+	　――逃げられた、くそ……！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_2_1_0_0_1_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_2650.mp3"}
+	「……バクシー……！　おい、おまえ――」
+
+//;↓ドラゴンスクリューで足と胴体にダメージ、吐血
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_2_3_0_2_0_0.png","target":"message","label":"バクシー","voiceFile":"baxy_1744.mp3"}
+	「……助かったぜ、ジャン。……ヅ……！
+	　……ガ、げボッ……！
+	　って。言いたいところだけどよお」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_6_2_1_0_2_0_0.png","target":"message","label":"バクシー","voiceFile":"baxy_1745.mp3"}
+	「――俺はダメだ、足がかたっぽ動かねえ、わ……
+	　ガ、ハ……げ、え……
+	　逃げろ、ジャン――」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_2_1_0_0_1_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_2651.mp3"}
+	「な……！　くそ、何言ってんだこの……！」
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_RBSE_1320.mp3","id":"chi1"}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","target":"EFF1","flipX":false}
+@@alphafade{"time":100,"systemAreaVisible":false}
+@@wait{"time":100,"force":false}
+@@image{"y":-14,"file":"eraser.png","target":"EFF1","flipX":false}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"volume":0,"target":"chi1","time":1000}
+	バクシーは、倒れたまま……
+	俺の方を見て、何か言おうとして――
+	言葉のかわりに、ゲボッと血のゲロを吐いていた。
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_LF_0013.mp3","id":"okosu1"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@soundfade{"volume":0,"target":"okosu1","time":1500}
+	俺はバクシーに駆け寄って、その腕をひっつかんで起
+	こそうとする、が……
+	クソッ、この野郎……重てえ、動かねえ……！
+
+@@message{"faceFile":"01_fa_gian_bad1_0_8_2_1_0_0_1_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_2652.mp3"}
+	「クソッ、何やってんだ起きろ……！
+	　こんなところでポリなんぞに……冗談じゃねえぞ！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_6_4_1_0_2_0_0.png","target":"message","label":"バクシー","voiceFile":"baxy_1746.mp3"}
+	「……すまねえ、まじ動け……ねえわ。
+	　あいつら……
+	　動くやつだけ、連れて――ガ、げほ……！」
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_A5_13416.mp3","id":"chi2"}
+@@image{"y":-14,"file":"BG00_02_red_filter01.png","target":"EFF1","flipX":false}
+@@alphafade{"time":100,"systemAreaVisible":false}
+@@wait{"time":100,"force":false}
+@@image{"y":-14,"file":"eraser.png","target":"EFF1","flipX":false}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"volume":0,"target":"chi2","time":1500}
+	また、バクシーの口から粘っこい血が溢れた。
+	……この野郎の、こんなザマを見るのが初めてで。
+	俺は、身体とアタマが固まっちまう。
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_S181-94.mp3","id":"Step1"}
+@@image{"y":-14,"file":"BG03_03_07.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"volume":0,"target":"Step1","time":1500}
+	その俺に、ヨタつくような足音が近づき、
+
+@@image{"y":-14,"file":"10_st_randy_003.png","target":"image1","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_4_0_0_0_2_0.png","target":"message","label":"ランドルフォ","voiceFile":"randy_0586.mp3"}
+	「あっ、あ……！　ジャン、さん……！
+	　ば、バクシーさんは、その！？
+	　さっきの白い野郎は、どこに！？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_5_2_1_0_0_1_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_2653.mp3"}
+	「く……！　おまえら、は――
+	　ちくしょう！
+	　なんで、さっさと逃げてなかったんだ馬鹿ったれ！」
+
+//;SE:ショットガンを折る　装填２発　ゆっくり
+
+@@se{"ambient":false,"playCount":0,"volume":0.65,"file":"SE_Action_0013.mp3","id":"oru1"}
+@@image{"y":-14,"file":"BG03_03_07.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"volume":0,"target":"oru1","time":1500}
+	バクシーはぶっ倒れたまま、ショットガンを抜いて銃
+	身を折ると――
+	ぎこちなく震える指で、そこに弾を２発、押し込む。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_2_3_0_0_1_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_2654.mp3"}
+	「おい、なにやってんだよ……？
+	　立てねえのかバクシー、おい……！」
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Apparel_0006.mp3","id":"te1"}
+@@soundfade{"volume":0,"target":"te1","time":1500}
+	バクシーは俺に答えず、血の音が絡んでいるセキをし
+	ながら……折っていたショットガンをもとに戻し、そ
+	れを頭の方へ――動かした。
+
+// →[divan20_06rockfort06:]
+@@sestop{}
+// END

@@ -1,0 +1,69 @@
+//シーンID[ divan13_02newspaper ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG03_19_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_bad08.mp3"}
+@@message{"target":"message"}
+
+//;SE:遠めの、イメージ敵銃声、マシンガン　爆発
+
+@@message{"target":"message"}
+
+//;フェードアウトの黒画面
+//;画面演出　新聞が画面にいくつもカットイン？
+//;演出SE　新聞の輪転機　ガシャシャシャシャ……
+//;↓ノベルタイプのテキスト表示
+@@se{"playCount":0,"ambient":false,"id":"sinbunsi1","volume":1,"file":"SE_A6_17469.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG03_27_02.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@soundfade{"time":1500,"volume":0,"target":"sinbunsi1"}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG10_26_01.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;SE:新聞SE流しながら
+//;演出　フェードアウト
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[divan13_03flashback:＜P_DivanEnd_10 == ON＞]
+// →[divan14_01dream:＜P_DivanEnd_10 == OFF＞]
+@@sestop{}
+// END

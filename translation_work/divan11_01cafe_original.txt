@@ -1,0 +1,149 @@
+//シーンID[ divan11_01cafe ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;↓翌日、ドッグ・グレイブ、襲撃再開。情報戦セカンドステージ
+//;背景:デイバン/中心街（朝）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_19_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+	その日の朝を迎えた、デイバン市街。
+	連日の襲撃を受けたコーサ・ノストラ、そしてアウト
+	ランダーのやくざたちは――
+
+@@message{"target":"message"}
+	彼らが支配してまだ日が浅い地区、その根城にしてい
+	る店に夜のうちから立てこもり、守りを固めていた。
+	朝日が昇り、彼らの警戒心が疲労に負けてきた……頃。
+
+//;演出SE　トラック急襲、軍用マシンガン一斉射
+//;SE:破壊される店舗、砕けるガラス　男たちの絶叫
+@@sound{"volume":1,"file":"BGM_bad08.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"MachineGun1","volume":0.6,"file":"SE_Weapon_0005.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@se{"playCount":0,"ambient":false,"id":"glass1","volume":1,"file":"SE_Action_0003.mp3"}
+@@colorflush{"color":-100663297,"time":50,"postTime":250,"preTime":100}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"hakai1","volume":0.65,"file":"SE_A1_08143.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":1000,"volume":0,"target":"hakai1"}
+@@message{"faceFile":"","label":"シカゴマフィア48","voiceFile":"","target":"message"}
+	「く、くそが……！　こんな朝っぱら……！
+	　ぐあ！　ああ……！！」
+
+@@soundfade{"time":1000,"volume":0,"target":"MachineGun1"}
+@@soundfade{"time":500,"volume":0,"target":"glass1"}
+@@message{"faceFile":"","label":"シカゴマフィア49","voiceFile":"","target":"message"}
+	「相手はトラック１台だ！
+	　逃げんな馬鹿野郎、返り討ちにしろ！！」
+
+//;SE:打ち合い　軍用銃とヤクザ
+
+@@se{"playCount":0,"ambient":false,"id":"MachineGun2","volume":0.6,"file":"SE_Weapon_0005.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"MachineGun2"}
+	トラックの荷台にいる、数丁の銃口から吐き出されて
+	いるとは思えないほどの、弾丸、火力の嵐。
+	それに引き裂かれたカフェの入り口は一瞬で残骸に、
+
+@@soundfade{"time":500,"volume":0,"target":"MachineGun2"}
+@@se{"playCount":0,"ambient":false,"id":"MachineGun3","volume":0.6,"file":"SE_Weapon_0005.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"BLOOD_1","volume":1,"file":"SE_ld1_00080.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"butubutu.png"}
+@@image{"file":"BG03_19_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+	そして店の奥に這いずり逃げる前に引き裂かれたマフィ
+	アたちの死体が、弾丸が襲ってくるたびにさらに肉
+	片と鮮血を散らす。
+
+@@soundfade{"time":500,"volume":0,"target":"BLOOD_1"}
+@@message{"faceFile":"","label":"シカゴマフィア48","voiceFile":"","target":"message"}
+	「クソァア！　ファック、デイバンのカッペが！
+	　こっちのほうが人数が多いんだ……！
+	　突っ込んできやがったら……返り討ち――」
+
+@@soundfade{"time":500,"volume":0,"target":"MachineGun3"}
+//;SE:銃撃戦　その背後で、蹴破られるドア
+
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_Facilities_0023.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf04_cylindrical04_hrz.png"}
+@@soundfade{"time":1500,"volume":0,"target":"door1"}
+	店のカウンター、そして持ち込んだ家具の後ろに隠れ
+	て軍用マシンガンの火力から逃れていた男たちの耳に、
+	彼らの背後で響いた、別の音が突き刺さった。
+
+@@se{"playCount":0,"ambient":false,"id":"taosu1","volume":1,"file":"SE_A5_07219.mp3"}
+@@colorflush{"color":-100663297,"time":50,"postTime":250,"preTime":100}
+@@message{"target":"message"}
+	それは――
+	彼らが出入りに使っていた、店の裏口の扉。
+	それが、ハンマーのような靴で蹴倒された音だった。
+
+@@soundfade{"time":1000,"volume":0,"target":"taosu1"}
+@@image{"file":"BG03_52_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	そして……扉がカードのように踏み倒されたそこには。
+
+@@message{"faceFile":"","label":"シカゴマフィア49","voiceFile":"","target":"message"}
+	「な……？　なんだ、てめ……！？　げっ！？」
+
+//;リッカルド登場
+@@image{"file":"08_st_riccardo_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_0_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0282.mp3","target":"message"}
+	「――遅いぜ、ヤクザども」
+
+@@message{"faceFile":"","label":"シカゴマフィア49","voiceFile":"","target":"message"}
+	「く……くそ！！　こっからも……！！
+	　死ねやあああ！！」
+
+//;SE:ピストル乱射
+
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":1,"file":"SE_Weapon_0034.mp3"}
+@@screeneffect{"y":8,"type":"star","time":150,"x":8}
+	突然、背後を取られたマフィアたちは――
+	怪物のように大きく見えるその男に銃口を向け、メチャ
+	クチャに引き金を引く。……が。
+
+@@soundfade{"time":500,"volume":0,"target":"Pistol1"}
+//;SE:銃声と肉体ヒット　複数
+@@se{"playCount":0,"ambient":false,"id":"MachineGun4","volume":0.6,"file":"SE_Weapon_0005.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"BLOOD_2","volume":1,"file":"SE_ld1_00080.mp3"}
+@@colorflush{"color":4294901760,"time":50,"postTime":50,"preTime":50}
+@@message{"faceFile":"","label":"シカゴマフィア49","voiceFile":"","target":"message"}
+	「うあ、あ……！　ファアアアック！」
+
+@@soundfade{"time":500,"volume":0,"target":"BLOOD_2"}
+@@image{"file":"BG03_52_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"08_st_riccardo_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+	その巨漢は、裏口を見張っていたはずの男を……
+	首が青草のように折られたその男の身体を軽々と掴ん
+	でいた巨漢は、死体を弾除けの盾にし――
+
+@@soundfade{"time":1500,"volume":0,"target":"MachineGun4"}
+//;SE:重量武器　ジャキン構え
+//;演出　外からの制圧射撃、停止
+
+@@se{"playCount":0,"ambient":false,"id":"jaki1","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"jaki1"}
+	――ベルトに差してあった、片手持ちの軍用シャベル
+	を大きな手に持って。
+	怒声、そして悲鳴を上げるヤクザたちの方に進んだ。
+
+//;SE:ゆっくり進むリッカルド　散発的ピストル
+//;演出SE　一方的な近接殺戮、リッカルドのシャベル
+//;シーン切り替え　フェードアウト
+// →[divan11_02station:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

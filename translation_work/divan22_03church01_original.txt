@@ -1,0 +1,293 @@
+//シーンID[ divan22_03church01 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+@@se{"ambient":true,"playCount":0,"volume":0,"file":"SE_Rain_Loop1.mp3","id":"ame1"}
+@@soundfade{"volume":0.5,"target":"ame1","time":1000}
+//;デイバンホテルでカヴァッリとの会話後のシーン
+//;ジャンに資金を与えていたテレサを始末しに来たふたり。
+//;最初は黒画面から
+//;演出SE　雨降り　ゆっくり静か　センチメンタル
+//;背景:デイバン/ダウンタウン（夜、雨）
+// ▼BG：画像コマンド
+@@image{"y":-14,"file":"BG03_45_06.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+	１１月の、凍るような雨が降り止まない――その夜。
+
+//;背景:デイバン/ダウンタウン/教会/外観（夜、雨、奥の方に小さな灯火）
+//;SE:雨の中、走ってきて止まるセダン
+
+@@image{"y":-14,"file":"BG03_46_03.png","target":"back","flipX":false}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	事件のあと、警察の取り調べと現場検証。
+	そしてさながら戦場のようだった惨劇の跡から死体が
+	回収され、しばらくは無人だった聖リタ修道院。
+
+@@message{"target":"message"}
+	その教会に――
+	破れた窓や弾痕もそのままの礼拝堂に、その夜。
+	数週間ぶりに、小さな明かりが灯って……いた。
+
+@@soundfade{"volume":0.2,"target":"ame1","time":2500}
+//;背景:デイバン/ダウンタウン/教会/礼拝堂（夜、銃撃戦後、祭壇の燭台に明かり）
+
+@@image{"y":-14,"file":"BG03_49_04.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+	銃弾に引き裂かれ、床や壁に飛び散り、べったりと汚
+	す赤黒い血のシミもそのままの、礼拝堂――
+	だが、その祭壇には……
+
+@@message{"target":"message"}
+	いくつものロウソクの火が灯されていた。
+	雨の音だけが空気の中に堆積してゆく、闇の中。
+	そのいくつもの灯が、祭壇と十字架を照らす中。
+
+@@message{"faceFile":"14_fa_teresa_0_0_1_0_0.png","target":"message","label":"テレサ","voiceFile":"teresa_0146.mp3"}
+	「――…………」
+
+@@message{"target":"message"}
+	白と、黒のシルエットが祭壇に向かい、祈るようにし
+	てひざまずいていた。
+	祈るように――
+
+@@message{"target":"message"}
+	その白と、黒の影。
+	修道服を身にまとったテレサ院長は祈りを唱えること
+	もなく、ただ……祭壇に向かい、頭を垂れていた。
+
+@@message{"target":"message"}
+	その彼女の背後に。
+
+//;SE:礼拝堂、木の床をゆっくり進んでくる革靴　二人
+
+@@se{"ambient":true,"playCount":0,"volume":0.5,"file":"SE_Footstep_0058.mp3","id":"FukusuStep1"}
+@@message{"target":"message"}
+	革靴が木の床を、静かに、重く踏みながら進む音が――
+	二人の男が進んでくるその足音が響いていた。
+	足音は、テレサの背後まで進み、そして。
+
+@@soundfade{"volume":0,"target":"FukusuStep1","time":1500}
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","target":"message","label":"テレサ","voiceFile":"teresa_0147.mp3"}
+	「……遅かったわね」
+
+@@message{"target":"message"}
+	振り返りもせずに、テレサが静かに言った。
+	その声に――二人の男の足音が、止まる。
+	数呼吸分の沈黙のあと、
+
+@@soundfade{"volume":0,"target":"ame1","time":2000}
+@@sound{"file":"BGM_bad15.mp3","volume":1}
+@@message{"faceFile":"14_fa_teresa_0_0_1_0_0.png","target":"message","label":"テレサ","voiceFile":"teresa_0148.mp3"}
+	「アレックスが来るかと思っていたけど……
+	　そんなわけはないわね。
+	　あの男はむかしから、そういうやつだったから」
+
+//;ソレッラ:イタリア語でシスターのこと。
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_0_0_0_0_0_0.png","target":"message","label":"ベルナルド","voiceFile":"bernardo_0399.mp3"}
+	「――夜分遅くに、失礼を。ソレッラ・テレサ。
+	　あなたがこちらにお戻りとの報告を受けました。
+	　そのご様子ですと……」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_2_0_0_0_0_0.png","target":"message","label":"ベルナルド","voiceFile":"bernardo_0400.mp3"}
+	「われわれが、何のためにここに来たのかは――
+	　ご存知、のようですね」
+
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","target":"message","label":"テレサ","voiceFile":"teresa_0149.mp3"}
+	「……ええ。
+	　もう何かを隠したり偽ったりする気は、ないわ。
+	　あなたたちが嗅ぎつけた、そのとおりよ」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_0_4_0_0_1.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0395.mp3"}
+	「では……やはり、あなたが――」
+
+@@message{"target":"message"}
+	その大きな身体を雨で濡らしていた伊達男が。
+	ルキーノが言葉を見つけられなかったように口ごもる。
+	――その彼らの前で、テレサ院長は静かに、立ち。
+
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","target":"message","label":"テレサ","voiceFile":"teresa_0150.mp3"}
+	「そうよ。
+	　貴方たちの言葉で言うと、私が黒幕――
+	　ジャンカルロを動かしていたのは、私……」
+
+@@message{"target":"message"}
+	そう言って振り返った修道女の顔には……
+	何の表情も、浮かんでいなかった。
+	恐怖も、悔恨も、悲痛も――
+
+@@message{"target":"message"}
+	何の色もない、この雨の夜のような表情だった。
+
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","target":"message","label":"テレサ","voiceFile":"teresa_0151.mp3"}
+	「あの子にカネを渡して、仲間を集めさせて……
+	　この街に入り込んだヤクザ共と、それを追い返すこ
+	　ともできない地元のヤクザにけしかけた――」
+
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","target":"message","label":"テレサ","voiceFile":"teresa_0152.mp3"}
+	「全部、私が仕組んだこと。
+	　――どう、これでいいかしら？
+	　あなた達はもっと早く気づくと思っていたけどね」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_5_0_0_0_0_0.png","target":"message","label":"ベルナルド","voiceFile":"bernardo_0401.mp3"}
+	「……お恥ずかしい話です。
+	　我々も、まさか――教会の、しかもジャンの育ての
+	　親であるあなたが、そんなことをするとは……」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_2_0_0_0_0_0.png","target":"message","label":"ベルナルド","voiceFile":"bernardo_0402.mp3"}
+	「思いつきもしませんでした。
+	　ジャンの配下……ＤＧ構成員の死体から出てきたド
+	　ル札の番号を照会して、ようやく――です」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_1_4_0_0_1.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0396.mp3"}
+	「その番号が、我々がこの教会に献納したドル札と一致
+	　――しかもその数は１０枚以上あった。
+	　出来ることなら……間違いであってほしかった」
+
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","target":"message","label":"テレサ","voiceFile":"teresa_0153.mp3"}
+	「……フフ、ヤクザのくせに地味なことをするわね。
+	　間違いじゃないわ。
+	　私はあなたたちから巻き上げた、そのお金を――」
+
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","target":"message","label":"テレサ","voiceFile":"teresa_0154.mp3"}
+	「何十年もかけてかき集めた、薄汚いお金を、全部。
+	　ジャンカルロに、渡して。あなたたちを攻撃させた。
+	　――さぞかし、腹立たしいでしょうね」
+
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","target":"message","label":"テレサ","voiceFile":"teresa_0155.mp3"}
+	「安くはない金額を苦労して集めて、寄進したのに。
+	　神の恩寵どころか、銃弾が返ってくるなんてねえ。
+	　――さあ、あとは好きになさい」
+
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","target":"message","label":"テレサ","voiceFile":"teresa_0156.mp3"}
+	「ここで殺すなり、それとも……
+	　貴方たちがお得意の粛清、凄惨な死、でしたっけ。
+	　こんな年寄りの身体で残念だけど……ね」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_1_0_4_0_0_1.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0397.mp3"}
+	「待ってください、ソレッラ……。
+	　あなたは、なぜそんな……？
+	　なぜ、ジャンのやつにそんな形で協力を――」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_3_2_0_0_0_1_0.png","target":"message","label":"ベルナルド","voiceFile":"bernardo_0403.mp3"}
+	「……カポ、アレッサンドロから話は伺っています。
+	　あなたは――
+	　ジャンの、母親のような存在だったはずです」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_0_3_0_0_1_0.png","target":"message","label":"ベルナルド","voiceFile":"bernardo_0404.mp3"}
+	「それが、なぜ……
+	　カネを渡して、この街でギャング団を結成させるよ
+	　うな危険極まることを――」
+
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","target":"message","label":"テレサ","voiceFile":"teresa_0157.mp3"}
+	「そんなものは――貴方たちには関係無い」
+
+@@message{"target":"message"}
+	雨の音だけが静かに響き、灯火がほの暗く照らす。
+
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","target":"message","label":"テレサ","voiceFile":"teresa_0158.mp3"}
+	「私は――
+	　あの子が生き延びられるよう、することをした。
+	　私にできることをした、それだけよ」
+
+//;女性を殺すのはやりたくない。尼僧なので余計。
+@@message{"faceFile":"04_fa_luchino_bad1_0_1_0_4_0_0_1.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0398.mp3"}
+	「……ソレッラ。
+	　なぜ……なぜ、あんなことをなさったのです――
+	　ギャングのジャンカルロに協力したりすれば……」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_5_0_4_0_0_1.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0399.mp3"}
+	「遅かれ早かれ、こうなる事はわかっていたはずだ。
+	　どうして……身を危険に晒してまで……」
+
+//;死を覚悟して。何十年も胸の奥にしまったものをぶちまけ……
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","target":"message","label":"テレサ","voiceFile":"teresa_0159.mp3"}
+	「――私は、あの子にそれしかしてあげられなかった。
+	　私の……息子。私の息子である、あの子にね」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_3_4_0_0_1.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0400.mp3"}
+	「――息子……？　ジャンが、あなたの？」
+
+//;昔の一件、ジャンの母親はジェルソミーナ、と知っています
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_0_0_0_0_0_0.png","target":"message","label":"ベルナルド","voiceFile":"bernardo_0405.mp3"}
+	「失礼ですが、自分は……
+	　ジャンの母親の事は、親父から聞かされております。
+	　あなたの仰るのが、育ての親という――」
+
+@@soundfade{"time":1000,"volume":0}
+@@message{"faceFile":"14_fa_teresa_0_0_0_1_0.png","target":"message","label":"テレサ","voiceFile":"teresa_0160.mp3"}
+	「あんたたちに……――何がわかるっていうの」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_3_0_0_0_1_0.png","target":"message","label":"ベルナルド","voiceFile":"bernardo_0406.mp3"}
+	「……？　ソレッラ……」
+
+@@sound{"file":"BGM_bad06.mp3","volume":1}
+@@message{"faceFile":"14_fa_teresa_0_0_0_1_0.png","target":"message","label":"テレサ","voiceFile":"teresa_0161.mp3"}
+	「あの子は――ジャンは……私の息子よ。
+	　あんたたちが、甲斐性なしのボンクラ男どもが何を
+	　言おうと……」
+
+@@message{"faceFile":"14_fa_teresa_0_0_0_1_0.png","target":"message","label":"テレサ","voiceFile":"teresa_0162.mp3"}
+	「アレックスが、イーサンが……カルロが……
+	　あのろくでなしどもが、あんたたち小僧っ子が……
+	　何を言おうと――」
+
+@@message{"faceFile":"14_fa_teresa_0_0_0_1_0.png","target":"message","label":"テレサ","voiceFile":"teresa_0163.mp3"}
+	「ジャンは、ジャンカルロは私の……
+	　ただ一人の息子――よ。
+	　この世界で愛している、たったひとつの……」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_3_4_0_0_1.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0401.mp3"}
+	「……イーサン？
+	　……まさか、ＧＤの……ボス、の？」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_3_0_0_0_1_0.png","target":"message","label":"ベルナルド","voiceFile":"bernardo_0407.mp3"}
+	「それにカルロは、確か……。
+	　ソレッラ・テレサ……いったい、過去に何が、あっ
+	　たのですか――」
+
+@@message{"faceFile":"14_fa_teresa_0_0_1_1_0.png","target":"message","label":"テレサ","voiceFile":"teresa_0164.mp3"}
+	「ハッ……！　アレックスに聞けばいいわ。
+	　あの意気地なしの、ろくでなしにね……！
+	　でも、そんなこと関係ない――」
+
+//;↓私のもの、と言いかけたかんじでお願いいたします……
+@@message{"faceFile":"14_fa_teresa_0_1_0_1_0.png","target":"message","label":"テレサ","voiceFile":"teresa_0165.mp3"}
+	「ジャンは、あの子は私の…………！」
+
+@@message{"target":"message"}
+	テレサは、息をつまらせたように言葉を切ると。
+	――二人のマフィアと向かい合い、睨みつけるように
+	彼らを見上げ……そして。
+
+//;SE:テレサ足音　振り向き、数歩
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Footstep_0015.mp3","id":"TereStep1"}
+@@soundfade{"volume":0,"target":"TereStep1","time":2500}
+	テレサは無言のまま、くるりと踵を返し――
+	燭台の灯火が揺らめき、照らす祭壇の方へ数歩、進み。
+	そして祭壇の後ろ、十字架の下になっている台座。
+
+//;SE:ガチャ　鍵が動く
+
+@@se{"ambient":false,"playCount":0,"volume":0.7,"file":"SE_Facilities_0034.mp3","id":"kachi1"}
+@@image{"y":-14,"file":"BG03_49_04.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"volume":0,"target":"kachi1","time":1000}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_445.mp3","id":"gata1"}
+@@soundfade{"volume":0,"target":"gata1","time":750}
+	そこにあった何かの留め金のようなものを動かす音が
+	して……木材の仕掛けが、動く音がそれに続く。
+	テレサは、その祭壇の後ろから――
+
+//;SE:テレサ足音　戻る
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Footstep_0015.mp3","id":"TereStep2"}
+@@soundfade{"volume":0,"target":"TereStep2","time":1500}
+	何か、古びた本のようなものを手にしてベルナルドと
+	ルキーノの前に、戻る。
+	その手にある、本は……
+
+// →[divan22_03church02:]
+@@sestop{}
+// END

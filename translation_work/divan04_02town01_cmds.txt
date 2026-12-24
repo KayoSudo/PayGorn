@@ -1,0 +1,142 @@
+//シーンID[ divan04_02town01 ]
+
+@@image{"y":-14,"flipX":false,"file":"BG00_01_black.png","target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;背景:デイバン/中心街（朝）
+// ▼BG：画像コマンド
+@@image{"y":-14,"flipX":false,"file":"BG03_19_01.png","target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+//;SE:雑踏　車渋滞
+
+@@sound{"file":"BGM_bad04.mp3","volume":1}
+@@wait{"time":500,"force":false}
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+//;SE:雑踏　ざわめき　その中を進むジャンの足音
+
+@@se{"id":"GianStep","volume":1,"file":"SE_Footstep_0027.mp3","ambient":true,"playCount":0}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep"}
+
+//;SE:ドアを開いて入る
+
+@@se{"id":"phone","volume":1,"file":"SE_Facilities_0013.mp3","ambient":false,"playCount":0}
+@@message{"target":"message"}
+
+@@soundfade{"target":"phone","volume":0}
+//;SE:受話器を上げる　コイン一個
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@se{"id":"toru","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@soundfade{"target":"toru","volume":0}
+@@se{"id":"coin","volume":1,"file":"SE_A6_19528.mp3","ambient":false,"playCount":0}
+@@wait{"time":1000,"force":false}
+@@soundfade{"target":"coin","volume":0}
+
+@@image{"y":-14,"flipX":false,"file":"BG00_01_black.png","target":"back"}
+@@alphamask{"systemAreaVisible":false,"pattern":"amf04_cylindrical01_vrt.png","duration":500,"reverse":true}
+@@image{"y":-14,"flipX":false,"file":"BG03_19_04.png","target":"back"}
+@@image{"y":-14,"flipX":false,"file":"03_st_bernardo_suit_001.png","target":"image1"}
+@@image{"y":-14,"flipX":false,"file":"vignette_01.png","target":"EFF1"}
+@@image{"y":-14,"flipX":false,"file":"BG00_01_black.png","target":"EFF2"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//▼wasのデフォルトの命令セットはアルファ値がないためunityだと不可視状態に処理される
+//SepiaとSepia_REVには同一のマトリクスを書くこと
+@@effect{"wait":true,"motionBlur":false,"blurAlpha":0.5,"id":"UC_Sepia","loop":false,"patterns":[{"time":50,"pattern":"colorMatrix","params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]}}],"target":"allImageLayer"}
+//
+@@message{"target":"message"}
+
+@@image{"y":-14,"flipX":false,"file":"BG00_00_white.png","target":"EFF2"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+
+@@image{"y":-14,"flipX":false,"file":"eraser.png","target":"EFF2"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@image{"y":-14,"flipX":false,"file":"BG00_01_black.png","target":"EFF2"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"motionBlur":false,"blurAlpha":0.5,"id":"UC_ResetColor","loop":false,"patterns":[{"time":30,"pattern":"colorMatrix","params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]}}],"target":"allImageLayer"}
+@@wait{"time":500,"force":false}
+//;演出　目を開く
+
+@@image{"y":-14,"flipX":false,"file":"BG03_19_01.png","target":"back"}
+@@alphamask{"systemAreaVisible":false,"pattern":"amf04_cylindrical01_vrt.png","duration":500,"reverse":false}
+
+@@message{"target":"message"}
+
+//;SE:ダイヤル回す
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"id":"dial","volume":1,"file":"SE_ld1_00115.mp3","ambient":false,"playCount":0}
+@@wait{"time":2000,"force":false}
+@@message{"target":"message"}
+
+@@soundfade{"target":"dial","volume":0}
+//;SE:電話繋がる
+//;電話先の事務員と会話:ここは昔ながらのジャンさんで明るくにこやかに
+@@message{"voiceFile":"gian_1993.mp3","label":"ジャン","target":"message","faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png"}
+
+@@message{"voiceFile":"gian_1994.mp3","label":"ジャン","target":"message","faceFile":"01_fa_gian_bad1_0_1_1_4_0_0_0_0_0.png"}
+
+//;SE:ガチャン　向こうで電話切られる
+@@se{"id":"oku","volume":0.2,"file":"SE_A6_14396.mp3","ambient":false,"playCount":0}
+
+@@soundfade{"target":"oku","volume":0}
+//;今回のジャンさんに戻ります
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+//;SE:またコイン一個　ダイヤル回す
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@se{"id":"coin2","volume":1,"file":"SE_A6_19528.mp3","ambient":false,"playCount":0}
+@@wait{"time":1000,"force":false}
+@@soundfade{"target":"coin2","volume":0}
+@@se{"id":"dial2","volume":1,"file":"SE_ld1_00115.mp3","ambient":false,"playCount":0}
+@@wait{"time":2000,"force":false}
+@@soundfade{"target":"dial2","volume":0}
+@@wait{"time":2000,"force":false}
+@@message{"voiceFile":"gian_1995.mp3","label":"ジャン","target":"message","faceFile":"01_fa_gian_bad1_0_1_5_0_0_0_0_0_0.png"}
+
+@@message{"voiceFile":"gian_1996.mp3","label":"ジャン","target":"message","faceFile":"01_fa_gian_bad1_0_1_1_4_0_0_0_0_0.png"}
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"id":"oku2","volume":0.2,"file":"SE_A6_14396.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@soundfade{"target":"oku2","volume":0}
+@@image{"y":-14,"flipX":false,"file":"BG00_01_black.png","target":"back"}
+@@alphamask{"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png","duration":750,"reverse":false}
+@@sestop{}
+@@wait{"time":500,"force":false}
+//;SE:受話器が向こうで降りる　ガチャン
+//;フェードアウト
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[divan04_03bernardo01:＜P_RagGian == ON＞]
+// →[divan04_02town02:＜P_RagGian == OFF＞]
+
+// END

@@ -1,0 +1,341 @@
+//シーンID[ divan08_01cr5officer02 ]
+
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+@@image{"file":"BG03_16_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+	それらに、ベルナルドとルキーノのギクッとしたよう
+	な目が向いて、そして。
+	ボンドーネを無言で見たベルナルドが、手を動かす。
+
+@@soundfade{"volume":0,"time":2000}
+//;↓最後で、新聞に載ったジャンの写真に気づく
+@@message{"faceFile":"03_fa_bernardo_bad1_1_1_0_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0221.mp3","target":"message"}
+	「今朝まで、電話すら許可せず幽閉していたかと
+	　思えば。
+	　どういう風の吹き回し……。……！！」
+
+@@message{"target":"message"}
+	一番上にあったタブロイド判の新聞紙を取って、それ
+	に訝しげな目を落としたベルナルドの目が。
+	その眼鏡の奥で、凍りついたように動かなくなる。
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_3_3_3_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0222.mp3","target":"message"}
+	「ば……馬鹿な――」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_1_3_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0215.mp3","target":"message"}
+	「どうしたんだよ、おい？
+	　何の記事……。……なっ！？　な……
+	　こ……こいつは――」
+
+@@image{"file":"bad_ev051_divan03_08ivan12.png","flipX":false,"target":"image1","y":-14}
+@@image{"file":"BG03_16_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//▼wasのデフォルトの命令セットはアルファ値がないためunityだと不可視状態に処理される
+//SepiaとSepia_REVには同一のマトリクスを書くこと
+@@effect{"wait":true,"patterns":[{"params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]},"time":50,"pattern":"colorMatrix"}],"id":"UC_Sepia","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+//
+@@message{"target":"message"}
+	同じものを見てしまったルキーノの目も、顔も、幽閉
+	のあいだもまったく衰えていなかった巨躯も。
+	その、たった一枚の新聞紙の――
+
+//;※演出？　ジャンとイヴァン対決　新聞写真画像など？
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@sound{"volume":1,"file":"BGM_21.mp3"}
+	たった一枚の写真に、釘付けになり、凍てつく。
+	その二人の幹部は……
+	デイバン・サンライズ紙の一面記事を見、
+
+//;ここまでは神に感謝する歓喜……
+@@message{"faceFile":"03_fa_bernardo_bad1_1_3_3_2_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0223.mp3","target":"message"}
+	「ジャン……。ジャン、だ……！
+	　――こいつは……
+	　生きてたのか！　ああ、ああ……！！」
+
+//;最悪の現実に
+@@message{"faceFile":"03_fa_bernardo_bad1_1_1_3_2_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0224.mp3","target":"message"}
+	「……ジャン……。お、おい……？
+	　どうして――
+	　なんで、こんな……ことを……」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_3_3_3_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0225.mp3","target":"message"}
+	「ドッグ・グレイブ団……。
+	　バッドドッグ――ジャンカルロ……だと！？
+	　ＤＧ……団……。これは、どういう……」
+
+//;聖母＝マッドーンナ
+@@message{"faceFile":"04_fa_luchino_bad1_1_5_3_4_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0216.mp3","target":"message"}
+	「……こいつは――カッツォ、ジャン、じゃないか！
+	　……聖母、マジかよ。
+	　しかも……おいおいおい」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_1_3_4_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0217.mp3","target":"message"}
+	「こっちはイヴァンじゃないか！
+	　……こいつは――どうなってんだ？」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"time":30,"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+	完全に、狼狽している二人の男に。
+	病気のサボテンのように萎んでいたカヴァッリ老が呼
+	吸が漏れるような声で、告げる。
+
+@@image{"file":"BG03_16_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"34_fa_cavalli_0_1_0_5_1_0.png","label":"カヴァッリ","voiceFile":"cavalli_0005.mp3","target":"message"}
+	「何があったのかは、まったくわからんが――
+	　だが……今のジャンカルロは、あやつは……
+	　ギャング団のボスとして、今、このデイバンにおる」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_6_3_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0218.mp3","target":"message"}
+	「そんな……！　ファンクーロ、馬鹿な！
+	　ありえないでしょう、そんな――
+	　どうして、あいつがギャングなんかに！？」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_5_0_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0219.mp3","target":"message"}
+	「あいつだって、血の掟で誓いを立てた――
+	　俺たちと同じ刺青を入れた男のはずだ……！
+	　コーサ・ノストラの、俺たちＣＲ：５の……！」
+
+@@message{"faceFile":"34_fa_cavalli_0_1_0_2_1_0.png","label":"カヴァッリ","voiceFile":"cavalli_0006.mp3","target":"message"}
+	「わしも、そう思って……そう信じておった。
+	　だが……その新聞は、その写真は本物じゃ。
+	　街でも、デイバンのダウンタウンでも――」
+
+@@message{"faceFile":"34_fa_cavalli_0_1_0_5_1_0.png","label":"カヴァッリ","voiceFile":"cavalli_0007.mp3","target":"message"}
+	「ギャング団、ドッグ・グレイブ。
+	　そのボスの、金色の髪のジャンカルロ……
+	　その名前はもう、子供でも知っておる……」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_3_3_3_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0226.mp3","target":"message"}
+	「そ、そんな……。で、では――
+	　ジャンは、あいつは……！
+	　ジャンカルロは、俺たちの掟を……！？」
+
+//;SE:ドン
+
+@@se{"playCount":0,"ambient":false,"id":"don1","volume":1,"file":"SE_Action_0011.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+	そこに――
+	持っていたステッキの石突で、強く絨毯の床を突いた
+	ドン・ボンドーネが……
+
+@@soundfade{"time":500,"volume":0,"target":"don1"}
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0065.mp3","target":"message"}
+	「オルトラーニ、貴様が言ったとおりだ。
+	　あいつは――ジャンカルロ・デルモンテは、我らと
+	　オメルタを裏切り踏みにじった」
+
+@@message{"target":"message"}
+	老人が、真っ黒い泥のような声を吐き出した。
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0066.mp3","target":"message"}
+	「この野良犬は――
+	　刑務所で貴様らと結託して、組織からの命令もない
+	　まま勝手に脱獄、司法の目を引き組織を危険に晒した」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_1_0_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0220.mp3","target":"message"}
+	「メルダ……！　何度言わせる気だ……！？
+	　俺たちはボス・アレッサンドロからの命令で――」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_3_0_1_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0227.mp3","target":"message"}
+	「……やめろ、ルキーノ、無駄だ」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0067.mp3","target":"message"}
+	「デル・サルトの命令、だと？
+	　では……その命令書はどこにある」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_5_0_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0221.mp3","target":"message"}
+	「そんなも……ン、くそ、ストロンツォ……！」
+
+@@message{"faceFile":"34_fa_cavalli_0_1_0_5_1_0.png","label":"カヴァッリ","voiceFile":"cavalli_0008.mp3","target":"message"}
+	「アレッサンドロはわしらも探しておるが……
+	　あいつが居らんことには。
+	　お前らへの脱獄命令を、証明する者がおらん」
+
+@@message{"faceFile":"34_fa_cavalli_0_1_0_3_1_0.png","label":"カヴァッリ","voiceFile":"cavalli_0009.mp3","target":"message"}
+	「……許せ。わしが迂闊だった。
+	　わしへの書類は処分すべきではなかった――」
+
+//;カヴァッリの引退も指令書消滅と共になくなったので、まだカヴァッリが幹部筆頭。
+@@message{"faceFile":"03_fa_bernardo_bad1_1_1_0_3_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0228.mp3","target":"message"}
+	「……いえ、機密文書は破却が原則です。
+	　ですが、筆頭。あなたは……
+	　我々の無実を信じてくださるのですね……？」
+
+@@message{"faceFile":"34_fa_cavalli_0_1_0_3_1_0.png","label":"カヴァッリ","voiceFile":"cavalli_0010.mp3","target":"message"}
+	「わしは――」
+
+//;SE:ドン
+@@se{"playCount":0,"ambient":false,"id":"don2","volume":1,"file":"SE_Action_0011.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0068.mp3","target":"message"}
+	「無駄話はよせ、トーニオ。
+	　――今の議題は、あやつ。
+	　忌々しい裏切り者、ジャンカルロの問題だ」
+
+@@soundfade{"time":500,"volume":0,"target":"don2"}
+	その老人から出たジャンカルロ、という名前に。
+	再び、ハッとしたベルナルドとルキーノの顔が険しく
+	なり、ドン・ボンドーネの方を向いた。
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0069.mp3","target":"message"}
+	「オルトラーニ、グレゴレッティ。
+	　貴様らに――身の証を立てる機会を、生き残るチャ
+	　ンスをくれてやる」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0070.mp3","target":"message"}
+	「――だが、慈悲はこれで最後だ。貴様らは……
+	　ジャンカルロと同じ罪人だと言うことを忘れるな」
+
+//;うっすら気づいて、腹の中真っ黒に……
+@@soundfade{"volume":0,"time":1500}
+@@message{"faceFile":"03_fa_bernardo_bad1_1_1_2_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0229.mp3","target":"message"}
+	「……。それで、俺たちに何をしろと……」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0071.mp3","target":"message"}
+	「説明するまでもなかろう。
+	　このデイバンで、あの野良犬のジャンカルロめが何
+	　をしているか――」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0072.mp3","target":"message"}
+	「やつはチンピラどもを手下にして、このデイバンで
+	　暴虐のかぎりをつくしておるのだ。
+	　これ以上、野放しにはできん」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_2_0_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0222.mp3","target":"message"}
+	「……俺たちに、ジャンを止めろ、と？」
+
+@@message{"faceFile":"36_fa_bondone_0_1_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0073.mp3","target":"message"}
+	「生ぬるい。
+	　ジャンカルロは貴様らの舎弟、子飼いの兵隊だった
+	　のだろう？　フフ、しかも脱獄の共犯――」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0074.mp3","target":"message"}
+	「アヤツの不始末は、貴様ら幹部会の責任だ。
+	　野良犬ジャンカルロを、あの狂犬どもを始末しろ。
+	　貴様らが探し出し、その手で――殺せ」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_1_3_1_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0230.mp3","target":"message"}
+	「……！！　そのために……
+	　俺たちを生かしておいた、のか――」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0075.mp3","target":"message"}
+	「貴様らなどいつでも殺せたのだ。
+	　――忘れるな。
+	　これは貴様らへの慈悲だ」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0076.mp3","target":"message"}
+	「あの狂犬を始末したら、貴様ら幹部会の犯した罪は
+	　不問にしてやる。
+	　どうするのか、この場で選ぶがいい」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0077.mp3","target":"message"}
+	「ここから出ていって――
+	　ジャンカルロと、フィオーレを殺すか。
+	　それともここで……」
+
+@@message{"target":"message"}
+	そこで言葉を切ったドン・ボンドーネが小さく左手を
+	上げると……
+
+//;SE:銃を構える　複数
+
+@@se{"playCount":0,"ambient":false,"id":"kamae1","volume":0.2,"file":"SE_Weapon_0043.mp3"}
+	背後に控えていた護衛たちの手が、スーツの下の拳銃
+	に伸びて、かすかだが聞き間違えようのない鋼鉄の噛
+	み音を響かせた。
+
+@@soundfade{"time":500,"volume":0,"target":"kamae1"}
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0078.mp3","target":"message"}
+	「……死ぬか、好きな方を選べ」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_5_1_1_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0231.mp3","target":"message"}
+	「……。ファック。……なんてことだ――」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_1_2_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0223.mp3","target":"message"}
+	「……待てよ。フィオーレ、だと？
+	　イヴァンも殺せっていうのか？
+	　――あいつは、どこにいるんだ？」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0079.mp3","target":"message"}
+	「――フィオーレは、審問中にこのホテルから脱走し
+	　おった。
+	　それだけでも万死に値する。その上……」
+
+@@se{"playCount":0,"ambient":false,"id":"basa1","volume":1,"file":"SE_A6_17469.mp3"}
+	ドン・ボンドーネはいまいましそうに吐き捨て。
+	その手の杖の石突で、積んであったタブロイド紙のひ
+	とつを、ゴミでも触るように小突く。
+
+@@soundfade{"time":500,"volume":0,"target":"basa1"}
+@@se{"playCount":0,"ambient":false,"id":"hiraku1","volume":1,"file":"SE_A6_17468.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"hiraku1"}
+	不審な目のベルナルドが、それを開き――
+	その号の一面記事の写真、廃材の上に横たわっている
+	小柄な女性の姿に、彼の顔がしかめられ、そして。
+
+@@soundfade{"time":500,"volume":0,"target":"hiraku1"}
+	“善良な市民の少女まで巻き添えに――”
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_3_3_3_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0232.mp3","target":"message"}
+	「……っ！？　こ、この写真は――」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_1_3_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0224.mp3","target":"message"}
+	「……？　なっ！？　ま、まさか……
+	　カヴァッリ殿、これは――この子は……。
+	　お嬢様！？」
+
+//;カヴァッリには旧友ヴェスプッチからロザーリアの無事が伝えられている
+//;ボンドーネの前では弱ったフリ
+@@message{"faceFile":"34_fa_cavalli_0_1_1_4_1_0.png","label":"カヴァッリ","voiceFile":"cavalli_0011.mp3","target":"message"}
+	「……。ああ、ロザーリア、じゃ……。ああ……」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0080.mp3","target":"message"}
+	「フィオーレは、ジャンカルロと同じ卑劣な裏切り者、
+	　汚らわしい野良犬だ」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0081.mp3","target":"message"}
+	「あやつはカヴァッリ家の世話になっていたころの恩
+	　義を忘れたばかりか、それを逆手に恩人の家族を拉
+	　致して、ギャングに売り飛ばした卑劣漢よ――」
+
+@@message{"faceFile":"34_fa_cavalli_0_4_1_4_1_0.png","label":"カヴァッリ","voiceFile":"cavalli_0012.mp3","target":"message"}
+	「……。神よ……」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_3_3_1_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0233.mp3","target":"message"}
+	「そんな……！　イヴァン、あいつがまさか――」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_5_0_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0225.mp3","target":"message"}
+	「バカな……！　あいつは、イヴァンはたしかに俺たち
+	　の掟にわざと歯向かうようなところはあったが女子供
+	　に手を出すような豚野郎じゃないはずだ……！」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0082.mp3","target":"message"}
+	「貴様らの戯言をこれ以上聞く気はない。
+	　現に、フィオーレは脱走、そしてカヴァッリの孫娘
+	　は誘拐されて行方不明だ――」
+
+@@message{"faceFile":"36_fa_bondone_0_2_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0083.mp3","target":"message"}
+	「……忌々しい、糞が……！
+	　そんなゴシップ紙に写真付きで、女子供の被害者が
+	　ばらまかれたせいで市民と警察が苛立っている――」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0084.mp3","target":"message"}
+	「これ以上、こちらに火が飛んで来る前に……
+	　貴様ら幹部会が、こいつらを始末しろ。
+	　出来ない、やらないとは言わさんぞ――」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_5_2_3_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0234.mp3","target":"message"}
+	「……っ…………」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_5_1_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0226.mp3","target":"message"}
+	「カッツォ、好き勝手やってくれるな……！
+	　ボスが、親父がいれば……くそ……！」
+
+// →[divan08_01cr5officer03:]
+@@sestop{}
+// END

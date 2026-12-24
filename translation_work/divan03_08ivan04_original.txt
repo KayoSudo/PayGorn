@@ -1,0 +1,328 @@
+//シーンID[ divan03_08ivan04 ]
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+//;画面切り替え
+//;■ＣＲ５の実権掌握のために陰謀を巡らず役員会。
+//;役員会は脱獄した幹部たちに命令違反の罪を着せ、捕え、幽閉する。
+//;しかし、ある役員の独断により、イヴァンの身柄は敵対組織ＧＤの幹部ホーナスに引き渡された。
+//;一方、復讐のためにイヴァンの行方を追っていたジャンは倉庫へとたどり着き――。
+//;SE:ジャン足音　鉄板屋根の上
+@@message{"target":"message"}
+	俺は、足音を殺しながら倉庫の屋根の上を進む。
+	靴底の下の感触は……
+	ヘタをすると踏み抜いてしまいそうな錆びた鉄板。
+
+@@message{"target":"message"}
+	その奥――
+	中からの明かりが漏れている風抜き用の窓の方へ、俺
+	は這い、屋根にへばりつく。
+
+@@message{"target":"message"}
+	その窓には、ガラスも鉄格子も、何もない。
+	ただの穴、俺はそこから倉庫の中を覗き込もうとした、
+	その時――
+
+@@soundfade{"volume":0,"time":1000}
+//;ここから、捕まって拷問を受けるイヴァンのシーンです
+//;SE:濡れたものでぶん殴る
+@@se{"playCount":0,"ambient":false,"id":"punch","volume":0.5,"file":"SE_A1_07131.mp3"}
+@@message{"label":"イヴァン","voiceFile":"ivan_0200.mp3","target":"message"}
+	「……！　ぐ、ッ……！」
+
+@@soundfade{"time":500,"volume":0,"target":"punch"}
+	……！？　なんだ――
+
+@@message{"target":"message"}
+	聞き間違えようのない、音だ。
+	人間の身体をぶん殴ったときの音。
+	それが――倉庫の中、俺の下から響いてきた。
+
+@@message{"target":"message"}
+	俺は、風抜き窓の角に顔をへばりつけて――
+	下を、倉庫の中に目をやった。
+	そこには……いくつもの電球の明かり、そして……
+
+//;画面切り替え　倉庫の中
+//;暴行を受けるイヴァン
+//;背景:デイバン/倉庫街/イヴァンの隠し倉庫（夜、照明）
+// ▼BG：画像コマンド
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG03_35_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+@@wait{"force":false,"time":500}
+//;SE:殴られるイヴァン
+@@se{"playCount":0,"ambient":false,"id":"punch2","volume":1,"file":"SE_Action_0011.mp3"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@soundfade{"time":500,"volume":0,"target":"punch2"}
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_4_1_0_0_2.png","label":"イヴァン","voiceFile":"ivan_0201.mp3","target":"message"}
+	「ぐぁ……！　っふ…ぅ……」
+
+@@sound{"volume":1,"file":"BGM_gt18.mp3"}
+	人間の身体を、手ひどく殴りつける音が響いた。
+	殴られた男は……
+	低く呻き、その痛撃と屈辱に――耐える。
+
+@@se{"playCount":0,"ambient":false,"id":"down","volume":1,"file":"SE_Action_0021.mp3"}
+	後ろ手に手錠をされた男は、汚れたコンクリの上に倒
+	れ……そして、起き上がろうとしたところを、今度は
+	革靴で嫌というほど脇腹を蹴り上げられた。
+
+@@soundfade{"time":500,"volume":0,"target":"down"}
+//;SE:蹴り
+@@se{"playCount":0,"ambient":false,"id":"kick","volume":1,"file":"SE_Weapon_0028.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"06_fa_ivan_bad1_1_5_4_1_0_0_2.png","label":"イヴァン","voiceFile":"ivan_0202.mp3","target":"message"}
+	「ブッ、ぐは……！」
+
+@@soundfade{"time":500,"volume":0,"target":"kick"}
+@@message{"faceFile":"28_fa_honus_0_3_0_2_0_0.png","label":"ホーナス","voiceFile":"honus_0050.mp3","target":"message"}
+	「……フン。このクソガキがぁ」
+
+@@message{"target":"message"}
+	手錠をされ、倒れている男は……
+	デイバンのマフィア、ＣＲ：５。その幹部の一人。
+	イヴァン・フィオーレ――だった。
+
+@@message{"target":"message"}
+	イヴァンは、腹の出たスーツ姿の男の革靴で蹴られ、
+	コンクリの上でうめいたその顔を……
+	靴で、捨てた煙草を消すようにして踏みにじられる。
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_2_1_0_0_2.png","label":"イヴァン","voiceFile":"ivan_0203.mp3","target":"message"}
+	「……ぐ、ガ……クソ、が……」
+
+//;↓いきなり紳士ぶった猫なで声に
+@@message{"faceFile":"28_fa_honus_0_0_0_1_0_0.png","label":"ホーナス","voiceFile":"honus_0051.mp3","target":"message"}
+	「なあ。ミスタ・フィオーレ。イヴァン君。
+	　――俺だって本当は、こんなことはしたくないんだ。
+	　どうだろう。そろそろ……」
+
+//;SE:蹴る
+//;↓またゲス
+@@message{"faceFile":"28_fa_honus_0_2_1_3_0_0.png","label":"ホーナス","voiceFile":"honus_0052.mp3","target":"message"}
+	「イエス、って言えばいいんだよ！　このガキが！」
+
+@@se{"playCount":0,"ambient":false,"id":"kick2","volume":1,"file":"SE_Weapon_0028.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":500,"volume":0,"target":"kick2"}
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_0_1_0_0_2.png","label":"イヴァン","voiceFile":"ivan_0204.mp3","target":"message"}
+	「……っ、く……！　誰、が……」
+
+@@se{"playCount":0,"ambient":false,"id":"hikizuru","volume":1,"file":"SE_B3_03119.mp3"}
+	そのイヴァンの腕を、ホーナスの部下のギャングたち
+	がつかんで引きずり上げ、床にひざまずかせる。
+	ホーナスは、芝居がかった足取りでその前を歩き、
+
+@@soundfade{"time":500,"volume":0,"target":"hikizuru"}
+@@message{"faceFile":"28_fa_honus_0_0_0_0_0_0.png","label":"ホーナス","voiceFile":"honus_0053.mp3","target":"message"}
+	「なあ、イヴァン君。
+	　私と君は、一度は同じ商売をした仲じゃあないか。
+	　それに――君のことはいろいろ聞いているんだ」
+
+@@message{"faceFile":"28_fa_honus_0_1_0_0_0_0.png","label":"ホーナス","voiceFile":"honus_0054.mp3","target":"message"}
+	「イヴァン、君は組の中では泥水を飲まされている、
+	　だろう？
+	　理不尽な事だ、君はあれほど稼いでいるのに、ねえ」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_3_1_0_0_2.png","label":"イヴァン","voiceFile":"ivan_0205.mp3","target":"message"}
+	「……ケ、てめえの知ったことか……」
+
+@@message{"faceFile":"28_fa_honus_0_1_0_0_0_0.png","label":"ホーナス","voiceFile":"honus_0055.mp3","target":"message"}
+	「君は、古くて牙の抜けた組織を見限っている。
+	　イタリア人でなければ、上にあがれない腐った組織。
+	　そんな時代遅れの場所。君には似つかわしくない――」
+
+@@message{"faceFile":"28_fa_honus_0_0_0_0_0_0.png","label":"ホーナス","voiceFile":"honus_0056.mp3","target":"message"}
+	「イヴァン君、我々は君の手助けをしたいんだよ。それに
+	　同じアイルランド系じゃないか、よしみってものがある。
+	　では――もう一度、聞こうか」
+
+//;↓地金が出ると　俺　なフンイキで……
+@@message{"faceFile":"28_fa_honus_0_0_0_2_0_0.png","label":"ホーナス","voiceFile":"honus_0057.mp3","target":"message"}
+	「シマと兵隊をまるっと引き連れて――
+	　俺と組むか？　ええ？
+	　これを断ったらどうなるかぐらい……」
+
+@@message{"faceFile":"28_fa_honus_0_0_0_2_0_0.png","label":"ホーナス","voiceFile":"honus_0058.mp3","target":"message"}
+	「わかるだろう、イヴァン？
+	　それとも……もっと身体に教えて欲しい、かッ？」
+
+//;SE:腹キック
+@@se{"playCount":0,"ambient":false,"id":"kick3","volume":1,"file":"SE_Weapon_0028.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_4_1_0_0_2.png","label":"イヴァン","voiceFile":"ivan_0206.mp3","target":"message"}
+	「グア……！　ぐ……」
+
+@@soundfade{"time":500,"volume":0,"target":"kick3"}
+@@se{"playCount":0,"ambient":false,"id":"blood","volume":0.5,"file":"SE_A5_13416.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":100}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@soundfade{"time":500,"volume":0,"target":"blood"}
+	後ろ手をねじりあげられたまま、腹をしたたかに蹴り
+	上げられて……
+	イヴァンの口から、粘った血混じりの胃液がしたたる。
+
+@@message{"target":"message"}
+	だが。その口からは、
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_3_1_0_0_2.png","label":"イヴァン","voiceFile":"ivan_0207.mp3","target":"message"}
+	「……。……え、んだよ――」
+
+@@message{"faceFile":"28_fa_honus_0_1_0_0_0_0.png","label":"ホーナス","voiceFile":"honus_0059.mp3","target":"message"}
+	「ん？　なんだと」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_5_1_0_0_2.png","label":"イヴァン","voiceFile":"ivan_0208.mp3","target":"message"}
+	「……口が、臭えんだよ！　このクソブタが……！
+	　誰が……
+	　てめえなんぞの仲間に、手下になんぞなるか……！」
+
+@@message{"faceFile":"28_fa_honus_0_3_1_3_1_0.png","label":"ホーナス","voiceFile":"honus_0060.mp3","target":"message"}
+	「ぐ……！　きさまぁ！」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_0_1_0_0_2.png","label":"イヴァン","voiceFile":"ivan_0209.mp3","target":"message"}
+	「ロックウェルにも居場所がなくなった、か？
+	　このハンパ野郎が」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_5_0_1_0_0_2.png","label":"イヴァン","voiceFile":"ivan_0210.mp3","target":"message"}
+	「ヤクザごっこがしてえんなら――
+	　幼稚園のお砂場から、やりなおしてきやがれ！」
+
+@@message{"faceFile":"28_fa_honus_0_5_1_3_1_0.png","label":"ホーナス","voiceFile":"honus_0061.mp3","target":"message"}
+	「……このォ！！」
+
+//;SE:蹴飛ばす
+
+@@se{"playCount":0,"ambient":false,"id":"kick4","volume":1,"file":"SE_Weapon_0028.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":500,"volume":0,"target":"kick4"}
+	ホーナスの顔が、薄毛になった頭の方まで真っ赤になっ
+	てイヴァンの腹を蹴飛ばす。
+	突っ伏したイヴァンの身体を、ほかのギャングどもが、
+
+//;SE:袋叩き
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"boko","volume":0.5,"file":"SE_Action_0010.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"punch_kick","volume":0.7,"file":"SE_Weapon_0030.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"punch_kick2","volume":0.6,"file":"SE_Weapon_0031.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"boko2","volume":0.45,"file":"SE_Action_0007.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"target":"message"}
+	棍棒や蹴りで、彼らのボスのご機嫌を伺うようにして
+	何度も打ち据えた。
+	そのたびに、イヴァンの食いしばった歯から呻きが……
+
+@@soundfade{"volume":0,"target":"boko"}
+@@soundfade{"volume":0,"target":"punch_kick"}
+@@soundfade{"volume":0,"target":"punch_kick2"}
+@@soundfade{"volume":0,"target":"boko2"}
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_4_1_0_0_2.png","label":"イヴァン","voiceFile":"ivan_0211.mp3","target":"message"}
+	「ぐ……ぁ！　ぐ、ク……！！」
+
+//;画面切り替え
+//;ジャン視点
+//;背景:空（夜）
+// ▼BG：画像コマンド
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+	……な！？　イヴァン……？
+
+@@message{"target":"message"}
+	……イヴァン、だ。間違いない。
+	……あいつ、やっぱりデイバンに戻っていたのか！
+
+@@message{"target":"message"}
+	倉庫の中には、あいつが、イヴァンがいて。
+
+@@message{"target":"message"}
+	……いったい――どういうことだ！？
+	……いったい、何が起こっている！？
+
+@@message{"target":"message"}
+	なんで、この街で、イヴァンが――
+	幹部クラスのあいつが、ギャングに捕まってんだ？？
+
+@@message{"target":"message"}
+	――しかも……！？
+
+@@layervisible{"visible":false,"id":"message"}
+// 現在の背景を飛ばす
+@@effect{"wait":true,"patterns":[{"ease":"Circular","easeType":"easeOut","time":250,"params":{"matrix":[1,0,0,0,255,0,1,0,0,255,0,0,1,0,255,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_1_WhiteOut","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"back"}
+// 白で隠して背景を切り替え
+@@image{"file":"BG02_02_01.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+// 次の背景を飛ばす
+@@effect{"wait":true,"patterns":[{"ease":"Circular","easeType":"easeInOut","time":250,"params":{"matrix":[1,0,0,0,255,0,1,0,0,255,0,0,1,0,255,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_2_WhiteOut","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+// 白を除去
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+// 背景の色を戻す
+@@effect{"wait":true,"patterns":[{"ease":"Circular","easeType":"easeIn","time":750,"params":{"reverse":true,"matrix":[1,0,0,0,255,0,1,0,0,255,0,0,1,0,255,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_3_WhiteRevese","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@effect{"wait":false,"patterns":[{"time":750,"params":{"matrix":[1.5,0,0,0,0,0,1.5,0,0,0,0,0,1.5,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"time":750,"params":{"reverse":true,"matrix":[1.5,0,0,0,0,0,1.5,0,0,0,0,0,1.5,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"time":750,"params":{"matrix":[0.75,0,0,0,0,0,0.75,0,0,0,0,0,0.75,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"time":750,"params":{"reverse":true,"matrix":[0.75,0,0,0,0,0,0.75,0,0,0,0,0,0.75,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BrightnessUpDown","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"image1"}
+	あの、クソデブ野郎――あの時の？
+
+@@message{"target":"message"}
+	ホーナスじゃあねえか……！
+
+@@message{"target":"message"}
+	……間違いない、デイヴとつるんでたあのハゲデブだ。
+	だが、なんで野郎が、ロックウェルのギャングが……。
+
+@@message{"target":"message"}
+	あの時……ロックウェルで、隠し部屋で盗み聞きした
+	話――。
+	アレと……関係してるのか……？　にしても――
+
+@@layervisible{"visible":false,"id":"message"}
+@@effectcommand{"command":"commandStop","id":"UC_BrightnessUpDown"}
+// 現在の背景を飛ばす
+@@effect{"wait":true,"patterns":[{"ease":"Circular","easeType":"easeOut","time":500,"params":{"matrix":[1,0,0,0,255,0,1,0,0,255,0,0,1,0,255,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_4_WhiteOut","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+// 白で隠して背景を切り替え
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"image2"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+// 次の背景を飛ばす
+@@effect{"wait":true,"patterns":[{"ease":"Circular","easeType":"easeInOut","time":250,"params":{"matrix":[1,0,0,0,255,0,1,0,0,255,0,0,1,0,255,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_5_WhiteOut","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image2"}
+// 白を除去
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+// 背景の色を戻す
+@@effect{"wait":true,"patterns":[{"ease":"Circular","easeType":"easeIn","time":750,"params":{"reverse":true,"matrix":[1,0,0,0,255,0,1,0,0,255,0,0,1,0,255,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_6_WhiteRevese","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image2"}
+	なんで、イヴァンを捕えていやがる？
+	しかも、さっきの口ぶりだと……、イヴァンを仲間に
+	引き込もうとしていた、のか……？
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	気づくと――
+	俺の顔には、嫌な汗がびっしり浮かんでいた。
+	そして……手にはいつの間にかルガーが握られていた。
+
+@@message{"target":"message"}
+	その銃口は……倉庫の中、下にいる連中を――
+	イヴァンか、あるいはホーナス、か……
+	俺は気づかないうちに、それを狙おうとしていた。
+
+@@message{"target":"message"}
+	――……ン？
+
+@@message{"target":"message"}
+	倉庫の中に向いていた、俺の視界の隅に……
+	フクロにされているイヴァンの前に進み出てくる、別
+	の一団が映って――俺は、ハッとして身を潜める。
+
+@@message{"target":"message"}
+	……クソ、この倉庫、中に何匹クソどもがいやがる！？
+
+@@sestop{}
+//;画面切り替え
+// →[divan03_08ivan05:]
+// END

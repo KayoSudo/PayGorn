@@ -1,0 +1,304 @@
+//シーンID[ divan23_04street01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:デイバン/繁華街（昼、降雪、積雪）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_28_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_bad16.mp3"}
+//;SE:買い物客の雑踏、ざわめき　クリスマスの音楽など
+//;SE:雪を踏んで進む足音　大きめ
+//;ここからしばらく、バクシーは名前表示なし
+@@message{"faceFile":"02_fa_baxy_bad2_5_5_0_0_0_0_0_2.png","label":"バクシー","voiceFile":"baxy_1844.mp3","target":"message"}
+	「ほっ、ほっ、ホ……っと」
+
+@@message{"target":"message"}
+	雑踏のそこかしこを、デパートや商店街の雇ったサン
+	ドイッチマンや仮装をしたセールスたちが雪を踏み越
+	えながら――行き交う。
+
+@@message{"target":"message"}
+	愛想よくチラシや掛け声をばらまいている者もいれば
+	むっすりとただ看板を立てて歩くだけの者もいる。
+	そんな中を……
+
+//;しばらくバクシーの名前はサンタで表示
+//;＝サン
+@@message{"faceFile":"02_fa_baxy_bad2_5_0_1_0_0_0_0_2.png","label":"バクシー","voiceFile":"baxy_1845.mp3","target":"message"}
+	「ども、ドモ。良い子のミンナ。
+	　メリー、サンクスギビング！　オメデ＝トウ」
+
+@@message{"target":"message"}
+	買い物客や、店主たちもその姿に……
+	え？と目を奪われ、売り口上や値切りの歓談が止まる。
+	その視線の先には、セールスのサンタクロースが――
+
+@@message{"faceFile":"","label":"浮浪児１","voiceFile":"","target":"message"}
+	「なんだこのおっさん……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_5_0_2_0_0_0_0_2.png","label":"バクシー","voiceFile":"baxy_1846.mp3","target":"message"}
+	「よーしよし、いい子だ。
+	　おまえにはプレゼントを買える権利をやろう」
+
+@@message{"target":"message"}
+	赤い服と帽子に、付け髭の……サンタクロース。
+	……の、衣装を着た変な男が、いた。
+	サンタ姿のサンドイッチマンなら、他にもいた。
+
+@@message{"target":"message"}
+	だが、その男は――
+	電柱のような背丈に、明らかにサイズの合っていない
+	つんつるてんのサンタ衣装を着て。
+
+@@message{"faceFile":"02_fa_baxy_bad2_5_9_0_0_0_0_0_2.png","label":"バクシー","voiceFile":"baxy_1847.mp3","target":"message"}
+	「ワルイコはいねーがー。
+	　ワルイコはおばけのくににつれていく～」
+
+@@se{"playCount":0,"ambient":true,"id":"BakStep1","volume":1,"file":"SE_A4_06085.mp3"}
+	意味不明の言葉を撒き散らしながら、思わず道を開け
+	る雑踏の中を進んでゆく。背負っている大きな袋の中
+	身を通行人に配るでもなく、ただ進む。
+
+@@message{"faceFile":"","label":"屋台の主人","voiceFile":"","target":"message"}
+	「……なんだい、ありゃあ」
+
+@@message{"target":"message"}
+	持っている看板は、デイバンの有名デパートのそれだっ
+	たが……デパートの広報が見たら、怒鳴り込んで来
+	ること間違い無しのサンタ姿のその男。
+
+@@message{"target":"message"}
+	男は、商店街の雑踏を、踏まれて泥のようになった雪
+	を踏み分け、渋滞の交差点を抜けて――
+	ずんずんとブロックを北へ、進んでゆく。
+
+@@soundfade{"time":1500,"volume":0,"target":"BakStep1"}
+	その姿を……
+
+@@message{"faceFile":"","label":"ＮＹマフィア３","voiceFile":"","target":"message"}
+	「……おい、なんだあの野郎？
+	　ただの看板持ちじゃねえぞ、ありゃあ」
+
+@@message{"faceFile":"","label":"ＮＹマフィア４","voiceFile":"","target":"message"}
+	「バッドドッグってやつは、あんなにでかい男……
+	　だったか？　聞いてねえぞ」
+
+@@se{"playCount":0,"ambient":true,"id":"mobStep1","volume":0.5,"file":"SE_Footstep_0029.mp3"}
+@@wait{"force":false,"time":300}
+@@se{"playCount":0,"ambient":true,"id":"mobStep2","volume":0.3,"file":"SE_Footstep_0029.mp3"}
+	さすがに、周囲を見張っていたマフィアの残党が目に
+	とめた。その男は仲間を集めると雑踏を押し分けて走
+	り、その異形のサンタを囲みにかかる。
+
+//;SE:湿った泥　走る革靴たち
+@@image{"file":"BG03_28_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"mobStep1"}
+@@soundfade{"time":500,"volume":0,"target":"mobStep2"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"","label":"ＮＹマフィア５","voiceFile":"","target":"message"}
+	「おい！　止まれそこのデカブツ！
+	　てめえ、ナニモンだ！？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_5_5_3_0_0_0_0_2.png","label":"バクシー","voiceFile":"baxy_1848.mp3","target":"message"}
+	「んんん～？
+	　とんでもねえ、俺はサンタさんだよーう」
+
+//;SE:ざわめき　悲鳴っぽく
+
+@@message{"target":"message"}
+	とつぜん罵声を上げ、街中なのに構わず銃を抜いた
+	ヤクザたちの姿に、買い物客や屋台の人々はざわっ
+	と静かになり、その場から離れる。
+
+@@message{"target":"message"}
+	小魚の群れが小石で散らされたようなその空白の中。
+	……あの、大きな袋を背負った異形のサンタだけは
+	微動だにせず――ヤクザたちに取り囲まれていた。
+
+@@message{"faceFile":"","label":"ＮＹマフィア６","voiceFile":"","target":"message"}
+	「こいつ、あやしいぞ……！
+	　バッドドッグの仲間じゃねえだろうな」
+
+@@message{"target":"message"}
+	集まった何人ものヤクザがサンタを取り囲む。
+	だが……その異形の背の高さ、そして前を閉じられな
+	いサンタ服からのぞく、鋼のような胸板と腹筋。
+
+@@message{"target":"message"}
+	その姿に気圧され、いまいち押しきれないマフィアたち。
+	そのひとりの目が――サンタの腰、太腿のあたりで赤
+	いズボンに隠しきれていない散弾銃の銃把と……
+
+@@message{"target":"message"}
+	革ベルトに差し込まれた、トイレットペーパーの
+	芯くらいある真鍮の薬莢、実包に……気づいた。
+
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@message{"faceFile":"","label":"ＮＹマフィア５","voiceFile":"","target":"message"}
+	「げっ……！？　ショットガン……
+	　こ、こいつ。
+	　まさか、ショットガン・バクシーじゃあ……！？」
+
+@@message{"faceFile":"","label":"ＮＹマフィア６","voiceFile":"","target":"message"}
+	「な……！？　バクシー……！？
+	　バッドドッグの右腕の、あいつか……！」
+
+@@message{"target":"message"}
+	慌てふためくマフィアたちを前に――
+	異形のサンタが、ちゃちなつけ髭の下の口で、にやり。
+	牙をむくようにして笑った。
+
+@@message{"faceFile":"02_fa_baxy_bad2_5_11_2_0_0_0_0_2.png","label":"バクシー","voiceFile":"baxy_1849.mp3","target":"message"}
+	「ホ。ホホウ、ホーウほう。
+	　どうやら――
+	　俺の名前だけは知ってたみたいだナァ」
+
+@@message{"faceFile":"","label":"ＮＹマフィア６","voiceFile":"","target":"message"}
+	「……！！　て、てめえ……じゃあ――」
+
+@@message{"target":"message"}
+	マフィアたちの銃口が、異形のサンタに向いた。
+	だが、その背の高い男はスプーンでも向けられたかの
+	ように全く動じず、
+
+@@message{"faceFile":"02_fa_baxy_bad2_5_5_0_0_0_0_0_2.png","label":"バクシー","voiceFile":"baxy_1850.mp3","target":"message"}
+	「だがなー。残念だがいくつか間違ってんなー。
+	　そんなんじゃプレゼントを買う権利はやれんなー」
+
+@@message{"faceFile":"","label":"ＮＹマフィア５","voiceFile":"","target":"message"}
+	「クソが、何言ってやがるこのキチガイ……！
+	　――おい、こいつ。
+	　バッドドッグの居場所を知ってるかもしれん」
+
+@@message{"faceFile":"","label":"ＮＹマフィア６","voiceFile":"","target":"message"}
+	「……よし！　ポリが来る前に……たたんじまえ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_5_1_1_0_0_0_0_2.png","label":"バクシー","voiceFile":"baxy_1851.mp3","target":"message"}
+	「ホウ」
+
+@@message{"target":"message"}
+	その異形、バクシーの背後では……
+	目配せをされたヤクザたちが、こっそり動き――
+	バクシーの背後に回り、そこで銃口をむける。
+
+//;SE:銃を構える　複数
+@@se{"playCount":0,"ambient":false,"id":"kamae1","volume":0.5,"file":"SE_Weapon_0043.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"kamae1"}
+@@soundfade{"volume":0,"time":500}
+@@message{"faceFile":"","label":"ＮＹマフィア３","voiceFile":"","target":"message"}
+	「……足だ、足を狙って……撃て……」
+
+@@message{"faceFile":"","label":"ＮＹマフィア４","voiceFile":"","target":"message"}
+	「よし……！　ポリが来る前に……
+	　やるぞ……！」
+
+@@message{"target":"message"}
+	いくつもの銃口が、背後からバクシーの膝裏を、そし
+	て看板を持っている右腕を狙って……
+	――寒さと緊張で震える指が、引き金を……引いた。
+
+//;SE:ルガー銃声　３発　～薬莢の音無し
+//;～袋の中からジャンさんが撃ちました
+@@se{"playCount":0,"ambient":false,"id":"Luger1","volume":1,"file":"SE_45luger.mp3"}
+@@colorflush{"color":3909091327,"time":100,"postTime":150,"preTime":50}
+@@soundfade{"time":1500,"volume":0,"target":"Luger1"}
+@@screeneffect{"y":20,"type":"star","time":100,"x":20}
+@@se{"playCount":0,"ambient":false,"id":"Luger2","volume":1,"file":"SE_45luger.mp3"}
+@@colorflush{"color":3909091327,"time":100,"postTime":150,"preTime":100}
+@@soundfade{"time":1500,"volume":0,"target":"Luger2"}
+@@se{"playCount":0,"ambient":false,"id":"Luger3","volume":1,"file":"SE_45luger.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Luger3"}
+@@se{"playCount":0,"ambient":false,"id":"bisya1","volume":1,"file":"SE_ld1_00080.mp3"}
+@@image{"file":"blood_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG03_28_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"bisya1"}
+@@message{"faceFile":"","label":"ＮＹマフィア３","voiceFile":"","target":"message"}
+	「ギャ！！　ぐ……あ、あ……」
+
+//;SE:泥溜まりにぶっ倒れる　二人
+
+@@se{"playCount":0,"ambient":false,"id":"taoreru1","volume":1,"file":"SE_Action_0021.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"bisya2","volume":1,"file":"SE_ld1_00083.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@soundfade{"time":1500,"volume":0,"target":"taoreru1"}
+@@soundfade{"time":1500,"volume":0,"target":"bisya2"}
+	凍てついた空気を、銃声がつんざいて震わせた。
+	その銃声と鉛弾は――
+
+@@message{"faceFile":"","label":"ＮＹマフィア４","voiceFile":"","target":"message"}
+	「ヒッ……！　ひ、ひ……なん――」
+
+@@sound{"volume":1,"file":"BGM_13.mp3"}
+//;SE:ルガー銃声　頭蓋に着弾
+@@se{"playCount":0,"ambient":false,"id":"Luger4","volume":1,"file":"SE_45luger.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"bisya3","volume":1,"file":"SE_ld1_00080.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":100}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@soundfade{"time":1500,"volume":0,"target":"Luger4"}
+@@soundfade{"time":1500,"volume":0,"target":"bisya3"}
+@@message{"faceFile":"","label":"屋台の主人","voiceFile":"","target":"message"}
+	「う、うわあああ！？　う、撃ったあ……！」
+
+//;SE:雑踏と悲鳴
+
+@@message{"target":"message"}
+	バクシーの背後に迫っていた男たちを、次々になぎ
+	倒し汚泥の中に鮮血をぶちまけ……死体にする。
+	一瞬で、商店街の雑踏にパニックが走った。
+
+@@message{"faceFile":"","label":"ＮＹマフィア５","voiceFile":"","target":"message"}
+	「く……ファック！　どこだ！？
+	　どこから撃たれた！？　くそ……！」
+
+@@message{"faceFile":"","label":"ＮＹマフィア６","voiceFile":"","target":"message"}
+	「ま、まさか……バッドドッグか！？」
+
+@@message{"target":"message"}
+	いきなり仲間の半分を死体にされたマフィアたちが
+	バクシーに銃口を向けたまま……後ずさる。
+	撃ってきた相手の姿が、全く見えない――
+
+@@message{"target":"message"}
+	しかも……目の前の異形、バクシーは銃声のあいだも
+	微動だすらしていなかった。
+
+//;↓ここから、バクシーの名前はON？
+@@message{"faceFile":"02_fa_baxy_bad2_5_5_3_0_0_0_0_2.png","label":"バクシー","voiceFile":"baxy_1852.mp3","target":"message"}
+	「ハハァ。
+	　死ぬ前に、さっきの間違いを訂正してやっか」
+
+@@message{"faceFile":"","label":"ＮＹマフィア６","voiceFile":"","target":"message"}
+	「な、な……！？　てめ……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_5_9_0_0_0_0_0_2.png","label":"バクシー","voiceFile":"baxy_1853.mp3","target":"message"}
+	「ジャンカルロの右腕は、マックス様だ。
+	　んで。バクシーは、ジャンカルロの部下じゃねえ」
+
+@@se{"playCount":0,"ambient":false,"id":"Hazusu1","volume":0.6,"file":"SE_Apparel_0010.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Hazusu1"}
+	そのバクシーが、つけ髭をむしり取って……わらう。
+
+@@message{"faceFile":"02_fa_baxy_bad2_5_10_1_3_0_0_0_2.png","label":"バクシー","voiceFile":"baxy_1854.mp3","target":"message"}
+	「俺は、な――
+	　バクシーはジャンの野郎の……ラヴァーズよ！」
+
+@@message{"faceFile":"","label":"ＮＹマフィア５","voiceFile":"","target":"message"}
+	「な……？　てめえ、いったい――」
+
+@@se{"playCount":0,"ambient":false,"id":"muku1","volume":1,"file":"SE_LF_0014.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"muku1"}
+@@message{"target":"message"}
+	マフィアたちにとっては、意味不明の言葉を吐いた
+	バクシーの身体が……袋を背負ったままの長身が、
+	ぐるっと真後ろを向いた。
+
+// →[divan23_04street02:]
+@@sestop{}
+// END

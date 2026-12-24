@@ -1,0 +1,523 @@
+//シーンID[ divan05_05doppio01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;最初は黒画面から
+//;SE:雑踏　車渋滞
+//;背景:デイバン/繁華街（夜、賑やか）
+
+@@se{"playCount":0,"ambient":false,"id":"hito","volume":0.5,"file":"SE_Ambient_0012_a.mp3"}
+@@image{"file":"BG03_28_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+	デイバンの繁華街、そこを貫く何本ものストリート。
+	その入り口にあたる交差点には、派手なネオンを輝か
+	せるスタンドやカフェが立ち並び――
+
+@@message{"target":"message"}
+	夜が始まったばかりのこの時間、渋滞と喧騒、そして
+	行き交う人々の奔流が通りへ、歓楽街へと吸い込まれ、
+	途切れること無く流れてゆく。
+
+@@message{"target":"message"}
+	だが……
+	そのストリートの入り口にあるカフェ・ドッピオのウィ
+	ンドウの前には、その店の周囲には――
+
+@@soundfade{"time":1500,"volume":0,"target":"hito"}
+@@se{"playCount":0,"ambient":false,"id":"hito2","volume":0.15,"file":"SE_Ambient_0012_a.mp3"}
+//;SE:渋滞とざわめき　小さめに
+
+@@message{"target":"message"}
+	酒と、女の肌を求めて行き交う男たちの姿は……無い。
+	魚の群れに石を投げ込んだかのように、そのカフェの
+	前を避けるようにして、雑踏は遠巻きに流れる。
+
+@@message{"target":"message"}
+	そのカフェ、ドッピオの前には……
+	明らかに市民、カタギの乗るような車とは違う車が、
+
+//;演出　店にカメラが寄る？
+
+@@message{"target":"message"}
+	いかついフォードやピアースアローが列をなして、そ
+	の店の前に路駐して、そして。
+	この店がヤクザのたまり場だと宣言していた。
+
+@@message{"faceFile":"","label":"シカゴマフィア28","voiceFile":"","target":"message"}
+	「……ん？　なんだあ、ありゃあ」
+
+@@message{"target":"message"}
+	カフェ・ドッピオのウィンドウの前には、路駐してい
+	る車と、そして……“なにか”に警戒し、見張りに立っ
+	ている男たちの姿があった。
+
+@@message{"target":"message"}
+	男のひとりが、ふと足を止めて……
+	その目を、通りの反対側へ――車のヘッドライトが流
+	れてゆく道路の向こう、反対側の歩道を……見る。
+
+@@soundfade{"time":500,"volume":0,"target":"hito2"}
+//;SE:トラック　ゆっくり動く
+//;SE:渋滞　クラクションいくつか
+
+@@se{"playCount":0,"ambient":true,"id":"truck","volume":0,"file":"SE_B9_17280.mp3"}
+@@soundfade{"time":500,"volume":1,"target":"truck"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+@@image{"file":"BG03_28_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+@@soundfade{"time":1500,"volume":0.5,"target":"truck"}
+	彼らが路駐しているのと、逆側の車線を――
+	一台のトラックが、歩道側をゆっくりと徐行しながら
+	動き、そして。
+
+//;SE:土嚢を投げ落とす　いくつも　連続（３つセット　複数）
+@@se{"playCount":0,"ambient":false,"id":"otosu1","volume":1,"file":"SE_B3_13452.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"otosu1"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"otosu2","volume":1,"file":"SE_B3_13452.mp3"}
+@@message{"faceFile":"","label":"シカゴマフィア29","voiceFile":"","target":"message"}
+	「んあ？　どうしたよ」
+
+@@soundfade{"time":1500,"volume":0,"target":"otosu2"}
+@@message{"faceFile":"","label":"シカゴマフィア28","voiceFile":"","target":"message"}
+	「なにやってんだ、あいつら……」
+
+@@message{"target":"message"}
+	男たちが、不審な目を向けるそこには。
+	徐行してゆくトラック、その荷台にいた男たちが――
+	何かの大きな袋を、いくつも、いくつも。
+
+@@message{"target":"message"}
+	重たそうな袋を、ゆっくり動くトラックの上から歩道
+	に投げ落とし、袋の小山を作りながら……
+	積んであった、全ての袋を落としてゆく。
+
+@@message{"faceFile":"","label":"シカゴマフィア29","voiceFile":"","target":"message"}
+	「工事でもするんじゃねえのか？
+	　もういいだろ、店に――」
+
+@@soundfade{"volume":0,"time":2500}
+	だが。そのトラックは……
+	荷台の袋――それは、土嚢だった。
+	土嚢を降ろし、設置し終えたトラックは。
+
+//;SE:トラックのエンジンかけたまま停まる
+
+@@soundfade{"time":500,"volume":0,"target":"truck"}
+@@se{"playCount":0,"ambient":false,"id":"teisya","volume":1,"file":"SE_B7_04077.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"teisya"}
+	そのまま、歩道に寄せて停車する。
+	そのトラックの後ろに、同じようなトラックがゆっく
+	り接近して、停まると――
+
+//;SE:トラックから降りる男たち、ダッシュ
+
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_Vehicle_0023.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"door1"}
+@@soundfade{"time":2000,"volume":0,"target":"FukusuStep1"}
+	その二台目のトラックの荷台から、真っ黒い人影が
+	バラバラと、何人もの男たちが飛び降りた。
+	それを見たマフィアたちが、ハッとして――
+
+@@message{"faceFile":"","label":"シカゴマフィア28","voiceFile":"","target":"message"}
+	「……！　な、まさか……」
+
+@@message{"faceFile":"","label":"シカゴマフィア30","voiceFile":"","target":"message"}
+	「おい、おいおい……！？」
+
+@@message{"target":"message"}
+	吐き捨てた男が、ふと……自分の腕時計を、見た。
+	彼のご自慢のロレックスの針は――
+	ちょうど、８時を指そうとしていた。
+
+@@sound{"volume":1,"file":"BGM_bad07.mp3"}
+//;SE:トラックのエンジン　急加速
+//;SE:クラクション　けたたましく
+
+@@se{"playCount":0,"ambient":false,"id":"kasoku1","volume":1,"file":"SE_Vehicle_0028.mp3"}
+@@colorflush{"color":3422552063,"time":100,"postTime":100,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"klaxon1","volume":1,"file":"SE_Vehicle_0006.mp3"}
+	中の男たちに警報を出すかどうか迷った、その瞬間。
+	二台のトラックは、クラクションを鳴らしながら――
+	ダンサーのように急加速、タイヤに悲鳴を上げさせる。
+
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG03_28_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@screeneffect{"y":15,"type":"shake","time":250,"x":15}
+@@message{"faceFile":"","label":"シカゴマフィア29","voiceFile":"","target":"message"}
+	「う、うわ！　や、やろう……！？」
+
+@@soundfade{"time":1000,"volume":0,"target":"kasoku1"}
+@@soundfade{"time":1500,"volume":0,"target":"klaxon1"}
+//;SE:急ブレーキ複数　クラクション乱発
+
+@@se{"playCount":0,"ambient":false,"id":"Brake1","volume":1,"file":"SE_Vehicle_0017.mp3"}
+@@screeneffect{"y":20,"type":"star","time":150,"x":20}
+@@se{"playCount":0,"ambient":false,"id":"klaxon2","volume":1,"file":"SE_Vehicle_0005.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"klaxon3","volume":1,"file":"SE_Vehicle_0007.mp3"}
+@@wait{"force":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"Brake2","volume":1,"file":"SE_Vehicle_0017.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"klaxon2"}
+@@soundfade{"time":1500,"volume":0,"target":"klaxon3"}
+	その二台のトラックは、ヘッドライトの洪水のような
+	道路の中に突進し、その車体で道を塞ぐ。
+	いきなり車線を塞がれ、クラクションが無数に破裂。
+
+@@soundfade{"time":500,"volume":0,"target":"Brake1"}
+@@soundfade{"time":500,"volume":0,"target":"Brake2"}
+	一瞬で、道路は――
+	カフェ・ドッピオが面する道路は、二台のトラックで
+	完全に封鎖されてしまっていた。
+
+@@message{"target":"message"}
+	そして。
+	店の向かい側にある歩道では、投げ落とされた土嚢の
+	周囲に黒い男たちの姿が駆け寄り、そして。
+
+@@message{"target":"message"}
+	その手には――夜の暗闇の中でもはっきりと浮かぶ、
+	無機質なマシンガンやライフルの黒さが、あった。
+	マフィアたちは……驚愕で無駄にした数秒のあと、
+
+@@message{"faceFile":"","label":"シカゴマフィア29","voiceFile":"","target":"message"}
+	「く……！　襲撃、だあああ！！」
+
+@@message{"faceFile":"","label":"シカゴマフィア29","voiceFile":"","target":"message"}
+	「ギャングが、ドッググレイ、ブ……！」
+
+//;SE:ライフル着弾（湿ったビスッ）　０，５秒後にライフル銃声
+
+@@colorflush{"color":3355443199,"time":100,"postTime":100,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"gucya1","volume":1,"file":"SE_ld1_00080.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Rifle1","volume":1,"file":"SE_Weapon_0039.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"butubutu.png"}
+@@image{"file":"BG03_28_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+	振り返り、店の奥に叫んだヤクザの怒声が……
+	その顔面、横っ面が踏み潰された紙袋のようになって
+	崩れ……鮮血と、砕けた歯と骨片が飛び散る。
+
+@@soundfade{"time":500,"volume":0,"target":"gucya1"}
+@@soundfade{"time":500,"volume":0,"target":"Rifle1"}
+//;SE:ぶっ倒れ
+@@se{"playCount":0,"ambient":false,"id":"dosa1","volume":1,"file":"SE_Action_0021.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"bisya","volume":1,"file":"SE_ld1_00083.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"dosa1"}
+@@soundfade{"time":1000,"volume":0,"target":"bisya"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"faceFile":"","label":"シカゴマフィア28","voiceFile":"","target":"message"}
+	「う、うわ！　あああ！？」
+
+@@message{"target":"message"}
+	少しだけ遅れて、そこにライフルの乾いた銃声が響く。
+	クラクションと罵声の奔流の中、仲間の血をもろに顔
+	面に食らったヤクザがわめき、懐に手を……
+
+//;SE:ライフル着弾（湿ったビスッ）　０，５秒後にライフル銃声
+
+@@colorflush{"color":3338665983,"time":100,"postTime":100,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"gucya2","volume":1,"file":"SE_ld1_00080.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Rifle2","volume":1,"file":"SE_Weapon_0039.mp3"}
+@@image{"file":"blood_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG03_28_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	だが、その男もどこから飛んできたのかわからない弾
+	丸に頭蓋を貫かれ、そのまま……
+	身体がぐるんとひっくり返ってバタバタ手足を動かす。
+
+@@soundfade{"time":500,"volume":0,"target":"gucya2"}
+@@soundfade{"time":500,"volume":0,"target":"Rifle2"}
+	銃声が届くまでに、ほぼ１秒。
+	照明があるとはいえ、この夜闇の中で何百ヤードも離
+	れた何処かからの――狙撃だった。
+
+@@message{"faceFile":"","label":"シカゴマフィア30","voiceFile":"","target":"message"}
+	「き、きたあああ！　くそが、襲撃だあああ！」
+
+@@se{"playCount":0,"ambient":false,"id":"dash1","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	生き残った男は、這いずるようにして店の中に逃げ込
+	み悲鳴のような叫びを上げる。
+	ようやく、店の中で怒声がそれに答える。
+
+@@soundfade{"time":500,"volume":0,"target":"dash1"}
+//;背景:デイバン/繁華街/カフェドッピオ/店内（夜、照明）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_29_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"シカゴマフィア31","voiceFile":"","target":"message"}
+	「来やがったか、くそったれがああ！」
+
+@@message{"faceFile":"","label":"シカゴマフィア32","voiceFile":"","target":"message"}
+	「ぶっ殺せえええ！！　なめやがってええ！」
+
+//;SE:怒声ざわめき　割れるガラス
+
+@@se{"playCount":0,"ambient":false,"id":"glass1","volume":1,"file":"SE_B2_09200.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+	店の中に蝟集していたマフィアたちは、懐の拳銃を、
+	そして持ち込んでいたショットガンと、そして虎の子の
+	マシンガンに弾倉を押し込んで、凶暴な声を張り上げた。
+
+@@soundfade{"time":500,"volume":0,"target":"glass1"}
+	マフィアたちはウィンドウのガラスを割って――
+	そしてテーブルを倒し、窓辺とテーブルを盾にして突っ
+	込んでくるギャングたちを待ち構える。
+
+@@message{"target":"message"}
+	だが――
+
+@@message{"faceFile":"","label":"シカゴマフィア33","voiceFile":"","target":"message"}
+	「な……。なんだ、来ねえぞ？　どうなってる！？」
+
+@@message{"faceFile":"","label":"シカゴマフィア30","voiceFile":"","target":"message"}
+	「で、でも！　撃たれた、くそっ！
+	　兄貴が、あにきがやられた……！　くそああ！」
+
+@@message{"faceFile":"","label":"シカゴマフィア32","voiceFile":"","target":"message"}
+	「オラアア！　来るなら来い、犬っころどもがあ！」
+
+@@message{"target":"message"}
+	マフィアたちの怒声が爆発する、が……。
+	そこに、彼らの予想していたようなギャングたちの銃
+	撃も、カチこんでくる命知らずも……なかった。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"volume":0,"time":1000}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	ただ、その店の向こう側、反対側の歩道で――
+
+@@message{"faceFile":"","label":"元兵士２","voiceFile":"","target":"message"}
+	「分隊、配置完了」
+
+@@message{"faceFile":"","label":"元兵士３","voiceFile":"","target":"message"}
+	「狙撃兵、前衛の排除完了。
+	　――リトル・ジョージの班も行動、開始」
+
+@@message{"target":"message"}
+	真っ平らに舗装された歩道と、車道で。
+	土嚢を積み上げ築かれた陣地に入った男たち――
+	欧州大戦からの帰還兵たちは……
+
+@@message{"target":"message"}
+	１４年ぶりの戦場を、このデイバンの中に作り上げ、
+	そして――
+	１４年前と同じ武器を、マシンガンとライフルを手に。
+
+@@message{"target":"message"}
+	――デイバンに巣食うマフィアたちを、照準していた。
+
+@@message{"faceFile":"","label":"元兵士１","voiceFile":"","target":"message"}
+	「よし。作戦、目標共に変更なしだ。
+	　――照準、各自。射撃開始！」
+
+@@image{"file":"BG03_28_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+//;SE:一斉射撃　ライフル班と　マシンガン数人
+
+@@se{"playCount":0,"ambient":false,"id":"Rifle3","volume":1,"file":"SE_Weapon_0039.mp3"}
+@@colorflush{"color":3355443199,"time":100,"postTime":150,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"MachineGun1","volume":1,"file":"SE_Weapon_0002.mp3"}
+@@colorflush{"color":3355443199,"time":100,"postTime":150,"preTime":50}
+@@message{"target":"message"}
+	土嚢の陰から、号令と共に錆色の銃火が膨れ上がった。
+	その統制された、無機質なまでに暴力的な火力は――
+	カフェの中に陣取っていたマフィアたちを、襲った。
+
+//;SE:一斉射撃の着弾　破壊される木材とガラス　跳弾
+@@se{"playCount":0,"ambient":false,"id":"hakai","volume":1,"file":"SE_A1_08143.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"glass2","volume":1,"file":"SE_B2_09200.mp3"}
+@@colorflush{"color":3372220415,"time":100,"postTime":100,"preTime":50}
+@@soundfade{"time":1500,"volume":0,"target":"hakai"}
+@@message{"faceFile":"","label":"シカゴマフィア30","voiceFile":"","target":"message"}
+	「ぎゃ！　アアア！」
+
+@@soundfade{"time":1500,"volume":0,"target":"glass2"}
+@@message{"faceFile":"","label":"シカゴマフィア31","voiceFile":"","target":"message"}
+	「ぐガア……！」
+
+@@soundfade{"volume":0,"target":"Rifle3"}
+@@soundfade{"time":500,"volume":0,"target":"MachineGun1"}
+//;SE:破壊される店内　人体ミンチ
+
+@@se{"playCount":0,"ambient":false,"id":"hakai2","volume":1,"file":"SE_A1_08143.mp3"}
+@@colorflush{"color":3355443199,"time":100,"postTime":100,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"gusya1","volume":1,"file":"SE_ld1_00080.mp3"}
+@@image{"file":"blood_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG03_28_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"hakai2"}
+@@soundfade{"time":1500,"volume":0,"target":"gusya1"}
+	ヤクザの撃ち合いではなく、戦争の火力――
+	その銃弾の嵐は、窓の木枠や、テーブルの影に隠れて
+	いた男たちをボロ布のように引き裂いてゆく。
+
+@@message{"target":"message"}
+	鮮血と、人体の破片と、悲鳴と、断末魔。
+	カフェ・ドッピオの店内は鋼鉄のミキサーがなぶって
+	いったかのような惨状に……一瞬で、落とされた。
+
+@@message{"faceFile":"","label":"シカゴマフィア32","voiceFile":"","target":"message"}
+	「く……！　くそがああ！　撃て、撃て……！」
+
+//;SE:マフィア側　ピストル　マシンガン
+
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":1,"file":"SE_Weapon_0034.mp3"}
+@@colorflush{"color":3388997631,"time":100,"postTime":150,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"MachineGun2","volume":1,"file":"SE_Weapon_0036.mp3"}
+	ようやく、マフィアたちも地面に這いずるようにして
+	撃ち返し、出口から転げ出て自分たちの車の陰に駆け
+	込み――反撃する。
+
+@@message{"target":"message"}
+	だが……完全に先手を打たれたマフィアたちの銃撃は
+	ばらばらで、たとえ道路の向かいに飛んでいっても。
+	そこには、強固な土嚢の陣地が――あった。
+
+//;SE:土嚢に着弾　ビシッ　いくつも
+@@se{"playCount":0,"ambient":false,"id":"bishi1","volume":1,"file":"SE_Weapon_0050_basin_only.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"choudan1","volume":1,"file":"SE_Weapon_0047.mp3"}
+@@message{"faceFile":"","label":"元兵士１","voiceFile":"","target":"message"}
+	「間抜けなヤクザが。
+	　ピストルの豆粒で何をする気だ？　ハッ」
+
+@@soundfade{"time":1500,"volume":0,"target":"Pistol1"}
+@@soundfade{"time":1500,"volume":0,"target":"MachineGun2"}
+@@soundfade{"time":500,"volume":0,"target":"bishi1"}
+@@soundfade{"time":500,"volume":0,"target":"choudan1"}
+//;SE:分隊の一斉射撃
+
+@@se{"playCount":0,"ambient":false,"id":"Rifle4","volume":1,"file":"SE_Weapon_0039.mp3"}
+@@colorflush{"color":3305111551,"time":100,"postTime":100,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"MachineGun3","volume":1,"file":"SE_Weapon_0002.mp3"}
+@@colorflush{"color":3305111551,"time":100,"postTime":150,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"Riflex4","volume":1,"file":"SE_Weapon_0039.mp3"}
+	元兵士たちの射撃は、容赦なく店を、その中に隠れる
+	マフィアたちを引き裂き――
+	停めてあった高級車を満遍なく鉄屑に変えてゆく。
+
+@@message{"faceFile":"","label":"シカゴマフィア32","voiceFile":"","target":"message"}
+	「く……くそあああ！
+	　おい！　誰かボスに……みんなに電話を！
+	　助けを、手助けを呼――」
+
+@@soundfade{"time":1000,"volume":0,"target":"Riflex4"}
+@@soundfade{"time":1000,"volume":0,"target":"Rifle4"}
+@@soundfade{"time":1500,"volume":0,"target":"MachineGun3"}
+//;SE:狙撃が着弾　ターン
+
+@@se{"playCount":0,"ambient":false,"id":"Rifle5","volume":1,"file":"SE_Weapon_0039.mp3"}
+@@colorflush{"color":3355443199,"time":100,"postTime":100,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"MeetChop","volume":1,"file":"SE_ld1_00080.mp3"}
+@@image{"file":"blood_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG03_28_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"Rifle5"}
+	猛烈な射撃の弾幕、その嵐にさらされているマフィア
+	の男たちは、その射撃と、そしてどこからともなく飛
+	んで来る狙撃に、ひとり、またひとりと生命を削られ……
+
+@@message{"faceFile":"","label":"シカゴマフィア34","voiceFile":"","target":"message"}
+	「クソ犬どもがああ！　こいつで焼き殺して……！」
+
+@@soundfade{"time":250,"volume":0,"target":"MeetChop"}
+@@se{"playCount":0,"ambient":false,"id":"hi","volume":1,"file":"SE_B9_18300.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@soundfade{"time":500,"volume":0,"target":"hi"}
+@@image{"file":"BG03_28_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	マフィアの一人が、火炎瓶の口のボロ布に火をつける。
+	そして残骸にされた車の影から、向こうの土嚢の陰で
+	破裂している銃火にむけて、火炎瓶を投げようと――
+
+//;SE:狙撃着弾　砕けるガラス瓶　ターン
+@@se{"playCount":0,"ambient":false,"id":"glass3","volume":1,"file":"SE_Action_0004.mp3"}
+@@colorflush{"color":3388997631,"time":100,"postTime":100,"preTime":50}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"faceFile":"","label":"シカゴマフィア34","voiceFile":"","target":"message"}
+	「ギャ！！　ァ、あああ……！！　ゥアアア！！」
+
+@@soundfade{"time":500,"volume":0,"target":"glass3"}
+//;SE演出　ガソリンの爆炎
+//;背景:デイバン/繁華街/カフェドッピオ/店内（火事）
+
+@@se{"playCount":0,"ambient":false,"id":"GasExplode","volume":1,"file":"SE_RBSE_0207.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"beamcanon.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":true,"id":"fire1","volume":1,"file":"SE_Ambient_0025.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@image{"file":"BG03_28_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+	火炎瓶は、投げようとしていたその手ごとライフル弾
+	で粉々に打ち砕かれ……
+	飛び散ったガソリンは炎と化して周囲を舐めあげる。
+
+@@message{"faceFile":"","label":"シカゴマフィア33","voiceFile":"","target":"message"}
+	「ひ、ひっ！？　クソ、くそ、火があああ！」
+
+@@message{"target":"message"}
+	とつぜん撒き散らされたガソリンの火炎とその熱に、
+	泡食った男たちが逃げ惑い……そして容赦のない銃撃
+	で引き裂かれ、街路で血のシミに、死骸になる。
+
+@@soundfade{"time":250,"volume":0,"target":"GasExplode"}
+@@soundfade{"time":3000,"volume":0,"target":"fire1"}
+//;SE:電話のダイヤル　ジーコジーコ
+@@se{"playCount":0,"ambient":false,"id":"juwaki1","volume":1,"file":"SE_Electric_0016.mp3"}
+@@image{"file":"BG03_28_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":1500,"volume":0,"target":"juwaki1"}
+@@message{"faceFile":"","label":"シカゴマフィア35","voiceFile":"","target":"message"}
+	「ど、どうなってやがる！？　電話が……！
+	　電話が通じねえ！？」
+
+@@message{"faceFile":"","label":"シカゴマフィア36","voiceFile":"","target":"message"}
+	「クソッタレギャングがああ！
+	　ファック、ファック！　来るなら来いやああ！」
+
+@@message{"target":"message"}
+	勇敢にも店の外に出て反撃していたマフィアたちは、
+	まったく衰えない軍隊の斉射の嵐の中で消え……
+	残ったマフィアたちは店の奥で隠れ、籠城する。
+
+@@message{"target":"message"}
+	軍用のライフル弾でも撃ち抜けないコンクリやレンガ
+	の壁の奥に潜んで、メチャクチャに撃ち返すヤクザたち。
+	そこに襲っていた、嵐のような弾丸が……
+
+//;演出　道路の向こう？
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@soundfade{"volume":0,"time":1500}
+@@message{"faceFile":"","label":"元兵士１","voiceFile":"","target":"message"}
+	「射撃、やめ！
+	　リトル・ジョージ班、浸透、開始――」
+
+//;戻る
+// →[divan05_05doppio02:]
+@@sestop{}
+// END

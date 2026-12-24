@@ -1,0 +1,48 @@
+//シーンID[ divan09_02giulio ]
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+//;■屋敷に幽閉中のジュリオ。
+//;ジャンの生存とジャンがギャング団ＤＧを組織したことを知ったジュリオは、ジャンの情報を収集し続ける。
+//;精神的にアレ。
+//;黒画面から
+//;演出SE　ラジオのノイズ　～最初は英語のかすれたラジオの音
+@@se{"playCount":0,"ambient":false,"id":"radio1","volume":0,"file":"SE_Electric_0001.mp3"}
+@@soundfade{"time":1000,"volume":0.5,"target":"radio1"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"giulio_room01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"","label":"ラジオ","voiceFile":"radio_0001.mp3","target":"message"}
+
+@@message{"faceFile":"","label":"ラジオ","voiceFile":"radio_0002.mp3","target":"message"}
+
+@@soundfade{"time":1000,"volume":0,"target":"radio1"}
+@@message{"faceFile":"","label":"ラジオ","voiceFile":"radio_0003.mp3","target":"message"}
+
+@@message{"faceFile":"","label":"ラジオ","voiceFile":"radio_0004.mp3","target":"message"}
+
+@@message{"faceFile":"","label":"ラジオ","voiceFile":"radio_0005.mp3","target":"message"}
+
+//;SE:ラジオのチューニュングを変える　ノイズ
+
+@@se{"playCount":0,"ambient":false,"id":"radio2","volume":0.75,"file":"SE_Electric_0001.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"radio2"}
+
+//;もくもくとジャンさん関連の新聞記事をスクラップ。
+@@se{"playCount":0,"ambient":false,"id":"cut1","volume":0.6,"file":"SE_Action_0048.mp3"}
+//05_fa_giulio_bad1_1_3_2_0_0_0_0.png
+@@message{"faceFile":"05_fa_giulio_bad1_1_1_2_3_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0199.mp3","target":"message"}
+
+@@se{"playCount":0,"ambient":false,"id":"radio3","volume":0.6,"file":"SE_Electric_0001.mp3"}
+@@message{"target":"message"}
+
+@@soundfade{"time":1500,"volume":0,"target":"radio3"}
+@@soundfade{"time":1000,"volume":0,"target":"cut1"}
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@sestop{}
+// →[divan10_01bluenile01:]
+// END

@@ -1,0 +1,179 @@
+//シーンID[ divan10_02dgattack01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+//;襲撃ダイジェスト:ここから
+//;ランドルフォチーム
+//;背景:デイバン/中心街/ホテル・マンダリン/屋内（昼）
+
+@@image{"file":"BG03_26_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	――ホテル・マンダリン、６階
+
+//;SE:滑車、歯車　カラカラカラ
+//;窓の外に現れた人影にビビる
+@@se{"playCount":0,"ambient":false,"id":"kassya1","volume":0.75,"file":"SE_Vehicle_0038.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@message{"faceFile":"","label":"シカゴマフィア44","voiceFile":"","target":"message"}
+	「なんだっ！？」
+
+@@soundfade{"time":1000,"volume":0,"target":"kassya1"}
+@@message{"faceFile":"","label":"シカゴマフィア44","voiceFile":"","target":"message"}
+	「って……窓拭き掃除かよ。
+	　クソッ、脅かしやがって」
+
+@@message{"faceFile":"","label":"シカゴマフィア45","voiceFile":"","target":"message"}
+	「ファック、ホテルのボーイども。
+	　掃除があるとか言ってなかったぜ。
+	　あとでヤキ入れてやらねえと――」
+
+//;SE:銃を構える、ボルトをひく　窓の向こう
+@@se{"playCount":0,"ambient":false,"id":"kamae1","volume":0.5,"file":"SE_Weapon_0043.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"","label":"シカゴマフィア45","voiceFile":"","target":"message"}
+	「……！？　なっ……まさか――」
+
+@@soundfade{"time":500,"volume":0,"target":"kamae1"}
+@@sound{"volume":1,"file":"BGM_gt01.mp3"}
+//;SE:マシンガン乱射　３人ほど　砕け散るガラス
+@@se{"playCount":0,"ambient":false,"id":"MachineGun1","volume":1,"file":"SE_Weapon_0002.mp3"}
+@@colorflush{"color":3305111551,"time":100,"postTime":150,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"glass1","volume":1,"file":"SE_A5_09287.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@soundfade{"time":1500,"volume":0,"target":"glass1"}
+@@se{"playCount":0,"ambient":false,"id":"BLOOD_1","volume":1,"file":"SE_ld1_00080.mp3"}
+@@colorflush{"color":-83951616,"time":50,"postTime":50,"preTime":50}
+@@message{"faceFile":"","label":"シカゴマフィア45","voiceFile":"","target":"message"}
+	「な、な！？　ぎゃ！！」
+
+@@soundfade{"time":500,"volume":0,"target":"glass1"}
+@@soundfade{"time":500,"volume":0,"target":"MachineGun1"}
+@@soundfade{"time":500,"volume":0,"target":"BLOOD_1"}
+@@message{"faceFile":"","label":"シカゴマフィア44","voiceFile":"","target":"message"}
+	「ク、クソァ……！」
+
+//;SE:マシンガン撃ちまくり　割れるガラス
+@@message{"faceFile":"","label":"ＤＧギャング１","voiceFile":"","target":"message"}
+	「……よし！！　いまだ、突っ込め！！」
+
+@@se{"playCount":0,"ambient":true,"id":"mobStep1","volume":1,"file":"SE_Footstep_0022.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":true,"id":"mobStep2","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@soundfade{"time":500,"volume":0,"target":"mobStep1"}
+@@soundfade{"time":500,"volume":0,"target":"mobStep2"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"MachineGun2","volume":1,"file":"SE_Weapon_0002.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"glass3","volume":1,"file":"SE_A5_09287.mp3"}
+@@soundfade{"time":2000,"volume":0,"target":"glass3"}
+@@colorflush{"color":-184549377,"time":50,"postTime":250,"preTime":100}
+@@se{"playCount":0,"ambient":false,"id":"glass4","volume":1,"file":"SE_A5_09287.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"glass4"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"BLOOD_2","volume":1,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":500,"volume":0,"target":"MachineGun2"}
+@@soundfade{"time":500,"volume":0,"target":"BLOOD_2"}
+@@wait{"force":false,"time":750}
+//;SE:ドカドカと走る
+//;SE:マシンガン乱射　男たちの絶叫　悲鳴
+//;SE:マシンガン乱射　遠くのSE
+//;背景:デイバン/ダウンタウン/ラピュータ02ホットリップ
+//;演出SE　鳴り響く電話　受話器を取る
+@@se{"playCount":0,"ambient":true,"id":"bell1","volume":1,"file":"SE_Electric_0013.mp3"}
+@@image{"file":"BG03_54_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":250,"volume":0,"target":"bell1"}
+@@se{"playCount":0,"ambient":false,"id":"juwaki1","volume":1,"file":"SE_A6_14393.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"juwaki1"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0364.mp3","target":"message"}
+	「……こちらラピュータ。
+	　符合を言え――
+	　……よし。その電話を切って、待機しろ」
+
+@@se{"playCount":0,"ambient":false,"id":"juwaki2","volume":1,"file":"SE_A6_14396.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"juwaki2"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":750}
+//;SE:受話器を置く
+//;SE:カチカチカチ　ヴァルターの通話装置
+@@se{"playCount":3,"ambient":false,"id":"kachi1","volume":0.4,"file":"SE_Fantasy_0013.mp3"}
+@@wait{"force":false,"time":750}
+@@soundfade{"time":500,"volume":0,"target":"kachi1"}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0365.mp3","target":"message"}
+	「……。よし、ホテル・マンダリン襲撃班だな。
+	　そちらの被害は？　――よし、問題ない。
+	　屋上で武器を焼却して処分、指紋を消せ……」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0366.mp3","target":"message"}
+	「そののち、２ブロック北の交差点で――
+	　１０時１５分に回収のトラックと合流してくれ。
+	　問題発生の場合のみ、またここに電話をしろ」
+
+@@se{"playCount":0,"ambient":false,"id":"nuku1","volume":1,"file":"SE_Action_0014.mp3"}
+@@screeneffect{"y":3,"type":"star","time":150,"x":3}
+@@soundfade{"time":1500,"volume":0,"target":"nuku1"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":3,"ambient":false,"id":"kachi2","volume":0.4,"file":"SE_Fantasy_0013.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"kachi2"}
+@@wait{"force":false,"time":1000}
+//;SE:ブチ　ケーブルを引っこぬく
+//;SE:カチカチカチ　ヴァルターの通話装置
+//;表記:Ｂ、読み:ベルタ
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0367.mp3","target":"message"}
+	「……トラック部隊Ｂに通達。
+	　ホテル・マンダリン襲撃班の回収に向かえ。
+	　時刻は１０時１５分。時計合わせ開始、現在……」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;演出　会話しながらフェードアウト　次のシーンへ
+//;※　新聞演出　ホテル・マンダリン襲撃
+
+@@se{"playCount":0,"ambient":false,"id":"sinbunsi1","volume":1,"file":"SE_A6_17469.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"BG03_26_01.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@effect{"wait":true,"patterns":[{"params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]},"time":50,"pattern":"colorMatrix"}],"id":"UC_Sepia","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@wait{"force":false,"time":250}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	『ホテル・マンダリン　白昼の惨劇！！
+	ミドルタウンのホテル、マンダリンにて発生した襲撃
+	事件の犯人は現場から逃走！』
+
+@@soundfade{"time":500,"volume":0,"target":"sinbunsi1"}
+	『実行犯はデイバンの闇をほしいままに切り裂き続ける
+	ギャング団ドッグ・グレイブとの情報（事情通）。
+	バッドドッグ、またしてもマフィアを蹂躙！』
+
+@@message{"target":"message"}
+	『デイバン市警によると現場に残されていた死体は
+	シカゴの組織ブラックゲート団一味とのこと。
+	もはや悪党たちには昼も夜も――安息は無い！』
+
+// →[divan10_02dgattack02:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@effect{"wait":true,"patterns":[{"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"time":30,"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@wait{"force":false,"time":500}
+@@sestop{}
+// END

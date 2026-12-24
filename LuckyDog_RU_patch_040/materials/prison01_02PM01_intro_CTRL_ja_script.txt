@@ -1,0 +1,22 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"prison01_02PM01_intro"},"global":false}
+// ▼▼[prison01_02PM01_intro]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__prison01_02PM01_intro"}
+// ▽選択肢
+@@select{"leading":8}
+//１回めの行動でベルナルドとのタバコ会話見てなければ選択肢発生
+@@if{"query":[{"name":"TextControl_Bernardo_EP01","exp":"==","value":"0"}],"type":"or"}
+@@selectlabel{"label":"ベルナルド","call":"__prison01_02PM02_bernardo_ep02_CTRL"}
+@@endif
+//１回めの行動でルキーノとのタバコ会話見てなければ選択肢発生
+@@if{"query":[{"name":"TextControl_Luchino_EP01","exp":"==","value":"0"}],"type":"or"}
+@@selectlabel{"label":"ルキーノ","call":"__prison01_02PM03_luchino_ep02_CTRL"}
+@@endif
+//１回めの行動でイヴァンとの会話見てたら２回め選択肢発生
+@@if{"query":[{"name":"TextControl_Ivan_EP01","exp":"==","value":"1"}],"type":"or"}
+@@selectlabel{"label":"イヴァン","call":"__prison01_02PM05_ivan_ep02_CTRL"}
+@@endif
+@@selectlabel{"label":"囚人","call":"__prison01_02PM04_giulio_ep02_CTRL"}
+@@selectlabel{"label":"看守","call":"__prison01_02PM06_guard_ep02_CTRL"}
+@@endselect

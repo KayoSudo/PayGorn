@@ -1,0 +1,17 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"divan11_13church01"},"global":false}
+// ▼▼[divan11_13church01]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__divan11_13church01"}
+// ▼条件分岐
+
+//ON
+@@if{"query":[{"value":1,"name":"Flag_P_RagGian","exp":"=="}],"type":"or"}
+@@call{"id":"__divan11_13church03_CTRL","clearAfter":true}
+//OFF
+@@else
+@@call{"id":"__divan11_13church02_CTRL","clearAfter":true}
+@@endif
+// ▽分岐
+// selectlabel{"label":"＜P_RagGian == ON＞","call":"__divan11_13church03_CTRL"}
+// selectlabel{"label":"＜P_RagGian == OFF＞","call":"__divan11_13church02_CTRL"}

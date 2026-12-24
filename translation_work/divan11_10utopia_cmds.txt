@@ -1,0 +1,107 @@
+//シーンID[ divan11_10utopia ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;新通信システム成功、アジト・ユートピアにドッグ・グレイブ集合
+//;ジャッはテレサの元へ向かい不在　忍び寄る不運
+//;背景:デイバン/ロックフォート港（夜）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_bad04.mp3"}
+//;演出SE　波の音　カラスの声は、このシーンは無しで
+
+@@message{"target":"message"}
+
+//;SE:鉄扉　ひらく
+//;背景:デイバン/ロックフォート港/アジト・ユートピア/内部（夜）
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_A5_07205.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical04_hrz.png"}
+@@soundfade{"time":1000,"volume":0,"target":"door1"}
+@@se{"playCount":0,"ambient":false,"id":"waStep1","volume":1,"file":"SE_Footstep_0027.mp3"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":1500,"volume":0,"target":"waStep1"}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0489.mp3","target":"message"}
+
+//;SE:ヴァルター足音　止まる
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0490.mp3","target":"message"}
+
+//;バクシー登場　ジャンが一人でいってしまって内心不安・不機嫌
+//;～不機嫌なせいで、いつもの口調が出ない雰囲気で……
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1474.mp3","target":"message"}
+
+//;テシカガ、リッカルド登場
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0268.mp3","target":"message"}
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0283.mp3","target":"message"}
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1475.mp3","target":"message"}
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0491.mp3","target":"message"}
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0492.mp3","target":"message"}
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_1_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0284.mp3","target":"message"}
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0269.mp3","target":"message"}
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_3_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0493.mp3","target":"message"}
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0494.mp3","target":"message"}
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0495.mp3","target":"message"}
+
+@@message{"faceFile":"07_fa_walther_bad1_0_0_2_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0496.mp3","target":"message"}
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_0_2_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0285.mp3","target":"message"}
+
+@@message{"faceFile":"10_fa_randy_bad1_0_1_4_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0360.mp3","target":"message"}
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_5_0_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0270.mp3","target":"message"}
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_4_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0497.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"faceFile":"07_fa_walther_bad1_0_3_3_4_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0498.mp3","target":"message"}
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1476.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+//;腱＝けん
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_6_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1477.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1478.mp3","target":"message"}
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0271.mp3","target":"message"}
+
+@@soundfade{"volume":0,"time":1500}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_4_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0499.mp3","target":"message"}
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_5_0_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0272.mp3","target":"message"}
+
+@@message{"faceFile":"10_fa_randy_bad1_0_7_0_4_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0361.mp3","target":"message"}
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1479.mp3","target":"message"}
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_5_0_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0273.mp3","target":"message"}
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_3_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0274.mp3","target":"message"}
+
+// →[divan11_11boi:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

@@ -1,0 +1,520 @@
+//シーンID[ divan23_10snowyfield02 ]
+
+@@image{"file":"BG03_69_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow01.png","y":-14,"flipX":false,"target":"EFF4"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@message{"faceFile":"","label":"シカゴマフィア50","voiceFile":"","target":"message"}
+	「撃て、撃て……！　ぶち殺せ！！」
+
+@@message{"faceFile":"","label":"シカゴマフィア51","voiceFile":"","target":"message"}
+	「野郎……！　兄弟の、カタキだクソッタレがあ！」
+
+//;演出SE　吹雪の向こうで発砲　数発
+
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":0.5,"file":"SE_Weapon_0034.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+	――撃ってきた。
+	だが、その弾丸はうなる吹雪の中でどこに行ったのか
+	わからないまま、銃声だけが乾いて響き、消える。
+
+@@soundfade{"time":500,"volume":0,"target":"Pistol1"}
+//;SE:撃ってくる　数発、近くをかすめる
+@@se{"playCount":0,"ambient":false,"id":"cyodan1","volume":0.8,"file":"SE_DSSE0011.mp3"}
+@@colorflush{"color":3087007743,"time":100,"postTime":150,"preTime":50}
+@@soundfade{"time":1500,"volume":0,"target":"cyodan1"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1907.mp3","target":"message"}
+	「そろそろ、おっぱじめるか。
+	　――弾があんまりねえ。
+	　なるべく近くで撃たねえとなァ」
+
+@@message{"faceFile":"","label":"シカゴマフィア50","voiceFile":"","target":"message"}
+	「くそ、ファック、ファック！！　死ね！！」
+
+@@message{"faceFile":"","label":"シカゴマフィア51","voiceFile":"","target":"message"}
+	「く、くそ、どうなってんだ……！？
+	　こんだけ撃ってんのに当たりゃしねえ！」
+
+@@message{"faceFile":"","label":"警官４","voiceFile":"","target":"message"}
+	「止まれ！　貴様ら死にたいのか！！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2813.mp3","target":"message"}
+	「ポリスはなるべく、殺すな。
+	　あとが面倒くせえからな」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1908.mp3","target":"message"}
+	「公僕の皆さんにも感謝祭過ごさせてやる、とかー。
+	　やーさしー。
+	　――ただし」
+
+//;SE:バクシー、ホルスターから抜く
+
+@@soundfade{"time":1500,"volume":0,"target":"snow"}
+@@se{"playCount":0,"ambient":false,"id":"nuku1","volume":1,"file":"SE_LF_0014.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"nuku1"}
+@@message{"target":"message"}
+	吹雪の向こうで、メチャクチャに撃ってくる銃声の中、
+	バクシーが両腰のホルスターから大砲じみた水平二連
+	を引き抜いた。
+
+@@screeneffect{"y":15,"type":"star","time":150,"x":15}
+@@soundfade{"volume":0,"target":"snow2"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_5_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1909.mp3","target":"message"}
+	「やくざもの、テメーらはダメだァアアア！！」
+
+@@sound{"volume":1,"file":"BGM_gt01.mp3"}
+	吹雪の中、バクシーが怪鳥のように吠えて――
+
+//;演出SE　バクシーショットガン１発
+
+@@se{"playCount":0,"ambient":false,"id":"Shotgun1","volume":1,"file":"SE_elephantgun.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni01_center.png"}
+@@image{"file":"BG03_69_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow01.png","y":-14,"flipX":false,"target":"EFF4"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni01_center.png"}
+@@soundfade{"time":1500,"volume":0,"target":"fire1"}
+	大口径の散弾銃が爆炎と轟音を吐いた。
+	１発、そこだけ凍てついた風が焼き尽くされたような
+	爆炎が膨れ上がって。
+
+@@soundfade{"time":500,"volume":0,"target":"Shotgun1"}
+@@soundfade{"time":1000,"volume":0,"target":"bomb1"}
+//;SE:車に着弾、砕けるガラス　１発スクラップ
+@@message{"faceFile":"","label":"シカゴマフィア50","voiceFile":"","target":"message"}
+	「う……うわああ！？　う、撃って……きたあ！？」
+
+@@message{"target":"message"}
+	道を塞ぐようにして停められていたセダンが巨人の
+	足で蹴飛ばされたように震え、跳ねて――
+	１発でスクラップにされたその車は横転と同時に、
+
+//;SE:ガソリン爆発
+
+@@se{"playCount":0,"ambient":false,"id":"bomb2","volume":1,"file":"SE_RBSE_0207.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"moonmask_inv.png"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"beamcanon.png"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@se{"playCount":0,"ambient":false,"id":"fire2","volume":0.5,"file":"SE_Ambient_0026.mp3"}
+@@image{"file":"BG03_69_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@message{"target":"message"}
+	散弾の鹿撃ち弾に混ぜられていたコークスの破片が
+	ズタズタになったガソリンタンクの中身に引火。
+	吹雪の中に赤黒い炎の塊が噴き上がっていた。
+
+@@soundfade{"time":1500,"volume":0,"target":"bomb2"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"シカゴマフィア51","voiceFile":"","target":"message"}
+	「ギャ！！　あ、あアアーッ……！！」
+
+@@message{"target":"message"}
+	その爆炎にまかれた数人の男が、人の形の火柱に
+	なって雪の中で転げ回る。
+	そこに――バクシーの大砲がもう１発。
+
+@@soundfade{"time":1500,"volume":0,"target":"fire2"}
+//;演出SE　バクシーショットガン１発
+//;人体に着弾、数人が１発でズタズタ　グシャ！！
+
+@@se{"playCount":0,"ambient":false,"id":"Shotgun2","volume":1,"file":"SE_elephantgun.mp3"}
+@@colorflush{"color":3338665983,"time":100,"postTime":150,"preTime":50}
+@@soundfade{"time":1500,"volume":0,"target":"Shotgun2"}
+@@se{"playCount":0,"ambient":false,"id":"gucya1","volume":1,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"blood_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG03_69_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"gucya1"}
+	吹雪の向こうでマシンガンを握りしめ、こちらに銃口
+	をむけていたマフィアと、その周囲に固まっていた連
+	中が一瞬で、赤い血煙になって吹き飛ばされる――
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_7_1_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1910.mp3","target":"message"}
+	「ジャン……！！」
+
+@@message{"target":"message"}
+	バクシーの吠える声、そして散弾銃が折れて空薬莢を
+	弾き出す音が、雪の中――
+	獣のように身を低くして走る俺の背後で響いた。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_5_3_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2814.mp3","target":"message"}
+	「おう！！」
+
+@@se{"playCount":0,"ambient":false,"id":"tsukkomu1","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG03_69_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@soundfade{"time":1500,"volume":0,"target":"tsukkomu1"}
+@@message{"faceFile":"","label":"シカゴマフィア50","voiceFile":"","target":"message"}
+	「あ、アッ！？　う、うわ……！！」
+
+@@message{"target":"message"}
+	距離、１０ヤードから５ヤード。
+	フットボールのランニングバックのように突っ込んだ
+	俺は、燃える車の爆炎に怯んでいた男たちに――
+
+//;↓このシーン、雪があるので空薬莢演出はカットで
+//;SE:ルガー１発　顔面着弾グシャ　もう１発
+
+@@se{"playCount":0,"ambient":false,"id":"Luger1","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@se{"playCount":0,"ambient":false,"id":"gucya2","volume":1,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":100}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	こちらを見て、恐怖と激怒に目を血走らせていた野郎
+	の顔面のど真ん中をぶち抜いて、もんどり打たせ。
+	次の１発で、ショットガンを持っていた奴を殺す――
+
+@@soundfade{"time":500,"volume":0,"target":"Luger1"}
+@@soundfade{"time":500,"volume":0,"target":"gucya2"}
+@@message{"faceFile":"","label":"シカゴマフィア52","voiceFile":"","target":"message"}
+	「く、くそ！
+	　キチガイか、突っ込んできやがった！？」
+
+@@message{"faceFile":"","label":"シカゴマフィア53","voiceFile":"","target":"message"}
+	「ぶち殺せ！　相手は２匹だ、すぐに仲間が……」
+
+//;SE:ルガー１発　腹に着弾
+@@se{"playCount":0,"ambient":false,"id":"Luger2","volume":1,"file":"SE_45luger.mp3"}
+@@colorflush{"color":3388997631,"time":100,"postTime":150,"preTime":50}
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_5_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1911.mp3","target":"message"}
+	「ハハァ、ハ！！　オラア、どんどん来い！」
+
+@@soundfade{"time":500,"volume":0,"target":"Luger2"}
+//;SE:雪の中、バクシー走る
+
+@@se{"playCount":0,"ambient":false,"id":"BakStep1","volume":1,"file":"SE_B3_03119.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG03_69_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal03_blow.png"}
+@@soundfade{"time":500,"volume":0,"target":"BakStep1"}
+	バクシーがブルドーザーのように雪をかき分けて突進、
+	俺の背中側に突っ込んで――
+
+//;SE:棍棒でゴン！グシャ
+
+@@se{"playCount":0,"ambient":false,"id":"konbou1","volume":1,"file":"SE_Weapon_0051.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"gucya3","volume":1,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":100}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@soundfade{"time":1500,"volume":0,"target":"konbou1"}
+@@soundfade{"time":1500,"volume":0,"target":"gucya3"}
+@@message{"target":"message"}
+	持っていた水平ニ連で、ビビっていた男を殴り倒す。
+
+@@message{"target":"message"}
+	背中合わせになった俺たちの周囲に、マフィアたちの
+	銃声と銃弾がメチャクチャに重なって飛び交った。
+
+//;SE:銃声いくつも、近くをかすめる　マシンガンの斉射
+@@se{"playCount":0,"ambient":false,"id":"MachineGun1","volume":0.5,"file":"SE_Weapon_0005.mp3"}
+@@colorflush{"color":3472883711,"time":100,"postTime":150,"preTime":50}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"faceFile":"02_fa_baxy_bad2_1_6_3_3_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1912.mp3","target":"message"}
+	「っとオ！　あっぶね！！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_1_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2815.mp3","target":"message"}
+	「……どこだ、マシンガン……！　見えねえ！」
+
+@@soundfade{"time":500,"volume":0,"target":"MachineGun1"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_5_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1913.mp3","target":"message"}
+	「見えますた！！」
+
+//;SE:バクシーショットガン１発　車に着弾スクラップ
+
+@@se{"playCount":0,"ambient":false,"id":"Shotgun3","volume":1,"file":"SE_elephantgun.mp3"}
+@@colorflush{"color":-167772161,"time":100,"postTime":100,"preTime":100}
+@@se{"playCount":0,"ambient":false,"id":"hakai1","volume":0.7,"file":"SE_A1_08143.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"moonmask_inv.png"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"beamcanon.png"}
+@@image{"file":"BG03_69_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@soundfade{"time":1500,"volume":0,"target":"hakai1"}
+	バクシーのショットガンの銃口が爆発し、炎と鉛玉、
+	そして引火したマグネシウムの破片を吐き出した。
+	吹雪の向こうで、セダンが１台、スクラップにされる。
+
+@@message{"target":"message"}
+	その車の中と影に隠れながら撃っていたヤクザどもも
+	まとめて引き裂かれて雪を赤黒い飛沫で汚す。
+	少し遅れて、
+
+//;SE:ガソリン爆発　火柱
+@@se{"playCount":0,"ambient":false,"id":"bomb3","volume":1,"file":"SE_RBSE_0207.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"moonmask_inv.png"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"beamcanon.png"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@se{"playCount":0,"ambient":false,"id":"fire3","volume":0.5,"file":"SE_Ambient_0026.mp3"}
+@@image{"file":"BG03_69_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@image{"file":"02_st_baxy_divan_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_5_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1914.mp3","target":"message"}
+	「ヒャッフゥーーッ！　絶好調！！」
+
+@@image{"file":"BG03_69_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"シカゴマフィア54","voiceFile":"","target":"message"}
+	「くそ、くそぉ……！　殺せ、殺せぇえ……！！」
+
+@@soundfade{"time":1500,"volume":0,"target":"bomb3"}
+@@soundfade{"time":1500,"volume":0,"target":"fire3"}
+//;SE:メチャクチャ撃ってくる　近くで跳弾
+
+@@se{"playCount":0,"ambient":false,"id":"Pistol2","volume":0.5,"file":"SE_Weapon_0034.mp3"}
+@@colorflush{"color":3456106495,"time":100,"postTime":150,"preTime":50}
+@@message{"target":"message"}
+	もう俺もバクシーも――
+	相手の人数など、数えてもいなかった。
+	目についたやつ、銃口を向けているやつから殺す。
+
+@@soundfade{"time":1500,"volume":0,"target":"Pistol2"}
+//;SE:ルガー１発　もう１発　弾切れスライドオープン
+
+@@se{"playCount":0,"ambient":false,"id":"slide1","volume":1,"file":"SE_Weapon_0041.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"slide1"}
+	雪の向こう、錆色にはためいている拳銃の銃口。
+	俺はそいつが黙って沈むまで撃って――
+	……カッツォ、弾が切れた。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_5_1_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2816.mp3","target":"message"}
+	「……こっち、あと弾倉いっこだ！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_6_0_1_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1915.mp3","target":"message"}
+	「こっちも似たようなもん……だ！！」
+
+//;SE:ルガー、マガジンチェンジ　スライド戻す
+//;SE:近距離、拳銃２発、１発
+
+@@se{"playCount":0,"ambient":false,"id":"Pistol3","volume":1,"file":"SE_Weapon_0001.mp3"}
+@@colorflush{"color":3439329279,"time":100,"postTime":150,"preTime":50}
+@@message{"target":"message"}
+	俺がルガーに最後のマガジンを食わせた時。
+	すぐ真横でピストルの銃声が弾けて、それに男の怒声
+	が重なった――
+
+@@soundfade{"time":1000,"volume":0,"target":"Pistol3"}
+//;SE:近距離、拳銃２発
+@@se{"playCount":0,"ambient":false,"id":"Pistol4","volume":1,"file":"SE_Weapon_0001.mp3"}
+@@colorflush{"color":3456106495,"time":100,"postTime":150,"preTime":50}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"faceFile":"","label":"シカゴマフィア55","voiceFile":"","target":"message"}
+	「バッドドッグぅうう……！！　あああ！！」
+
+@@soundfade{"time":1000,"volume":0,"target":"Pistol4"}
+	血走った目で叫びながら、走り、撃ってくる男。
+	そいつが走りながら撃ったピストルの弾丸は俺の方で
+	はなく……
+
+//;SE:拳銃２発　至近距離をかすめる　バシッと鋭い音
+@@se{"playCount":0,"ambient":false,"id":"bashi1","volume":1,"file":"SE_DSSE0011.mp3"}
+@@colorflush{"color":3456106495,"time":100,"postTime":150,"preTime":50}
+@@message{"faceFile":"02_fa_baxy_bad2_1_6_5_1_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1916.mp3","target":"message"}
+	「うおっ……！」
+
+@@se{"playCount":0,"ambient":false,"id":"kuzureru1","volume":1,"file":"SE_B3_13451.mp3"}
+	水平二連を折って、そこにデカい真鍮の実包２つ、
+	押し込もうとしていたバクシーの身体が……
+	ガクッと膝をついて崩れていた。
+
+@@soundfade{"time":1000,"volume":0,"target":"kuzureru1"}
+@@message{"faceFile":"01_fa_gian_bad1_0_5_2_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2817.mp3","target":"message"}
+	「……く！？　バクシー！！」
+
+//;SE:弾切れ　引き金ガチガチ
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"kacya1","volume":1,"file":"SE_Weapon_0021.mp3"}
+@@wait{"force":false,"time":750}
+@@se{"playCount":0,"ambient":false,"id":"kacya2","volume":1,"file":"SE_Weapon_0021.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"faceFile":"","label":"シカゴマフィア55","voiceFile":"","target":"message"}
+	「う、うああ、あ！？　やべえ、弾が……」
+
+@@soundfade{"time":1000,"volume":0,"target":"kacya2"}
+@@soundfade{"time":1000,"volume":0,"target":"kacya1"}
+//;SE:ルガー１発　頭蓋貫通
+
+@@se{"playCount":0,"ambient":false,"id":"Luger3","volume":1,"file":"SE_45luger.mp3"}
+@@colorflush{"color":3523215359,"time":100,"postTime":150,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"gucya4","volume":1,"file":"SE_ld1_00259.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+	俺はメチャクチャに撃ってきたマフィア野郎、流れ弾
+	でバクシーを撃った男の、喚く口の中に１発。
+	そいつが罵声の代わりに血を撒き散らす中、
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_6_2_1_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1917.mp3","target":"message"}
+	「クソァ、かすった……だけだ！
+	　……つか、やべえ。タマ、落っことしちまった」
+
+@@message{"target":"message"}
+	バクシーは足を埋めている雪の中に吐き捨て……
+	そして弾の入ってない水平二連をホルスターに戻す。
+	……なるほど。
+
+@@message{"target":"message"}
+	……バクシーの残りの弾は、そういうことか。
+
+//;SE:周囲から撃たれる　かすめる弾丸
+@@se{"playCount":0,"ambient":false,"id":"Pistol5","volume":0.5,"file":"SE_Weapon_0034.mp3"}
+@@colorflush{"color":3506438143,"time":100,"postTime":150,"preTime":50}
+@@message{"faceFile":"01_fa_gian_bad1_0_4_3_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2818.mp3","target":"message"}
+	「ストロンツォ、雪で……
+	　ぶっ殺した奴のチャカが埋まっちまって、見えねえ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_0_1_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1918.mp3","target":"message"}
+	「……ジャン、ほれ」
+
+//;SE:拳銃を受け取る手
+
+@@se{"playCount":0,"ambient":false,"id":"motsu1","volume":1,"file":"SE_LF_0009.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"motsu1"}
+	いつの間にか、バクシーが死んだヤクザからもぎ取っ
+	ていた４５口径の拳銃を俺の手に押し込む。
+	俺は、両手に拳銃を持って――
+
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"01_fa_gian_bad1_0_5_2_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2819.mp3","target":"message"}
+	「……ファック！！　オラア、来い！！」
+
+//;SE:コルト４５口径、２発　肉体着弾２発
+
+@@se{"playCount":0,"ambient":false,"id":"colt1","volume":1,"file":"SE_Weapon_0001.mp3"}
+@@colorflush{"color":3523215359,"time":100,"postTime":150,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"colt2","volume":1,"file":"SE_Weapon_0001.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+	バールを振り上げてこっちに突っ込んできていたデカ
+	ブツのヤクザに２発ぶち込んで、殺す。
+	そこできっちり、弾が切れた。
+
+@@soundfade{"time":500,"volume":0,"target":"colt1"}
+@@soundfade{"time":500,"volume":0,"target":"colt2"}
+	俺が、そのデカブツの死体からバールをもぎ取るとそ
+	の俺の背中に、別のヤクザが２匹。
+	チェーンと、バットを持って突っ込んで来る――
+
+@@message{"faceFile":"","label":"シカゴマフィア56","voiceFile":"","target":"message"}
+	「バッドドッグ……！！　死にくされえええ！」
+
+//;SE:風斬りビュン！　チェーンが絡む　ガラガラガラ！
+
+@@se{"playCount":0,"ambient":false,"id":"byun1","volume":1,"file":"SE_Action_0030.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"chain1","volume":1,"file":"SE_A5_10310.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"gakin1","volume":0.75,"file":"SE_Action_0013.mp3"}
+@@colorflush{"color":3489660927,"time":100,"postTime":150,"preTime":50}
+@@soundfade{"time":500,"volume":0,"target":"chain1"}
+	俺の横っ面めがけて、チェーンがすっ飛んできた。
+	ギリギリのところで、そいつをバールで受け止め――
+	チェーンで綱引きするような形になった、俺と、野郎。
+
+@@soundfade{"time":500,"volume":0,"target":"byun1"}
+@@soundfade{"time":500,"volume":0,"target":"gakin1"}
+	……がっつくなよ！　お先に……死んで、どうぞ！
+
+//;SE:ジャンさんキック
+
+@@se{"playCount":0,"ambient":false,"id":"kick1","volume":1,"file":"SE_Action_0007.mp3"}
+@@colorflush{"color":3489660927,"time":100,"postTime":150,"preTime":50}
+@@message{"target":"message"}
+	俺は、そのマヌケ野郎のハラを正面から蹴り抜いて
+	よろめかせ……手が離れたチェーンごと、そいつの
+	顔をバールの釘抜きでなぎ払った。
+
+@@soundfade{"time":500,"volume":0,"target":"kick1"}
+//;SE:グシャッ　肉と骨、破断
+@@se{"playCount":0,"ambient":false,"id":"gucya5","volume":1,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"blood_04.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG03_69_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"","label":"シカゴマフィア56","voiceFile":"","target":"message"}
+	「ア！！　あ、ブがあああ……！！」
+
+@@message{"target":"message"}
+	バールの先端で顔面を、鼻をもぎ取られた男がにごっ
+	た悲鳴を上げてよろめく。
+	俺はそいつの首筋に、トドメのバールを叩きつけ、
+
+//;SE:ドゴッボキ　頸骨骨折
+@@se{"playCount":0,"ambient":false,"id":"doka1","volume":1,"file":"SE_Action_0040.mp3"}
+@@colorflush{"color":3489660927,"time":100,"postTime":150,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"boki1","volume":1,"file":"SE_ld1_00261.mp3"}
+@@colorflush{"color":3489660927,"time":100,"postTime":150,"preTime":50}
+@@image{"file":"BG03_69_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"furu1","volume":1,"file":"SE_A1_07141.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"furu1"}
+@@message{"faceFile":"","label":"シカゴマフィア57","voiceFile":"","target":"message"}
+	「う、う！　くそ、くそがああ……！」
+
+@@se{"playCount":0,"ambient":false,"id":"uku1","volume":1,"file":"SE_LF_0013.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"uku1"}
+@@message{"target":"message"}
+	仲間の身体と、その悲鳴にぎょっとして動けずにいた
+	バット男が、今さら喚いてエモノをふりあげる、が……
+	そいつの身体が、吹雪の中でふわっと浮いた。
+
+@@message{"faceFile":"","label":"シカゴマフィア57","voiceFile":"","target":"message"}
+	「う、うわ！？　あ、あ……や、やめ……！！」
+
+@@se{"playCount":0,"ambient":false,"id":"houru1","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG50_01_06.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"snow02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+	そいつをつかんでいたバクシーの手が――
+	ジタバタもがく男の体を、かんだ後の鼻紙でも捨てる
+	ようにして、燃えている車の残骸の中に放り捨てた。
+
+@@soundfade{"time":500,"volume":0,"target":"houru1"}
+//;SE:車の残骸、揺れる　グワッシャン　炎がボウッ
+@@se{"playCount":0,"ambient":false,"id":"hakai2","volume":0.6,"file":"SE_A1_08143.mp3"}
+@@soundfade{"time":750,"volume":0,"target":"hakai2"}
+@@colorflush{"color":3439329279,"time":100,"postTime":150,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"fire4","volume":0.7,"file":"SE_Ambient_0026.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@message{"faceFile":"","label":"シカゴマフィア57","voiceFile":"","target":"message"}
+	「あガぁああー！　アーッああーー……！」
+
+@@image{"file":"BG03_69_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@soundfade{"time":1500,"volume":0,"target":"fire4"}
+@@message{"target":"message"}
+	燃え盛る残骸の中で、男の悲鳴がほとばしって続く。
+	周囲のヤクザや、警官たちがその悲鳴に凍りついてい
+	るその数秒で、俺たちはまた雪の中にもぐり、伏せ……
+
+// →[divan23_10snowyfield03:]
+@@sestop{}
+// END

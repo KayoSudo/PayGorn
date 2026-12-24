@@ -1,0 +1,279 @@
+//シーンID[ divan15_01utopia02 ]
+
+@@sound{"volume":1,"file":"BGM_bad04.mp3"}
+@@image{"file":"BG03_07_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"42_st_rag_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+	こっちの目の焦点が合わなくなるような、灰色の目が
+	俺の方を見て。そして……
+
+@@message{"faceFile":"42_fa_rag_0_5_0_0_0_0.png","label":"ラグトリフ","voiceFile":"rag_0086.mp3","target":"message"}
+	「前にもお話ししましたっけ。僕は――以前から、
+	　ジャンカルロさんのことは存じておりまして。
+	　噂に聞いた、という程度ではありますが」
+
+//;差分A:以前会ったことがある＜P_rag_01 == ON＞-----------
+@@if{"query":[{"value":1,"name":"Flag_P_RagGian","exp":"=="}],"type":"or"}
+@@message{"voiceFile":"gian_2432.mp3","target":"message","faceFile":"01_fa_gian_bad1_0_3_0_0_0_1_0_0_0.png","label":"ジャン"}
+	「ああ、ＣＲ：５の下請けやってたんだっけか。
+	　まあ、気にすんな。ここにいる連中も――」
+@@endif
+//;差分Aここまで----
+//;差分B:治療前に会ったことがない＜P_max_01 == ON＞-----------
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_0_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_2433.mp3","target":"message"}
+	「あんたのシゴトなら――
+	　ＣＲ：５と接点はあって当然だ、かまわねぇぜ。
+	　だいたい、ここにいる連中からして――」
+
+//;差分Bここまで----
+@@message{"faceFile":"01_fa_gian_bad1_0_3_1_0_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_2434.mp3","target":"message"}
+	「この電柱猫のバクシーとあそこの日本人以外は、
+	　全員そうだからな。
+	　それで？」
+
+@@message{"faceFile":"42_fa_rag_0_5_0_0_0_0.png","label":"ラグトリフ","voiceFile":"rag_0087.mp3","target":"message"}
+	「ジャンカルロさん、あなたは前に……
+	　ベルナルド・オルトラーニ幹部の下にいて。
+	　その前はカヴァッリ幹部のカバン持ち――」
+
+@@message{"target":"message"}
+	……久しぶりに聞いた、昔の……名前。
+	……カッツォ、くそったれ。
+	……今でも、それらの名前を耳にすると――
+
+@@message{"target":"message"}
+	カッツォ。そこまで知ってるとは。
+
+@@message{"faceFile":"42_fa_rag_0_5_0_0_0_0.png","label":"ラグトリフ","voiceFile":"rag_0088.mp3","target":"message"}
+	「ベルナルドから、よくあなたのことを聞かされて
+	　おりまして。
+	　ボス・アレッサンドロからも――」
+
+@@image{"file":"BG03_07_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	ラグトリフはそこまで言うと……
+	周囲にいるギャングどもに、手を挙げるようにして無
+	抵抗なところを見せてから――
+
+@@se{"playCount":0,"ambient":false,"id":"te1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"te1"}
+	右手を、ブカブカの上着、ヤッケのポケットに入れ。
+	そしてその手を、ゆっくり出し……
+	手のひらに何かを乗せて、俺に差し出した。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_2_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_2435.mp3","target":"message"}
+	「……腕時計？　なんだ、それ――」
+
+@@message{"target":"message"}
+	それは、透明なセロハンに包まれた男物の腕時計。
+	革ベルトはくたびれかけているが……
+	本体は金色の、それなりに見える時計。
+
+@@message{"target":"message"}
+	俺は、差し出されたラグトリフの手からそれを摘み取
+	る。
+	セロハンを剥がして、まじまじと見たそれは――
+
+@@soundfade{"volume":0,"time":500}
+//;SE:ドクン　なにかの予感
+
+@@se{"playCount":0,"ambient":false,"id":"dokun1","volume":1,"file":"SE_Medical_0003.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf05_circle01.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"dokun1"}
+@@image{"file":"BG03_07_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	…………
+
+@@message{"target":"message"}
+	……なんだ？　こいつは――
+	……見たとたんに、手に持ったとたんに。
+	……何か――アタマと胃が絞られるような、感覚。
+
+@@message{"target":"message"}
+	なにか、大事な約束を忘れていたのにあとで気づいて
+	しまったときのような……
+	吐き気にそっくりな、この感覚……
+
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+	……この腕時計――……まさか…………！？
+
+@@message{"target":"message"}
+	……まさか…………！！　いや、これは――
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_0_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0469.mp3","target":"message"}
+	「おっ、ロレックス」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_3_3_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_2436.mp3","target":"message"}
+	「……ちげーよ。
+	　ロレックスの、パチもん。ニセモノだ……」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0470.mp3","target":"message"}
+	「え？」
+
+@@message{"target":"message"}
+	俺は、その一昔前の腕時計を手でつまみ、見る。
+	……間違いない。
+	この、まだ王冠が入る前のロレックスの、ニセモノ。
+
+@@message{"target":"message"}
+	下品な金メッキ、ガラス玉を入れた文字盤。
+	オイスター以前の、やる気のない裏蓋。
+	……ああ。なんてこった――
+
+@@message{"target":"message"}
+	……クソッ、もう１０年近く前か。
+	命も魂もないはずの、このちっぽけなガラクタが……
+	年月を超えて、俺を追っかけてきやがった……！！
+
+@@message{"target":"message"}
+	こいつは――
+
+@@image{"file":"42_st_rag_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_3_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_2437.mp3","target":"message"}
+	「……掃除屋。こいつをどこで」
+
+@@message{"faceFile":"42_fa_rag_0_5_0_0_0_0.png","label":"ラグトリフ","voiceFile":"rag_0089.mp3","target":"message"}
+	「やはり、見覚えがありましたか。
+	　あなたのところにお持ちして正解でした」
+
+@@image{"file":"42_st_rag_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"42_fa_rag_0_6_1_1_0_0.png","label":"ラグトリフ","voiceFile":"rag_0090.mp3","target":"message"}
+	「最初は、ベルナルドのところに持っていこうかと思っ
+	　ていたのですが。ああ、よかった。
+	　これであのひとに、ひとつ借りを返せそうです」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1603.mp3","target":"message"}
+	「おいおい。ハナシがみえねえな。
+	　――どういうこった、ジャンよう」
+
+@@image{"file":"BG03_07_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	こいつは……
+	……ああ！　クソッ、ファンクーロ！！
+
+@@message{"target":"message"}
+	そのパチモノを、コンクリの床に叩きつけてしまいた
+	くなるような、そんな激情がハラの中で爆発する。
+	……クソ！！　やっと、やっと見つけた！！
+
+@@message{"target":"message"}
+	やっと、あいつの――
+	あのクソ親父の、ボス・アレッサンドロの――
+	手がかりを、やっと……！！　見つけた……！！
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+//;フェードアウト　時間経過短め
+//;元に戻す
+@@image{"file":"BG03_07_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_4_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_2438.mp3","target":"message"}
+	「――こいつは。
+	　俺が……まだＣＲ：５に入ったチンピラの頃に、
+	　ボス・アレッサンドロに売りつけた腕時計だ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_4_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_2439.mp3","target":"message"}
+	「そん時、俺は時計の故買をシノギにしてて、な。
+	　あいつを、ボスをからかってやろうと思って……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_3_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_2440.mp3","target":"message"}
+	「わざと、こいつを――
+	　パチもんまるだしのロレックスを売りつけたんだ。
+	　そうしたらあのゴリラ、あっさり買いやがってよ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_5_3_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_2441.mp3","target":"message"}
+	「このゴリラちょろいわ、って思ってたんだが――
+	　あとで気づいたさ。
+	　手のひらで転がされてたのは俺の方だ、ってな」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_3_3_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_2442.mp3","target":"message"}
+	「間違いねえ。このパチもんは――
+	　あのとき、ＣＲ：５のボスに売りつけたブツだ」
+
+@@message{"target":"message"}
+	俺が、１０年近い時間の重さを吐き出すようにして
+	そこまで言うと……
+	周りに集まっていた野郎どもが、目を動かしながら。
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0319.mp3","target":"message"}
+	「すみません、ジャンさん。
+	　その、ボスは――ジャンさんが売りつけたその偽物
+	　をずっと持っていた、のですか？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_1_4_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_2443.mp3","target":"message"}
+	「ああ。たぶん嫌がらせのつもりでな。
+	　たまにこいつをはめて来やがってな――
+	　俺に見せて、ニヤニヤしてやがった」
+
+@@message{"target":"message"}
+	……カーヴォロ、くそ、あの野郎。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1604.mp3","target":"message"}
+	「んで、掃除屋。
+	　なんでおまえがそのパチモン持ってんだ。
+	　まさか――」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_2_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1605.mp3","target":"message"}
+	「俺らより先に、ＣＲ：５のボスの死体を見っけて
+	　掃除しちまったんじゃねーだろうな」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_2_3_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_2444.mp3","target":"message"}
+	「……！　そうだ、こいつをどこで？」
+
+@@image{"file":"42_st_rag_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"42_fa_rag_0_5_0_0_0_0.png","label":"ラグトリフ","voiceFile":"rag_0091.mp3","target":"message"}
+	「ご安心を、ボス・アレッサンドロの死体から剥いで
+	　きたわけではありませんので。
+	　そいつは――」
+
+@@image{"file":"42_st_rag_006.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"42_fa_rag_0_3_0_0_0_0.png","label":"ラグトリフ","voiceFile":"rag_0092.mp3","target":"message"}
+	「ＣＲ：５とは何の関係もない……
+	　ロックウェルの、ＧＤ団のギャングがつけて、
+	　おりました」
+
+@@message{"faceFile":"42_fa_rag_0_3_4_0_0_0.png","label":"ラグトリフ","voiceFile":"rag_0093.mp3","target":"message"}
+	「もちろん、私は掃除屋……
+	　ですので、既に死体となった状態でしたが」
+
+@@message{"target":"message"}
+	……どういうこったよ！？
+	ＧＤのヤクザが、なんで……親父の時計を？？
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1606.mp3","target":"message"}
+	「なんで、ＧＤの下っ端が今ごろデイバンで死体に
+	　なってやがんだ？
+	　つか、ＧＤの名前ひさびさに聞いたわ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_3_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_2445.mp3","target":"message"}
+	「……その死体、まだ残ってるか？」
+
+@@image{"file":"42_st_rag_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"42_fa_rag_0_5_4_0_0_0.png","label":"ラグトリフ","voiceFile":"rag_0094.mp3","target":"message"}
+	「はい――きっと、そうおっしゃると思って。
+	　お持ちしたんですよ」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_3_3_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0539.mp3","target":"message"}
+	「え……持ってきた、って……。
+	　えぇ……」
+
+//;フェードアウト　時間経過
+// →[divan15_01utopia03:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

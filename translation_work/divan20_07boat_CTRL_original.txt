@@ -1,0 +1,16 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"divan20_07boat"},"global":false}
+// ▼▼[divan20_07boat]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__divan20_07boat"}
+//▼条件分岐：複合条件
+@@if{"query":[{"value":"1","name":"Flag_P_BestEnd_01","exp":"=="},{"value":"1","name":"Flag_P_BestEnd_02","exp":"=="}],"type":"and"}
+//○複数の条件の全てに適合したとき
+@@call{"clearAfter":true,"id":"__divan20_07boat_a_baksi_CTRL"}
+@@else
+//×複数の条件のどれにも適合しないとき
+@@call{"clearAfter":true,"id":"__divan20_07boat_a_gian_CTRL"}
+@@endif
+// ▽分岐
+// selectlabel{"label":"＜P_BestEnd_01 == ON and P_BestEnd_02 == ON＞","call":"__divan20_07boat_a_baksi_CTRL"}
+// selectlabel{"label":"＜P_BestEnd_01 == OFF or P_BestEnd_02 == OFF＞","call":"__divan20_07boat_a_gian_CTRL"}

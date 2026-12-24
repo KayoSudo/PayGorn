@@ -1,0 +1,17 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"divan23_10snowyfield05"},"global":false}
+// ▼▼[divan23_10snowyfield05]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__divan23_10snowyfield05"}
+// ▼条件分岐
+
+//ON
+@@if{"query":[{"value":1,"name":"Flag_P_DeadEnd","exp":"=="}],"type":"or"}
+@@call{"id":"__divan23_10snowyfield05_b_cr5_CTRL","clearAfter":true}
+//OFF
+@@else
+@@call{"id":"__divan23_10snowyfield05_a_boi_CTRL","clearAfter":true}
+@@endif
+// ▽分岐
+// selectlabel{"label":"＜P_DeadEnd == OFF＞","call":"__divan23_10snowyfield05_a_boi_CTRL"}
+// selectlabel{"label":"＜P_DeadEnd == ON＞","call":"__divan23_10snowyfield05_b_cr5_CTRL"}

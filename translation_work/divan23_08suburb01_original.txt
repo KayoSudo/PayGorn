@@ -1,0 +1,233 @@
+//シーンID[ divan23_08suburb01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"truck1","volume":0,"file":"SE_B7_04075.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"truck1"}
+@@wait{"force":false,"time":250}
+//;背景:デイバン/町外れ（昼、降雪、積雪）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+//;SE:走るトラック　ビシャビシャ泥雪を踏むタイヤ
+
+@@message{"target":"message"}
+	魚臭いタルの隙間に隠れ、帆布のシートをひっかぶり。
+	ガタピシのトラックの荷台で運ばれる。
+	……そんな、俺たちの旅は――
+
+@@message{"target":"message"}
+	ポリスのパトカーや、どう見てもヤクザですな連中の
+	車が見張っている道路や十字路を、俺たちを乗せた魚
+	屋のトラックはズルズル、ガタピシと通り過ぎ……
+
+@@message{"target":"message"}
+	渋滞と雪道で何度も停められても、徒歩とは比較にな
+	らないスピードでトラックはデイバンの市街を抜け、
+	郊外へ向かう道を進んでゆく。
+
+@@message{"target":"message"}
+	……感謝祭前の賑わい、買い物客や貨物を運ぶトラッ
+	クの群れ、雑踏、渋滞。
+	それらがみんな、俺たちの味方をしているようだった。
+
+@@message{"target":"message"}
+	こんな賑わいの、しかも雪で道路が詰まっているとき
+	に検問なんぞやったらパトカーが放火される。
+
+@@message{"target":"message"}
+	警官たちは流れる車や雑踏を見張り、マフィアどもは
+	血走った目でギャングのボスを――バッドドッグ・ジャ
+	ンカルロを探して右往左往している、が……。
+
+@@message{"target":"message"}
+	そのどちらも、郊外の田舎や農村に感謝祭のごちそう、
+	魚を売りに行く鱗まみれのおんぼろトラックには注
+	意を向けていなかった。
+
+//;SE:ガタピシ進むトラック
+
+@@message{"target":"message"}
+	そしてトラックが、市街と渋滞を抜け――
+	少し開けた道路にでたのが、シートの隙間から見える。
+	新雪を踏みしめ進むトラックが速度を落とすと、
+
+@@soundfade{"time":1500,"volume":0.3,"target":"truck1"}
+//;↓後部座席に向かって
+@@message{"faceFile":"","label":"魚屋のおっさん","voiceFile":"","target":"message"}
+	「大将……！　ダウンタウンを抜けたじぇえ。
+	　このまま突っ走ってデイバンからおさらばだ！」
+
+@@se{"playCount":0,"ambient":false,"id":"goso1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"goso1"}
+	おっさんのだみ声が開けっ放しの運転席の窓から響い
+	てきた。
+	俺とバクシーはタルの左右から、首を突き出し――
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_3_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1886.mp3","target":"message"}
+	「くそ。雪で標識が見えねえ。
+	　これ……どこ行きだべ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2794.mp3","target":"message"}
+	「たぶん……８１号の高速入り口に続く道だ。
+	　コレだけ広い道だ。
+	　まあ、間違いなくこの先で検問――」
+
+@@soundfade{"time":250,"volume":0.1,"target":"truck1"}
+@@se{"playCount":0,"ambient":false,"id":"brake1","volume":1,"file":"SE_Vehicle_0016.mp3"}
+@@soundfade{"time":750,"volume":0,"target":"brake1"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":250,"volume":0.3,"target":"truck1"}
+	俺がそこまで言ったとき。
+	トラックは急にガクン、と揺れ……
+	ほとんど効かないブレーキが車体を揺らし。
+
+@@message{"faceFile":"","label":"魚屋のおっさん","voiceFile":"","target":"message"}
+	「う、うおっと！？」
+
+@@message{"faceFile":"","label":"魚屋の息子","voiceFile":"","target":"message"}
+	「とまれーっ！　ストップ、父ちゃんストップ！」
+
+@@message{"target":"message"}
+	一人の子どもが、雪の中、ゴム引きの布をかぶってい
+	るせいで子鬼にしか見えないガキが、トラックの前で
+	手を振っていた。
+
+@@soundfade{"time":1000,"volume":0,"target":"truck1"}
+//;SE:トラック滑る
+
+@@soundfade{"time":250,"volume":0,"target":"truck1"}
+@@se{"playCount":0,"ambient":false,"id":"teisya1","volume":1,"file":"SE_B7_04077.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":500,"volume":0,"target":"teisya1"}
+	トラックはタイヤをロックさせたまま雪道を滑り、そ
+	のガキはトラックの進路から避けて運転席の魚屋に凍
+	えた、だがビリビリ張り詰めた声で叫んだ。
+
+@@message{"faceFile":"","label":"魚屋の息子","voiceFile":"","target":"message"}
+	「父ちゃん！　この先はダメだ！
+	　こっからじゃあ雪で見えねえけど――
+	　坂、下ったところでヤクザどもが待ち構えてる！」
+
+@@message{"faceFile":"","label":"魚屋のおっさん","voiceFile":"","target":"message"}
+	「げ……。な、なんだとぉ……ちくしょおめ」
+
+@@message{"faceFile":"","label":"魚屋の息子","voiceFile":"","target":"message"}
+	「しかもその先はポリ公どもの検問だ！
+	　ポリとヤクザどもが揉めてるけど……
+	　どっちも、どく気がねえみたいだ」
+
+@@message{"faceFile":"","label":"魚屋の息子","voiceFile":"","target":"message"}
+	「別の道行かねえとやべえよ……！」
+
+//;↓ビビってますが……男を見せなくては……
+@@message{"faceFile":"","label":"魚屋のおっさん","voiceFile":"","target":"message"}
+	「ん、んな……！　そンなもん、こわかあねえ！
+	　恩人のバッドドッグの大将を……乗せてんだ！
+	　やくざなんぞ……ぞ……」
+
+@@se{"playCount":0,"ambient":false,"id":"basa1","volume":1,"file":"SE_LF_0014.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"basa1"}
+	俺とバクシーは、魚臭いシートの下で小さく息をつい
+	て、そして――
+	バサリと、シートをはねのけた。
+
+@@message{"target":"message"}
+	寒くて歯がガチガチいいそうだが……
+	歩いてきたのに比べれば、試合前のボクサーみたいに
+	俺もバクシーもピンピンしていた。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1887.mp3","target":"message"}
+	「……メーターが回る前に、降りるべか」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2795.mp3","target":"message"}
+	「――そうだな」
+
+@@se{"playCount":0,"ambient":false,"id":"tataku1","volume":1,"file":"SE_Facilities_0024.mp3"}
+	俺は、トラックの屋根をゲンコツで数度、叩き。
+	そのまま荷台の左右に、バクシー、俺の順番で雪道へ
+	と飛び降りた。
+
+@@soundfade{"time":250,"volume":0,"target":"tataku1"}
+//;SE:揺れる荷台　深い雪の中に降りる
+@@se{"playCount":0,"ambient":false,"id":"oriru1","volume":1,"file":"SE_LF_0009.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"yuki1","volume":1,"file":"SE_B3_13452.mp3"}
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"oriru1"}
+@@soundfade{"time":1500,"volume":0,"target":"yuki1"}
+@@message{"faceFile":"","label":"魚屋のおっさん","voiceFile":"","target":"message"}
+	「えっ、え……？　大将……」
+
+@@sound{"volume":1,"file":"BGM_bad17.mp3"}
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2796.mp3","target":"message"}
+	「ここまででいい。
+	　ありがとうな。おっさん」
+
+@@message{"faceFile":"","label":"魚屋のおっさん","voiceFile":"","target":"message"}
+	「ん、な……！？　馬鹿言っちゃいけねえ。
+	　俺ぁもうヤクザなんぞこわくねえ！
+	　あんたら乗せて、地獄まで突っ切ってやるぜ！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1888.mp3","target":"message"}
+	「フーン。
+	　どうするジャン、弾除けにすっか」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_3_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2797.mp3","target":"message"}
+	「ハハハ、おっさん。あんたらは戻ってくれ。
+	　感謝祭の前に流れ弾食らったら、つまらんぜ」
+
+@@message{"faceFile":"","label":"魚屋のおっさん","voiceFile":"","target":"message"}
+	「で、でも……よぉ……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2798.mp3","target":"message"}
+	「――検問もヤクザも、夕方には消えてらぁ。
+	　その魚売って、たっぷり稼いで。
+	　嫁さんとガキに、感謝祭楽しませてやんな」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_6_3_3_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1889.mp3","target":"message"}
+	「うわっ、もう靴ン中に雪がしみてきやがった。
+	　――おう、おっさん。
+	　早く逃げねえとトラックかっぱらっちまうぞ」
+
+@@message{"faceFile":"","label":"魚屋の息子","voiceFile":"","target":"message"}
+	「……父ちゃん」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2799.mp3","target":"message"}
+	「感謝祭と、クリスマスのパーティで自慢するといい。
+	　――あんたは、バッドドッグ・ジャンカルロを……
+	　地獄の門までエスコートした男だ、ッテな」
+
+@@message{"faceFile":"","label":"魚屋のおっさん","voiceFile":"","target":"message"}
+	「た……大将……！　す、すまねえ……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_6_0_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1890.mp3","target":"message"}
+	「ハァ、なに謝ってんだアアン？
+	　ポリ公とヤクザにビビってるたびに射精してたら今
+	　ごろ俺はノーベル賢者賞もらってるわ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2800.mp3","target":"message"}
+	「そういうこった、おっさん。
+	　――行ってくれ。
+	　下町のみんなにも、よろしくな……！」
+
+@@se{"playCount":0,"ambient":false,"id":"truck2","volume":0,"file":"SE_B7_04075.mp3"}
+@@soundfade{"time":1500,"volume":1,"target":"truck2"}
+	魚屋のおっさんは、見張りにつけていたデキル息子を
+	トラックに乗せると。
+	雪を踏みしめ、トラックをＵターンさせて――
+
+@@soundfade{"time":1500,"volume":0,"target":"truck2"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:トラックＵターン　走り去る
+// →[divan23_08suburb02:]
+@@sestop{}
+// END

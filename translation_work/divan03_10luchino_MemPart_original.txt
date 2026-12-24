@@ -1,0 +1,58 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"type":"and","query":[{"value":1,"exp":"==","name":"StandardPlay"}]}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽bad_ev055
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Weapon_0042.mp3","id":"hanma"}
+@@image{"y":-14,"file":"bad_ev055_divan03_10luchino.png","target":"back","flipX":false}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":true}
+//;SE:拳銃の撃鉄おこす
+@@message{"target":"message"}
+	黒服の背後にいたヤクザどもの手の中で、どす黒い
+	拳銃が撃鉄を起こす音が響いて――
+	その銃口が、まっすぐルキーノの分厚い胸を狙う。
+
+@@message{"target":"message","label":"ルキーノ","voiceFile":"luchino_0194.mp3"}
+	「……っ！！　きさまら……」
+
+@@soundfade{"target":"hanma","volume":0}
+@@message{"faceFile":"","target":"message","label":"黒服１","voiceFile":""}
+	「失礼ですが、ミスタ・グレゴレッティ。
+	　こちらは、あなたが指示に従わなかった場合、ある
+	　いは暴れた場合は――」
+
+@@message{"faceFile":"","target":"message","label":"黒服１","voiceFile":""}
+	「即座に射殺するよう、命令を受けております。
+	　――警告はこれが最後です、ミスター」
+
+@@message{"target":"message","label":"ルキーノ","voiceFile":"luchino_0195.mp3"}
+	「ぐ……！」
+
+@@message{"target":"message"}
+	ドンでも、シニョーレでもなく、ミスター呼ばわりさ
+	れたルキーノの額に怒りが汗と、そして図太い血管を
+	浮き上がらせる。
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"type":"and","query":[{"value":1,"exp":"==","name":"StandardPlay"}]}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

@@ -1,0 +1,178 @@
+//シーンID[ divan11_02station ]
+@@sound{"volume":1,"file":"BGM_bad08.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:デイバン/デイバン駅（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;↓どっちも中金持ちのデブおっさん
+@@message{"faceFile":"","label":"ＣＲ：５役員９","voiceFile":"","target":"message"}
+	「……くそっ！　なにが……理事の命令だ！
+	　ボンドーネめ、あの役立たずめ……！」
+
+@@message{"faceFile":"","label":"ＣＲ：５役員10","voiceFile":"","target":"message"}
+	「もうＣＲ：５は、デイバンは駄目ですな。
+	　ハハハ、アレッサンドロのやつが行方知れずになっ
+	　たときに――」
+
+@@message{"faceFile":"","label":"ＣＲ：５役員10","voiceFile":"","target":"message"}
+	「他の街に資産を移しておいて正解でしたなあ。
+	　しばらくはフィラデルフィアで様子見。
+	　こんな街にいたら無駄死にしますぞ」
+
+@@message{"label":"ＣＲ：５役員９","target":"message"}
+	「そうとも、おのれ……！
+	　我々の資産と立場を守るのが組織の役目のはず、
+	　それがこの有様とは……なげかわしい」
+
+@@message{"faceFile":"","label":"ＣＲ：５役員10","voiceFile":"","target":"message"}
+	「まったくです。まあ、あの組織はもう……
+	　ボンドーネも、ハハハ、跡継ぎがあれでは。
+	　まあ、こちらは高みの見物と――」
+
+@@message{"faceFile":"","label":"ＣＲ：５役員10","voiceFile":"","target":"message"}
+	「ああ、いまいましい混雑だ、くそ！
+	　ん……？　荷物持ちのボーイはどこだ？
+	　ファック、これだから貧乏人は使え……ぐえ！！」
+
+//;SE:内臓まで深々と刺さる　えぐる
+
+@@se{"playCount":0,"ambient":false,"id":"sasu1","volume":1,"file":"SE_RBSE_1322.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"eguru1","volume":0.7,"file":"SE_A5_13415.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"butubutu.png"}
+@@soundfade{"time":1000,"volume":0,"target":"eguru1"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG03_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"DOWN_1","volume":1,"file":"SE_Action_0021.mp3"}
+	仕立てのいいコートを着ていた肥満体の男が――
+	駅の雑踏の中で罵声を吐いたその胸、そして腹の継ぎ
+	目、横隔膜のあたりを脇から深々と刺され……
+
+@@soundfade{"time":500,"volume":0,"target":"sasu1"}
+@@soundfade{"time":500,"volume":0,"target":"eguru1"}
+@@soundfade{"time":500,"volume":0,"target":"DOWN_1"}
+@@message{"faceFile":"","label":"ＣＲ：５役員９","voiceFile":"","target":"message"}
+	「な、な……？　お、おい、おい！？
+	　いったいどうした……んだ、おい？」
+
+//;SE:肩をポンポン
+@@se{"playCount":0,"ambient":false,"id":"Step1","volume":1,"file":"SE_Footstep_0060.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Step1"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"furimuku1","volume":1,"file":"SE_LF_0013.mp3"}
+@@image{"file":"09_st_teshikaga_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"furimuku1"}
+@@message{"faceFile":"","label":"ＣＲ：５役員９","voiceFile":"","target":"message"}
+	「な、な……？　なんだ、きさま！？」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0262.mp3","target":"message"}
+	「はい、これ」
+
+@@message{"target":"message"}
+	いきなり、同胞が酔っ払ったように崩れ、倒れ。
+	ワケがわからないところを、背後から肩を叩かれ振り
+	返ったその男は――
+
+@@message{"faceFile":"","label":"ＣＲ：５役員９","voiceFile":"","target":"message"}
+	「なん、だ……？」
+
+@@se{"playCount":0,"ambient":false,"id":"uketoru1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"uketoru1"}
+@@message{"target":"message"}
+	目の前にいた東洋人が、アジア的ほほ笑みと共に
+	手渡してきたものを……つい、受け取ってしまう。
+
+@@message{"target":"message"}
+	それは――
+	鋭利な刃が、毒針のように飛び出した仕掛けナイフ。
+	マフィアが好んで使うその凶器、その刃は……
+
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical03_blood.png"}
+	……赤黒い血で、しっとりと汚れていた。
+
+@@image{"file":"BG03_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":8,"type":"star","time":150,"x":8}
+@@message{"faceFile":"","label":"ＣＲ：５役員９","voiceFile":"","target":"message"}
+	「な、な！？　なんだ、これは……！？」
+
+@@message{"target":"message"}
+	ワケがわからないまま……
+	そのナイフを持って、これを手渡した男を探した役員
+	の前には――倒れた仲間と、雑踏。そして、
+
+@@image{"file":"09_st_teshikaga_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_3_1_1_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0263.mp3","target":"message"}
+	「ひっ！　人殺し、だあああ～！
+	　おたすけえ～、人が刺されたああ～まだ、ナイフを
+	　持っているぞおおお」
+
+@@message{"faceFile":"","label":"ＣＲ：５役員９","voiceFile":"","target":"message"}
+	「な。な！？　ち……ちが……え、ええ？？」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_3_0_1_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0264.mp3","target":"message"}
+	「マフィアの仲間割れだああ～警察を呼んでくれええ
+	　ええ、ひとごろしいい！」
+
+//;SE:人混み、悲鳴、ざわめき
+
+@@image{"file":"BG03_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	一瞬で、駅の雑踏の中に悲鳴と罵声がふくれあがった。
+
+@@message{"faceFile":"","label":"ＣＲ：５役員９","voiceFile":"","target":"message"}
+	「ち、ちがう……！　わしじゃ、ないいいい……」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	そこから離れた場所で、叫んでアジったテシカガは、
+
+@@image{"file":"BG03_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"09_st_teshikaga_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0265.mp3","target":"message"}
+	「いっちょあがり」
+
+@@message{"target":"message"}
+	ナイフを手渡された男がパニックになって逃げようと
+	して……そして、客たちに取り囲まれているのを見、
+	刃を振り回しているのを見、
+
+@@image{"file":"09_st_teshikaga_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0266.mp3","target":"message"}
+	「いやですねえ、ヤクザは。
+	　こんな人混みでいきなり仲間を刺すとか。
+	　人間のすることじゃありませんね」
+
+@@message{"target":"message"}
+	周囲の、目撃者になるであろう雑踏の人々に聞こえる
+	ように捏造した状況を声にして言ってから……
+
+@@image{"file":"09_st_teshikaga_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0267.mp3","target":"message"}
+	「……さて、電話電話～」
+
+@@se{"playCount":0,"ambient":false,"id":"surinuke1","volume":1,"file":"SE_RBSE_0263.mp3"}
+@@image{"file":"BG03_01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"surinuke1"}
+	ひどい騒ぎになっているその場を、人混みをそういう
+	液体か風のようにすり抜け――
+	テシカガはその場から、姿を消した。
+
+//;シーン切り替え　フェードアウト
+// →[divan11_03parkway:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

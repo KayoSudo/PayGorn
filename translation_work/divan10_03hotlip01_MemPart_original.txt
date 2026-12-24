@@ -1,0 +1,69 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽bad_ev063:画像未定。
+@@se{"playCount":5,"ambient":false,"id":"kachi1","volume":0.4,"file":"SE_Fantasy_0013.mp3"}
+@@image{"file":"bad_ev063_divan10_03hotlip01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant05_blow.png"}
+	そして――
+	さっきまで余裕で通話していたデイバン駅のスタンド、
+	そこにある公衆電話の番号を打鍵する。
+
+@@se{"playCount":0,"ambient":false,"id":"tsukamu2","volume":1,"file":"SE_A6_21568.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"tsukamu2"}
+	……くそ、手が震える……！
+	ヴァルターは、手元の装置と、そして店の出入り口の
+	方を震える目で見ながら――ヘッドホンをつかむ。
+
+@@soundfade{"time":500,"volume":0,"target":"kachi1"}
+//;SE:電話の呼び出し　とぉうるるる　短く
+
+@@se{"playCount":0,"ambient":true,"id":"call2","volume":0.65,"file":"SE_Electric_0011.mp3"}
+	その装置が繋いだ回線からは……
+
+//;SE:カチ　～繋がる　プープープー　～話し中
+@@colorflush{"color":3956067532,"time":50,"postTime":150,"preTime":100}
+@@soundfade{"time":250,"volume":0,"target":"call2"}
+@@se{"playCount":0,"ambient":false,"id":"tsu-2","volume":1,"file":"SE_Electric_0010.mp3"}
+//07_fa_walther_bad1_0_3_3_2_0_0_2.png
+@@message{"label":"ヴァルター","voiceFile":"walther_0408.mp3","target":"message"}
+	「……ぐ……！？　な、な――」
+
+@@soundfade{"time":500,"volume":0,"target":"tsu-2"}
+	……話し中？？？　在り得なかった。
+	……あの電話には、通話と見張りで２名配置していた。
+	……そのヤクザものを押しやって、誰かが電話を？？
+
+@@message{"target":"message"}
+	……ありえない……どういうことだ……？？
+	……ヴァルターはその装置を切って、呼吸を荒くし。
+	……そして――
+
+@@message{"target":"message"}
+	幽霊でも見るような目を店内の電話機に向けた――
+	その時。
+
+//;▲▲▲▲EVここまで
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

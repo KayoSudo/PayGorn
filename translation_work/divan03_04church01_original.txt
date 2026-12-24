@@ -1,0 +1,242 @@
+//シーンID[ divan03_04church01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1500}
+//;/教会に向かう（二度目）ジャン、ロザーリアに遭遇
+//;※ユートピア設立後、少し休んだジャンさんが夜半に動き出します
+//;背景:デイバン/ダウンタウン（夕）
+//;SE:マックスのトラック　走ってきて停車　アイドリングへ
+
+@@image{"file":"BG03_45_07.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"gradation_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	――俺を荷台に乗せたマックスのトラックは……
+
+@@se{"playCount":0,"ambient":false,"id":"Max_TRUCK","volume":1,"file":"SE_Vehicle_0016.mp3"}
+	ダウンタウンの街路で静かに速度を落とし、居眠りか
+	小便でもする運ちゃんの運転そのままに……停める。
+	夕暮れの中、ただの黒い影になった車体から、
+
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0208.mp3","target":"message"}
+	「……おい、ジャン。このへんでいいのか？
+	　例の教会まではもうちっとあるぜ」
+
+@@soundfade{"time":500,"volume":0,"target":"Max_TRUCK"}
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1737.mp3","target":"message"}
+	「ああ。かまわねえ、上出来だ。
+	　１０分かそこらで戻る」
+
+@@message{"target":"message"}
+	俺は不安そうな声だけが真っ暗な運転席から聞こえる
+	マックスの方に言って――
+
+//;SE:トラックから街路に飛び降り　小走り
+
+@@se{"playCount":0,"ambient":false,"id":"tobi","volume":1,"file":"SE_LF_0013.mp3"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@se{"playCount":0,"ambient":false,"id":"GianStep","volume":1,"file":"SE_Footstep_0026.mp3"}
+	街路に飛び降りて、走る。
+	その俺の背後で、まだマックスがぶつくさ言っている
+	のが聞こえてきた。
+
+@@soundfade{"time":1500,"volume":0,"target":"GianStep"}
+@@message{"faceFile":"11_fa_max_bad1_0_0_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0209.mp3","target":"message"}
+	「……な、なんだこりゃあ？　気味悪ィ、風だな。
+	　雨でも降ンのか……？
+	　いや、それにしちゃ夕日が……気持ちワル……」
+
+@@soundfade{"volume":0,"target":"tobi"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+//;シーン切り替え
+//;背景:デイバン/ダウンタウン/教会/外観（夕）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_46_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"gradation_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@se{"playCount":0,"ambient":false,"id":"ippo","volume":1,"file":"SE_Footstep_0053.mp3"}
+@@soundfade{"volume":0,"time":1000}
+@@soundfade{"time":750,"volume":0,"target":"ippo"}
+	……俺は、教会の少し手前で足を止め、夕闇に潜む。
+	嫌な予感がしていたが、直撃だ。
+	教会の門の前に、でかいセダンが一台、停まっていた。
+
+@@message{"target":"message"}
+	……白いロールスロイスだ、カタギの車じゃない。
+	しかも、車の周囲に２人、これもカタギには見えない
+	黒服の男が見張りに立ち……そわそわしていやがる。
+
+@@message{"target":"message"}
+	なんだ……あいつら……
+
+@@message{"target":"message"}
+	……カタギには見えないが、ヤクザにも見えない。
+	おおかた、金持ちの奥方あたりがひと目のない夕暮れ
+	に連夜の放蕩の懺悔でもしに来たか――くだらねえ。
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep2","volume":1,"file":"SE_Footstep_0053.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@wait{"force":false,"time":500}
+//;SE:ヤブがガサガサ
+//;背景:デイバン/ダウンタウン/教会/中庭（夕）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_48_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":1500,"volume":0,"target":"GianStep2"}
+	勝手知ったる教会の庭――
+	俺は、そいつらの目を避けるため、植え込みから
+	墓地のある中庭へと進んだ……
+
+//;シーン切り替え
+//;SE:木製の扉がゆっくり開く
+//;背景:デイバン/ダウンタウン/教会/礼拝堂（夕方、夜の照明、燭台の明かり）
+//;（スポンサーの親族が来てるのでろうそくサービスタイム）
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep2"}
+@@se{"playCount":0,"ambient":false,"id":"door","volume":1,"file":"SE_A5_01022.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"door"}
+@@image{"file":"BG03_49_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf04_cylindrical03_hrz.png"}
+@@message{"target":"message"}
+	……教会の入り口は、わずかに開けられていた。
+	半開きだったそこに俺が身体を滑り込ませると――
+	古びた、懐かしい感じの木板が肩に当たって音を立てる。
+
+@@message{"target":"message"}
+	……誰かいるのか？
+	礼拝堂には、控えめな照明、そして……めずらしい。
+	大手スポンサーでも来ているのか？
+
+//この夜中なのに、ろうそくの火が星のようにまたたい
+//て蜜色の明かりを投げていた。
+
+@@message{"target":"message"}
+	俺が、足音を殺して進むと……
+
+@@sound{"volume":0,"file":"BGM_bad17.mp3"}
+@@soundfade{"volume":1,"time":1000}
+//;演出　BGM切り替え　短く別シーン
+//;ロザーリア:
+//;ひとりで礼拝しています
+//;最初の二行はカトリック主祷文。かみさま以降自分用のお祈り
+//;聖名＝せいめい
+@@message{"faceFile":"62_fa_rosalia_0_1_0_0_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0001.mp3","target":"message"}
+	「……天にましますわれらの父よ。
+	　願わくは聖名の尊まれんことを……
+	　――かみさま……」
+
+//;二行目が本星
+@@message{"faceFile":"62_fa_rosalia_0_1_0_0_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0002.mp3","target":"message"}
+	「どうか、みんなを……おじいさまを……
+	　――イヴァンを、おまもりください…………
+	　どうか、この街をおみまもりください…………」
+
+//;シーン　ジャンさん視点に戻し
+//;↓上のロザーリアのお祈りは聞こえていませんでした
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	……。なんだ、ガキじゃねえか。
+
+@@message{"target":"message"}
+	派手にろうそくを焚いて礼拝をしていたのは、
+	金持ちのじじいでも放蕩マダムでもなく……
+	ちっぽけな、何かの制服を着た女の子だった。
+
+//;SE:ジャンさん足音　軽め板の間
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep3","volume":1,"file":"SE_Footstep_0028.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"GianStep3"}
+	俺が、わざと足音を立てて進んでゆくと――
+	その背後の気配に、礼拝を終えて十字を切った
+	ちびすけが……すくっと、立ち……振り返る。
+
+//;あれ？:何かコワイ気配が……と思ったら男前でした
+@@message{"faceFile":"62_fa_rosalia_0_1_0_3_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0003.mp3","target":"message"}
+	「……。あれ……？
+	　あ、あの……こんばんは。
+	　……ブォナセーラ、シニョーレ」
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep3"}
+	……見たこともないちびすけだった。
+	仕立てのいい、どこかの女学院か何かの制服を着て、
+	おどおどしつつも、物怖じしていない――
+
+@@message{"target":"message"}
+	どこかの、イタリア系の名家、そこの娘か。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1738.mp3","target":"message"}
+	「……よう。ブォナセラータ。シニョリーナ。
+	　すまねえな、お祈りの邪魔しちまった」
+
+@@message{"faceFile":"62_fa_rosalia_0_2_0_3_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0004.mp3","target":"message"}
+	「いえ……もう済ませました。
+	　今日は学校を出るのが遅くなってしまって……
+	　その――あなたも、お祈りを？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1739.mp3","target":"message"}
+	「いや。悪いがそういう趣味は、ねえんだ。
+	　俺は――」
+
+@@message{"target":"message"}
+	こどもとは言え、客がいてろうそくが出ている。
+	……何処かにあのメスゴリラが、テレサマンマがいる
+	はずだと、俺が首をかしげたとき。
+
+@@message{"faceFile":"14_fa_teresa_0_0_0_1_0.png","label":"テレサ","voiceFile":"teresa_0077.mp3","target":"message"}
+	「……ジャン、ジャンカルロ……！
+	　そこだったのですか。
+	　いきなり、礼拝堂の方から来るなんて――」
+
+@@message{"target":"message"}
+	祭壇の陰、事務室の方から……
+	少し慌てた雰囲気のマンマが、姿を現した。
+
+@@message{"faceFile":"62_fa_rosalia_0_1_1_0_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0005.mp3","target":"message"}
+	「あっ院長様。
+	　……この方も――こちらの信徒のお方なのですか？」
+
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","label":"テレサ","voiceFile":"teresa_0078.mp3","target":"message"}
+	「……似たようなものです。
+	　ジャン――事務室の方へ、そちらで話を」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1740.mp3","target":"message"}
+	「ああ。カタギの邪魔して、悪かったな」
+
+//;↓カタギの意味がわかっているヤクザの娘
+@@message{"faceFile":"62_fa_rosalia_0_1_0_3_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0006.mp3","target":"message"}
+	「……あの、もしかして――
+	　ジャンカルロ、さん、は……お祖父様の、その。
+	　組合のお仕事の、お方ですの」
+
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","label":"テレサ","voiceFile":"teresa_0079.mp3","target":"message"}
+	「……お嬢様、お迎えの方が外でお待ちですよ。
+	　お気をつけて、お戻りを」
+
+@@message{"target":"message"}
+	俺の方を見て、聡そうな目をくりっと動かしたそのち
+	びすけに――マンマは、ハナシは終わりだ、とでも言
+	うようにお辞儀して……無言の圧力をかける。
+
+@@message{"faceFile":"62_fa_rosalia_0_2_0_3_0_0.png","label":"ロザーリア","voiceFile":"rosalia_0007.mp3","target":"message"}
+	「……すみません。出過ぎました――
+	　院長様。今日はありがとうございます。
+	　……ジャンカルロさんにも神のご加護を……」
+
+@@message{"target":"message"}
+	そう言って、ペコリとお辞儀をしたちびすけは。
+	すたすたと足早に礼拝堂を出てゆく。
+
+@@sestop{}
+@@sestop{}
+// →[divan03_04church02:]
+
+// END

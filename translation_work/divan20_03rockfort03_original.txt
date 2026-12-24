@@ -1,0 +1,232 @@
+//シーンID[ divan20_03rockfort03 ]
+
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;SE:カラスたちの鳴き声　湧き上がる、警戒っぽく
+@@se{"playCount":0,"ambient":false,"id":"hane1","volume":0.2,"file":"SE_A5_11346.mp3"}
+@@se{"playCount":3,"ambient":false,"id":"hane2","volume":0.5,"file":"SE_RBSE_0252.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"crow1","volume":0.3,"file":"SE_A5_11345.mp3"}
+@@wait{"force":false,"time":250}
+@@soundfade{"time":2500,"volume":0,"target":"crow1"}
+@@soundfade{"time":1000,"volume":0,"target":"hane1"}
+@@soundfade{"time":1500,"volume":0,"target":"hane2"}
+@@se{"playCount":0,"ambient":false,"id":"tatsu1","volume":1,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":1000,"volume":0,"target":"tatsu1"}
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_3_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0335.mp3","target":"message"}
+	「……！　なっ……？」
+
+@@message{"target":"message"}
+	テシカガが、とつぜん電気でも流されたように跳ね、
+	コンロから飛び退くようにして立ち……空を見上げる。
+	その動きに、ぎょっとしたほかの三人も……気づいた。
+
+//;SE:カラスたちの鳴き声　警戒　～前より数が減ってる
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_0_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0563.mp3","target":"message"}
+	「ありゃあ……おい。
+	　なんで、いまごろカラスどもが騒いでんだ？」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_2_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0336.mp3","target":"message"}
+	「……まさか――」
+
+@@message{"target":"message"}
+	テシカガが呻くように言った、そのまさか、が――
+
+//;SE:トラックが走ってくる騒音　３台
+
+@@se{"playCount":0,"ambient":false,"id":"truck1","volume":0.3,"file":"SE_Vehicle_0029.mp3"}
+	ロックフォート港に続く道路に、トラックが１台、
+	２台。少し遅れてもう１台。
+	計３台のトラックは合流し、車列を形成する。
+
+@@message{"target":"message"}
+	その荷台には幌が掛けられているが――
+	車体の鈍重な揺れ方で、空荷ではないことがわかる。
+	積荷は、貨物か、あるいは……。
+
+@@soundfade{"time":1500,"volume":0,"target":"truck1"}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_3_0_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0396.mp3","target":"message"}
+	「あのトラックは――
+	　ソヴィエトの兵隊を逃がすのに、置いていった車だ
+	　ぞ……間違いない……――しまった……！」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_3_3_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0628.mp3","target":"message"}
+	「な、なんだって……！？
+	　じゃあ……あいつら、まさか――」
+
+@@message{"target":"message"}
+	彼らの見る中を――
+	トラックの車列は、何事もなかったように速度を
+	そのままに、走り去る。
+
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@message{"target":"message"}
+	その先頭のトラックの運転席に見えたもの、
+	それは……。
+
+//;ごんぼ掘り:駄々をこねる。北日本の方言
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_2_2_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0337.mp3","target":"message"}
+	「ベイト……！　あの野郎……！
+	　手切れのときに、ウジウジごんぼ掘りやがるとおもっ
+	　たら――しまった……」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_0_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0564.mp3","target":"message"}
+	「おいおい、あいつら……
+	　ソヴィエトにいた連中じゃねーか！？
+	　なんでまだ逃げ出してねーんだ！？」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_6_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0565.mp3","target":"message"}
+	「つか、あいつらどこへ……！？
+	　って、ユートピアに乗り込む気か！？」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_6_2_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0629.mp3","target":"message"}
+	「く……！　やはり――
+	　ユートピアの場所は割れていた、か……
+	　でも、あいつらいったい何をする気だ……？」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_2_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0338.mp3","target":"message"}
+	「……やっぱり、あいつらは殺しておけばよかった。
+	　まずいですね――
+	　あいつら……たぶん」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_3_0_2_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0339.mp3","target":"message"}
+	「ユートピアの跡地を使って、ドッグ・グレイブの後
+	　釜にでも座る気ですよ。
+	　しかも、こんな真昼に堂々と……」
+
+@@se{"playCount":0,"ambient":false,"id":"dash1","volume":1,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"dash1"}
+	テシカガは――
+	周りの仲間達が見たことのないほど、呪怨にみちた形
+	に顔を歪めて吐き捨て……動き出していた。
+
+@@se{"playCount":0,"ambient":false,"id":"hane3","volume":0.2,"file":"SE_A5_11346.mp3"}
+@@se{"playCount":3,"ambient":false,"id":"hane4","volume":0.5,"file":"SE_RBSE_0252.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"crow2","volume":0.3,"file":"SE_A5_11345.mp3"}
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"crow2"}
+@@soundfade{"time":1500,"volume":0,"target":"hane3"}
+@@soundfade{"time":1500,"volume":0,"target":"hane4"}
+	その彼より先に、異変を察知したカラスたちは、空を
+	駆けて港の方へと向かっていた。
+	走り出すテシカガに、
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_6_3_1_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0397.mp3","target":"message"}
+	「テシカガ！　どうする気だ！？」
+
+@@image{"file":"09_st_teshikaga_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_3_2_2_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0340.mp3","target":"message"}
+	「どうもこうもねえ！　ってやつです。
+	　……まずい、すごくまずい。
+	　あのボケナスどもが――」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_3_0_2_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0341.mp3","target":"message"}
+	「ユートピアを占拠して、ヤクザの名乗りを上げたり
+	　したら……！　ジャンカルロ・ニシパが団を割って
+	　潜伏しているのが、モロバレですよ……！」
+
+@@se{"playCount":0,"ambient":false,"id":"dash2","volume":0.55,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"dash2"}
+@@image{"file":"10_st_randy_004.png","y":-14,"target":"image1","flipX":false,"x":240}
+@@image{"file":"07_st_walther_003.png","y":-14,"flipX":false,"target":"image2"}
+@@image{"file":"08_st_riccardo_003.png","y":-14,"target":"image3","flipX":false,"x":1060}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"07_fa_walther_bad1_0_6_3_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0630.mp3","target":"message"}
+	「……！！　シャイセ、なんてことを……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_6_2_1_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0398.mp3","target":"message"}
+	「まて……！　俺も行く。
+	　最後の始末ってやつが、残っていたとはな！」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_5_2_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0631.mp3","target":"message"}
+	「僕も行く……！　くそ、あの恩知らずども！
+	　いや……外道を信じたこちらのミスか……
+	　くそ……！　ファック、くそ！　シャイセ！！」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0566.mp3","target":"message"}
+	「ちょ。ちょっちょ！？　まてって、おい！
+	　俺ら今、ほとんどまるごしじゃねえか！」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_7_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0567.mp3","target":"message"}
+	「それに……！
+	　さっきの、あのトラックの数だと……
+	　あっちは５０近くいるぜ！？　マジかよ！」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_4_2_1_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0399.mp3","target":"message"}
+	「……夜だったら、な。
+	　白兵に持ち込めれば百人でも殺せるが――」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_5_0_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0632.mp3","target":"message"}
+	「とにかく、捨て置けない！
+	　ジャンさんがこの街を離れるまでは……！
+	　――ランディ、君の車は？」
+
+@@image{"file":"10_st_randy_003.png","y":-14,"target":"image1","flipX":false,"x":240}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"10_fa_randy_bad1_0_7_2_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0568.mp3","target":"message"}
+	「……すまねえ。波止場通りに置きっぱなし……」
+
+@@message{"target":"message"}
+	ランドルフォが、アタフタと後悔する中――
+	テシカガは、もう背後についてくる仲間の方も見ずに
+	街路を走り出していた。
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_6_0_1_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0400.mp3","target":"message"}
+	「とにかく……行こう、急ごう！」
+
+//;SE:走り出すリッカルド、ヴァルター
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"10_st_randy_003.png","y":-14,"target":"image1","flipX":false,"x":240}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"10_st_randy_004.png","y":-14,"target":"image1","flipX":false,"x":240}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep1"}
+@@message{"faceFile":"10_fa_randy_bad1_0_6_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0569.mp3","target":"message"}
+	「お、おう、って……
+	　倉庫までマラソン！？
+	　ちょ、マジ……って、待ってくれよ、おい！」
+
+//;SE:走り出すランドルフォ
+
+@@se{"playCount":0,"ambient":true,"id":"RaStep1","volume":1,"file":"SE_S181-43.mp3"}
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.4,"y":-14,"flipX":false,"file":"BG50_01_03.png"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@soundfade{"time":2500,"volume":0,"target":"RaStep1"}
+	いちばん出遅れてしまったランドルフォも、罵声を吐
+	きながら街路を走り出した。
+	ロックフォートまでは、車なら５分ほど――
+
+@@message{"target":"message"}
+	だが、その足で走る彼らがたどり着くには……
+
+@@message{"target":"message"}
+	デイバンを照らしていた晩秋の優しい太陽が、フッと
+	流れてきた雲にその輝きを隠され――
+	傾く日差しに、夕刻の暗い赤色がまじり始めていた。
+
+//;シーン切り替え　別の場所へ
+// →[divan20_04laputa:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

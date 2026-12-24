@@ -1,0 +1,227 @@
+//シーンID[ divan20_06rockfort08_a_rag ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+//;シーン切り替え
+//;背景:デイバン/ロックフォート港/倉庫街（夕）
+//;SE:少し離れた場所の銃撃戦　サイレンの音
+//;SE:サプレッサー射撃　２発　カシャッ！　カシャ！　薬莢転がる
+@@se{"playCount":0,"ambient":false,"id":"pan1","volume":0.95,"file":"SE_Weapon_0032_silent.mp3"}
+@@wait{"force":false,"time":50}
+@@se{"playCount":0,"ambient":false,"id":"bisya1","volume":1,"file":"SE_ld1_00083.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"butubutu.png"}
+@@image{"file":"BG03_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+@@soundfade{"time":1500,"volume":0,"target":"pan1"}
+@@message{"faceFile":"","label":"ボンドーネの私兵４","voiceFile":"","target":"message"}
+	「……グ！？　ブは……」
+
+@@soundfade{"time":500,"volume":0,"target":"bisya1"}
+	銃撃戦が続く倉庫街を包囲していた、マフィアたち。
+	そのいちばん北側の街路を見張っていた黒服二人は、
+	突然、背後から襲ってきた銃弾に――
+
+//;SE:倒れる　男二人
+
+@@se{"playCount":0,"ambient":false,"id":"taoreru1","volume":1,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":1500,"volume":0,"target":"taoreru1"}
+	ボンドーネ家の私兵たちは脊椎を、後頭部を貫かれて
+	即死、コンクリと砂埃の上にぶっ倒れた。
+	ほとんど、銃声はしなかった。
+
+@@sound{"volume":1,"file":"BGM_bad03.mp3"}
+@@image{"file":"42_st_rag_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"RagStep1","volume":1,"file":"SE_Footstep_0027.mp3"}
+//;SE:ラグトリフ、進む
+//;ラグトリフ登場
+@@message{"faceFile":"42_fa_rag_0_4_0_0_0_0.png","label":"ラグトリフ","voiceFile":"rag_0115.mp3","target":"message"}
+	「……やれやれ。ベルナルドの――
+	　ＣＲ：５のソルダートさんではないようでひと安心。
+	　少しだけ気が楽ですねえ」
+
+@@soundfade{"time":500,"volume":0,"target":"RagStep1"}
+@@message{"target":"message"}
+	手にしたモーゼルの大型自動拳銃。
+	銃口の部分にスチールウールを詰めた空き缶をテープ
+	で固定した邪悪な形状の拳銃をその男はしまうと――
+
+//;SE:離れた場所の銃撃戦
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":0.3,"file":"SE_Weapon_0034.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	銃声が鳴り止まない、埠頭の奥……
+	錆だらけの廃倉庫が立ち並び、そこに銃声とパトカー
+	のサイレンがこだまする、その方向に目を細めた。
+
+@@soundfade{"time":1500,"volume":0,"target":"Pistol1"}
+//;↓最後は悪い顔でニヤリ
+
+@@message{"faceFile":"42_fa_rag_0_0_4_2_0_0.png","label":"ラグトリフ","voiceFile":"rag_0116.mp3","target":"message"}
+	「……ベルナルドたちにバレたら大ごとですが。
+	　まあ、世の中――
+	　バレなきゃ裏切りにはなりませんよねえ」
+
+@@message{"target":"message"}
+	その男は――
+	背後に停めてあった派手な塗装のワゴン車。
+	ラブアンドピース・クリーニング・カーの荷台から、
+
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"global":false,"parameter":{"StandardPlay":"=1"}}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__divan20_06rockfort08_a_rag_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+
+@@image{"file":"BG50_01_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+//;シーン切り替え
+//;背景:デイバン/ロックフォート港（夕）
+@@image{"file":"BG03_05_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"警官Ａ","voiceFile":"","target":"message"}
+	「……む？　撃ち返してこなくなってきたな。
+	　ヤツら、弾が切れたか、くたばったか――」
+
+@@message{"faceFile":"","label":"警官Ｂ","voiceFile":"","target":"message"}
+	「よぉし……！　突入するか？」
+
+@@image{"file":"22_st_norman_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_1_0_1_0.png","label":"ノーマン","voiceFile":"norman_0213.mp3","target":"message"}
+	「ふん、やっとか能無しどもめ。
+	　さっさと進め、あの奥に……！
+	　バッドドッグがいるかどうか確かめ――」
+
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@image{"file":"BG03_05_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"22_st_norman_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_3_1_0_0_0.png","label":"ノーマン","voiceFile":"norman_0214.mp3","target":"message"}
+	「ん……？　なんだ、この臭い……」
+
+@@message{"target":"message"}
+	倉庫を包囲し、突入のため銃に新しい弾倉を入れて
+	いた警官隊と捜査員――
+	彼らの動きが不意に、違和感で固まる。
+
+@@message{"target":"message"}
+	……港の悪臭、腐った重油と海藻、硝煙の臭いとは
+	まったく違う――何処かで嗅いだような、臭い。
+	その臭気は次第に強くなり、そして。
+
+//;↓全員、毒ガスという発想がない
+@@message{"faceFile":"","label":"警官Ｂ","voiceFile":"","target":"message"}
+	「な、なんだこりゃあ？　水道の臭いか……？
+	　……ぅ、ウエっ！　ゲホ、が、あああ……？？」
+
+@@image{"file":"22_st_norman_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@image{"file":"22_st_norman_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"22_fa_norman_bad1_0_5_3_1_0_1_0.png","label":"ノーマン","voiceFile":"norman_0215.mp3","target":"message"}
+	「な、なんでプールの臭いが……？
+	　ぅ、う……ッ、う！？
+	　め……目が、目がああ……！」
+
+@@message{"faceFile":"","label":"警官Ａ","voiceFile":"","target":"message"}
+	「うげえ……！　ゲホ、おへ、エフっ！
+	　だれだ、催涙弾使ったバカ……
+	　ち、ちがう……？　な、なんだあこりゃああ……！」
+
+@@message{"target":"message"}
+	一瞬で、包囲の輪を作っていた警官隊たちのあいだに
+	パニックが走った。
+	最初は、催涙弾の暴発かと思った警官も――
+
+@@message{"target":"message"}
+	ほとんど煙のないその臭気、足元からはい上がってく
+	るような刺激臭に、目と喉をやられ、咳込み、涙と痛
+	みで前も見えなくなって……バラバラ、逃げ散る。
+
+@@message{"faceFile":"23_fa_harvey_0_2_3_2_1.png","label":"ハーヴェイ","voiceFile":"harvey_0072.mp3","target":"message"}
+	「げふ、げ……！　おえええ……！
+	　ぼ、ボス……やばい、逃げましょう、死んじまう！」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_4_2_1_0_1_0.png","label":"ノーマン","voiceFile":"norman_0216.mp3","target":"message"}
+	「う、ぅうう……！　目が、目がああ……
+	　クソ、畜生、糞……！
+	　まさか……バッドドッグ、貴様の仕業かあ……！」
+
+@@image{"file":"BG03_05_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"警官Ａ","target":"message"}
+	「ば……馬鹿野郎！　持ち場を離れ……ゲフ！
+	　ぅう……！
+	　撤退、全員、いったん下がれ……！」
+
+@@message{"faceFile":"","label":"ボンドーネの私兵４","voiceFile":"","target":"message"}
+	「な、なんだこりゃ……！？
+	　黄色い霧、って……う、ぅあああ！　痛え！」
+
+@@message{"faceFile":"","label":"ボンドーネの私兵５","voiceFile":"","target":"message"}
+	「う、うわあ……！　霧が……！
+	　こっちに流れて……　ひえええ……！」
+
+@@image{"file":"BG50_01_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+	どこからともなく流れてきた、非致死性の毒ガス。
+	パニックに陥り、喉と目を痛めつけられた警官隊とマ
+	フィアたちは弱い動物のように逃げ惑い……
+
+@@message{"target":"message"}
+	流れてくるガスから逃げるため、風下へとばらばらと
+	走り、逃げ……そして、風で拡散したガスにまかれて、
+	逃げるどころかガスの有効範囲へと進んで、いた。
+
+//;シーン切り替え
+//;背景:デイバン/ロックフォート港/倉庫街（夕）
+@@image{"file":"BG03_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"42_st_rag_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical01.png"}
+@@message{"faceFile":"42_fa_rag_0_5_0_0_0_0.png","label":"ラグトリフ","voiceFile":"rag_0119.mp3","target":"message"}
+	「……いやあ、ガスって嫌なものですねえ。
+	　こんなもの発明したやつにはノーベル賞でもくれて
+	　やればいいんです、ってもうもらってましたね」
+
+@@message{"faceFile":"42_fa_rag_0_4_2_0_0_0.png","label":"ラグトリフ","voiceFile":"rag_0120.mp3","target":"message"}
+	「でも、ご安心を――」
+
+@@message{"faceFile":"42_fa_rag_0_4_4_0_0_0.png","label":"ラグトリフ","voiceFile":"rag_0121.mp3","target":"message"}
+	「僕がソンムでやられたのに比べれば、こんなものお
+	　しゃまさんが付けすぎた香水みたいなものです。
+	　しばらく目がウサギさんになりますけどね」
+
+@@message{"faceFile":"42_fa_rag_0_0_0_0_0_0.png","label":"ラグトリフ","voiceFile":"rag_0122.mp3","target":"message"}
+	「……さて。
+	　うまいことこいつを利用してくださいね。
+	　ドッグ・グレイブのみなさん」
+
+@@se{"playCount":0,"ambient":true,"id":"RagStep2","volume":1,"file":"SE_Footstep_0027.mp3"}
+@@image{"file":"BG03_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":2000,"volume":0,"target":"RagStep2"}
+@@message{"target":"message"}
+	ラグトリフは、凍てつくような風の中につぶやくと
+	ガスを吐ききったボンベを抱えて、ラブリーな塗装
+	のワゴン車の中へと、戻っていった――
+
+// →[divan20_07boat:]
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

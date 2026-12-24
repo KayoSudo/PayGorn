@@ -1,0 +1,413 @@
+//シーンID[ rockwell05_03gdhq07 ]
+@@sound{"volume":1,"file":"BGM_bad02.mp3"}
+@@image{"file":"BG02_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;場面切り替え
+//;背景:ロックウェル/GD本部/上階階段（昼、煙）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG02_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	バクシーは、散弾をぶっ放したショットガンごしに目
+	を細め――
+	爆炎と煙の向こうを見、チッと歯を吸って鳴らす。
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_8_4_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0697.mp3","target":"message"}
+	「おやじの部屋からマヌケが１匹、出てきた。
+	　――あのツラ、デイヴんところのケツの穴だ。
+	　ビンゴだぜえ、ジャンよう」
+
+//;↓臭スーツ　＝　クサスーツ　でお願いいたします
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1075.mp3","target":"message"}
+	「じゃあ、あの臭スーツ野郎も中だな。
+	　……突っ込むか」
+
+//;SE:ショットガン薬室開放
+@@se{"playCount":0,"ambient":false,"id":"maga","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0698.mp3","target":"message"}
+	「おう、こっちはあとタマが１発だ。
+	　さっさと勝負つけねえとなあ」
+
+@@soundfade{"volume":0,"target":"maga"}
+//;SE:ショットガン薬室閉鎖
+
+@@se{"playCount":0,"ambient":false,"id":"maga2","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	バクシーはショットガンを二つ折りにし、残りの弾丸
+	の尻を片目で見、また銃をたたむ。
+	俺は、スチールのレバーとブリキ缶を廊下に置く。
+
+@@message{"target":"message"}
+	そこに、
+
+@@soundfade{"volume":0,"target":"maga2"}
+@@message{"faceFile":"","label":"シカゴマフィア22","voiceFile":"","target":"message"}
+	「……！　くそ、こっちだ！！
+	　ボスが危ない……急げエ……！！」
+
+//;SE:階段を駆け登ってくる　複数
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"step2","volume":0,"file":"SE_S181-34.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"step","volume":0,"file":"SE_Footstep_0049.mp3"}
+@@soundfade{"time":1000,"volume":0.6,"target":"step"}
+@@soundfade{"time":1000,"volume":0.6,"target":"step2"}
+@@wait{"force":false,"time":1000}
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_4_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0699.mp3","target":"message"}
+	「ウープス。
+	　下からもカエルちゃんが来やがったぜ。
+	　――どうする？　あっちは俺が……」
+
+@@soundfade{"time":1000,"volume":0,"target":"step"}
+@@soundfade{"time":1000,"volume":0,"target":"step2"}
+//;SE:レバーでブリキ缶を突く、切り裂く　溢れる液体
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"reba","volume":1,"file":"SE_A5_04118.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"reba2","volume":1,"file":"SE_Action_0009.mp3"}
+@@wait{"force":false,"time":750}
+@@soundfade{"volume":0,"target":"reba2"}
+@@soundfade{"volume":0,"target":"reba"}
+@@se{"playCount":0,"ambient":false,"id":"reba3","volume":1,"file":"SE_A5_04118.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"reba4","volume":1,"file":"SE_Action_0009.mp3"}
+@@wait{"force":false,"time":750}
+@@soundfade{"volume":0,"target":"reba3"}
+@@soundfade{"volume":0,"target":"reba4"}
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0700.mp3","target":"message"}
+	「をォイ？　何やってんだ、ジャン」
+
+@@se{"playCount":0,"ambient":false,"id":"water","volume":1,"file":"SE_Water_0010.mp3"}
+	俺はバクシーには答えず――
+	ここまで運び上げたブリキ缶にレバーで穴を開け、中
+	身のガソリンをあふれさせる。
+
+@@soundfade{"volume":0,"target":"water"}
+@@se{"playCount":0,"ambient":false,"id":"kick","volume":1,"file":"SE_A5_04108.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"can","volume":1,"file":"SE_B9_07107.mp3"}
+@@soundfade{"volume":0,"target":"can"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	俺は、その裂けたブリキ缶を階段から蹴落とした。
+
+//;SE:階段を落ちるブリキ缶　飛び散るガソリン
+
+@@soundfade{"volume":0,"target":"kick"}
+@@se{"playCount":0,"ambient":false,"id":"can2","volume":1,"file":"SE_B9_07107.mp3"}
+@@soundfade{"time":3000,"volume":0,"target":"can2"}
+	ブリキ缶は階段を跳ねまわりながら転げ落ち、中身を
+	撒き散らしながら――
+	階段の踊り場でひしゃげ、動かなくなる。
+
+@@message{"faceFile":"01_fa_gian_bad1_1_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1076.mp3","target":"message"}
+	「……おっし。
+	　その部屋とやらに突っ込むぜ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_8_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0701.mp3","target":"message"}
+	「ホウ。そういうことか」
+
+@@soundfade{"time":500,"volume":0,"target":"can2"}
+	俺とバクシーはニッとお互いの犬歯を見せるようにし
+	て口をひん曲げ――
+	そして、最上階の廊下に飛び出す。
+
+@@message{"target":"message"}
+	そこに――
+	４階の通路、その突き当りのところにあるドアの前に
+	いた、スーツの男たちが悲鳴のような声を上げる。
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"don","volume":1,"file":"SE_Facilities_0021.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"don2","volume":1,"file":"SE_Facilities_0021.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"don3","volume":1,"file":"SE_Facilities_0021.mp3"}
+@@wait{"force":false,"time":250}
+@@message{"faceFile":"","label":"シカゴマフィア23","voiceFile":"","target":"message"}
+	「く、くそがああ！！
+	　おい、早くここをあけろ！！」
+
+@@soundfade{"time":500,"volume":0,"target":"don"}
+@@soundfade{"time":500,"volume":0,"target":"don2"}
+@@soundfade{"time":500,"volume":0,"target":"don3"}
+@@message{"faceFile":"","label":"シカゴマフィア24","voiceFile":"","target":"message"}
+	「クソッ、ドアが……向こうから鍵が――」
+
+@@message{"target":"message"}
+	そいつらがドアにしがみつき、そして。
+	そのうちの一人が、マシンガンの銃口を俺たちに
+	向ける。その黒い銃口が見える、その瞬間。
+
+//;SE:バクシーショットガン
+//;SE:砕けるドア　人体バラバラ
+
+@@colorflush{"color":4093640703,"time":10,"postTime":50,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"shot","volume":1,"file":"SE_elephantgun.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"door","volume":0.45,"file":"SE_Facilities_0014.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"meat","volume":0.45,"file":"SE_ld1_00080.mp3"}
+	扉の前でもみ合っていたヤクザどもは……
+	嵐のような鹿撃ち玉にドアごと引き裂かれて、
+
+@@soundfade{"time":500,"volume":0,"target":"shot"}
+@@soundfade{"time":500,"volume":0,"target":"door"}
+@@soundfade{"time":500,"volume":0,"target":"meat"}
+//;SE:錆びた鉄が軋む、崩れる
+
+@@se{"playCount":0,"ambient":false,"id":"misi2","volume":1,"file":"SE_A5_07227.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"misi2"}
+	ぽっかり、青空のほうに穿たれた破孔から外へと悲鳴
+	もあげずに吹き飛ばされて、消えていた。
+	……その青空の色に、バクシーが。
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0702.mp3","target":"message"}
+	「……あっ。非常階段、ふっとばしちったい。
+	　……帰り、どうしよ」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_8_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1077.mp3","target":"message"}
+	「そんな心配はあとだ、あと！
+	　――ほら！！」
+
+//;SE:階段を駆け登ってくる　複数
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"step3","volume":0,"file":"SE_S181-34.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"step4","volume":0,"file":"SE_Footstep_0049.mp3"}
+@@soundfade{"time":1000,"volume":1,"target":"step3"}
+@@soundfade{"time":1000,"volume":1,"target":"step4"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	もうその時には、階段を登ってくる野郎どもの足音が
+	すぐそこまで来ていた。
+	俺はルガーを引き抜いて――
+
+@@message{"target":"message"}
+	……階段の下に、狙いを付ける。
+	そこを駆け上ってくるいくつもの革靴の音、そしてヤ
+	クザどもの罵声が――姿を現した。
+
+@@soundfade{"time":500,"volume":0,"target":"step3"}
+@@soundfade{"time":500,"volume":0,"target":"step4"}
+	――ガソリンまみれの、階段の踊り場に。
+
+@@message{"faceFile":"","label":"シカゴマフィア22","voiceFile":"","target":"message"}
+	「……！！　い、いた！　うわっ！？」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1078.mp3","target":"message"}
+	「……バーン」
+
+@@se{"playCount":0,"ambient":false,"id":"doki","volume":1,"file":"SE_LF_0014.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	俺は、口ピストルを発射し――
+	そしてすぐ、階段脇の通路に跳ね退く。
+	――さあ。駆け上ってくる？　それとも？
+
+@@soundfade{"time":500,"volume":0,"target":"doki"}
+@@message{"faceFile":"","label":"シカゴマフィア22","voiceFile":"","target":"message"}
+	「クソガキがあ！　ナメやがって！！」
+
+//;SE:ジャキ　マシンガンを構える
+@@se{"playCount":0,"ambient":false,"id":"jaki","volume":1,"file":"SE_Weapon_0041.mp3"}
+@@message{"faceFile":"","label":"デイヴの部下５","voiceFile":"","target":"message"}
+	「……！　や！　やめろ、撃つな！！
+	　ガスに――」
+
+@@soundfade{"time":500,"volume":0,"target":"jaki"}
+//;SE:マシンガン発射
+//;SE:演出　瞬時に引火、爆炎
+
+@@se{"playCount":0,"ambient":false,"id":"machi","volume":1,"file":"SE_Weapon_0002.mp3"}
+@@wait{"force":false,"time":250}
+@@soundfade{"time":500,"volume":0,"target":"machi"}
+@@se{"playCount":0,"ambient":false,"id":"bomb","volume":1,"file":"SE_Weapon_0012.mp3"}
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@se{"playCount":0,"ambient":true,"id":"fire","volume":0.35,"file":"SE_Ambient_0025.mp3"}
+@@image{"file":"BG02_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+	ガソリンの蒸気まみれの踊り場で、マヌケが引き金を
+	ひいてマシンガンをぶっ放す。
+	その銃口の火炎は――
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_8_5_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0703.mp3","target":"message"}
+	「っと、おおお！」
+
+@@message{"target":"message"}
+	通路の影に隠れた俺たちの方にまで、ガソリンの爆炎
+	が膨れ上がってきた。
+	赤黒い炎は、巨大な舌のように階段と通路を舐め、
+
+@@message{"faceFile":"","label":"シカゴマフィア22","voiceFile":"","target":"message"}
+	「あ、あッ！　ギ……ひああああ！！」
+
+@@message{"target":"message"}
+	炎の中から、全身を火炎に舐められ、吸い込んだ炎で
+	気道と肺まで焼かれたヤクザどもの絶叫がほとばしる。
+	その火炎は、建物の壁と屋根に延焼する。
+
+@@message{"target":"message"}
+	――俺とバクシーは、それを尻目に走り、
+
+@@soundfade{"time":500,"volume":0,"target":"bomb"}
+@@soundfade{"time":500,"volume":0,"target":"fire"}
+//;SE:走る　ふたり
+
+@@se{"playCount":0,"ambient":false,"id":"step5","volume":1,"file":"SE_S181-22.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"step6","volume":1,"file":"SE_S181-18.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+	走りながら、バクシーはもう打ち止めのショットガン
+	をホルスターに収め、返す手に肉切りナイフを抜く。
+	俺は、ルガーとタイヤレバーを両手に、走って――
+
+@@message{"target":"message"}
+	バクシーのショットガンが引き裂いていたオフィスの
+	ドアまで、走る。
+	そして俺は――
+
+//;背景:ロックウェル/GD本部/上階階段（昼、煙）
+// ▼BG：画像コマンド
+@@soundfade{"time":1000,"volume":0,"target":"step5"}
+@@soundfade{"time":1000,"volume":0,"target":"step6"}
+@@image{"file":"BG02_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@message{"faceFile":"01_fa_gian_bad1_1_8_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1079.mp3","target":"message"}
+	「……！　セェ！」
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"bun","volume":1,"file":"SE_Weapon_0025_low.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"doka","volume":1,"file":"SE_A5_07219.mp3"}
+	ドアの残骸めがけてタイヤレバーをぶん投げる。
+	くるくる回って飛んだ鋼鉄の棒は、破孔のコンクリに
+	当たって、けたたましい音を――そこに、
+
+@@soundfade{"time":500,"volume":0,"target":"bun"}
+@@soundfade{"time":500,"volume":0,"target":"doka"}
+@@message{"faceFile":"","label":"シカゴマフィア25","voiceFile":"","target":"message"}
+	「う、うわあああ！！」
+
+//;SE:マシンガン発射　複数
+
+@@se{"playCount":0,"ambient":false,"id":"machi2","volume":0.4,"file":"SE_Weapon_0036.mp3"}
+@@wait{"force":false,"time":200}
+@@se{"playCount":0,"ambient":false,"id":"machi3","volume":0.4,"file":"SE_Weapon_0036.mp3"}
+	部屋の中から、マシンガンを撃ってくる。
+	――おそらく、２丁か……それ以上。
+	囮になったレバーはタマで弾かれ、踊り……
+
+@@soundfade{"time":500,"volume":0,"target":"machi2"}
+@@soundfade{"time":500,"volume":0,"target":"machi3"}
+//;背景:ロックウェル/GD本部/イーサンの部屋（昼、煙）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@image{"file":"BG02_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@message{"faceFile":"32_fa_colombi_0_1_1_1_1.png","label":"コロンビ","voiceFile":"colombi_0067.mp3","target":"message"}
+	「……！　や、やめ、撃つな――」
+
+@@message{"target":"message"}
+	そして。中のマシンガンは、急に沈黙する。
+	――さっき、自分で撃ったからわかる。
+	これは止めたんじゃない、弾切れだ。
+
+//;背景:ロックウェル/GD本部/上階階段（昼、煙）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@image{"file":"BG02_14_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@message{"faceFile":"01_fa_gian_bad1_1_5_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1080.mp3","target":"message"}
+	「バクシー！！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_11_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0704.mp3","target":"message"}
+	「ヒュウ！」
+
+@@se{"playCount":0,"ambient":false,"id":"step7","volume":1,"file":"SE_S181-22.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"step8","volume":1,"file":"SE_S181-18.mp3"}
+@@message{"faceFile":"","label":"シカゴマフィア25","voiceFile":"","target":"message"}
+	「く……！　あ、あ！？」
+
+@@message{"target":"message"}
+	口笛のような音を口から吐いて――
+	バクシーの長身が、弾丸が飛び去ったばかりの空間へ
+	と低く、獣のように、ヘビのように疾走った。
+
+@@message{"target":"message"}
+	その後に俺も続き――
+
+//;背景:ロックウェル/GD本部/イーサンの部屋（昼、煙）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@image{"file":"BG02_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@soundfade{"time":500,"volume":0,"target":"step7"}
+@@soundfade{"time":500,"volume":0,"target":"step8"}
+@@message{"faceFile":"","label":"シカゴマフィア25","voiceFile":"","target":"message"}
+	「く……！　あ、あ！？」
+
+@@se{"playCount":0,"ambient":false,"id":"maga3","volume":1,"file":"SE_Weapon_0043.mp3"}
+	マシンガンを持ったヤクザの一匹が、撃ち尽くした
+	弾倉を引き抜いて、そこに次の弾倉を……
+	ねじ込む前に、
+
+//;SE:空気を切る　ナイフ投げ
+@@soundfade{"time":500,"volume":0,"target":"maga3"}
+@@se{"playCount":0,"ambient":false,"id":"knife","volume":1,"file":"SE_A5_13401.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":100,"pattern":"knife_L_a.png"}
+@@image{"file":"BG02_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":100,"pattern":"knife_L_a.png"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@wait{"force":false,"time":10}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@se{"playCount":0,"ambient":false,"id":"meat2","volume":1,"file":"SE_ld1_00080.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"シカゴマフィア25","voiceFile":"","target":"message"}
+	「ひぅ！」
+
+@@soundfade{"time":500,"volume":0,"target":"meat2"}
+@@se{"playCount":0,"ambient":false,"id":"down","volume":1,"file":"SE_A5_10317.mp3"}
+	バクシーの投げたナイフが、そいつの顔面に深々と突
+	き刺さっていた。
+	そいつがぐらり、崩れ落ち――
+
+@@soundfade{"time":500,"volume":0,"target":"down"}
+@@message{"faceFile":"","label":"シカゴマフィア26","voiceFile":"","target":"message"}
+	「ぐああ！！」
+
+@@message{"target":"message"}
+	もう１匹……！！
+	こっちは撃ち尽くしたマシンガンを手早く捨て、
+	拳銃を抜いていたマフィアを俺は撃ち倒す。
+
+@@sestop{}
+//;SE:ルガー発射
+//;1→0
+//;ボルトオープン
+//;SE:倒れる　２人連続
+
+@@se{"playCount":0,"ambient":false,"id":"ruga","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"blood","volume":1,"file":"SE_ld1_00083.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@wait{"force":false,"time":10}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@wait{"force":false,"time":250}
+@@message{"target":"message"}
+	……クソッ！！　弾切れか！
+
+@@soundfade{"time":500,"volume":0,"target":"blood"}
+@@soundfade{"time":500,"volume":0,"target":"ruga"}
+@@se{"playCount":0,"ambient":false,"id":"down2","volume":1,"file":"SE_A5_10317.mp3"}
+// →[rockwell05_03gdhq08:]
+// END

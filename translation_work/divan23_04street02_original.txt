@@ -1,0 +1,317 @@
+//シーンID[ divan23_04street02 ]
+
+@@sound{"volume":1,"file":"BGM_13.mp3"}
+@@image{"file":"BG03_28_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+//;SE:泥の中、１８０度ターン
+
+@@message{"target":"message"}
+	――そこには……
+	背負われた大きな袋。銃痕がいくつも黒い穴を開けた
+	袋が……その袋が、穴のところから――裂けた。
+
+@@se{"playCount":0,"ambient":false,"id":"yaburu1","volume":1,"file":"SE_Apparel_0010.mp3"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@soundfade{"time":1500,"volume":0,"target":"yaburu1"}
+//;演出SE　袋が破れる　勢い良く　～黒画面から？
+//;※イベント画像？　サンタバクシーの袋、その中からジャンさん
+//;↓ジャンさん登場
+@@message{"faceFile":"01_fa_gian_bad1_0_6_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2768.mp3","target":"message"}
+	「――メリークリスマス！！」
+
+@@message{"target":"message"}
+	……俺の入っていた袋が、銃弾に引き裂かれてばっく
+	りと口を開けた。
+
+//;演出SE　ルガー２発　弾切れスライドオープン
+@@se{"playCount":0,"ambient":false,"id":"Luger1","volume":1,"file":"SE_45luger.mp3"}
+@@colorflush{"color":3690987519,"time":100,"postTime":150,"preTime":50}
+@@soundfade{"time":1500,"volume":0,"target":"Luger1"}
+@@screeneffect{"y":20,"type":"star","time":100,"x":20}
+@@se{"playCount":0,"ambient":false,"id":"Luger2","volume":1,"file":"SE_45luger.mp3"}
+@@colorflush{"color":3690987519,"time":100,"postTime":150,"preTime":100}
+@@soundfade{"time":1500,"volume":0,"target":"Luger2"}
+@@message{"faceFile":"","label":"ＮＹマフィア５","voiceFile":"","target":"message"}
+	「グブ……！！」
+
+@@message{"target":"message"}
+	そこからシャバに這い出した俺は、目の前でボケっと
+	していたヤクザどもにルガーの銃口を向けた。
+	引き金２回で、弾が切れる。
+
+@@message{"faceFile":"","label":"ＮＹマフィア６","voiceFile":"","target":"message"}
+	「う、うわあああ！？　てめええ！？
+	　バッドドッぐあぁぁ！！」
+
+@@se{"playCount":0,"ambient":false,"id":"hyu1","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG03_28_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1500,"volume":0,"target":"hyu1"}
+//;SE:強烈キック　股間粉砕
+
+@@se{"playCount":0,"ambient":false,"id":"kick1","volume":1,"file":"SE_A5_04108.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"goki1","volume":1,"file":"SE_ld1_00258.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@soundfade{"time":1500,"volume":0,"target":"kick1"}
+@@soundfade{"time":1500,"volume":0,"target":"goki1"}
+@@message{"target":"message"}
+	俺のあだ名を叫ぼうとした野郎は、引けていた腰の
+	あいだを、タマのあたりをバクシーのブーツに身体
+	が浮くほどの勢いで蹴られてぶっ倒れた。
+
+//;SE:雑踏　悲鳴
+@@message{"faceFile":"","label":"屋台の主人","voiceFile":"","target":"message"}
+	「うわああ！　ギャングが、でたああ！！」
+
+@@message{"target":"message"}
+	銃声と、それに続く数秒で、平和だった感謝祭前の
+	商店街の通りにはカタギさんたちの悲鳴と慌てて逃
+	げ隠れする声が響き渡った。
+
+//;SE:ルガーの弾倉交換　スライド戻す
+
+@@se{"playCount":0,"ambient":false,"id":"slide1","volume":1,"file":"SE_Weapon_0041.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"slide1"}
+	正直、すまん。
+	俺はルガーに新しい弾倉を食わせて――
+	背中越しの、俺を背負っているバクシーに怒鳴る。
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"01_fa_gian_bad1_0_5_1_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2769.mp3","target":"message"}
+	「バクシー、このまままっすぐ突っ走れ！！
+	　次の信号交差点までだ！
+	　……それとなぁ！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_5_11_3_0_0_0_0_2.png","label":"バクシー","voiceFile":"baxy_1855.mp3","target":"message"}
+	「うん」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_8_1_4_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2770.mp3","target":"message"}
+	「人前で！　カタギさんの前でなに言ってんだ！
+	　……恥ずかしくねえのかこのアホ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_5_10_1_1_0_0_0_2.png","label":"バクシー","voiceFile":"baxy_1856.mp3","target":"message"}
+	「ホ、ホホッホーウ！　――全然。
+	　んじゃあ、行くぜぇええ！」
+
+//;SE:バクシー走る　泥道
+@@se{"playCount":0,"ambient":true,"id":"BakStep1","volume":0.75,"file":"SE_ld1_00362.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG03_28_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@message{"faceFile":"","label":"ＮＹマフィア７","voiceFile":"","target":"message"}
+	「……いたぞ！！　あっちだ！」
+
+@@message{"faceFile":"","label":"ＮＹマフィア８","voiceFile":"","target":"message"}
+	「バッドドッグどもだ！！
+	　車を回せ、やつらは歩きだ！　逃がすな！！」
+
+@@message{"target":"message"}
+	――バクシーの野郎が、俺を背負って走り出すのとほ
+	ぼ同時に、周囲からこのあたりでハッていたヤクザど
+	もの怒声が響いて聞こえてきた。
+
+@@message{"target":"message"}
+	バクシーは走りながら、無理やりはいていたサンタの
+	ズボンをむしり取って腰のホルスターから大砲を引っ
+	こ抜く。それに俺は、
+
+@@message{"faceFile":"01_fa_gian_bad1_0_5_1_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2771.mp3","target":"message"}
+	「このへんじゃ撃つな、カタギさん巻き込む！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_4_5_3_3_0_0_0_2.png","label":"バクシー","voiceFile":"baxy_1857.mp3","target":"message"}
+	「えー。そんなー。
+	　あれか、飛ぶ鳥はあとを……飛ぶ鳥の……」
+
+@@se{"playCount":0,"ambient":false,"id":"kasoku1","volume":1,"file":"SE_Vehicle_0027.mp3"}
+	俺が言っているそばから――
+	走っているバクシーの前方に、屋台をなぎ倒すように
+	してヤクザのセダンがせり出してきて道を塞ぐ。
+
+@@soundfade{"time":1500,"volume":0,"target":"BakStep1"}
+//;SE:車のアクセル、乱暴にふかす　壊れる木箱
+@@se{"playCount":0,"ambient":false,"id":"hakai1","volume":1,"file":"SE_A1_08143.mp3"}
+@@image{"file":"BG03_28_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@soundfade{"time":1500,"volume":0,"target":"hakai1"}
+@@soundfade{"time":1500,"volume":0,"target":"kasoku1"}
+@@message{"faceFile":"02_fa_baxy_bad2_4_10_2_0_0_0_0_2.png","label":"バクシー","voiceFile":"baxy_1858.mp3","target":"message"}
+	「思い出した！　落とす勢い！ってヤツな！！」
+
+@@soundfade{"time":1000,"volume":0,"target":"kasoku1"}
+//;SE:バクシーショットガン１発　車に着弾スクラップ
+
+@@se{"playCount":0,"ambient":false,"id":"Shotgun1","volume":1,"file":"SE_elephantgun.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG03_28_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1500,"volume":0,"target":"Shotgun1"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"bomb1","volume":1,"file":"SE_RBSE_0207.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"moonmask_inv.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@se{"playCount":0,"ambient":false,"id":"fire1","volume":0.5,"file":"SE_Ambient_0026.mp3"}
+@@image{"file":"BG03_28_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@soundfade{"time":1500,"volume":0,"target":"bomb1"}
+	バクシーが撃った散弾は、そのセダンのエンジンと運
+	転席ごとずたずたに引き裂いて、１発でスクラップに
+	してしまう。……流れ弾は――なし。
+
+@@soundfade{"time":1500,"volume":0,"target":"fire1"}
+@@message{"faceFile":"02_fa_baxy_bad2_4_10_1_0_0_0_0_2.png","label":"バクシー","voiceFile":"baxy_1859.mp3","target":"message"}
+	「ハハァ！ハァアアアーッ！！」
+
+@@message{"target":"message"}
+	バクシーは怪鳥のような奇声を上げ、哄笑をまき散ら
+	しながら――カタギさんが逃げ散った雪道を疾走する。
+	その背中で揺られ、加速で目がグラグラしながら、
+
+//;SE:ルガー　１発　もう１発
+
+@@se{"playCount":0,"ambient":false,"id":"Luger3","volume":1,"file":"SE_45luger.mp3"}
+@@colorflush{"color":3640655871,"time":100,"postTime":150,"preTime":50}
+@@soundfade{"time":1500,"volume":0,"target":"Luger3"}
+@@screeneffect{"y":20,"type":"star","time":100,"x":20}
+@@se{"playCount":0,"ambient":false,"id":"Luger4","volume":1,"file":"SE_45luger.mp3"}
+@@colorflush{"color":3657433087,"time":100,"postTime":150,"preTime":100}
+@@soundfade{"time":1500,"volume":0,"target":"Luger4"}
+	俺は、背後から追ってきて銃を構えているヤクザに
+	ルガーの４５口径を叩きつける。
+	１人、血しぶきを上げてぶっ倒れ、ひとりは逃げ……
+
+@@message{"target":"message"}
+	――この銃声と騒ぎで、奴らの仲間に気付かれた。
+	――おなじく、街中で張っていた市警たちにも。
+	――そして……ＣＲ：５の奴らにも気づかれたはずだ。
+
+@@se{"playCount":0,"ambient":true,"id":"BakStep2","volume":0.75,"file":"SE_ld1_00362.mp3"}
+	俺は突っ走るバクシーの背中、破れて落っこちそうな
+	袋の中で身をよじって、バクシーの肩にしがみついた。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_5_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2772.mp3","target":"message"}
+	「そこの交差点、十字路を東だ！！」
+
+@@image{"file":"BG50_01_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@soundfade{"time":1000,"volume":0.3,"target":"BakStep2"}
+	俺を背負ったまま、バクシーは走り――
+
+//;背景:デイバン/中心街（昼、降雪、積雪）
+//;※　～市街地の名称など決定後、ルートの描写など？
+
+@@image{"file":"BG03_19_13.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@soundfade{"time":1000,"volume":0.7,"target":"BakStep2"}
+	市街の十字路を、曲がる。
+	ひどい渋滞が起こっているその道路、カタギさんたち
+	があふれている歩道と渋滞のスキマをバクシーは走る。
+
+//;SE:パトカーのサイレン　中距離　複数
+@@se{"playCount":0,"ambient":true,"id":"siren1","volume":0,"file":"SE_siren_C.mp3"}
+@@soundfade{"time":1500,"volume":0.4,"target":"siren1"}
+@@image{"file":"BG03_19_13.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_4_4_3_1_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1860.mp3","target":"message"}
+	「やっべ。もうポリカーきやがった」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_5_0_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2773.mp3","target":"message"}
+	「この渋滞だ！　いきなりは見つからねえ、はず！
+	　このまま真っ直ぐ……！」
+
+@@message{"target":"message"}
+	バクシーの肩越しに前を見、叫んだ俺は――
+	歩道のカタギさんを押しのけながら、こっちに向かっ
+	てくるイカニモなヤクザどもを見つける。
+
+@@message{"target":"message"}
+	……カッツォ！　この人混みじゃ下手に撃てねえ。
+	それはバクシーも同じだったようで――
+
+//;SE:ざわめき、悲鳴
+//;SE:パトカーサイレン　～しばらく続く、接近中
+
+@@soundfade{"time":1500,"volume":0,"target":"BakStep2"}
+	俺たちの前から逃げ惑うカタギさんたちの間を抜けて
+	走り、水平二連の銃口を前に向けていたが。
+	……バクシーはチッと歯を吸い、銃口を下ろす。
+
+@@soundfade{"time":1500,"volume":0,"target":"siren1"}
+@@message{"faceFile":"02_fa_baxy_bad2_4_5_1_1_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1861.mp3","target":"message"}
+	「やりづれえなあ、おい。
+	　……連中、たぶんカタギをハンデだと思ってねえぞ。
+	　どうする、ジャン」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_3_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2774.mp3","target":"message"}
+	「ストロンツォ、くそ。
+	　……降ろしてくれ、バクシー！」
+
+//;SE:泥道に降りる
+
+@@se{"playCount":0,"ambient":false,"id":"doro1","volume":0.5,"file":"SE_A5_13418.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"doro1"}
+@@message{"target":"message"}
+	俺は、バクシーの背中のズタ袋の中でもがいて。
+	出来損ないの有袋類の真似を止め、雪と泥の中に
+	飛び降りた。
+
+@@message{"target":"message"}
+	……周りは、商店街とアパート、そしてカタギさん。
+	目の前には必死の形相のヤクザども。
+	そして……迫ってくるパトカーのサイレン。
+
+@@message{"faceFile":"02_fa_baxy_bad2_4_4_1_1_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1862.mp3","target":"message"}
+	「このクッソ渋滞じゃ、車盗んでも意味ナスだな。
+	　……ジャン、これいまどのへんだ？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_0_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2775.mp3","target":"message"}
+	「……まだ全然。
+	　デイバンの真ん中も抜けてねえ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_4_6_0_1_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1863.mp3","target":"message"}
+	「そっかー。
+	　俺たちの旅はこれからだ！　かー」
+
+//;SE:銃声複数　中距離　跳弾
+
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":1,"file":"SE_Weapon_0034.mp3"}
+@@colorflush{"color":-83886081,"time":100,"postTime":150,"preTime":100}
+@@soundfade{"time":1500,"volume":0,"target":"Pistol1"}
+@@message{"target":"message"}
+	そこに、逃げ遅れているカタギさんたちにも構わず
+	ヤクザどもが撃ってきた。
+	その弾丸は、数発が俺たちの周囲で弾ける。
+
+@@se{"playCount":0,"ambient":false,"id":"yokeru1","volume":1,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":1500,"volume":0,"target":"yokeru1"}
+@@message{"faceFile":"02_fa_baxy_bad2_4_4_3_1_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1864.mp3","target":"message"}
+	「……っと、あぶね！」
+
+@@message{"target":"message"}
+	俺とバクシーは、道端に積み上げられてたゴミバケツ
+	の陰、アパートの角にすっ飛んで弾から逃げる。
+
+@@message{"target":"message"}
+	周囲はカタギの悲鳴、ヤクザの怒声。
+
+@@soundfade{"time":500,"volume":0,"target":"Pistol1"}
+@@message{"faceFile":"","label":"ＮＹマフィア９","voiceFile":"","target":"message"}
+	「まちがいねえ！　バッドドッグだあ！
+	　見つけたぞ、ここで殺せええ！」
+
+@@message{"faceFile":"","label":"ＮＹマフィア10","voiceFile":"","target":"message"}
+	「急げ、ポリどもが来ちまう！！」
+
+//;SE:銃声　中距離　跳弾
+// →[divan23_05downtown01:]
+@@sestop{}
+// END

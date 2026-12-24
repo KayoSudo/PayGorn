@@ -1,0 +1,328 @@
+//シーンID[ divan03_08ivan06 ]
+@@sound{"file":"BGM_gt18.mp3","volume":1}
+//;背景:デイバン/倉庫街/イヴァンの隠し倉庫（夜、照明）
+// ▼BG：画像コマンド
+@@image{"y":-14,"flipX":false,"file":"BG03_35_01.png","target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":true}
+@@soundfade{"time":1500,"volume":0}
+@@message{"voiceFile":"honus_0072.mp3","label":"ホーナス","target":"message","faceFile":"28_fa_honus_0_0_0_1_0_0.png"}
+	「まあ、まあ。
+	　居ない相手の、幽霊の心配をしても仕方ない。
+	　それより今は……ハハッ」
+
+@@message{"voiceFile":"honus_0073.mp3","label":"ホーナス","target":"message","faceFile":"28_fa_honus_0_0_0_1_0_0.png"}
+	「楽しんでいきませんか、ミスタ・ボナビータ。
+	　――今夜は面白い趣向を用意しておりましてな。
+	　きっと、お気に召して頂けますよ」
+
+@@message{"voiceFile":"buonavita_0011.mp3","label":"ボナビータ","target":"message","faceFile":""}
+	「な、なんだ……？
+	　さっきも言っただろう、私は――」
+
+//;演出　このへんからおぞましい悪役イメージ？
+
+@@message{"target":"message"}
+	ホーナスはその声を無視して……
+	自分の部下のギャングたちに、アゴをしゃくって合図
+	する。男たちは無言で、だが……
+
+@@message{"target":"message"}
+	ギャングたちは、ムワッとするような悪意と興奮、そ
+	してニヤけた笑みを撒き散らしながら……
+	倉庫の中で、何かの準備をしだす。
+
+@@se{"id":"sito","volume":1,"file":"SE_LF_0013.mp3","ambient":false,"playCount":0}
+	どこかから持ってきたシートを広げる男。
+	そして……撮影技師らしい男が、大きな三脚を展開し
+	て、そこに箱から取り出した真っ黒な装置を……
+
+@@soundfade{"time":500,"volume":0,"target":"sito"}
+@@se{"id":"camera","volume":1,"file":"SE_445.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":750,"volume":0,"target":"camera"}
+	大きなレンズが張り出したカメラをセットする。
+	技師がそのハンドルを回してスプリングを巻いていく
+	とボナビータたちの目が不審そうにそれを見る。
+
+@@message{"voiceFile":"buonavita_0012.mp3","label":"ボナビータ","target":"message","faceFile":""}
+	「か、カメラだと？　何をする気だ。
+	　……おい、こっちを映すな！」
+
+@@message{"target":"message"}
+	他のギャングが乾板式のカメラを持ってくると、ボナ
+	ビータが新聞記者に捕まった女優のように手を振り顔
+	を隠そうとする。
+
+@@message{"voiceFile":"honus_0074.mp3","label":"ホーナス","target":"message","faceFile":"28_fa_honus_0_0_0_1_0_0.png"}
+	「ハハハ、ご心配なく。
+	　――女優は、ちゃんと用意してありますからな」
+
+@@message{"voiceFile":"ivan_0222.mp3","label":"イヴァン","target":"message","faceFile":"06_fa_ivan_bad1_1_2_0_1_0_0_2.png"}
+	「……？　な……てめえ、何を――」
+
+@@message{"target":"message"}
+	そこに――
+	シーツを巻いた、一抱えほどあるぐんにゃりした筒の
+	ようなものを、ギャングの一人が抱えてくる。
+
+@@se{"id":"situ","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+	シートの上に降ろされたそれを縛っていたヒモが解か
+	れ、布がはねのけられると……
+	そこから、場違いなほどに明るい色彩が現れる。
+
+@@soundfade{"time":500,"volume":0,"target":"situ"}
+@@message{"voiceFile":"honus_0075.mp3","label":"ホーナス","target":"message","faceFile":"28_fa_honus_0_0_0_1_0_0.png"}
+	「……フ。ふふ、フム」
+
+@@message{"voiceFile":"ivan_0223.mp3","label":"イヴァン","target":"message","faceFile":"06_fa_ivan_bad1_1_3_5_1_0_0_2.png"}
+	「……！　な、な……まさか……てめ……！？」
+
+@@sound{"file":"BGM_bad05.mp3","volume":1}
+	シーツの中に、スマキにされていたそれは……
+	淡いバラの色と純白の生地で裁縫された、仕立てのい
+	い女学院の制服、そして明るい栗色の三つ編みの、髪。
+
+@@message{"target":"message"}
+	……まだ幼い少女が、気を失ったまま――
+	薄汚い倉庫、そしてこれ以下はないほどに下卑た笑み
+	を見せている悪党どもの中で……横たわっていた。
+
+@@message{"voiceFile":"buonavita_0013.mp3","label":"ボナビータ","target":"message","faceFile":""}
+	「ほ……ほおおお！　こ、これは……！」
+
+@@se{"id":"gaba","volume":1,"file":"SE_LF_0013.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake","y":12,"time":150,"x":12}
+@@message{"voiceFile":"ivan_0224.mp3","label":"イヴァン","target":"message","faceFile":"06_fa_ivan_bad1_1_5_5_1_0_0_2.png"}
+	「……っ、ぐ！！　お嬢！！
+	　ホーナス！！　てっ、てめええええ！！」
+
+@@soundfade{"time":500,"volume":0,"target":"gaba"}
+//;SE:ぶん殴る
+
+@@se{"id":"punch","volume":1,"file":"SE_Weapon_0028.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":8,"time":250,"x":8}
+	めちゃくちゃに暴れ、絶叫するように吠えたイヴァン
+	をギャングたちがぶん殴って、その声を止めさせる。
+	ホーナスは憎悪そのものの目で、イヴァンを見……
+
+@@soundfade{"time":500,"volume":0,"target":"punch"}
+@@message{"voiceFile":"honus_0076.mp3","label":"ホーナス","target":"message","faceFile":"28_fa_honus_0_1_0_3_0_0.png"}
+	「騒ぐんじゃねえよ、このクソガキが。
+	　――安心しろよ。お前を殺すのは……」
+
+@@message{"voiceFile":"honus_0077.mp3","label":"ホーナス","target":"message","faceFile":"28_fa_honus_0_0_0_2_0_0.png"}
+	「このちびをオモチャにした、そのあとだ。
+	　せいぜい、おまえの恩人の孫娘がかわいい悲鳴あげ
+	　て便所穴にされるのをみておくんだなァ！」
+
+@@message{"voiceFile":"ivan_0225.mp3","label":"イヴァン","target":"message","faceFile":"06_fa_ivan_bad1_1_6_5_1_0_0_2.png"}
+	「ぐ、ぐ……！　ろ、ロザーリア……！
+	　ホーナス、てめえ……！！
+	　――カタギのお嬢に手ぇ、だしやがって……！！」
+
+@@message{"voiceFile":"honus_0078.mp3","label":"ホーナス","target":"message","faceFile":"28_fa_honus_0_0_0_1_0_0.png"}
+	「カタギ？　ハァ？　アホか、てめえは。
+	　あのカヴァッリの死に損ないの、孫娘だぞコイツは。
+	　ヤクザのカネで美味そうに育った、メスガキだ」
+
+@@message{"target":"message"}
+	ホーナスが、これ以下はないと言うほどの下劣な悪罵
+	を吐いているあいだにも……
+	ギャングたちは、邪悪な舞台の、撮影の準備を進める。
+
+@@message{"target":"message"}
+	映画用の１６ミリカメラがセットされ、反射板の奥の
+	電球が、シートの上の犠牲者を無残に照らす。
+	カメラを持った男が、フラッシュの電球をセット。
+
+@@message{"target":"message"}
+	その只中で……
+	デイバンのマフィア、ＣＲ：５の重鎮カヴァッリ幹部
+	の孫娘、ロザーリアは気を失ったまま横たわり……
+
+@@message{"target":"message"}
+	ホーナスが、脂ぎった顔を引きゆがませながらそちら
+	に歩き、靴先でスカートを蹴り上げる。
+
+@@message{"voiceFile":"ivan_0226.mp3","label":"イヴァン","target":"message","faceFile":"06_fa_ivan_bad1_1_5_5_1_0_0_2.png"}
+	「て、てめえ……！　やめろ、やめろお！！」
+
+@@message{"voiceFile":"honus_0079.mp3","label":"ホーナス","target":"message","faceFile":"28_fa_honus_0_4_0_2_0_0.png"}
+	「ハハァ！　おもしれえなあ、おい、イヴァン！
+	　――さあて。
+	　ミスタ・ボナビータ。いかがです？」
+
+@@message{"voiceFile":"honus_0080.mp3","label":"ホーナス","target":"message","faceFile":"28_fa_honus_0_0_0_0_0_0.png"}
+	「面白くなってきたでしょう」
+
+@@message{"voiceFile":"buonavita_0014.mp3","label":"ボナビータ","target":"message","faceFile":""}
+	「お、おおお……。
+	　本当だ、アヤツの……カヴァッリの毒蛇野郎……！
+	　あいつの孫だ、間違いない……へっ、ヘヘ、ヒッ」
+
+@@message{"voiceFile":"honus_0081.mp3","label":"ホーナス","target":"message","faceFile":"28_fa_honus_0_0_0_0_0_0.png"}
+	「これも、あなた方の流してくれた情報のおかげです
+	　よ――
+	　捕まえるのには手間取りましたが……」
+
+@@message{"voiceFile":"honus_0082.mp3","label":"ホーナス","target":"message","faceFile":"28_fa_honus_0_0_0_2_0_0.png"}
+	「まあ、そのぶんは楽しませてもらいませんとねえ。
+	　――なあ、イヴァン。
+	　てめえにも、たっぷり見せつけてやるからな！」
+
+@@message{"voiceFile":"honus_0083.mp3","label":"ホーナス","target":"message","faceFile":"28_fa_honus_0_1_0_2_0_0.png"}
+	「あのクソ忌々しいカヴァッリが大事にしているもの
+	　をオモチャにして――
+	　そのフィルムを、アメリカ中に売りさばいてやるさ」
+
+@@message{"voiceFile":"honus_0084.mp3","label":"ホーナス","target":"message","faceFile":"28_fa_honus_0_4_1_2_0_0.png"}
+	「もちろん、カヴァッリのトコロにも、いの一番で送
+	　りつけてやるからな！
+	　ハハァ、あいつのツラが見てみたいぜ！」
+
+@@message{"voiceFile":"ivan_0227.mp3","label":"イヴァン","target":"message","faceFile":"06_fa_ivan_bad1_1_5_5_1_0_0_2.png"}
+	「や、やめろ……！　くそったれええ！」
+
+@@message{"voiceFile":"honus_0085.mp3","label":"ホーナス","target":"message","faceFile":"28_fa_honus_0_0_0_2_0_0.png"}
+	「それとも、どうするイヴァン？
+	　おまえが、このショウの男優をつとめてみるか？
+	　そうしたら……」
+
+@@message{"voiceFile":"honus_0086.mp3","label":"ホーナス","target":"message","faceFile":"28_fa_honus_0_0_0_2_0_0.png"}
+	「今までのことは忘れてやる。仲間にしてやるぞ。
+	　どうだ、イヴァン。昔の、雇い主のガキだぜ？
+	　クソ生意気なガキに意趣返しするチャンス――」
+
+@@message{"voiceFile":"ivan_0228.mp3","label":"イヴァン","target":"message","faceFile":"06_fa_ivan_bad1_1_5_2_1_0_0_2.png"}
+	「……地獄におちろやああ！　このクソブタがああ！」
+
+//;SE:リンチ　殴る蹴る
+@@layervisible{"visible":false,"id":"message"}
+@@se{"id":"boko","volume":0.5,"file":"SE_Action_0010.mp3","ambient":false,"playCount":0}
+@@se{"id":"boko2","volume":0.7,"file":"SE_Weapon_0031.mp3","ambient":false,"playCount":0}
+@@se{"id":"boko3","volume":0.6,"file":"SE_Weapon_0030.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"shake2small","y":16,"time":250,"x":16}
+@@wait{"time":500,"force":false}
+@@se{"id":"boko4","volume":0.6,"file":"SE_Action_0007.mp3","ambient":false,"playCount":0}
+@@wait{"time":1000,"force":false}
+@@soundfade{"target":"boko","volume":0}
+@@soundfade{"target":"boko2","volume":0}
+@@soundfade{"target":"boko3","volume":0}
+@@soundfade{"target":"boko4","volume":0}
+@@message{"voiceFile":"buonavita_0015.mp3","label":"ボナビータ","target":"message","faceFile":""}
+	「な、なあ。その……ミスタ・オサリバン……？
+	　その、男優っていうのは。
+	　君のところの、手下がやる……のかね」
+
+@@message{"voiceFile":"buonavita_0016.mp3","label":"ボナビータ","target":"message","faceFile":""}
+	「そ、その……私の顔を映さないようにするんなら、
+	　その、私が……やっても、いいんだが。
+	　ど。どうだ、もちろんタダと、は……いわんよ？」
+
+@@message{"voiceFile":"honus_0087.mp3","label":"ホーナス","target":"message","faceFile":"28_fa_honus_0_0_0_1_0_0.png"}
+	「フウム。そうですなあ。
+	　うちの男どもも楽しみにしていたもので――
+	　例の、シマの切り分けの話で譲歩して頂けるなら」
+
+@@message{"voiceFile":"buonavita_0017.mp3","label":"ボナビータ","target":"message","faceFile":""}
+	「……う……。ま、まあ、仕方がない――
+	　へ、ふ、へへへ……！
+	　カヴァッリめのガキを、ふ、ひひ……！」
+
+@@message{"voiceFile":"ivan_0229.mp3","label":"イヴァン","target":"message","faceFile":"06_fa_ivan_bad1_1_6_2_1_0_0_2.png"}
+	「……てめえ、ら……！　ぶち殺してやる……！！」
+
+@@message{"voiceFile":"honus_0088.mp3","label":"ホーナス","target":"message","faceFile":"28_fa_honus_0_0_0_2_0_0.png"}
+	「ハハッ、いい気味だなあイヴァン。
+	　――いい子にしてたら、うまい目が見れたものを。
+	　おい、撮影を始めるぞ」
+
+@@message{"voiceFile":"ivan_0230.mp3","label":"イヴァン","target":"message","faceFile":"06_fa_ivan_bad1_1_5_5_1_0_0_2.png"}
+	「や……！　やめろおお……！！」
+
+//;画面切り替え
+//;ジャン視点
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"flipX":false,"file":"BG50_01_04.png","target":"back"}
+@@alphamask{"systemAreaVisible":false,"pattern":"amf01_vertical01.png","duration":750,"reverse":false}
+	……カッツォ！　どうなっていやがる…………
+
+@@message{"target":"message"}
+	イヴァンを売ったのは、ＣＲ：５役員会？
+	おまけに…………ああ、どういうこったよ！？
+
+@@message{"target":"message"}
+	それに、あそこに転がっているチビすけは――
+	あのとき礼拝堂にいた、あのガキじゃねえか！
+	それがカヴァッリの爺様の孫娘だと！？
+
+@@message{"target":"message"}
+	しかも――ヴァッファンクーロ……！！
+	ポルノ映画の撮影とか、どういうクソだ連中――
+
+@@message{"target":"message"}
+	……ストロンツォ……！　クソどもが……。
+	まさか、イヴァン――
+	おまえ……おまえらも、ハメられて…………
+
+@@message{"target":"message"}
+	ああ、カッツォ……！　アタマが吹っ飛びそうだ。
+	だが……
+	考え込んでいる場合じゃねえ。時間も、ねえ。
+
+@@message{"target":"message"}
+	ギャングどもに押さえつけられているイヴァンがそれ
+	でも無茶苦茶に暴れ、罵声を吐く中……
+	男どもが、あのチビすけに群がっていた。
+
+@@message{"voiceFile":"gian_1823.mp3","label":"ジャン","target":"message","faceFile":"01_fa_gian_bad1_0_4_3_1_0_0_1_0_0.png"}
+	「クソが――」
+
+@@message{"target":"message"}
+	俺はルガーの遊底を動かし……薬室にタマが入ってい
+	るのを確かめ――汗で濡れたグリップを握る。
+	……クソ、この倉庫に何人、クズどもがいやがる？
+
+@@message{"target":"message"}
+	ここから見えるだけで……８、いや、もっとか？
+	……不意討ちで撃っても、マガジンを替えている間に
+	こっちがミンチにされる、か……？
+
+@@message{"target":"message"}
+	――バクシーは……？　まだか、カッツォ。
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"flipX":false,"file":"BG03_35_01.png","target":"back"}
+@@alphamask{"systemAreaVisible":false,"pattern":"amf01_vertical01.png","duration":750,"reverse":true}
+	俺は、倉庫の中に目を戻す。
+	この風抜きの穴から、床までは１０フィートほど。
+	普通に飛び降りたら動けなくなる、が……
+
+@@message{"target":"message"}
+	……あった。
+
+@@message{"target":"message"}
+	倉庫の天井からは、移動式クレーンからぶら下がった
+	赤錆だらけの鎖が何本も打ち捨てられていた。
+
+@@message{"target":"message"}
+	……仕方がねえ――
+
+@@message{"target":"message"}
+	俺は……ルガーの銃口を倉庫の中に。
+	一番明るい光を放っている、撮影用のライトに向けた。
+	……勝負だ――
+
+//;SE:引き金　カチ……
+
+@@se{"id":"hanma","volume":1,"file":"SE_Weapon_0042.mp3","ambient":false,"playCount":0}
+	俺の指が、引き金に触れた――その瞬間……
+
+@@soundfade{"time":500,"volume":0,"target":"hanma"}
+@@sestop{}
+//;画面切り替え
+// →[divan03_08ivan07:]
+
+// END

@@ -1,0 +1,17 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"divan20_07boat_a_gian"},"global":false}
+// ▼▼[divan20_07boat_a_gian]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__divan20_07boat_a_gian"}
+// ▼条件分岐
+
+//ON
+@@if{"query":[{"value":1,"name":"Flag_P_VegasEnd_04","exp":"=="}],"type":"or"}
+@@call{"id":"__divan20_08giulio_CTRL","clearAfter":true}
+//OFF
+@@else
+@@call{"id":"__divan21_01newspaper_CTRL","clearAfter":true}
+@@endif
+// ▽分岐
+// selectlabel{"label":"＜P_VegasEnd_04 == ON＞","call":"__divan20_08giulio_CTRL"}
+// selectlabel{"label":"＜P_VegasEnd_04 == OFF＞","call":"__divan21_01newspaper_CTRL"}

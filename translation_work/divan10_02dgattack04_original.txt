@@ -1,0 +1,150 @@
+//シーンID[ divan10_02dgattack04 ]
+
+@@sound{"volume":1,"file":"BGM_gt01.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:デイバン/デイバンホテル/外観（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_14_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	―デイバンホテル―
+
+@@message{"faceFile":"","label":"ＣＲ：５役員７","voiceFile":"","target":"message"}
+	「くそ、くそったれ、ヴァッファンクーロ……！
+	　もうボンドーネの爺なんぞの言いなりになっていら
+	　れるか、くそ、このままじゃあ破産だ……！」
+
+@@message{"faceFile":"","label":"ＣＲ：５役員８","voiceFile":"","target":"message"}
+	「理事も口では勇ましいのですが、な。
+	　結局、ギャングに対しては何の手も打てていない。
+	　今のデイバンは野良犬どもの、巣ですからな」
+
+@@message{"faceFile":"","label":"ＣＲ：５役員７","voiceFile":"","target":"message"}
+	「ふん、キューバに投資しておいて正解だったわ。
+	　――俺はしばらくあちらで様子を見る。
+	　ボンドーネの爺がくたばったら……」
+
+@@message{"faceFile":"","label":"ＣＲ：５役員８","voiceFile":"","target":"message"}
+	「ボンドーネ家は跡取りがあの始末ですからな。
+	　これは、もしかするとわれわれのチャンス――」
+
+//;SE:バクシーショットガン　１発
+//;演出SE　人体ミンチ　体液ブシャア
+@@se{"playCount":0,"ambient":false,"id":"Shotgun1","volume":1,"file":"SE_elephantgun.mp3"}
+@@colorflush{"color":3321888767,"time":100,"postTime":150,"preTime":50}
+@@soundfade{"time":1500,"volume":0,"target":"Shotgun1"}
+@@se{"playCount":0,"ambient":false,"id":"bisya1","volume":1,"file":"SE_ld1_00083.mp3"}
+@@image{"file":"blood_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG03_14_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"bisya1"}
+@@message{"faceFile":"","label":"ＣＲ：５役員７","voiceFile":"","target":"message"}
+	「ヒッ！？　ひ……ひええええ！？」
+
+@@message{"faceFile":"","label":"護衛","voiceFile":"","target":"message"}
+	「ファック、くそ！！　どこだ、どこから……！？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1407.mp3","target":"message"}
+	「ここ」
+
+//;SE:バクシーショットガン　１発
+//;演出SE　人体ミンチ　体液ブシャア
+//;ＣＲ５護衛１死亡
+//;バクシー立ち絵など
+@@se{"playCount":0,"ambient":false,"id":"Shotgun2","volume":1,"file":"SE_elephantgun.mp3"}
+@@colorflush{"color":3288334335,"time":100,"postTime":150,"preTime":50}
+@@soundfade{"time":1500,"volume":0,"target":"Shotgun2"}
+@@se{"playCount":0,"ambient":false,"id":"bisya2","volume":1,"file":"SE_ld1_00083.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"butubutu.png"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+@@soundfade{"time":1500,"volume":0,"target":"bisya2"}
+@@message{"faceFile":"","label":"護衛","voiceFile":"","target":"message"}
+	「く、くそ！　な、なんだあいつは……！」
+
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_5_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1408.mp3","target":"message"}
+	「来たおぉぉおーーーッ！！」
+
+//;SE:バクシーショットガン　１発
+//;演出SE　車に直撃　スクラップ
+//;断末魔ではなく、周辺の人死に恐慌
+@@se{"playCount":0,"ambient":false,"id":"Shotgun3","volume":1,"file":"SE_elephantgun.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Shotgun3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"bomb1","volume":1,"file":"SE_RBSE_0207.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"moonmask_inv.png"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@se{"playCount":0,"ambient":false,"id":"fire1","volume":1,"file":"SE_Ambient_0026.mp3"}
+@@message{"faceFile":"","label":"ＣＲ：５役員７","voiceFile":"","target":"message"}
+	「ぎ、ぎぎ！！　ひぎいいい……！！」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@soundfade{"time":1000,"volume":0,"target":"bomb1"}
+@@soundfade{"time":1000,"volume":0,"target":"fire1"}
+@@wait{"force":false,"time":500}
+//;周囲の護衛複数応戦
+//;SE:ピストル　数人
+//;SE:バクシーショットガン　１発
+//;演出SE　人体ミンチ　体液ブシャア
+//;背景:デイバン/デイバンホテル/エントランス（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"","label":"ＣＲ：５役員７","voiceFile":"","target":"message"}
+	「ひ、ひいい！！　た、たいへん、だああ……！
+	　ギャングが、ギャングどもがここまで！！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2096.mp3","target":"message"}
+	「……おちつけよ、おっさん」
+
+@@message{"faceFile":"","label":"ＣＲ：５役員７","voiceFile":"","target":"message"}
+	「な、な……？　おまえ、誰だ……汚え格好で」
+
+//;SE:パリン　ガラス瓶割れる
+//;SE:ぶっさし　鋭くない刃物で
+@@se{"playCount":0,"ambient":false,"id":"glass1","volume":1,"file":"SE_B9_07099.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"glass1"}
+@@colorflush{"color":3288334335,"time":100,"postTime":150,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"gusa1","volume":1,"file":"SE_ld1_00080.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"butubutu.png"}
+@@image{"file":"BG03_15_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+@@soundfade{"time":1000,"volume":0,"target":"gusa1"}
+@@message{"faceFile":"","label":"ＣＲ：５役員７","voiceFile":"","target":"message"}
+	「ぐ……グバァ、ア！　あああ……！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2097.mp3","target":"message"}
+	「安心しろ、すぐには死なねえさ。
+	　――伝言頼むぜ。
+	　バッドドッグ・ジャンカルロが……」
+
+//;SE:キック
+@@se{"playCount":0,"ambient":false,"id":"kick1","volume":1,"file":"SE_A5_04108.mp3"}
+@@screeneffect{"y":15,"type":"star","time":150,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"kick1"}
+@@message{"faceFile":"","label":"ＣＲ：５役員７","voiceFile":"","target":"message"}
+	「ぐは！！　……な、な……なああ……？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_6_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2098.mp3","target":"message"}
+	「すぐそこまで来てるってな……！！」
+
+//;襲撃ダイジェスト:ここまで
+// →[divan10_03hotlip01:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

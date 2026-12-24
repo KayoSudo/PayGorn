@@ -1,0 +1,225 @@
+//シーンID[ divan04_03bernardo01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;■ＣＲ５の実権掌握のために陰謀を巡らず役員会。
+//;役員会は脱獄した幹部たちに命令違反の罪を着せ、捕え、幽閉する。
+//;監禁中のベルナルドのシーン
+//;背景:デイバン/デイバンホテル/客室（夜）
+//;SE:ドアロック解除から開くドア　ワゴンの音
+//;監禁中のベルナルド:監視員の中に協力者がいますが、他の監視員の目がある場所では弱ったフリをしています。
+//;↓この黒服はベルナルドの協力者。ルキーノ監視担当とは別の人物。
+@@image{"file":"BG03_17_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@wait{"force":false,"time":750}
+@@se{"playCount":0,"ambient":false,"id":"lock","volume":1,"file":"SE_Misc_0014.mp3"}
+@@wait{"force":false,"time":750}
+@@soundfade{"volume":0,"target":"lock"}
+@@se{"playCount":0,"ambient":false,"id":"door","volume":1,"file":"SE_A6_22582.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"","label":"黒服２","voiceFile":"","target":"message"}
+	「……食事だ、シニョーレ・オルトラーニ」
+
+@@soundfade{"volume":0,"target":"door"}
+@@message{"faceFile":"03_fa_bernardo_bad1_1_0_1_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0168.mp3","target":"message"}
+	「……………」
+
+@@message{"target":"message"}
+	その部屋には、ＣＲ：５の幹部である男が、ベルナル
+	ド・オルトラーニが監禁されていた。
+	ふだんは飄々としている彼だったが……
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_1_2_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0169.mp3","target":"message"}
+	「一度でいい、電話を持ってきてくれないか？
+	　外の様子が知りたいんだ……」
+
+@@message{"faceFile":"","label":"黒服２","voiceFile":"","target":"message"}
+	「それは許可されていません」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_1_5_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0170.mp3","target":"message"}
+	「そうだったな……。無駄なことを聞いた」
+
+@@message{"target":"message"}
+	このホテルでの監禁生活は既に１ヶ月に及び――
+
+@@message{"target":"message"}
+	外部との接触が禁じられ、情報から完全に遮断された
+	幽閉で、ベルナルドはやつれるほどに痛めつけられて
+	いた。
+
+//;SE:テーブルの上に並ぶ料理
+@@se{"playCount":0,"ambient":false,"id":"shoki","volume":1,"file":"SE_Kitchen_0017.mp3"}
+@@sound{"volume":1,"file":"BGM_bad22.mp3"}
+@@message{"faceFile":"03_fa_bernardo_bad1_1_2_2_2_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0171.mp3","target":"message"}
+	「こんな痩せ男に、気を使わないでくれ。
+	　拳銃なんか向けられなくったって――
+	　俺はもう暴れたりしないし、出来っこないさ」
+
+@@message{"target":"message"}
+	自嘲気味に笑うそのベルナルドの声に、黒服も護衛も
+	無言のままだった。
+	ベルナルドは食欲のかけらもない目でテーブルを見る。
+
+@@soundfade{"volume":0,"target":"shoki"}
+@@message{"faceFile":"03_fa_bernardo_bad1_1_1_1_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0172.mp3","target":"message"}
+	「……こんなところに閉じ込められているうちに、正
+	　しい食欲というものを忘れてしまったよ。
+	　――どうせ食べられない、そのまま下げてくれ」
+
+@@message{"faceFile":"","label":"黒服２","voiceFile":"","target":"message"}
+	「またのちほど、器を下げに来ます」
+
+@@message{"target":"message"}
+	……１ヶ月のあいだ、繰り返された無意味な会話。
+	ベルナルドは大きく、無力のため息をつき――
+	……だが。
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_2_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0173.mp3","target":"message"}
+	「……そうだ、頼んでおいたアレは――」
+
+@@message{"target":"message"}
+	ベルナルドが、無理やり作ったような笑みをその顔に
+	浮かべてそう言うと……
+	黒服が、肩をすくめ、そして。
+
+//;↓協力者であることが他の護衛にバレないよう、内心ハラハラ
+@@message{"faceFile":"","label":"黒服２","voiceFile":"","target":"message"}
+	「……アレ…ですか、用意はしてありますが。
+	　君たち、頼む」
+
+//;SE:サンドイッチの紙袋ガサガサ
+
+@@se{"playCount":0,"ambient":false,"id":"gasa","volume":1,"file":"SE_Kitchen_0008.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"gasa"}
+	黒服は、ワゴンの下の段においてあった紙袋を……
+	油と、何かのシミで汚れていた紙袋をつまむようにし
+	て取り出し、それをワゴンの上でひらく。
+
+@@message{"target":"message"}
+	その袋の中に――
+	護衛の男たちが、汚いものでも見るような目を向ける。
+	びりびり破られたその紙袋の中からは……
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_2_2_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0174.mp3","target":"message"}
+	「……ああ。こいつはありがたい、本当に助かるよ」
+
+@@message{"target":"message"}
+	スタンドで売っているような、ケチャップとマスタード
+	まみれのホットドッグと山盛りのフライドポテト――
+	油染みだらけの新聞紙で包まれたそれらが、出てくる。
+
+@@message{"target":"message"}
+	護衛たちは、鼻を鳴らして問題ない、と告げる。
+	黒服は、自分の手が汚れないように気をつけながらそ
+	のジャンクフードのトレイをテーブルに運んだ。
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_1_1_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0175.mp3","target":"message"}
+	「……手間を掛けてすまないね。
+	　こんな生活を続けていると……ホテルの料理を見た
+	　だけで、胃が受け付けなくなってしまって」
+
+//;当時の５セントはだいたい現在の五百円くらい。２ドルは２万円くらい。の感じ。
+@@message{"faceFile":"03_fa_bernardo_bad1_1_2_2_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0176.mp3","target":"message"}
+	「……こういう屋台の５セントめしを、無性に食べた
+	　くなってしまうんだ、因果なもんだよ。
+	　そのルームサービスは２ドルはするだろうにね」
+
+@@message{"faceFile":"","label":"黒服２","voiceFile":"","target":"message"}
+	「栄養失調で倒れられても困りますので――
+	　１日に１回だけ、の条件を忘れないでください」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_2_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0177.mp3","target":"message"}
+	「そいつはありがたい。
+	　この俺を……ここに住まわせてる予算と命令を出し
+	　ているのが、どなたかは存じ上げないが……」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_2_5_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0178.mp3","target":"message"}
+	「お礼を言っておいてくれ。
+	　おかげで、この生まれも育ちも悪いナード野郎は
+	　餓死せずに済みそうです、とね」
+
+@@message{"target":"message"}
+	ベルナルドは疲れた声、くたびれた笑みで礼を言い。
+	だが、その目は護衛の背後にある空間――
+	開け放たれたドアと、廊下を渇望するように見ていた。
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_1_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0179.mp3","target":"message"}
+	「……何か、聞かされていないか君たち？
+	　俺はいつまでここに閉じ込められるんだ……？
+	　ほかの幹部たちは――あいつらは、どこだ？」
+
+@@message{"faceFile":"","label":"黒服２","voiceFile":"","target":"message"}
+	「……自分たちは何も知りませんし――
+	　何かに答えることは禁止されています」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_3_2_3_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0180.mp3","target":"message"}
+	「……たのむよ、このままだと気が狂ってしまいそうだ。
+	　ルキーノに、ジュリオ……イヴァンたちは――
+	　あいつらは無事なのか、どうしているんだ……？」
+
+//;言葉を選んでヒント。幹部たちには別の担当がいる。まだ生きてる
+@@message{"faceFile":"","label":"黒服２","voiceFile":"","target":"message"}
+	「私は……他の幹部の方々のことは存じ上げません。
+	　そちらは……担当が違います」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_1_2_0_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0181.mp3","target":"message"}
+	「……。そうか、すまないな」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_1_0_0_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0182.mp3","target":"message"}
+	「そうだ……君もこの街の、こちら側の人間なら名前
+	　くらい聞いたことがある、だろう……？
+	　――ラッキードッグ・ジャンカルロ……」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_3_0_3_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0183.mp3","target":"message"}
+	「ジャンが、彼がどうなったか……なあ……！？
+	　聞いていないか、知らないか？
+	　……たのむ、君たちの上司にかけあって――」
+
+@@message{"faceFile":"","label":"黒服２","voiceFile":"","target":"message"}
+	「……早く食事を済ませてください。
+	　あとで食器を回収します」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_1_5_2_3_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0184.mp3","target":"message"}
+	「……ファンクーロ……！！　……っ。
+	　ああ、すまなかった――
+	　無駄なことを聞いたようだったな」
+
+@@message{"target":"message"}
+	黒服と護衛は、もはや何も答えず――
+	ワゴンを押して、部屋を出てゆく。
+	こちら側からは開けられないドアが閉じられ……
+
+//;SE:閉まるドア　ロック
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":1,"file":"SE_Facilities_0013.mp3"}
+@@wait{"force":false,"time":1500}
+@@soundfade{"volume":0,"target":"door2"}
+@@se{"playCount":0,"ambient":false,"id":"lock2","volume":1,"file":"SE_Misc_0014.mp3"}
+	鋼鉄のロックが向こう側から掛けられる音が、響く。
+	その無機質で、残酷な音が消えて……
+
+@@soundfade{"volume":0,"target":"lock2"}
+@@message{"faceFile":"03_fa_bernardo_bad1_1_0_2_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0185.mp3","target":"message"}
+	「…………」
+
+@@soundfade{"volume":0,"time":1500}
+	ベルナルドは、閉じられたドアに手をついたまま、し
+	ばらく打ちひしがれたように動かず……
+	その彼の耳に、
+
+//;SE:転がってゆくワゴン　小さく
+
+@@message{"target":"message"}
+	ドアの向こう、廊下を転がってゆくワゴンの車輪の音
+	が小さくなってゆくのが聞こえ……そして、消えた。
+	……ベルナルドは、それから３０秒、待って――
+
+//;演技終了。疲れているけどいつものベルナルド
+@@message{"faceFile":"03_fa_bernardo_bad1_1_1_5_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0186.mp3","target":"message"}
+	「……よし――」
+
+@@sestop{}
+// →[divan04_03bernardo02:]
+// END

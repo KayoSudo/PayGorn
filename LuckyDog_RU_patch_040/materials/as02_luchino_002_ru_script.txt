@@ -1,0 +1,471 @@
+//シーンID[ as02_luchino_002 ]
+
+@@sound{"volume":1,"file":"BGM_08.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景　パーティー会場
+@@se{"playCount":0,"ambient":false,"id":"Glass01","volume":0.4,"file":"SE_Kitchen_0005.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Party_ZAW01","volume":0,"file":"SE_Ambient_0008.mp3"}
+@@soundfade{"time":1000,"volume":0.3,"target":"Party_ZAW01"}
+@@image{"file":"BG10_24_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3285.mp3","target":"message"}
+	«―― Ну что ж, тогда я ненадолго отойду～»
+
+@@soundfade{"time":250,"volume":0,"target":"Glass01"}
+@@message{"faceFile":"04_fa_luchino_2_1_2_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0497.mp3","target":"message"}
+	«Ах, ладно, до встречи»
+
+@@message{"target":"message"}
+	Когда подача блюд по курсу закончилась и
+	настало время непринуждённой беседы, я
+	начал обходить других гостей с
+
+@@message{"target":"message"}
+	разговорами.
+
+@@message{"target":"message"}
+	―― Нацепив на лицо выражение босса
+	CR:5.
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG10_24_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@message{"faceFile":"01_fa_gian_2_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3286.mp3","target":"message"}
+	«Добрый вечер, сэр. Спасибо за прошлый обед»
+
+@@message{"faceFile":"","label":"Вице-мэр","voiceFile":"","target":"message"}
+	«А, это же―― мистер дель Монте. Давно не
+	виделись. Как ваши дела?»
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3287.mp3","target":"message"}
+	«Благодаря вам, дела идут успешно――»
+
+@@message{"target":"message"}
+	Главного гостя, заместителя мэра города,
+	я обработал первым. Окружение мэра
+	Лоренца относится к нам довольно
+
+@@message{"target":"message"}
+	дружелюбно, так что напрягаться не
+	требовалось.
+
+@@message{"target":"message"}
+	Но в оживлённом зале всё ещё было полно
+	важных персон, отобранных устроителем:
+	члены городского совета, корпоративные
+
+@@message{"target":"message"}
+	руководители и прочие влиятельные люди
+	— целая куча.
+
+@@message{"target":"message"}
+	Вечер высшего общества, избранные гости.
+	Социальные связи в таких местах
+	оказывают большое влияние на экономику
+
+@@message{"target":"message"}
+	Дайвана.
+
+@@message{"target":"message"}
+	Я равномерно поддерживал знакомства и,
+	если получится, налаживал связи с новыми
+	лицами――.
+
+@@message{"target":"message"}
+	Советы Лукино и папаши, которые они
+	давали мне, едва начавшему ученичество
+	второго главы, различались по словам, но
+
+@@message{"target":"message"}
+	суть у них была одна. Я крепко запомнил
+	их.
+
+@@message{"faceFile":"","label":"Джентльмен 1","voiceFile":"","target":"message"}
+	«Простите, вы мистер дель Монте?»
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3288.mp3","target":"message"}
+	«Да, это я. А что такое?»
+
+@@message{"label":"Джентльмен 1","target":"message"}
+	«Ох, простите за внезапность. Я Онегл,
+	занимаюсь грузоперевозками. Рад
+	знакомству―― могу я поприветствовать
+
+@@message{"label":"Джентльмен 1","target":"message"}
+	вас?»
+
+@@message{"faceFile":"01_fa_gian_2_1_12_4_3_0_0.png","label":"Джан","voiceFile":"gian_3289.mp3","target":"message"}
+	«Рад знакомству, о вас я слышал. Вы близки с устроителем
+	сегодняшнего вечера, мистером Тейлором. Тогда и я поприветствую
+	вас»
+
+@@message{"faceFile":"","label":"Джентльмен 1","voiceFile":"","target":"message"}
+	«Благодарю вас――»
+
+//;　時間経過を示すトランジションなど
+
+@@soundfade{"time":500,"volume":0.05,"target":"Party_ZAW01"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"Party_ZAW02","volume":0,"file":"SE_Ambient_0005.mp3"}
+@@soundfade{"time":1000,"volume":0.15,"target":"Party_ZAW02"}
+@@image{"file":"BG10_24_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":500,"volume":0.3,"target":"Party_ZAW01"}
+@@message{"target":"message"}
+	После десятого человека мне уже
+	захотелось передохнуть.
+
+@@message{"target":"message"}
+	Полив сухое горло напитком, взятым с
+	подноса официанта,―― я глазами искал
+	Лукино…….
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG10_24_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_4_1_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3290.mp3","target":"message"}
+	«А»
+
+@@image{"file":"04_st_luchino_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Самый заметный из всех франт оказался за
+	моей спиной, на удивление близко.
+
+@@message{"target":"message"}
+	Сейчас он беседует с дородным
+	джентльменом.
+
+@@image{"file":"04_st_luchino_after_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_2_1_5_0_2_0_0_0.png","label":"Лукино","voiceFile":"luchino_0498.mp3","target":"message"}
+	«Понятно…… это, должно быть, тяжело»
+
+@@message{"label":"Член горсовета","target":"message"}
+	«В самом деле. Говорят, экономика
+	оживает, но общественные работы всё
+	ещё――»
+
+@@image{"file":"04_st_luchino_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_2_1_2_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0499.mp3","target":"message"}
+	«Так же, как и прежде, я слышал. Если хотите, мы можем помочь,
+	пожертвовав столько, сколько сможем»
+
+@@message{"faceFile":"","label":"Член горсовета","voiceFile":"","target":"message"}
+	«Ох, это было бы кстати――»
+
+@@message{"target":"message"}
+	Как всегда, умелое обхождение. Лукино
+	тоже старательно работает…….
+
+@@image{"file":"BG10_24_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Я как можно элегантнее осушил бокал.
+	Алкоголь просочился в слегка утомлённую
+	голову и придал сил.
+
+@@message{"target":"message"}
+	Прощай, сухой закон, добро пожаловать,
+	легальные ночные приёмы. Отмена сухого
+	закона в прошлом году сильно сдвинула
+
+@@message{"target":"message"}
+	нашу работу и деньги.
+
+@@message{"target":"message"}
+	Исчезли жалкие барыши от контрабандного
+	алкоголя, и организация обеднела―― но
+	мы, CR:5, на удивление оказались не в
+
+@@message{"target":"message"}
+	таком уж плохом положении.
+
+@@message{"target":"message"}
+	Прежде всего, благодаря
+	самоотверженности способных
+	руководителей смена наших дел прошла на
+
+@@message{"target":"message"}
+	редкость удачно.
+
+@@message{"target":"message"}
+	И то, что наши связи с влиятельными
+	людьми вовне были крепкими, — тоже
+	причина, почему организация избежала
+
+@@message{"target":"message"}
+	серьёзных ран.
+
+@@message{"target":"message"}
+	―― Итак, эта вечерняя вечеринка — тоже
+	очень важная работа босса, мне нужно
+	продолжать стараться.
+
+@@message{"faceFile":"01_fa_gian_1_1_0_0_1_0_0.png","label":"Джан","voiceFile":"gian_3291.mp3","target":"message"}
+	«…… Прошлый босс ведь сейчас в отпуске в Южной Америке»
+
+@@message{"target":"message"}
+	Из-за отсутствия папаши Алессандро мои и
+	Лукино разъезды по делам стали чаще, чем
+	обычно.
+
+@@message{"faceFile":"","label":"Джентльмен 2","voiceFile":"","target":"message"}
+	«Кхм, вы, если не ошибаюсь, из CR:5……?»
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3292.mp3","target":"message"}
+	«Ах…… а вы сами кто будете?»
+
+@@message{"faceFile":"","label":"Джентльмен 2","voiceFile":"","target":"message"}
+	«Джонс из строительной компании
+	„Сильвер“. Мы как-то оказались рядом в
+	очереди к причастию на мессе»
+
+@@message{"faceFile":"01_fa_gian_2_1_0_2_5_0_0.png","label":"Джан","voiceFile":"gian_3293.mp3","target":"message"}
+	«…… Ох, было дело»
+
+@@message{"target":"message"}
+	«Не помню такого……» — подумал я и
+	натянул деловую улыбку.
+	У-у-улыбку-усмешку.
+
+@@message{"label":"Джентльмен 2","target":"message"}
+	«Вы выглядели занято, поприветствовать не
+	вышло. А, не извиняйтесь. Так вот, о деле
+	с профсоюзом――»
+
+@@message{"faceFile":"01_fa_gian_2_1_3_0_6_0_0.png","label":"Джан","voiceFile":"gian_3294.mp3","target":"message"}
+	«С профсоюзом――?»
+
+@@message{"target":"message"}
+	Руководство профсоюзами — в основном
+	территория Бернардо. Услышав
+	подробности, я не пойму, да и решать
+
+@@message{"target":"message"}
+	что-то самолично здесь не могу――.
+
+@@se{"playCount":0,"ambient":false,"id":"LuStep1","volume":0.7,"file":"SE_Footstep_0059.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":750}
+@@soundfade{"time":500,"volume":0,"target":"LuStep1"}
+@@image{"file":"04_st_luchino_after_001.png","y":-14,"target":"image1","flipX":false,"x":500}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"04_fa_luchino_3_1_2_2_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0500.mp3","target":"message"}
+	«О, мистер Джонс! Добрый вечер. …… Вы беседуете с нашим капо?»
+
+@@message{"faceFile":"","label":"Джентльмен 2","voiceFile":"","target":"message"}
+	«А, мистер Грегоретти!»
+
+@@message{"faceFile":"04_fa_luchino_4_1_1_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0501.mp3","target":"message"}
+	«Здравствуйте. Я мимоходом услышал — что-то о профсоюзе?»
+
+@@message{"faceFile":"","label":"Джентльмен 2","voiceFile":"","target":"message"}
+	«Ах, я давно говорил вашему Ортолани, но
+	рабочие всё так же шумят――»
+
+@@message{"faceFile":"04_fa_luchino_4_1_1_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0502.mp3","target":"message"}
+	«Способы утихомирить их у нас есть самые разные――»
+
+@@message{"target":"message"}
+	Лукино, не меняя освежающей улыбки,
+	произнёс это, и Джонс уродливо скривил
+	лицо.
+
+@@message{"faceFile":"","label":"Джентльмен 2","voiceFile":"","target":"message"}
+	«―― Можно ли попросить побыстрее?»
+
+@@message{"target":"message"}
+	Лукино сделал вид, что задумался, и
+	демонстративно бросил взгляд на меня.
+
+@@image{"file":"04_st_luchino_after_002.png","y":-14,"target":"image1","flipX":false,"x":500}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_4_1_1_3_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0503.mp3","target":"message"}
+	«…… Босс? Можно?»
+
+@@message{"faceFile":"01_fa_gian_1_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3295.mp3","target":"message"}
+	«…… А, да»
+
+@@image{"file":"04_st_luchino_after_001.png","y":-14,"target":"image1","flipX":false,"x":500}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"target":"message"}
+	На вопрос со взглядом я, сам не понимая,
+	как можно наглее кивнул.
+
+@@message{"target":"message"}
+	Лукино вежливо кивнул, будто говоря:
+	понял.
+
+@@image{"file":"BG10_24_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	Потом, убедившись, что никто не смотрит в
+	нашу сторону―― он прикрыл рот ладонью и
+	приблизился к уху мужчины.
+
+//;声を潜めて
+@@message{"faceFile":"04_fa_luchino_5_1_4_0_3_0_0_0.png","label":"Лукино","voiceFile":"luchino_0504.mp3","target":"message"}
+	«Мы одолжим вам наших людей. Подробности сообщим по телефону
+	позже»
+
+@@se{"playCount":0,"ambient":false,"id":"Johns_Step","volume":0.75,"file":"SE_S182-02.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":750}
+@@soundfade{"time":1500,"volume":0,"target":"Johns_Step"}
+@@message{"target":"message"}
+	Джонс, получив желаемое, семеня как
+	пингвин, удалился…… а я с облегчением
+	выдохнул.
+
+@@sestop{"id":"Johns_Step"}
+@@image{"file":"04_st_luchino_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_4_1_0_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_3296.mp3","target":"message"}
+	«―― Лукино»
+
+@@message{"target":"message"}
+	Ах, неловко вышло, я…… Не сдержавшись,
+	я выдал радостный голос.
+
+@@message{"faceFile":"04_fa_luchino_2_1_2_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0505.mp3","target":"message"}
+	«Я наблюдал с самого начала…… Кажется, ты вполне серьёзно
+	работаешь. Капо»
+
+@@message{"faceFile":"01_fa_gian_2_1_12_4_6_0_0.png","label":"Джан","voiceFile":"gian_3297.mp3","target":"message"}
+	«Я и работаю, р-а-б-о-т-а-ю»
+
+@@image{"file":"04_st_luchino_after_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_2_1_5_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0506.mp3","target":"message"}
+	«Нм. Через 15 минут переезжаем в следующее место. Никого не
+	забыл поприветствовать?»
+
+@@message{"faceFile":"01_fa_gian_2_1_10_2_3_2_0.png","label":"Джан","voiceFile":"gian_3298.mp3","target":"message"}
+	«Ого, уже? Кажется, со всеми, с кем надо было встретиться, я
+	встретился…… но ещё немного обойду»
+
+@@image{"file":"04_st_luchino_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_4_1_2_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0507.mp3","target":"message"}
+	«Ах, ещё один рывок, держись»
+
+@@message{"faceFile":"01_fa_gian_1_1_7_5_0_0_0.png","label":"Джан","voiceFile":"gian_3299.mp3","target":"message"}
+	«Есть»
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf08_rotate01_clock.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG10_24_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Бродя по залу и убивая оставшееся время
+	лёгкой беседой, я―― время от времени
+	незаметно следил глазами за Лукино.
+
+@@message{"target":"message"}
+	Лукино, который с тех пор, как я решил
+	стать капо, неизменно поддерживал меня
+	рядом. Второй по старшинству кадр CR:5,
+
+@@message{"target":"message"}
+	лучший франт.
+
+@@message{"target":"message"}
+	Взглянув на его надёжную широкую спину,
+	мне становилось легче. Как всегда, с
+	давних времён.
+
+@@soundfade{"volume":0,"time":1500}
+	Одновременно…… маленькое сомнение
+	тихо поднималось.
+
+@@soundfade{"time":500,"volume":0.1,"target":"Party_ZAW01"}
+@@soundfade{"time":500,"volume":0.2,"target":"Party_ZAW02"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	А правильно ли это……? ―― Это сомнение
+	тоже, как всегда, с давних времён.
+
+@@message{"faceFile":"01_fa_gian_1_1_3_3_2_0_0.png","label":"Джан","voiceFile":"gian_3300.mp3","target":"message"}
+	«Лукино Грегоретти……»
+
+@@message{"target":"message"}
+	Бессознательно я назвал имя Лукино тихим
+	голосом, которого никто бы не услышал.
+
+@@soundfade{"time":500,"volume":0.05,"target":"Party_ZAW01"}
+@@soundfade{"time":500,"volume":0.05,"target":"Party_ZAW02"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"04_st_luchino_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//▼モノクロ処理
+//　WhiteOutとWhiteOut_REVには同一のマトリクスを書くこと
+@@effect{"wait":true,"patterns":[{"params":{"matrix":[1.2,0,0,0,0,0,1.2,0,0,0,0,0,1.2,0,0,0,0,0,1,0]},"easeType":"easeInOut","time":50,"pattern":"colorMatrix","ease":"Circular"}],"id":"UC_WhiteOut","motionBlur":false,"loop":false,"target":"image1"}
+//
+@@image{"file":"eraser.png","flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf05_circle02.png"}
+@@message{"target":"message"}
+	Тело, которым мужчина мог бы
+	восхищаться. Его облегает наряд высшего
+	класса. Мелочи — всё подобрано со вкусом
+
+@@message{"target":"message"}
+	Лукино, одни первоклассные вещи.
+
+@@message{"target":"message"}
+	Прежде всего Лукино привлекателен
+	манерами и выражением лица. Голос тоже
+	хорош. Рабочие способности доказывает его
+
+@@message{"target":"message"}
+	положение. Правда сверкающий, лучший,
+	франт――.
+
+@@message{"target":"message"}
+	Ты — при том, что я твой босс…… и твой
+	любовник…… Это правильно……?
+
+@@message{"target":"message"}
+	С таким сверкающим тобой ведь могло бы
+	быть……. Другой образ жизни и лучшая
+	жизнь у тебя, наверное, есть, я думал…….
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"pattern":"colorMatrix","time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]}}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@message{"target":"message"}
+	Думая о следующем вечернем приёме―― я
+	дольше обычного смаковал это
+	сомнение――.
+
+@@soundfade{"time":500,"volume":0.35,"target":"Party_ZAW01"}
+@@soundfade{"time":500,"volume":0.35,"target":"Party_ZAW02"}
+@@image{"file":"BG10_24_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_1_1_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_3301.mp3","target":"message"}
+	«…… Так, уже почти время……»
+
+@@message{"target":"message"}
+	Осушив бокал, я смыл мутные чувства в
+	живот и―― направился к устроителю
+	попрощаться.
+
+@@layervisible{"visible":false,"id":"message"}
+//;場面転換
+// →[as02_luchino_003:]
+@@soundfade{"volume":0,"time":1000}
+@@soundfade{"time":1000,"volume":0,"target":"Party_ZAW01"}
+@@soundfade{"time":1000,"volume":0,"target":"Party_ZAW02"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+// END

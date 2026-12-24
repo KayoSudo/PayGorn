@@ -1,0 +1,357 @@
+//シーンID[ divan02_01rockfort10 ]
+
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;別カメラ演出　四人組のシーンへ
+//;背景:デイバン/ロックフォート港（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+//;ジャンたちとは別の場所
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_0_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0033.mp3","target":"message"}
+	「な……！　なんだ、あいつらはよぉ……。
+	　信じらんねえ、アタマおかしいよ！
+	　ムチャクチャだ……！」
+
+@@message{"target":"message"}
+	突然、デイバンに、ロックフォート港に現れて。
+	もはや日常の光景になっていたヤクザの横暴、それを
+	暴力で――しかも無残な死で、踏み潰した男たち。
+
+@@message{"target":"message"}
+	その二人の男の、何の躊躇もない死の暴力。
+	そして、狂気としか思えない演説。
+	それに曝された男たちは、
+
+//;↓ランドルフォはまだドン引きしてます
+@@message{"faceFile":"10_fa_randy_bad1_0_5_2_0_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0034.mp3","target":"message"}
+	「……あいつら、名乗りを上げやがった！
+	　あんなン、すぐにぶっ殺されちまう――
+	　手下なんて集まるわけねえよ……！」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_6_0_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0035.mp3","target":"message"}
+	「あの野郎――ジャンカルロ、て、あれ……？
+	　なんだ？
+	　なんか、聞いたよう、な……」
+
+//;↓リッカルドは半分ヤケ、少し迷いつつ
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_0_1_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0041.mp3","target":"message"}
+	「ああ……たしかに、ムチャクチャだ――
+	　だが……あいつら、やったんだ。
+	　俺たちがビビって下向いてるあいだに……」
+
+//;↓ヴァルターはテンションアップ　１発でやられた
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0043.mp3","target":"message"}
+	「無茶苦茶だね……ランディの言うとおりだ……。
+	　アタマがおかしいよ、あんな――
+	　あんなにあっさり人を殺して……野良犬みたいに」
+
+//;↓だんだんテンション上って早口め、震え……
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0044.mp3","target":"message"}
+	「しかも殺した相手、あれ、シカゴの大物だ――
+	　僕、見たことがある。
+	　あいつ、アウトランダー系列のマフィアのボスだ」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_3_0_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0045.mp3","target":"message"}
+	「あの二人はそれを……
+	　それを、ドブネズミみたいに叩き潰したんだ……！」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_0_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0036.mp3","target":"message"}
+	「やべえなあ……しばらくこの辺りは近づかねえほう
+	　がいいんじゃねえか？　とばっちり食らうかも――
+	　……。おい、ヴァルター、おい……？」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_0_0_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0046.mp3","target":"message"}
+	「あの二人――
+	　仲間を集めてた……でかいことをやる気だ……！」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0037.mp3","target":"message"}
+	「ちょ……おま、まさか――おい、冗談じゃねえぞ！？」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_1_1_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0042.mp3","target":"message"}
+	「……あいつら、本当に――本気なのか？
+	　稼がせてやる、といっていたが……
+	　あいつに付いて行けば、カネになる……のか」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0038.mp3","target":"message"}
+	「お……おい、おい！？　旦那、あんたまで！
+	　ちょっと、落ち着けアタマ冷やせ！
+	　あんな無茶苦茶に乗っかってどうする？」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_6_0_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0039.mp3","target":"message"}
+	「それこそオシマイだぜ、地獄行きだ！
+	　シカゴのヤツらに、その日のうちになぶり殺しだよ！
+	　カネどころじゃねえ！」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_2_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0040.mp3","target":"message"}
+	「それに――俺たち、曲がりなりにも、さあ。
+	　……組から、ＣＲ：５の下でゼニもらってたろうが？
+	　あいつらについていくってことは――」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_7_1_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0041.mp3","target":"message"}
+	「マフィアの掟に逆らって、ツバ吐くのと同じだぜ？
+	　シカゴやＮＹのマフィアどころか、ＣＲ：５にも
+	　追われて、殺されちまう……」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0047.mp3","target":"message"}
+	「そのＣＲ：５は……
+	　今月に入って、仕事の連絡どころかお金もくれてない。
+	　しかも街の騒動を放置してるのに、税金だけ集めて……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_0_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0043.mp3","target":"message"}
+	「俺たちは、誰もＣＲ：５の刺青をもらってないだろ？
+	　組は、そんな俺らを使って稼いで――放り出した。
+	　俺たちはもう、捨てられたんだ」
+
+//;ロレッタ:リッカルドの妻の名前？
+//娘はベアトリクス
+//後で確認
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_5_1_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0044.mp3","target":"message"}
+	「……俺は――ＣＲ：５と心中なんて、ゴメンだ……！
+	　俺は、家内と娘のために稼がなきゃならん。
+	　ロレッタが口紅塗って夜の通りに立つなんて――」
+
+//;朴念仁大爆発
+@@message{"faceFile":"08_fa_riccardo_bad1_0_6_3_1_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0045.mp3","target":"message"}
+	「死んだってゴメンだ……！！
+	　なにが！　コーサ・ノストラだ、オメルタだ！
+	　糞食らえだ……！　ふざけやがって……！」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_0_0_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0042.mp3","target":"message"}
+	「おい……。おいって、おい……。
+	　ちょっと冷静になろうや、な、な……？」
+
+@@message{"target":"message"}
+	ひとり、うろたえているその男の横で――
+	いままで、地面に貼った影か何かのようだった男が、
+	猫背の身体をぬるり、伸ばし。
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_1_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0043.mp3","target":"message"}
+	「テシカガ……。なあ、お前からも――」
+
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"09_st_teshikaga_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;↓別の意味でジャンさんの黒さに陶酔　もうアウト
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0029.mp3","target":"message"}
+	「……すごい、あんなひとは初めて見た――」
+
+//;クンネ・ウェンカムイ:黒い悪神
+//;シランパカムイ:森の神（人間の守護神的な）
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_2_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0030.mp3","target":"message"}
+	「龍脈が人の形をしているようだ……。
+	　あれはクンネ・ウェンカムイ――いや……
+	　金色のシランパカムイなのか……」
+
+@@sound{"volume":1,"file":"BGM_17.mp3"}
+@@image{"file":"09_st_teshikaga_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_1_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0031.mp3","target":"message"}
+	「素晴らしい――
+	　世界の果ての、アメリカの海まで来たかいがあった。
+	　やっと自分は死ぬ準備ができる……！　ああ――」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_5_0_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0032.mp3","target":"message"}
+	「……救いを語ったものは、みな、死んだ。
+	　……救いは、もう来ない。
+	　それなのに、世界はまだ終わらない――」
+
+//;↓ここから高揚した朗読風で
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_3_1_2_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0033.mp3","target":"message"}
+	「しかし！　我々は往かねばならぬ、死なねばならぬ！
+	　たとえ！　この世界が全て芝居で！　その背景の裏も！
+	　それが！　継ぎはぎだらけの書き割りだとしても――」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_0_3_0_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0044.mp3","target":"message"}
+	「……なにいってんだおまえ――」
+
+@@message{"target":"message"}
+	陶然に語り終えた、その黒い、猫背の東洋人は――
+	その身を起こし、揺らし。
+	そして紐でくくった電話帳の束を担いで、歩き出す。
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0034.mp3","target":"message"}
+	「――自分は行きますよ。
+	　皆さん、お世話になりました。ありがとう」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0045.mp3","target":"message"}
+	「行くって……おい！
+	　ちょ……アタマおかしいよ、この苦力野郎……！
+	　待てって、死ぬ気かよ――」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0035.mp3","target":"message"}
+	「ええ、そうですよ。
+	　さっき言ったじゃあないですか」
+
+@@se{"playCount":0,"ambient":true,"id":"teStep1","volume":1,"file":"SE_S181-36.mp3"}
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":2500,"volume":0,"target":"teStep1"}
+	その東洋人はにこやかに、そう言うと。
+	あの破天荒な二人の男が行ってしまった方向へ、
+	何かに惹かれるようにして歩き出した。
+
+@@message{"target":"message"}
+	その男の姿に、これは惹かれるというよりも――
+	何かの力で現実に引かれるようにして、事務員風の
+	青年も立ち上がった。
+
+@@soundfade{"time":500,"volume":0,"target":"teStep1"}
+@@se{"playCount":0,"ambient":false,"id":"tatsu1","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"07_st_walther_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":8,"type":"star","time":250,"x":8}
+@@soundfade{"time":500,"volume":0,"target":"tatsu1"}
+@@message{"faceFile":"07_fa_walther_bad1_0_5_0_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0048.mp3","target":"message"}
+	「まってくれ……！　テシカガ、待って……！
+	　僕も――行くよ！」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_0_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0046.mp3","target":"message"}
+	「な……！？　ヴァルター、お前まで？」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_3_2_2_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0049.mp3","target":"message"}
+	「決めた、僕は……行くんだ！　もう、嫌なんだ！」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_6_6_2_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0050.mp3","target":"message"}
+	「もう……嫌なものから目をそらしたまま――
+	　弱いまんまで惨めに生きていくくらいなら……！」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_5_0_2_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0051.mp3","target":"message"}
+	「いっそ死んだほうが、マシだ……！
+	　あの二人に殺されたっていい――
+	　もう、うずくまって地面を見ているのは嫌だ……」
+
+@@se{"playCount":0,"ambient":true,"id":"walStep1","volume":1,"file":"SE_S181-36.mp3"}
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":2500,"volume":0,"target":"walStep1"}
+	最初はよろめくようだった、青年の足。
+	それは、青年が呻くような、祈りのような声を絞り出
+	すあいだに――力強く、その身体を前に進みだす。
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0047.mp3","target":"message"}
+	「ちょ……アタマ冷やせ、おまえ学あんだろ！？
+	　おいおい、リッカの旦那ぁ。
+	　あのバカどもになんとか……」
+
+@@se{"playCount":0,"ambient":false,"id":"tatsu2","volume":1,"file":"SE_LF_0009.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"walStep1"}
+@@image{"file":"08_st_riccardo_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"tatsu2"}
+	だが――
+	大きな岩か、打ち捨てられた大樽か何かのようだった
+	ジャンパー姿の屈強な男が……ぐらり、動いた。
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0046.mp3","target":"message"}
+	「なあ、ランディ。ランドルフォ・メイスフィールド。
+	　……いま、俺は――俺らは。
+	　どんな臭いがしている？　わかるか」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_0_3_0_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0048.mp3","target":"message"}
+	「は……？　ニオイって。あんた、なに――」
+
+@@image{"file":"08_st_riccardo_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_4_2_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0047.mp3","target":"message"}
+	「……乾いて、腐った小便の臭い。
+	　……服の内側に溜まった、古い垢と汗の臭い。
+	　貧乏の臭い、負けた男の臭い。だ――」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_6_0_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0048.mp3","target":"message"}
+	「――俺も、行く。
+	　もうこんな……貧乏の臭いの中で頭を垂れて毎日を
+	　ごまかすのは、まっぴらだ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_6_1_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0049.mp3","target":"message"}
+	「あいつらが本当に稼がせてくれるっていうのなら。
+	　……このデイバンをシャブっている糞虫どもを、ダ
+	　ニどもを本当に踏み潰せるのなら――」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0050.mp3","target":"message"}
+	「俺はあいつらの下につく」
+
+@@se{"playCount":0,"ambient":true,"id":"ricStep1","volume":1,"file":"SE_S181-36.mp3"}
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":2500,"volume":0,"target":"ricStep1"}
+@@wait{"force":false,"time":500}
+@@image{"file":"10_st_randy_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0049.mp3","target":"message"}
+	「あ、あんたまで……
+	　どう、しちまったんだよおおお……？」
+
+@@message{"target":"message"}
+	男の大きな靴が、ストーブのように大きな革靴が港の
+	泥とゴミを踏み砕きながら、進んでゆく。
+	男たちが三人、バラバラに、だが……
+
+@@soundfade{"time":500,"volume":0,"target":"ricStep1"}
+@@image{"file":"10_st_randy_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"10_fa_randy_bad1_0_5_2_1_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0050.mp3","target":"message"}
+	「待てよ……おい、待って……くれってば！」
+
+@@message{"target":"message"}
+	同じ方向に、雑踏をかき分け進んでゆく。
+	――そっちは、半ば廃屋と化した倉庫や朽ちた箱が積
+	まれている港の吹き溜まり。そして……
+
+@@message{"target":"message"}
+	あの二人が、消えていった方向。三人は、進んでゆく。
+	そして。
+	ひとり、残されてしまった四人のうちの、ひとりは。
+
+@@image{"file":"10_st_randy_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;地理的要因（実際行き止まり）と将来の展望（おそらく行き止まり、っていうか死ぬ）が重なる
+@@message{"faceFile":"10_fa_randy_bad1_0_6_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0051.mp3","target":"message"}
+	「おい……！　そっち行っても道じゃねえぞ！？
+	　行き止まりじゃねえか、ゴミ捨て場だ――」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_7_0_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0052.mp3","target":"message"}
+	「おい、って……。
+	　――……。
+	　……ああ！　ファック！」
+
+//;SE:後を追うランドルフォの足音
+@@se{"playCount":0,"ambient":true,"id":"ranStep1","volume":1,"file":"SE_S181-43.mp3"}
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":2500,"volume":0,"target":"ranStep1"}
+@@message{"faceFile":"10_fa_randy_bad1_0_6_0_2_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0053.mp3","target":"message"}
+	「しょうがねえな、あの文無しどもはよ……！
+	　あんなチンピラの言うことにホイホイ騙されて――
+	　……稼げるわけ、ねえじゃねえか！　無駄死にだ！」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_7_2_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0054.mp3","target":"message"}
+	「マフィアどもに刃向かえるわけ、ねえんだ……！
+	　……ああ、くそ！
+	　世話が焼ける、ファック、あのバカども――」
+
+@@soundfade{"time":500,"volume":0,"target":"ranStep1"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@message{"target":"message"}
+	最後まで、その場で迷っていた男は。
+	ひとり遅れて、だが先に行った三人を見失わないよう
+	に焦った足取りで泥と塵埃と、雑踏の中を走っていった。
+
+// →[divan02_02town01:]
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":1000}
+@@soundfade{"volume":0,"time":1500}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":2000}
+@@sestop{}
+// END

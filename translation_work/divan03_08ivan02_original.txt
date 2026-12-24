@@ -1,0 +1,309 @@
+//シーンID[ divan03_08ivan02 ]
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+@@image{"file":"BG03_50_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+//se{"playCount":0,"ambient":true,"id":"GianStep","volume":0.6,"file":"SE_Footstep_0033_mild1.mp3"}
+//se{"playCount":0,"ambient":true,"id":"BakStep","volume":0.6,"file":"SE_Footstep_0033_mild2.mp3"}
+	街灯は、路地の十字路にしかない暗い道だ。
+	そのくせ建物は、アパートと雑居ビルがびっしり並ぶ
+	ように建っているせいで……物陰は、ほとんどない。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_3_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1239.mp3","target":"message"}
+	「ホウ。アジトにするにはいい場所だ。
+	　見張り１匹おかれるだけで、そうアッサリとは
+	　近づけねえな、こりゃ」
+
+@@message{"target":"message"}
+	……イヴァンの野郎、抜け目がねえ。
+	俺は、建物が路地に落としている小さな黒い影の間を
+	ぬって、バクシーを連れ進み……
+
+//soundfade{"time":500,"volume":0,"target":"GianStep"}
+//soundfade{"time":500,"volume":0,"target":"BakStep"}
+	そして。足を止める。
+
+//;演出？　路地に停まっているメルセデス
+
+@@message{"target":"message"}
+	俺たちの前には――
+	１ブロック向こう、５０ヤードほど先の暗闇の中で、
+	そこだけ光が当たっているような白い影が、あった。
+
+@@message{"target":"message"}
+	……。
+	あれが、白いメルセデスってやつ――……か？
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1240.mp3","target":"message"}
+	「オイオイオイ、グローサーじゃねえかオイ……
+	　どうなってんだマカロニ組合はよォ」
+
+//;刑務所で観察済み
+@@message{"faceFile":"02_fa_baxy_bad2_1_4_1_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1241.mp3","target":"message"}
+	「んで。あれが、イヴァン、だったっけ。
+	　……あのヤンチャ坊主のクルマだってか？
+	　この街のヤクザはどんだけー、カネ持ってんのー」
+
+@@message{"target":"message"}
+	たしかに……
+	車のことはほとんどわからない俺でも、とんでもない
+	高級車だというのは、見るだけでわかる。
+
+@@message{"target":"message"}
+	同じ路地に停められている、他のセダンと比べるとテ
+	リアと、シェパードくらい大きさが違う。
+	そして……なにか、中身が詰まっていそうなオーラ。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1810.mp3","target":"message"}
+	「ランドルフォの言ってたのは、アレで合ってそうか？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_0_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1242.mp3","target":"message"}
+	「ああ、そうだろうよ。
+	　あんなクルマがホイホイそこらにいてたまるかよ。
+	　ホントなら王様とか大統領が乗る車だじぇ」
+
+@@message{"target":"message"}
+	……そうか。
+	――あれが……
+	あれが、あいつの大事な車。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1243.mp3","target":"message"}
+	「しっかしよぅ。あのヒモ野郎が言ってたべ。
+	　あの車に乗ってたのは知らねえヤクザだって。
+	　――イヴァンって野郎は、てめえのお宝を……」
+
+@@message{"target":"message"}
+	バクシーがそこまで言ったときだった。
+	……俺たちの前方、あの白い車の向こうから。
+
+//;SE:セダン、トラックの車列が接近　遠くから
+@@se{"playCount":0,"ambient":false,"id":"car","volume":0.2,"file":"SE_Vehicle_0036.mp3"}
+@@soundfade{"time":1000,"volume":0.5,"target":"car"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf05_circle01.png"}
+@@image{"file":"BG03_50_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1244.mp3","target":"message"}
+	「っと、お。……追加のお客さんだ」
+
+@@message{"target":"message"}
+	俺とバクシーは、建物の足元にある小さな闇に潜み、
+	向こうから接近してくるトラックと、数台のセダンの
+	車列を注視する。
+
+@@soundfade{"time":1000,"volume":0,"target":"car"}
+	やがてそのトラックはガクリ、動きを止め――
+
+@@message{"target":"message"}
+	正面に白い車が停められた倉庫の斜め向かい、少し離
+	れた場所に停車。引き連れたセダンもそこに並ぶ。
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"open","volume":0.4,"file":"SE_Vehicle_0022.mp3"}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"open2","volume":0.4,"file":"SE_Vehicle_0021.mp3"}
+@@wait{"force":false,"time":2000}
+@@soundfade{"volume":0,"target":"open2"}
+@@soundfade{"volume":0,"target":"open"}
+@@se{"playCount":0,"ambient":false,"id":"closed","volume":0.4,"file":"SE_Vehicle_0024.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"closed2","volume":0.4,"file":"SE_Vehicle_0023.mp3"}
+@@wait{"force":false,"time":2000}
+@@soundfade{"volume":0,"target":"closed2"}
+@@soundfade{"volume":0,"target":"closed"}
+//;SE:車のドア　複数　遠め
+
+@@message{"target":"message"}
+	その車列からは……
+	暗闇の中、大柄な男たちの影が。どう見てもチンピラ
+	の風貌の野郎、そしてスーツ姿の男たちが降り……
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_4_3_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1245.mp3","target":"message"}
+	「……まずったな。ちっと多すぎンぜ」
+
+//;SE:シャッターの音　遠く
+
+@@message{"target":"message"}
+	車を降りた男たちは――
+
+@@message{"target":"message"}
+	ランドルフォの言っていたとおりだった。
+	アジトに使っている倉庫ではなく、並んで建っている
+	廃屋のような雑貨店の並び、その路地に入ると……
+
+@@message{"target":"message"}
+	そこで、勝手口が開けられ、男たちがドカドカと店の
+	中に進む音が、そしてドアの閉じられる音がここまで
+	聞こえてきた。
+
+@@message{"target":"message"}
+	そして、そのあとには……
+	真っ白なメルセデスと、トラックが１台。他にも
+	見たことのないセダンが３台。路上に停められ…
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_2_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1246.mp3","target":"message"}
+	「……見張りは。２匹か」
+
+@@message{"target":"message"}
+	メルセデスの横に立っている、ギャングだということ
+	を隠そうともしていない格好の野郎は……
+	手にポンプ式のショットガンを持って、見張っている。
+
+@@message{"target":"message"}
+	もう一人は……
+	トラックの運転席に残っている。
+	そいつの吸うタバコの火が、ポッと赤くふくらんでいた。
+
+@@message{"target":"message"}
+	……面倒だな。
+
+@@message{"target":"message"}
+	トラックの背後に回り込むにしても……
+	この街区、ブロックをぐるっと遠回りする必要がある。
+	そうやっても、もう一人の見張りには見つかる――
+
+@@message{"target":"message"}
+	小さく舌打ちした俺、その肩を。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1247.mp3","target":"message"}
+	「いいこと思いついた。エロ抜きで」
+
+@@message{"target":"message"}
+	バクシーの手が小さく、チョイとつついて俺の注意を
+	上に――真っ暗な建物と、夜空の方へと向けさせた。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1248.mp3","target":"message"}
+	「土地が高いデイバン、様サマだぜえ。
+	　――建物どうしがヒヨコみたいにくっつき合って立っ
+	　ていやがる。こんなン、屋根に乗っちまえば」
+
+@@message{"target":"message"}
+	……そうか。
+	俺は真っ暗な空と、それよりも黒い建物影を見。
+	小さく口笛を吹いて、バクシーの方にうなずいた。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1811.mp3","target":"message"}
+	「冴えてるな。頼むからずっとエロ抜きでいろ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_7_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1249.mp3","target":"message"}
+	「そいつは無理」
+
+@@message{"target":"message"}
+	バクシーは低く、笑うように言うと――
+
+//;SE:バクシーダッシュ
+
+@@se{"playCount":0,"ambient":false,"id":"dash","volume":1,"file":"SE_S181-22.mp3"}
+	建物の落とす陰の中を走って、街路を走り抜ける。
+	そして、車列が停まっている倉庫のあるブロックの建
+	物にへばりつくと……そこで、ガッと腰を落とす。
+
+@@soundfade{"time":500,"volume":0,"target":"dash"}
+@@message{"faceFile":"01_fa_gian_bad1_0_6_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1812.mp3","target":"message"}
+	「……おう！」
+
+//;SE:ジャンダッシュ
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep2","volume":1,"file":"SE_S181-18.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+	俺も小さく吠え――走る。
+	見張りに見つからないよう、建物の陰を走って。
+	そして、バクシーに体当たりするように、走って――
+
+@@message{"target":"message"}
+	中腰になって、両手の指を組んで土台にしているバク
+	シーの手に、東洋のブッダの像のようなその手に俺は
+	足をかけ、上に跳ねる。
+
+@@soundfade{"time":1000,"volume":0,"target":"GianStep2"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_1_1_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1250.mp3","target":"message"}
+	「……そぉい！」
+
+@@soundfade{"volume":0,"time":500}
+	バクシーが低く、気合を入れると――
+
+//;演出　上方向
+
+@@se{"playCount":0,"ambient":false,"id":"jump","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@screeneffect{"y":16,"type":"star","time":250,"x":16}
+	こえええ！！
+
+@@soundfade{"time":500,"volume":0,"target":"jump"}
+	俺の身体は、ぶわっ！！と。
+	夜空に打ち上げられ、２階建ての屋根まで翔んだ。
+	猛烈な上方向への加速で、タマがヒュンと縮む。
+
+//;SE:着地　コンクリの屋根
+@@se{"playCount":0,"ambient":false,"id":"shuta","volume":1,"file":"SE_B3_13452_a.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1813.mp3","target":"message"}
+	「っ、しゃア。……バクシー！」
+
+@@soundfade{"volume":0,"target":"shuta"}
+@@message{"target":"message"}
+	俺は、下の方にいるバクシーの方へ、手を。
+	――だが。あの馬鹿野郎はそれより早く。
+
+//;SE:バクシーダッシュ
+
+@@se{"playCount":0,"ambient":false,"id":"ippo","volume":1,"file":"SE_S181-18.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"ippo"}
+	俺の取り付いた建物と、逆方向、街路の向こうのビル
+	の壁へと突っ走ったバクシーは――
+	ダッ、とその壁を蹴って、垂直の壁を数歩、走り……
+
+@@soundfade{"time":250,"volume":0,"target":"ippo"}
+//;SE:建物の壁を蹴る　三角飛び
+@@se{"playCount":0,"ambient":false,"id":"jump2","volume":1,"file":"SE_LF_0015.mp3"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_8_1_1_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1251.mp3","target":"message"}
+	「ヌん……！」
+
+@@soundfade{"time":500,"volume":0,"target":"jump2"}
+	重力を脚力でねじ伏せたバクシーは、駆け上った壁を
+	大きく蹴ると――
+	その反動で、そのまま俺のいる場所まで、
+
+//;SE:バクシー着地
+//;背景:空（夜）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":false,"id":"shuta2","volume":0.6,"file":"SE_B3_13451_a.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@message{"faceFile":"01_fa_gian_bad1_0_3_2_0_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1814.mp3","target":"message"}
+	「ッ、うわ……！」
+
+@@soundfade{"volume":0,"target":"shuta2"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_7_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1252.mp3","target":"message"}
+	「おまたせ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_4_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1815.mp3","target":"message"}
+	「……どーいう体力だよ、マンガじゃねーんだから」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1253.mp3","target":"message"}
+	「これくらいオナニー前のチョロっとカウパーだぜ。
+	　――前はビルの４階くらいまでコレで登った」
+
+@@message{"target":"message"}
+	俺はバクシーに手を振り、その場でじわっと、身を
+	伏せる。
+	……誰にも、気づかれていない――はずだ。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1816.mp3","target":"message"}
+	「……。あの倉庫、だな。
+	　真下の白い車が、いい目印だぜ。
+	　――行くぞ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_2_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1254.mp3","target":"message"}
+	「屋根歩くときは、カド、踏んで歩けよ。
+	　平たいトコはいきなりズッポ抜けたりすっからな」
+
+@@message{"target":"message"}
+	俺はバクシーの忠告を背に、建物の屋根が連なる稜線
+	を進む。
+	身を伏せ、夜空にまぎれて……あの白い影を目印に。
+
+@@sestop{}
+// →[divan03_08ivan03:]
+
+// END

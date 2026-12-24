@@ -1,0 +1,96 @@
+//シーンID[ divan03_09utopia05 ]
+
+@@image{"y":-14,"flipX":false,"file":"BG03_07_03.png","target":"back"}
+@@image{"y":-14,"flipX":false,"file":"08_st_riccardo_001_paint.png","target":"image1","x":250}
+@@image{"y":-14,"flipX":false,"file":"07_st_walther_001_paint.png","target":"image4","x":530}
+@@image{"y":-14,"flipX":false,"file":"09_st_teshikaga_001_paint.png","target":"image2","x":1060}
+@@image{"y":-14,"flipX":false,"file":"10_st_randy_002_paint.png","target":"image3","x":800}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;背景:デイバン/ロックフォート港/アジト・ユートピア（初期状態、夜、照明）
+//;時間経過
+@@image{"y":-14,"flipX":false,"file":"BG00_01_black.png","target":"back"}
+@@alphamask{"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png","duration":750,"reverse":false}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"flipX":false,"file":"BG03_07_03.png","target":"back"}
+@@image{"y":-14,"flipX":false,"file":"08_st_riccardo_001_paint.png","target":"image1","x":250}
+@@image{"y":-14,"flipX":false,"file":"07_st_walther_001_paint.png","target":"image4","x":530}
+@@image{"y":-14,"flipX":false,"file":"09_st_teshikaga_001_paint.png","target":"image2","x":1060}
+@@image{"y":-14,"flipX":false,"file":"10_st_randy_002_paint.png","target":"image3","x":800}
+@@alphamask{"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png","duration":750,"reverse":false}
+@@message{"voiceFile":"gian_1930.mp3","label":"ジャン","target":"message","faceFile":"01_fa_gian_bad1_0_1_3_4_0_0_0_0_0.png"}
+	「各自、首尾は上々ってことか。
+	　――なかなか優秀でよろしい」
+
+@@message{"voiceFile":"gian_1931.mp3","label":"ジャン","target":"message","faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png"}
+	「おっしゃ。
+	　じゃあ……兵隊が集まり次第、おっぱじめる。
+	　おっさん、武器の手配はさっき話したように頼む」
+
+@@message{"voiceFile":"gian_1932.mp3","label":"ジャン","target":"message","faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png"}
+	「ヴァルター、兵隊たちを集めて管理する場所――
+	　ここみたいな倉庫や廃屋の手配を急いでくれ。
+	　場所も兵隊も、いざとなったら使い捨てだからな」
+
+@@message{"voiceFile":"teshikaga_0197.mp3","label":"テシカガ","target":"message","faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_1_0.png"}
+	「そのための自分たち。
+	　そのための、細胞システムですからね」
+
+@@message{"voiceFile":"walther_0240.mp3","label":"ヴァルター","target":"message","faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png"}
+	「……了解です」
+
+@@message{"voiceFile":"teshikaga_0198.mp3","label":"テシカガ","target":"message","faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_1_0.png"}
+	「……ええと。じゃあ。
+	　ニシパたちは、ここでゆっくりお休みください。
+	　自分達は、この周りの見回りしてから――」
+
+@@message{"voiceFile":"teshikaga_0199.mp3","label":"テシカガ","target":"message","faceFile":"09_fa_teshikaga_bad1_0_5_0_0_0_0_0_0_1_0.png"}
+	「朝市が開くまでねばって、食い物とかいろいろと仕
+	　入れてきます。
+	　……たぶん、襲撃の危険はないかと。今夜は……」
+
+@@message{"voiceFile":"gian_1933.mp3","label":"ジャン","target":"message","faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png"}
+	「おう、おつかれ。
+	　……って、オマエラもちゃんとどこかで寝ろよ。
+	　というか、ベッド仕入れてこい、人数分」
+
+@@message{"voiceFile":"walther_0241.mp3","label":"ヴァルター","target":"message","faceFile":"07_fa_walther_bad1_0_2_0_0_0_0_0.png"}
+	「ありがとうございます、手配しておきます」
+
+@@message{"voiceFile":"riccardo_0194.mp3","label":"リッカルド","target":"message","faceFile":"08_fa_riccardo_bad1_0_3_0_0_1_0_0_0.png"}
+	「では、失礼を――」
+
+@@message{"voiceFile":"walther_0242.mp3","label":"ヴァルター","target":"message","faceFile":"07_fa_walther_bad1_0_2_0_0_0_0_0.png"}
+	「お疲れ様です、ジャンカルロさん、バクシーさん」
+
+@@message{"voiceFile":"randy_0257.mp3","label":"ランドルフォ","target":"message","faceFile":"10_fa_randy_bad1_0_2_0_0_1_0_0_0_0.png"}
+	「お先に失礼しやす……！」
+
+//;SE:足音複数　少しして閉まる鉄扉
+//;静か～に
+
+@@image{"y":-14,"flipX":false,"file":"BG03_07_03.png","target":"back"}
+@@alphamask{"systemAreaVisible":false,"pattern":"amf02_horizontal03_blow.png","duration":500,"reverse":false}
+@@wait{"time":1000,"force":false}
+@@soundfade{"time":1500,"volume":0}
+@@se{"id":"close","volume":1,"file":"SE_A5_07206.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@wait{"time":1000,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"close"}
+	そうして――
+	ボーイスカウトどもが行ってしまうと……
+	この倉庫の中に、海風と波の音が混じった音が戻り、
+
+@@message{"voiceFile":"baxy_1313.mp3","label":"バクシー","target":"message","faceFile":"02_fa_baxy_bad2_1_2_3_0_0_0_0_1.png"}
+	「…………」
+
+@@message{"target":"message"}
+	……この馬鹿野郎の沈黙も合わさって、倉庫の中に奇
+	妙な感じの沈黙が広がって……堆積する。
+	……急に静かになると……気まずいな。
+
+@@message{"target":"message"}
+	……つか、なんかシャベれや、このバクシー野郎。
+
+@@sestop{}
+// →[divan03_09utopia06:]
+// END

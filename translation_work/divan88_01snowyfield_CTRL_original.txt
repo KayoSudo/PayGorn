@@ -1,0 +1,17 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"divan88_01snowyfield"},"global":false}
+// ▼▼[divan88_01snowyfield]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__divan88_01snowyfield"}
+// ▼条件分岐
+
+//ON
+@@if{"query":[{"value":1,"name":"Flag_P_BernardoEnd","exp":"=="}],"type":"or"}
+@@call{"id":"__divan88_02bernardoend_CTRL","clearAfter":true}
+//OFF
+@@else
+@@call{"id":"__divan88_03deadend01_CTRL","clearAfter":true}
+@@endif
+// ▽分岐
+// selectlabel{"label":"＜P_BernardoEnd == ON＞","call":"__divan88_02bernardoend_CTRL"}
+// selectlabel{"label":"＜P_BernardoEnd == OFF＞","call":"__divan88_03deadend01_CTRL"}

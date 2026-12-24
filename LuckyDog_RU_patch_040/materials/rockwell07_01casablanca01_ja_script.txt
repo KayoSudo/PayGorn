@@ -1,0 +1,165 @@
+//シーンID[ rockwell07_01casablanca01 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;フェードアウト　時間経過・場面切り替え
+//;背景:ロックウェル/カサブランカ/カフェ（昼）
+// ▼BG：画像コマンド
+@@sound{"volume":0,"file":"BGM_bad20.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@image{"file":"02_06_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1500,"pattern":"amf03_slant02_rt.png"}
+//;SE:食事の音　男たち複数人数
+
+@@se{"playCount":0,"ambient":false,"id":"kacha","volume":0.4,"file":"SE_Kitchen_0019.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"kacha2","volume":0.45,"file":"SE_Kitchen_0017.mp3"}
+	知らない人間が見たら、廃屋だと思うだろう。
+	外から見ても、もちろん店の内部を見ても――
+	荒れ果て、ところどころ壊れたままのその店……
+
+@@message{"target":"message"}
+	もとは、モーテルとスタンドを合わせた店だった、
+	そのカサブランカの店内で――
+	店のドアが吹き飛んで破孔になったままの店内で。
+
+@@soundfade{"volume":0,"target":"kacha2"}
+@@soundfade{"volume":0,"target":"kacha"}
+//;麦と牛乳の粥
+@@message{"faceFile":"02_fa_baxy_bad2_3_0_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0906.mp3","target":"message"}
+	「ン、モッ、む……。おーう、ババア。
+	　このゾウのザーメンみてえなの、おかわり」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_0_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1295.mp3","target":"message"}
+	「……。見た目より、うめえなこれ。
+	　ああ、リリー。俺にももう１杯、くれないか」
+
+@@message{"faceFile":"64_50_fa_lily_0_0_0_0.png","label":"リリー","voiceFile":"lily_0006.mp3","target":"message"}
+	「…………」
+
+@@se{"playCount":0,"ambient":false,"id":"wan","volume":1,"file":"SE_Kitchen_0017.mp3"}
+//;SE:ベシャ　ベシャ！　～おかゆを２回、大盛り
+
+@@message{"target":"message"}
+	その店内で、遅めの朝食をとっているのは――
+
+@@soundfade{"volume":0,"target":"wan"}
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0185.mp3","target":"message"}
+	「……おい、マルティン。
+	　コーヒーを淹れてきてくれ」
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1500}
+@@message{"faceFile":"12_fa_ethan_0_1_0_2.png","label":"イーサン","voiceFile":"ethan_0186.mp3","target":"message"}
+	「――聞こえんのか？」
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0160.mp3","target":"message"}
+	「んモ？　もっ、むぐ……！　だから！
+	　俺はマックス、ですって！
+	　マしかあってねえじゃないですか、ひどい！」
+
+@@message{"target":"message"}
+	シミだらけのテーブルがままごとのおもちゃに見え
+	るほどに――大柄な男たちがその卓を囲んでいた。
+	その中で、一番小柄な金髪の男が、
+
+@@message{"target":"message"}
+	ジャンカルロが、ナマの玉ねぎのスライスとピクルス
+	が載ったとうもろこしのパン切れをガツガツと咀嚼し、
+	健康そのものの勢いでそれを飲み下し、また、食う。
+
+@@message{"target":"message"}
+	けたたましい食卓、賑やかで乱暴な朝食の席だった。
+	その卓を囲む四人は――
+	このロックウェルのギャング、ＧＤ団の男たち。
+
+@@message{"target":"message"}
+	本部を焼失し、あらかたの部下も失ったＧＤ団。
+	そのボス・イーサンと残った部下たち。
+	その、たった四人のギャングたちは……
+
+@@message{"target":"message"}
+	１人前５セント、ポリッジおかわり自由コーヒー付き
+	の朝食を、この廃屋のような店のテーブルでとり、彼
+	らにとっては久しぶりの安楽の時を過ごして、いた。
+
+@@message{"target":"message"}
+	この店の名物だった、容赦のない大盛りの朝食も、大
+	乱闘と負傷からの回復の途中だった男たちの食欲を前
+	にして、きれいにテーブルから消え失せ……
+
+@@message{"target":"message"}
+	――あとは。
+	給仕をさせられたマックスが、ボス・イーサンの前に。
+	そして、ジャンとバクシーの前にコーヒーを注ぐ。
+
+@@se{"playCount":0,"ambient":false,"id":"cup","volume":0.4,"file":"SE_Kitchen_0002.mp3"}
+@@soundfade{"volume":0,"target":"cup"}
+//;SE:コーヒーの給仕
+
+@@message{"target":"message"}
+	もはや永久に白磁に戻ることはない、シミだらけのコー
+	ヒーカップをつまんで――
+
+@@message{"target":"message"}
+	ミルクはないので、しこたま砂糖を入れた――
+	熱いことだけは間違いのないコーヒーをすすって……
+	ボス・イーサンは、静かに深く、息をついた。
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0187.mp3","target":"message"}
+	「俺たちＧＤも――
+	　とうとう、これだけになってしまったか」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0188.mp3","target":"message"}
+	「一時は、ＣＲ：５に対抗できる戦力があったと
+	　いうのに……。今は、お前たちだけだ」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0189.mp3","target":"message"}
+	「バクシー、それに……ジャンカルロ。
+	　あとは――ま……」
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0161.mp3","target":"message"}
+	「マックスですよ、マックス！　ボスぅ」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0190.mp3","target":"message"}
+	「……ああ。
+	　この中では一番古株のお前を、忘れるものか。
+	　今は、この４人がＧＤ団、か――」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0907.mp3","target":"message"}
+	「マヌケを掃除できて、スッキリしたじゃんか。
+	　まー、兵隊がごっそりいなくなったのは困るけど。
+	　弾除けとコキ使いの下っ端が一人しかいねえや」
+
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0162.mp3","target":"message"}
+	「おい。その一人って誰だよ。おい。おい」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1296.mp3","target":"message"}
+	「でも……イーサン。
+	　ロックウェルに他のヤクザの組はねえんだろ？
+	　だったらアタマ数少なくても、どうってことねぇ」
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_5_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1297.mp3","target":"message"}
+	「他の組と戦争しねえうちは、な」
+
+@@message{"target":"message"}
+	俺は、そう言って――
+	砂糖がたっぷりの、熱いコーヒーをすする。
+	すえて酸っぱいが、上等だ。アタマが冴えてくる。
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1298.mp3","target":"message"}
+	「それに……兵隊のコマだったらなんぼでもいるだろ、
+	　この不景気のロックウェルになら。
+	　そいつらを食わせるシノギと、金があればな」
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_5_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0908.mp3","target":"message"}
+	「今はそのどっちもねえと来た。ハハッ。
+	　――で。
+	　正直これからどうすんのよう、おやじぃ」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0191.mp3","target":"message"}
+	「……話が、ある。
+	　そのためにお前たちを集めたんだ」
+
+@@sestop{}
+// →[rockwell07_01casablanca02:]
+// END

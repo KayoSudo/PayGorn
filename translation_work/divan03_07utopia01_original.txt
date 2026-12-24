@@ -1,0 +1,384 @@
+//シーンID[ divan03_07utopia01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:デイバン/ロックフォート港/アジト・ユートピア/外観（初期状態、夜）
+//;SE:海風　揺れている倉庫
+//;SE:鉄の扉が開く　男たちの足音　コンクリの上
+
+@@se{"playCount":0,"ambient":false,"id":"door","volume":0.75,"file":"SE_A5_07205.mp3"}
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical03_hrz.png"}
+@@soundfade{"time":1500,"volume":0,"target":"door"}
+	……倉庫の奥に、隠していない人間の気配があった。
+	……電球の薄暗い照明の下、何かの物音が響く。
+	どうやら――
+
+@@message{"target":"message"}
+	バクシーの野郎、だな。
+	先に戻っていやがったか……？
+
+@@sound{"volume":1,"file":"BGM_bad13.mp3"}
+@@image{"file":"11_st_max_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0210.mp3","target":"message"}
+	「あの野郎、こっちが一日中こき使われてよ。
+	　走り回らされてたってのに。
+	　まさかここで一日中サボってたんじゃねえだろうな」
+
+@@image{"file":"11_st_max_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0211.mp3","target":"message"}
+	「……っていうか、おい、ジャン！
+	　袋１個くらい持ってくれたっていいじゃねえかよ？
+	　つか、もう、濡れて破れそうで……」
+
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	食い物と、そして教会で渡された追加のカネの袋を
+	持たされたマックスがブツブツこぼしていた。
+	俺はそれに沈黙で答えて、進み――
+
+//;SE:鍋、食器をカチャカチャ　料理
+
+@@se{"playCount":0,"ambient":false,"id":"kacya","volume":1,"file":"SE_Kitchen_0017.mp3"}
+@@message{"target":"message"}
+	……あいつ、なにやってんだ？
+	倉庫の中の空気に……
+	淀んだ潮風と重油、錆鉄の臭いに混じって、なにか……
+
+@@soundfade{"time":500,"volume":0,"target":"kacya"}
+	屋台通りのような匂いが漂って、流れていた。
+	……脂と塩が絡んで、それが温められた独特の匂い。
+	……正直、胃袋が動く――何かの食い物の匂いだった。
+
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0212.mp3","target":"message"}
+	「……ン、ん？　あれ、おおン……？
+	　なんか、ふつーに戻ったな。……なんだあ？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1748.mp3","target":"message"}
+	「ン？　どうしたよ、マックス。
+	　ハラの痛いのでも治ったのかよ」
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0213.mp3","target":"message"}
+	「違えーよ！　つーか、さっきまでのは何だ……？
+	　……なんかよう。ジャン。
+	　おめーと街にいたとき、ずっと、なんつーか……」
+
+@@message{"faceFile":"11_fa_max_bad1_0_0_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0214.mp3","target":"message"}
+	「俺らの周りだけ天気が悪い、っつーか……。
+	　なんか車で走ってても、道の流れが変だったしよう。
+	　……流れすぎて、気味悪いっていうか――」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_5_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1749.mp3","target":"message"}
+	「気のせいだろ。
+	　まあ、じっさい周りが敵だらけだしな」
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0215.mp3","target":"message"}
+	「ビビってるわけじゃねえ！
+	　……なんつーか、やべー感じがずっと、な。
+	　そいつが……　おっかしーなー」
+
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0216.mp3","target":"message"}
+	「……ここに戻ったら、綺麗サッパリ消えちまった」
+
+//;背景:デイバン/ロックフォート港/アジト・ユートピア/内部（初期状態、夜、照明）
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep","volume":1,"file":"SE_Footstep_0027.mp3"}
+@@soundfade{"time":2000,"volume":0,"target":"GianStep"}
+	まだブツブツ言ってるマックスを放置しつつ。
+	俺は倉庫の奥、万が一のときのために遮蔽物、そして
+	通路代わりに並び替えた木箱とコンテナの向こう――
+
+//;SE:鍋カチャカチャ　料理
+@@se{"playCount":0,"ambient":true,"id":"nabe","volume":0,"file":"SE_461_loop.mp3"}
+@@soundfade{"time":1000,"volume":0.45,"target":"nabe"}
+@@image{"file":"02_st_baxy_divan_002_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1201.mp3","target":"message"}
+	「おーう。遅かったな、ジャン。
+	　もうちっとで、めしが煮詰まっちまうところだ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1750.mp3","target":"message"}
+	「なんだ、そりゃ？
+	　波止場まで匂ってきたぜ」
+
+@@message{"target":"message"}
+	バクシーはその長駆の背中をネコのように丸めて――
+	石油缶を穴だらけにしたコンロの上に、ベコベコの鍋
+	を置いて、湯気と、美味そうな匂いをかき混ぜていた。
+
+@@image{"file":"02_st_baxy_divan_002_paint.png","y":-14,"target":"image1","flipX":false,"x":900}
+@@image{"file":"11_st_max_005.png","y":-14,"target":"image2","flipX":false,"x":380}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0217.mp3","target":"message"}
+	「っ、しょっと。クッソ、明日筋肉痛だこりゃ。
+	　……って、バクシー。てめえ。
+	　なに作ってんだよそりゃあ、魔女の婆さんのナベか」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1202.mp3","target":"message"}
+	「なにって。
+	　マスカキのおかず作ってるように見えるのけ？
+	　……あっ」
+
+@@image{"file":"11_st_max_003.png","y":-14,"target":"image2","flipX":false,"x":380}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0218.mp3","target":"message"}
+	「なんだよ！　その“あっ”は！？　この野郎！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_3_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1751.mp3","target":"message"}
+	「うるせえぞ、吠えんなマックス。
+	　……ああ、腹減ってきたぜ、カッツォ」
+
+@@soundfade{"time":1500,"volume":0,"target":"nabe"}
+//;SE:ソファに座る
+
+@@se{"playCount":0,"ambient":false,"id":"sofa","volume":1,"file":"SE_Action_0008.mp3"}
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"sofa"}
+	ハラが空っぽで、声が気だるくなる。
+	俺は古びたソファにどかっと腰を下ろした。
+	帆布の下から、ホコリ臭い空気が立ち上って――
+
+@@message{"target":"message"}
+	……ふう。
+	俺はビルの３階ほどの高さにある、倉庫の高い天井を
+	見あげて。肺の中に溜まっていたものを、吐いた。
+
+@@image{"file":"02_st_baxy_divan_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1203.mp3","target":"message"}
+	「そっちの首尾はどうだった？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_5_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1752.mp3","target":"message"}
+	「首尾もなにも。
+	　スポンサー様に追加のタマ、寄越されて――
+	　暴れ方が足りねえってクレームつけられただけさ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1753.mp3","target":"message"}
+	「おまえは何処、行ってたんだ。バクシー」
+
+@@message{"target":"message"}
+	俺の言葉に、バクシーはナベをかき混ぜていた大きな
+	木のスプーンを引き上げ――
+	そこに粘ったスープを満足そうな目で見ながら、
+
+@@image{"file":"02_st_baxy_divan_002_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1204.mp3","target":"message"}
+	「ちっとな。もう３年前、かなァ。
+	　この街にピンで潜り込んでコソコソしてたときにな、
+	　幾つか置いといた補給ポイントをまわってきた」
+
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	バクシーはそう言って、木のスプーンでテーブルの
+	上をチョイとつつく。
+	そこには……
+
+@@message{"target":"message"}
+	油紙でくるまれていた、拳銃のタマの紙箱。
+	そして包帯や消毒液の瓶がくるまれた包み――
+	ホコリを被っているが、まだ腐っていない缶詰。
+
+@@message{"target":"message"}
+	他にも、透明な液体の入ったガラスのアンプル。
+	何かの紙リボン、そして粘着テープ。
+	あとは消毒液と、包帯。おぞましい形の針と、糸。
+
+@@message{"target":"message"}
+	木箱の上には……
+	革のケースと、そこから出されたピカピカの箱、黒と
+	銀の鉄が組み合わされたような……何だコレ？
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1754.mp3","target":"message"}
+	「なんだ、こりゃ。……カメラか？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_0_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1205.mp3","target":"message"}
+	「おう。こいつが生き残っててボクチャン感激」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_3_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1206.mp3","target":"message"}
+	「ライカだ――
+	　おめーのチャカと同じドイツ製よ。
+	　高けえんだぜ、これ。こいつ１個で家が買えら」
+
+@@message{"target":"message"}
+	まさか。つい、俺は笑ってしまって――
+	そのカメラから興味を失った俺は、ほかのブツを。
+	……ああ、タマとか薬はありがたいな。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1755.mp3","target":"message"}
+	「助かるぜ。カメラはともかく、タマは上出来だ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_2_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1207.mp3","target":"message"}
+	「半分くらいはおジャンになってたがな。
+	　おめーの４５口径はそれでしばらくあるべ？
+	　――準備いいだろ、俺。ほめて」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1756.mp3","target":"message"}
+	「恩に着るよ、この野郎。
+	　そうか、この街は初めてじゃないんだったな」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1208.mp3","target":"message"}
+	「おやじは昔っからデイバンにご執心、だったからな
+	　あ。
+	　……つっても」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1209.mp3","target":"message"}
+	「まーさか、こんなカタチでデイバン入りするとはさ
+	　すがの俺も思って……
+	　熱っい！　おーし、煮えた。くおう食おう」
+
+@@message{"target":"message"}
+	バクシーは鍋を触った手を大げさに引っ込め、笑う。
+	俺がその鍋の中を覗き込む、と……
+	その中には、湯気を漂わせるピンク色の液体……が。
+
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0219.mp3","target":"message"}
+	「うえ、なんじゃこりゃ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1757.mp3","target":"message"}
+	「……。コンビーフ？か、なんかか」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1210.mp3","target":"message"}
+	「ああ。隠し場所から持ってきてな。
+	　いっしょに隠しておいたコメといっしょに煮て、そ
+	　こにキャベツの葉っぱを、ざくざくっとな」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1758.mp3","target":"message"}
+	「リゾットみたいなもんか、うまそうだ」
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0220.mp3","target":"message"}
+	「……って。このキャベツの葉っぱって、オイ。
+	　野菜売り場の隅っこに捨ててある外側のハッパじゃ
+	　ねーか？　こんなの青虫しか食わねえだろ！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1211.mp3","target":"message"}
+	「何を言っているんだおまえは。
+	　ハッパは外側の青いところのほうが栄養あんだぞ。
+	　しかもオバちゃんにいえばただで貰えるし――」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_3_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1759.mp3","target":"message"}
+	「ハハッ、そんなことしてたのかよ」
+
+@@message{"target":"message"}
+	とくに意味もなく、俺は声が出て笑う。
+	その俺に――バクシーは、シミだらけになった白目の
+	デカイ皿にそのコメのスープをたっぷり載せて。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1212.mp3","target":"message"}
+	「ほれ。ゆっくり食わねえと舌、やけどすんぜ」
+
+@@message{"target":"message"}
+	皿まで熱い、そのホカホカのスープ……というかコメ
+	がふっくら盛り上がった、コンビーフとキャベツのリ
+	ゾット的な何かに俺は目を細め、バクシーに言う。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1760.mp3","target":"message"}
+	「グラツィエ。……スプーンは？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1213.mp3","target":"message"}
+	「チョップスティックが刺さってんべ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_3_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1761.mp3","target":"message"}
+	「……。ああ、ハシ、だったか。
+	　チャイナタウンかよ、ハハハ」
+
+@@message{"target":"message"}
+	たしかに、リゾットと皿の間に鉛筆くらいの木の棒が
+	２本、ちょこんと並んで横たわっていた。
+	……こいつは、どうやって使って、食うんだったかな。
+
+@@message{"target":"message"}
+	俺がハシの使い方を思い出しているうちに……
+	バクシーは自分の皿にも鍋の中身をたっぷりとのせ、
+	そしてハフハフ、息をはきながらハシを……使う。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_2_3_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1214.mp3","target":"message"}
+	「……ちっと塩が足りねえか。こンなもんか」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1762.mp3","target":"message"}
+	「……フ、ふー。……ン、こんなもんだろ。
+	　……フー……。うめえな」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1215.mp3","target":"message"}
+	「ふ、ハフ、ン、ふはー。……だろ？」
+
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0221.mp3","target":"message"}
+	「……。えっと。……あれ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_3_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1216.mp3","target":"message"}
+	「おいマックス先輩。買い出ししてきたんだろ。
+	　コーラ１本出してくれや」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1763.mp3","target":"message"}
+	「俺はビール……。いや、コーラにしとくか」
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0222.mp3","target":"message"}
+	「う、うっせえ！！
+	　てか、そのナベ、俺様のぶんは？？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_1_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1217.mp3","target":"message"}
+	「青虫のエサとか言ってたのに、食うのかよ。
+	　――てか、おめーの食器ねえから。
+	　そのへんで空き缶拾ってもってこい」
+
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0223.mp3","target":"message"}
+	「ひでえ！
+	　……チクショウ、いつかぶん殴ってやる」
+
+@@message{"target":"message"}
+	ブツクサ言いながらも、マックスは吹き溜まりのほう
+	からなるべく錆びていない空き缶を物色して……
+	それをシャツでゴシゴシふいて、持ってくる。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1218.mp3","target":"message"}
+	「ほらよ」
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0224.mp3","target":"message"}
+	「もっといっぱい入れてくれよ！　それだけかよ！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_3_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1764.mp3","target":"message"}
+	「ハハハ、スプーンはあるのかよ。マックス」
+
+@@message{"target":"message"}
+	その俺の言葉に、マックスは急にニカッとむさ苦しい
+	笑顔を見せると……
+	ベルトの隙間から、使い込まれたスプーンを出した。
+
+@@message{"faceFile":"11_fa_max_bad1_0_3_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0225.mp3","target":"message"}
+	「俺様は育ちがいいんでな。
+	　そんな苦力みたいに木の棒でちまちま食ったりしね
+	　え、んだ。……ズッ、っ、ぷ！　熱ぃい！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_3_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1765.mp3","target":"message"}
+	「……アホ。ほれ、ビール出してきて冷やせよ。
+	　ハハ、ハ」
+
+@@message{"target":"message"}
+	俺は、いきなり口をやけどしたマックスを笑い、注意
+	深く冷ましたリゾットを口に運ぶ。
+	……うまい。コンビーフの脂と塩が、舌にからむ。
+
+@@message{"target":"message"}
+	ねっとりした食感のコメと、これだけ煮られてもまだ
+	ザクザクした食感と苦味、甘みのあるキャベツ。
+	どうして、こんなものがこうも美味く感じるのか……
+
+//;SE:食事　金属カチャカチャ
+
+@@message{"target":"message"}
+	俺たちは。
+	俺と、バクシーと、マックスは。
+	いい歳こいた野郎ども、三人。ギャングどもの群れは。
+
+@@message{"target":"message"}
+	道ばたの浮浪者みたいに、石油缶の焚き火で煮られた
+	鍋を囲んで……炊き出しの料理みたいなスープを、そ
+	の旨味と湯気に鼻を濡らしながら、無言ですする。
+
+@@sestop{}
+// →[divan03_07utopia02:]
+
+// END

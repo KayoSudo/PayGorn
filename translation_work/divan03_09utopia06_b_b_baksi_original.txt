@@ -1,0 +1,310 @@
+//シーンID[ divan03_09utopia06_b_b_baksi ]
+
+@@soundfade{"volume":0,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;演出　いきなり現実に揺り戻される
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_1_0_1_0_1.png","label":"バクシー","voiceFile":"baxy_1337.mp3","target":"message"}
+	「……！　おい、おい？　ジャン、おいって！」
+
+@@message{"target":"message"}
+	がくん、と世界が揺れ――
+	俺はタチの悪い夢から覚めたときのように身体がビクッ
+	と動いて……目を見開いていた。
+
+@@message{"target":"message"}
+	……クソっ、意識が……どっか行ってた……？
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_1_4_0_1_0_1.png","label":"バクシー","voiceFile":"baxy_1338.mp3","target":"message"}
+	「どうしたよ、おい……。
+	　――目ぇひらいたまんま固まってよ。
+	　悪ぃ、なんか俺ヘンなこといったか」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1946.mp3","target":"message"}
+	「……ぁ、あ……。
+	　いや、なんでもねえ。ちょっと、な……」
+
+@@message{"target":"message"}
+	……クソっ、カーヴォロ！　ファック！！
+
+@@message{"target":"message"}
+	……てめえの、自分のハラの中でずうっと見ないふり
+	をしていたものをうっかり見ちまった。
+	……ああ、クソ！　俺はどんだけクソヘタレだ……！
+
+@@message{"target":"message"}
+	目を閉じてれば、マクラに顔突っ込んで震えていれば
+	オバケを見ないですむと思ってるガキかよ、俺は。
+	……クソっ、結局俺は――
+
+@@message{"target":"message"}
+	……ひとりでいるのが怖い。
+	……自分だけ置いていかれるのが恐ろしい。
+	……独りじゃ小便もいけねえガキといっしょか――
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1947.mp3","target":"message"}
+	「……くそったれ。
+	　眠いのにアホなハナシしてっからだ、カッツォ。
+	　もうねるぜ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_1_2_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1339.mp3","target":"message"}
+	「あ、うん」
+
+@@message{"target":"message"}
+	……なんで、そこでがっかりしたような顔するかな、
+	この馬鹿野郎はよう……！？
+
+@@sound{"volume":0,"file":"BGM_bad17.mp3"}
+@@soundfade{"volume":1,"time":500}
+//;SE:ソファから立ち上がる
+
+@@se{"playCount":0,"ambient":false,"id":"tatsu","volume":1,"file":"SE_LF_0009.mp3"}
+	……急に。バクシーは無言で俺の横から立ち上がる。
+	クソッ、ギクッとしちまった俺の目の前で。
+	バクシーは、無言のまま――木箱の方に歩き、
+
+@@soundfade{"time":500,"volume":0,"target":"tatsu"}
+//;SE:袋ガサゴソ　空き缶　水ジョロジョロ
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"goso","volume":0.65,"file":"SE_Kitchen_0007.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"volume":0,"target":"goso"}
+	自分の荷物をまとめた袋の方で、何やらガサゴソやっ
+	ていたバクシーが……
+	両手に、空き缶を持って戻ってくる。その空き缶には、
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_3_1_2_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1340.mp3","target":"message"}
+	「ほれ」
+
+@@message{"target":"message"}
+	デイバンまで旅してくるあいだに使っていた歯ブラシ
+	が１本づつ刺さって、水の中で揺れていた。
+	……何かと思ったら歯磨きかよ。
+
+@@message{"target":"message"}
+	俺はその片方の空き缶を受け取って、
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_0_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1948.mp3","target":"message"}
+	「……おまえ、ほんとヘンなところで細かいよな」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_1_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1341.mp3","target":"message"}
+	「めし食ったあとはちゃんと歯磨きしねえと。
+	　歯を粗末にしてっとトシ食ってからが悲惨だぞお」
+
+//;歯痛＝はいた
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1342.mp3","target":"message"}
+	「俺がいままでロックウェルで見てきた年寄りの半分
+	　は歯が腐ったのが元で死んでるからなァ。
+	　きっついぞー？　歯痛でくたばるのはよう」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1949.mp3","target":"message"}
+	「……俺、虫歯ってなったことねえんだ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_8_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1343.mp3","target":"message"}
+	「だったらなおさら大事にしねえとな」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1950.mp3","target":"message"}
+	「……なあ。こっちって、俺の歯ブラシだっけ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1344.mp3","target":"message"}
+	「どっちもこっちもねえよ。
+	　２本ともおんなじやつだっていうの」
+
+@@message{"target":"message"}
+	……クッソ。そういう意味じゃ……クソ。
+	気づいたら俺はガキみたいなむくれた顔で……
+	ボサボサの歯ブラシをひっつかんで、缶の水を。
+
+//;SE:はみがき
+@@message{"faceFile":"01_fa_gian_bad1_0_4_3_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1951.mp3","target":"message"}
+	「んぐ……
+	　歯磨き粉は……って、ああ。ブラシについてたか」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_6_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1345.mp3","target":"message"}
+	「いつの間にか歯磨きもウマいの増えたよなあ。
+	　このわざとらしいミント味がたまらねえ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_5_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1952.mp3","target":"message"}
+	「むぐ……。もう、塩でいいんじゃねえかなあ。
+	　……んっ、ふぐ」
+
+@@message{"target":"message"}
+	……ヤクザが麻薬じゃなくって歯磨き粉をお気に入り
+	とか、どうなってんだカッツォ。
+	俺は眠いガキそのままの気分で歯を磨き……
+
+@@message{"target":"message"}
+	そして、ふと。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_4_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1953.mp3","target":"message"}
+	「……ッ、フ。ぷあ、ははは……！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_5_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1346.mp3","target":"message"}
+	「ンあ？　なんだ、どうしたよ」
+
+@@message{"target":"message"}
+	いきなり、小さく泡を飛ばして笑った俺にバクシーの
+	目がびっくりしたようになってこっちを見た。
+	俺は、歯磨きの口のままで笑いながら、
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_3_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1954.mp3","target":"message"}
+	「だって、よ。ハハハ、なんか――
+	　馬鹿みてえというか、何やってんだかなあ俺ら」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_5_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1955.mp3","target":"message"}
+	「マフィアどもとぶっ殺し合いの真っ最中で、明日に
+	　も返り討ち食らって死ぬかも知れねえのに。
+	　歯ァみがいてジジイになったときのこと心配とか」
+
+@@message{"target":"message"}
+	……ハハ、なんか――笑えてきやがった。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1347.mp3","target":"message"}
+	「おまえ疲れてんだよ、ジャン。
+	　――常識で考えろよ。
+	　俺らが、そんなあっさり殺されると思うかあ？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_2_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1348.mp3","target":"message"}
+	「こんなヌルい街でカタギいじめてるだけでヌクヌク
+	　ブクブク楽してきたようなヤクザによ？
+	　……まあ、死ぬ死なないは置いといたとしても、だ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1349.mp3","target":"message"}
+	「セッッックスのときに口がニオったら、テンション
+	　下がるべ？　エチケットのねえやつは挨拶できねえ男
+	　といっしょだぞ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_0_4_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1956.mp3","target":"message"}
+	「……ブ、っ……！　うっせえ、この――」
+
+@@message{"target":"message"}
+	俺が思わず、口に突っ込んでた歯ブラシとミント味の
+	泡を吹き出しかけて……
+	そこに、ふと。何の前触れもなく。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_2_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1350.mp3","target":"message"}
+	「……つまり、よぉ」
+
+@@message{"target":"message"}
+	ぬうっと、上の方からデカい影が、きた。
+	俺の上に覆いかぶさるようにバクシーが動いて――
+	そして。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_2_0_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1957.mp3","target":"message"}
+	「な……なん――　ン…………ッ」
+
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__divan03_09utopia06_b_b_baksi_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"02_st_baxy_divan_002_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	……いきなりバクシーが離れて――ケラケラ笑う声。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_8_3_3_1_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1960.mp3","target":"message"}
+	「けほ、ゴホ……
+	　ちょ、おま……！　おま……！　いきなり、てめ！」
+
+@@image{"file":"02_st_baxy_divan_006_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_4_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1353.mp3","target":"message"}
+	「だってよーゥ、あいつらいるとさー。
+	　まんぞくにセックスできないじゃないですか。
+	　スキを見てキスくらいさせてくれよー」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_8_0_1_1_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1961.mp3","target":"message"}
+	「あ、あほかぁあ……！　いきなりすぎるだろが」
+
+@@image{"file":"02_st_baxy_divan_002_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_5_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1354.mp3","target":"message"}
+	「怒んなよー今日はこれでシコって寝るからさー」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_5_1_1_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1962.mp3","target":"message"}
+	「うるせえ、このアホ……」
+
+@@message{"target":"message"}
+	……あいつらがこの場にいなくてよかった。
+	このアホは……。
+	いきなりおっぱじめるから、危なっかしくて仕方ねえ。
+
+@@message{"target":"message"}
+	……まあ、バレなきゃいいんだが……カッツォ、くそ。
+
+//;SE:空き缶の音　足音
+
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	そして――
+	歯を磨き終わった俺とバクシーは。
+	明日の予定などをボソボソ話しながら。
+
+//;SE:ソファきしむ音
+@@se{"playCount":0,"ambient":false,"id":"bed","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1355.mp3","target":"message"}
+	「よっこら、せっと。
+	　ジャン、おめーはソファベッドで寝ろや。
+	　そっちのほうが体が休めるだろ」
+
+@@soundfade{"volume":0,"target":"bed"}
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1963.mp3","target":"message"}
+	「お言葉に甘えるとするか――
+	　……夢精すんじゃねーぞ、この馬鹿ちんこ。
+	　貴重なソファに穴が空いちまう」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_0_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1356.mp3","target":"message"}
+	「じゃあシコってから寝るわ」
+
+@@message{"target":"message"}
+	キャンプの夜を過ごすミドルスクールのガキどものよ
+	うな会話を数言、交わしてから……
+	俺は、ソファに横たわり――沈黙。
+
+@@message{"target":"message"}
+	……倉庫の電灯が点きっぱなしだが、まあいい。
+	……というか、電灯のスイッチどこだ……
+	……明日、ヴァルターが戻ったら聞いて……
+
+//;演出　だんだん眠くなる
+@@message{"target":"message"}
+	……そのまえに――
+	……ついたてか壁、ああ、カーテンかなんかで――
+	……もう少し部屋っぽくしておかねえと――
+
+@@message{"target":"message"}
+	……こんなだだっ広い吹きっさらしじゃあ……
+
+@@image{"file":"BG03_07_03_bokeh8px.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;演出　眠った
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1500,"pattern":"amf04_cylindrical01_vrt.png"}
+@@wait{"force":false,"time":1500}
+@@message{"target":"message"}
+	……眠れない、そう思った次の呼吸のときには。
+
+@@message{"target":"message"}
+	俺は、自分の鼻が寝息を立てていることに気づいて。
+	真っ暗でやさしい穴の中に落ちていっていた……
+
+//;フェードアウト
+//;－－－－－－－－－－－－－－－－－－－－－－－－－－－－－－－－－
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":1000}
+@@sestop{}
+// →[divan03_10luchino:]
+// END

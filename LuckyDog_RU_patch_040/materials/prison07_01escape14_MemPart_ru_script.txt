@@ -1,0 +1,304 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常
+@@else
+//回想
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"Riot_Voice03","volume":0,"file":"SE_Ambient_0087.mp3"}
+@@soundfade{"time":1000,"volume":0.05,"target":"Riot_Voice03"}
+@@se{"playCount":0,"ambient":true,"id":"MachineGun3","volume":0,"file":"SE_Weapon_0004.mp3"}
+@@soundfade{"time":1000,"volume":0.15,"target":"MachineGun3"}
+@@wait{"force":false,"time":1000}
+@@endif
+//△△△△△
+
+@@se{"playCount":0,"ambient":false,"id":"Pri79_Death","volume":1,"file":"SE_ld1_00261.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG01_12_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//
+
+@@message{"faceFile":"05_fa_giulio_2_0_0_1_0_1_0_1.png","label":"Джулио","voiceFile":"giulio_0157.mp3","target":"message"}
+	«…Ха, ха-ха. …Кровь… уфу…»
+
+@@soundfade{"time":250,"volume":0,"target":"Pri79_Death"}
+@@se{"playCount":0,"ambient":false,"id":"Pri79_Down","volume":1,"file":"SE_Action_0021.mp3"}
+	Мгновенно убив двоих —
+	и сохранив в руках
+	ощущение хруста
+
+@@message{"target":"message"}
+	шейных позвонков,
+	рёбер и сердца, —
+	Джулио улыбается,
+
+@@message{"target":"message"}
+	дрожа спину от
+	какого-то сладострастия.
+
+@@soundfade{"time":500,"volume":0,"target":"Pri79_Down"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG01_12_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;SE:ゴトリ
+@@se{"playCount":0,"ambient":false,"id":"FireBottle","volume":1,"file":"SE_A6_05158.mp3"}
+	Хватает бутыль из
+	окаменевшей руки
+	мертвеца — коктейль,
+
+@@message{"target":"message"}
+	чёрное пламя которого
+	дрожит на тряпичном
+	фитиле. И —
+
+@@soundfade{"time":250,"volume":0,"target":"FireBottle"}
+//;SE:マシンガン　跳弾
+@@se{"playCount":0,"ambient":false,"id":"Ricochets04","volume":1,"file":"SE_Weapon_0046.mp3"}
+@@message{"target":"message"}
+	Глаза Джулио
+	обращаются к
+	наблюдательной вышке:
+
+@@message{"target":"message"}
+	пулемёт без устали
+	поливает ночную тьму
+	ржавыми вспышками —
+
+@@message{"target":"message"}
+	и глаза
+	сужаются в улыбке.
+
+@@soundfade{"time":250,"volume":0,"target":"Ricochets04"}
+//;SE:シュルリ　布引っ張る
+
+@@se{"playCount":0,"ambient":false,"id":"Set_Belt","volume":1,"file":"SE_RBSE_0262.mp3"}
+	Джулио вытягивает
+	пояс с заключёнской
+	формы — складывает
+
+@@message{"target":"message"}
+	надвое, зажимает в
+	изгибе бутыль —
+	и держит. И
+
+@@soundfade{"time":500,"volume":0,"target":"Set_Belt"}
+//;SE:マシンガン　跳弾
+@@se{"playCount":0,"ambient":false,"id":"Ricochets05","volume":1,"file":"SE_Weapon_0047.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"gucya1","volume":0.75,"file":"SE_ld1_00080.mp3"}
+	Пулемёт на вышке
+	рычит без отдыха…
+	Слепой огонь сыплется
+
+@@message{"target":"message"}
+	на тела во дворе,
+	рвёт их, разбрасывает
+	мясо и брызги крови.
+
+@@soundfade{"time":250,"volume":0,"target":"Ricochets05"}
+@@soundfade{"time":250,"volume":0,"target":"gucya1"}
+	Мельком увидев
+	вспышку выстрелов,
+	Джулио —
+
+//;SE:ブウン！　振り回す　＋　ブンブン　回転
+@@se{"playCount":0,"ambient":false,"id":"FireBottle_Swing01","volume":0.35,"file":"SE_LF_0013.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"FireBottle_Swing02","volume":0.35,"file":"SE_Action_0020.mp3"}
+@@message{"target":"message"}
+	Зажав бутыль в
+	сложенном пополам
+	ремне, он закручивает
+
+@@message{"target":"message"}
+	её — как древний
+	солдат с пращой.
+	Пламя фитиля
+
+@@message{"target":"message"}
+	описывает круг.
+
+@@soundfade{"time":250,"volume":0,"target":"FireBottle_Swing01"}
+@@soundfade{"time":250,"volume":0,"target":"FireBottle_Swing02"}
+@@se{"playCount":0,"ambient":false,"id":"Throw_Bottle","volume":1,"file":"SE_Action_0030.mp3"}
+@@message{"faceFile":"05_fa_giulio_2_0_1_1_1_0_0_0.png","label":"Джулио","voiceFile":"giulio_0158.mp3","target":"message"}
+	«…Гх!»
+
+//;SE:回転から、投擲
+@@se{"playCount":0,"ambient":false,"id":"Fly_Bottle","volume":0.55,"file":"SE_A5_10315.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@message{"target":"message"}
+	С коротким острым
+	вздохом бутыль,
+	отпущенная из
+
+@@message{"target":"message"}
+	ремня центробежной
+	силой, чертит
+	яркую оранжевую
+
+@@message{"target":"message"}
+	дугу по чёрной
+	ночи.
+
+@@soundfade{"time":500,"volume":0,"target":"Throw_Bottle"}
+@@soundfade{"time":500,"volume":0,"target":"Fly_Bottle"}
+	Бросок, огненный
+	след слегка вздымаясь,
+	унёсся — и затянулся
+
+@@message{"target":"message"}
+	в вышку в ста
+	ярдах от Джулио,
+	разлетевшись
+
+@@message{"target":"message"}
+	внутри вдребезги.
+
+@@layervisible{"visible":false,"id":"message"}
+//;SE:小さなガラス割れ　爆炎
+@@se{"playCount":0,"ambient":false,"id":"Bttle_Break","volume":1,"file":"SE_A6_05159.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Bttle_Bomb","volume":0.4,"file":"SE_RBSE_0216.mp3"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"BttleFire","volume":0,"file":"SE_Ambient_0025.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"BttleFire"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":250,"volume":0,"target":"MachineGun3"}
+@@message{"target":"message"}
+	Внутри вышки,
+	поражённой
+	напрямую, раздувается
+
+@@message{"target":"message"}
+	чёрное пламя…
+	Захваченный им,
+	пулемёт замолкает.
+
+@@message{"target":"message"}
+	Вместо него…
+
+@@soundfade{"time":250,"volume":0,"target":"Bttle_Bomb"}
+@@soundfade{"time":250,"volume":0,"target":"Bttle_Break"}
+//;SE:悲鳴　遠く
+
+@@message{"target":"message"}
+	Крики гвардейцев,
+	жаримых пламенем,
+	разносятся —
+
+//;EV▽▽▽
+//;bad_ev004
+@@image{"file":"bad_ev004_prison07_01escape14.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"label":"Джулио","voiceFile":"giulio_0159.mp3","target":"message"}
+	«…Фу. …А, а-ха-ха, ха…»
+
+@@message{"target":"message"}
+	С вышки, охваченной
+	пламенем чёрнее ночи,
+	падают один за другим
+
+@@message{"target":"message"}
+	маленькие силуэты
+	людей в огне… Крики
+	обрываются вдруг…
+
+@@message{"label":"Джулио","voiceFile":"giulio_0160.mp3","target":"message"}
+	«…Давно… не было. А-ха, ха-ха…»
+
+@@message{"target":"message"}
+	Глаза Джулио смотрят,
+	и он смеётся, как
+	ребёнок. И затем —
+
+@@message{"target":"message"}
+	он…
+
+@@se{"playCount":0,"ambient":false,"id":"Chain","volume":1,"file":"SE_A5_10310_b.mp3"}
+	Возвращает пояс,
+	поднимает
+	залипшую кровью
+
+@@message{"target":"message"}
+	цепь. Пока слепой
+	огонь с вышки
+	прекратился —
+
+@@message{"target":"message"}
+	заключённые в
+	укрытиях снова
+	заворочались.
+
+@@soundfade{"time":250,"volume":0,"target":"Chain"}
+@@message{"label":"Джулио","voiceFile":"giulio_0161.mp3","target":"message"}
+	«…Фу, фу-фу, кровь… ещё —»
+
+@@se{"playCount":0,"ambient":false,"id":"Stomp_Blood","volume":0.5,"file":"SE_A5_13418.mp3"}
+	Джулио носком ботинка
+	касается
+	кровяной жижи,
+
+@@message{"target":"message"}
+	истекающей из
+	катящегося тела…
+	И выдыхает вздох,
+
+@@message{"target":"message"}
+	будто кончил и
+	излил семя.
+
+@@soundfade{"time":250,"volume":0,"target":"Stomp_Blood"}
+@@message{"label":"Джулио","voiceFile":"giulio_0162.mp3","target":"message"}
+	«…У, а-а-ха……. Ха, ха-ха, фу-фу…»
+
+//;EVここまで▲▲▲
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	Тело Джулио
+	покачнулось,
+	шатнулось — и в
+
+@@message{"target":"message"}
+	следующий миг,
+	оставив лишь звон
+	цепи в руке,
+
+@@message{"target":"message"}
+	он мчался в темноте,
+	где дрожал дым
+	пожара.
+
+//;※　～ジュリオ、殺戮快楽に捕まる　ここまで
+// →[prison07_01escape15:]
+
+@@soundfade{"time":1000,"volume":0,"target":"BttleFire"}
+@@soundfade{"time":1000,"volume":0,"target":"Riot_Voice03"}
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@else
+//回想
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲

@@ -1,0 +1,182 @@
+//シーンID[ as02_luchino_001 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;本編アフターストーリー:ルキーノ
+
+@@sound{"volume":1,"file":"BGM_08.mp3"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+	Стоило мне сделать шаг из парадного входа
+	штаба наружу, как небо уже накрыла ночь.
+	Тёплый воздух обнял меня.
+
+@@message{"target":"message"}
+	Жар земли сквозь подошвы. После долгой
+	работы за столом голова будто варилась, а
+	теперь в неё вливалась свежая кровь.
+
+@@image{"file":"BG10_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"01_fa_gian_1_1_1_0_1_0_0.png","label":"Джан","voiceFile":"gian_3276.mp3","target":"message"}
+	«Ах, совсем уже тепло»
+
+@@message{"target":"message"}
+	Теплее, чем вчера и позавчера. В воздухе
+	явственно чувствовалась весна.
+
+@@message{"faceFile":"01_fa_gian_1_1_1_1_1_0_0.png","label":"Джан","voiceFile":"gian_3277.mp3","target":"message"}
+	«…… Пиджак… нет, надену. Спасибо»
+
+@@message{"target":"message"}
+	Охранник уже накидывал мне пальто на
+	плечи, и я, не снимая его, пошёл дальше.
+
+@@message{"target":"message"}
+	Мои телохранители и солдат у входа
+	сработали слаженно, и я, окружённый со
+	всех сторон, направился к машине.
+
+@@se{"playCount":0,"ambient":false,"id":"Car_Door_Open1","volume":1,"file":"SE_Vehicle_0024.mp3"}
+	Залезая в лимузин, я увидел за рулём
+	знакомое лицо.
+
+@@soundfade{"time":500,"volume":0,"target":"Car_Door_Open1"}
+//;この運転手顔ＣＧ、可能ならルキーノの部下で
+@@message{"faceFile":"","label":"Шофёр","voiceFile":"","target":"message"}
+	«Хорошая работа»
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3278.mp3","target":"message"}
+	«И тебе спасибо за труд. Сегодня последние два дела —
+	постараемся!»
+
+@@message{"target":"message"}
+	Дождавшись, пока охрана сядет, я кивнул в
+	зеркало.
+
+@@message{"faceFile":"01_fa_gian_1_1_1_1_2_0_0.png","label":"Джан","voiceFile":"gian_3279.mp3","target":"message"}
+	«…… Отправляемся»
+
+@@message{"faceFile":"","label":"Шофёр","voiceFile":"","target":"message"}
+	«Да, капо дель Монте»
+
+//;ＳＥ　リムジン発進
+
+@@se{"playCount":0,"ambient":false,"id":"Engine1","volume":1,"file":"SE_Vehicle_0037.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"Engine1"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+	―― 1934 год, весна. Дайван был полон
+	спокойствия.
+
+@@message{"target":"message"}
+	Безработица наконец достигла дна, и акции
+	медленно ползли вверх к среднему уровню.
+	Экономика, по-видимому, начала
+
+@@message{"target":"message"}
+	оправляться от ударов Великой депрессии.
+
+@@soundfade{"time":500,"volume":0,"target":"Engine1"}
+	На этом фоне итальянские
+	предприниматели Дайвана блистали.
+	Словно в насмешку над прошлой травлей,
+
+@@message{"target":"message"}
+	газеты одна за другой встречали нас,
+	CR:5, с распростёртыми объятиями.
+
+@@message{"target":"message"}
+	Отчасти это потому, что банды Роквелла в
+	последнее время затаились в Дайване.
+
+@@message{"target":"message"}
+	И я, Джанкарло Бурмон дель Монте,
+	сегодня тоже благополучно продолжал
+	греть кресло второго главы CR:5――.
+
+//;背景　街中（夕方または夜）
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG03_45_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Лимузин остановился перед каким-то
+	рестораном неподалёку от Банковой улицы.
+
+@@message{"target":"message"}
+	Закрытая вечеринка, значит…… С чистыми
+	людьми мы, кажется, тоже научились
+	ладить……
+
+@@wait{"force":false,"time":500}
+@@image{"file":"04_st_luchino_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"04_fa_luchino_1_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0492.mp3","target":"message"}
+	«Эй, ты рано, капо»
+
+@@message{"faceFile":"01_fa_gian_2_1_4_4_3_0_0.png","label":"Джан","voiceFile":"gian_3280.mp3","target":"message"}
+	«Лукино!»
+
+@@message{"target":"message"}
+	Я поспешил к ожидавшему высокому
+	франту.
+
+@@message{"faceFile":"01_fa_gian_2_1_12_4_3_0_0.png","label":"Джан","voiceFile":"gian_3281.mp3","target":"message"}
+	«―― Сегодня, похоже, дороги были свободны. Ты давно здесь?»
+
+@@image{"file":"04_st_luchino_after_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_2_1_4_2_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0493.mp3","target":"message"}
+	«Нет, приехал только пять минут назад. Совещание с портовым
+	комиссаром затянулось, остальное я поручил Ивану»
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3282.mp3","target":"message"}
+	«Понятно. Тогда с хозяином сегодняшнего приглашения ты ещё не
+	встречался?»
+
+@@image{"file":"04_st_luchino_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_1_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0494.mp3","target":"message"}
+	«Ах, поприветствуем его вместе»
+
+@@se{"playCount":0,"ambient":false,"id":"nugu1","volume":1,"file":"SE_Apparel_0006.mp3"}
+	Пока мы беседовали, Лукино снял пальто с
+	моего плеча и передал стоящему рядом
+	телохранителю.
+
+@@soundfade{"time":500,"volume":0,"target":"nugu1"}
+@@image{"file":"04_st_luchino_after_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_2_1_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0495.mp3","target":"message"}
+	«Нм……»
+
+@@message{"target":"message"}
+	Лукино оглядел меня с ног до головы,
+	наряженного к вечеру, и наконец на его
+	губах расцвела довольная улыбка.
+
+@@image{"file":"04_st_luchino_after_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"01_fa_gian_1_1_0_5_3_0_0.png","label":"Джан","voiceFile":"gian_3283.mp3","target":"message"}
+	«Прошёл проверку?»
+
+@@message{"faceFile":"04_fa_luchino_4_1_2_5_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0496.mp3","target":"message"}
+	«На отлично»
+
+@@message{"target":"message"}
+	Звучный, лучший подмиг.
+
+@@message{"faceFile":"01_fa_gian_4_1_0_1_0_0_0_0.png","label":"Джан","voiceFile":"gian_3284.mp3","target":"message"}
+	«…… Естественно. Это ведь твоя работа»
+
+@@message{"target":"message"}
+	Я весело рассмеялся в ответ――. А потом
+	мы вдвоём встали в конец очереди у двери,
+	ожидая приветствия.
+
+// →[as02_luchino_002:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf08_rotate01_clock.png"}
+@@sestop{}
+// END

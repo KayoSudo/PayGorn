@@ -1,0 +1,387 @@
+//シーンID[ divan06_01bondone02 ]
+
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@image{"file":"BG03_39_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+//;■ＣＲ５の実権掌握のために陰謀を巡らず役員会。
+//;役員会は脱獄した幹部たちに命令違反の罪を着せ、捕え、幽閉する。
+//;ジュリオも幹部の一人ではあるが首謀者ボンドーネの孫であるため、精神疾患の名目により自宅ボンドーネ邸に軟禁されていた。
+//;ジャンと共に脱獄できなかったことを悔やみ続けるジュリオは、実際に心を病みつつあった。
+
+@@message{"target":"message"}
+	そこに、
+
+@@soundfade{"volume":0,"time":1000}
+@@se{"playCount":0,"ambient":true,"id":"chiekoStep1","volume":0.5,"file":"SE_Footstep_0014.mp3"}
+//;SE:固い廊下を走る女性の足音　ドアの向こう
+//;若旦那はジュリオ、大旦那様はボン爺のこと。勝手に部屋を抜け出されて大慌て
+@@message{"faceFile":"","label":"チエコ","voiceFile":"","target":"message"}
+	「……！　いけません、若旦那さま……！
+	　そちらは――大旦那様がお仕事の……
+	　お部屋にお戻りください、いけません……！」
+
+@@soundfade{"time":1500,"volume":0,"target":"chiekoStep1"}
+	ドアのむこうから――
+	何事か、護衛たちのざわめきと、そして屋敷にいる女
+	中か何かの悲鳴じみた声が聞こえてきていた。
+
+@@soundfade{"time":500,"volume":0,"target":"chiekoStep1"}
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0036.mp3","target":"message"}
+	「……何事だ……？」
+
+@@message{"faceFile":"37_fa_gardelli_0_0_2_0_1.png","label":"ガルデルリ","voiceFile":"gardelli_0018.mp3","target":"message"}
+	「いま、若旦那様、と……まさか――」
+
+@@message{"target":"message"}
+	ガルデルリが、扉のところに立つ護衛を呼ぼうとした
+	ときだった。
+	その壮麗なまでに大きな扉が……
+
+//;SE:大きな扉がひらく　音は静かめ（整備バッチリ　廃屋じゃないです）
+
+@@se{"playCount":0,"ambient":false,"id":"DOOR_OPEN_1","volume":1,"file":"SE_Facilities_0042.mp3"}
+	――ノックもされずに、その扉が開いた。
+	応接間にいた役員たち、そしてボンドーネが目を向け
+	たそこには……
+
+@@soundfade{"time":500,"volume":0,"target":"DOOR_OPEN_1"}
+//;※　ジュリオ登場　立ち絵のばあいは、どのバージョンでしょうか？
+@@image{"file":"05_st_giulio_suit_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_bad1_1_5_0_2_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0179.mp3","target":"message"}
+	「……は、ぁ……は、はっ…………」
+
+@@message{"target":"message"}
+	そこに立っていたのは――
+	この屋敷の主、ドン・ボンドーネの孫にして次期当主
+	のジュリオ・ディ・ボンドーネだった。
+
+@@message{"target":"message"}
+	マジソン刑務所から脱獄したＣＲ：５幹部でもあるそ
+	の彼は、他の３人とは違い、ここボンドーネ屋敷の一
+	室に軟禁され、いわゆる治療を受けていた。
+
+//;走って息が切れたのではなく、ジャンさんの名前が聞こえてアヘり中
+@@message{"faceFile":"05_fa_giulio_bad1_1_5_3_2_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0180.mp3","target":"message"}
+	「はっ……ぁ、は……。は、は…………」
+
+@@message{"target":"message"}
+	その彼が……彼にはめずらしく、息を切らせたように
+	呼吸をしながら――そこに立っていた。
+	ノックもせず、この会談の場に現れたこの男……
+
+@@message{"target":"message"}
+	だが、つまみ出すわけにもいかない立場の相手の出現
+	に集まった役員たちは……全員が口ごもって、その男
+	の存在をできるだけ見ないようにして……いた。
+
+@@message{"faceFile":"37_fa_gardelli_0_0_2_0_1.png","label":"ガルデルリ","voiceFile":"gardelli_0019.mp3","target":"message"}
+	「これはこれは……なぜこのようなところに――」
+
+@@message{"faceFile":"36_fa_bondone_0_2_0_0_0.png","label":"ボンドーネ","voiceFile":"bondone_0037.mp3","target":"message"}
+	「ジュリオ……！　おまえ、いったい何を……」
+
+@@message{"faceFile":"05_fa_giulio_bad1_1_5_2_2_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0181.mp3","target":"message"}
+	「……。は、あ、ぅ……。あ、あの――」
+
+@@message{"target":"message"}
+	次期当主のジュリオは。
+	だが、凛々しかったその美貌に、あきらかな憔悴の
+	影を張り付かせていた。
+
+@@message{"target":"message"}
+	その青年の背後には、制止しきれなかったこの屋敷の
+	使用人、私兵たちと、そして黒いスーツに身を固めた
+	女兵士たちのうろたえた姿が、あった。
+
+@@message{"faceFile":"05_fa_giulio_bad1_1_8_3_2_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0182.mp3","target":"message"}
+	「お……お祖父様……。その……！」
+
+@@message{"target":"message"}
+	何か、夢にうなされているようだった――
+	その有様のジュリオに、杖を手にしたドン・ボンドー
+	ネが向き直って、その顔に険しい怒りと苦渋を浮かべた。
+
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0038.mp3","target":"message"}
+	「なぜ、勝手に部屋を出た……？
+	　おまえは病気なのだぞ、ジュリオ。
+	　――しかも、客人の前で……」
+
+@@message{"faceFile":"36_fa_bondone_0_2_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0039.mp3","target":"message"}
+	「このわしに恥をかかせる気か……！」
+
+//;SE:杖で床を強く　ドン！
+@@se{"playCount":0,"ambient":false,"id":"don1","volume":1,"file":"SE_Action_0011.mp3"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@message{"faceFile":"05_fa_giulio_bad1_1_2_3_2_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0183.mp3","target":"message"}
+	「……っ、ひ……。ぅ、う、あの、あの――」
+
+@@soundfade{"time":500,"volume":0,"target":"don1"}
+	ドン・ボンドーネが、手にした杖で強く床を突いたそ
+	の音に、ビクッと身を固くしたジュリオは撲られた犬
+	のような目になって……。……だが……。
+
+//;↓まだジャンさんの名前の魔法勇気が効いてる
+@@message{"faceFile":"05_fa_giulio_bad1_1_5_0_2_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0184.mp3","target":"message"}
+	「さっき、お祖父様の声が……
+	　ここのひとたちが、ジャン、さんのことを話してい
+	　る、のが……聞こえてきた、んです……！」
+
+@@message{"faceFile":"37_fa_gardelli_0_0_2_0_1.png","label":"ガルデルリ","voiceFile":"gardelli_0020.mp3","target":"message"}
+	「な……？！　あんな……一言、だけで……
+	　しかも、声が……？」
+
+@@message{"faceFile":"05_fa_giulio_bad1_1_8_0_2_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0185.mp3","target":"message"}
+	「ジャンカルロ……と……！
+	　ジャンさん、のことですよね、お祖父様……？
+	　あ、あ……！　ジャンさんは、あの人は――」
+
+@@image{"file":"05_st_giulio_suit_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_bad1_1_6_3_1_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0186.mp3","target":"message"}
+	「生きて、いるんですね……！？
+	　ど、どこに……ジャンさんは、いまどこに……！
+	　俺、いまから…………！」
+
+@@message{"faceFile":"36_fa_bondone_0_2_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0040.mp3","target":"message"}
+	「黙れ、ジュリオ……！　馬鹿者が……」
+
+@@message{"target":"message"}
+	ドン・ボンドーネの顔の片端に、苦渋のシワが走る。
+	……うかつだった――まさか……
+
+@@message{"target":"message"}
+	この応接間から離れた、階上の部屋に入れておいたは
+	ずのジュリオが――
+	先ほどの会談を聞きつけるとは予想していなかった。
+
+//;トルッパ:兵士。トルーパーみたいな
+@@message{"faceFile":"36_fa_bondone_0_2_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0041.mp3","target":"message"}
+	「トルッパども！　なにをしておるか！
+	　はやく……こやつを部屋に連れ戻せ……！」
+
+@@image{"file":"05_st_giulio_suit_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_bad1_1_8_3_2_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0187.mp3","target":"message"}
+	「あ、あ……お祖父様、まって……！
+	　ジャンさん、あのひと、は――
+	　……。……あ、ああ……！！」
+
+@@se{"playCount":0,"ambient":false,"id":"tsukamu1","volume":1,"file":"SE_LF_0013.mp3"}
+@@screeneffect{"y":5,"type":"star","time":150,"x":5}
+	バラバラと走ってきた、黒服の私兵たちがジュリオを
+	取り囲んで連れて行こうとした、そのとき。
+	ジュリオの目が――気づいて、いた。
+
+@@soundfade{"time":500,"volume":0,"target":"tsukamu1"}
+@@se{"playCount":0,"ambient":false,"id":"suru1","volume":1,"file":"SE_RBSE_0263.mp3"}
+@@image{"file":"BG03_39_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+	ジュリオの身体は、ぬるり、と……。
+	私兵たちの制止の体と腕を、風か、水銀が流れるよう
+	に何の抵抗もなくすり抜けて――動く。
+
+@@soundfade{"time":500,"volume":0,"target":"suru1"}
+@@message{"faceFile":"37_fa_gardelli_0_0_2_0_1.png","label":"ガルデルリ","voiceFile":"gardelli_0021.mp3","target":"message"}
+	「な、な……？」
+
+@@image{"file":"05_st_giulio_suit_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@message{"faceFile":"05_fa_giulio_bad1_1_5_3_2_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0188.mp3","target":"message"}
+	「……あ、あ……！　ジャン、さ……ん……！」
+
+//;SE:テーブル、ガタッ　新聞紙の音
+@@se{"playCount":0,"ambient":false,"id":"kami","volume":1,"file":"SE_A6_17468.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"kami"}
+@@screeneffect{"y":10,"type":"shake","time":150,"x":10}
+@@message{"faceFile":"05_fa_giulio_bad1_1_6_3_2_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0189.mp3","target":"message"}
+	「……ジャン、さん！！　あ、ああ……」
+
+@@message{"target":"message"}
+	ジュリオは、昨日からテーブルの上に打ち捨てられて
+	いた紙を、デイバン・サンライズ紙をわしづかみにし
+	て――
+
+@@message{"target":"message"}
+	そこに荒く印刷された写真へと、その瞳を震わせる。
+
+@@message{"faceFile":"05_fa_giulio_bad1_1_8_2_2_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0190.mp3","target":"message"}
+	「これは……ジャン、さん……だ……！
+	　あ、ああ……！　ジャン、さん、ジャン……！
+	　よかった、ご無事で、生きて――」
+
+@@message{"faceFile":"","label":"バローネ","voiceFile":"barone_0015.mp3","target":"message"}
+	「な、な……？　まさか――
+	　ドン・ボンドーネのお孫さんは……
+	　あの裏切り者と、何か……？」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0042.mp3","target":"message"}
+	「ぬ……！」
+
+@@message{"target":"message"}
+	ここに集まった役員会の紳士たちは……
+	目の前で、しつけられていない犬がエサ皿にがっつく
+	ような、そんな有様の青年の姿を見……
+
+@@message{"target":"message"}
+	それを見てしまったことを、この場に居てしまったこ
+	とを後悔する顔で……
+	お互いにチラと見合い、気まずそうな息を吐く。
+
+@@message{"target":"message"}
+	その輪の中心で……
+	ジュリオは、わしづかみにした新聞の写真にその目を
+	震わせ――やはり、夢でうなされているような声を。
+
+//;↓もう自分の中だけで会話してます
+@@message{"faceFile":"05_fa_giulio_bad1_1_5_3_2_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0191.mp3","target":"message"}
+	「ジャンさん、ジャン……さん、だ……。
+	　あ、あ……。な……イヴァン――
+	　おまえ、なぜジャンさんに銃を向けているんだ」
+
+@@message{"faceFile":"05_fa_giulio_bad1_1_8_2_2_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0192.mp3","target":"message"}
+	「あ、う……。ジャン、さん……？
+	　どうして、イヴァンなんかと、そこで――
+	　なぜ……なぜ、おれにはなにも…………」
+
+@@message{"target":"message"}
+	自分の中から湧き上がる熱病、その熱にうなされてい
+	るジュリオが、ゆっくりと……立ち上がる。
+	そしてその目が――開け放たれた扉に、向いた。
+
+@@message{"faceFile":"05_fa_giulio_bad1_1_8_2_1_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0193.mp3","target":"message"}
+	「……すぐに、俺が――」
+
+@@message{"target":"message"}
+	……だが、そこまでだった。
+
+@@message{"faceFile":"36_fa_bondone_0_4_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0043.mp3","target":"message"}
+	「この……！　馬鹿が……！！」
+
+//;SE:風切音　杖で打突
+@@se{"playCount":0,"ambient":false,"id":"bashi1","volume":1,"file":"SE_Action_0009.mp3"}
+@@colorflush{"color":3103784959,"time":100,"postTime":100,"preTime":50}
+@@image{"file":"BG03_39_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Giu_DOWN_1","volume":1,"file":"SE_LF_0013.mp3"}
+@@message{"faceFile":"05_fa_giulio_bad1_1_8_5_2_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0194.mp3","target":"message"}
+	「……うッ、あ、あ……！！」
+
+@@soundfade{"time":500,"volume":0,"target":"bashi1"}
+@@soundfade{"time":500,"volume":0,"target":"Giu_DOWN_1"}
+	ドン・ボンドーネの手にした杖が。
+	夢遊病者のように動こうとしていたジュリオの足を、
+	脛を強かに打っていた。
+
+@@message{"target":"message"}
+	背の高い、たくましい青年には無視できる程度の一撃
+	だった、が……
+	ジュリオは、その殴打で――がくん、と身体を折った。
+
+//;↓痛みより、幼少時の虐待フラッシュバックの雰囲気で……
+@@message{"faceFile":"05_fa_giulio_bad1_1_2_3_2_0_0_2.png","label":"ジュリオ","voiceFile":"giulio_0195.mp3","target":"message"}
+	「……ぅ、う……！　ひ、あ……あ……」
+
+@@message{"target":"message"}
+	そのジュリオに――
+
+//;SE:連続せっかん
+
+@@se{"playCount":0,"ambient":false,"id":"bashi2","volume":1,"file":"SE_Action_0009.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"bashi3","volume":1,"file":"SE_Action_0009.mp3"}
+@@colorflush{"color":3170893823,"time":100,"postTime":150,"preTime":50}
+@@message{"target":"message"}
+	うずくまったその身体、背中に、腕に、首と頭に。
+	ドン・ボンドーネの杖がこれでもかと、何度も、何度
+	も振り下ろされた。そのたびに……
+
+@@soundfade{"time":500,"volume":0,"target":"bashi2"}
+@@soundfade{"time":500,"volume":0,"target":"bashi3"}
+@@message{"faceFile":"05_fa_giulio_bad1_1_6_5_2_0_0_2.png","label":"ジュリオ","voiceFile":"giulio_0196.mp3","target":"message"}
+	「ひ、っ……ぅああ、あ……！
+	　ごめ、んな……さい、おじい、さま…………」
+
+@@message{"faceFile":"36_fa_bondone_0_2_0_1_0.png","label":"ボンドーネ","voiceFile":"bondone_0044.mp3","target":"message"}
+	「この……馬鹿者が……！
+	　なぜわしの言うことを、きかん……！
+	　このわしに……恥をかかせおって……！」
+
+@@se{"playCount":0,"ambient":false,"id":"bashi4","volume":1,"file":"SE_Action_0009.mp3"}
+@@colorflush{"color":3221225471,"time":100,"postTime":150,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"bashi5","volume":1,"file":"SE_Action_0009.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+//;SE:せっかん数発
+//;↓トラウマで幼児期の　ぼく　になってしまったり
+@@message{"faceFile":"05_fa_giulio_bad1_1_6_2_2_0_0_2.png","label":"ジュリオ","voiceFile":"giulio_0197.mp3","target":"message"}
+	「ぅ、うあ、あ……！　ごめ、んなさい……
+	　おじいさま、ぼくは……、ッ、ああ……！」
+
+@@soundfade{"time":500,"volume":0,"target":"bashi4"}
+@@soundfade{"time":500,"volume":0,"target":"bashi5"}
+	自分の孫を、唯一無二の大切な跡取りを容赦なく打ち
+	据える大物、ドン・ボンドーネの姿に――
+	ようやく、ガルデルリが動いてその肩に手を置いた。
+
+@@message{"faceFile":"37_fa_gardelli_0_0_2_0_1.png","label":"ガルデルリ","voiceFile":"gardelli_0022.mp3","target":"message"}
+	「ドン・ボンドーネ……！
+	　もう、充分かと――
+	　それ以上はあなたのお体に障ります……」
+
+@@message{"faceFile":"36_fa_bondone_0_2_0_1_1.png","label":"ボンドーネ","voiceFile":"bondone_0045.mp3","target":"message"}
+	「く、ぬぅ……！　ジュリオ、ッ……！
+	　……はっ、はあ、はあ、ハ……ッ、ハア……！
+	　――おい、兵隊ども……！」
+
+@@message{"faceFile":"36_fa_bondone_0_4_0_1_1.png","label":"ボンドーネ","voiceFile":"bondone_0046.mp3","target":"message"}
+	「なにを……しておるか！
+	　はやく、こやつを部屋に連れてゆかんか！」
+
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep1","volume":0.7,"file":"SE_Footstep_0005.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"FukusuStep1"}
+	当主の怒声に、それまで枯れ草のようにただ立ってい
+	た私兵たちはギクッと身をこわばらせて敬礼し――
+	そして、犬のようにうずくまるジュリオに群がる。
+
+@@message{"faceFile":"05_fa_giulio_bad1_1_5_2_2_0_0_2.png","label":"ジュリオ","voiceFile":"giulio_0198.mp3","target":"message"}
+	「ぅ、うう……あ、う…………
+	　ごめ、ごめん、なさい……おじいさ、ま……」
+
+@@se{"playCount":0,"ambient":false,"id":"BellettStep1","volume":1,"file":"SE_Footstep_0022.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"BellettStep1"}
+	そこに、騒ぎに気がついたこのボンドーネ屋敷の執事、
+	ベレットも駆けつけてくる。
+	禿頭の老人だが、青年のような体つきの執事は、
+
+@@soundfade{"time":250,"volume":0,"target":"BellettStep1"}
+@@message{"faceFile":"47_bellett_0_0_0_0.png","label":"ベレット","voiceFile":"bellett_0001.mp3","target":"message"}
+	「……申し訳もございません、旦那様――
+	　坊ちゃまが部屋の外に出てしまうなどとは」
+
+@@message{"faceFile":"36_fa_bondone_0_2_0_1_1.png","label":"ボンドーネ","voiceFile":"bondone_0047.mp3","target":"message"}
+	「ハァ、ハァ……は……！
+	　――不手際だぞ、ベレット」
+
+@@message{"faceFile":"47_bellett_0_0_0_0.png","label":"ベレット","voiceFile":"bellett_0002.mp3","target":"message"}
+	「私めの不徳のいたす限り……」
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_1.png","label":"ボンドーネ","voiceFile":"bondone_0048.mp3","target":"message"}
+	「もういい、はやくこいつを連れて行け……！
+	　――別館の、客室に入れておくんだ」
+
+@@message{"faceFile":"47_bellett_0_0_0_0.png","label":"ベレット","voiceFile":"bellett_0003.mp3","target":"message"}
+	「……。はい、お命じのままに……」
+
+@@message{"target":"message"}
+	ベレット執事は深々とお辞儀をすると、ジュリオの身
+	体をボロ布か何かのように捕らえた私兵たちを引き連
+	れて……足早に、応接間をあとにした。
+
+//;SE:多数の足音
+// →[divan06_01bondone03:]
+@@sestop{}
+// END

@@ -1,0 +1,64 @@
+//シーンID[ divan03_09utopia07 ]
+
+@@soundfade{"volume":0,"time":0}
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+//;演出　いきなり現実に揺り戻される
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_1_0_1_0_1.png","label":"バクシー","voiceFile":"baxy_1357.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_1_4_0_1_0_1.png","label":"バクシー","voiceFile":"baxy_1358.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+//;ジュリオの夢を見た場合のメモ表示
+@@if{"query":[{"value":1,"name":"Flag_P_VegasEnd_02","exp":"=="}],"type":"or"}
+@@params{"randomFlg":false,"global":false,"parameter":{"Memo_Daivan_Flag_P_VegasEnd_02_divan03_09utopia06_b_a_giulio":"‐夢：死線"}}
+@@endif
+//----
+//;過去の夢を見た場合はメモ表示
+@@if{"query":[{"value":1,"name":"Flag_P_DivanEnd_04","exp":"=="}],"type":"or"}
+@@params{"randomFlg":false,"global":false,"parameter":{"Memo_Daivan_Flag_P_DivanEnd_04_divan03_09utopia06_a_flashback":"‐夢：養育志願"}}
+@@endif
+//----
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_5_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1964.mp3","target":"message"}
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_1_2_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1359.mp3","target":"message"}
+
+@@se{"playCount":0,"ambient":false,"id":"bed","volume":1,"file":"SE_bed2.mp3"}
+
+@@message{"target":"message"}
+
+@@soundfade{"volume":0,"target":"bed"}
+//;演出　だんだん眠くなる
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+//;演出　眠った
+@@image{"file":"BG03_07_03_bokeh8px.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;演出　眠った
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1500,"pattern":"amf04_cylindrical01_vrt.png"}
+@@wait{"force":false,"time":1500}
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+// →[divan03_10luchino:]
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":1000}
+@@sestop{}
+// END

@@ -1,0 +1,533 @@
+//シーンID[ prison02_01AM04_giulio_ep03 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+//;２日め午前　ジュリオ:対面済み
+//;背景:刑務所/食堂（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	С работой пока закончили.
+	Холлманы сразу расползаются
+	бездельничать или играть на мелочь.
+
+@@message{"target":"message"}
+	Незаметно ускользаю
+	из их компании…
+
+@@image{"file":"BG01_08_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+	До следующего дела
+	ещё есть немного времени.
+	Наверное, разумнее
+
+@@message{"target":"message"}
+	связаться с нашими из CR:5,
+	пока могу свободно ходить.
+
+@@message{"target":"message"}
+	Главное — сведения.
+	Тюрьма с каждым днём
+	катится всё глубже в дерьмо.
+
+@@message{"target":"message"}
+	И улучшений,
+	скорее всего, не предвидится.
+
+@@message{"target":"message"}
+	Но лучше знать,
+	какие беды выстроились в очередь,
+	чем оставаться в неведении.
+
+@@message{"target":"message"}
+	Для этого…
+
+@@message{"target":"message"}
+	Мастер ножа…
+
+@@message{"target":"message"}
+	Капо CR:5, боевик.
+	Мастер ножа Джулио.
+
+//;背景:刑務所/１階通路（昼）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":0.75,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	Его упекли сюда последним.
+	Может, он что-то знает
+	о воле, о наших из CR:5
+
+@@message{"target":"message"}
+	и о враждебных бандах.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@wait{"force":false,"time":500}
+//;背景:刑務所/上階通路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+	Спешу в его корпус.
+	Времени мало.
+	Если его вывели на работы —
+
+@@message{"target":"message"}
+	всё зря.
+
+@@message{"target":"message"}
+	Но…
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+//;ジュリオ登場
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_5_0_3_1_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0036.mp3","target":"message"}
+	«А… Джан…»
+
+@@message{"faceFile":"01_fa_gian_1_0_1_5_1_0_0.png","label":"Джан","voiceFile":"gian_0198.mp3","target":"message"}
+	«Приветствую! Как поживает дядюшка — мастер ножа?»
+
+@@message{"target":"message"}
+	Моя маленькая ставка сыграла.
+	Джулио достался лёгкий труд…
+	Вернее, освобождение от работ
+
+@@message{"target":"message"}
+	и свободное время.
+
+@@message{"target":"message"}
+	Высокий красавчик
+	рассеянно стоит в коридоре
+	с метлой в руках.
+
+@@message{"target":"message"}
+	При виде меня
+	на его лице появляется
+	неумелая улыбка.
+
+@@message{"target":"message"}
+	И чего улыбается?
+	Всего-то я пришёл.
+	Ладно…
+
+@@message{"target":"message"}
+	Проверяю,
+	не смотрит ли кто…
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_0199.mp3","target":"message"}
+	«Как работается?
+	Извините, что отвлекаю».
+
+@@message{"faceFile":"05_fa_giulio_2_0_0_0_2_0_0_0.png","label":"Джулио","voiceFile":"giulio_0037.mp3","target":"message"}
+	«Н-нет… Спасибо… вам».
+
+@@message{"target":"message"}
+	За что это мне спасибо?
+	Всё такой же непонятный
+	этот господин капо.
+
+@@message{"target":"message"}
+	Он правда убийством
+	на жизнь зарабатывает?..
+
+@@se{"playCount":0,"ambient":false,"id":"Giulio_Hand01","volume":1,"file":"SE_RBSE_0251.mp3"}
+@@screeneffect{"y":6,"type":"shake2small","time":250,"x":6}
+@@message{"target":"message"}
+	Вдруг его рука тянется ко мне,
+	словно хочет что-то схватить.
+	Я невольно пугаюсь.
+
+@@soundfade{"time":250,"volume":0,"target":"Giulio_Hand01"}
+@@message{"faceFile":"05_fa_giulio_5_0_0_1_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0038.mp3","target":"message"}
+	«Джан… Я… Вот… это…»
+
+@@message{"target":"message"}
+	Господин капо, мастер ножа…
+	Этот красавчик Джулио
+	другой рукой лезет
+
+@@message{"target":"message"}
+	в карман робы,
+	что-то достаёт
+	и протягивает мне.
+
+@@se{"playCount":0,"ambient":false,"id":"Giulio_Paper01","volume":1,"file":"SE_A6_17479.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"Giulio_Paper01"}
+	Маленький мятый листок.
+	Чёрный, тонкий,
+	примерно с почтовую открытку.
+
+@@message{"target":"message"}
+	Пахнет чем-то
+	едким, маслянистым…
+
+@@sestop{"id":"Giulio_Paper01"}
+@@soundfade{"volume":0,"time":1500}
+//;SE:紙切れをひったくる
+@@message{"faceFile":"01_fa_gian_2_0_1_2_0_2_0.png","label":"Джан","voiceFile":"gian_0200.mp3","target":"message"}
+	«Неужели?! Эй, погоди!..»
+
+@@se{"playCount":0,"ambient":false,"id":"Gian_GetPaper","volume":1,"file":"SE_A6_17469.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":true,"id":"Gian_HeartBeat","volume":0.7,"file":"SE_Medical_0004.mp3"}
+	Выхватываю бумажку
+	и прячу в ладонях.
+	Сердце колотится.
+
+@@message{"target":"message"}
+	Успокаиваю его
+	и оглядываюсь.
+
+@@soundfade{"time":250,"volume":0,"target":"Gian_GetPaper"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Опасно-то как…
+	Ладно, никто не видел. Но…
+
+@@message{"target":"message"}
+	Кошусь на листок,
+	будто вскрываю последнюю карту
+	в покере, где уже уравнял
+
+@@message{"target":"message"}
+	чужую ставку в десять долларов…
+	Точно.
+
+@@message{"target":"message"}
+	Копирка.
+	Самая обычная, дешёвая.
+	Для бумажной работы.
+
+@@message{"target":"message"}
+	Подложишь её —
+	и слова с цифрами,
+	написанные карандашом, отпечатаются.
+
+@@message{"target":"message"}
+	Но в тюрьме такую копирку
+	найдёшь только там,
+	куда обычного зэка не пустят…
+
+@@soundfade{"time":1500,"volume":0,"target":"Gian_HeartBeat"}
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@sound{"volume":1,"file":"BGM_05.mp3"}
+@@message{"faceFile":"05_fa_giulio_5_0_0_1_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0039.mp3","target":"message"}
+	«Когда меня заставили убирать
+	в комнате надзирателей…
+	Я вынул её из учётной книги…»
+
+@@message{"faceFile":"01_fa_gian_3_0_4_0_1_1_0.png","label":"Джан","voiceFile":"gian_0201.mp3","target":"message"}
+	«Ты что?! Это же страшно опасно…»
+
+@@message{"faceFile":"05_fa_giulio_2_0_1_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0040.mp3","target":"message"}
+	«Всё хорошо… Не заметили».
+
+@@message{"target":"message"}
+	Он говорит так спокойно…
+	А ведь за такое, если поймают,
+	одним карцером не отделаешься.
+
+@@message{"target":"message"}
+	Непривычные к тюрьме люди
+	слишком уж смелые.
+
+@@message{"target":"message"}
+	Да, я хотел сведений.
+	Но чтобы зайти так далеко…
+	Разворачиваю копирку.
+
+@@message{"target":"message"}
+	Ею пользуются до тех пор,
+	пока изнанка не засохнет
+	как рукав сопливого пацана.
+
+@@message{"target":"message"}
+	Всё написанное
+	наслаивается друг на друга…
+
+@@message{"faceFile":"01_fa_gian_4_0_2_0_2_1_0_0.png","label":"Джан","voiceFile":"gian_0202.mp3","target":"message"}
+	«Её использовали только раз?!»
+
+@@message{"faceFile":"05_fa_giulio_3_0_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0041.mp3","target":"message"}
+	«Да… Поэтому и взял».
+
+@@message{"target":"message"}
+	И опять этот барчук
+	говорит как ни в чём не бывало.
+	Попадись он —
+
+@@message{"target":"message"}
+	досталось бы всем капо CR:5.
+	И мне, с моей-то
+	богатой биографией…
+
+@@message{"target":"message"}
+	Но всё же хочется присвистнуть.
+	На копирке, использованной один раз,
+	чётко проступает почерк —
+
+@@message{"target":"message"}
+	на удивление аккуратный
+	и разборчивый.
+
+@@message{"target":"message"}
+	По-английски: «Заключённые».
+	Число: «112».
+	День недели, количество охраны
+
+@@message{"target":"message"}
+	и имя ответственного…
+
+@@message{"faceFile":"01_fa_gian_1_0_4_3_0_1_0.png","label":"Джан","voiceFile":"gian_0203.mp3","target":"message"}
+	«Воскресенье… Завтра!..
+	Заключённые… И это число… Значит…»
+
+//;↓仕事がらみなので、結構スラスラしゃべれます
+@@message{"faceFile":"05_fa_giulio_5_0_0_1_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0042.mp3","target":"message"}
+	«Наверное, столько заключённых…
+	завтра привезут сюда.
+	Со мной тоже примерно столько привезли».
+
+@@message{"faceFile":"01_fa_gian_1_0_8_3_4_1_0.png","label":"Джан","voiceFile":"gian_0204.mp3","target":"message"}
+	«Что?! Чёрт… Тут уже такой кошмар,
+	а они ещё сотню с лишним впихнут?!
+	О чём они думают, сволочи?!»
+
+@@message{"target":"message"}
+	Сверлю копирку взглядом,
+	будто хочу прожечь.
+	Потом сминаю потной ладонью.
+
+@@message{"target":"message"}
+	Хуже некуда.
+	Ещё сотня?..
+
+@@message{"target":"message"}
+	Кому, как не администрации,
+	знать, что Мэдисон
+	уже трещит по швам?
+
+@@message{"target":"message"}
+	И ещё сто человек?!
+	Зачем?..
+
+@@message{"faceFile":"05_fa_giulio_2_0_1_0_4_0_0_0.png","label":"Джулио","voiceFile":"giulio_0043.mp3","target":"message"}
+	«С такой охраной… Наверное, как тогда, со мной.
+	Везут опасных преступников,
+	связанных с бандами и мафией…»
+
+@@message{"target":"message"}
+	Бернардо и остальные говорили:
+	о массовом аресте наших солдат
+	ничего не слышно.
+
+@@message{"target":"message"}
+	Значит…
+
+@@message{"faceFile":"01_fa_gian_1_0_3_3_6_1_0.png","label":"Джан","voiceFile":"gian_0205.mp3","target":"message"}
+	«Новенькие — из вражеских банд?..»
+
+@@message{"faceFile":"05_fa_giulio_1_0_1_0_0.png","label":"Джулио","voiceFile":"giulio_0044.mp3","target":"message"}
+	«Скорее всего… да».
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"kaiten.png"}
+	Этот жирный ублюдок Брукс…
+	Что он задумал?
+	Что это значит?..
+
+@@message{"target":"message"}
+	Тут ведь может начаться
+	нечто похуже бунта.
+	Зачем же?..
+
+@@message{"faceFile":"05_fa_giulio_2_0_1_0_2_0_0_0.png","label":"Джулио","voiceFile":"giulio_0045.mp3","target":"message"}
+	«Джан… Вы…»
+
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf05_circle01.png"}
+@@se{"playCount":0,"ambient":false,"id":"Gian_EreasePaper","volume":1,"file":"SE_A6_17479.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Gian_EreasePaper"}
+	Чёрт, я оцепенел.
+	В глазах потемнело.
+	Снова оглядываюсь
+
+@@message{"target":"message"}
+	и запихиваю скомканную копирку
+	в рот.
+	Мерзость.
+
+@@image{"file":"05_st_giulio_prison_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_5_0_1_1_4_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0046.mp3","target":"message"}
+	«Это… яд! Выплюньте, я сам уничтожу…»
+
+@@message{"faceFile":"01_fa_gian_3_0_0_0_3_0_0.png","label":"Джан","voiceFile":"gian_0206.mp3","target":"message"}
+	«Мгх… Уже… проглотил.
+	Фух… Ха-ха, спасибо. Вот что значит капо!
+	Горячие новости, ничего не скажешь».
+
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_5_0_3_1_4_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0047.mp3","target":"message"}
+	«Я… оказался… полезен?..»
+
+@@message{"faceFile":"01_fa_gian_4_0_0_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_0207.mp3","target":"message"}
+	«Да. Новости хуже некуда.
+	Но знать в сто раз лучше, чем не знать.
+	Я твой должник, дядюшка».
+
+@@image{"file":"05_st_giulio_prison_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_3_0_1_1_1_0_1.png","label":"Джулио","voiceFile":"giulio_0048.mp3","target":"message"}
+	«Д-да… Только… это “дядюшка”…
+	Не могли бы вы… перестать? Я…»
+
+@@message{"faceFile":"01_fa_gian_2_0_0_4_4_0_0.png","label":"Джан","voiceFile":"gian_0208.mp3","target":"message"}
+	«А? Но я-то рядовой. Даже если ты не против,
+	есть же приличия.
+	Заметят — взбучку-то мне дадут…»
+
+@@message{"faceFile":"05_fa_giulio_5_0_1_1_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0049.mp3","target":"message"}
+	«Но это… уже…
+	Ведь вы… уже?..»
+
+@@message{"faceFile":"01_fa_gian_2_0_3_2_0_0_0.png","label":"Джан","voiceFile":"gian_0209.mp3","target":"message"}
+	«Уже? Что это значит?»
+
+@@message{"faceFile":"05_fa_giulio_2_0_1_0_2_0_0_0.png","label":"Джулио","voiceFile":"giulio_0050.mp3","target":"message"}
+	«Разве… Бернардо вам…
+	ещё не рассказал?..»
+
+@@message{"target":"message"}
+	Что он имеет в виду?
+	Ведь и Бернардо
+	с другими капо
+
+@@message{"target":"message"}
+	тоже как-то так
+	загадочно намекали…
+
+@@message{"faceFile":"01_fa_gian_4_0_0_1_3_0_0_0.png","label":"Джан","voiceFile":"gian_0210.mp3","target":"message"}
+	«Ха-ха, меня, что ли, из Семьи выгнали?
+	Тогда ты уже мне не дядюшка, а я не рядовой…
+	Хотя из мафии выходят только вперёд ногами…»
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"05_fa_giulio_5_0_1_0_4_0_0_1_0.png","label":"Джулио","voiceFile":"giulio_0051.mp3","target":"message"}
+	«Н-нет!.. Не…»
+
+@@message{"faceFile":"01_fa_gian_2_0_3_2_3_2_0.png","label":"Джан","voiceFile":"gian_0211.mp3","target":"message"}
+	«Ох… Тогда в чём дело?»
+
+@@image{"file":"05_st_giulio_prison_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_3_0_1_0_1_0_0.png","label":"Джулио","voiceFile":"giulio_0052.mp3","target":"message"}
+	«Через несколько дней
+	должно прийти официальное сообщение…»
+
+@@message{"faceFile":"01_fa_gian_2_0_10_2_2_0_0.png","label":"Джан","voiceFile":"gian_0212.mp3","target":"message"}
+	«Сообщение? Приказ, значит…»
+
+@@message{"faceFile":"05_fa_giulio_2_0_1_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0053.mp3","target":"message"}
+	«Да… Наверное, завтра…
+	Когда привезут заключённых…
+	Воспользуются суматохой и передадут…»
+
+@@message{"target":"message"}
+	На этом мастер ножа замолкает.
+	Смотрит на меня так,
+	будто у него что-то болит…
+
+@@message{"target":"message"}
+	Не знаю, что именно придёт.
+	Но, похоже, это окончательно
+	добьёт мою некогда
+
+@@message{"target":"message"}
+	беззаботную тюремную жизнь.
+
+@@message{"target":"message"}
+	Понимая это,
+	киваю мастеру ножа.
+
+@@message{"faceFile":"01_fa_gian_3_0_4_0_1_0_0.png","label":"Джан","voiceFile":"gian_0213.mp3","target":"message"}
+	«Хорошо. Когда придёт… ещё поговорим».
+
+@@message{"faceFile":"05_fa_giulio_5_0_3_1_0_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0054.mp3","target":"message"}
+	«Да… Д-да, Джан…»
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep2","volume":1,"file":"SE_Footstep_0013.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG01_10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	Почему он так привязался
+	ко мне, мелкой сошке?
+	Капо, убийца, мастер ножа Джулио…
+
+@@message{"target":"message"}
+	Подмигиваю ему,
+	поворачиваюсь спиной
+	и неторопливо ухожу.
+
+@@message{"target":"message"}
+	Чёрт. Одно за другим…
+
+@@message{"target":"message"}
+	Пора в столовую,
+	к холлманским делам.
+	А главное…
+
+@@soundfade{"time":1500,"volume":0,"target":"GianStep2"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"BG01_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+	Завтра придёт беда,
+	против которой мне
+	нечего предпринять.
+
+@@message{"target":"message"}
+	Вероятно, вражеские бандиты
+	нахлынут в Мэдисон
+	новой толпой заключённых.
+
+@@message{"target":"message"}
+	Сложившееся равновесие сил
+	рухнет.
+	Карту насилия нарисуют заново.
+
+@@message{"target":"message"}
+	Что же делать?..
+
+@@message{"target":"message"}
+	Надо было
+	давным-давно сбежать…
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep3","volume":1,"file":"SE_Footstep_0013.mp3"}
+	Бормочу себе под нос
+	бессмысленную фразу,
+	от пустоты которой самому тошно,
+
+@@message{"target":"message"}
+	и иду дальше
+	по этой худшей из тюрем.
+
+@@soundfade{"time":1000,"volume":0,"target":"GianStep3"}
+// →[prison02_02PM01_intro:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

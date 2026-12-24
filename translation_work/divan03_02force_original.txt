@@ -1,0 +1,417 @@
+//シーンID[ divan03_02force ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;背景:デイバン/ダウンタウン（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_45_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":0,"file":"BGM_bad20.mp3"}
+@@soundfade{"volume":1,"time":1000}
+	旧市街の一角にある、一件のカフェ。
+	２０世紀に入ってすぐに作られたその店は、古びて店
+	内もガラスも煤けてはいたが――
+
+@@message{"target":"message"}
+	ザ・フォース――７月４日を意味する店名は、そこが
+	ただのモグリ酒場やチンピラの巣ではないと宣言する
+	かのように真鍮の看板を鈍く輝かせていた。
+
+//;背景:デイバン/ダウンタウン/ザ・フォース/店内（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_52_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0001.mp3","target":"message"}
+	「……ひさしぶりだな、リック。
+	　お前がこの店に来てくれるのは――
+	　どれだけぶりだ？　このマカロニ野郎め。ははっ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0142.mp3","target":"message"}
+	「……すまんな。前に会ったのは――
+	　おまえが入院中だった、な。
+	　傷の具合はどうだ、ロン？」
+
+@@se{"playCount":0,"ambient":false,"id":"chair2","volume":1,"file":"SE_A6_06171.mp3"}
+	カフェの椅子に腰を掛けた、リッカルド。
+	その前にいるのは――車椅子に腰かけた壮年の男、こ
+	の店の主人のロニー・アーレンだった。
+
+@@soundfade{"time":500,"volume":0,"target":"chair2"}
+	主人は、古びたカーキ色の軍服の上着を着て。
+	そして足にはまだ包帯と添え木があてられていた。
+	その男が――ひび割れのような笑みを浮かべる。
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0002.mp3","target":"message"}
+	「クリスマスの頃には添え木も取れるさ。
+	　……来年には――杖を使えば歩けるだろう。
+	　そんな顔するな、リック。俺は平気だ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_2_2_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0143.mp3","target":"message"}
+	「……すまん。あのとき――
+	　集会に、俺も出ていれば……」
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0003.mp3","target":"message"}
+	「おまえは、もう組合の人間だろう？
+	　――あのときは……
+	　俺たちも甘かった、まさか、な……」
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0004.mp3","target":"message"}
+	「ヨーロッパの大戦で――
+	　マルヌの泥の中で戦ってきた俺たちがまさか……
+	　祖国の陸軍に撃たれるとは」
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0005.mp3","target":"message"}
+	「……戻ったときは英雄だと――クソっ！
+	　それがなんだ、２０年も経たないうちに俺たち
+	　帰還兵はゴミ扱いだ……！　ちくしょう……」
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0006.mp3","target":"message"}
+	「なにが、ボーナスアーミーだ……！
+	　くそったれ、俺たちはただ――くそっ……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_1_0_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0144.mp3","target":"message"}
+	「あれから……１４年か――
+	　なんにも、変わっちゃいないな……。
+	　この国も、俺たちも……」
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0007.mp3","target":"message"}
+	「俺はまだマシだ、この店がある――
+	　けど戦友たちは……クソみたいな不況つづきで駐車
+	　場の案内係の仕事もないありさまだ」
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0008.mp3","target":"message"}
+	「餓え死にするよりは、と国に訴えたら――
+	　……あのゴマすり野郎、俺たちに銃剣を向けやがっ
+	　た、撃ちやがった……！」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_2_0_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0145.mp3","target":"message"}
+	「……すまん、ロン。
+	　集会に出なかった、卑怯者の俺には何も言えないな」
+
+//;----
+@@image{"file":"BG03_45_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼wasのデフォルトの命令セットはアルファ値がないためunityだと不可視状態に処理される
+//SepiaとSepia_REVには同一のマトリクスを書くこと
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_Sepia","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"back"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	ボーナスアーミー事件。
+	１９３２年の６月、第一次大戦からの帰還兵たちが
+	年金支給の前倒しを求めて首都へと行進した事件――
+
+@@message{"target":"message"}
+	その事件は、マッカーサー将軍の指揮する陸軍によって
+	帰還兵たちの集団が鎮圧されたことにより終結。
+	帰還兵たちは多数の死傷者を出した……
+
+@@message{"target":"message"}
+	その事件ののち、なお……
+	帰還兵たちへの支援は何一つ、なされないままだった。
+	不況に喘いでいるのは帰還兵たちだけではないと――
+
+@@message{"target":"message"}
+	世論は帰還兵たちを支持してはいたが……
+	彼らへの具体的な支援が行われるのは、１９３５年に
+	なってからだった。
+
+//;----
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"back"}
+@@image{"file":"BG03_52_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0009.mp3","target":"message"}
+	「こんなことなら……
+	　俺もマルヌの泥の中で死んでおけば――」
+
+@@message{"target":"message"}
+	そこに、店の奥から一人の女性が――
+	若くはないが、品のいいドレスとエプロンを付けた
+	ロニーの妻がコーヒーの盆を運んでくる。
+
+//;SE:茶器を置く
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"shoki","volume":0.6,"file":"SE_Kitchen_0017.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"shoki"}
+@@wait{"force":false,"time":750}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_0_0_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0146.mp3","target":"message"}
+	「ありがとう、クララ。
+	　――ロン、お前には彼女も、子供もいる。
+	　馬鹿なことを言うもんじゃない」
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0010.mp3","target":"message"}
+	「……すまん。
+	　クソっ、ドイツ軍の機銃陣地の前でも負傷しなかっ
+	　た不死身のロンが、まさか味方にやられるとは――」
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0011.mp3","target":"message"}
+	「負傷すると気弱になる、もんだな……。
+	　――飲めよ、リック」
+
+@@message{"target":"message"}
+	ああ、とリッカルドは答え――
+	古びた店の空気の中に、ゆっくりした弦楽器の曲のよ
+	うなコーヒーの香りが満ちて、流れる。
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0012.mp3","target":"message"}
+	「……。それで、リック。
+	　――電話でも聞いたが……
+	　昔の兵隊仲間を集める、だと？」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_1_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0147.mp3","target":"message"}
+	「……ああ。たのむ、ロン。
+	　おまえならボーナスアーミーに参加した連中に……
+	　政府に見捨てられた連中に顔が利くはずだ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_2_1_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0148.mp3","target":"message"}
+	「そいつらに……声をかけてほしい。
+	　マルヌのリトル・ジョージが男を集めていると――
+	　カネで命を捨てられる男を集めている、と」
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0013.mp3","target":"message"}
+	「……。おまえ、組合の仕事は……」
+
+@@message{"target":"message"}
+	そこまで言って、店の主人のロニーは――
+	背後で陶器の人形のように控えていた妻に言って、彼
+	女を店の奥に下がらせる。
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0014.mp3","target":"message"}
+	「……すまないが、リック」
+
+@@message{"target":"message"}
+	リッカルドの親友は、後ろ暗い仕事に手を染めている
+	友のことをマフィアとは呼ばず、組合と言い……
+	それでも、その目をいぶかしげに細めた。
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0015.mp3","target":"message"}
+	「イタリア人組合の荒事には……悪いが、俺は協力で
+	　きん。戦友たちも同じ――」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_0_1_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0149.mp3","target":"message"}
+	「違うんだ。組合は関係ない。
+	　――人種も、組織も、国家も、主義もない。
+	　ただ……カネで人殺しができるやつがほしい」
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0016.mp3","target":"message"}
+	「……人種も、組織もない？
+	　ネバーランドとでも戦争する気か？
+	　相手は誰だ、言えよ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_4_2_1_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0150.mp3","target":"message"}
+	「このデイバンに巣食っているヤクザどもさ。
+	　よその街から来たくそったれた外道ども。
+	　それに、デイバンの便所の隅で震えているマフィア――」
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0017.mp3","target":"message"}
+	「本気か……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_0_1_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0151.mp3","target":"message"}
+	「そいつらをぶっ潰す。
+	　邪魔するやつはサツだろうが、なんだろうが――
+	　たのむ、ロン。協力してくれないか？」
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0018.mp3","target":"message"}
+	「……お前はもっと、こう――
+	　手堅いやつだと思っていたんだが、どうした？
+	　今のお前、なんというか……」
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0019.mp3","target":"message"}
+	「なにかの病気にかかったみたいだぞ。
+	　……フィーバーしてるってやつだ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_4_0_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0152.mp3","target":"message"}
+	「そうかもな。
+	　……俺はちょっとイカれちまってる」
+
+@@se{"playCount":0,"ambient":false,"id":"bag","volume":1,"file":"SE_LF_0009.mp3"}
+@@soundfade{"volume":0,"time":1000}
+	リッカルドはそう言うと――
+	足元においていた、キャンバスのバッグを持ち上げる。
+	その中身を、リッカルドは開いてみせる。
+
+@@soundfade{"time":500,"volume":0,"target":"bag"}
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0020.mp3","target":"message"}
+	「……！？　な……！
+	　……すまん、さすがにたまげたぜ――
+	　どうした、それは……まともなカネには見えないぞ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_0_1_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0153.mp3","target":"message"}
+	「ああ、まともじゃないさ。
+	　だが……カネだ。足の付かない、いい子の現ナマだ。
+	　こいつで――男たちを集めたい」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_0_1_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0154.mp3","target":"message"}
+	「カネなら、まだある。
+	　カネで人を殺せる男、カネで命を捨てられる男。
+	　――帰還兵にならゴマンといるはずだ」
+
+@@message{"target":"message"}
+	その袋には、ヴァルターが活動資金として取り分けた
+	数千ドルの現金が――発行番号が不揃いの使い古され
+	た札の束が詰まっていた。
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0021.mp3","target":"message"}
+	「……どうやら、そのカネの出所は聞かないほうが良
+	　さそうだな――
+	　その戦争のアタマは、おまえじゃあ……あるまい？」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_1_1_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0155.mp3","target":"message"}
+	「ああ。だが、嫌でも――
+	　近いうちに新聞で、ラジオで、俺たちの名を。
+	　いまの俺のあるじの名を、嫌でも見聞きすることになる」
+
+@@message{"target":"message"}
+	店の主人は、車椅子の上で少しの間、考え……
+	そして。
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0022.mp3","target":"message"}
+	「……わかった。
+	　仲間のうち――スラムにたむろしている連中に、話
+	　してみるよ」
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0023.mp3","target":"message"}
+	「雇い主は、おまえでいいんだなリック？
+	　マルヌのリトル・ジョージが、本物の男を集めてい
+	　る、と――」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_0_1_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0156.mp3","target":"message"}
+	「ああ、それでいい。
+	　相手が腐れ外道のヤクザということも」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_1_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0157.mp3","target":"message"}
+	「――１回の襲撃ごとに報酬を払う。
+	　シラミにたかられて飢え死にするよりはましだ、と」
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0024.mp3","target":"message"}
+	「わかった。
+	　この店を連絡先に使ってくれ。
+	　……お前には、どうやって連絡を取ればいい？」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_1_0_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0158.mp3","target":"message"}
+	「今、仲間が安全な電話線を用意している。
+	　それが繋がるまでは――」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_0_0_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0159.mp3","target":"message"}
+	「俺がこの店にくるよ。
+	　もちろん――男たちが集まったら、集合場所は別の
+	　場所を使う。お前と店には迷惑はかけないよ」
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0025.mp3","target":"message"}
+	「いいだろう。今日にでも、話をしに行くよ。
+	　……クソっ、ああ……！
+	　俺も、こんな足じゃあなければな――」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_0_2_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0160.mp3","target":"message"}
+	「そりゃ、不死身のロンが来てくれたら心強いさ。
+	　だが、今のお前には……な。
+	　この店と、クララをだいじにな――あと、これを」
+
+@@se{"playCount":0,"ambient":false,"id":"fuutou","volume":1,"file":"SE_Apparel_0006.mp3"}
+	そう言って、リッカルドは……
+	上着の懐から出した、新聞紙で包んだ封筒のようなも
+	のを戦友の手の上に置いた。
+
+@@soundfade{"time":500,"volume":0,"target":"fuutou"}
+	それは中身を見ずとも……
+	その形で、１ドル札だとすると２００ドルほどの札束
+	だと雄弁に語っていた。
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0026.mp3","target":"message"}
+	「……！　おい、リック！　どういう――」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_2_2_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0161.mp3","target":"message"}
+	「おまえには迷惑をかけるからな。
+	　……６月の行進には、行けなくてすまなかった。
+	　その代わりじゃあ無いが……使ってくれ」
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0027.mp3","target":"message"}
+	「……クソっ！　勝手な野郎だ！
+	　いつもそうだ、お前は……このマカロニ野郎。
+	　……。すまん……助かる――」
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0028.mp3","target":"message"}
+	「最近は税金どころか、仕入れもきつくってな……。
+	　俺がこんな身体じゃなければ……」
+
+@@se{"playCount":0,"ambient":false,"id":"chair","volume":1,"file":"SE_A6_06171.mp3"}
+@@image{"file":"08_st_riccardo_002_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"chair"}
+	リッカルドは席を立つと――
+	車椅子の上で、無念に歯噛みする戦友の肩を大きな手
+	で数度、あたたかく叩いた。
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_0_0_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0162.mp3","target":"message"}
+	「そのカネでいい医者にかかってくれ。
+	　――また来る。クララによろしく」
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0029.mp3","target":"message"}
+	「……ありがとう。
+	　そういえば――おまえ、嫁さんと娘は……？」
+
+@@image{"file":"08_st_riccardo_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;左前＝ひだりまえ
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_2_0_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0163.mp3","target":"message"}
+	「……ああ、ベアトリクスはいま、な――
+	　少し前から、カミさんの実家に戻ってるんだ。
+	　俺のシゴトが左前だったもんでな……」
+
+@@image{"file":"08_st_riccardo_002_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_4_0_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0164.mp3","target":"message"}
+	「でも……。ちょうどよかったぜ」
+
+@@message{"target":"message"}
+	店の主人は、そうか……、とだけ答えると。
+	ふと、何かを思い出したように車椅子の車輪を押し、
+	店のカウンターの方へ向かい……そして戻ってくる。
+
+@@message{"target":"message"}
+	その手には……革ケースから伸びた、太い棒。
+	古びた、そして赤黒い泥汚れがこびりついたままのス
+	コップが握られていた。
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_3_0_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0165.mp3","target":"message"}
+	「こいつは――なつかしいな、おい。
+	　まだ持っていたのか」
+
+@@message{"faceFile":"","label":"ロニー","voiceFile":"ronny_0030.mp3","target":"message"}
+	「店の用心のために置いといたんだがな。
+	　……もう俺じゃあコイツを振り回せそうにない。
+	　使ってくれよ、リトル・ジョージ」
+
+@@message{"target":"message"}
+	初代大統領の少年時代の名を冠した、欧州大戦からの
+	帰還兵リッカルドは……
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_2_0_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0166.mp3","target":"message"}
+	「……ありがとう。
+	　そこらの斧より、こいつのほうが切れ味いいからな」
+
+@@image{"file":"BG03_52_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	戦場で泥と血を吸った軍用円匙を受け取り、それをか
+	つてのように握りしめるリッカルドの鼻孔と舌に――
+
+@@soundfade{"volume":0,"time":1500}
+	かすかに、だが忘れようもない。
+	泥と硝煙。塩素ガス、ピクリン酸爆薬の刺激臭。
+	そして血と鉄錆が、亡霊のように忍び寄って、臭った。
+
+@@image{"file":"BG03_52_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@wait{"force":false,"time":500}
+//;シーン終わり　フェードアウト
+//;リッカルドの任務シーン　ここまでです
+// →[divan03_03portoffice:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+@@sestop{}
+// END

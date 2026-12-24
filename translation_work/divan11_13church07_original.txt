@@ -1,0 +1,315 @@
+//シーンID[ divan11_13church07 ]
+
+@@sound{"volume":1,"file":"BGM_bad19.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:デイバン/ダウンタウン/教会/礼拝堂（夜、暗）
+//;SE:礼拝堂の中へ駆け込み、足が急ブレーキ
+//;SE:マシンガン　短く（タマが切れる）
+
+@@image{"file":"BG03_49_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	俺が、海の底のように暗い礼拝堂に駆け込んだ、
+	そこに――
+	開け放たれていた、礼拝堂の向こうから。
+
+@@se{"playCount":0,"ambient":false,"id":"MaxStep1","volume":1,"file":"SE_Footstep_0026.mp3"}
+@@image{"file":"BG03_49_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"MaxStep1"}
+//;SE:走ってくるマックス
+//;マックス登場
+@@image{"file":"11_st_max_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0308.mp3","target":"message"}
+	「くそ、くそ！！　クソが！！
+	　ジャン……ジャァアアアアン！
+	　どこだあ、返事しやがれええ！」
+
+@@message{"target":"message"}
+	マックスだった。
+	その手に、でかい図体と比べるとやけに小さく見える
+	マシンガンを抱えたまま――走り、俺に気づく。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_5_0_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2276.mp3","target":"message"}
+	「……マックス！　すまん！！
+	　敵はどっちからだ！？」
+
+@@image{"file":"11_st_max_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0309.mp3","target":"message"}
+	「う、うわああ！？　あ、あ、ジャン！
+	　てめえ、遅えんだよ！
+	　シャイセ！！　……ハア、はあ！」
+
+@@image{"file":"11_st_max_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0310.mp3","target":"message"}
+	「とんでもねえ数の車と……敵だぁ！！
+	　ポリ公じゃねえ！
+	　ヤクザどもが押し寄せてきやがった！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_3_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2277.mp3","target":"message"}
+	「……ファンクーロ、やっぱりな！
+	　すまねえ、マックス。
+	　俺がドジった、マフィアどもに囲まれるぞ！」
+
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0311.mp3","target":"message"}
+	「ち……ちっくしょおお！
+	　なんで俺様しかいねえときに、そんな！
+	　どど、どうすんだよ、ジャン！？」
+
+@@message{"target":"message"}
+	息を切らして、ガクガクあごを震わせているマックス
+	を前にして……俺は、まばたき１回分、考える。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_8_3_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2278.mp3","target":"message"}
+	「ここのシスターと、ガキどもを裏から車で逃がす！
+	　それまで――ヤクザどもをここで食い止め……
+	　ッ！　ヤベ！」
+
+//;SE:銃を構える　複数　～窓の向こう
+//;SE:屋外からのマシンガン、ピストル、複数の連射
+//;SE:砕けつるガラス、木材
+@@se{"playCount":0,"ambient":false,"id":"MachineGun1","volume":0.5,"file":"SE_Weapon_0036.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":0.5,"file":"SE_Weapon_0034.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG03_49_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@colorflush{"color":-100663297,"time":50,"postTime":100,"preTime":100}
+@@se{"playCount":0,"ambient":false,"id":"glass1","volume":1,"file":"SE_Action_0003.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"mishi1","volume":1,"file":"SE_392.mp3"}
+@@wait{"force":false,"time":250}
+@@colorflush{"color":-218103809,"time":50,"postTime":250,"preTime":100}
+@@soundfade{"time":1500,"volume":0,"target":"glass1"}
+@@soundfade{"time":1000,"volume":0,"target":"mishi1"}
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0312.mp3","target":"message"}
+	「う、うああああ！？　ひえええ！」
+
+@@message{"target":"message"}
+	クッソ……！
+	教会を……撃ちやがった……！
+
+@@message{"target":"message"}
+	俺たちの頭上を、怒り狂ったハチのように鉛玉が荒れ
+	狂って飛んでゆく。
+	礼拝堂のガラスが、壁が、椅子が引き裂かれる。
+
+@@soundfade{"time":500,"volume":0,"target":"MachineGun1"}
+@@soundfade{"time":500,"volume":0,"target":"Pistol1"}
+//;SE:マシンガン数人　いったん停止
+//;※↓　すみません、ここの敵役、マフィア～は、
+//;ここだけのカウントでおねがいいたします
+@@message{"faceFile":"","label":"ボンビエリ組１","voiceFile":"","target":"message"}
+	「……この中だ、ぶち殺せ！！」
+
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep2","volume":0.5,"file":"SE_Footstep_0005.mp3"}
+@@message{"faceFile":"","label":"ボンビエリ組２","voiceFile":"","target":"message"}
+	「裏手に回れ、逃がすなよぉお！」
+
+@@message{"target":"message"}
+	マシンガンで引き裂かれ、破孔になってしまった窓の
+	向こうから男たちの怒声が響いてきた。
+	そして――砂利道、芝を踏みにじるいくつもの靴音。
+
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep2"}
+@@image{"file":"BG03_49_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0313.mp3","target":"message"}
+	「ひ、ひえええ……！　く、くそったれ！
+	　どうすりゃいいんだ、ジャン！？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_3_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2279.mp3","target":"message"}
+	「とにかく……ヤツらを引きつけろ……！
+	　ここを出るぞ、外に出て――」
+
+//;SE:マシンガン　数人
+
+@@se{"playCount":0,"ambient":false,"id":"MachineGun2","volume":0.6,"file":"SE_Weapon_0036.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@se{"playCount":0,"ambient":false,"id":"MachineGun3","volume":0.5,"file":"SE_Weapon_0002.mp3"}
+@@colorflush{"color":-134217729,"time":50,"postTime":250,"preTime":100}
+@@message{"target":"message"}
+	開け放たれた扉の向こう、夜闇が――
+	さらに黒い影で覆い尽くされた、それが見えた瞬間。
+	その黒い影どもの手の中で、銃火がふくれあがった。
+
+//;SE:マシンガン　跳弾　砕ける木材
+//;SE:ルガー発射　２連発　あと４発
+
+@@se{"playCount":0,"ambient":false,"id":"cyodan2","volume":1,"file":"SE_Weapon_0046.mp3"}
+	俺は、その黒い影と、メチャクチャに撃ってくる錆色
+	の銃火に向かって――
+	床に転がったまま、ルガーの引き金を引く。
+
+@@soundfade{"time":500,"volume":0,"target":"cyodan2"}
+@@soundfade{"time":1000,"volume":0,"target":"MachineGun2"}
+@@soundfade{"time":1000,"volume":0,"target":"MachineGun3"}
+@@se{"playCount":0,"ambient":false,"id":"Luger1","volume":1,"file":"SE_45luger.mp3"}
+@@colorflush{"color":-117440513,"time":50,"postTime":250,"preTime":100}
+@@soundfade{"time":500,"volume":0,"target":"Luger1"}
+@@se{"playCount":0,"ambient":false,"id":"Luger2","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":150,"x":8}
+@@soundfade{"time":500,"volume":0,"target":"Luger2"}
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0005.mp3"}
+	グラッと黒い影が揺れ、泥みたいに崩れ落ちる……が。
+	ほかの影たち、銃を持ったマフィアどもが何人も礼拝
+	堂の中に駆け込んで――椅子の背後に飛び込む。
+
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep1"}
+@@message{"faceFile":"","label":"ボンビエリ組１","voiceFile":"","target":"message"}
+	「撃たれた、チクショウ！　奥にいる！」
+
+@@message{"faceFile":"","label":"ボンビエリ組２","voiceFile":"","target":"message"}
+	「出てこい、野良犬野郎！　逃げられねえぞ！！」
+
+//;SE:マシンガン連射　複数　跳弾
+@@se{"playCount":0,"ambient":false,"id":"cyodan1","volume":1,"file":"SE_Weapon_0046.mp3"}
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0314.mp3","target":"message"}
+	「うわ、うわわ、ッ！！　ひい……！」
+
+@@soundfade{"time":500,"volume":0,"target":"cyodan1"}
+@@se{"playCount":0,"ambient":false,"id":"MachineGun4","volume":0.5,"file":"SE_Weapon_0036.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Pistol2","volume":0.5,"file":"SE_Weapon_0034.mp3"}
+@@colorflush{"color":-117440513,"time":50,"postTime":250,"preTime":100}
+@@se{"playCount":0,"ambient":false,"id":"glass2","volume":1,"file":"SE_Action_0003.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"hakai1","volume":0.4,"file":"SE_A1_08143.mp3"}
+@@colorflush{"color":-117440513,"time":50,"postTime":250,"preTime":100}
+@@message{"target":"message"}
+	連中は、暗い礼拝堂の中でメチャクチャに撃ちまくる。
+	伏せている俺とマックスの周囲で椅子が砕け、背後で
+	は流れ弾を食らった祭壇が――
+
+@@soundfade{"time":1000,"volume":0,"target":"glass2"}
+@@soundfade{"time":1000,"volume":0,"target":"hakai1"}
+//;SE:マシンガン　砕ける家具　ガラス
+
+@@message{"target":"message"}
+	マンマとシスター、信徒たち。
+	そしてガキの頃の俺が、孤児たちが祈りを捧げていた
+	祭壇がボール紙みたいにズタズタに――
+
+@@soundfade{"time":1500,"volume":0,"target":"MachineGun4"}
+@@soundfade{"time":1500,"volume":0,"target":"Pistol2"}
+//;SE:遠め　複数台の車、急ブレーキ　ドアの音複数
+
+@@se{"playCount":0,"ambient":false,"id":"brake1","volume":1,"file":"SE_Vehicle_0016.mp3"}
+@@image{"file":"BG03_49_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1000,"volume":0,"target":"brake1"}
+@@wait{"force":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_Vehicle_0022.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"door1"}
+	窓枠の向こう側から続けて敵の増援が来た音が響いて
+	くる。
+	……クソッタレ、ゴッサム野郎――本気か……！！
+
+@@message{"target":"message"}
+	マックスは、持っていたマシンガンに弾倉を突っ込み、
+	迷子のガキのようにその銃を固く、握りしめる。
+	俺はルガーに新しい弾倉を突っ込み、
+
+//;SE:ルガーマガジンチェンジ　遊底を引く
+
+@@se{"playCount":0,"ambient":false,"id":"gasya2","volume":1,"file":"SE_Weapon_0043.mp3"}
+
+@@message{"faceFile":"01_fa_gian_bad1_0_5_0_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2280.mp3","target":"message"}
+	「俺が入り口で撃ったら――おまえはそこのドアから
+	　出て、右手側、木立の方へ行け！
+	　そこに古い墓石がある、それに隠れろ！」
+
+@@soundfade{"time":500,"volume":0,"target":"gasya2"}
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0315.mp3","target":"message"}
+	「お、おう！　……って、ジャン、おめえは！？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_1_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2281.mp3","target":"message"}
+	「ここであのクソどもを引きつける！
+	　――マンマたちの車が行ったら……
+	　そうしたらトラックまで突っ切る、頼むぞ」
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0316.mp3","target":"message"}
+	「う、う……！　おう、任せろ！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_5_0_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2282.mp3","target":"message"}
+	「――行くぞ！！」
+
+//;SE:ジャンさん、数歩ダッシュ
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_S181-43.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG03_49_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@soundfade{"time":2000,"volume":0,"target":"GianStep1"}
+	俺は拾ったマシンガンと、デカいチョコバーみたいな
+	弾倉を抱えて――扉まで走り、そこにへばりついた。
+	そして……扉のむこう、黒い夜闇に血走った目を向ける。
+
+@@message{"target":"message"}
+	……正門から、真っ黒な男たちの影が何人も。
+	サルのように低く身をかがめながら、こちらのほうへ
+	にじり寄ってきていた。……人数は――
+
+@@message{"target":"message"}
+	……クソったれ、数えるのはやめだ。
+
+//;SE:ジャン、マシンガン発射
+@@se{"playCount":0,"ambient":false,"id":"MachineGun5","volume":0.7,"file":"SE_Weapon_0002.mp3"}
+@@colorflush{"color":-16777217,"time":50,"postTime":250,"preTime":100}
+@@screeneffect{"y":15,"type":"shake","time":250,"x":15}
+@@message{"faceFile":"01_fa_gian_bad1_0_5_2_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2283.mp3","target":"message"}
+	「マックス、行けえ！」
+
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0317.mp3","target":"message"}
+	「う、うおおおお！！」
+
+//;SE:マックスダッシュ　はやい
+
+@@se{"playCount":0,"ambient":false,"id":"MaxStep2","volume":1,"file":"SE_Footstep_0026.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"MaxStep2"}
+	黒い影に向けてマシンガンの銃火を叩きつける俺の背
+	後で――
+	マックスが、なにかわめきながら走って……消える。
+
+@@message{"faceFile":"","label":"ボンビエリ組３","voiceFile":"","target":"message"}
+	「いたぞ！！　あそこだ！」
+
+@@message{"faceFile":"","label":"ボンビエリ組４","voiceFile":"","target":"message"}
+	「ひとり逃げた！！
+	　何人いるかわからん、取り囲め！
+	　……ハハッ、逃さねえよ野良犬野郎が！」
+
+//;SE:ジャン、マシンガン発射　弾切れ　ガチン
+
+@@image{"file":"BG03_49_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"MachineGun5"}
+@@se{"playCount":0,"ambient":false,"id":"gasya1","volume":1,"file":"SE_Weapon_0043.mp3"}
+	……カッツォ。
+	俺は弾を吐き出し尽くしたマシンガンから弾倉を抜き、
+	新しいチョコバーを突っ込みながら――
+
+@@soundfade{"time":500,"volume":0,"target":"gasya1"}
+@@se{"playCount":0,"ambient":false,"id":"hisomu1","volume":1,"file":"SE_LF_0015.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"hisomu2","volume":1,"file":"SE_B3_03119.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@soundfade{"time":1500,"volume":0,"target":"hisomu1"}
+@@soundfade{"time":1500,"volume":0,"target":"hisomu2"}
+	――そのまま、開け放たれた扉の反対側に。
+	逆の壁際、影の中に後ろ飛びにすっ飛んで、潜む。
+
+@@message{"target":"message"}
+	俺は闇の中で火事のようだった息を整え……
+	そして、壁の向こう側の気配を伺う。
+	周囲には、男どもの罵声と、そして――
+
+// →[divan11_13church08:]
+@@sestop{}
+// END

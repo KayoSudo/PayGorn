@@ -1,0 +1,236 @@
+//シーンID[ divan23_05downtown04 ]
+
+@@sound{"volume":1,"file":"BGM_bad12.mp3"}
+@@image{"file":"BG50_01_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:デイバン/スラム（昼、降雪、積雪、トラック？）
+
+@@image{"file":"BG03_60_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+	バッドドッグたちを乗せたトラックが走り出し、その
+	エンジン音が小さくなってゆくと……
+	雪と氷の洞窟のような下町に、再びざわめきと、歓声。
+
+//;SE:ざわめき　歓声
+@@message{"faceFile":"","label":"おっさん１","voiceFile":"","target":"message"}
+	「よぉし。バッドドッグは行っちまったぞ。
+	　これであとは……」
+
+@@message{"faceFile":"","label":"おっさん２","voiceFile":"","target":"message"}
+	「おうよ！　借りは返した、あとは……
+	　ちょっくら、オツリに色つけてやらねえとな」
+
+@@message{"faceFile":"","label":"浮浪児２","voiceFile":"","target":"message"}
+	「オッケー。こっちも動くとするか。
+	　あんたらんとこのガキを何人か借りるぜ」
+
+@@message{"target":"message"}
+	バッドドッグを案内した、裏通りの悪ガキを仕切って
+	いる悪童が、手のひらに乗せた５セント玉の山をじゃ
+	らじゃら鳴らしながら、どこかへ姿を消す。
+
+@@message{"faceFile":"","label":"おばちゃん２","voiceFile":"","target":"message"}
+	「ヘタうつんじゃないよ。しっかりおやり！」
+
+@@message{"target":"message"}
+	下町の貧しい人々は、悪罵と歓声を口々に叫びながら
+	バッドドッグが行ってしまった方を見、そして。
+
+@@soundfade{"volume":0,"time":1000}
+	彼らが何か、別の準備に動き出そうとしたときだった
+
+//;SE:泥と雪を走ってくる　男たち
+
+@@se{"playCount":0,"ambient":false,"id":"mobStep1","volume":0.6,"file":"SE_Footstep_0040.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"mobStep2","volume":0.7,"file":"SE_A4_06086.mp3"}
+	そこに、デイバンのものではない訛りの罵声、そして
+	男たちの革靴が雪と泥の道を走ってくる音が響く。
+	貧民街の住人たちの高揚が、フッと……静かになった。
+
+@@soundfade{"time":1500,"volume":0,"target":"mobStep1"}
+@@soundfade{"time":1500,"volume":0,"target":"mobStep2"}
+	この下町に駆け込んできたのは……
+	スーツの上にコートを着た、明らかにカタギではない
+	連中だった。その男たちは、手に拳銃を握って。
+
+@@message{"faceFile":"","label":"ＮＹマフィア12","voiceFile":"","target":"message"}
+	「クソッ、いねえぞ！？
+	　バッドドッグの野郎、逃げやがったか！」
+
+@@message{"faceFile":"","label":"ＮＹマフィア13","voiceFile":"","target":"message"}
+	「ファック、ケツ穴いじりのジーザス野郎が！
+	　……ん？　おい、てめえら！！」
+
+@@message{"target":"message"}
+	手に持った銃を隠そうともせず、息を切らせいきなり
+	駆け込んできたマフィアたちは……
+	無言の敵意で彼らを見る下町の住人たちに吠えた。
+
+@@message{"faceFile":"","label":"ＮＹマフィア13","voiceFile":"","target":"message"}
+	「おい、貧乏人ども！
+	　てめえら、ギャング野郎のバッドドッグ！
+	　あのホモガキを見てねえか！　おい黙ってんな！」
+
+@@message{"faceFile":"","label":"おばちゃん１","voiceFile":"","target":"message"}
+	「…………」
+
+@@message{"faceFile":"","label":"ＮＹマフィア14","voiceFile":"","target":"message"}
+	「隠し立てすると、てめえらもただじゃおかねえ。
+	　地獄、みせてやるからなぁ？
+	　……おい、なんとかいえ！　バッドドッグはどこだ！」
+
+@@message{"faceFile":"","label":"おばちゃん２","voiceFile":"","target":"message"}
+	「……ケッ」
+
+@@message{"faceFile":"","label":"ＮＹマフィア12","voiceFile":"","target":"message"}
+	「バッドドッグの行き先をウタったら、ゼニをやるぜ。
+	　おら！　あのギャング野郎はここに来たのか？
+	　どうなんだ、おい！　乞食どもが――　うわ！？」
+
+//;SE:ビシャ　泥をぶつけられる
+
+@@se{"playCount":0,"ambient":false,"id":"butsukeru1","volume":0.35,"file":"SE_Action_0010.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"bisya1","volume":1,"file":"SE_A5_13418.mp3"}
+@@colorflush{"color":-134217729,"time":100,"postTime":250,"preTime":100}
+@@soundfade{"time":1500,"volume":0,"target":"butsukeru1"}
+@@soundfade{"time":1500,"volume":0,"target":"bisya1"}
+	ＮＹ訛りのヤクザが罵声を吐き散らした、その顔に
+	――どこかから飛んできた雪と泥の玉がぶち当たっ
+	て、男をひるませていた。
+
+@@message{"faceFile":"","label":"ＮＹマフィア12","voiceFile":"","target":"message"}
+	「ぐへ、ッ！　ペッ……くそがああ！
+	　誰だ、いま投げやがったクソッタレは……！？」
+
+@@message{"faceFile":"","label":"ＮＹマフィア13","voiceFile":"","target":"message"}
+	「死にてえのか、てめえら！？
+	　俺たちはＮＹの本家だぞ！
+	　こんな臭え町なんぞ、３分で丸焼けに――」
+
+@@soundfade{"volume":0,"time":1500}
+//;SE:ゴス！！　レンガが頭にクリーンヒット　ぶっ倒れ
+
+@@se{"playCount":0,"ambient":false,"id":"gon1","volume":1,"file":"SE_Weapon_0051.mp3"}
+@@colorflush{"color":4160749567,"time":100,"postTime":150,"preTime":100}
+@@soundfade{"time":1500,"volume":0,"target":"gon1"}
+@@se{"playCount":0,"ambient":false,"id":"dosa1","volume":1,"file":"SE_A5_10317.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":1500,"volume":0,"target":"dosa1"}
+	凄んだ男の頭蓋に、今度は２階の窓から飛んできた暖炉
+	のレンガがぶち当たって……
+	ヤクザものはイビキのような呻きを上げ、ぶっ倒れる。
+
+@@message{"faceFile":"","label":"ＮＹマフィア14","voiceFile":"","target":"message"}
+	「て、てめえら……！？　正気かクソッタレ！！
+	　俺らに怪我させたら、どうなるか……」
+
+@@sound{"volume":1,"file":"BGM_14.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"ataru","volume":1,"file":"SE_Action_0009.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"bicha","volume":1,"file":"SE_A5_13416.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"butukeru","volume":1,"file":"SE_A4_11169.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"crush","volume":0.65,"file":"SE_B9_07110.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"kan","volume":1,"file":"SE_B9_07107.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"kan"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+	……最後まで、喋れなかった。
+	今度は、開いた窓という窓から、レンガや生ゴミ、部
+	屋の中で凍っていた小便までが投げ落とされ――
+
+@@message{"faceFile":"","label":"ＮＹマフィア14","voiceFile":"","target":"message"}
+	「ぐが！　ぐ……うわ、やめ……」
+
+@@message{"faceFile":"","label":"ＮＹマフィア12","voiceFile":"","target":"message"}
+	「てめ……！　ぶち殺し……」
+
+@@sestop{}
+//;SE:ドゴッ　鈍いぶん殴り
+
+@@se{"playCount":0,"ambient":false,"id":"dogo1","volume":1,"file":"SE_Weapon_0051.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@soundfade{"time":1500,"volume":0,"target":"dogo1"}
+	ヤクザの一人が、拳銃を２階の窓に向けるが。
+	その男の首筋を、背後からドブ掃除に使うシャベルが
+	したたかにぶん殴った。
+
+@@message{"faceFile":"","label":"おっさん１","voiceFile":"","target":"message"}
+	「うるせえ、この……！
+	　俺ァな、具の入ってないラザニアとヤクザが大ぇ嫌
+	　いなんでえ！！」
+
+@@message{"faceFile":"","label":"おっさん２","voiceFile":"","target":"message"}
+	「やっちまえ！！」
+
+//;SE:雄叫び
+@@message{"faceFile":"","label":"ＮＹマフィア14","voiceFile":"","target":"message"}
+	「あ、あ……！！　うわ、やめ……！！」
+
+//;SE:タコ殴り
+
+@@se{"playCount":0,"ambient":false,"id":"naguru1","volume":1,"file":"SE_Weapon_0051.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"naguru1"}
+@@colorflush{"color":3439329279,"time":100,"postTime":150,"preTime":100}
+@@se{"playCount":0,"ambient":false,"id":"Punch1","volume":1,"file":"SE_Weapon_0028.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Punch1"}
+@@se{"playCount":0,"ambient":false,"id":"punch_kick1","volume":1,"file":"SE_Weapon_0031.mp3"}
+@@colorflush{"color":3439329279,"time":100,"postTime":150,"preTime":100}
+@@screeneffect{"y":15,"type":"shake","time":250,"x":15}
+	この路地に入り込んだマフィアたちは……
+	投げ落とされたゴミ、そして容赦なくぶん殴ってくる
+	凶器で雪と泥の上に打ち倒され……
+
+@@soundfade{"time":1000,"volume":0,"target":"punch_kick1"}
+	自分たちの愚かさを後悔するヒマもなく、袋叩きにさ
+	れて銃も上着も、靴も、時計も財布も奪われて泥まみ
+	れの下着姿にされ、またそこを殴られる。
+
+@@se{"playCount":0,"ambient":false,"id":"punch_kick2","volume":1,"file":"SE_Weapon_0030.mp3"}
+@@screeneffect{"y":15,"type":"shake","time":250,"x":15}
+@@message{"faceFile":"","label":"おばちゃん１","voiceFile":"","target":"message"}
+	「ふざけんじゃないよ、ゴッサムの粗チン野郎！」
+
+@@message{"faceFile":"","label":"おばちゃん２","voiceFile":"","target":"message"}
+	「あんたらなんかにゃ、バッドドッグの旦那はもった
+	　いないってもんさ。いい気味だよ！」
+
+@@message{"faceFile":"","label":"ＮＹマフィア14","voiceFile":"","target":"message"}
+	「ひ……ひ、ぎ！　た、たす、たすけ……」
+
+@@soundfade{"time":1000,"volume":0,"target":"punch_kick2"}
+@@image{"file":"BG03_60_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;↓まだ　で　ニヤリ
+@@message{"faceFile":"","label":"おっさん２","voiceFile":"","target":"message"}
+	「おっと、殺すなよ――まだ、な」
+
+@@message{"target":"message"}
+	もう、マフィアの凄みも脅しも、何の意味もなかった。
+	ズタボロにされたよそ者の男たちは……
+	動けないよう、膝と肘を殴られ、潰され……
+
+@@message{"target":"message"}
+	足の腱をナイフで切られ、悲鳴を上げる口を歯ごと蹴
+	り潰された無残な有様の、ヤクザたちは。
+	最後にその目で、
+
+//;SE:マンホールのふたをずらして開ける　重い金属板をずらす
+
+@@se{"playCount":0,"ambient":false,"id":"futa","volume":1,"file":"SE_A5_09281.mp3"}
+@@image{"file":"BG03_60_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"futa"}
+@@message{"target":"message"}
+	道路の奥にある下水のマンホール、その分厚い鉄の板
+	を男の一人がこじ開け、真っ黒い地獄の入り口のよう
+	なその穴を開いたのを見て……絶望の悲鳴を、漏らした。
+
+// →[divan23_06assist:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

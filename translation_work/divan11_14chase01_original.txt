@@ -1,0 +1,232 @@
+//シーンID[ divan11_14chase01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+//;■教会にてマフィア・ボンビエリ組に襲撃されたジャン。
+//;車に仕掛けられた爆薬により負傷する。
+//;ジャンを救出したランドルフォを、イヴァンが追跡する。
+//;EV▽▽▽範囲未定:divan11_14chase:01-04のどこか
+//;EVここまで▲▲▲
+//;ジャンさん視点
+//;黒画面から　先にSEから
+//;演出SE　気を失っているジャンさんに聞こえる音
+//;※　フラッシュバック演出など？
+//;演出SE　フォードの車内　Ｖ８エンジン咆哮、タイヤの悲鳴
+//;画面演出　瞬く感じで、数度、画面と黒画面
+@@message{"target":"message"}
+	……くそッ…………
+
+@@message{"target":"message"}
+	……身体が……重い、ひどく重い。
+	……そして……冷たい、身体が凍ったように冷たい。
+
+@@message{"target":"message"}
+	……このまま――すべてを投げ出したくなる、寒さ……
+	……なんだった、かな……
+	……わからない、思い出せない……なにがあった……
+
+@@message{"target":"message"}
+	……俺……誰……何だった、っけな…………
+
+//;SE:エンジン咆哮　ブレーキから急ハンドル
+//;SE:シートで転げるジャンさん
+//;演出画面とSE　激痛で目を覚ます
+@@se{"playCount":0,"ambient":false,"id":"brake1","volume":1,"file":"SE_Vehicle_0017.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"korogaru1","volume":1,"file":"SE_LF_0013.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":100}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1500,"volume":0,"target":"brake1"}
+@@message{"faceFile":"01_fa_gian_bad1_0_4_4_3_0_1_2_0_0.png","label":"ジャン","voiceFile":"gian_2297.mp3","target":"message"}
+	「……グ、ぁ……！　ン、う……」
+
+@@soundfade{"time":500,"volume":0,"target":"korogaru1"}
+	――激痛が。
+	うっかり電線を触っちまったときのような、激痛。
+	体の細胞全部が悲鳴を上げているような、痛み。
+
+//;SE:エンジン咆哮　タイヤの悲鳴で急旋回
+
+@@se{"playCount":0,"ambient":false,"id":"engine1","volume":1,"file":"SE_Vehicle_0027.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……な、なんだこの音……！？
+	……つか、俺はどこにいる……？
+	……なんで――
+
+//;画面演出　はっきりする視界
+//;背景:デイバン/中心街（夜、照明）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_19_14.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+@@image{"file":"BG03_19_14.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+@@soundfade{"time":1500,"volume":0,"target":"engine1"}
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_3_0_1_2_0_0.png","label":"ジャン","voiceFile":"gian_2298.mp3","target":"message"}
+	「……ウ、ァ……！　……あれ……？」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_2_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0378.mp3","target":"message"}
+	「……！　あ、あ……！　ジャンさん！？
+	　だ……大丈夫っすか……！？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_3_0_1_2_0_0.png","label":"ジャン","voiceFile":"gian_2299.mp3","target":"message"}
+	「……。ランドル、フォ……？
+	　おまえ、なんで……
+	　ここは……」
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_1_2_0_0.png","label":"マックス","voiceFile":"max_0337.mp3","target":"message"}
+	「ジャン……！　目ぇ覚ましたか！？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_3_0_1_2_0_0.png","label":"ジャン","voiceFile":"gian_2300.mp3","target":"message"}
+	「……ま、ックス……」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_7_1_2_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0379.mp3","target":"message"}
+	「く！！　スンマセン、どっかにつかまって！」
+
+//;SE:エンジンブレーキ咆哮　タイヤ悲鳴急カーブ
+
+@@se{"playCount":0,"ambient":false,"id":"brake2","volume":1,"file":"SE_Vehicle_0017.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@se{"playCount":0,"ambient":false,"id":"korogaru2","volume":1,"file":"SE_LF_0013.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":100}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1500,"volume":0,"target":"brake2"}
+@@soundfade{"time":1000,"volume":0,"target":"korogaru2"}
+	ッ、痛え……
+
+@@message{"target":"message"}
+	俺の身体は、見えない手で掴まれたみたいに揺られ、
+	そのまま硬い壁に、ドアに押し付けられる。
+	俺の身体に、また電流みたいな痛みが走った。
+
+@@message{"target":"message"}
+	やっとわかった。俺は、車に乗せられてる。
+	……運転しているのはランドルフォ。
+	そして、俺は……そう、クソッタレのジャンカルロ。
+
+@@message{"target":"message"}
+	なんで、俺はこんな……
+	…………
+	……いや、わかった、思い出した――
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_1_2_0_0.png","label":"マックス","voiceFile":"max_0338.mp3","target":"message"}
+	「ジャン、すまねえ、すまねえ……俺……
+	　……タマ食らって、ひっくりかえっちまって――
+	　途中、コイツに拾われて」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_3_3_0_1_2_0_0.png","label":"ジャン","voiceFile":"gian_2301.mp3","target":"message"}
+	「アホ……お前が……あの後……
+	　助けてくれたんだろうが……く、っ……」
+
+@@message{"target":"message"}
+	クソッ……俺は……やられた、か……
+
+@@message{"faceFile":"10_fa_randy_bad1_0_6_3_2_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0380.mp3","target":"message"}
+	「だ、大丈夫、ッス！　ジャンさん！」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_2_2_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0381.mp3","target":"message"}
+	「すぐに……すぐ、アジトへお連れしますから！
+	　つか、つーか医者、医者に……」
+
+@@message{"target":"message"}
+	……医者？　……ああ、そうか――
+
+@@message{"target":"message"}
+	……ランドルフォは、アホみたいに車をトバしてる。
+
+@@message{"target":"message"}
+	そして俺は……死に損ないだな、これ…………
+	……身体中が痛くて、重くて……動かない。
+	……寒い。……痛みが強すぎて……身体が、寒い……
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_3_3_0_1_2_0_0.png","label":"ジャン","voiceFile":"gian_2302.mp3","target":"message"}
+	「……ありがとな、ランドルフォ。来てくれて――
+	　マックス……さんきゅ……ヅッ……！　グ……」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_2_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0382.mp3","target":"message"}
+	「あ、あ……！　だ、大丈夫っす！
+	　もう、何も言わなくって……！
+	　あ……ああ、うそ……まだ血が……！」
+
+@@se{"playCount":0,"ambient":false,"id":"chi1","volume":1,"file":"SE_RBSE_1320.mp3"}
+@@soundfade{"time":400,"volume":0,"target":"chi1"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+	……左腕が、濡れて冷たくて、気持ち悪い。
+	……ああ、そうか。……俺の血だ、これ。
+	……左のハラのあたりが――やべえな、これ……
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+	俺のズタズタになった上着の下……
+	左の脇腹のあたりが、赤黒い泥みたいになっていた。
+	そこから……にじみ出した血で、シートが真っ黒だ。
+
+@@message{"target":"message"}
+	……そうだ…………
+	爆弾が仕掛けられてて、カラスがそいつを教えようと
+	していたのに、俺はまんまとふっ飛ばされちまって……
+
+//;SE:タイヤの悲鳴　急カーブ
+@@image{"file":"BG03_19_14.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+@@message{"faceFile":"10_fa_randy_bad1_0_7_1_2_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0383.mp3","target":"message"}
+	「くっ……！！　くそっ、くそ！！
+	　しつけえ野郎だ……！
+	　クソ……さすが、兄貴だぜえ……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_1_3_0_1_2_0_0.png","label":"ジャン","voiceFile":"gian_2303.mp3","target":"message"}
+	「……ぅ、くあ……
+	　ランドルフォ、なんか……追って、来てるのか」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_0_2_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0384.mp3","target":"message"}
+	「だ……大丈夫っす！　逃げ切ります、から！」
+
+@@message{"target":"message"}
+	さっきからバックミラーを閃光で潰していたすぐ後ろ
+	の車が――対向車線にはみ出し、並走しかけてきてい
+	た。
+
+@@message{"target":"message"}
+	白い、やたらとデカいセダン。
+
+@@message{"target":"message"}
+	……ああ、あのときの――
+	イヴァンが捕まっていやがったときの、あれだ。
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+@@message{"faceFile":"06_fa_ivan_bad1_1_5_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0370.mp3","target":"message"}
+	「……ファーック！　クソ、このタコ停まれやあ！！」
+
+@@message{"target":"message"}
+	……イヴァンだ。……ハハ、あいつ元気そうだ……
+	……あいつが居るってことは――
+	……そうか、俺の動きはバレバレだったか……
+
+@@image{"file":"BG03_19_14.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_3_0_1_2_0_0.png","label":"ジャン","voiceFile":"gian_2304.mp3","target":"message"}
+	「……。ランドルフォ――」
+
+//;選択肢
+//;無理すんな
+//;イヴァンが来る
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[divan11_14chase01_a_randy:＜無理すんな＞]
+// →[divan11_14chase01_b_ivan:＜イヴァンが来る＞]
+@@sestop{}
+// END

@@ -1,0 +1,275 @@
+//シーンID[ divan10_05luchino04 ]
+
+@@sound{"volume":1,"file":"BGM_bad19.mp3"}
+@@image{"file":"BG03_02_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"04_st_luchino_white_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+	そこに――
+
+@@soundfade{"volume":0,"time":1000}
+//;演出　闇の片隅から　火事の炎の中、白から赤い閃光
+
+@@se{"playCount":0,"ambient":true,"id":"fire1","volume":0.3,"file":"SE_Ambient_0025.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"frame.png"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+	……――！？
+
+@@image{"file":"BG03_02_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	あまりにも、突然。
+	いきなり、まったく予想もしていなかった場所で目を
+	刺す光がふくれあがった。
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_0_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0287.mp3","target":"message"}
+	「く……？　な、なんだ？」
+
+@@message{"faceFile":"45_fa_campanella_0_4_1_1_0_1_0.png","label":"カンパネッラ","voiceFile":"campanella_0016.mp3","target":"message"}
+	「あっ、やべ！
+	　隊長、なんかコンテナが燃えて――」
+
+@@message{"target":"message"}
+	埠頭の入り口あたりに積んであった、コンテナ。
+	トラックの荷台ぐらいあるその巨大な箱が……
+	闇の中、花火のような閃光と火花を撒き散らす。
+
+@@message{"target":"message"}
+	一瞬後……
+
+//;SE:吹き上がるタイプの燃焼　はげしく
+
+@@soundfade{"time":500,"volume":1,"target":"fire1"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"frame.png"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"frame.png"}
+@@soundfade{"time":500,"volume":0,"target":"fire1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+	そのコンテナから、血のように赤い炎がバーナーのよ
+	うに吹き出して、いた。
+	そして、その炎がフッと消えた瞬間……
+
+//;演出SE　煙が吹き出す　大量
+@@se{"playCount":0,"ambient":false,"id":"kemuri1","volume":1,"file":"SE_A1_08153.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"kaiten.png"}
+@@image{"file":"BG03_02_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"04_fa_luchino_bad1_0_5_3_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0288.mp3","target":"message"}
+	「なッ！　くそ、何だこれは……！？」
+
+@@message{"faceFile":"45_fa_campanella_0_2_3_2_0_1_0.png","label":"カンパネッラ","voiceFile":"campanella_0017.mp3","target":"message"}
+	「ゲホ、うが……うわ！　くっさ！
+	　なんだこ……げふ！　なまぐっさ……！」
+
+@@message{"faceFile":"","label":"ルキーノの部下１","voiceFile":"","target":"message"}
+	「く、くそ……煙が……！」
+
+@@soundfade{"time":1000,"volume":0,"target":"kemuri1"}
+	そのコンテナから、空の雲が落っこちてきたかのよう
+	な真っ白い煙が吹き出していた。
+	絵本の魔神でも出てきそうな勢いの、白い爆煙。
+
+@@message{"target":"message"}
+	な、なんだこれ……
+
+@@message{"target":"message"}
+	湿った落ち葉か生木のような、生臭い白煙。
+	その煙が吹き付けてくる海風に撹拌されて――
+	俺たちと、ルキーノの部隊を包み込んでいた。
+
+@@message{"target":"message"}
+	なんだ……？
+	あのコンテナ、どんなヤバいシロモノが入っていたの
+	か埠頭すべてを包むような白煙を吹き出し続ける。
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	――だが。こいつは……カッツォ、アレ、だ。
+	とっくになくして、そっぽ向かれたと思っていた。
+	俺のツキ、運ってやつの指先が俺に触れていた。
+
+@@message{"target":"message"}
+	自分の靴すら満足に見えないこの煙の中なら。
+	――逃げられる、か？
+	――それとも。反撃できる……か？
+
+@@se{"playCount":0,"ambient":false,"id":"te1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	俺が手の中のルガーを触れ、まだ弾が残っていること
+	を確かめた……
+	そのとき、
+
+@@soundfade{"time":500,"volume":0,"target":"te1"}
+//;SE:肩に手を置く。力強く
+
+@@se{"playCount":0,"ambient":false,"id":"tsukamu1","volume":1,"file":"SE_LF_0009.mp3"}
+@@colorflush{"color":-107374183,"time":50,"postTime":250,"preTime":100}
+@@message{"target":"message"}
+	……――！？
+
+@@soundfade{"time":1000,"volume":0,"target":"tsukamu1"}
+	いきなり、肩をでかい手で掴まれた。
+	マンガみたいに、口から心臓が飛び出しそうになった
+	俺が、とつぜん背後に出現した何かに銃口を……
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0234.mp3","target":"message"}
+	「……すみません。俺です、リッカルドです。
+	　ジャンさん」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_2_0_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2169.mp3","target":"message"}
+	「な……！？　おっさん――」
+
+@@sound{"volume":1,"file":"BGM_13.mp3"}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_1_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0235.mp3","target":"message"}
+	「遅くなってすみません。
+	　バクシーの旦那に言われて、ジャンさんを探しに。
+	　……なんとか、間に合ったみたいですね」
+
+@@message{"target":"message"}
+	……背後から俺を捕まえ……というか。
+	何かからかばうように、煙の中で俺を抱き寄せている
+	のは――ドッグ・グレイブ、リッカルドだった。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_2_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2170.mp3","target":"message"}
+	「……こっちこそ、すまねえ。
+	　カッコつけて、出ばったら――
+	　囲まれて、もう少しで豚の餌にされるところだったぜ」
+
+@@message{"target":"message"}
+	……やべえ。
+	仲間が、手下が一人駆けつけただけなのに――
+	俺は内股になって震えが来るぐらい、ホッとしていた。
+
+@@message{"target":"message"}
+	しかし――
+	……ヤバイ状況は、ほとんど変わっていないよな、こ
+	れ。
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_1_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0236.mp3","target":"message"}
+	「この煙は俺です。
+	　セルロイドのコンテナを見つけたんで火をつけてお
+	　きました――」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_0_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0237.mp3","target":"message"}
+	「このまま俺が奴らを引き付ければ……
+	　ジャンさんは、陸側へ逃げられます。
+	　――やりましょう」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2171.mp3","target":"message"}
+	「……って、待てよおっさん。
+	　捨て石になる気か？
+	　俺はそこまでの給料払った覚えはないぜ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_3_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0238.mp3","target":"message"}
+	「……ジャンさん――」
+
+@@message{"target":"message"}
+	俺がようやく、ツラに笑みを浮かべて吐き捨てると。
+	……リッカルドは、１秒だけ、俺のつらを見。
+	そして煙の向こうで怒鳴り合う、敵の動きを探る。
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_1_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0239.mp3","target":"message"}
+	「……さっき。声が、聞こえました。
+	　向こうは……グレゴレッティ隊の――
+	　ルキーノの旦那が、いるんでしょう？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2172.mp3","target":"message"}
+	「ああ、部下のおまけもたっぷりつけてな。
+	　……まさか、おい」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_0_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0240.mp3","target":"message"}
+	「あの男とは――
+	　この俺が、ケリを付けます。
+	　ですから、ジャンさんは…………」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+//;SE:勢いが強くなる噴出
+//;↓ピアッジは距離遠め、モーターボートの上
+@@image{"file":"BG03_02_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"46_fa_piaggi_0_1_2_2_1.png","label":"ピアッジ","voiceFile":"piaggi_0004.mp3","target":"message"}
+	「……まずい！　隊長、何も見えません！」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_5_1_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0289.mp3","target":"message"}
+	「くそ、カッツォ！　なんてこった……
+	　ジャンに逃げられる、とにかく前にでるぞ！」
+
+@@message{"faceFile":"45_fa_campanella_0_1_0_2_0_1_0.png","label":"カンパネッラ","voiceFile":"campanella_0018.mp3","target":"message"}
+	「了解……！
+	　おい、おまえたちは車を出してこい！
+	　埠頭の出口を塞ぐんだ！」
+
+@@message{"faceFile":"","label":"ルキーノの部下３","voiceFile":"","target":"message"}
+	「は……はい！」
+
+@@message{"target":"message"}
+	真っ白な爆炎と、夜の闇が抱き合って踊る中――
+	その向こうで、ルキーノたちの怒声と号令が響く。
+	――俺は……転がり込んだヒキの中、
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2173.mp3","target":"message"}
+	「……煙が消えねえうちに、勝負すっか」
+
+@@image{"file":"08_st_riccardo_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0241.mp3","target":"message"}
+	「はい」
+
+@@message{"target":"message"}
+	真冬の濃霧のような、真っ白な煙が渦巻いている中で。
+	俺はルガーを逆に持って――短い棍棒に、する。
+	この煙幕の中じゃ、こっちのほうがアテになる。
+
+@@message{"target":"message"}
+	その俺の横で、リッカルドもコルトをホルスターに収
+	めて、そして――
+	いつも持っている、長い傘を構えていた。
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0242.mp3","target":"message"}
+	「……グレゴレッティ隊は、俺が抑えます。
+	　ジャンさんは、海から上がってくるやつを……
+	　頃合いを見て、撤退してください」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_1_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2174.mp3","target":"message"}
+	「あんたも、な――」
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0026.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG03_02_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+	俺が煙の中、身を屈めて走ると――
+	背後でも、リッカルドの靴が埠頭のコンクリを噛んで
+	走る音が響く。
+
+@@soundfade{"time":1500,"volume":0,"target":"GianStep1"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+	俺は、風の吹いてくる方向へ……
+	埠頭の海側、さっき好き放題撃ってくれやがった
+	ボートとカッターの居る方へ、走る。
+
+@@message{"target":"message"}
+	……っ、とぉ、と！
+
+@@soundfade{"volume":0,"time":1000}
+//;演出　煙幕、薄くなる　埠頭の端っこ、海辺へ
+
+@@image{"file":"BG03_02_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"smoke.png","alpha":0.3,"flipX":false,"target":"EFF1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	海風に巻かれて、煙が薄くなっている埠頭の端、
+	打ち付ける波しぶきが俺の顔を濡らして――
+	そこから落ちそうになる寸前で、俺は足を止め。
+
+// →[divan10_05luchino05:]
+@@sestop{}
+// END

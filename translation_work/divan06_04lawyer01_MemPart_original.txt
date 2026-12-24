@@ -1,0 +1,83 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_gt09.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽bad_ev059
+@@image{"file":"bad_ev059_divan06_04lawyer01_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical03_blood.png"}
+	後部座席の奥に積み上げられている、汚いスイカのよ
+	うなものに、彼は気づいて悲鳴を上げる。
+	それは、人間の首が……いくつも積み上げられていた。
+
+@@message{"target":"message"}
+	チャイニーズの市場、その肉屋の店先の豚の頭のよう
+	に積み上げられた、苦悶の表情と血、泥で汚れたその
+	男たちの首は、全部で……５つ。
+
+@@message{"target":"message"}
+	血まみれの中華包丁の上に置かれている首、その顔に
+	見覚えがあって――
+	ミラーはまた汚物を吐き出しながら悲鳴を上げる。
+
+@@image{"file":"bad_ev059_divan06_04lawyer01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"","label":"ミラー","voiceFile":"","target":"message"}
+	「ぶ、ブゥっ……！　おげえええ……！
+	　こ、これ、これは……！　ああああ！！」
+
+//09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png
+@@message{"label":"テシカガ","voiceFile":"teshikaga_0213.mp3","target":"message"}
+	「ええ、あなたが今日、保釈させたヤクザです。
+	　俺たちドッグ・グレイブ団じゃなくて、可哀想なカ
+	　タギさんを締め上げて捕まった間抜けどもです」
+
+//09_fa_teshikaga_bad1_0_0_0_3_0_0_0_0_0_0.png
+@@message{"label":"テシカガ","voiceFile":"teshikaga_0214.mp3","target":"message"}
+	「あのまま留置場から刑務所に行っていれば。
+	　こんなふうに死なずに済んだものを、ねえ。
+	　ひどいことをしますねえ、弁護士ってのは――」
+
+@@image{"file":"bad_ev059_divan06_04lawyer01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"","label":"ミラー","voiceFile":"","target":"message"}
+	「ひ、ひ……！　た、たす、助け……！
+	　か……カネ、カネなら家に……」
+
+//09_fa_teshikaga_bad1_0_0_2_0_0_0_0_0_0_0.png
+@@message{"label":"テシカガ","voiceFile":"teshikaga_0215.mp3","target":"message"}
+	「いえいえ。おかねなんて頂けませんよ。
+	　もっとも、そのおかねとお屋敷は今ごろ――」
+
+@@message{"target":"message"}
+	そう言ったテシカガの顔に……
+	東洋人特有の、刃物で刻んだ切れ目のような目と口が
+	ぎゅうっとひき歪んだ、笑みがうかんだ。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

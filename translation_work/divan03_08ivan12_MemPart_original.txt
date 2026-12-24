@@ -1,0 +1,188 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+
+//;EV▽▽▽bad_ev051
+//;SE:２丁の拳銃、お互い構える
+//;演出　※　イベント画像シーン？
+//;炎に照らされる中、お互い拳銃を向け合うジャンとイヴァン
+@@se{"playCount":0,"ambient":false,"id":"jaki","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"jaki2","volume":0.6,"file":"SE_Weapon_0041.mp3"}
+@@image{"file":"bad_ev051_divan03_08ivan12.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@message{"label":"ジャン","voiceFile":"gian_1838.mp3","target":"message"}
+	「……イヴァン……！！　こ、の……」
+
+@@message{"label":"イヴァン","voiceFile":"ivan_0250.mp3","target":"message"}
+	「……！　生き、てたのかよぉ……」
+
+@@soundfade{"time":500,"volume":0,"target":"jaki2"}
+@@soundfade{"time":500,"volume":0,"target":"jaki"}
+	俺とイヴァンは――動かない。
+	お互いの銃口が、相手の眼球を狙ってガンを飛ばす。
+	お互いのその目が、見えない火を噴いて向き合う。
+
+@@message{"label":"ジャン","voiceFile":"gian_1839.mp3","target":"message"}
+	「……やっと、くそ――見つけた、ら……！
+	　なんだよこりゃあ……」
+
+@@message{"label":"イヴァン","voiceFile":"ivan_0251.mp3","target":"message"}
+	「なんで……てめえが、ここに――」
+
+@@message{"target":"message"}
+	どっちが、引き金を引いても。引かれても。
+	どっちも、目玉と頭をふっ飛ばされて死ぬ。
+	俺とイヴァンは、その死の断崖の前で――
+
+@@message{"target":"message"}
+	――どちらも、動かない。
+	ただ、俺はイヴァンを睨みつけ……
+	激怒すらも焼いて砕いた、ハラの底の激情にうめく。
+
+//;※↓　ジャンとイヴァンのセリフ、組み込み時に同時再生
+@@message{"label":"ジャン","voiceFile":"gian_1840.mp3","target":"message"}
+	「なんでだよッ……！？　カッツォ！！」
+
+@@message{"label":"イヴァン","voiceFile":"ivan_0252.mp3","target":"message"}
+	「なんでだよお……！？　ファック！！」
+
+@@message{"target":"message"}
+	俺とイヴァンは、同時に叫んで――
+	そして、噛み付くチャンスを同時に逃した野良犬のよ
+	うにアゴを鳴らし、また睨み合う。
+
+@@message{"label":"ジャン","voiceFile":"gian_1841.mp3","target":"message"}
+	「ぐ……！」
+
+@@message{"label":"イヴァン","voiceFile":"ivan_0253.mp3","target":"message"}
+	「ッ、く……」
+
+@@message{"target":"message"}
+	……クソっ、なんで俺はこんな無駄な時間を！？
+	倉庫の外から、まだ燃えている火炎の音が漏れ聞こえ
+	てくる――まずい。ポリか、他のやくざどもが来ちまう。
+
+@@message{"target":"message"}
+	俺は……
+	イヴァンと銃口でガンを飛ばしあったまま。
+	口から真っ黒で、熱いものを吐き出した。
+
+@@message{"label":"ジャン","voiceFile":"gian_1842.mp3","target":"message"}
+	「なんてえザマだよ……！　この馬鹿、イヴァン！」
+
+@@message{"label":"イヴァン","voiceFile":"ivan_0254.mp3","target":"message"}
+	「な……ン！　だとお！？」
+
+@@message{"label":"ジャン","voiceFile":"gian_1843.mp3","target":"message"}
+	「てめえは……！　てめえらは……！！
+	　ムショで俺を裏切って、ほくほく顔でデイバンに戻っ
+	　たんじゃなかったのかよ、ええ？」
+
+@@message{"label":"ジャン","voiceFile":"gian_1844.mp3","target":"message"}
+	「それが、このザマかよ！？
+	　街が荒れ放題でもシカトしてたと思ったら――
+	　なにを、ホーナスなんぞに捕まってんだこの……！」
+
+@@message{"label":"イヴァン","voiceFile":"ivan_0255.mp3","target":"message"}
+	「な……。裏切っ、た……？
+	　この俺が、おまえを？
+	　……おま、なにを――」
+
+@@message{"label":"ジャン","voiceFile":"gian_1845.mp3","target":"message"}
+	「てめ……！　しらばっくれやがって――」
+
+@@message{"label":"イヴァン","voiceFile":"ivan_0256.mp3","target":"message"}
+	「お、俺たちは……！　あそこで……」
+
+@@message{"label":"ジャン","voiceFile":"gian_1846.mp3","target":"message"}
+	「違うっていうのかよ……！？　あのムショで！
+	　俺はまんまとてめえらに……クソっ！
+	　利用されて、捨てられて……ッ！」
+
+@@message{"target":"message"}
+	俺がそこまで、吐き出すと……。
+	炎のようだったイヴァンの顔と、目が、ぐらっと揺れ
+	るのが見えた。
+
+@@message{"label":"イヴァン","voiceFile":"ivan_0257.mp3","target":"message"}
+	「……そう、か、そうだな……」
+
+@@message{"target":"message"}
+	銃口は動かなかったが。
+	イヴァンの首が、自分の頭蓋の重さに耐えられなくなっ
+	たかのように……ゆっくり、折れる。
+
+@@message{"label":"イヴァン","voiceFile":"ivan_0258.mp3","target":"message"}
+	「俺は……俺たちは――
+	　そう、だったな……ジャン。
+	　おまえを、置き去りに……しちまった」
+
+@@message{"label":"イヴァン","voiceFile":"ivan_0259.mp3","target":"message"}
+	「……あのクソッタレたムショから出してくれたのは
+	　おまえ、だったのによ――
+	　俺たちは、おまえを助けに行けなかった……」
+
+@@message{"label":"ジャン","voiceFile":"gian_1847.mp3","target":"message"}
+	「ああ、俺は……！！
+	　……助けに、だと……？　てめ、なにを……」
+
+@@message{"label":"イヴァン","voiceFile":"ivan_0260.mp3","target":"message"}
+	「なに、って……。……は……？
+	　おまえがジュリオをさがしに、いって――
+	　行き違いになって、で……」
+
+@@message{"label":"ジャン","voiceFile":"gian_1848.mp3","target":"message"}
+	「……！！　じゃあ……！
+	　ジュリオも、他のメンツも無事なのか！？
+	　四人とも、デイバンに戻ってんのかよ……！？」
+
+@@message{"label":"イヴァン","voiceFile":"ivan_0261.mp3","target":"message"}
+	「ああ、ベルナルドも、ルキーノも……。
+	　ジュリオも、無事なはず、だが――
+	　……つか！！　てめえ、ジャンこのやろう！！」
+
+@@message{"label":"イヴァン","voiceFile":"ivan_0261_1.mp3","target":"message"}
+	「てめえも、ムショから抜けられてたのかよ！？
+	　つか、この……！　ファック、このやろう！
+	　いままで、どこでなにしてやがった！？」
+
+@@message{"label":"イヴァン","voiceFile":"ivan_0262.mp3","target":"message"}
+	「つか、なんで戻ってきやがったこのタコ！
+	　てめえ、あのジジイどもに見つかったら今度こそぶっ
+	　殺されるぞ！」
+
+@@message{"label":"ジャン","voiceFile":"gian_1850.mp3","target":"message"}
+	「……！！　てめえ！！　どの口でヌカす――」
+
+@@message{"target":"message"}
+	……ギリっと。
+	俺の歯が欠けそうになるほど噛み合わされ。
+	引き金にかかった俺の指がこわばった。
+
+//;EVここまで▲▲▲
+
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

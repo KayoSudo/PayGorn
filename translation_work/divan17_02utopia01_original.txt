@@ -1,0 +1,417 @@
+//シーンID[ divan17_02utopia01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"ame1","volume":0,"file":"SE_Rain_Loop1.mp3"}
+@@soundfade{"time":1000,"volume":0.5,"target":"ame1"}
+@@wait{"force":false,"time":500}
+@@sound{"volume":1,"file":"BGM_bad04.mp3"}
+//;１３　ジャン、ドッグ・グレイブ解散を決心、動き出す
+//;最初は黒画面から
+//;背景:デイバン/中心街（雨、夜、照明）
+@@image{"file":"BG03_19_11.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	その日のデイバンは、昼前から降り出した冷たい雨が
+	暗くなってからも降り続き――夜がふけるにつれ、滝
+	のような雨粒は、重く、冷たさを増していった。
+
+@@message{"target":"message"}
+	今年も、容赦のない寒波が感謝祭の前にこの街を、東
+	海岸を包んでしまうのではないかと……この雨が凍っ
+	て雪に変わるのではないかと、人々は不吉の中で過ごす。
+
+@@message{"target":"message"}
+	そのデイバンの片隅で――
+
+//;背景:デイバン/ロックフォート港（夜、雨）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_03_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//;演出SE　数台の車、停まる　ヘッドライト
+//;SE:男たちの急ぐ足音
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_Vehicle_0023.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"door1"}
+	廃倉庫の奥に隠された、ドッグ・グレイブのアジト。
+	――ユートピアに、車が戻ってくる。
+	そこから降りた男たちは、ずぶ濡れの身体で足早に、
+
+@@soundfade{"time":1500,"volume":0,"target":"ame1"}
+//;背景:デイバン/ロックフォート港/アジト・ユートピア/内部（焚き火）
+//;演出SE　開く鉄扉
+
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":1,"file":"SE_A5_07205.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical03_hrz.png"}
+@@soundfade{"time":1000,"volume":0,"target":"door2"}
+@@image{"file":"BG03_07_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	隠された倉庫と通路をたどって、アジトの奥へ。
+	鉄扉を開き、凍りついたようなずぶ濡れ姿のまま、
+	仄明かりの照らす倉庫の中へ進んでゆく。
+
+@@image{"file":"08_st_riccardo_001.png","y":-14,"target":"image1","flipX":false,"x":900}
+@@image{"file":"10_st_randy_003.png","y":-14,"target":"image2","flipX":false,"x":380}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;SE:進む男たち　２人
+//;↓寒くてガチガチ
+@@message{"faceFile":"10_fa_randy_bad1_0_7_4_1_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0489.mp3","target":"message"}
+	「うひー、さびいーっ。
+	　ちくしょう、パンツまで湿気っちまった」
+
+//;↓慣れてる平常運転
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0332.mp3","target":"message"}
+	「すみません、遅くなりました――」
+
+@@message{"target":"message"}
+	ふたりとも、コートは着ていたが。
+	男たちはドブ川に落ちてはい上がったばかりのような
+	有様で濡れていた。
+
+@@se{"playCount":0,"ambient":false,"id":"watasu1","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"BG03_07_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"watasu1"}
+	コートを脱いだ彼らに、石油缶の焚き火で背中を温め
+	ていたマックスが近寄り、タオルがわりのボロシーツ
+	を投げ渡す。
+
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0356.mp3","target":"message"}
+	「おーう、ごくろうさん。
+	　ひでえ雨だな、こりゃあじきに雪になるぜ。
+	　……ん？　あのグーク野郎はどうした」
+
+@@se{"playCount":0,"ambient":false,"id":"huku1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"huku1"}
+	男たちは、布切れで顔と身体を拭いながら、
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0333.mp3","target":"message"}
+	「ええ、テシカガでしたら――」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_0_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0490.mp3","target":"message"}
+	「俺らとは別行動で何か動いてたようで……」
+
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0357.mp3","target":"message"}
+	「ふーん？
+	　まあいいや。ヴァルターはさっき来たし。
+	　ジャンもバクシーの野郎も、もう揃ってら」
+
+@@message{"target":"message"}
+	マックスは、無精髭のアゴをくいとしゃくって奥
+	のほう、このアジトの玉座であるソファや木箱の
+	置いてあるほうにリッカルドたちを進ませる。
+
+@@message{"target":"message"}
+	二人が、ボロ布を返して進んだその耳に。
+	ぼそりと、マックスがあさっての方を見ながら言った。
+
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0358.mp3","target":"message"}
+	「……ジャンの野郎、よう。
+	　なんか、お前らに話があるみたいだぜ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0334.mp3","target":"message"}
+	「……。それは、命令ではなくてですか」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_0_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0491.mp3","target":"message"}
+	「えっ、ハナシ……？　って。
+	　なんか俺、ヘマやっちまったかなあ……？
+	　大将、なんか聞いてねえの？」
+
+@@message{"target":"message"}
+	その、急に不安げになった声にマックスは黙って
+	肩をすくめる。
+	リッカルドは、ランドルフォの肩を押して歩かせ、
+
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0058.mp3"}
+	石油缶の焚き火と、少し前に持ち込まれて大活躍して
+	いるストーブの横を通り――
+	進んでゆく二人の耳、そして目に。
+
+@@soundfade{"time":500,"volume":0,"target":"FukusuStep1"}
+//;SE:ラジオのノイズっぽい音
+@@se{"playCount":0,"ambient":false,"id":"radio1","volume":1,"file":"SE_Electric_0001.mp3"}
+	ラジオの音だった。
+	雨のせいか、空電を拾ったラジオのノイズ音が聞こえ、
+	それは――
+
+@@message{"target":"message"}
+	いつもの、適当なチャンネルに合わせた音楽や下らな
+	いトークなどではなく。アナウンサーの、声。
+	外の雨のように重苦しい、何かのニュース音声だった。
+
+@@soundfade{"time":1000,"volume":0,"target":"radio1"}
+@@message{"target":"message"}
+	そしてその向こうに。
+	木箱に腰を下ろした、巨大な猫、といった雰囲気で
+	背を丸めているバクシー、そして。
+
+@@message{"target":"message"}
+	ソファに腰掛け、指を組んだ掌の間に顔を落として、
+	何か考え込んでいるような……
+	彼らのボス、ジャンカルロの姿があった。
+
+@@image{"file":"08_st_riccardo_001.png","y":-14,"target":"image1","flipX":false,"x":900}
+@@image{"file":"10_st_randy_003.png","y":-14,"target":"image2","flipX":false,"x":380}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0335.mp3","target":"message"}
+	「……失礼いたします」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_0_0_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0492.mp3","target":"message"}
+	「遅くなっちまいました、すんません。
+	　……その、ジャンさん。
+	　なんか、えっと――」
+
+//;SE:木箱の上で動く
+@@se{"playCount":0,"ambient":false,"id":"ugoku1","volume":1,"file":"SE_LF_0009.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"ugoku1"}
+@@message{"target":"message"}
+	二人の声に、ジャンカルロは全く動かず……
+	木箱の上で、腰を下ろしたままバクシーが身体を
+	揺らせて向き直り、言った。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1675.mp3","target":"message"}
+	「おーう。オツカレ。
+	　昼に伝言したアレ、用意できてっか？」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0336.mp3","target":"message"}
+	「――はい、時間がかかってしまいましたが……
+	　各隊、セル、チームの集合を終わらせました」
+
+@@image{"file":"10_st_randy_002.png","y":-14,"target":"image2","flipX":false,"x":380}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"10_fa_randy_bad1_0_2_0_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0493.mp3","target":"message"}
+	「リッカんとこの兵隊はシャンゼリゼ、俺っちのチーム
+	　はアヴァロン４。テシカガんところのセルもセクト毎
+	　に集め終わりましたぜ――」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0494.mp3","target":"message"}
+	「……ウチの兵隊をこんだけいっぺんに集めるのって。
+	　なにげに初めてじゃあねえッスか？
+	　もしかして――どデカい襲撃でもブチかますんで？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1676.mp3","target":"message"}
+	「まあ、座れや。
+	　ヴァルター、は……ま、いいか」
+
+@@se{"playCount":0,"ambient":false,"id":"suwaru1","volume":0.65,"file":"SE_Action_0022.mp3"}
+@@image{"file":"BG03_07_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"suwaru1"}
+	バクシーは、リッカルドとランドルフォに手を振り、
+	二人を円卓のない、車座の形に並んだ木箱に座らせる。
+	男たちが不安な面持ちで、そこにつくと。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2513.mp3","target":"message"}
+	「……。いきなり、すまなかったな。
+	　こんなクソ雨の中、呼びつけちまって」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0337.mp3","target":"message"}
+	「いえ。大丈夫です。
+	　……その、ジャンさん。
+	　お身体の、傷の具合は――」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_4_0_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0495.mp3","target":"message"}
+	「お疲れ様でっす。
+	　へへ、ここに戻ってジャンさんのお顔見るのも
+	　３日ぶり……くらいでしたかね」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_1_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0496.mp3","target":"message"}
+	「最近、マフィアどもはこっちの襲撃にびびって
+	　すっかり便所のスミに引っ込んじまいまして――
+	　殺すよりあぶり出すほうが手間で……」
+
+@@message{"target":"message"}
+	――俺は、自分の手で作っていたアタマ置きの
+	テーブルから顔を上げ……
+	まだ服が濡れている、二人の部下を……見る。
+
+@@message{"target":"message"}
+	どっちも、疲れてはいるが――
+	ツラにも目にもまだ力が、ガツガツとした野蛮な
+	光が宿って、その光で俺を見据えていた。
+
+@@message{"target":"message"}
+	……俺が言葉を探しているうちに――
+	それまで、奥の会計机がわりの木箱とボロテーブルに
+	向かい、影のように無言だったヴァルターが動く。
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0497.mp3","target":"message"}
+	「よお、ヴァルター。そんなトコにいたのか」
+
+//;↓さきに、ＤＧ解散を示唆されていてしょんぼり
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_1_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0540.mp3","target":"message"}
+	「…………」
+
+//;SE:ラジオの音　ノイズ多め
+@@se{"playCount":0,"ambient":false,"id":"radio2","volume":1,"file":"SE_Electric_0001.mp3"}
+@@message{"target":"message"}
+	ヴァルターは何も言わず――
+	この沈んだ空気の中で我関せずと燃え、熱を放って
+	いるストーブ、その脇にあるラジオの方に向かい……
+
+//;SE:ラジオ　チューニング
+@@message{"target":"message"}
+	ノイズだらけだったラジオのチャンネルをいじり、
+	何かのニュース番組に合わせる――
+
+@@soundfade{"time":1500,"volume":0,"target":"radio2"}
+@@message{"faceFile":"01_fa_gian_bad1_0_2_5_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2514.mp3","target":"message"}
+	「さっきも、バクシーの野郎とハナシたんだがな。
+	　――この先、どうするか。
+	　なるべくクールに、冴えたやり方で」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2515.mp3","target":"message"}
+	「どうすりゃあ、いいか――
+	　話して、考えて。
+	　……さっき、ハラが決まったところだ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2516.mp3","target":"message"}
+	「だから、おまえらに兵隊を集めてもらった」
+
+@@message{"target":"message"}
+	俺が、そこまで言うと……
+	リッカルド、そしてランドルフォがよくわかって
+	いない顔で俺を見る。
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_0_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0498.mp3","target":"message"}
+	「まさか、いよいよ――
+	　ＣＲ：５に大勝負かける……つもりですか？！」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_3_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0338.mp3","target":"message"}
+	「襲撃のために――」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2517.mp3","target":"message"}
+	「はは……いや。すまねえ……そうじゃねえ」
+
+@@message{"target":"message"}
+	ヴァルターが、湿った重くるしい目で――
+	すがるようにして、俺のほうを見つめていた。
+	それは殴られた飼い犬の目のようで……俺は。
+
+@@se{"playCount":0,"ambient":false,"id":"tatsu1","volume":1,"file":"SE_LF_0013.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"tatsu1"}
+	俺は――ソファからケツを上げ。
+	野郎どもの前に、立った。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2518.mp3","target":"message"}
+	「突然で悪いが……――」
+
+@@soundfade{"volume":0,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"AMB_RAIN01","volume":0,"file":"SE_Ambient_0035.mp3"}
+@@soundfade{"time":5000,"volume":0.25,"target":"AMB_RAIN01"}
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2519.mp3","target":"message"}
+	「ドッグ・グレイブ団を――解散する」
+
+// ▼ラッキー値変動
+@@params{"randomFlg":false,"parameter":{"LuckyPoint":"-20"},"global":false}
+@@call{"clearAfter":false,"id":"__LuckyProcess"}
+@@message{"target":"message"}
+	俺が、その言葉を吐くと。
+	――アジトの中から、音が消えた。
+	男たちの沈黙に、ラジオも雨の音も飲まれたように。
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_1_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0541.mp3","target":"message"}
+	「…………」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_3_0_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0339.mp3","target":"message"}
+	「――……」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_4_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0499.mp3","target":"message"}
+	「……ェ……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_6_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1677.mp3","target":"message"}
+	「……ふぃー」
+
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0359.mp3","target":"message"}
+	「……え。なに？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2520.mp3","target":"message"}
+	「言ったろ。
+	　たった今、この団を解散。……バラす。
+	　兵隊どもにカネをやって、散らばらせる」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2521.mp3","target":"message"}
+	「俺たちを手伝ったカタギ、元兵隊サンたちにも
+	　カネを渡して高飛びさせる。
+	　ここも、ほかのアジトもみんな燃やして、消す」
+
+@@screeneffect{"y":12,"type":"shake","time":150,"x":12}
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_4_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0500.mp3","target":"message"}
+	「ン……そんな、ちょ……まってくださいよぉ！？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2522.mp3","target":"message"}
+	「――おまえたち、今までよくやった。
+	　お前たちにももちろん、カネを渡す。
+	　そいつで、ポリに嗅ぎつけられる前に……逃げろ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_6_3_0_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0340.mp3","target":"message"}
+	「……俺たちに――いきなりカタギに、元の人間にも
+	　どれと？！
+	　そう、仰るのですか」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2523.mp3","target":"message"}
+	「ああ、そうだ。
+	　うまい具合に、ヤクザや新聞につらが売れてるのは
+	　元々が外道の俺と、このバクシーだけだ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1678.mp3","target":"message"}
+	「アラヤダ。俺もか、そりゃそうか」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2524.mp3","target":"message"}
+	「今のお前たちなら……
+	　ギャングの顔で使ってた部下と、商売相手を全部、
+	　切り捨てちまえばカタギに戻れるはずだ」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_3_3_1_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0542.mp3","target":"message"}
+	「なぜ、なぜ……いまなのですか……まだ、これから
+	　じゃないですか……？！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2525.mp3","target":"message"}
+	「今、だからだ。
+	　いまなら――ヤクザどももポリも、街の連中も。
+	　まさか、いきなり俺たちが消えるとは思わない」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2526.mp3","target":"message"}
+	「いまなら、敵がビビって引っ込んでるそのスキに、
+	　こっちの兵隊を高飛びさせて、アジトも消して。
+	　おまえらも手と、足を洗って逃げられるはずだ――」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2527.mp3","target":"message"}
+	「ラジオ、聞いてただろ。
+	　穏健派の市長が……本気出して――
+	　俺たちを潰しにかかってきた」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2528.mp3","target":"message"}
+	「俺らがポリに抵抗すればするほど……」
+
+//;組み込みメモ:文字列:社会の敵 にする。
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_4_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0543.mp3","target":"message"}
+	「……僕たちは――社会の敵。
+	　……いつかは、どん詰まりに……なる」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_2_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0341.mp3","target":"message"}
+	「……街の連中は俺たちを――
+	　よそ者マフィアを追い出す悪役ヒーローあつかい、
+	　でしたが……マフィアが弱った今は、もう……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0342.mp3","target":"message"}
+	「今度は俺たちが、邪魔者扱いされる……
+	　その流れになる……そういうことですか……？」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_1_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0501.mp3","target":"message"}
+	「な、なっ……んなこと――」
+
+@@soundfade{"time":1500,"volume":0,"target":"AMB_RAIN01"}
+@@sestop{"id":"ame1"}
+@@sestop{"id":"door1"}
+@@sestop{"id":"door2"}
+@@sestop{"id":"watasu1"}
+@@sestop{"id":"huku1"}
+@@sestop{"id":"FukusuStep1"}
+@@sestop{"id":"radio1"}
+@@sestop{"id":"ugoku1"}
+@@sestop{"id":"suwaru1"}
+@@sestop{"id":"radio2"}
+@@sestop{"id":"tatsu1"}
+// →[divan17_02utopia02:]
+// END

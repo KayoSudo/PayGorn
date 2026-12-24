@@ -1,0 +1,485 @@
+//シーンID[ as03_giulio_020 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@image{"y":-14,"file":"BG50_01_04.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sound{"file":"BGM_15.mp3","volume":1}
+//;＃シーン１５　マイアミで電話と伝言を受け取るヴェスプッチ一行　謎に光
+//;背景　マイアミ　ホテル・サンセット　ラウンジ　夜の照明
+@@image{"y":-14,"file":"BG10_35_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf03_slant01_lt.png","reverse":true}
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0071.mp3","target":"message"}
+	«Больше никогда. Даже и думать о рыбалке, не буду»
+
+@@message{"target":"message"}
+	…… Целый день… Офшор Флориды, лучшая
+	погода, лучший прилив, лучший ветер. Все
+	условия лучшие, целый день, —
+
+@@message{"target":"message"}
+	Яхта для ловли марлина, с которой он
+	выставлял удочку, дон Ансельмо
+	Веспуччи… Целый день напрасно, словами,
+
+@@message{"target":"message"}
+	выплеснул.
+
+//;SE:ソファに沈む　どかっと
+@@se{"id":"SUWARU_1","volume":1,"file":"SE_Action_0008.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"SUWARU_1"}
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0072.mp3","target":"message"}
+	«И к тому же, Иван. Трофей, поздравляю. …… Твоя удочка, рыба,
+	поймалась, что за вид, да. Неуважение к тебе, что ли»
+
+@@message{"target":"message"}
+	С таким лицом, Иван. И с извиняющимся
+	видом, пожимающий плечами, перед
+	Лукино, Веспуччи, ворчал…
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0073.mp3","target":"message"}
+	«Рыбалка — дерьмо. Всё. …… Слушай, Микеланджело»
+
+@@message{"faceFile":"06_fa_ivan_3_1_6_1_4_0_0.png","label":"Иван","voiceFile":"ivan_0641.mp3","target":"message"}
+	«Ах, хорошо, хорошо. Напитки, я приготовлю, —»
+
+@@message{"target":"message"}
+	Сегодня, Лукино, завидующий свист,
+	марлина поймал Иван, ещё, этот бой,
+	оставаясь, руку и ладонь, тряся, старика,
+
+@@message{"target":"message"}
+	сдерживая, с дивана, встаёт.
+
+@@message{"target":"message"}
+	Там, —
+
+@@message{"target":"message"}
+	Этот отель «Сансет» владелец,
+	итальянский, тяжеловес, и Микеланджело
+	Лондон, безмолвно, бесшумно, его худой
+
+@@message{"target":"message"}
+	высокий рост, показывает.
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0074.mp3","target":"message"}
+	«О, Микеланджело. Слушай, недавно, молодые… …… Угу? Мне,
+	телефон? Передача, да? Откуда —»
+
+@@message{"faceFile":"35_fa_vesp_0_0_1_1_0.png","label":"Веспуччи","voiceFile":"vesp_0075.mp3","target":"message"}
+	«Чёрт, Дайван, да. Половину месяца не хотелось слушать. И, Сандро,
+	шестой по старшинству, и… молодые, из группы, да. Ах, рыба не
+	ловится, и предчувствие неприятностей, только»
+
+@@se{"id":"MEMO_1","volume":1,"file":"SE_A6_17468.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":500,"volume":0,"target":"MEMO_1"}
+@@soundfade{"time":250,"volume":0}
+	Ворчливая, передача, записку, получивший
+	старик. —— Но. В несколько строк, не
+	прочитав, его глаза, сурово… становятся.
+
+@@message{"faceFile":"04_fa_luchino_2_1_4_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0793.mp3","target":"message"}
+	«Как вам, консильери»
+
+@@message{"faceFile":"06_fa_ivan_3_1_6_1_2_0_0.png","label":"Иван","voiceFile":"ivan_0642.mp3","target":"message"}
+	«…… Неужели. Там, что-то, неприятности?»
+
+@@message{"target":"message"}
+	Но Веспуччи, тем двум молодым, не
+	отвечает,
+
+//;↓仕事モードに
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0076.mp3","target":"message"}
+	«Микеланджело. Прости, телефон, принеси, да»
+
+@@message{"target":"message"}
+	Низко, незнакомый, если услышит, только
+	весом, вздрогнет, как, голос Веспуччи.
+	Ивана и Лукино, выражение лица, другая
+
+@@message{"target":"message"}
+	суровость, бежит.
+
+//;SE:電話機を置く　ゴトリ　ﾁﾝ
+
+@@se{"id":"OKU_1","volume":1,"file":"SE_445.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":750,"volume":0,"target":"OKU_1"}
+@@message{"target":"message"}
+	Владелец отеля, как в старом фильме,
+	призрак, как, бесшумно, двигаясь,
+	телефон, принёс, — Веспуччи, трубку,
+
+@@message{"target":"message"}
+	снимает, —
+
+//;メモの内容を要約するとこんなところ
+@@sound{"file":"BGM_21.mp3","volume":1}
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0077.mp3","target":"message"}
+	«…… CR:5, поражён. Твой штаб, полицейским отрядам, окружён, —
+	Джан, тот, с Джулио, вместе, убегая, да»
+
+//;SE:ガタッ
+@@screeneffect{"type":"shake","y":8,"time":150,"x":8}
+@@message{"faceFile":"06_fa_ivan_1_1_2_1_1_1.png","label":"Иван","voiceFile":"ivan_0643.mp3","target":"message"}
+	«…… Что!?»
+
+@@message{"faceFile":"04_fa_luchino_4_1_6_4_4_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0794.mp3","target":"message"}
+	«Что… это…!? Чёрт, пока мы отсутствовали…!»
+
+@@message{"faceFile":"06_fa_ivan_2_1_0_0_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0644.mp3","target":"message"}
+	«…… Так не выйдет! Прости, дед. Мы, сразу —»
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0078.mp3","target":"message"}
+	«Успокойтесь, мальчишки. …… Нам, здесь, работа, может быть. Тогда
+	—»
+
+@@message{"faceFile":"06_fa_ivan_3_1_0_0_1_1_0.png","label":"Иван","voiceFile":"ivan_0645.mp3","target":"message"}
+	«…… Что…!?»
+
+//;SE:ダイヤルの音
+
+@@se{"id":"DIAL_1","volume":1,"file":"SE_ld1_00115.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":1000,"force":false}
+@@soundfade{"time":1000,"volume":0,"target":"DIAL_1"}
+@@message{"target":"message"}
+	Веспуччи, номер, оставленный в передаче,
+	набирает. —— И.
+
+@@soundfade{"time":50,"volume":0,"target":"DIAL_1"}
+@@message{"faceFile":"35_fa_vesp_0_0_1_1_0.png","label":"Веспуччи","voiceFile":"vesp_0079.mp3","target":"message"}
+	«…… Слух, если о тени, призрака, говорят, выходит, как, — неужели,
+	тот мужчина…»
+
+@@message{"target":"message"}
+	Низко, бормотавший, старика, ухо,
+	телефон, соединён, сигнал, звучит.
+
+//;時間経過
+//;元に戻す
+//;SE:受話器を置く
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png","reverse":false}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG10_35_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@se{"id":"Juwaki_1","volume":1,"file":"SE_Electric_0015.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_1"}
+@@message{"faceFile":"35_fa_vesp_0_0_1_1_0.png","label":"Веспуччи","voiceFile":"vesp_0080.mp3","target":"message"}
+	«…… Хм…»
+
+@@message{"target":"message"}
+	Немного, тишина, — Сначала, не выдержав,
+	Иван, двигается.
+
+@@message{"faceFile":"06_fa_ivan_2_1_3_2_2_1_0_0.png","label":"Иван","voiceFile":"ivan_0646.mp3","target":"message"}
+	«Ч-что, слушай. Что… было, да? Там, Дайван, в порядке? Джан и
+	другие… в безопасности, да, ой…?»
+
+@@message{"faceFile":"04_fa_luchino_4_1_0_3_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0795.mp3","target":"message"}
+	«―― Успокойся, Иван. Консильери, что-то, плохое, ситуация?»
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0081.mp3","target":"message"}
+	«…… Ах. Прости, Иван. Дьявол, рот, обжёг, так, горячий и сладкий
+	кофе, сделай, да»
+
+@@message{"target":"message"}
+	От этого голоса, о, ой, и, отвечает,
+	Иван, двигаясь. Что-то, думает, Веспуччи,
+	тишину, продолжая, в то время, — Лукино,
+
+@@message{"target":"message"}
+	смотрит, в то время.
+
+//;SE:茶器　カチャカチャ
+
+@@se{"id":"KACYA_1","volume":1,"file":"SE_Kitchen_0017.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"KACYA_1"}
+	Немного погодя, там, Иван, большой чашку,
+	три, принёс, на стол, выставляет. Снова,
+	немного, тишина, после, Веспуччи, его,
+
+@@message{"target":"message"}
+	берёт.
+
+@@message{"faceFile":"35_fa_vesp_0_1_1_0_0.png","label":"Веспуччи","voiceFile":"vesp_0082.mp3","target":"message"}
+	«…… Фу. Иван, ты, якудза, чем, сюда, подходящий, может быть… ну,
+	сейчас, но —»
+
+@@message{"faceFile":"06_fa_ivan_3_1_4_1_1_1_0.png","label":"Иван","voiceFile":"ivan_0647.mp3","target":"message"}
+	«Правда, сейчас, слишком поздно! …… Что?»
+
+@@message{"target":"message"}
+	Мужчины, кружка, пар, губы и нос,
+	смачивая, в то время,
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0083.mp3","target":"message"}
+	«Штаб, окружающий, Федеральный следователь. Но, ордер, нет, — их
+	цель, Джан, или, Джулио, наверное…»
+
+@@message{"faceFile":"04_fa_luchino_2_1_4_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0796.mp3","target":"message"}
+	«Что это значит? Те двое, в безопасности?»
+
+@@message{"faceFile":"35_fa_vesp_0_0_1_1_0.png","label":"Веспуччи","voiceFile":"vesp_0084.mp3","target":"message"}
+	«До этого, не знаю. Но… Джулио, рядом, ну, не беспокойся.
+	Проблема, следователь, тупица, не только»
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0085.mp3","target":"message"}
+	«В этот раз, сзади, деньги, разбросав, нить, тянущий, — есть. Наша
+	слабость, хорошо, понимающий, неприятный противник»
+
+@@message{"faceFile":"04_fa_luchino_5_1_3_0_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0797.mp3","target":"message"}
+	«Гангстеры, или, враги Альянса, не?»
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0086.mp3","target":"message"}
+	«Джан и Джулио, с Колумбией, бизнес, укрепив, чтобы, обойти,
+	нельзя, противник… Еврейский, коммерческая компания, встреча,
+	целя, напал»
+
+@@message{"faceFile":"06_fa_ivan_2_1_5_0_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0648.mp3","target":"message"}
+	«Фак, неужели… снова, члены правления, лысоватые, да?»
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0087.mp3","target":"message"}
+	«Других, физическое недостатки, поднимать, не надо. Сейчас, совет
+	директоров, внутренние, ссоры, продолжая, разбиты. Поэтому, —»
+
+@@message{"faceFile":"35_fa_vesp_0_0_1_1_0.png","label":"Веспуччи","voiceFile":"vesp_0088.mp3","target":"message"}
+	«Один, разворот, цель, есть, может быть. Тот, информацию,
+	выпустил, или…»
+
+@@message{"target":"message"}
+	Старик, большой, чашка, кофе, выпив, —
+	Стол, на, записку, здесь, кто, чем,
+	мужчина, больше, рука, этот, палец,
+
+@@message{"target":"message"}
+	указывает.
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0089.mp3","target":"message"}
+	«Куба, порт Гуантанамо. Там, санаторий Святого Кристобаля, —»
+
+@@message{"faceFile":"06_fa_ivan_3_1_0_1_5_0_0.png","label":"Иван","voiceFile":"ivan_0649.mp3","target":"message"}
+	«Гуантанамо? Не слышал»
+
+@@message{"faceFile":"04_fa_luchino_4_1_0_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0798.mp3","target":"message"}
+	«Куба, американская армия, арендовать, земля… была, да. По сути,
+	армия, управляет, поэтому, кубинская мафия, не могут, пустые зоны,
+	но»
+
+@@message{"target":"message"}
+	То, что, ли? Старик, Лукино, посмотрел,
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0090.mp3","target":"message"}
+	«Штаб, окружающий, ФБР, следователь, да. Тот, больница, из,
+	телефон и письма, получаю. Много раз, да»
+
+@@message{"faceFile":"06_fa_ivan_3_1_1_0_3_1_0.png","label":"Иван","voiceFile":"ivan_0650.mp3","target":"message"}
+	«……! Что это!?? Совсем чёрный, да! Тот, что-то, название, город, —
+	драку, продал, сгнившая, гора, прячется, ли»
+
+@@message{"faceFile":"04_fa_luchino_2_1_4_0_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0799.mp3","target":"message"}
+	«…… Тогда, консильери. Передача, в, Майерс, мужчина, имя, тоже?»
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0091.mp3","target":"message"}
+	«…… Ах. Сандро, идиот, полностью, забыл. Майерс, большой,
+	бухгалтерская фирма, руководитель, да»
+
+@@message{"faceFile":"35_fa_vesp_0_0_1_0_0.png","label":"Веспуччи","voiceFile":"vesp_0092.mp3","target":"message"}
+	«Наша группа… совет директоров, а, я, сколько, денег, отмывая,
+	руки, связал, мужчина, да. Сандро, там, люди, доверял, потому
+	что…»
+
+@@message{"faceFile":"04_fa_luchino_5_1_3_0_3_0_0_0.png","label":"Лукино","voiceFile":"luchino_0800.mp3","target":"message"}
+	«Понятно, Бернардо, не знает, должно быть. Тот, такие, сам, делает,
+	потому что»
+
+@@message{"faceFile":"06_fa_ivan_2_1_3_0_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0651.mp3","target":"message"}
+	«Неужели, тот Майерс, бухгалтер, тоже, —»
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_0_0.png","label":"Веспуччи","voiceFile":"vesp_0093.mp3","target":"message"}
+	«Ах. Тот, Гуантанамо, из, тупого следователя, чек, или, что-то,
+	отправляет. Наверное, телефон, тоже, тот, да»
+
+//;どビンゴ:ビンゴのすごいかんじ
+@@message{"faceFile":"06_fa_ivan_3_1_4_2_3_0_0.png","label":"Иван","voiceFile":"ivan_0652.mp3","target":"message"}
+	«Совсем чёрный, а не, бинго, не, да. Но… чёрт, Фак! Почему, такой,
+	бухгалтер, нас, драка, —»
+
+@@message{"target":"message"}
+	Иван, до этого, рыкая, — вдруг, тишина.
+	И, свои слова, ошибка, внутри, обработал,
+	снова, рот, открывает.
+
+@@message{"faceFile":"06_fa_ivan_5_1_2_1_2_0_0.png","label":"Иван","voiceFile":"ivan_0653.mp3","target":"message"}
+	«…… Тот Майерс, мужчина, позади, ещё, есть, да»
+
+@@message{"faceFile":"04_fa_luchino_4_1_0_4_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0801.mp3","target":"message"}
+	«…… Неужели, — консильери»
+
+@@message{"faceFile":"35_fa_vesp_0_0_1_1_0.png","label":"Веспуччи","voiceFile":"vesp_0094.mp3","target":"message"}
+	«…… Ах. Майерс, самый, используй, было, —»
+
+@@message{"faceFile":"06_fa_ivan_3_1_6_0_1_1_0.png","label":"Иван","voiceFile":"ivan_0654.mp3","target":"message"}
+	«Что…!?! Что… тогда, неужели»
+
+//;ディオ・ミーオ:神よ。イタリア語。Oh My God 的な。
+@@message{"faceFile":"04_fa_luchino_5_1_0_3_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0802.mp3","target":"message"}
+	«Dio mio…! Что за дело»
+
+@@message{"faceFile":"35_fa_vesp_0_0_1_1_0.png","label":"Веспуччи","voiceFile":"vesp_0095.mp3","target":"message"}
+	«Уже три года… так. В то время, мы, повсюду, ищем, — Всё же,
+	хвост, никак, поймать, не мог»
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0096.mp3","target":"message"}
+	«Майерс, мужчина, тоже, наблюдая, думал. Тот, бухгалтер, как,
+	внезапно, такое движение… —— В общем. Иван, Лукино»
+
+@@soundfade{"volume":0}
+@@message{"faceFile":"35_fa_vesp_0_1_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0097.mp3","target":"message"}
+	«Передача, от Бернардо, да. —— Прошу, так»
+
+//;SE:立ち上がる二人の男
+@@se{"id":"TATSU_1","volume":1,"file":"SE_LF_0015.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"04_st_luchino_after_001.png","flipX":false,"target":"image1","x":400}
+@@image{"y":-14,"file":"06_st_ivan_after_002.png","flipX":false,"target":"image2","x":960}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"TATSU_1"}
+@@message{"faceFile":"04_fa_luchino_1_1_0_0_0.png","label":"Лукино","voiceFile":"luchino_0803.mp3","target":"message"}
+	«Конечно, да»
+
+@@message{"faceFile":"06_fa_ivan_1_1_2_0_1_0.png","label":"Иван","voiceFile":"ivan_0655.mp3","target":"message"}
+	«Сказать, не надо!»
+
+@@sound{"file":"BGM_07.mp3","volume":1}
+@@message{"target":"message"}
+	Иван и Лукино, куртки, внутри, пояс,
+	ремень, к, вставленный, кобуру и
+	пистолет, проверяют, — И, часы, смотрит,
+
+@@message{"target":"message"}
+	двигаться.
+
+@@image{"y":-14,"file":"04_st_luchino_after_003.png","flipX":false,"target":"image1","x":400}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"04_fa_luchino_1_1_1_0_1.png","label":"Лукино","voiceFile":"luchino_0804.mp3","target":"message"}
+	«Куба, тоже, Гуантанамо, без визы, можно. Спешить, хорошо, да. ……
+	Джулио, хотя, и, Джан, беспокоится»
+
+@@image{"y":-14,"file":"06_st_ivan_after_003.png","flipX":false,"target":"image2","x":960}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"06_fa_ivan_4_1_0_2_0_0_0.png","label":"Иван","voiceFile":"ivan_0656.mp3","target":"message"}
+	«Да…! Или, — Куба, я, иду, Лукино, ты, быстро, Дайван,
+	возвращайся, там, заботы, —»
+
+@@image{"y":-14,"file":"04_st_luchino_after_004.png","flipX":false,"target":"image1","x":400}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"04_fa_luchino_4_1_0_3_1_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0805.mp3","target":"message"}
+	«Слушай, слушай. Иван, ты. Гуантанамо, где, знаешь?»
+
+@@image{"y":-14,"file":"06_st_ivan_after_004.png","flipX":false,"target":"image2","x":960}
+@@alphafade{"time":250,"systemAreaVisible":false}
+	Гну-гну, Иван, перед, — Лукино, тридцать,
+	превысив, всё же, не, а, всё больше,
+	яркость, увеличивая, леди, убийца,
+
+@@message{"target":"message"}
+	улыбка, показывает.
+
+//;SE:鍵をチャラチャラ
+@@se{"id":"KEY_1","volume":1,"file":"SE_Misc_0017.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"04_st_luchino_after_001.png","flipX":false,"target":"image1","x":400}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"KEY_1"}
+@@message{"faceFile":"04_fa_luchino_4_1_1_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0806.mp3","target":"message"}
+	«―― Бог, спасибо. Здесь, яхта, купив, хорошо, да? Утро, ждать, не
+	надо, сейчас, выйдем»
+
+@@message{"faceFile":"04_fa_luchino_4_1_2_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0807.mp3","target":"message"}
+	«Так, завтра, утром, Куба, видно, да»
+
+@@message{"target":"message"}
+	Яхта, ключ, крутя, Лукино, к. Немного,
+	сожаление, лицо, и, Иван, кивает,
+
+@@image{"y":-14,"file":"06_st_ivan_after_001.png","flipX":false,"target":"image2","x":960}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"06_fa_ivan_2_1_3_0_0_1_0_0.png","label":"Иван","voiceFile":"ivan_0657.mp3","target":"message"}
+	«―― Прошу. Я, колёса, не, место, труд, да. Тогда…! Дед, позади,
+	прошу! Бернардо, и, контакт…»
+
+@@image{"y":-14,"file":"BG10_35_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"target":"message"}
+	…… Но. Старый Веспуччи, в тот момент,
+	отель, хозяин, принёс, сумка, куртка, и,
+	—
+
+//;SE:リボルバー、アクション　弾倉開いて、閉じる
+
+@@se{"id":"KACHI_1","volume":1,"file":"SE_Weapon_0042.mp3","ambient":false,"playCount":0}
+@@message{"target":"message"}
+	Удивление, до, большой, английский,
+	складной пистолет, открывает. Там, пули,
+	шесть, вставленные, подтверждая, снова,
+
+@@message{"target":"message"}
+	закрыл, Веспуччи, ремень, вставляет.
+
+@@soundfade{"time":250,"volume":0,"target":"KACHI_1"}
+@@message{"faceFile":"06_fa_ivan_3_1_6_0_2_1_0.png","label":"Иван","voiceFile":"ivan_0658.mp3","target":"message"}
+	«Ой, ой, ой. Дед»
+
+@@message{"faceFile":"35_fa_vesp_0_1_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0098.mp3","target":"message"}
+	«Вы, такие, леди, футляр, как, чака, используя. Опасный, и, я, не
+	могу. Мужчина, инструмент, как, — —— Я, тоже, иду»
+
+@@message{"faceFile":"04_fa_luchino_5_1_3_0_2_1_0_0.png","label":"Лукино","voiceFile":"luchino_0808.mp3","target":"message"}
+	«Э, то. Консильери. Ваше, чувства, то…»
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0099.mp3","target":"message"}
+	«Если, там, Козимо, есть, —»
+
+@@message{"target":"message"}
+	Куртку, надевший, Веспуччи, волнение,
+	или, храбрость, не, —— где-то, глубоко,
+	скорбящий, как, голос, говорит.
+
+@@message{"faceFile":"35_fa_vesp_0_0_1_1_0.png","label":"Веспуччи","voiceFile":"vesp_0100.mp3","target":"message"}
+	«Беженец, хотя, и, сейчас, итальянский, большой, богач. Лу-Омо,
+	внутри, Омо, совет директоров, начальник, был, мужчина, да. Вы,
+	только, в случае, —»
+
+@@message{"faceFile":"35_fa_vesp_0_0_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0101.mp3","target":"message"}
+	«Вам, подозрение, может быть. Честь, проблема, как, да»
+
+@@message{"faceFile":"35_fa_vesp_0_1_0_1_0.png","label":"Веспуччи","voiceFile":"vesp_0102.mp3","target":"message"}
+	«Но… я, ровня, да, — Тот мужчина, если, я, говорить, завершить»
+
+@@message{"faceFile":"04_fa_luchino_4_1_1_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0809.mp3","target":"message"}
+	«Консильери… —— Понятно, спасибо»
+
+@@message{"faceFile":"06_fa_ivan_2_1_5_0_0_0_0_0.png","label":"Иван","voiceFile":"ivan_0659.mp3","target":"message"}
+	«…… Тьфу, неприятное, дело, да! Такое, быстро, закончим!»
+
+//;場面切り替え
+//;背景　夜のマイアミ　市街あるいはヨットハーバー？　深夜
+//;SE:車　ドアの音　エンジンスタート
+@@soundfade{"time":1500,"volume":0}
+@@image{"y":-14,"file":"BG50_01_04.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf03_slant01_lt.png","reverse":false}
+@@message{"target":"message"}
+	Три, мужчина, — Отель, машине,
+	погружаясь, яхт-порт, направление, к, не
+	спящий, Майами, город, выходя, мчался…
+
+//;シーン切り替え
+// →[as03_giulio_021:]
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

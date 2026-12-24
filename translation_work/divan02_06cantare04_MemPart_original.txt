@@ -1,0 +1,57 @@
+//回想パート
+
+/▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad07.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽bad_ev048
+//;SE:ボギン！　首の骨粉砕
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":100,"pattern":"dog_left.png"}
+@@image{"file":"bad_ev048_divan02_06cantare04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":100,"pattern":"dog_left.png"}
+@@se{"playCount":0,"ambient":false,"id":"bone","volume":1,"file":"SE_ld1_00259.mp3"}
+@@screeneffect{"y":16,"type":"star","time":250,"x":16}
+@@soundfade{"time":500,"volume":0,"target":"bone"}
+@@message{"faceFile":"","label":"見張り２","voiceFile":"","target":"message"}
+	「……ばっ……！」
+
+@@message{"target":"message"}
+	虚空に飛んだバクシーの腕力と体重が、男の体を
+	捻ってぐるんと跳ね飛ばし――
+	首が折れて気味悪い角度になった死体が宙を舞う。
+
+//;SE:バクシー着地　少し遅れて死体落ちる
+@@se{"playCount":0,"ambient":false,"id":"down2","volume":1,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":16,"type":"star","time":250,"x":16}
+@@soundfade{"time":500,"volume":0,"target":"down2"}
+@@message{"label":"ランドルフォ","voiceFile":"randy_0130.mp3","target":"message"}
+	「ひっ！？　わわ！」
+
+@@message{"target":"message"}
+	バクシーが砂利を跳ね飛ばしながら着地する――
+	その背後に、だいぶ遅れて死体が落下する。
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

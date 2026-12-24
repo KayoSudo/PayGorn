@@ -1,0 +1,234 @@
+//シーンID[ divan20_06rockfort01 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+//;背景:デイバン/ロックフォート港（火災、夕）
+//;SE:走る男たち　ゆっくり　よろめき
+//;SE:倉庫の向こうでガソリン爆発、トラック衝突（マックスの策）
+//;↓恐怖と疲労で
+@@image{"file":"BG03_03_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@se{"playCount":0,"ambient":false,"id":"bomb1","volume":0.35,"file":"SE_RBSE_0207.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@wait{"force":false,"time":250}
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_2_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0580.mp3","target":"message"}
+	「う、フハッ！？　……はっ、はあ、ハ……？
+	　な……なんだ、いまの。
+	　まさか……」
+
+@@message{"target":"message"}
+	倉庫の向こうから響いてきた、爆音。
+	錆だらけの倉庫と冷たい空気を震わせるその衝撃に、
+	ランドルフォがぎくっと、振り返る。
+
+@@soundfade{"time":1500,"volume":0,"target":"bomb1"}
+	その彼を急かすように、もう動いてもいないテシカガ
+	を担いだリッカルドが……低く、言った。
+
+//;……マックスの旦那だ:爆発でマックスが死んだと思っています。
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_1_1_0_0_0_2.png","label":"リッカルド","voiceFile":"riccardo_0413.mp3","target":"message"}
+	「……マックスの旦那だ。
+	　今のうちだ、急ごう……！
+	　この先に予備のトラックがあるはずだ」
+
+//;SE:よろめき進む４人
+
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep1","volume":0.75,"file":"SE_Footstep_0005.mp3"}
+	男たちが、倉庫の合間を抜けて――
+	その足が埠頭のコンクリを踏んだ、あと少し……
+	リッカルドの顔が上がってトラックを探した、とき。
+
+@@soundfade{"time":500,"volume":0,"target":"FukusuStep1"}
+//;SE:ジュリオ投擲　アイスピック刺さる
+@@se{"playCount":0,"ambient":false,"id":"hyu1","volume":0.7,"file":"SE_A1_07141.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@soundfade{"time":1000,"volume":0,"target":"hyu1"}
+@@se{"playCount":0,"ambient":false,"id":"zasyu1","volume":1,"file":"SE_RBSE_1322.mp3"}
+@@image{"file":"BG03_03_07.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":100}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@image{"file":"BG03_03_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1000,"volume":0,"target":"zasyu1"}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_6_5_1_0_0_0_2.png","label":"リッカルド","voiceFile":"riccardo_0414.mp3","target":"message"}
+	「……ぐ！　あ、あア……っ！！」
+
+//;SE:コンクリの上に崩れ落ちる
+@@se{"playCount":0,"ambient":false,"id":"dosa1","volume":1,"file":"SE_A5_10317.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"dosa1"}
+@@wait{"force":false,"time":250}
+@@message{"faceFile":"07_fa_walther_bad1_0_5_3_4_0_0_2.png","label":"ヴァルター","voiceFile":"walther_0642.mp3","target":"message"}
+	「！？　リッカ……！　ぅ、う――」
+
+@@message{"target":"message"}
+	突然、なにかに蹴つまずいたようにリッカルドの身体
+	が崩れ、ガックリと……テシカガを抱えたままコンク
+	リの上に、つんのめった。
+
+@@message{"target":"message"}
+	その彼の足には……左足の膝に、後方から飛んできた
+	鉄の錐が、アイスピックが深々と突き刺さっていた。
+	それに気づいたヴァルターと、ランドルフォが――
+
+@@se{"playCount":0,"ambient":true,"id":"GiuStep1","volume":0,"file":"SE_Footstep_0027.mp3"}
+@@soundfade{"time":1500,"volume":0.7,"target":"GiuStep1"}
+@@image{"file":"BG03_03_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_2_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0581.mp3","target":"message"}
+	「う、うわッ……！　な……
+	　……あ、あの……やろう――」
+
+@@sound{"volume":1,"file":"BGM_bad22.mp3"}
+	彼らに追いついた男に、あの青年に……
+	ここまで漂ってくるガソリン爆発の刺激臭の中、何事
+	もなかったように歩いてくる男の姿に、
+
+//;SE:ジュリオ歩いてくる
+@@soundfade{"time":500,"volume":0,"target":"GiuStep1"}
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_bad1_0_0_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0255.mp3","target":"message"}
+	「…………」
+
+@@message{"target":"message"}
+	死神、いや――何かの怪物のような男。
+	マフィアの幹部、マッドドッグ・ジュリオの姿をその
+	目に映して……ランドルフォが、叫んだ。
+
+@@message{"faceFile":"10_fa_randy_bad1_0_6_2_2_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0582.mp3","target":"message"}
+	「て……てめえぇえ！　よくも……！」
+
+//;SE:ジュリオ歩く
+//;SE:リボルバー構え　１発　１発
+//;SE:弾が外れる、跳弾　ヒュン！　チュイン！
+
+@@se{"playCount":0,"ambient":true,"id":"GiuStep2","volume":0.7,"file":"SE_Footstep_0027.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":1,"file":"SE_Weapon_0040.mp3"}
+@@colorflush{"color":-436207617,"time":50,"postTime":150,"preTime":100}
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"target":"image1","flipX":false,"x":650}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@se{"playCount":0,"ambient":false,"id":"cyodan1","volume":0.5,"file":"SE_Weapon_0047.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Pistol2","volume":1,"file":"SE_Weapon_0040.mp3"}
+@@colorflush{"color":-436207617,"time":50,"postTime":150,"preTime":100}
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@se{"playCount":0,"ambient":false,"id":"cyodan2","volume":0.5,"file":"SE_Weapon_0047.mp3"}
+	ランドルフォの手の中でリボルバーが火を吹いた、が。
+	こちらに歩いてくるジュリオは、そのまま――
+	まっすぐ進み、一度だけ身体を傾け……進む。
+
+@@soundfade{"time":500,"volume":0,"target":"Pistol1"}
+@@soundfade{"time":500,"volume":0,"target":"Pistol2"}
+@@soundfade{"time":500,"volume":0,"target":"cyodan1"}
+@@soundfade{"time":500,"volume":0,"target":"cyodan2"}
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_2_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0256.mp3","target":"message"}
+	「――……」
+
+@@soundfade{"time":1500,"volume":0,"target":"GiuStep2"}
+//;↓サバイバルゲームでインチキにキレるがごとし
+@@message{"faceFile":"10_fa_randy_bad1_0_6_3_2_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0583.mp3","target":"message"}
+	「え、え……？　なんで、なんで、今……！？
+	　当たっただろうがよぉお、なんで……
+	　当たんねえんだよ！？」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_4_2_1_0_0_0_2.png","label":"リッカルド","voiceFile":"riccardo_0415.mp3","target":"message"}
+	「ぐ……！　だめ、だ……ランディ、ヴァルター……
+	　お前たちだけでも、逃げろ――」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_3_3_4_0_0_2.png","label":"ヴァルター","voiceFile":"walther_0643.mp3","target":"message"}
+	「そ、そんな……逃げるって、どこへ……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_6_0_1_0_0_0_2.png","label":"リッカルド","voiceFile":"riccardo_0416.mp3","target":"message"}
+	「……ジャンさんを……探して、このことを――」
+
+@@se{"playCount":0,"ambient":false,"id":"tsukamu1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@image{"file":"BG03_03_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"tsukamu1"}
+	リッカルドは激痛に呻きながら、上着の袖に隠してあっ
+	たダイナマイトをつかみ、震える手でライターを握っ
+	て……いた。
+
+@@message{"target":"message"}
+	だが、そこに――
+	散歩でもしているような足取りのジュリオが、進む。
+	その手で、血に濡れていたナイフが……動く。
+
+//;SE:バタフライナイフ　アクション
+@@se{"playCount":0,"ambient":false,"id":"knife1","volume":0.6,"file":"SE_Weapon_0020.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"cut.png"}
+@@soundfade{"time":1000,"volume":0,"target":"knife1"}
+@@image{"file":"BG03_03_07.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"10_fa_randy_bad1_0_6_2_2_0_0_0_2_0.png","label":"ランドルフォ","voiceFile":"randy_0584.mp3","target":"message"}
+	「ち……ちくしょう……ファァアアーック！」
+
+@@se{"playCount":0,"ambient":true,"id":"GiuStep3","volume":0.7,"file":"SE_Footstep_0027.mp3"}
+	あと、５ヤード。
+	ジュリオは、刃を開いたナイフを血脂で汚れた指の間
+	で振り子のように揺らしながら――
+
+@@image{"file":"05_st_giulio_white_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_bad1_0_2_2_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0257.mp3","target":"message"}
+	「……おまえたちが、いるから――
+	　ジャンさんは、ギャングなんかに……
+	　ああ、もっと早くこうしていれ……ば……」
+
+@@soundfade{"time":500,"volume":0,"target":"GiuStep3"}
+@@colorflush{"color":-201326593,"time":50,"postTime":100,"preTime":100}
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"05_st_giulio_white_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_3_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0258.mp3","target":"message"}
+	「……。ッ……！」
+
+@@message{"target":"message"}
+	進んでいたジュリオの足が、ぎくりと――止まった。
+	映画のフィルムが、映写機の故障で噛んだかのように
+	その動きが、一瞬、世界の中で凍りついた。
+
+@@message{"target":"message"}
+	そのジュリオの前――目の前の地面が、
+
+//;SE:ジャンさんルガー　１発　地面に着弾跳弾
+@@se{"playCount":0,"ambient":false,"id":"Luger1","volume":1,"file":"SE_45luger.mp3"}
+@@colorflush{"color":4143972351,"time":50,"postTime":100,"preTime":100}
+@@se{"playCount":0,"ambient":false,"id":"cyodan3","volume":0.8,"file":"SE_Weapon_0047.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Luger1"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"cyodan3"}
+@@message{"faceFile":"07_fa_walther_bad1_0_3_3_4_0_0_2.png","label":"ヴァルター","voiceFile":"walther_0644.mp3","target":"message"}
+	「……えっ？　な、なに……」
+
+@@image{"file":"05_st_giulio_white_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;↓一発で気づいた　ジャンさん……！
+@@message{"faceFile":"05_fa_giulio_bad1_0_4_3_2_0_0_1.png","label":"ジュリオ","voiceFile":"giulio_0259.mp3","target":"message"}
+	「――あ……。あ、ああ…………」
+
+@@message{"target":"message"}
+	その銃弾で静止していた、世界。
+	その中で凍りついていたジュリオの身体が、その顔、
+	そして目が……本当に氷が溶けたように――
+
+@@message{"target":"message"}
+	何か、とろけたように……
+	銃声のした方に、向いていた。
+	ヴァルターたちの目も、そちらに……向いた。
+
+@@message{"target":"message"}
+	そこには――
+
+// →[divan20_06rockfort02:]
+@@sestop{}
+// END

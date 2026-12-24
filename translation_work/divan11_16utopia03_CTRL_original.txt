@@ -1,0 +1,16 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"divan11_16utopia03"},"global":false}
+// ▼▼[divan11_16utopia03]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__divan11_16utopia03"}
+//▼条件分岐：複合条件
+@@if{"query":[{"value":"1","name":"Flag_P_DivanEnd_08","exp":"=="},{"value":"1","name":"Flag_P_DivanEnd_09","exp":"=="}],"type":"and"}
+//○複数の条件の全てに適合したとき
+@@call{"clearAfter":true,"id":"__divan11_16utopia03_a_flashback_CTRL"}
+@@else
+//×複数の条件のどれにも適合しないとき
+@@call{"clearAfter":true,"id":"__divan12_01newspaper_CTRL"}
+@@endif
+// ▽分岐
+// selectlabel{"label":"＜P_DivanEnd_08 == ON and P_DivanEnd_09 == ON＞","call":"__divan11_16utopia03_a_flashback_CTRL"}
+// selectlabel{"label":"＜P_DivanEnd_08 == OFF or P_DivanEnd_09 == OFF＞","call":"__divan12_01newspaper_CTRL"}

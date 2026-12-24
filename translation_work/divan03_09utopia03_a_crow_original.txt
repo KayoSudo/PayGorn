@@ -1,0 +1,60 @@
+//シーンID[ divan03_09utopia03_a_crow ]
+
+@@sound{"volume":1,"file":"BGM_bad16.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+	そういや……あのカラスは……
+
+//;目を開ける
+
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical01_vrt.png"}
+	何気なく俺がカラスの方を見ると……
+
+//;SE:カラスたち鳴き声　今度は長く間延び（めしまだー？）
+
+@@se{"playCount":0,"ambient":false,"id":"bird","volume":0.5,"file":"SE_A5_11345.mp3"}
+	タイミングよく、さっきのカラスたちが騒ぎ始める。
+	自分の分をそそくさと食い終わったテシカガが立ちあ
+	がって――
+
+@@se{"playCount":0,"ambient":false,"id":"tatsu","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"09_st_teshikaga_001_paint.png","y":-14,"target":"image1","flipX":false,"x":600}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"tatsu"}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_5_0_0_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0183.mp3","target":"message"}
+	「……ジャンカルロ・ニシパ、すみませんお騒がせを」
+
+@@message{"target":"message"}
+	うん？　と俺は首をかしげるとテシカガは何かの
+	缶を持って、この食事の輪から少し離れて、そこで。
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0184.mp3","target":"message"}
+	「ホー、ホーゥ。――こいよ、兄弟。ホー」
+
+//;SE:カラスたちの声、羽ばたき　よってくる
+@@message{"target":"message"}
+	何かと思ったら。
+	テシカガは、あの真っ黒な鳥たちを鳴き声で呼び集め
+	て……
+
+@@soundfade{"time":1000,"volume":0,"target":"bird"}
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__divan03_09utopia03_a_crow_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@params{"randomFlg":false,"parameter":{"Memo_Daivan_Flag_P_DivanEnd_03_divan03_09utopia03_a_crow":"‐アジトのカラス"},"global":false}
+@@message{"target":"message"}
+	そりゃすげえ。　と俺はスプーンを回し。
+	皿の上で冷め、食べごろになっていたカレーの残りを
+	がっついた。
+
+@@sestop{}
+// →[divan03_09utopia04:]
+// END

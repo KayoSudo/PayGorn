@@ -1,0 +1,58 @@
+//シーンID[ divan20_08giulio ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+//;フェードアウト　演出　～雨降りは続いたままで
+//;背景:デイバン/ロックフォート港/倉庫街（夜、暗）
+//;演出　～夜空、屋根のほうに画面を寄せるなど
+@@se{"ambient":true,"playCount":0,"volume":0,"file":"SE_Rain_Loop1.mp3","id":"ame1"}
+@@soundfade{"volume":0.3,"target":"ame1","time":1000}
+@@image{"y":-14,"file":"BG50_01_08.png","target":"back","flipX":false}
+@@image{"file":"vignette_01.png","target":"EFF2","flipX":false,"y":-14}
+@@image{"file":"gradation_01.png","target":"EFF1","flipX":false,"y":-14}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+//sound{"volume":1,"file":"BGM_bad21.mp3"}
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+//05_fa_giulio_bad1_0_3_2_2_0_0_0.png
+@@message{"target":"message","label":"ジュリオ","voiceFile":"giulio_0334.mp3"}
+
+//05_fa_giulio_bad1_0_2_2_2_0_0_0.png
+@@message{"target":"message","label":"ジュリオ","voiceFile":"giulio_0335.mp3"}
+
+//05_fa_giulio_bad1_0_2_2_2_0_0_0.png
+@@message{"target":"message","label":"ジュリオ","voiceFile":"giulio_0336.mp3"}
+
+//05_fa_giulio_bad1_0_2_0_2_0_0_0.png
+@@message{"target":"message","label":"ジュリオ","voiceFile":"giulio_0337.mp3"}
+
+//05_fa_giulio_bad1_0_8_3_2_0_0_0.png
+@@message{"target":"message","label":"ジュリオ","voiceFile":"giulio_0338.mp3"}
+
+//05_fa_giulio_bad1_0_5_3_2_0_0_0.png
+@@message{"target":"message","label":"ジュリオ","voiceFile":"giulio_0339.mp3"}
+
+//05_fa_giulio_bad1_0_2_2_2_0_0_0.png
+@@message{"target":"message","label":"ジュリオ","voiceFile":"giulio_0340.mp3"}
+
+//05_fa_giulio_bad1_0_2_4_2_0_0_0.png
+@@message{"target":"message","label":"ジュリオ","voiceFile":"giulio_0341.mp3"}
+
+@@soundfade{"volume":0,"target":"ame1","time":1000}
+//;ジュリオの襲撃。ここまで
+// →[divan21_01newspaper:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"id":"message","visible":false}
+@@wait{"time":250,"force":false}
+// END

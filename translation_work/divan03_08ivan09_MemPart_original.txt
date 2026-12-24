@@ -1,0 +1,85 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽bad_ev050
+@@image{"file":"bad_ev050_divan03_08ivan09.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+//;SE:手錠の鎖
+@@se{"playCount":0,"ambient":false,"id":"kusari","volume":1,"file":"SE_A5_10310.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@soundfade{"time":500,"volume":0,"target":"kusari"}
+@@message{"label":"イヴァン","voiceFile":"ivan_0233.mp3","target":"message"}
+	「う、うお！？　……なッ……！　っ！？」
+
+@@message{"label":"ジャン","voiceFile":"gian_1827.mp3","target":"message"}
+	「……く！？　て……め！？」
+
+@@message{"label":"イヴァン","voiceFile":"ivan_0234.mp3","target":"message"}
+	「ま……まさか――」
+
+@@message{"target":"message"}
+	俺は…………
+	目の前に、いきなり現れた野郎の前で…………
+	その野郎といっしょに、暗闇の中で、固まる。
+
+@@message{"target":"message"}
+	天井の穴から漏れ入ってくる、月か星のあかり。
+	その下――
+
+@@message{"target":"message"}
+	イヴァンは手錠をされた手のまま、おそらく俺と同じ
+	ように木箱の山の下を這って……
+	――そして。
+
+@@message{"target":"message"}
+	俺とイヴァンは、鉢合わせし――
+	ふたりとも、突然すぎる相手の出現に……
+	命取りだとはわかっていても……
+
+@@message{"target":"message"}
+	……固まって、しまっていた。
+	だがそこに、
+
+@@image{"file":"BG03_35_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"smoke.png"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"","label":"ギャング３","voiceFile":"","target":"message"}
+	「……！　あ、あそこだああ！！」
+
+//;SE:ピストル　乱射
+@@se{"playCount":0,"ambient":false,"id":"ran2","volume":0.5,"file":"SE_Weapon_0034.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@message{"faceFile":"01_fa_gian_bad1_0_4_1_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1828.mp3","target":"message"}
+	「う、うわっ！？
+	　……カッツォ、くそ……！」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_2_3_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0235.mp3","target":"message"}
+	「……ファック！！　おい……！」
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"ran2"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

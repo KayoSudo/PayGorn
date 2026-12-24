@@ -1,0 +1,265 @@
+//シーンID[ divan20_06rockfort07 ]
+
+@@sound{"file":"BGM_bad06.mp3","volume":1}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;シーン切り替え
+//;背景:デイバン/ロックフォート港/アジト・ユートピア/外観（夕）
+// ▼BG：画像コマンド
+@@image{"y":-14,"file":"BG03_05_03.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+//;演出SE　銃撃戦　撃ちまくってるヴァルター
+//;SE:スピーカーのハウリング
+//;↓ハウリングにかぶせながら
+@@se{"ambient":false,"playCount":0,"volume":0.4,"file":"SE_Weapon_0002.mp3","id":"MachineGun1"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@se{"ambient":false,"playCount":0,"volume":0.4,"file":"SE_466.mp3","id":"how"}
+@@message{"faceFile":"","target":"message","label":"警官Ａ","voiceFile":""}
+	「……ムダな……抵抗はやめろーッ！
+	　ギャングども、貴様らは包囲されている……！
+	　これ以上抵抗すると――」
+
+@@message{"faceFile":"","target":"message","label":"警官Ｂ","voiceFile":""}
+	「投降しても、射殺するぞ……！
+	　撃つのをやめろー！」
+
+@@soundfade{"volume":0,"target":"how","time":500}
+@@soundfade{"volume":0,"target":"MachineGun1","time":1500}
+	物陰にパトカーを隠し、そこから拡声器で叫ぶ市警の
+	警官隊、そこに――
+	弾倉を交換したランドルフォが引き金を引く。
+
+//;SE:ブローニングＢＡＲ　何回か斉射
+@@message{"faceFile":"10_fa_randy_bad1_0_6_0_2_0_0_0_2_0.png","target":"message","label":"ランドルフォ","voiceFile":"randy_0589.mp3"}
+	「うるせえヌケサクどもが！
+	　どうせ捕まったら……電気椅子で丸焼きだァ！
+	　だれが手なんざあげるか……よ！！」
+
+//;SE:ＢＡＲ斉射、車に着弾　割れるガラス
+
+@@se{"ambient":false,"playCount":0,"volume":0.75,"file":"SE_Weapon_0007.mp3","id":"Browning_BAR1"}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@se{"ambient":false,"playCount":0,"volume":0.5,"file":"SE_A5_09287.mp3","id":"glass1"}
+@@image{"y":-14,"file":"BG00_00_white.png","target":"back","flipX":false}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf06_uni02_center.png","reverse":false}
+@@soundfade{"volume":0,"target":"glass1","time":1000}
+@@image{"y":-14,"file":"BG03_05_03.png","target":"back","flipX":false}
+@@alphafade{"time":250,"systemAreaVisible":false}
+	ランドルフォは、軍用のマシンガンでパトカーをスク
+	ラップにし、泡食った警官たちの頭を下げさせる。
+	そして、マシンガンを杖にしてよろめくリッカルドも、
+
+@@soundfade{"volume":0,"target":"Browning_BAR1","time":1000}
+//;SE:マシンガン
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_0_1_0_0_0_2.png","target":"message","label":"リッカルド","voiceFile":"riccardo_0419.mp3"}
+	「……さっきの、倉庫の中へ……！
+	　まだあの中には、武器と弾がある――
+	　そこで……最期まで、引きつけよう……！」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_2_2_0_0_0_2_0.png","target":"message","label":"ランドルフォ","voiceFile":"randy_0590.mp3"}
+	「お、おう……！　ジャンさんたちは……
+	　ファック、くそ！！
+	　やるしかねえ……！　ヴァルター来い！」
+
+@@se{"ambient":false,"playCount":0,"volume":0.7,"file":"SE_Weapon_0002.mp3","id":"MachineGun2"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+	ヴァルターは、黒服のヤクザどもが車を押し出して進
+	んでくる方へマシンガンを撃ちまくり――
+	弾の切れたそれを投げ捨て、そして。
+
+@@soundfade{"volume":0,"target":"MachineGun2","time":500}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Footstep_0026.mp3","id":"ValStep1"}
+//;SE:走るヴァルター　制圧射撃しているリッカルド　撃ち合い跳弾
+//;一個小隊＝いっこしょうたい
+@@soundfade{"volume":0,"target":"ValStep1","time":1000}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Weapon_0047.mp3","id":"cyodan1"}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@image{"y":-14,"file":"08_st_riccardo_003.png","target":"image1","flipX":false,"x":300}
+@@image{"y":-14,"file":"07_st_walther_003.png","target":"image3","flipX":false}
+@@image{"y":-14,"file":"10_st_randy_003.png","target":"image2","flipX":false,"x":990}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"volume":0,"target":"cyodan1","time":1000}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_4_3_1_0_0_0_2.png","target":"message","label":"リッカルド","voiceFile":"riccardo_0420.mp3"}
+	「メールド……！
+	　ポリども、一個小隊来てやがるぞ……！
+	　ただのパトロールじゃない、本気だ――」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_0_2_0_0_0_2_0.png","target":"message","label":"ランドルフォ","voiceFile":"randy_0591.mp3"}
+	「やっぱ、この場所がバレちまってたか……
+	　ジャンさんの判断は大当たり、つーことかよ」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_3_0_2_0_0_2.png","target":"message","label":"ヴァルター","voiceFile":"walther_0653.mp3"}
+	「行こう……！
+	　テシカガは僕が連れて行く――」
+
+@@se{"ambient":true,"playCount":0,"volume":1,"file":"SE_Footstep_0005.mp3","id":"FukusuStep1"}
+@@image{"y":-14,"file":"BG03_05_03.png","target":"back","flipX":false}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf02_horizontal03_blow.png","reverse":false}
+@@soundfade{"volume":0,"target":"FukusuStep1","time":1500}
+	四人の男たちは――
+	マシンガンの弾を夕闇の奥、物陰に隠れながら進んで
+	くる警官たちに叩きつけながら、進む。
+
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_A5_01006.mp3","id":"Step1"}
+//;背景:デイバン/ロックフォート港/アジト・ユートピア/内部（夕、血溜まり）
+// ▼BG：画像コマンド
+@@image{"y":-14,"file":"BG03_07_06.png","target":"back","flipX":false}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@soundfade{"volume":0,"target":"Step1","time":500}
+	彼らは、まだ武器のあるアジト――ユートピアだった
+	倉庫の中に下がって、血溜まりと死体を靴で踏みにじ
+	りながらその中に陣取る。
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_3_2_0_0_2_0_0_0.png","target":"message","label":"テシカガ","voiceFile":"teshikaga_0369.mp3"}
+	「……ヴァルター、ここに……降ろしてくれ」
+
+@@screeneffect{"y":6,"type":"shake","time":250,"x":6}
+@@message{"faceFile":"07_fa_walther_bad1_0_5_3_0_0_0_2.png","target":"message","label":"ヴァルター","voiceFile":"walther_0654.mp3"}
+	「う、うわ……！？
+	　テシカガ、まだ生き……大丈夫なのか！？」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_2_0_0_2_0_0_0.png","target":"message","label":"テシカガ","voiceFile":"teshikaga_0370.mp3"}
+	「いや……大丈夫じゃない――
+	　入り口の、そう、そこに……」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_4_0_0_2.png","target":"message","label":"ヴァルター","voiceFile":"walther_0655.mp3"}
+	「わ……わかった――」
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_LF_0009.mp3","id":"orosu1"}
+@@image{"y":-14,"file":"BG03_07_06.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"volume":0,"target":"orosu1","time":1000}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_A5_01006.mp3","id":"pisya1"}
+@@soundfade{"volume":0,"target":"pisya1","time":1000}
+@@message{"faceFile":"10_fa_randy_bad1_0_5_1_2_0_0_0_2_0.png","target":"message","label":"ランドルフォ","voiceFile":"randy_0592.mp3"}
+	「奥まで下がるか……！？
+	　ここじゃ丸見え、マト撃ちされン……」
+
+//;SE:警官隊の射撃、マシンガンとピストル　周囲で跳弾
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Weapon_0047.mp3","id":"cyodan2"}
+@@screeneffect{"y":10,"type":"shake","time":250,"x":10}
+@@message{"faceFile":"10_fa_randy_bad1_0_6_3_2_0_0_0_2_0.png","target":"message","label":"ランドルフォ","voiceFile":"randy_0593.mp3"}
+	「う、わわっ！？　くそがああ……！！」
+
+@@soundfade{"volume":0,"target":"cyodan2","time":500}
+	警官隊は、このユートピア、倉庫の外から――
+	外壁の鉄板越しに、中へメチャクチャに撃ちまくって
+	きていた。
+
+@@message{"target":"message"}
+	ランドルフォたちの周囲で銃弾がうなり、血溜まりの
+	コンクリで鉛弾がはじけ……
+	穴だらけになった壁から、血よりも赤い夕陽が差し込む。
+
+@@message{"faceFile":"","target":"message","label":"警官Ｂ","voiceFile":""}
+	「この倉庫の中だ！！　追い詰めたぞクソッタレが！」
+
+@@message{"faceFile":"","target":"message","label":"警官Ａ","voiceFile":""}
+	「車を前に……！　……ハァ？　何、なんだって？
+	　捜査局ぅう？　なんで今頃――」
+
+@@message{"target":"message"}
+	その壁の向こうに、リッカルドとランドルフォも銃口
+	を向けて撃ち返す。
+	銃声と、壁の向こうの罵声と、そして数倍の銃声――
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_2_1_0_0_0_2.png","target":"message","label":"リッカルド","voiceFile":"riccardo_0421.mp3"}
+	「……包囲、されたな――
+	　連中、じっくりなぶり殺しにする気だ」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_2_0_0_2.png","target":"message","label":"ヴァルター","voiceFile":"walther_0656.mp3"}
+	「……。それはいいね。
+	　時間稼ぎに付き合ってくれるなら、甘えなきゃ……！」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_0_4_0_0_0_2_0.png","target":"message","label":"ランドルフォ","voiceFile":"randy_0594.mp3"}
+	「……。な、なあ。ヴァルター。
+	　さっき、おまえが言ってた――
+	　別の脱出路って……やっぱり。やっぱり？」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_4_0_0_2.png","target":"message","label":"ヴァルター","voiceFile":"walther_0657.mp3"}
+	「……うん。ごめん。無いよ、そんなの」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_6_6_2_0_0_0_2_0.png","target":"message","label":"ランドルフォ","voiceFile":"randy_0595.mp3"}
+	「……ぁーあ。
+	　ファック！　わかってたよ！　そンなんよぅ！」
+
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+//;背景:デイバン/ロックフォート港/アジト・ユートピア/外観（夕）
+// ▼BG：画像コマンド
+@@image{"y":-14,"file":"BG03_05_03.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+//;SE:撃ちまくっている警官たち　主力はピストル
+@@se{"ambient":false,"playCount":0,"volume":0.6,"file":"SE_Weapon_0034.mp3","id":"Pistol1"}
+@@colorflush{"preTime":100,"time":100,"postTime":150,"color":-50331649}
+@@message{"faceFile":"","target":"message","label":"警官Ａ","voiceFile":""}
+	「現場の、指揮だあ！？
+	　てめ……捜査局だかなんだか知らねえが！
+	　すっこんでろ、バッドドッグを上げるのは俺だ！」
+
+@@soundfade{"volume":0.3,"target":"Pistol1","time":1000}
+@@image{"y":-14,"file":"22_st_norman_002.png","target":"image1","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_1_0_0_0.png","target":"message","label":"ノーマン","voiceFile":"norman_0207.mp3"}
+	「口を慎め、銅バッジの下っ端が。
+	　――こちらは、貴様よりはるか上の次元の判断で
+	　行動し、この場の指揮を執る。そういうことだ」
+
+@@message{"faceFile":"","target":"message","label":"警官Ａ","voiceFile":""}
+	「上、だあ？　そいつはそいつは！
+	　とうとうジーザスがドッグ・グレイブ退治をご決意
+	　なさったってことか？　ホーリーシット！」
+
+@@message{"faceFile":"","target":"message","label":"警官Ａ","voiceFile":""}
+	「手柄が欲しけりゃ、よそに行きな！」
+
+@@soundfade{"volume":0,"target":"Pistol1","time":1000}
+@@message{"faceFile":"23_fa_harvey_0_1_0_0_1.png","target":"message","label":"ハーヴェイ","voiceFile":"harvey_0070.mp3"}
+	「ぼ、ボス……！　この倉庫の、中……
+	　２、３匹しかいませんぜ？
+	　ここ、やつらの本拠地なんじゃあ……」
+
+@@image{"y":-14,"file":"22_st_norman_003.png","target":"image1","flipX":false}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@message{"faceFile":"22_fa_norman_bad1_0_5_3_1_0_1_0.png","target":"message","label":"ノーマン","voiceFile":"norman_0208.mp3"}
+	「な……！　なんだとぉ……そんなバカな！？」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_5_2_1_0_1_0.png","target":"message","label":"ノーマン","voiceFile":"norman_0209.mp3"}
+	「クソッタレぇ……！！
+	　おい、警官隊は何をしてる！
+	　さっさと突撃して、中の連中を押さえろ！」
+
+@@message{"target":"message","label":"警官Ｂ"}
+	「へっ！　手柄がほしいんなら、捜査員サマが突撃
+	　をなさったらどうです？　……クソが黙ってろ！
+	　こっちは安月給で殉職する気なんぞねえんだ！」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_2_1_0_1_0.png","target":"message","label":"ノーマン","voiceFile":"norman_0210.mp3"}
+	「この……クソムシどもが――」
+
+@@message{"faceFile":"23_fa_harvey_0_1_2_0_1.png","target":"message","label":"ハーヴェイ","voiceFile":"harvey_0071.mp3"}
+	「まさか……
+	　バッドドッグの野郎は、ここにいないんじゃあ……」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_5_3_1_0_1_0.png","target":"message","label":"ノーマン","voiceFile":"norman_0211.mp3"}
+	「……！！　くそ、糞ったれめ！
+	　来い、ハーヴェイ！　確かめるぞ……！
+	　今度こそやつを見つけて……殺す……」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_4_2_1_0_1_0.png","target":"message","label":"ノーマン","voiceFile":"norman_0212.mp3"}
+	「……で、ないと……俺が――クソッ、糞が！」
+
+//;シーン切り替え
+// →[divan20_06rockfort08:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"id":"message","visible":false}
+@@wait{"time":250,"force":false}
+// END

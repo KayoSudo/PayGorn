@@ -1,0 +1,60 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad17.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽bad_ev054
+//;//　※イベント画像？
+@@image{"file":"bad_ev054_divan03_09utopia06_b_b_baksi_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"label":"バクシー","voiceFile":"baxy_1351.mp3","target":"message"}
+	「ふァ……ン……はぁ…………」
+
+//;↓ちょっと待て　が塞がれた雰囲気で……
+@@message{"label":"ジャン","voiceFile":"gian_1958.mp3","target":"message"}
+	「……ぬ……！　ちょ、ま……ぅ、ふン、う……」
+
+@@message{"target":"message"}
+	……最初、噛みつかれたのかと思って……ブルった。
+	……だが、襲ってきたのは――
+	……やけに長いあの舌と、俺の口を塞ぐ、唇。
+
+@@image{"file":"bad_ev054_divan03_09utopia06_b_b_baksi_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"label":"ジャン","voiceFile":"gian_1959.mp3","target":"message"}
+	「ン、ふ……ぉ、おい、って……あ、ふ…………」
+
+@@message{"target":"message"}
+	……俺は、文句を言う口も塞がれて。
+	……口の中を、舌を、ヌルザラな感触が犯して。
+	……噛み付くようなキスで、酸欠にされてぼうっと。
+
+//;イベント画像　ここまで？
+@@message{"label":"バクシー","voiceFile":"baxy_1352.mp3","target":"message"}
+	「……。
+	　……ふはっ、ちゃんと磨けてんな。よしよし」
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

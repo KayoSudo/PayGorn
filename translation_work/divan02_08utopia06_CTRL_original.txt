@@ -1,0 +1,15 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"divan02_08utopia06"},"global":false}
+// ▼▼[divan02_08utopia06]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__divan02_08utopia06"}
+//ON
+@@if{"query":[{"value":1,"name":"Flag_P_DivanEnd_01","exp":"=="}],"type":"or"}
+@@call{"id":"__divan02_08utopia06_a_flashback_CTRL","clearAfter":true}
+//OFF
+@@else
+@@call{"id":"__divan02_08utopia06_b_CTRL","clearAfter":true}
+@@endif
+// ▽分岐
+// selectlabel{"label":"＜P_DivanEnd_01 == ON＞","call":"__divan02_08utopia06_a_flashback_CTRL"}
+// selectlabel{"label":"＜P_DivanEnd_01 == OFF＞","call":"__divan02_08utopia06_b_CTRL"}

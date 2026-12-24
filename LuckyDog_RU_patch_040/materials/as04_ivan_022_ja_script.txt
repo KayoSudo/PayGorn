@@ -1,0 +1,273 @@
+//シーンID[ as04_ivan_022 ]
+
+@@sound{"file":"BGM_20.mp3","volume":1}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;背景　ダウンタウン
+//;ＳＥ　車、停車する
+//;ＳＥ　車の扉を開いて降りる
+@@se{"id":"Car_Door_Close1","volume":1,"file":"SE_Vehicle_0023.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG03_45_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"Car_Door_Close1"}
+@@message{"faceFile":"01_fa_gian_3_1_1_0_5_0_0.png","label":"ジャン","voiceFile":"gian_4161.mp3","target":"message"}
+	「イヴァン！　ロッシはどこに？」
+
+@@image{"y":-14,"file":"06_st_ivan_after_003.png","flipX":false,"target":"image1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"06_fa_ivan_1_1_2_0_1_0.png","label":"イヴァン","voiceFile":"ivan_0796.mp3","target":"message"}
+	「ジャン！　──今、いっこ向こうの通りだ。
+	　人混みん中をあちこち歩いてる。来いよ」
+
+@@se{"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0005.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG03_45_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep1"}
+	俺はイヴァンと並び、ロッシを監視している部下達の
+	ところへと移動した。
+
+//;白画面とのトランジションなど
+//;小声でひそひそ
+@@message{"faceFile":"06_fa_ivan_2_1_4_0_2_1_0_0.png","label":"イヴァン","voiceFile":"ivan_0797.mp3","target":"message"}
+	「どっかカチコミでも行くんじゃねえかと思ったが、
+	　そうでもなさそうで、よ……
+	　この辺ぐるっと一周して……」
+
+@@message{"target":"message"}
+	ロッシはアパートを出てからずっと徒歩で、白昼の市
+	街、商店街や街工場の並びをぼんやりと見て回ってい
+	たらしい。
+
+@@message{"target":"message"}
+	綿埃のように、トーポと呼ばれていたあの子どももくっ
+	ついている。
+
+@@message{"target":"message"}
+	ただ辺りを見てるだけって……散歩？
+
+@@soundfade{"time":1000,"volume":0}
+	――その時、ロッシが、急にこちらへと振り返った。
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"ロッシ","voiceFile":"rossi_0027.mp3","target":"message"}
+	「……カポ・ジャンカルロ」
+
+@@message{"target":"message"}
+	──なんで。俺、喋ってないのに、なんで気付いたの。
+
+@@se{"id":"Idou_1","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"Idou_1"}
+@@se{"id":"Foot_g","volume":1,"file":"SE_Footstep_0023.mp3","ambient":false,"playCount":0}
+	……俺は観念して、その場で片手を上げてみせ、ロッ
+	シへと歩いて近付いていく。
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_5_0_0_0.png","label":"ジャン","voiceFile":"gian_4162.mp3","target":"message"}
+	「よおロッシ。何してるんだ？……」
+
+@@message{"faceFile":"06_fa_ivan_1_1_2_1_1_1.png","label":"イヴァン","voiceFile":"ivan_0798.mp3","target":"message"}
+	「おい、ジャン……俺も行く！」
+
+@@se{"id":"IvanStep1","volume":1,"file":"SE_Footstep_0026.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"IvanStep1"}
+	イヴァンが慌てて、ついてきた。
+	俺の護衛のつもりかな……ありがてぇ。
+
+@@soundfade{"target":"Foot_g","volume":0}
+@@soundfade{"time":500,"volume":0,"target":"IvanStep1"}
+	俺とロッシは、隣に並び、ダウンタウンの歩道を歩い
+	た。
+
+@@se{"id":"huku","volume":0,"file":"SE_Footstep_0058.mp3","ambient":true,"playCount":0}
+@@soundfade{"time":1500,"volume":0.2,"target":"huku"}
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"ロッシ","voiceFile":"rossi_0028.mp3","target":"message"}
+	「サンドロがやったシノギの切り替えはうまくいった
+	　んだな──」
+
+@@message{"faceFile":"01_fa_gian_2_1_10_0_0_0_0.png","label":"ジャン","voiceFile":"gian_4163.mp3","target":"message"}
+	「ああ。俺は、昔は知らないけど。兵隊が堅気から
+	　ショバ代をガッツリ巻き上げて、そこから組に上
+	　納するってのは、もうやってねえ」
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_4164.mp3","target":"message"}
+	「兵隊には、役割と仕事に応じた給料を出してる。
+	　堅気からの塵代は続けてるけど、確認のための金額
+	　くらいに留めてる……」
+
+@@message{"faceFile":"41_fa_rossi_0_0_2_0_0.png","label":"ロッシ","voiceFile":"rossi_0029.mp3","target":"message"}
+	「──なるほど。時代は変わったな」
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_4_0_0_0.png","label":"ジャン","voiceFile":"gian_4165.mp3","target":"message"}
+	「やりにくいかい？」
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"ロッシ","voiceFile":"rossi_0030.mp3","target":"message"}
+	「ＮＹでもどこでも、ヤクザは堅気から巻き上げるの
+	　が当たり前だ。昔も、今も……。
+	　デイバンだけが違うやり方をしている」
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_1_0.png","label":"ロッシ","voiceFile":"rossi_0031.mp3","target":"message"}
+	「おかげで景気がよく見えるのかもしれんが、それが
+	　余計にヨソのウジ虫や野良犬どもを惹きつけてる」
+
+//;感心する
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_4166.mp3","target":"message"}
+	「ああ──なるほど」
+
+@@message{"target":"message"}
+	ロッシは、いぶかしげに俺の顔を見た。
+
+@@message{"faceFile":"01_fa_gian_1_1_7_1_1_0_0.png","label":"ジャン","voiceFile":"gian_4167.mp3","target":"message"}
+	「や、的確な説明だと思ってサ──そうなんだよ、ウ
+	　チいま、たかってくる余所者からの防衛で、けっこー
+	　大変なんだよ」
+
+@@message{"target":"message"}
+	俺達は、そのまま、道を歩き続ける。
+
+@@message{"faceFile":"06_fa_ivan_3_1_6_1_4_0_0.png","label":"イヴァン","voiceFile":"ivan_0799.mp3","target":"message"}
+	「このまま進めば、あんたの部屋だぜ、ロッシ」
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"ロッシ","voiceFile":"rossi_0032.mp3","target":"message"}
+	「ほう。……覚えているのか」
+
+@@message{"faceFile":"06_fa_ivan_4_1_0_3_4_0_0.png","label":"イヴァン","voiceFile":"ivan_0800.mp3","target":"message"}
+	「あったりめーだ、ここは俺のシマだ」
+
+@@message{"faceFile":"01_fa_gian_2_1_10_0_0_0_0.png","label":"ジャン","voiceFile":"gian_4168.mp3","target":"message"}
+	「なあ──ロッシ。もっと良い部屋と、なにかシノギ
+	　を紹介しようか？」
+
+@@message{"target":"message"}
+	ロッシは、首を横に振った。
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"ロッシ","voiceFile":"rossi_0033.mp3","target":"message"}
+	「いらん。ただ、ひとつ頼みがある――」
+
+//;最後、顔が笑っているイメージ
+@@message{"faceFile":"41_fa_rossi_0_3_0_0_0.png","label":"ロッシ","voiceFile":"rossi_0034.mp3","target":"message"}
+	「俺が死んだら、この子どもは、頼む。
+	　名前も知らんガキだが、一度エサをやってしまった
+	　手前、放っておくと寝覚めが悪い……」
+
+@@message{"target":"message"}
+	あ。……ロッシ、ちょっと笑ってる？
+
+@@message{"faceFile":"01_fa_gian_1_1_1_5_0_0_0.png","label":"ジャン","voiceFile":"gian_4169.mp3","target":"message"}
+	「良いぜ。任せな。いくつかアテはある。
+	　──あんた、子どもには優しいんだな？」
+
+@@message{"target":"message"}
+	言うと、ロッシは、何か思い出したような顔をした。
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"ロッシ","voiceFile":"rossi_0035.mp3","target":"message"}
+	「いや、もうひとつ。頼みが──」
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_4170.mp3","target":"message"}
+	「何？　言ってくれよ」
+
+@@message{"faceFile":"41_fa_rossi_0_0_2_0_0.png","label":"ロッシ","voiceFile":"rossi_0036.mp3","target":"message"}
+	「――女と、子どもを捜して欲しい……」
+
+@@message{"faceFile":"01_fa_gian_2_1_3_2_0_0_0.png","label":"ジャン","voiceFile":"gian_4171.mp3","target":"message"}
+	「え……どんな女と……子どもを……？」
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"ロッシ","voiceFile":"rossi_0037.mp3","target":"message"}
+	「１４年前、俺がデイバンを出る前、ここで俺は所帯
+	　を持っていた……。その時の女房、カミッラと、娘
+	　のマリーアを探して欲しい」
+
+//;ファミーリア:あとで表記を家族に
+@@message{"faceFile":"01_fa_gian_2_1_10_2_3_2_0.png","label":"ジャン","voiceFile":"gian_4172.mp3","target":"message"}
+	「家族……
+	　あんた、嫁と子がいたのか」
+
+@@message{"target":"message"}
+	初耳だった。
+
+@@message{"faceFile":"41_fa_rossi_0_0_2_0_0.png","label":"ロッシ","voiceFile":"rossi_0038.mp3","target":"message"}
+	「マリーアはまだ赤ん坊でな……
+	　俺がＮＹでとっつかまった後、アレッサンドロが、
+	　二人の面倒を見ると連絡をくれたことがある――」
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"ロッシ","voiceFile":"rossi_0039.mp3","target":"message"}
+	「だから多分、淫売になっていたり、のたれ死んだり
+	　はしていない、と思う……」
+
+@@message{"target":"message"}
+	家族を思い出し、どこか遠い目で笑うロッシの横で、
+	俺は……コッソリ胃をキリキリさせていた。
+
+@@message{"target":"message"}
+	おいおい、オヤジ、大丈夫だろうな……
+	まさかその女房をレイプしてたりしねーだろーなぁ？
+	今いねーし、こないだ電話で何も言わなかったけど。
+
+@@message{"faceFile":"06_fa_ivan_3_1_2_1_2_0_0.png","label":"イヴァン","voiceFile":"ivan_0801.mp3","target":"message"}
+	「──まかせとけ。人捜しは、俺の得意な領分だ。
+	　カミッラとマリーア、だな？　１４年前、の」
+
+@@message{"target":"message"}
+	ロッシは、イヴァンに頷いてみせた。
+
+@@message{"faceFile":"","label":"トーポ","voiceFile":"","target":"message"}
+	「………………」
+
+@@message{"target":"message"}
+	それにしてもこのガキ……喋らねえな。
+	口、きけねえのかな。
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png","reverse":false}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG50_01_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@soundfade{"time":500,"volume":0,"target":"huku"}
+	ロッシが足を止める。ボロいアパートの前だ。
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"ロッシ","voiceFile":"rossi_0040.mp3","target":"message"}
+	「散歩は……これくらいにするか。
+	　戻るぞ、トーポ」
+
+@@message{"target":"message"}
+	あ、ここなんだ。
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_4173.mp3","target":"message"}
+	「またな、ロッシ。
+	　なんかあったら連絡くれよ」
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_1_0.png","label":"ロッシ","voiceFile":"rossi_0041.mp3","target":"message"}
+	「なぁ、二代目。昔のお偉方――今は役員会だったか？
+	　あいつらは、俺がデイバンに戻ったのを知っている
+	　んだよな」
+
+@@message{"target":"message"}
+	再確認され、俺は自然と浮かんだニヤリ笑いを返した。
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_4_0_0_0.png","label":"ジャン","voiceFile":"gian_4174.mp3","target":"message"}
+	「ああ、そのことでねっちり文句言われてるさ」
+
+@@message{"faceFile":"41_fa_rossi_0_0_0_0_0.png","label":"ロッシ","voiceFile":"rossi_0042.mp3","target":"message"}
+	「すまんな」
+
+@@message{"faceFile":"01_fa_gian_1_1_7_5_0_0_0.png","label":"ジャン","voiceFile":"gian_4175.mp3","target":"message"}
+	「じじいが若者に迷惑かけるのは、クマが森にクソす
+	　るのとおんなじよ。キニスンナ」
+
+@@message{"faceFile":"01_fa_gian_2_1_10_0_0_0_0.png","label":"ジャン","voiceFile":"gian_4176.mp3","target":"message"}
+	「……ああ、そっか。
+	　役員会の誰か、メン通ししたい奴でも？」
+
+@@message{"target":"message"}
+	ロッシは、うっすらと笑った。
+
+@@message{"faceFile":"41_fa_rossi_0_3_2_0_0.png","label":"ロッシ","voiceFile":"rossi_0043.mp3","target":"message"}
+	「……いや、向こうから来るさ……」
+
+// →[as04_ivan_023:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

@@ -1,0 +1,331 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@sound{"volume":1,"file":"BGM_bad20.mp3"}
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG02_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@image{"file":"BG02_01_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;条件を満たしたてロックウェル帰還後のおまけ
+//;■ユートピア爆発炎上と共に散ったかと思われた４人の子分。
+//;雪原を駆け抜けたまま行方不明のマックス。
+//;５人がロックウェルにたどり着く。
+
+@@message{"target":"message"}
+	――俺たちが、乾杯の音を鳴らした……
+	それが、何かの合図だったかのように。
+
+//;SE:店の外、少し遠くから進んでくる５人の足音　次第に大きくなる
+
+@@se{"playCount":0,"ambient":true,"id":"Step1","volume":0.5,"file":"SE_S181-36.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Step2","volume":0.5,"file":"SE_A4_04057.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"Step3","volume":0.5,"file":"SE_Footstep_0027.mp3"}
+	……なんだ？
+	店の外、こんなクソ寒いロックウェルの街路を
+	進んでくる、いくつもの足音が――あった。
+
+@@message{"faceFile":"10_fa_randy_bad1_0_7_0_2_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0596.mp3","target":"message"}
+	「……クッソ、寒ぃい～なんてくっそ寒い街だよ、
+	　ここは……！
+	　カフェもモーテルもねえ、ハア、なんにもねえ」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_4_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0658.mp3","target":"message"}
+	「ねえおじさん、本当にここ？
+	　これってお店じゃなくて、ただの廃屋なんじゃ」
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0432.mp3","target":"message"}
+	「アイツが戻るとしたらここしか――って
+	　誰がおじさんだよ！この野郎！！」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0422.mp3","target":"message"}
+	「……灯りはついているな。誰か、いる……」
+
+@@soundfade{"time":1500,"volume":0,"target":"Step1"}
+@@soundfade{"time":1500,"volume":0,"target":"Step2"}
+@@soundfade{"time":1500,"volume":0,"target":"Step3"}
+//;↓店の外からジャンに気づいた
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_5_1_0_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0371.mp3","target":"message"}
+	「……。あ、あっ、あ。あ……ニシパ――」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"02_06_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2877.mp3","target":"message"}
+	「……ん？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1969.mp3","target":"message"}
+	「ん？」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0256.mp3","target":"message"}
+	「……ン」
+
+@@message{"target":"message"}
+	俺たちの目が――
+	まだ散弾に破られたままでろくすっぽ修理もしてない
+	カサブランカのドアに向いたとき、だった。
+
+//;SE:スイングタイプのドア、バン！と開く
+//;SE:ドタドタ駆け込んでくる男たち
+//;※　イベント画像？　カサブランカになだれ込む笑顔のＤＧ四人＋マックス
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_Facilities_0023.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf04_cylindrical03_hrz.png"}
+@@image{"file":"02_06_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@sound{"volume":1,"file":"BGM_bad24.mp3"}
+@@message{"faceFile":"01_fa_gian_bad1_0_3_2_0_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2878.mp3","target":"message"}
+	「うわっ！？　お……おまえら――」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_1_1_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0372.mp3","target":"message"}
+	「ああ……！　ジャンカルロ・ニシパ……！！
+	　ご無事でしたかぁ……よかった――
+	　よかった、ああ……シランパ・カムイ……」
+
+//;↓途中で泣き出した
+@@message{"faceFile":"10_fa_randy_bad1_0_6_3_1_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0597.mp3","target":"message"}
+	「ぅ、うおおお！？　ジャン……さぁああん！！
+	　そ、それにバクシーさんも！！
+	　よ、良かった、ご無事で、えっ、ええ、ええ……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1970.mp3","target":"message"}
+	「ん？　誰かと思ったら、よう。
+	　だから言ったろジャン。
+	　野良犬はいっぺんエサやると、しつけーんだって」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_4_2_1_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0659.mp3","target":"message"}
+	「ジャンさん、バクシーさん……！　ご無事で……！
+	　僕たちも、その……なんとか。
+	　ああ、やっと……やっと、見つけた……！」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_0_2_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0423.mp3","target":"message"}
+	「旦那……ジャンさん、バクシーの旦那も。
+	　すみません、俺たち、その――
+	　やっぱり、ジャンさんの下に戻ろうって……」
+
+@@image{"file":"02_06_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"11_st_max_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0433.mp3","target":"message"}
+	「うぉおおン！　ジャン、てめえ生きてやがったか！
+	　つーかよう、聞いてくれよクソぁ！
+	　この野郎ども、先輩の俺様のことコキ使いやがって」
+
+@@image{"file":"11_st_max_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0434.mp3","target":"message"}
+	「シャイセ、クソ、ファック！！
+	　こんなヤツら、途中で見つけても拾うんじゃなかった！
+	　トラックに乗せてやるんじゃなかった！！　おっと！」
+
+@@image{"file":"11_st_max_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+//;↓再開、感無量でダーッと話して
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0435.mp3","target":"message"}
+	「それよりジャン！　てめえこの野郎ちくしょう……！！
+	　ああクソ！　デイバンで俺様のこと放り出しやがって
+	　あのあと！おい！ああ神様マリア様！守護天使様……」
+
+//;SE:ジャンさんパンチ
+@@se{"playCount":0,"ambient":false,"id":"pan1","volume":1,"file":"SE_Action_0010.mp3"}
+@@colorflush{"color":-150994945,"time":200,"postTime":50,"preTime":50}
+@@soundfade{"time":1000,"volume":0,"target":"pan1"}
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0436.mp3","target":"message"}
+	「ほげえ！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_0_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2879.mp3","target":"message"}
+	「いいから、おちつけ。な」
+
+@@image{"file":"02_06_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"02_06_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"07_st_walther_004_paint.png","y":-14,"target":"image4","flipX":false,"x":720}
+@@image{"file":"08_st_riccardo_002_paint.png","y":-14,"target":"image3","flipX":false,"x":960}
+@@image{"file":"10_st_randy_003_paint.png","y":-14,"target":"image2","flipX":false,"x":480}
+@@image{"file":"09_st_teshikaga_001_paint.png","y":-14,"target":"image1","flipX":false,"x":240}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0257.mp3","target":"message"}
+	「……ジャン。なんだ、こいつらは？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_0_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2880.mp3","target":"message"}
+	「んー……。
+	　なんというか。何から話せばいいか」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1971.mp3","target":"message"}
+	「俺知らね」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_4_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0660.mp3","target":"message"}
+	「そ、その……。――ジャンさん…………」
+
+@@message{"target":"message"}
+	俺は――
+
+@@message{"target":"message"}
+	俺は……ボリボリ、髪をかく。
+	カッツォ、このアホウども。
+	俺の命令を聞かずに戻ってきたの、何度目だ？
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1972.mp3","target":"message"}
+	「あーあ。このボンクラども。
+	　どーすんだヨ、ジャンよう？
+	　このカラーひよこども、戻ってきちまったぞ」
+
+@@message{"target":"message"}
+	言われて、気がついた。
+	このアホウども、全員、四人とも――
+	まだあの時の色をしっかり、塗っていやがった。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_3_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2881.mp3","target":"message"}
+	「……ハハッ、そうか――
+	　おまえら、しょうがねえなあ。ったくよう。
+	　……まだ、そのペンキ持ってやがったか」
+
+@@image{"file":"07_st_walther_002_paint.png","y":-14,"target":"image4","flipX":false,"x":720}
+@@image{"file":"08_st_riccardo_002_paint.png","y":-14,"target":"image3","flipX":false,"x":960}
+@@image{"file":"10_st_randy_001_paint.png","y":-14,"target":"image2","flipX":false,"x":480}
+@@image{"file":"09_st_teshikaga_001_paint.png","y":-14,"target":"image1","flipX":false,"x":240}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_3_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0661.mp3","target":"message"}
+	「はい。その……
+	　ジャンさんの、命令通り、に。
+	　これなら、僕たちだってわかりますよね？」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_2_1_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0424.mp3","target":"message"}
+	「……本当に、すみません。
+	　なんども、あなたの言いつけに背いてしまって、
+	　でも俺たちは――どうしても……」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_4_0_1_1_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0598.mp3","target":"message"}
+	「ハハ、俺っち、もう……
+	　この色塗ってねえと、腹具合が悪くって。
+	　……その、ジャンさん、バクシーさん――」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0373.mp3","target":"message"}
+	「……ああ、そうか。
+	　今日……クリスマス、でしたね……
+	　宗教は悪い文明ですが……いいもの、ですねえ……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_3_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1973.mp3","target":"message"}
+	「だからジャンよう、犬なんて飼ったり捨てたりする
+	　もんじゃねえって言ったべや。
+	　こいつら、テメエで首輪つけて戻ってきやがった」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_3_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0662.mp3","target":"message"}
+	「あ、そうだ。バクシーさん、その。
+	　あなたの色の瓶も、まだあります――」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1974.mp3","target":"message"}
+	「えー」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"イーサン","voiceFile":"ethan_0258.mp3","target":"message"}
+	「……。ジャン。
+	　だから、なんだこいつらは」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2882.mp3","target":"message"}
+	「ハァ……ったく。どいつもこいつも。
+	　せっかくカタギの金持ちにしてやったのに――
+	　ゼニ勘定の出来ねえバカどもしか残らねえとは」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2883.mp3","target":"message"}
+	「……すまねえ、リリー。
+	　クリスマスの料理、まだ追加、いけるかい」
+
+@@message{"faceFile":"64_50_fa_lily_0_1_0_0.png","label":"リリー","voiceFile":"lily_0016.mp3","target":"message"}
+	「……深夜料金だよ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2884.mp3","target":"message"}
+	「ありがてえ。
+	　――メシと飲物、５人前追加だ。
+	　お前ら、そんなところに突っ立ってンな」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2885.mp3","target":"message"}
+	「つか、さむい。
+	　ドア閉めて、テキトーにその辺、座れ」
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0437.mp3","target":"message"}
+	「おう！おまえら！
+	　ジャンが言ってんだろ、さっさとしろ。
+	　ったく、ボーイスカウトじゃねえんだぞ」
+
+@@image{"file":"07_st_walther_004_paint.png","y":-14,"target":"image4","flipX":false,"x":720}
+@@image{"file":"08_st_riccardo_002_paint.png","y":-14,"target":"image3","flipX":false,"x":960}
+@@image{"file":"10_st_randy_003_paint.png","y":-14,"target":"image2","flipX":false,"x":480}
+@@image{"file":"09_st_teshikaga_001_paint.png","y":-14,"target":"image1","flipX":false,"x":240}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_3_3_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0663.mp3","target":"message"}
+	「えっ……ジャン、さん……？」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_4_2_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0425.mp3","target":"message"}
+	「……ジャンさん……あ、ああ……！」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_3_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0599.mp3","target":"message"}
+	「え、え。マジ……っすか、じゃあ。ジャンさん？」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0374.mp3","target":"message"}
+	「……ニシパ。……ああ、サンタマリア――」
+
+//;EV▽▽▽範囲未定:bad_ev089
+@@image{"file":"bad_ev089_divan99_01rockwellend03_dg.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf02_horizontal01.png"}
+//01_fa_gian_bad1_0_1_0_2_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2886.mp3","target":"message"}
+	「おまえら、そろいもそろって。
+	　情けねえツラしてんじゃねえぞ。笑えるわ。
+	　――おやじ」
+
+//12_fa_ethan_0_1_0_0.png
+@@message{"label":"イーサン","voiceFile":"ethan_0259.mp3","target":"message"}
+	「なんだ」
+
+//01_fa_gian_bad1_0_6_4_4_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2887.mp3","target":"message"}
+	「クリスマスプレゼントだ。
+	　――うちの新しい、メンツだぜ。でっけえ戦力だ。
+	　ハハハ……ハッ、はは……！」
+
+//01_fa_gian_bad1_0_2_5_3_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2888.mp3","target":"message"}
+	「……ファンクーロ」
+
+//01_fa_gian_bad1_0_1_3_3_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2889.mp3","target":"message"}
+	「最高だろ――」
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"bad_ev089_divan99_01rockwellend03_dg.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":1000}
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@soundfade{"volume":0,"time":1500}
+@@wait{"force":false,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@soundfade{"volume":0,"time":500}
+@@sestop{}
+@@endif
+//△△△△△
+
+//;EVここまで▲▲▲

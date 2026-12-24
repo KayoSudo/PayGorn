@@ -1,0 +1,336 @@
+//シーンID[ divan10_05luchino06 ]
+
+@@sound{"volume":1,"file":"BGM_13.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;ここからリッカルド視点
+@@image{"file":"BG03_02_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"45_fa_campanella_0_2_2_2_0_1_0.png","label":"カンパネッラ","voiceFile":"campanella_0019.mp3","target":"message"}
+	「……くそ！　いつまで燃えてやがんだあの箱！
+	　こんな煙さえなきゃチンピラどもなんぞ――」
+
+@@message{"faceFile":"","label":"ルキーノの部下２","voiceFile":"","target":"message"}
+	「コマンダンテ……！
+	　陸上隊が埠頭の出口に回ったみたいです！
+	　包囲、完了です」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_0_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0291.mp3","target":"message"}
+	「よし、前進。……気をつけろ。
+	　ネズミは追い詰めたときが一番やばいんだ」
+
+@@se{"playCount":0,"ambient":true,"id":"RuStep1","volume":1,"file":"SE_Footstep_0027.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0058.mp3"}
+	ルキーノと部下たちは、むせ返るような生臭い煙の中
+	を、慎重に――横に展開して、進む。
+	さっき乱入してきたフォードまで、あと２０ヤード。
+
+@@soundfade{"time":1500,"volume":0,"target":"RuStep1"}
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG03_02_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@message{"faceFile":"","label":"ルキーノの部下３","voiceFile":"","target":"message"}
+	「……。ん……？　コマンダンテ……？」
+
+@@message{"target":"message"}
+	海沿いを進んでいた部下の一人が――
+	フッと目の前に現れた影にギクッと足を止め、そして
+	怪訝そうな声を出した。
+
+@@message{"target":"message"}
+	目の前の、大柄な男の影は……
+	こんな背の高い相手は、グレゴレッティ隊長だ、と。
+	隊長が、なんでこっちに回ったんだろう？　と……
+
+@@message{"target":"message"}
+	その男は迷って、そして――
+
+//;リッカルド登場　うすれかけの煙幕の中
+@@image{"file":"08_st_riccardo_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"volume":0,"time":1000}
+@@message{"faceFile":"","label":"ルキーノの部下３","voiceFile":"","target":"message"}
+	「な……？　き、きさ……まっ！？」
+
+@@message{"target":"message"}
+	白煙と闇の中から現れた、その大柄な影は――
+	やっと相手が隊長ではないと気づいたマフィアの身体
+	を、その襟首を片手でつかんで、
+
+@@se{"playCount":0,"ambient":false,"id":"tsukamu1","volume":1,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@image{"file":"BG03_02_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@sound{"volume":1,"file":"BGM_bad23.mp3"}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_2_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0243.mp3","target":"message"}
+	「……ッふ！！」
+
+@@soundfade{"time":500,"volume":0,"target":"tsukamu1"}
+	リッカルドの腹の底から、短い気合のような息が放た
+	れると――
+	マフィアの身体は風で吹かれた紙くずのように。
+
+@@se{"playCount":0,"ambient":false,"id":"nageru1","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"faceFile":"","label":"ルキーノの部下３","voiceFile":"","target":"message"}
+	「ひっ……あああ……！？」
+
+@@message{"target":"message"}
+	マフィアの身体は、スイと身体を丸めたリッカルドの
+	背中越しにすっ飛んで――
+	独特のモーションで投げ飛ばされる。
+
+@@soundfade{"time":500,"volume":0,"target":"nageru1"}
+@@se{"playCount":0,"ambient":false,"id":"dobon1","volume":1,"file":"SE_A5_10323.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical03_blood.png"}
+@@image{"file":"BG03_08_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+	男は驚愕の喚き声を上げながら……信じられない距離
+	を投げ飛ばされそのまま暗い海の中に、落ちる。
+	そのやけに小さく聞こえる水音と、悲鳴に――
+
+@@soundfade{"time":2000,"volume":0,"target":"dobon1"}
+@@message{"faceFile":"04_fa_luchino_bad1_0_1_3_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0292.mp3","target":"message"}
+	「な……！？　なに……？」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG03_02_06.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"08_st_riccardo_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"ルキーノの部下１","voiceFile":"","target":"message"}
+	「……！　い、いた！　あそこだ！！」
+
+@@message{"faceFile":"45_fa_campanella_0_1_1_2_0_1_0.png","label":"カンパネッラ","voiceFile":"campanella_0020.mp3","target":"message"}
+	「待て、撃つな！　味方に当たる……！
+	　囲んで、とっ捕まえろ！」
+
+@@message{"faceFile":"","label":"ルキーノの部下２","voiceFile":"","target":"message"}
+	「おう……！　なめやがって、チンピラが！」
+
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep2","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep2"}
+	リッカルドの姿を見つけたマフィアたちが、構えてい
+	たピストルやマシンガンをしまい、投げ捨て。
+	カッと靴を鳴らして、前に出る。
+
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"45_fa_campanella_0_1_0_2_0_1_0.png","label":"カンパネッラ","voiceFile":"campanella_0021.mp3","target":"message"}
+	「ひねりつぶせ！」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0244.mp3","target":"message"}
+	「……やってみろ」
+
+@@message{"target":"message"}
+	リッカルドの、そのつぶやきは男たちの怒声と風の中
+	でかすれ、誰の耳にも届いていなかった。
+	その巨体に――
+
+@@message{"target":"message"}
+	やわらかく、散歩でもするようにして畳んだ傘を右手
+	に持ったリッカルドに……
+	格闘の訓練を受けた屈強な男たちが、襲いかかる。
+
+//;SE:タックルダッシュ　革靴
+
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep3","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni01_center.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……が――
+
+@@soundfade{"time":500,"volume":0,"target":"FukusuStep3"}
+//;SE:風切り音　攻撃　棒
+@@se{"playCount":0,"ambient":false,"id":"hyun1","volume":1,"file":"SE_A1_07140.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"knife_L_a.png"}
+@@image{"file":"BG03_02_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"","label":"ルキーノの部下２","voiceFile":"","target":"message"}
+	「う……ッ！？　う、うわ！？」
+
+@@soundfade{"time":500,"volume":0,"target":"hyun1"}
+	リッカルドの横に回り込もうとしていた男が……
+	鋭い風切り音とともに襲ってきた円弧の一閃に――
+	傘の握りでスーツの襟首を引っ掛けられ、
+
+//;SE:棒で打撃　鋭く
+
+@@se{"playCount":0,"ambient":false,"id":"gasu1","volume":1,"file":"SE_Weapon_0051.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"boki12","volume":1,"file":"SE_ld1_00258.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":50}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1500,"volume":0,"target":"gasu1"}
+@@soundfade{"time":1500,"volume":0,"target":"boki12"}
+	ぐるんと身体を回転させられ、頭蓋の奥の三半規管が
+	揺さぶられたそこに、逆方向に回転してきた傘の一撃
+	が襲って。
+
+//;SE:ぶっ倒れ
+
+@@se{"playCount":0,"ambient":false,"id":"taoreru1","volume":1,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@soundfade{"time":1500,"volume":0,"target":"taoreru1"}
+	屈強なマフィアの男は、ハエ叩きで打たれた虫のよう
+	に一撃で無力化され、煙幕の中で崩れ落ちる。
+	その有様に、ビクッと一瞬固まってしまった二人目は、
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_2_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0245.mp3","target":"message"}
+	「フッ……！」
+
+@@se{"playCount":0,"ambient":false,"id":"hyun2","volume":1,"file":"SE_A1_07140.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"knife_R_a.png"}
+@@image{"file":"BG03_02_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	起重機のような大きなリッカルドの左手が迫ったのを
+	見て、その場でガードの構えを取るが――
+	がら空きになった足元を、円弧を描いて傘が襲う。
+
+@@soundfade{"time":500,"volume":0,"target":"hyun2"}
+@@message{"faceFile":"","label":"ルキーノの部下３","voiceFile":"","target":"message"}
+	「う、わ、わ！？　……グガ！！」
+
+//;SE:叩きつけられ
+
+@@se{"playCount":0,"ambient":false,"id":"don1","volume":1,"file":"SE_Action_0012.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"boki1","volume":1,"file":"SE_ld1_00258.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":50}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@soundfade{"time":1500,"volume":0,"target":"don1"}
+@@soundfade{"time":1500,"volume":0,"target":"boki1"}
+	足首を引っ掛けられたその男は、つんのめったように
+	前に倒れ……手で顔と体をかばうより先に、傘で足首
+	を引かれたせいで、もろに顔面を地面に叩きつけられる。
+
+@@image{"file":"04_st_luchino_white_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_3_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0293.mp3","target":"message"}
+	「な、なに……？　あの野郎、いったい……」
+
+@@message{"faceFile":"","label":"ルキーノの部下１","voiceFile":"","target":"message"}
+	「く……この！　馬鹿め、一人で……！！」
+
+//;SE:拳銃を構える
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG03_02_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"kamae1","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@image{"file":"08_st_riccardo_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"kamae1"}
+	相手は、一人。それを見て取った部下の一人が、拳銃
+	を抜いてその銃口を大きな的に、リッカルドの胸板に
+	向ける、が……
+
+@@image{"file":"BG03_02_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;SE:鋭く回転　打撃
+@@se{"playCount":0,"ambient":false,"id":"hyun3","volume":1,"file":"SE_A1_07140.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"knife_L_a.png"}
+@@image{"file":"BG03_02_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":500,"volume":0,"target":"hyun3"}
+@@se{"playCount":0,"ambient":false,"id":"don2","volume":1,"file":"SE_Action_0012.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":50}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@soundfade{"time":500,"volume":0,"target":"don2"}
+@@message{"faceFile":"","label":"ルキーノの部下１","voiceFile":"","target":"message"}
+	「ぐあ……ッ、ガ！！」
+
+@@message{"target":"message"}
+	距離は、５ヤードは離れていたはずなのに――
+	巨漢の、リッカルドが振るったその腕と傘の先端は鞭
+	のように伸び、走って、狙う拳銃を叩き飛ばす。
+
+@@image{"file":"BG03_02_06.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"08_st_riccardo_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;ルキーノはリッカルドとは面識ありません。もしくはおぼえてない。
+@@message{"faceFile":"04_fa_luchino_bad1_0_1_3_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0294.mp3","target":"message"}
+	「な、なんだ……あいつは！？」
+
+@@message{"faceFile":"45_fa_campanella_0_2_1_2_0_1_0.png","label":"カンパネッラ","voiceFile":"campanella_0022.mp3","target":"message"}
+	「く……！　奇妙なジュツを使いやがって！」
+
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"","label":"ルキーノの部下１","voiceFile":"","target":"message"}
+	「ストロンツォ……！　いまだ、かかれ！」
+
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep4","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni01_center.png"}
+@@image{"file":"BG03_02_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni01_center.png"}
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep4"}
+	気圧されていたルキーノの部下たちが、だが煙と闇の
+	中で敵への包囲を終えていた男たちが――
+	一斉に、タイミングをずらしつつリッカルドを襲う。
+
+@@message{"target":"message"}
+	その、必殺の包囲の中で……
+
+//;SE:武器を振り回す　連続打撃
+@@se{"playCount":0,"ambient":false,"id":"hyun4","volume":1,"file":"SE_A1_07140.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"knife_R_a.png"}
+@@image{"file":"BG03_02_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1500,"volume":0,"target":"hyun4"}
+@@se{"playCount":0,"ambient":false,"id":"don3","volume":1,"file":"SE_Action_0012.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":50}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":500,"volume":0,"target":"don3"}
+@@message{"faceFile":"","label":"ルキーノの部下１","voiceFile":"","target":"message"}
+	「……ブッ、うあ……！」
+
+//;SE:鋭い打撃　連続
+
+@@se{"playCount":0,"ambient":false,"id":"hyun5","volume":1,"file":"SE_A1_07140.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@soundfade{"time":1500,"volume":0,"target":"hyun5"}
+@@image{"file":"BG03_02_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"don4","volume":1,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@soundfade{"time":500,"volume":0,"target":"don4"}
+	屈強なマフィアたちの身体が――
+	ある者はいきなりけ躓いたように倒され、ある者は
+	銃弾に撃たれたようにその場で昏倒し……
+
+@@message{"target":"message"}
+	一呼吸で、何人もの男が埠頭のコンクリの上で高価な
+	生地のスーツを汚しながら――ぶっ倒れる。
+
+// →[divan10_05luchino07:]
+@@sestop{}
+// END

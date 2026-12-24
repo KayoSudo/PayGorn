@@ -1,0 +1,600 @@
+//シーンID[ divan20_05utopia02 ]
+
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_white_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@soundfade{"volume":0,"time":1500}
+@@se{"playCount":0,"ambient":false,"id":"syaki1","volume":1,"file":"SE_Weapon_0019.mp3"}
+//;SE:ナイフを握る、固定　ジャキ
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf07_flash03_slash.png"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_white_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf07_flash03_slash.png"}
+	指の合間に手挟まれて、スイと――光を放った。
+	それと同時に。
+	ギャングたちがジュリオに向けて引き金を引いた。
+
+@@soundfade{"time":1000,"volume":0,"target":"syaki1"}
+//;SE:マシンガン、３丁ほど滅多打ち
+//;SE:ショットガン　ポンプしながら数発
+//;SE:ピストルめった打ち　～このへんで背後の壁に当たって跳弾
+@@se{"playCount":0,"ambient":false,"id":"MachineGun1","volume":0.5,"file":"SE_Weapon_0002.mp3"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@se{"playCount":0,"ambient":false,"id":"MachineGun2","volume":0.5,"file":"SE_Weapon_0036.mp3"}
+//message{"faceFile":"","label":"ＤＧギャングＣ","voiceFile":"","target":"message"}
+//「死ねやああ！　クソが！」
+
+@@se{"playCount":0,"ambient":false,"id":"Pistolx1","volume":0.6,"file":"SE_Weapon_0034.mp3"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+	錆色の銃火と硝煙が、爆発のように膨れあがった。
+	そこから放たれた銃弾は、白い旗のように立っていた
+	ジュリオを捉えて――……いなかった。
+
+@@sound{"volume":1,"file":"BGM_bad23.mp3"}
+//;SE:銃のめった打ち
+//;演出SE　ジュリオジャンプ　滞空
+@@se{"playCount":0,"ambient":false,"id":"jump1","volume":1,"file":"SE_A1_07140.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":150,"pattern":"moonmask_inv.png"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@soundfade{"time":500,"volume":0,"target":"jump1"}
+@@soundfade{"time":1000,"volume":0,"target":"MachineGun1"}
+@@soundfade{"time":1000,"volume":0,"target":"MachineGun2"}
+@@soundfade{"time":1000,"volume":0,"target":"Pistolx1"}
+	だが、発砲炎で目を刺されていた男たちは。
+	ただの的のはずだったあの青年が消えたことに、その
+	姿が銃弾より早く動いたことに――
+
+@@message{"faceFile":"","label":"ＤＧギャングＡ","voiceFile":"","target":"message"}
+	「う……うわあっ！？　な、な……！」
+
+@@message{"target":"message"}
+	ジュリオの身体が、空中に――男たちの頭上に、いた。
+	銃弾より先に跳んだその白い姿は、重さを持たない存
+	在のようにギャングたちの頭上を飛んで、
+
+//;SE:首の骨がゴキッ　肉がぶちッ
+@@se{"playCount":0,"ambient":false,"id":"goki1","volume":1,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@wait{"force":false,"time":50}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@soundfade{"time":1000,"volume":0,"target":"goki1"}
+@@message{"faceFile":"","label":"ＤＧギャングＣ","voiceFile":"","target":"message"}
+	「ぐブッ！」
+
+@@message{"target":"message"}
+	飛び去るジュリオの身体、その手が触れて。
+	ショットガンを向けようとしていた男の顔面、首が、
+	何かのジョークのようにくるんと後ろを向いて――
+
+//;SE:動脈出血　切れてないんで汚い感じ　ブジブジイイイ
+
+@@se{"playCount":0,"ambient":false,"id":"chi1","volume":1,"file":"SE_RBSE_1320.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+@@soundfade{"time":1000,"volume":0,"target":"chi1"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"dosa1","volume":1,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":1500,"volume":0,"target":"dosa1"}
+	ねじ切られた首の筋と皮膚、断末魔を吐き出したまま
+	の口からどす黒い出血が溢れ出し、その男は酔っぱら
+	いのようにその場に崩れ落ちた。
+
+@@message{"target":"message"}
+	一瞬で……罵声と怒声、そして銃弾を撒き散らしてい
+	たギャングたちのあいだにパニックが、走った。
+
+@@message{"faceFile":"","label":"活動家Ａ","voiceFile":"","target":"message"}
+	「う、うあ！　あああっ！　あの野郎、どこ――ブ……」
+
+//;SE:ジュリオカット
+@@se{"playCount":0,"ambient":false,"id":"cutx1","volume":1,"file":"SE_Action_0020.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":50,"pattern":"knife_L_a.png"}
+@@soundfade{"time":500,"volume":0,"target":"cutx1"}
+@@se{"playCount":0,"ambient":false,"id":"zasyux1","volume":1,"file":"SE_A5_13401.mp3"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":50,"pattern":"knife_L_a.png"}
+@@soundfade{"time":1000,"volume":0,"target":"zasyux1"}
+@@message{"faceFile":"","label":"ＤＧギャングＤ","voiceFile":"","target":"message"}
+	「に、逃げたぞ、さがせぇ……え、ゲ――」
+
+//;SE:ジュリオカット
+@@se{"playCount":0,"ambient":false,"id":"cutx2","volume":1,"file":"SE_Action_0020.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":50,"pattern":"knife_R_a.png"}
+@@soundfade{"time":500,"volume":0,"target":"cutx2"}
+@@se{"playCount":0,"ambient":false,"id":"zasyux2","volume":1,"file":"SE_A5_13401.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"gusyax1","volume":1,"file":"SE_ld1_00080.mp3"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"blood_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":50,"pattern":"knife_R_a.png"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"zasyux2"}
+@@soundfade{"time":1000,"volume":0,"target":"gusyax1"}
+@@message{"faceFile":"","label":"ＤＧギャングＥ","voiceFile":"","target":"message"}
+	「ヒッ！　ひ、血、ちいい……！？」
+
+@@se{"playCount":0,"ambient":false,"id":"dosax2","volume":1,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":1500,"volume":0,"target":"dosax2"}
+	硝煙の中で、男たちが慌てふためく中……
+	２人の男が、罵声を上げていた口、その下の喉から
+	水手品のそれのように鮮血を吹き出し、倒れる。
+
+@@message{"target":"message"}
+	その血をもろに被ったギャングたちが、銃を放り出し
+	ながら逃げ惑い、血で潰された目と顔を覆う。
+	ギャングたちは――
+
+@@message{"target":"message"}
+	ようやく、自分たちの背後に……
+
+@@image{"file":"05_st_giulio_white_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_bad1_0_4_3_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0225.mp3","target":"message"}
+	「……ぅ、フ……ハハ…………」
+
+@@message{"target":"message"}
+	あの白い姿の青年が、立っているのに気づいた。
+	その男は、ジュリオは……
+	彼ら、ギャングたちが入ってきた入り口を背に――
+
+//;SE:ナイフアクション　カシャン　カシャン
+
+@@se{"playCount":0,"ambient":false,"id":"kasyan1","volume":1,"file":"SE_Weapon_0021.mp3"}
+@@image{"file":"05_st_giulio_white_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"kasyan1"}
+@@se{"playCount":0,"ambient":false,"id":"kasyan2","volume":1,"file":"SE_Weapon_0019.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"kasyan2"}
+	その顔に、美しさすらある笑みを浮かべて。
+	――ギャングたちの逃げ道を塞いで。
+	血で染まったナイフを手の中で弄んで、いた。
+
+@@message{"faceFile":"","label":"ＤＧギャングＡ","voiceFile":"","target":"message"}
+	「う、う……！　ば、バケモン、かああ！？
+	　撃て、撃て！　ころしちまえええ！」
+
+@@message{"target":"message"}
+	ボスの怒声に、パニックに陥っていたギャングたちは
+	ギリギリのところで耐え、相手がひとりだという現実
+	にすがって、その銃口を再びジュリオに――
+
+@@message{"faceFile":"","label":"ベイト","voiceFile":"bait_0056.mp3","target":"message"}
+	「ま……まさか、あいつ――あのナイフ……！
+	　まさか、ＣＲ：５の……！？」
+
+//;SE:ギャングたち、撃ちまくり
+
+@@se{"playCount":0,"ambient":false,"id":"MachineGun3","volume":0.5,"file":"SE_Weapon_0002.mp3"}
+@@colorflush{"color":3925868543,"time":50,"postTime":50,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"Pistol2","volume":0.6,"file":"SE_Weapon_0034.mp3"}
+	ギャングたちが、散策でもするようにゆるり立ってい
+	たジュリオに銃弾の嵐を叩きつける。
+	その弾丸が、銃身から放たれた瞬間――
+
+@@soundfade{"time":1500,"volume":0,"target":"MachineGun3"}
+@@soundfade{"time":1500,"volume":0,"target":"Pistol2"}
+//;SE:ジュリオダッシュ　地面
+
+@@se{"playCount":0,"ambient":false,"id":"dash1","volume":1,"file":"SE_A1_07140.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":150,"pattern":"moonmask_inv.png"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@soundfade{"time":1000,"volume":0,"target":"dash1"}
+	発射炎の中で、白い姿がフッとブレて消えた。
+	ギャングたちがそれに気づくより早く――
+
+//;SE:切断　足一本
+@@se{"playCount":0,"ambient":false,"id":"hyu1","volume":1,"file":"SE_Action_0020.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":50,"pattern":"knife_L_a.png"}
+@@soundfade{"time":500,"volume":0,"target":"hyu1"}
+@@se{"playCount":0,"ambient":false,"id":"zasyu3","volume":1,"file":"SE_A5_13401.mp3"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":50,"pattern":"knife_L_a.png"}
+@@soundfade{"time":1000,"volume":0,"target":"zasyu3"}
+@@message{"faceFile":"","label":"ＤＧギャングＥ","voiceFile":"","target":"message"}
+	「ひ……！？　う、ぅ……？　ッ、あ！！　ガ！」
+
+//;SE:切断　両足
+@@se{"playCount":0,"ambient":false,"id":"hyu2","volume":1,"file":"SE_Action_0020.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":50,"pattern":"knife_R_a.png"}
+@@soundfade{"time":500,"volume":0,"target":"hyu2"}
+@@se{"playCount":0,"ambient":false,"id":"zasyu4","volume":1,"file":"SE_A5_13401.mp3"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":50,"pattern":"knife_R_a.png"}
+@@soundfade{"time":1000,"volume":0,"target":"zasyu4"}
+@@message{"faceFile":"","label":"活動家Ｂ","voiceFile":"","target":"message"}
+	「ギ……痛ゥ、ぐ！　な、な……な、あああ！？」
+
+//;SE:ぶっ倒れる男たち　出血
+
+@@se{"playCount":0,"ambient":false,"id":"bisyax1","volume":1,"file":"SE_ld1_00083.mp3"}
+@@image{"file":"blood_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"bisyax1"}
+	男たちの足元を、白い獣が駆け抜けるようにしてジュ
+	リオが疾りぬけ――
+	その手の刃が、プレス機のような残酷さで動いていた。
+
+@@message{"target":"message"}
+	足首を。膝から下を。鎌で青草を薙ぐように。
+	刃渡りがたった３インチほどのナイフで斬られ――
+	だがその一閃で、骨ごと足を切断され……
+
+@@message{"faceFile":"","label":"ＤＧギャングＥ","voiceFile":"","target":"message"}
+	「ひ、ヒァアア！　アーッ、があああ！」
+
+@@message{"target":"message"}
+	自分の体重でその切断面に崩れ落ちたギャングたちが
+	血の凍るような悲鳴をほとばしらせる。
+	周囲の男たちに、血が撒き散らされる中、
+
+@@message{"faceFile":"","label":"活動家Ｂ","voiceFile":"","target":"message"}
+	「くッ、ガアア！　……くそぁあああ！」
+
+//;SE:マシンガン　１マガジンめくらうち　ダダダ、ダダダダ！
+@@se{"playCount":0,"ambient":false,"id":"MachineGun4","volume":0.6,"file":"SE_Weapon_0002.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"faceFile":"","label":"ＤＧギャングＡ","voiceFile":"","target":"message"}
+	「や、やめ……！　撃つな、あた……アガ！！」
+
+@@message{"faceFile":"","label":"活動家Ｃ","voiceFile":"","target":"message"}
+	「う、うわ！！　あ……！」
+
+//;SE:マシンガン　至近で人体着弾　複数
+
+@@se{"playCount":0,"ambient":false,"id":"hit1","volume":1,"file":"SE_ld1_00080.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"butubutu.png"}
+@@soundfade{"time":1000,"volume":0,"target":"hit1"}
+@@soundfade{"time":1000,"volume":0,"target":"MachineGun4"}
+	片足を切られ、崩れ落ちた男が――
+	激痛と苦悶で前も見えないまま、握っていたマシンガ
+	ンの引き金を弾が切れるまで引いてしまって、いた。
+
+@@se{"playCount":0,"ambient":false,"id":"dosa2","volume":1,"file":"SE_Action_0021.mp3"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@soundfade{"time":1500,"volume":0,"target":"dosa2"}
+	その狙ってもいない弾丸の嵐で、彼らのボスは胃袋の
+	あたりをぶち抜かれて突っ伏し、倒れ――
+	ほかにも３人ほどが巻き添えをくらってぶっ倒れた。
+
+@@message{"target":"message"}
+	その惨劇、地獄のような有様の中――
+
+@@image{"file":"05_st_giulio_white_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_bad1_0_4_2_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0226.mp3","target":"message"}
+	「……フ……。ひさし、ぶり…………」
+
+@@message{"target":"message"}
+	再び――
+	何事もなかったように、あの白い服の青年が――
+	ジュリオが、血と断末魔の中に……立っていた。
+
+@@message{"faceFile":"","label":"ベイト","voiceFile":"bait_0057.mp3","target":"message"}
+	「う、う……！　な……な……？」
+
+@@message{"target":"message"}
+	ほほ笑むような……ギクッとするほど美しい顔。
+	そこに、血にまみれたナイフと手が、スウッと寄ると
+	彼の唇と、舌が――刃で粘っている血を、舐めた。
+
+//;SE:舐める　小さく
+@@image{"file":"05_st_giulio_white_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_bad1_0_4_2_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0227.mp3","target":"message"}
+	「……ゥ……フ……ー……。ハハ……　ペッ」
+
+@@message{"target":"message"}
+	何人もの男の血糊、それが粘ったナイフを舐めた舌は
+	愛おしそうに口の中でそれを……
+	いいワインを楽しむようにねぶってから、吐き捨てる。
+
+@@message{"faceFile":"","label":"ＤＧギャングＦ","voiceFile":"","target":"message"}
+	「う……う、うわあああ！！」
+
+//;SE:ショットガン１発　ポンプ　もう一発
+
+@@se{"playCount":0,"ambient":false,"id":"Pistol3","volume":0.7,"file":"SE_Weapon_0034.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+	ギャングたちは……
+	完全に、恐怖に心臓を掴まれてしまっていた。
+	ジュリオの姿に数人が銃弾を放つ、が――
+
+@@se{"playCount":0,"ambient":false,"id":"GiuStep1","volume":1,"file":"SE_Footstep_0056.mp3"}
+//;SE:ジュリオ　スタ、スタ　歩行
+//;SE:撃ちまくり　ハズレ跳弾
+
+@@se{"playCount":0,"ambient":false,"id":"cyodanx1","volume":1,"file":"SE_Weapon_0046.mp3"}
+@@colorflush{"color":-117440513,"time":100,"postTime":150,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"cyodan2","volume":1,"file":"SE_Weapon_0047.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Pistol3"}
+	数歩、その足が、ジュリオの革靴が血で粘っていたコ
+	ンクリを踏んで、進んだだけで――
+	その動きだけでいくつもの射線を交わした彼は、
+
+@@soundfade{"time":500,"volume":0,"target":"cyodanx1"}
+@@soundfade{"time":500,"volume":0,"target":"cyodan2"}
+@@soundfade{"time":500,"volume":0,"target":"GiuStep1"}
+//;SE:ジュリオカット　複数　鮮血　水芸レベル
+@@se{"playCount":0,"ambient":false,"id":"cut1","volume":1,"file":"SE_Action_0020.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":50,"pattern":"knife_R_a.png"}
+@@soundfade{"time":500,"volume":0,"target":"cut1"}
+@@se{"playCount":0,"ambient":false,"id":"zasyu1","volume":1,"file":"SE_A5_13401.mp3"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_white_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1000,"volume":0,"target":"zasyu1"}
+@@se{"playCount":0,"ambient":false,"id":"cut2","volume":1,"file":"SE_Action_0020.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":50,"pattern":"knife_L_a.png"}
+@@soundfade{"time":500,"volume":0,"target":"cut2"}
+@@se{"playCount":0,"ambient":false,"id":"zasyu2","volume":1,"file":"SE_A5_13401.mp3"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_white_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1000,"volume":0,"target":"zasyu2"}
+@@se{"playCount":0,"ambient":false,"id":"bisya1","volume":1,"file":"SE_ld1_00083.mp3"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_white_002.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"blood_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_white_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"bisya1"}
+@@message{"faceFile":"","label":"ＤＧギャングＦ","voiceFile":"","target":"message"}
+	「ヒ！　ひっ……う、うあ、あああ……！」
+
+@@message{"target":"message"}
+	手の中のナイフで、ギャングたちを殺す……否。
+	もてあそんで、致命傷を負わせていた。
+	――即死させることは容易かっただろう、だが……
+
+@@message{"faceFile":"","label":"活動家Ｃ","voiceFile":"","target":"message"}
+	「ぐ、ぶッ……ブ、ぶ……ぅう、うあーっ……！」
+
+@@message{"target":"message"}
+	……首の、片側の頸動脈だけを小さく切り裂き……
+	……銃を持つ腕の付け根の動脈を神経ごと切り……
+	……脇腹を、肝臓まで届くだけえぐって捨て……
+
+@@message{"faceFile":"","label":"ＤＧギャングＧ","voiceFile":"","target":"message"}
+	「ぐ……！　あ、あ……た、たすけ……えええ……」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_4_3_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0228.mp3","target":"message"}
+	「……フ……はは……
+	　おまえたちが……おまえたちのせいで――
+	　ジャン、さんは……」
+
+@@message{"faceFile":"","label":"ＤＧギャングＧ","voiceFile":"","target":"message"}
+	「ひ、ひいいい！　い、いやだ、やだ……」
+
+@@se{"playCount":0,"ambient":false,"id":"tsukamu1","volume":1,"file":"SE_LF_0013.mp3"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"tsukamu1"}
+	ジュリオは、恐怖のあまりそこにへたり込んでしまっ
+	た若いギャング、その髪の毛をつかむと……
+
+//;SE:ボギン　頚椎骨折　倒れる
+
+@@se{"playCount":0,"ambient":false,"id":"boki1","volume":1,"file":"SE_ld1_00261.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@wait{"force":false,"time":100}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@screeneffect{"y":20,"type":"star","time":150,"x":20}
+@@soundfade{"time":500,"volume":0,"target":"boki1"}
+@@se{"playCount":0,"ambient":false,"id":"suteru1","volume":1,"file":"SE_LF_0013.mp3"}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"suteru1"}
+	その首を曲がってはいけない方向に捻じ曲げて折って、
+	気味の悪い痙攣で暴れるギャングの身体を……すと
+	んと飽きたおもちゃのように、投げ捨て――そして。
+
+//;SE:ジュリオ歩く　血溜まりコンクリート
+@@se{"playCount":0,"ambient":false,"id":"GiuStep2","volume":1,"file":"SE_Footstep_0056.mp3"}
+@@message{"faceFile":"","label":"ＤＧギャングＨ","voiceFile":"","target":"message"}
+	「く、くそがああ！　てめえがジャンカルロかああ！」
+
+@@soundfade{"time":500,"volume":0,"target":"GiuStep2"}
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0229.mp3","target":"message"}
+	「…………。そうか――」
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_4_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0230.mp3","target":"message"}
+	「おまえたち……ジャンさんを、知らないのか――
+	　だったら……もう、いい」
+
+@@message{"target":"message"}
+	木箱の残骸の陰まで逃げたギャングの数人が、そこで
+	伏せながらジュリオを狙う。
+	その数丁のマシンガンと、ショットガンが火を噴いた。
+
+//;SE:ジュリオ　ブリンク　回避
+//;SE:乱射　ハズレ跳弾
+
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":0.8,"file":"SE_Weapon_0034.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"target":"image1","flipX":false,"x":700}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"target":"image1","flipX":false,"x":500}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"cyodan1","volume":1,"file":"SE_Weapon_0046.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_white_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"moonmask_inv.png"}
+	その弾丸の嵐の中を――
+	ジュリオは、飛んでくる弾丸が見えていて、そして有
+	り得ないことにそれを避けるように……
+
+@@soundfade{"time":500,"volume":0,"target":"Pistol1"}
+@@soundfade{"time":500,"volume":0,"target":"cyodan1"}
+	小さく、数度、その身体を動かして――
+	ギャングたちが、自分たちの弾丸が全て外れて遠くの
+	壁に穴をうがった、それに気づく前に。
+
+//;SE:ジュリオ投擲　ヒュン　ヒュンヒュン！
+
+@@se{"playCount":0,"ambient":false,"id":"hyunx1","volume":1,"file":"SE_A1_07141.mp3"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@se{"playCount":0,"ambient":false,"id":"hyun1","volume":1,"file":"SE_A1_07141.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"hyun1"}
+@@soundfade{"time":1500,"volume":0,"target":"hyunx1"}
+	ジュリオの手がベルトの内側の隠しに触れ、そこから
+	残像を描いて動くと――
+	放たれた銀色の雨が、ギャングたちを襲っていた。
+
+//;SE:突き刺さる　複数
+@@se{"playCount":0,"ambient":false,"id":"sasaru1","volume":1,"file":"SE_A5_13411.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@wait{"force":false,"time":50}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@soundfade{"time":1500,"volume":0,"target":"sasaru1"}
+@@message{"faceFile":"","label":"ＤＧギャングＨ","voiceFile":"","target":"message"}
+	「……ッヅ！　ぐ……」
+
+@@message{"target":"message"}
+	眼球を、口の中の頚椎を、肋骨のあいだを――
+	グリップを外してあったアイスピックの錐で貫かれた
+	男たちが苦悶の呻きを漏らしながら……崩れ落ちる。
+
+@@message{"target":"message"}
+	倉庫の中、ユートピアという名前だった場所には。
+	ジュリオが足を踏み入れ、１分も経たないうちに……
+	断末魔と苦悶、悲鳴、そして血が充満する――
+
+@@message{"target":"message"}
+	人間が作り出した、この世界の地獄がそこにあった。
+
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@message{"faceFile":"","label":"ＤＧギャングＩ","voiceFile":"","target":"message"}
+	「だ……だめだ、逃げろ！！」
+
+@@message{"faceFile":"","label":"ベイト","voiceFile":"bait_0058.mp3","target":"message"}
+	「お、おい、ま、待てえ……！」
+
+@@message{"target":"message"}
+	もう、ギャングたちは泣き叫ぶ子供と変わらない有様
+	でジュリオから逃げ惑い……その背を捉えられ、斬られ。
+	苦悶の叫びを上げ倒れ、走れるものは逃げ――
+
+@@message{"faceFile":"","label":"ＤＧギャングＩ","voiceFile":"","target":"message"}
+	「こ、こっちだ……！」
+
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep1"}
+	ジュリオが切り裂き、入り口にした壁の穴に気づいた
+	男たちがそこに殺到する、が……
+	他の仲間を押しのけ、そこを潜ろうとしていた男――
+
+//;SE:ジュリオスロー　着弾２　ガン！！　ガン！！　～釘を目一杯打つ
+@@se{"playCount":0,"ambient":false,"id":"gan1","volume":1,"file":"SE_Action_0012.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"guki1","volume":1,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@wait{"force":false,"time":50}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@soundfade{"time":500,"volume":0,"target":"gan1"}
+@@soundfade{"time":500,"volume":0,"target":"guki1"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"gan2","volume":1,"file":"SE_Action_0012.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"guki2","volume":1,"file":"SE_ld1_00259.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":500,"volume":0,"target":"gan2"}
+@@soundfade{"time":500,"volume":0,"target":"guki2"}
+@@message{"faceFile":"","label":"ＤＧギャングＩ","voiceFile":"","target":"message"}
+	「ぎ……！？　ぎァアアア！！」
+
+@@message{"target":"message"}
+	その男の手は、壁の鋼板に……
+	背後から飛んできたアイスピックの錐に釘付けにされ、
+	もがくもう片方の手も、逆側の壁に打ち付けられる。
+
+@@message{"faceFile":"","label":"ＤＧギャングＪ","voiceFile":"","target":"message"}
+	「う、うわあッ！？　てめ、どけ、どけええ！！」
+
+@@message{"faceFile":"","label":"ＤＧギャングＩ","voiceFile":"","target":"message"}
+	「ひ、ひぎいい！　たす、たすけ……ぇええ！」
+
+@@message{"target":"message"}
+	その穴は、悲鳴をほとばしらせる男の身体で塞がれる。
+	ギャングだった男たちの悲鳴、怒声、絶叫。
+	その、地獄のオーケストラの中を――
+
+//;SE:ジュリオ足音
+
+@@se{"playCount":0,"ambient":false,"id":"GiuStep3","volume":1,"file":"SE_Footstep_0056.mp3"}
+	ジュリオはゆっくり、何かを楽しむように進んで。
+
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_2_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0231.mp3","target":"message"}
+	「……ジャンさんの居場所は、知らないんだな。
+	　だったら――
+	　フ…………」
+
+@@message{"faceFile":"","label":"ベイト","voiceFile":"bait_0059.mp3","target":"message"}
+	「ひっ、ヒ！　お、おま……まさか――
+	　……マッドドッグ……」
+
+@@image{"file":"BG03_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_white_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_bad1_0_4_2_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0232.mp3","target":"message"}
+	「……ふぅ、ん……」
+
+@@message{"faceFile":"","label":"ベイト","voiceFile":"bait_0060.mp3","target":"message"}
+	「……！　や、やめ……たのむ、カネなら――
+	　ギ……！　ギ！！
+	　……ギャアアーーーッ……！！」
+
+@@se{"playCount":0,"ambient":false,"id":"gusya1","volume":1,"file":"SE_ld1_00259.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"gusya1"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+// →[divan20_05utopia03:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

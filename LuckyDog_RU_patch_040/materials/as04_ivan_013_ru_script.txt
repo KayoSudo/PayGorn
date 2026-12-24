@@ -1,0 +1,112 @@
+//シーンID[ as04_ivan_013 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;ＣＲ：５本部　執務室
+@@image{"y":-14,"file":"BG10_02_02.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sound{"file":"BGM_22.mp3","volume":1}
+@@message{"faceFile":"01_fa_gian_1_1_3_3_0_0_0.png","label":"Джан","voiceFile":"gian_4069.mp3","target":"message"}
+	«Нм~, эта сторона переулка слепым углом становится похоже,
+	беспокоит, но»
+
+@@message{"faceFile":"05_fa_giulio_3_1_1_0_0_0_0.png","label":"Джулио","voiceFile":"giulio_0693.mp3","target":"message"}
+	«Да, так не станет чтобы, здесь обозреваемую позицию и среднюю
+	точку по одному, постоянно размещу――»
+
+@@message{"target":"message"}
+	Я с Джулио лицами столкнувшись,
+	сегодняшнего вечера приёма охрану
+	содержания сверял был.
+
+//;ＳＥ　電話リンリン
+
+@@se{"id":"Phone_Bell1","volume":1,"file":"SE_Electric_0013.mp3","ambient":true,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@message{"target":"message"}
+	Звук телефона к, почти бессознательно
+	руку протягиваю.
+
+@@soundfade{"time":500,"volume":0,"target":"Phone_Bell1"}
+@@se{"id":"Juwaki_1","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_1"}
+@@message{"faceFile":"01_fa_gian_1_1_4_3_1_0_0.png","label":"Джан","voiceFile":"gian_4070.mp3","target":"message"}
+	«Да, …… а, Бернардо?»
+
+@@message{"target":"message"}
+	По телефону несмотря, что-то напряжения
+	след есть, обычный легкомысленный
+	разговор остановился.
+
+//電話越し
+//03_fa_bernardo_1_1_1_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0872_phone.mp3","target":"message"}
+	«Иван, господина Пилоты с на станции контакт имел. Но, в порту
+	неприятности случилось. Сейчас Иван и консультант Кавалли срочно
+	бегут»
+
+//03_fa_bernardo_2_1_0_0_0_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0873_phone.mp3","target":"message"}
+	«Господин Пилота, нашей правления светлые личности
+	обеспечили…… вернее, своевольно увели, похоже. Потому, приёма
+	график немного изменится»
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_4071.mp3","target":"message"}
+	«А, так. …… Порта неприятность…… что? Иван и дедушка лично идут
+	настолько ли?»
+
+//03_fa_bernardo_1_1_1_0_1.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0874_phone.mp3","target":"message"}
+	«В Рокфорте небольшая стычка произошла, да. Места к прибежавшие
+	Лукино солдаты до отбиты. Одним мужчиной только»
+
+@@message{"faceFile":"01_fa_gian_2_1_10_1_2_2_0.png","label":"Джан","voiceFile":"gian_4072.mp3","target":"message"}
+	«Что там──?»
+
+//03_fa_bernardo_2_1_0_0_4_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0875_phone.mp3","target":"message"}
+	«Городская полиция придёт прежде солдатами окружили было, но,
+	да. Тот мужчина слова если, старых наших людей похоже и――»
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_4_1_0_0.png","label":"Джан","voiceFile":"gian_4073.mp3","target":"message"}
+	«Серьёзно, что ли……»
+
+//03_fa_bernardo_2_1_0_1_4_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0876_phone.mp3","target":"message"}
+	«Хуже если консультанта Кавалли знакомый, может. Так, значит,
+	отталкивать тоже нельзя и не. Потому, консультанту подтверждение
+	просить было, дело такое――»
+
+@@message{"target":"message"}
+	Последних дни, совсем забытая история……
+	памяти дно из всплывает.
+
+//03_fa_bernardo_1_1_1_0_1.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0877_phone.mp3","target":"message"}
+	«Я тоже напрямую не знаю, в старину Дайван покинувший мужчина,
+	старик это, но, CR:5 в реестре был, похоже, да. Имя──»
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_2_1_0_0.png","label":"Джан","voiceFile":"gian_4074.mp3","target":"message"}
+	«Росси── да ведь?»
+
+//03_fa_bernardo_3_1_1_1_0_1_0_0_0.png
+@@message{"faceFile":"","label":"Бернардо","voiceFile":"bernardo_0878_phone.mp3","target":"message"}
+	«!? Знаешь что ли?»
+
+@@message{"target":"message"}
+	В Дайван ещё один, тайфуна глаз стать
+	похоже старик пришёл то, я понял.
+
+@@message{"target":"message"}
+	Нет, в этом случае…… вернулся, так
+	точнее, что ли……?
+
+// →[as04_ivan_014:]
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png","reverse":false}
+@@wait{"time":500,"force":false}
+@@sestop{}
+// END

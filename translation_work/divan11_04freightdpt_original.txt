@@ -1,0 +1,128 @@
+//シーンID[ divan11_04freightdpt ]
+
+@@sound{"volume":1,"file":"BGM_bad08.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"fire1","volume":1,"file":"SE_Ambient_0025.mp3"}
+//;背景:デイバン/郊外/貨物駅（昼、火災）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_63_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;演出SE　いきなり大爆発　吹き飛ぶトラック
+//;SE:燃えているトラック　散らばる破片
+
+@@message{"target":"message"}
+	危険極まるデイバン、その隠し倉庫から貴重で高価な
+	密造ウィスキーを運び出し、州外の都市まで退避させ
+	る手はずだった――
+
+@@message{"target":"message"}
+	そのトラックの車列が、出発の直前……
+	何の前触れもない襲撃を受け、護衛のマフィアごと
+	爆発四散、炎上させられて……いた。
+
+@@soundfade{"time":500,"volume":0.5,"target":"fire1"}
+@@image{"file":"02_st_baxy_divan_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1468.mp3","target":"message"}
+	「うほっほーい、ハハァ！
+	　やっぱ、いい酒はよく燃えるじぇえ」
+
+//;SE:バクシーのショットガン、折れて排莢
+
+@@message{"target":"message"}
+	一撃でトラックのエンジンルームを吹き飛ばし、発火
+	させた大砲、水平二連の４ボアショットガンを折って
+	排莢し――バクシーが怪鳥じみた声で笑う。
+
+@@image{"file":"02_st_baxy_divan_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_6_2_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1469.mp3","target":"message"}
+	「そりゃーあんなモン飲んだら頭おかしくなるわ。
+	　だってあんだけ燃えるんだぜ、ぜってー毒だよ毒」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1470.mp3","target":"message"}
+	「なあジャン。　……ジャン？」
+
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	――つい数秒前まで、バクシーの背後を守り、護衛の
+	マフィアたちをボーリングのピンでも打ち倒すように
+	ルガーで射殺していた男……
+
+@@message{"target":"message"}
+	バッドドッグ・ジャンカルロの姿が消えていた。
+	んん？　と何かを探すインコのようにぐりんと
+	首をかしげたバクシー、その周囲に、
+
+//;SE:銃声複数　中距離　バクシー周囲で跳弾
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":1,"file":"SE_Weapon_0034.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"cyodan1","volume":1,"file":"SE_Weapon_0046.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_5_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1471.mp3","target":"message"}
+	「ウープス。あぶね」
+
+@@soundfade{"time":1500,"volume":0,"target":"Pistol1"}
+@@soundfade{"volume":0,"target":"cyodan1"}
+	今は爆炎の中に飲まれてしまっているトラック、その
+	持ち主だったマフィアたちの生き残りがセダンを盾に
+	して、その影からバクシーを撃っていた、が。
+
+@@message{"target":"message"}
+	バクシーは避けも、動きもしない。
+	距離が遠すぎ、そして焦りで狙いが定まっていないそ
+	の乱射はバクシーの周囲で弾けて、飛び去る。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1472.mp3","target":"message"}
+	「ジャンの野郎がどっか行っててよかったぜ。
+	　流れ弾くらわねえですんだなぁ。
+	　あいつ、ホント――」
+
+//;SE:バクシーショットガン構え
+
+@@se{"playCount":0,"ambient":false,"id":"kamae1","volume":1,"file":"SE_Weapon_0043.mp3"}
+	バクシーは、もう片方のショットガンをホルスターか
+	ら抜いて――
+	彼を撃ちまくっているセダンのほうへ向けた。
+
+@@soundfade{"time":500,"volume":0,"target":"kamae1"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_1_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1473.mp3","target":"message"}
+	「ツイてる野郎だぜええ！！」
+
+//;演出SE　バクシーショットガン　１発
+//;SE:車に着弾　一発スクラップ
+
+@@layervisible{"visible":false,"id":"message"}
+@@colorflush{"color":3992977407,"time":10,"postTime":50,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"Shotgun1","volume":1,"file":"SE_elephantgun.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":150,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"bombx1","volume":0.6,"file":"SE_RBSE_0207.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"bombx1"}
+	水平二連の片側が、爆炎と鉛粒の嵐を吐き出す。
+	その直撃を受けて、マフィアたちが身を隠していたセ
+	ダンが巨人に蹴飛ばされたようにガクっと揺れ、
+
+@@soundfade{"time":500,"volume":0,"target":"Shotgun1"}
+@@soundfade{"time":500,"volume":0,"target":"bombx1"}
+//;演出SE　バクシーショットガン　１発
+
+@@layervisible{"visible":false,"id":"message"}
+@@colorflush{"color":3992977407,"time":10,"postTime":50,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"Shotgun2","volume":1,"file":"SE_elephantgun.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":150,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"bombx2","volume":0.6,"file":"SE_RBSE_0207.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"bombx2"}
+	もう一発が、火を噴く。
+	その銃身は、慌てふためき逃げる男たちに向けて邪悪
+	な投網のように大粒の散弾をぶちまけていた。
+
+@@soundfade{"time":1000,"volume":0,"target":"fire1"}
+//;シーン切り替え　場面転換
+// →[divan11_05phone:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

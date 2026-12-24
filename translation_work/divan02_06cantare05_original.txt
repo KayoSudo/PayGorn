@@ -1,0 +1,339 @@
+//シーンID[ divan02_06cantare05 ]
+
+@@sound{"volume":1,"file":"BGM_bad07.mp3"}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@soundfade{"volume":0,"time":1500}
+@@message{"faceFile":"01_fa_gian_bad1_0_3_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1580.mp3","target":"message"}
+	「……おッシ。ランドルフォ、大丈夫か」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_4_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0131.mp3","target":"message"}
+	「は……は、は……。えと、はい――」
+
+@@sestop{}
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+	建物の入り口は――木箱とドラム缶で隠されていた
+	分厚い鉄の扉は、開いていた。
+	半開きのそこから、内部の灯りが鋭角に漏れている。
+
+@@se{"playCount":0,"ambient":false,"id":"tatsu","volume":1,"file":"SE_RBSE_0263.mp3"}
+@@image{"file":"02_st_baxy_divan_002_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	低く、黒い猫のように身を伏せて周囲を警戒していた
+	バクシーがスイと立ち上がる。
+	その口がニイと笑って、上首尾なのを伝えた。
+
+@@soundfade{"time":500,"volume":0,"target":"tatsu"}
+@@message{"faceFile":"10_fa_randy_bad1_0_2_0_4_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0132.mp3","target":"message"}
+	「すみません、合図が遅れて……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_0_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1119.mp3","target":"message"}
+	「上出来だァ。
+	　見張りが仲間呼びに、ドア開けたんだべ。
+	　いいタイミングだったぜ」
+
+//;SE:ショットガンを回収
+
+@@se{"playCount":0,"ambient":false,"id":"hirou","volume":0.7,"file":"SE_Weapon_0043.mp3"}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	俺は、地面に転がっていたショットガンを拾い――
+	それをまだ汗塗れの顔のランドルフォに投げる。
+
+@@soundfade{"time":500,"volume":0,"target":"hirou"}
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1581.mp3","target":"message"}
+	「持ってろ。使い方はわかるか」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_4_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0133.mp3","target":"message"}
+	「は、はいい。その……これ、撃つんですか」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1582.mp3","target":"message"}
+	「俺が撃てって言ったらな」
+
+@@message{"target":"message"}
+	俺はそれだけ命じてから――
+	半開きになっている鉄扉の奥を見る。そこは……
+	天井の電球が照らす、コンクリの通路。
+
+@@message{"target":"message"}
+	……この襲撃が気づかれた気配は、ない。
+	そして――
+
+//;SE:ナイトクラブの喧騒　遠く
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"zawa","volume":0.4,"file":"SE_Ambient_0005.mp3"}
+@@wait{"force":false,"time":1500}
+@@message{"target":"message"}
+	……ビンゴ。
+	通路の奥から、ここまで俺たちが歩いてきた暗がり
+	とは別世界、悦楽と喧騒が漏れ聞こえていた。
+
+//;ベーネ:うまくいった　とか　いい調子
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1583.mp3","target":"message"}
+	「……ベーネ。オッケーだ。
+	　リッカルドとヴァルターは？」
+
+@@soundfade{"time":1500,"volume":0,"target":"zawa"}
+	その俺の声に――
+	いつの間に、ここまで来ていたのか。
+	ヌウッとした黒い影が、笑って言った。
+
+@@soundfade{"time":500,"volume":0,"target":"zawa"}
+@@image{"file":"09_st_teshikaga_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0080.mp3","target":"message"}
+	「もう来てますよ。どっちも問題ないようで」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1584.mp3","target":"message"}
+	「……。おまえも、よくやった。
+	　おまえ――ああいうシノギをしてたのか」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_5_0_0_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0081.mp3","target":"message"}
+	「言わないとダメですかね」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1585.mp3","target":"message"}
+	「言うじゃねーかこの野郎」
+
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"08_st_riccardo_001_paint.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@image{"file":"07_st_walther_004_paint.png","y":-14,"target":"image2","flipX":false,"x":900}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	そこに、両手にもぎ取ってきたガソリンの缶を持った
+	リッカルドが足音を抑えながら走ってくる。
+	それに、バッグの山に潰されそうなヴァルターも。
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0097.mp3","target":"message"}
+	「ありました、ガソリンです」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1586.mp3","target":"message"}
+	「でかした」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_1_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0109.mp3","target":"message"}
+	「……み、見張りは――これ……
+	　殺したんですか……」
+
+@@message{"target":"message"}
+	人数分のバッグを持たされていたヴァルターが、何か
+	独り言のようにうつむいて言っていた。
+	それをお構いなしに、
+
+//;SE:死体引きずり
+
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"hikizuru","volume":1,"file":"SE_LF_0013.mp3"}
+	バクシーが見張りの死体２つの襟首をひっつかんで
+	鉄扉のこちら側に引きずってきた。
+	どっちの死体も、首が冗談のような方向に向いている。
+
+@@soundfade{"time":500,"volume":0,"target":"hikizuru"}
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1587.mp3","target":"message"}
+	「テシカガ、さっきおまえが黙らせた連中――
+	　車の中に押し込んできてくれ。
+	　ヴァルターも行け、早く」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0110.mp3","target":"message"}
+	「は、はい……」
+
+@@message{"target":"message"}
+	何かゴネるかと思ったが――
+	あの真面目男は、アジア人といっしょに急ぎ足で闇の
+	中に行ってしまう。俺はもう一度、通路の奥を見……
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_1_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1588.mp3","target":"message"}
+	「店ン中は盛り上がってるみたいだな。
+	　――さて。ぶちかますか」
+
+@@message{"target":"message"}
+	俺は２秒間だけ考えてから、バクシーに言った。
+
+@@image{"file":"02_st_baxy_divan_002_paint.png","y":-14,"flipX":false,"target":"image2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1589.mp3","target":"message"}
+	「ここで遊んでる金持ちたちには、あとで――
+	　今夜を台無しにした相手が誰か。
+	　たっぷり、外でクレームを喚いてもらわないとな」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_8_2_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1120.mp3","target":"message"}
+	「にゃーる。
+	　じゃあ、ビビらせてやらねえとな。たっぷり。
+	　イヒッ」
+
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	俺は、喧騒の漏れてくる方に靴先を向け、
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1590.mp3","target":"message"}
+	「電話線切ってるヒマはねえな。
+	　どうせすぐに通報がいって、ヤクザのお仲間どもが
+	　ここに駆けつけてくるはずだ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1591.mp3","target":"message"}
+	「リッカルド、あのダイナマイト――」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_1_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0098.mp3","target":"message"}
+	「はい。使いますか」
+
+@@se{"playCount":0,"ambient":false,"id":"sasidasu","volume":1,"file":"SE_Apparel_0006.mp3"}
+	リッカルドはそう言って……ジャンパーの袖から、薄
+	汚れたボール紙の筒、のようなものを取り出して俺に
+	差し出した。
+
+@@soundfade{"time":500,"volume":0,"target":"sasidasu"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1121.mp3","target":"message"}
+	「この安普請なら、１本でじゅうぶんだ。
+	　バラバラにデキるぜ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_4_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1592.mp3","target":"message"}
+	「そンなに威力あんのかよ？
+	　おまえの大砲といっしょで加減をしらねえな」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_2_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1122.mp3","target":"message"}
+	「そうでもないぜ？」
+
+@@message{"target":"message"}
+	バクシーは長い犬歯と、それより長い舌をベロンと出
+	して笑うと、肉切りナイフをダイナマイトの３分の１
+	ほどのところに押し当て――
+
+@@se{"playCount":0,"ambient":false,"id":"cut","volume":0.7,"file":"SE_Action_0044.mp3"}
+@@message{"faceFile":"01_fa_gian_bad1_0_3_2_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1593.mp3","target":"message"}
+	「……！？　おい、何やって――」
+
+@@soundfade{"time":500,"volume":0,"target":"cut"}
+	手のひらサイズに切ったダイナマイトを葉巻のように
+	咥え――
+
+//;ダイナマイトは甘い伝説
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_4_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1123.mp3","target":"message"}
+	「アンマァ。こりゃ上物だ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1594.mp3","target":"message"}
+	「食うのかよ。てか、切って大丈夫なのか……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_1_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0099.mp3","target":"message"}
+	「ええ。――ダイナマイトは信管が爆ぜないかぎり、
+	　切っても叩いても、燃やしても爆発しませんから……」
+
+@@message{"target":"message"}
+	バクシーは、片手をリッカルドの方に。
+	もう片手の手指でランドルフォを呼ぶ。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1124.mp3","target":"message"}
+	「おいオッサン、ヒューズと信管だせや。
+	　ヒューズは……２インチ、信管ハメてな」
+
+//;わざと名前を言い間違える
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_2_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1125.mp3","target":"message"}
+	「あと、おまえ。ランカスター。
+	　そのガラクタ入りのトランク開けろや」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_0_3_0_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0134.mp3","target":"message"}
+	「あの、ランドルフォ、ですが……
+	　え？　このトランク？」
+
+@@se{"playCount":0,"ambient":false,"id":"trank","volume":1,"file":"SE_A6_21570.mp3"}
+	ワケがわからない、という顔をして。
+	それでもランドルフォがトランクを開くと……
+	そこから、崩れた安物のボール紙の箱が。
+
+@@soundfade{"time":500,"volume":0,"target":"trank"}
+	そして……ピカピカすらしていない、うっすら濁った
+	色の白目のナイフとフォークが、そして俺が見てもパ
+	チモノとわかる絵付けの皿が――見えた。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_0_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1595.mp3","target":"message"}
+	「ひでえ押し売りだなあ、おまえ」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_4_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0135.mp3","target":"message"}
+	「売れませんでした……。って、え、え？」
+
+@@message{"target":"message"}
+	そのランドルフォの横で――
+	リッカルドが、編み紐のような導火線をナイフで短く
+	切って……その先に、小さな真鍮のキャップを付ける。
+
+@@message{"target":"message"}
+	そして……その真鍮のキャップを頑丈そうな歯で、
+
+//;暴発の恐怖とともに信管を噛み潰す
+@@se{"playCount":0,"ambient":false,"id":"kamu","volume":0.35,"file":"SE_392.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"kamu"}
+@@screeneffect{"y":8,"type":"shake","time":150,"x":8}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_4_2_1_1_0_0_2.png","label":"リッカルド","voiceFile":"riccardo_0100.mp3","target":"message"}
+	「…………っ！」
+
+@@message{"target":"message"}
+	噛んで、導火線を固定したものを――
+	一瞬で冷や汗まみれの顔になったリッカルドがそれを
+	バクシーに手渡す。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_2_1_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1126.mp3","target":"message"}
+	「ハハァ。いい度胸だ、気に入った。
+	　ソレ、運が悪ィとアゴ吹っ飛ぶんだよなあ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_4_0_1_0_0_2.png","label":"リッカルド","voiceFile":"riccardo_0101.mp3","target":"message"}
+	「……ニッパーも盗んでおくべきでした、ね」
+
+@@message{"target":"message"}
+	バクシーは受け取った導火線、その先端の信管をダイ
+	ナマイトの短いほうの切れ端に埋めて――
+
+//;SE:食器をガチャガチャかき回す
+@@se{"playCount":0,"ambient":false,"id":"shoki","volume":1,"file":"SE_Kitchen_0020.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"shoki2","volume":0.65,"file":"SE_Kitchen_0019.mp3"}
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_4_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0136.mp3","target":"message"}
+	「あっ、あ！　その、それ俺の……」
+
+@@soundfade{"volume":0,"target":"shoki"}
+@@soundfade{"time":500,"volume":0,"target":"shoki2"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1127.mp3","target":"message"}
+	「どーせ売れ残りだろうが。有効利用してやんよ」
+
+@@message{"target":"message"}
+	バクシーは、ダイナマイトをそのガラクタの中に埋め、
+	導火線が留め金の隙間から出るようにして、トラン
+	クの蓋を閉め――満足そうに、歯を見せて笑う。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_8_1_1_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1128.mp3","target":"message"}
+	「おっしゃ。歓迎用のクラッカー、でーきた。
+	　――ジャン。いいぜ。
+	　たっぷり、ぶちかましてこいや」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_1_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1596.mp3","target":"message"}
+	「ああ。――俺が最初に行く。
+	　バクシー、おまえはテシカガと裏口に回ってくれ。
+	　そこを掃除してから中で合流だ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1129.mp3","target":"message"}
+	「おう。
+	　おめーが遅かったら俺一人で遊んじまうぜえ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1597.mp3","target":"message"}
+	「残りはガソリンと、そのクラッカー持ってくれ。
+	　俺が行ったら少し遅れて、来い」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_0_1_1_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0102.mp3","target":"message"}
+	「……！　わかり、ました」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0111.mp3","target":"message"}
+	「……やります――」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_0_4_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0137.mp3","target":"message"}
+	「あの、俺……外で見張っ……。なんでもないです」
+
+@@sestop{}
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_S181-48.mp3"}
+	ハラが決まっていたり、まだ迷っていたりする男たち。
+	その声を後ろにおいて――
+	俺は、コンクリの通路を進んでゆく。
+
+@@soundfade{"time":1500,"volume":0,"target":"GianStep1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+// →[divan02_06cantare06:]
+
+// END

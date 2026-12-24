@@ -1,0 +1,189 @@
+//シーンID[ divan11_10utopia ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;新通信システム成功、アジト・ユートピアにドッグ・グレイブ集合
+//;ジャッはテレサの元へ向かい不在　忍び寄る不運
+//;背景:デイバン/ロックフォート港（夜）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_03_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_bad04.mp3"}
+//;演出SE　波の音　カラスの声は、このシーンは無しで
+
+@@message{"target":"message"}
+	ロックフォート港の廃倉庫――
+	太陽が沈み、凍るような海からの風が吹き出す頃。
+	ドッグ・グレイブ団の本拠地に、男たちが戻る。
+
+//;SE:鉄扉　ひらく
+//;背景:デイバン/ロックフォート港/アジト・ユートピア/内部（夜）
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_A5_07205.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical04_hrz.png"}
+@@soundfade{"time":1000,"volume":0,"target":"door1"}
+@@se{"playCount":0,"ambient":false,"id":"waStep1","volume":1,"file":"SE_Footstep_0027.mp3"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":1500,"volume":0,"target":"waStep1"}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0489.mp3","target":"message"}
+	「――戻りました。
+	　遅くなってしまいました、すみません。
+	　尾行は無かったはずですが、念のため……」
+
+//;SE:ヴァルター足音　止まる
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0490.mp3","target":"message"}
+	「……あ……。その――」
+
+//;バクシー登場　ジャンが一人でいってしまって内心不安・不機嫌
+//;～不機嫌なせいで、いつもの口調が出ない雰囲気で……
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1474.mp3","target":"message"}
+	「おう。おめーか。
+	　おつかれ、メシがあるぞ。食え」
+
+//;テシカガ、リッカルド登場
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0268.mp3","target":"message"}
+	「おかえり。ヴァルター。
+	　……ああ、ジャンさんなら――」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0283.mp3","target":"message"}
+	「……ジャンの旦那は、パトロンのところに行ってる。
+	　大丈夫、マックスが運転手でついていってた」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1475.mp3","target":"message"}
+	「報告なら俺が代わりに聞いておくぜ。
+	　マア、だいたいのところは電話で聞いたがな」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0491.mp3","target":"message"}
+	「は、はい。現状……
+	　新しい通信システムは良好です」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0492.mp3","target":"message"}
+	「今のところＣＲ：５に嗅ぎつけられた様子はない、
+	　と思います。
+	　しばらくはあの方法が使えるかと――」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_1_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0284.mp3","target":"message"}
+	「電話代が高くつくが、そのかいはあったということ
+	　か」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0269.mp3","target":"message"}
+	「まあ、目の前で５ドルも１０ドルも、札をチラつか
+	　されて電話を貸さないやつはめったにいないでしょ
+	　うからね」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_3_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0493.mp3","target":"message"}
+	「そこは盲点だったよ……さすが、ジャンさんだ。
+	　これからしばらくは――この手でいける」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0494.mp3","target":"message"}
+	「襲撃部隊は、現場近くの一般家庭の回線から、僕が
+	　指定したラピュータへ通話してもらう……」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0495.mp3","target":"message"}
+	「そして僕たちは、毎回、善良で有閑なマダムたちの
+	　お屋敷で電話を借りて、そこをラピュータとする。
+	　これなら……」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_0_2_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0496.mp3","target":"message"}
+	「ＣＲ：５どころか……警察だって軽々しく踏み込め
+	　ない」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_0_2_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0285.mp3","target":"message"}
+	「いい手だ。しかし……さすが、ジャンさんだ。
+	　ランディのヒモ素質に有効利用の道を見出すとは」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_1_4_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0360.mp3","target":"message"}
+	「だな！　オレたちのボスはホントすげぇ――
+	　って。……ん？」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_5_0_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0270.mp3","target":"message"}
+	「でも……そのうち、マダムや市民たちのおしゃべり
+	　とかチクリでこちらの手段が割れる危険性。
+	　そいつはもちろん、わかってますよねヴァルター」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_4_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0497.mp3","target":"message"}
+	「ああ。それをジャンさんに具申したかったんだ……
+	　けど――」
+
+@@message{"target":"message"}
+	そのときになって、ようやく――
+	ヴァルターは、この倉庫の中に満ちている乾いて
+	冷たい空気、その中の臭気に気づく。
+
+@@message{"target":"message"}
+	テシカガの作る煮込み料理とコメを煮る匂い、焚き火
+	が熾火になりつつある匂い、男たちの体臭。
+	そこに混じって……血と、石炭酸の臭いが漂っていた。
+
+@@message{"faceFile":"07_fa_walther_bad1_0_3_3_4_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0498.mp3","target":"message"}
+	「ケガを……したんですか！？　バクシーさん……！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1476.mp3","target":"message"}
+	「ああ、たいしたこたあ、ねえ。が……
+	　コイツのせいで俺だけ先に戻ったようなもんだ。
+	　くそが」
+
+@@message{"target":"message"}
+	石油缶に座ったバクシーは……
+	トイレで用をたすときのようにズボンを降ろして、
+	血まみれになった左膝のあたりを瓶の水で洗う。
+
+//;腱＝けん
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_6_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1477.mp3","target":"message"}
+	「やっぱ、ジャンのようには……いかねえな。
+	　あと半インチずれてたら腱か血管やられてたわ。
+	　もう半インチ、右だったら無傷だったのなァ」
+
+@@message{"target":"message"}
+	バクシーは話しながら、剃刀の刃でちぎれていた皮膚
+	と組織を切除した傷に、釣り針のような縫合針と糸を
+	……刺してゆく。
+
+@@message{"target":"message"}
+	その手がふと止まり……
+	そして、高く、薄暗い倉庫の天井の方を見上げる。
+	そこは――がらんと冷え切って、静かで……
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1478.mp3","target":"message"}
+	「いつものクッソうるせえトリどもがいねえと思った
+	　ら。カラスども――
+	　ぜんぶジャンについていっちまいやがった」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0271.mp3","target":"message"}
+	「……そういう命令は出してないんですが。
+	　あいつら、何か感じ取ったのかもしれませんね」
+
+@@soundfade{"volume":0,"time":1500}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_4_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0499.mp3","target":"message"}
+	「何かって……なんだよ」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_5_0_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0272.mp3","target":"message"}
+	「われわれにはわからないから、何かですよ。
+	　……ただ、あいつら――
+	　全員そろってジャンさんに……それが気になります」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_7_0_4_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0361.mp3","target":"message"}
+	「お、おい……不吉なこと言うなよぅ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1479.mp3","target":"message"}
+	「……。テシカガ。
+	　いつもおまえに甘えてた、あのちびのカラス。
+	　あいつまでいねえのか」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_5_0_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0273.mp3","target":"message"}
+	「……はい。
+	　逃げ出す理由はありませんし――
+	　おそらく、ジャンさんのところとしか」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_3_0_0_1_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0274.mp3","target":"message"}
+	「――嫌な、予感がします……」
+
+// →[divan11_11boi:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"volume":0,"time":0}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

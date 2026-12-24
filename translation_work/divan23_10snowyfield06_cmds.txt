@@ -1,0 +1,103 @@
+//シーンID[ divan23_10snowyfield06 ]
+
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;ラストシーン　雪原を歩いてデイバンを出てゆくジャンさんとバクシー
+//;乗り捨てられたパトカー、雪に埋もれつつ
+//;背景:デイバン/郊外/雪原（昼）
+// ▼BG：画像コマンド
+//;画面演出　そこに続いている、二つの足跡など？
+//;SE:雪をかき分け、進むジャンとバクシー
+@@sound{"volume":0,"file":"BGM_bad17.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":0,"file":"SE_A5_01007.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"BakStep1","volume":0,"file":"SE_A4_06085.mp3"}
+@@soundfade{"time":1500,"volume":0.25,"target":"GianStep1"}
+@@soundfade{"time":1500,"volume":0.2,"target":"BakStep1"}
+@@image{"file":"BG50_01_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+
+@@image{"file":"BG03_69_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@soundfade{"time":1500,"volume":0,"target":"GianStep1"}
+@@soundfade{"time":1500,"volume":0,"target":"BakStep1"}
+@@image{"file":"02_st_baxy_divan_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;SE:雪原を歩くジャンとバクシー　大きめに
+//;※　イベント画像？　並んで雪原を歩くジャンとバクシー
+//;～アングルは背後から？　ふたりとも、笑って顔を見合わせ？
+//;↓ジャンとバクシー、ふたりそろってイイ顔で笑って……
+@@message{"faceFile":"02_fa_baxy_bad2_1_4_2_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1939.mp3","target":"message"}
+
+@@image{"file":"02_st_baxy_divan_006.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2836.mp3","target":"message"}
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2837.mp3","target":"message"}
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2838.mp3","target":"message"}
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1940.mp3","target":"message"}
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2839.mp3","target":"message"}
+
+@@image{"file":"02_st_baxy_divan_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+
+@@image{"file":"02_st_baxy_divan_006.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_1_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1941.mp3","target":"message"}
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2840.mp3","target":"message"}
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2841.mp3","target":"message"}
+
+@@image{"file":"02_st_baxy_divan_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_2_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1942.mp3","target":"message"}
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2842.mp3","target":"message"}
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_2_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1943.mp3","target":"message"}
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2843.mp3","target":"message"}
+
+//;演出　雪の足音　少し続けて
+@@se{"playCount":0,"ambient":true,"id":"GianStep2","volume":0,"file":"SE_A5_01007.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"BakStep2","volume":0,"file":"SE_A4_06085.mp3"}
+@@soundfade{"time":1500,"volume":0.25,"target":"GianStep2"}
+@@soundfade{"time":1500,"volume":0.2,"target":"BakStep2"}
+@@image{"file":"BG50_01_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+@@message{"faceFile":"01_fa_gian_bad1_0_2_5_4_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2844.mp3","target":"message"}
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1944.mp3","target":"message"}
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2845.mp3","target":"message"}
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2846.mp3","target":"message"}
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_2_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1945.mp3","target":"message"}
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_4_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2847.mp3","target":"message"}
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_7_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1946.mp3","target":"message"}
+
+@@soundfade{"time":1500,"volume":0,"target":"GianStep2"}
+@@soundfade{"time":1500,"volume":0,"target":"BakStep2"}
+@@image{"file":"BG50_01_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@sestop{}
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[divan99_01rockwellend01:＜P_DeadEnd == OFF＞]
+// →[divan88_01snowyfield:＜P_DeadEnd == ON＞]
+// END

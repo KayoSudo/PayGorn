@@ -1,0 +1,140 @@
+//シーンID[ divan23_10snowyfield05_a_boi ]
+
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:デイバン/郊外/雪原（昼、降雪）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_69_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow01.png","flipX":false,"target":"EFF1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;車の残骸など？　～指輪の場所より、先に進んだ位置です
+
+@@se{"playCount":0,"ambient":false,"id":"brake1","volume":0,"file":"SE_B7_04077.mp3"}
+@@soundfade{"time":1000,"volume":0.5,"target":"brake1"}
+@@sound{"volume":1,"file":"BGM_bad15.mp3"}
+@@message{"target":"message"}
+	バッドドッグ・ジャンカルロとその一味が、検問を
+	突破し、混戦の中でまんまと逃走した……その現場。
+
+@@message{"target":"message"}
+	黒く捻くれ、冷え切った車の残骸が並ぶそこに――
+
+//;SE:雪道で急ブレーキ
+@@message{"target":"message"}
+	戦車のような、大型の装甲セダンが２台――
+	連邦捜査局の特殊車両が、タイヤのチェーンを
+	軋ませながら、その惨劇の只中に停まる。
+
+@@message{"target":"message"}
+	少し遅れて、１台だけのパトカーもそこに停まる。
+	捜査局の特殊車両に、なんとかついてきたストレイフ
+	警部補の車だった。
+
+@@soundfade{"time":1000,"volume":0,"target":"brake1"}
+@@layervisible{"visible":false,"id":"message"}
+//;SE:車のドア、いくつも開く　～重たい、装甲ドア
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_Vehicle_0021.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"18_fa_josh_1_2_1_1_1_1.png","label":"ジョシュア","voiceFile":"josh_0140.mp3","target":"message"}
+	「……ッ！　遅かった、か……」
+
+@@soundfade{"time":1500,"volume":0,"target":"door1"}
+@@message{"faceFile":"19_fa_roid_1_4_5_1_1_0_1.png","label":"ロイド","voiceFile":"roid_0184.mp3","target":"message"}
+	「……ジャン……ああ……！　ジャぁあーン……！」
+
+@@message{"target":"message"}
+	間に合わなかった――
+	二人の、凛々とした青年はスーツと靴が雪で汚れるのも
+	構わず、積雪の中を進み……そこで、失意の声を漏らす。
+
+@@message{"faceFile":"24_fa_streiff_0_2_1_1_1_0.png","label":"ストレイフ","voiceFile":"streiff_0052.mp3","target":"message"}
+	「……ファック。また、やられた……！
+	　バッドドッグ……！
+	　どんな悪魔を味方につければ、ここまで……くっ！」
+
+//;↓この警官たち、吹雪の中で凍えて＆大失態……
+@@message{"faceFile":"","label":"警官３","voiceFile":"","target":"message"}
+	「も……申し訳ありません、警部補……！
+	　バッドドッグ一味は、その……」
+
+@@message{"faceFile":"","label":"警官５","voiceFile":"","target":"message"}
+	「パトカー部隊は、不審トラックを追って行って……
+	　その隙に、バッドドッグにパトカーを、その。
+	　……申し訳ありません……！」
+
+@@message{"faceFile":"24_fa_streiff_0_0_0_1_0_0.png","label":"ストレイフ","voiceFile":"streiff_0053.mp3","target":"message"}
+	「……バッドドッグは、どっちに逃げた？」
+
+@@message{"faceFile":"","label":"警官５","voiceFile":"","target":"message"}
+	「は、はい！　幹線道路を外れ、北の方向に……
+	　ですが、この雪です。
+	　どこかで雪に突っ込んで動けなくなって……」
+
+@@message{"faceFile":"24_fa_streiff_0_0_2_1_0_0.png","label":"ストレイフ","voiceFile":"streiff_0054.mp3","target":"message"}
+	「だといいな。
+	　……クソ、この雪では追跡も出来んぞ。
+	　捜査官、あんたらの車はどうだ？」
+
+@@message{"faceFile":"18_fa_josh_1_3_1_1_1_1.png","label":"ジョシュア","voiceFile":"josh_0141.mp3","target":"message"}
+	「……無理です、すみません。
+	　うちの車は装甲と武装で重量がかさんでますから、
+	　舗装路を外れたら、その時点で……」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_1_1_0_1.png","label":"ロイド","voiceFile":"roid_0185.mp3","target":"message"}
+	「……ジャン……
+	　ああ、行っちゃったよ……
+	　僕らに捕まってくれれば、なあ……」
+
+@@message{"faceFile":"24_fa_streiff_0_0_0_1_0_0.png","label":"ストレイフ","voiceFile":"streiff_0055.mp3","target":"message"}
+	「この雪だ、バッドドッグ一味も――
+	　逃げ延びる前に、どこかで凍死する可能性が大きい。
+	　まずは、このクソ寒波が引くのを待とう」
+
+//;↓ここから部下に命令
+@@message{"faceFile":"24_fa_streiff_0_1_0_1_0_0.png","label":"ストレイフ","voiceFile":"streiff_0056.mp3","target":"message"}
+	「急いで、判事と保安官たちに連絡を！
+	　吹雪が弱まったら、雪に強いメンバーを選抜して
+	　市街の北側を捜索だ！」
+
+@@message{"faceFile":"","label":"警官５","voiceFile":"","target":"message"}
+	「了解です……！」
+
+@@message{"faceFile":"19_fa_roid_1_2_5_1_1_0_1.png","label":"ロイド","voiceFile":"roid_0186.mp3","target":"message"}
+	「……そんな……ジャン……
+	　凍死したりとか、そんなの……」
+
+@@message{"faceFile":"18_fa_josh_1_3_1_1_0_1.png","label":"ジョシュア","voiceFile":"josh_0142.mp3","target":"message"}
+	「……あいつなら大丈夫、だろ。
+	　あの――地獄の刑務所から、生きて出た男だ。
+	　……こんな、雪くらいで――」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_1_1_0_1.png","label":"ロイド","voiceFile":"roid_0187.mp3","target":"message"}
+	「……ぅう。そう、だね……。……ジャン……」
+
+@@message{"faceFile":"18_fa_josh_1_2_1_0_0_1.png","label":"ジョシュア","voiceFile":"josh_0143.mp3","target":"message"}
+	「……俺たちは、急いで本部に戻ろう。
+	　ハーヴェイを法務に引き渡したら――」
+
+@@message{"faceFile":"18_fa_josh_1_2_1_2_0_1.png","label":"ジョシュア","voiceFile":"josh_0144.mp3","target":"message"}
+	「急いで、ジャンカルロ追跡の捜査班を立てよう。
+	　今度は薄汚い冤罪なんかじゃあ、ない。
+	　――ジャンカルロを逮捕するための、チームを」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_0_0_0_1.png","label":"ロイド","voiceFile":"roid_0188.mp3","target":"message"}
+	「うん……そう、だね――」
+
+@@message{"target":"message"}
+	捜査局員の青年二人が、雪の彼方を見……
+	そこに、いろいろな思惑が混じった二つの双眸が向き
+	敬礼するように、その手が動いた。
+
+//;フェードアウト
+// →[divan23_10snowyfield06:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

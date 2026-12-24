@@ -1,0 +1,55 @@
+//シーンID[ rockwell03_03dianapalace09_a01 ]
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@image{"file":"BG02_04_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+	めんどくせぇ……
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_5_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0827.mp3","target":"message"}
+	「サイコロ……ねえ？」
+
+@@message{"target":"message"}
+	俺のその言葉にかろうじて作り笑いしていた顔が
+	真っ赤に激昴し――
+
+//;SE:どすどす足音
+
+@@se{"playCount":0,"ambient":false,"id":"step","volume":1,"file":"SE_Footstep_0017.mp3"}
+@@message{"target":"message"}
+	テーブルを回ってきたシカゴ野郎が――
+	俺のシャツの襟首をつかんで、殴るようにして俺を
+	引きずり立たせた。
+
+@@soundfade{"volume":0,"target":"step"}
+@@se{"playCount":0,"ambient":false,"id":"hippari","volume":1,"file":"SE_LF_0013.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	……うぜえ野郎だ………………クソが――
+
+@@message{"faceFile":"","label":"シカゴマフィア１","voiceFile":"","target":"message"}
+	「あ、兄貴……？」
+
+@@soundfade{"volume":0,"target":"hippari"}
+@@message{"faceFile":"31_fa_magro_0_0_1_1_0.png","label":"マーグロ","voiceFile":"magro_0056.mp3","target":"message"}
+	「この……デイバンのホモ野郎が！！
+	　――サイコロが嫌なら、もっと面白いのにしようぜ？」
+
+//;SE:倒す
+//;流用:殴られる声
+
+@@image{"file":"gradation_01_rev.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"tataki","volume":1,"file":"SE_A1_07132.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	俺は、シカゴ野郎に捕まえられたまま――
+	カードテーブルの上に、顔を叩きつけられる。
+	鼻と歯が折れるギリギリで、顔を背けた俺は……
+
+@@soundfade{"volume":0,"target":"tataki"}
+@@message{"faceFile":"01_fa_gian_bad1_1_4_5_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0828.mp3","target":"message"}
+	「ぐ……。……で、なにをやるんだって――」
+
+@@message{"faceFile":"31_fa_magro_0_0_0_1_0.png","label":"マーグロ","voiceFile":"magro_0057.mp3","target":"message"}
+	「こいつだよ、クソッタレが！」
+
+@@sestop{}
+// →[rockwell03_03dianapalace10:]
+// END

@@ -1,0 +1,57 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad20.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽範囲未定:bad_ev075
+@@image{"file":"bad_ev075_divan14_02baksi03_B_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical01.png"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+//01_fa_gian_bad1_2_3_2_4_1_1_1_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2420.mp3","target":"message"}
+	「なん……ッ、ぷ……ふ、は……ン……」
+
+//02_fa_baxy_bad2_1_5_6_0_1_0_0_0.png
+@@message{"label":"バクシー","voiceFile":"baxy_1598.mp3","target":"message"}
+	「……フ、ぁ……あ……　ふあ――」
+
+@@message{"target":"message"}
+	上の方から、覆いかぶさるような――
+	バクシーの手が俺の首を捕まえ、上の方から噛み付く
+	ようなキスが、俺の口をふさいで。
+
+//01_fa_gian_bad1_2_3_4_2_1_1_1_0_0.png
+@@image{"file":"bad_ev075_divan14_02baksi03_B_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"ジャン","voiceFile":"gian_2421.mp3","target":"message"}
+	「……フ……ヌ、ふ……」
+
+@@message{"target":"message"}
+	そうして、長い舌が俺の口の中をねぶって。
+	俺が窒息でもうろうとしたあたりで、意外とあっさり
+	バクシーの口は離れて――熱い息が俺の顔に触れる。
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

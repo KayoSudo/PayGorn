@@ -1,0 +1,234 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad14.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽bad_ev062
+@@image{"file":"bad_ev062_divan09_01avalon03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	俺はソファの上で座り直し、どっかり構え。
+	こわばったツラの男たちに、言う。
+
+//01_fa_gian_bad1_0_2_0_3_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2055.mp3","target":"message"}
+	「そこのあんた。あんただ――
+	　アンタ、デイバンの生まれか？
+	　そっちのおまえは？」
+
+@@message{"faceFile":"","label":"ＤＧギャング７","voiceFile":"","target":"message"}
+	「そ、その。おれは……」
+
+@@message{"faceFile":"","label":"ＤＧギャング５","voiceFile":"","target":"message"}
+	「はい、俺は――
+	　ダウンタウンの……５番街のうまれ、っす」
+
+//01_fa_gian_bad1_0_3_1_3_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2056.mp3","target":"message"}
+	「そっか。俺もダウンタウン生まれだ。
+	　もっともそんなご立派なもんじゃねえ。
+	　宿無しのガキで、孤児院ぐらしのクソガキだった」
+
+//01_fa_gian_bad1_0_3_0_3_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2057.mp3","target":"message"}
+	「デイバン生まれでも、別の街の生まれでも――
+	　ここで、デイバンでめし食ってシノいできた。
+	　ここにヤサかまえて、日陰モンらしく生きてた」
+
+//01_fa_gian_bad1_0_2_0_0_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2058.mp3","target":"message"}
+	「そうだろ」
+
+//;SE:ざわめき　大きくなる
+@@message{"faceFile":"","label":"ＤＧギャング６","voiceFile":"","target":"message"}
+	「そ……そう、です！　俺らは……」
+
+//01_fa_gian_bad1_0_3_5_0_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2059.mp3","target":"message"}
+	「だったら、俺が言って聞かせるまでもねえな」
+
+@@soundfade{"volume":0,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"tatsu1","volume":1,"file":"SE_LF_0013.mp3"}
+	俺はそう言って――ソファから立ち上がる。
+
+@@soundfade{"time":500,"volume":0,"target":"tatsu1"}
+@@message{"faceFile":"","label":"ＤＧギャング５","voiceFile":"","target":"message"}
+	「お……おお……」
+
+//;SE:ざわめきに驚愕が交じる
+//01_fa_gian_bad1_0_3_0_3_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2060.mp3","target":"message"}
+	「今のデイバンの有様を、よ――」
+
+//01_fa_gian_bad1_0_3_3_3_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2061.mp3","target":"message"}
+	「ＮＹ、シカゴ、デトロイト。
+	　そこらの街からあぶれたゴキブリみてえなヤクザが
+	　今のデイバンの、王様だ」
+
+//01_fa_gian_bad1_0_3_1_3_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2062.mp3","target":"message"}
+	「ちょっと前は、ＣＲ：５の連中だってカタギの前じゃ
+	　目立たねえように道の隅っこ歩いてた。
+	　なんでかって？　この街の、マフィアだからだ」
+
+//01_fa_gian_bad1_0_3_3_3_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2063.mp3","target":"message"}
+	「それが今じゃあ、どうだ――
+	　他の街から来たマフィアどもが、街を肩で風切って
+	　歩いていやがる、そうだろう？」
+
+@@message{"faceFile":"","label":"ＤＧギャング５","voiceFile":"","target":"message"}
+	「そ、そうです！　くそったれ、ゴッサムのダニども！
+	　だから、俺らは……」
+
+//01_fa_gian_bad1_0_1_1_3_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2064.mp3","target":"message"}
+	「コーサ・ノストラにアウトランダー。
+	　名前だけは御大層な、よそ者のヤクザども」
+
+//01_fa_gian_bad1_0_3_3_3_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2065.mp3","target":"message"}
+	「街のカネを吸い取って、カタギを踏み潰して。
+	　この街の酒をのんで、この街の女を犯している。
+	　それなのに――」
+
+//01_fa_gian_bad1_0_6_6_1_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2066.mp3","target":"message"}
+	「おまえらは、ヤツらと目があったらツラを背けなきゃ
+	　あならなかった。
+	　違うか？　ハハハハ、いいツラだ、おまえら」
+
+@@message{"faceFile":"","label":"ＤＧギャング６","voiceFile":"","target":"message"}
+	「何がマフィアだ、くそったれ……！
+	　おれはあいつらをぶっ殺す！
+	　だからバッドドッグ、あんたのところに――」
+
+//;SE:ざわめき　怒声がまじりだす
+//01_fa_gian_bad1_0_6_0_3_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2067.mp3","target":"message"}
+	「ＣＲ：５も、街のサツも、お役所も。
+	　マフィアどもがやりたい放題してンのを知らん振りだ。
+	　――正解だ。相手はおっかねえマフィアだからな」
+
+//01_fa_gian_bad1_0_4_2_1_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2068.mp3","target":"message"}
+	「だが、俺は……！
+	　俺はビタイチ、それを許す気はねえ。
+	　クソッタレのマフィアどもを見逃す気は、ねえ」
+
+@@sound{"volume":1,"file":"BGM_bad08.mp3"}
+@@message{"faceFile":"","label":"ＤＧギャング５","voiceFile":"","target":"message"}
+	「お、おおお……！」
+
+//01_fa_gian_bad1_0_4_6_1_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2069.mp3","target":"message"}
+	「ヤツらは、テメエから地獄の穴の中に足を突っ込ん
+	　で来やがった間抜けどもだ！
+	　ヤツらは残らず、たっぷり可愛がってぶち殺す――」
+
+//01_fa_gian_bad1_0_8_2_1_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2070.mp3","target":"message"}
+	「ハラワタぶちまけさせて、黒焦げにして、潰して！
+	　ママとはぐれたガキみてえな悲鳴と、絶望と恐怖と！
+	　骨になってもうめき続けるような痛み、苦しみ！」
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+//01_fa_gian_bad1_0_5_2_1_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2071.mp3","target":"message"}
+	「そいつらをたっぷり食らわせろ！
+	　産んでくれたママを恨むくらいの地獄に叩き落とせ！
+	　神父がファックを吐くぐらいのムゴい死体にしろ！」
+
+//02_fa_baxy_bad2_1_0_1_0_0_0_0_0.png
+@@message{"label":"バクシー","voiceFile":"baxy_1402.mp3","target":"message"}
+	「ホーウ。言うねえ」
+
+//01_fa_gian_bad1_0_6_2_1_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2072.mp3","target":"message"}
+	「ＣＲ：５？　マフィア？
+	　カタギの血と、酒でハラがパンパンのダニども！
+	　血の掟？　誇り？　名誉ある男？　ハッ！」
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+//01_fa_gian_bad1_0_5_0_1_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2073.mp3","target":"message"}
+	「マフィアのやつらの代紋と、おまえたちの憎悪！
+	　どっちが強いか――
+	　この俺に見せてくれるな、おまえたちッ！！」
+
+//;SE:木箱をぶん殴る
+//;※↓　ＤＧギャングの皆さん、興奮で思い思いに叫ぶ　～ボイス重ね合わせ
+@@se{"playCount":0,"ambient":false,"id":"gaya2","volume":0.5,"file":"SE_Ambient_0087.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"naguru1","volume":1,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"","label":"ＤＧギャングたち","voiceFile":"","target":"message"}
+	「うおおおおお！！　おおおお！」
+
+@@soundfade{"time":500,"volume":0,"target":"naguru1"}
+//message{"voiceFile":"","target":"message","faceFile":"","label":"ＤＧギャング６"}
+//「うおおおおお！！　おおおお！」
+//message{"voiceFile":"","target":"message","faceFile":"","label":"ＤＧギャング７"}
+//「うおおおおお！！　おおおお！」
+/message{"voiceFile":"","target":"message","faceFile":"","label":"ＤＧギャング８"}
+//「うおおおおお！！　おおおお！」
+
+@@message{"target":"message"}
+	俺が木箱をぶん殴って息継ぎすると――
+	倉庫の中に、男どもの獣じみた咆哮が爆発した。
+	それまで溜まっていたものが、ゲロのようにあふれる。
+
+@@message{"faceFile":"","label":"ＤＧギャング５","voiceFile":"","target":"message"}
+	「やってやる！　ブッ殺してやる！」
+
+@@message{"faceFile":"","label":"ＤＧギャング６","voiceFile":"","target":"message"}
+	「次は！？　次はどこのクソを殺せばいい！？」
+
+@@soundfade{"time":1500,"volume":0,"target":"gaya2"}
+//01_fa_gian_bad1_0_6_0_1_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2074.mp3","target":"message"}
+	「あせんなよ！　相手は腐るほどいる。
+	　――よそ者のクソムシどもを殺せ、燃やせ、潰せ！
+	　そのために、おまえらはここに集まったんだ」
+
+//01_fa_gian_bad1_0_3_0_1_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2075.mp3","target":"message"}
+	「この街から、クソッタレどもを生かして帰すな。
+	　あいつらに――」
+
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+//01_fa_gian_bad1_0_5_2_1_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2076.mp3","target":"message"}
+	「このデイバンは、地獄だと！　教えてやれ！
+	　おまえらは――
+	　マヌケどもの血で、手を真っ赤にしちまえ！」
+
+//01_fa_gian_bad1_0_5_6_1_0_0_0_0_0.png
+@@message{"label":"ジャン","voiceFile":"gian_2077.mp3","target":"message"}
+	「その手でドル札つかんで、また殺せ！
+	　俺は――
+	　おまえたちを本物の男に戻してやる！」
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

@@ -1,0 +1,160 @@
+//シーンID[ divan06_03freightdpt ]
+
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"fire1","volume":1,"file":"SE_Ambient_0025.mp3"}
+//;場所切り替え
+//;背景:デイバン/郊外/貨物駅（貨物列車炎上）
+
+@@image{"file":"BG03_63_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	デイバン市の西側にある、貨物専用の停車場。
+	そこでも――
+	路線上の貨車が数量、業火に飲み込まれていた。
+
+@@soundfade{"time":2000,"volume":0.3,"target":"fire1"}
+//;演出SE　火災　化学物質火災（噴出するようなSEなど）
+//;↓老武者風の密輸業者と、スーツ姿のデブじじい役員
+@@message{"faceFile":"","label":"密輸業者","voiceFile":"","target":"message"}
+	「ファック！　くそ……！
+	　見張りは何をしていやがったんだ、ええ！？」
+
+@@message{"faceFile":"","label":"ＣＲ：５役員４","voiceFile":"","target":"message"}
+	「あ、ああ……！　ひ、火を、火を消せええ！
+	　わ、わしの貨物が、酒が……！
+	　燃える、燃えてしまううう！」
+
+@@message{"target":"message"}
+	カナダから密造酒を満載して到着したばかりの貨車は、
+	トラックに荷物を下ろす直前――
+	何者かの仕掛けた火炎瓶によって、放火され……
+
+@@message{"target":"message"}
+	数万本のウィスキーのボトルは、燃え盛る貨車の中で
+	破裂し、更に凶悪な火炎瓶となって危険な爆炎と破片
+	を周囲に撒き散らしていた。
+
+@@message{"faceFile":"","label":"密輸業者","voiceFile":"","target":"message"}
+	「こいつは……あんたらの責任だぜ、マフィアの旦那！
+	　荷物はあんたらに引き渡したんだ！
+	　カネはきっちり払ってもらうぜえ！？」
+
+@@message{"faceFile":"","label":"ＣＲ：５役員４","voiceFile":"","target":"message"}
+	「だ、黙れ！　あ、あああ……！
+	　あの酒がないと……あれを週末までに売れないと、
+	　うちは不渡りをだして……あ、あああ……」
+
+@@message{"faceFile":"","label":"密輸業者","voiceFile":"","target":"message"}
+	「知ったことかよ！
+	　おおかたあんたの商売敵が火ぃつけたんだろ！？
+	　巻き添えはゴメンだ、クソッタレ！」
+
+@@message{"faceFile":"","label":"密輸業者","voiceFile":"","target":"message"}
+	「……おい！　そっちの貨車を動かせ、火が移る！
+	　早くしろ！！」
+
+//;SE:砕石の上を走る
+
+@@message{"target":"message"}
+	違法密造酒を大量に持ち込んできた業者。
+	そして、密造酒のシノギを手に入れたばかりだった
+	ＣＲ：５役員会の男、その取引は――
+
+@@message{"target":"message"}
+	竜巻じみた爆炎の中で、すべてが灰になっていった。
+	炎の熱と照り返しの中、スーツ姿の役員と部下たちが
+	よろよろと哀れな有様で行き来し……
+
+@@message{"faceFile":"","label":"浮浪者１","voiceFile":"","target":"message"}
+	「ははは、いい酒だったみてえだなあ。よく燃えらあ」
+
+@@message{"faceFile":"","label":"ＣＲ：５役員４","voiceFile":"","target":"message"}
+	「う、うああ……！
+	　たのむ……たのむ、あの火を消してくれえ……！」
+
+@@message{"faceFile":"","label":"浮浪者２","voiceFile":"","target":"message"}
+	「あの中から酒瓶持ってきてくれたら考えてやるよ！」
+
+@@message{"faceFile":"","label":"浮浪者１","voiceFile":"","target":"message"}
+	「いい気味だ、組合のペンギン野郎が」
+
+@@message{"target":"message"}
+	赤い炎と、ただようアルコールの臭気に集まってきた
+	浮浪者たちが笑い、囃し立てる。
+	役員の男は、頭をかきむしりながらその中を行き来し、
+
+@@message{"faceFile":"","label":"ＣＲ：５役員４","voiceFile":"","target":"message"}
+	「あ、ああ……！
+	　わしの酒が、カネがああ……」
+
+@@se{"playCount":0,"ambient":true,"id":"mobStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG03_63_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+//;SE:足音　砕石の上
+//;↓浮浪者３はテシカガチームの殺し屋です
+@@message{"faceFile":"","label":"浮浪者３","voiceFile":"","target":"message"}
+	「……ふん……」
+
+@@message{"target":"message"}
+	一人の、破れたの南京袋をコート代わりにした浮浪者
+	がその、スーツ姿の肥満した老人の背後に近寄り――
+	その浮浪者はそのまま――
+
+@@soundfade{"time":1000,"volume":0,"target":"mobStep1"}
+@@soundfade{"volume":0,"time":1000}
+//;SE:ぶつかる＋鋭く刺さる
+@@se{"playCount":0,"ambient":false,"id":"don1","volume":1,"file":"SE_Action_0011.mp3"}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@se{"playCount":0,"ambient":false,"id":"sasu1","volume":1,"file":"SE_RBSE_1322.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":250}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"","label":"ＣＲ：５役員４","voiceFile":"","target":"message"}
+	「……！　ひギ……！！」
+
+@@soundfade{"time":500,"volume":0,"target":"don1"}
+@@soundfade{"time":500,"volume":0,"target":"sasu1"}
+@@message{"faceFile":"","label":"浮浪者３","voiceFile":"","target":"message"}
+	「……資本主義の、ブタめ――」
+
+//;SE:えぐる
+
+@@se{"playCount":0,"ambient":false,"id":"eguru1","volume":0.7,"file":"SE_A5_13415.mp3"}
+@@screeneffect{"y":5,"type":"shake","time":150,"x":5}
+	役員の背中に、よろめくようにして軽くぶつかったそ
+	の男が離れると……
+	役員の老人は、釣り上げられた魚のように口を開く。
+
+@@soundfade{"time":500,"volume":0,"target":"eguru1"}
+@@message{"faceFile":"","label":"ＣＲ：５役員４","voiceFile":"","target":"message"}
+	「あウ……う……」
+
+@@soundfade{"time":1500,"volume":0.7,"target":"fire1"}
+//;SE:膝をつく
+
+@@se{"playCount":0,"ambient":false,"id":"hizatsuku1","volume":1,"file":"SE_LF_0013.mp3"}
+	そのスーツの背中には――
+	先端を尖らせたストローほどの太さの真鍮パイプが内
+	臓に達するほど深く、突き立てられていた。
+
+@@soundfade{"time":500,"volume":0,"target":"hizatsuku1"}
+	腹膜の圧が抜け、激痛で悲鳴を上げることも出来ず……
+	その老人は、ガックリ膝をつき、自分の胸をかきむし
+	りながら、その場に座り込んで緩やかな死に捕えられる。
+
+@@soundfade{"time":3000,"volume":0,"target":"fire1"}
+	周りで見ている浮浪者たちは、その金持ちが刺された
+	のにも気づかず、まったく注意も払わず……
+	目の前で大量の酒が燃えていく光景を囃し立てていた。
+
+// →[divan06_04lawyer01:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@sestop{}
+// END

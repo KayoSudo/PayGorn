@@ -1,0 +1,298 @@
+//シーンID[ divan10_06utopia01 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;↓ドッグ・グレイブ団　アジトでの再編成と襲撃準備
+//;背景:デイバン/ロックフォート港/アジト・ユートピア/内部（夜）
+@@se{"playCount":0,"ambient":true,"id":"nabe1","volume":0,"file":"SE_461_loop.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"nabe1"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+	――ドッグ・グレイブ本拠地、ユートピア
+
+//;演出SE　波風の音　かるめのカラスの声
+//;↓料理しつつも、憂鬱
+//;↓料理SE　和風　まな板と包丁、鍋グツグツ
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0245.mp3","target":"message"}
+	「……。ふー……」
+
+//;↓三人、ジャンさんの危機は自分たちの責任…鬱
+@@soundfade{"time":1500,"volume":0.25,"target":"nabe1"}
+@@image{"file":"08_st_riccardo_004.png","y":-14,"target":"image1","flipX":false,"x":280}
+@@image{"file":"07_st_walther_004.png","y":-14,"flipX":false,"target":"image2"}
+@@image{"file":"10_st_randy_003.png","y":-14,"target":"image3","flipX":false,"x":1010}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_4_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0460.mp3","target":"message"}
+	「…………」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_7_2_4_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0342.mp3","target":"message"}
+	「……くそ……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_1_2_2_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0272.mp3","target":"message"}
+	「…………」
+
+@@message{"target":"message"}
+	ドッグ・グレイブの中核である野郎ども――
+	ヴァルター、リッカルド、ランドルフォ。
+	そして何かメシを作っているらしいテシカガ。
+
+@@message{"target":"message"}
+	その四人ともが……
+	ムダに広々とした薄ら寒いこの倉庫、俺たちの巣穴で
+	あるアジト・ユートピアの一角で、全員が……
+
+@@message{"target":"message"}
+	何かに打ち沈んだように黙り込み、砂埃まみれのコン
+	クリの地面にその顔と目を、落としていた。
+
+@@image{"file":"BG03_07_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	俺は、椅子に腰かけ……
+	上着を脱いで裸になった上半身、そこに、今さらになっ
+	て襲ってきた傷の痛みを感じていた。
+
+@@message{"target":"message"}
+	かすっていった弾、砕けたコンクリの破片、そいつら
+	が俺の身体にいくつもの傷をつけて……いた。
+	ほとんどの傷は、もう血も出ていなかったが――
+
+@@message{"target":"message"}
+	自分では見えない、左腕後ろの傷だけはこのアジトに
+	戻ってもまだ出血していた。
+	俺が歩くあとに、点々と赤黒い跡を残すほどに。
+
+@@message{"target":"message"}
+	俺はバクシーの手当てを受け……
+	消毒した傷にワセリンとセロハンでいつもの治療。
+	左腕の傷は、血が止まるまで包帯で圧迫。
+
+@@message{"target":"message"}
+	その治療のあいだも……
+
+@@message{"target":"message"}
+	四人の野郎ども、ドッグ・グレイブ団幹部の野郎ども
+	は、全員が自分の葬式を見ている幽霊みたいなツラを
+	して床のコンクリを見ていた。
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_2_1_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0343.mp3","target":"message"}
+	「すんません……
+	　ジャンさん、現状かなりマズイっすよ……」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_1_1_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0344.mp3","target":"message"}
+	「今日だけで、襲撃仕掛けた部隊、８コのうち――
+	　三つが現場で包囲されて全滅……
+	　俺のアジトは踏み込まれて捕虜が出ちまった、っす」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_2_1_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0345.mp3","target":"message"}
+	「……組が、ＣＲ：５が本気出してきたんですよ。
+	　あいつら、もう……
+	　俺らのヤサと連絡方法を押さえちまってるみたいで」
+
+@@se{"playCount":0,"ambient":false,"id":"cut1","volume":1,"file":"SE_RBSE_0913.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_2_0_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0246.mp3","target":"message"}
+	「――……」
+
+@@soundfade{"time":3500,"volume":0,"target":"cut1"}
+//;演出　SE　この間も、背後ではテシカガの料理の音
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_4_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0461.mp3","target":"message"}
+	「……。油断していた。
+	　これまでＣＲ：５の動きがまったく無かったから慢
+	　心していたんだ……」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_4_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0462.mp3","target":"message"}
+	「そのあいだに、向こうは――オルトラーニ隊は、こ
+	　ちらの通信網と拠点を確実につかんでいた……
+	　僕は泳がされていた……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_1_0_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0273.mp3","target":"message"}
+	「今日、捕虜になったのは元ＣＲ：５のごろつき、重
+	　要情報は何も与えていない兵隊でしたが……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0274.mp3","target":"message"}
+	「部隊が潰されて捕虜が出たのを知った兵隊たちがか
+	　なり、動揺しています――
+	　ＣＲ：５が健在なのを知って……びびってます」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1452.mp3","target":"message"}
+	「マカロニケチャップあじの組がもうぶっ潰れてると
+	　思って、こっちに鞍替えしたやつも多いからなァ。
+	　元の組に見つかったら……んあー、なんだっけ？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1453.mp3","target":"message"}
+	「オメルタ？　血のオキテの制裁、だったか？
+	　それが急にこわくなってきやがったか。
+	　ヒャヒャヒャ、イタ公のタマはプリティーだなあ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1454.mp3","target":"message"}
+	「……。おめーの悪口じゃネーからな、ジャン？」
+
+@@message{"faceFile":"01_fa_gian_bad1_2_3_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2198.mp3","target":"message"}
+	「わかってる、っつーの。
+	　まあ、こうなる予測はハナからしてただろ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0275.mp3","target":"message"}
+	「はい……。ですが――
+	　こんなに早く組が動き出すとは、しかも今日……
+	　こんな形で奇襲をうけるとは思っていませんでした」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_1_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0463.mp3","target":"message"}
+	「こちらの作戦と襲撃の仕方をゼロから考え直さない
+	　と駄目になりました……すみません」
+
+@@message{"faceFile":"01_fa_gian_bad1_2_2_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2199.mp3","target":"message"}
+	「さすがに、ＣＲ：５ってことか。
+	　ヴァルター。お前だけじゃなく、下手すりゃ俺たち
+	　全部泳がされてんのかもしれねぇな――」
+
+@@se{"playCount":0,"ambient":false,"id":"teate1","volume":1,"file":"SE_LF_0009.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1455.mp3","target":"message"}
+	「……おっし、お医者さんごっこオワリ。
+	　もう上着、着ていいぜ、ジャン。
+	　そのカッコじゃさみーべ」
+
+@@soundfade{"time":500,"volume":0,"target":"teate1"}
+@@message{"faceFile":"01_fa_gian_bad1_2_1_1_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2200.mp3","target":"message"}
+	「いま服着たらキズにこすれて泣いちまうよ。
+	　――このままでいい。
+	　それより……」
+
+@@message{"target":"message"}
+	俺は、さっきから一人だけ沈黙で……
+	少し離れた場所でコンロの火と乾いた煙の匂い、そし
+	てハラを捻る食い物の匂いをさせながら――
+
+@@message{"target":"message"}
+	なにやらメシの仕事をしているテシカガに、言った。
+
+@@message{"faceFile":"01_fa_gian_bad1_2_1_0_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2201.mp3","target":"message"}
+	「今日もカレーか？
+	　さっきから匂いだけでハラが鳴きまくってるぜ」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0247.mp3","target":"message"}
+	「はい、もうすぐ――
+	　そう言えば、マックスさんはどちらに？
+	　本日はお戻りになりません？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1456.mp3","target":"message"}
+	「んあ？　ああ、あいつなら――
+	　念のため、な。ここに攻め込まれたとき用に、マヌ
+	　ケ殺しのトラップ仕掛けさせてんだ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_6_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1457.mp3","target":"message"}
+	「じきに９月のプールからあがった小学生みたいになっ
+	　て戻ってくらあ」
+
+@@soundfade{"time":1500,"volume":0,"target":"nabe1"}
+//;SE:倉庫の鉄扉　ひらく　カラスが騒ぐ
+@@se{"playCount":0,"ambient":false,"id":"DOOR_OPEN","volume":1,"file":"SE_A5_07205.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":750}
+@@soundfade{"time":500,"volume":0,"target":"DOOR_OPEN"}
+@@se{"playCount":0,"ambient":false,"id":"ugoku1","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"11_st_max_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@sound{"volume":1,"file":"BGM_bad04.mp3"}
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_2_0_0.png","label":"マックス","voiceFile":"max_0288.mp3","target":"message"}
+	「ぅおー！　寒みい！　さぶっ！！
+	　クソが、こんなさっぶい夜中になんで俺様が……
+	　おおい、ジャン！　バクシー、おわったぜ！」
+
+@@soundfade{"time":500,"volume":0,"target":"ugoku1"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1458.mp3","target":"message"}
+	「だろー？」
+
+@@se{"playCount":0,"ambient":true,"id":"MaxStep1","volume":1,"file":"SE_Footstep_0026.mp3"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	歯までガチガチ鳴らしながら、凍えきったマックスが
+	俺たちの方へ、テシカガが使っているコンロの火のほ
+	うへ跳ねるように走ってくる。
+
+@@soundfade{"time":1000,"volume":0,"target":"MaxStep1"}
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_2_0_0.png","label":"マックス","voiceFile":"max_0289.mp3","target":"message"}
+	「……ああ、くそ腹減った！
+	　おい、クーリー野郎。今日の晩飯はなんだよ」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0248.mp3","target":"message"}
+	「おつかれさまでござんす。
+	　今夜は握り飯と、カレー豚汁でございますよ。
+	　じゃがいも食いのドイツおじさん」
+
+//;ニギーメシ:謎のメニュー、にぎりめし
+@@message{"faceFile":"01_fa_gian_bad1_2_2_0_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2202.mp3","target":"message"}
+	「ニギー、メシ？
+	　また言いにくい名前のメシがスイと出たぜ」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_2_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0249.mp3","target":"message"}
+	「ハハハ、すみませんニシパ。
+	　英語でぶっちゃけると、ライスボールと――
+	　カレー風味の野菜シチューってところです」
+
+@@message{"target":"message"}
+	テシカガは、この四人の中で一人だけいつもと変わら
+	ないツラと雰囲気、笑うような話し方で――
+	てきぱき、メシの準備を進め。そして、
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0250.mp3","target":"message"}
+	「みなさん、さきにこいつで手と顔をふいてください」
+
+@@se{"playCount":0,"ambient":false,"id":"towel1","volume":1,"file":"SE_Apparel_0006.mp3"}
+	テシカガは、別の鍋で煮られていた小ぶりなタオルを
+	器用に鈎でひっかけて、床屋で出るようなホカホカの
+	熱いタオルを俺とバクシーに、そして全員に配る。
+
+@@soundfade{"time":500,"volume":0,"target":"towel1"}
+@@message{"faceFile":"01_fa_gian_bad1_2_2_3_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2203.mp3","target":"message"}
+	「……チ、熱。
+	　やべえ、自分でもドン引きするぐらいタオルが汚れ
+	　ちまったぞ」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0251.mp3","target":"message"}
+	「銃を撃つと、どうしても手が汚れますからねえ。
+	　今日の食事は手づかみですので――
+	　それじゃ、よろしござんすか」
+
+@@message{"target":"message"}
+	汚れたタオルをズボンの上に広げ、俺は……
+	さっきから置き去りにされた犬みたいにうつむいてる
+	他の野郎どもに目を向ける。
+
+@@message{"faceFile":"01_fa_gian_bad1_2_3_1_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2204.mp3","target":"message"}
+	「おい。
+	　ヴァルター、リッカルド。ランドルフォ」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_3_3_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0464.mp3","target":"message"}
+	「は、はい」
+
+@@message{"faceFile":"01_fa_gian_bad1_2_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2205.mp3","target":"message"}
+	「落ち込むのも次の手を考えるのも――
+	　今は、後回しだ。
+	　まずは、食え。めしを食え、命令だ」
+
+//;現場を思い出し、はっとする
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_0_2_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0276.mp3","target":"message"}
+	「……はい、そうでした――
+	　申し訳、ありません。そうですよね……」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_0_1_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0346.mp3","target":"message"}
+	「すんません、ジャンさん……」
+
+@@se{"playCount":0,"ambient":false,"id":"towel2","volume":1,"file":"SE_Apparel_0006.mp3"}
+	ギクッとしたように動き出し、熱いタオルでもそもそ
+	手をふき出す男たち。
+	テシカガは、眼鏡の下の目を満足そうに細くし、
+
+@@soundfade{"time":500,"volume":0,"target":"towel2"}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0252.mp3","target":"message"}
+	「人間、ハラがすくとろくなこと考えませんからね。
+	　食べられるときに、食べましょう。
+	　――ジャンカルロ・ニシパ、こちらを……」
+
+// →[divan10_06utopia02:]
+@@sestop{}
+// END

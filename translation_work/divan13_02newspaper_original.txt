@@ -1,0 +1,101 @@
+//シーンID[ divan13_02newspaper ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG03_19_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_bad08.mp3"}
+@@message{"target":"message"}
+	何の前触れもなく数日間、鳴りを潜めていた
+	ギャング団ドッグ・グレイブ――
+	その襲撃は、やはり何の前触れもなしで……
+
+//;SE:遠めの、イメージ敵銃声、マシンガン　爆発
+
+@@message{"target":"message"}
+	――デイバン全体で、再び、苛烈に始められていた。
+
+//;フェードアウトの黒画面
+//;画面演出　新聞が画面にいくつもカットイン？
+//;演出SE　新聞の輪転機　ガシャシャシャシャ……
+//;↓ノベルタイプのテキスト表示
+@@se{"playCount":0,"ambient":false,"id":"sinbunsi1","volume":1,"file":"SE_A6_17469.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG03_27_02.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@soundfade{"time":1500,"volume":0,"target":"sinbunsi1"}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+//
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	デイバン・サンライズ誌　――特報！！
+
+@@message{"target":"message"}
+	ホテル・マーキュリーで地獄の釜の蓋、開く！！
+	ＮＹマフィア、ボンビエリ一家、壊滅！！
+	マフィアたちはネズミのように殺戮、現場は血の海！！
+
+@@message{"target":"message"}
+	ボスのドン・ダニーロは重傷、生きてはいるものの！
+	凄惨な“制裁”を受けたその身体は回復不可能！
+	銃創に汚れた鉄を差し込まれる、恐るべき制裁！！
+
+@@message{"target":"message"}
+	そればかりか、マフィアの恐怖の制裁！！恐怖！！
+	ドン・ダニーロは生きたまま口を切り裂かれる！！
+	その上、舌を切り取られ、現在病院で半死半生！！
+
+@@message{"target":"message"}
+	しかも！！なんという恐ろしい仕打ちか！神よ！！
+	そのドン・ダニーロの舌は細切れにされ、調理！！
+	フライパンで焼かれていたという悪魔の所業！！
+
+@@message{"target":"message"}
+	デイバン市警が現場に駆けつけたときには唯一現場で
+	生きていた犬、ドン・ダニーロの飼い犬がその舌のソ
+	テーを食っていたという悪夢そのものの恐怖の制裁！
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG10_26_01.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	デイバン市警のストレイフ警部補はこの事件について
+	箝口令を敷き、弊誌記者にも黙秘を続けている！！
+	だが弊誌局員は事情を知る某氏に直撃取材を敢行！！
+
+@@message{"target":"message"}
+	このような陰惨極まる殺し、制裁は、彼らマフィアの
+	裏切り者に対して行われる場合もありうるとのこと！
+	聡明な弊誌読者の紳士淑女ならお気づきであろう！！
+
+@@message{"target":"message"}
+	先日の、許されざる凶行！聖リタ修道院での抗争！！
+	それを仕組んだとされるボンビエリ一家に、彼らの仲
+	間である別組織のマフィアが掟の制裁を与えた――
+
+@@message{"target":"message"}
+	あるいは、デイバンをその牙にかけるギャング団、ドッ
+	グ・グレイブの犯行の可能性もある（事情通）弊誌
+	はこの事件をさらに追求する！　続報乞うご期待！
+
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;SE:新聞SE流しながら
+//;演出　フェードアウト
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[divan13_03flashback:＜P_DivanEnd_10 == ON＞]
+// →[divan14_01dream:＜P_DivanEnd_10 == OFF＞]
+@@sestop{}
+// END

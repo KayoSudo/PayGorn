@@ -1,0 +1,89 @@
+//シーンID[ divan11_03parkway ]
+
+@@sound{"volume":1,"file":"BGM_bad08.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:デイバン/郊外/幹線道路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_64_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"engine1","volume":0.3,"file":"SE_Vehicle_0034.mp3"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"faceFile":"","label":"ＮＹマフィア１","voiceFile":"","target":"message"}
+
+@@message{"faceFile":"","label":"ＮＹマフィア２","voiceFile":"","target":"message"}
+
+//;SE:クラクション
+
+@@se{"playCount":0,"ambient":false,"id":"klaxon1","volume":1,"file":"SE_Vehicle_0005.mp3"}
+
+@@message{"target":"message"}
+
+@@soundfade{"time":500,"volume":0,"target":"klaxon1"}
+@@soundfade{"time":1500,"volume":0,"target":"engine1"}
+
+//;SE:ゆっくり動く車　ブレーキ短く
+@@se{"playCount":0,"ambient":false,"id":"engine2","volume":1,"file":"SE_Vehicle_0020.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@message{"faceFile":"","label":"ＮＹマフィア２","voiceFile":"","target":"message"}
+
+@@message{"target":"message"}
+
+@@soundfade{"time":500,"volume":0,"target":"engine2"}
+
+//;SE:渋滞クラクション
+
+@@message{"target":"message"}
+
+@@message{"faceFile":"","label":"ＮＹマフィア１","voiceFile":"","target":"message"}
+
+//;SE:銃を構える　複数
+
+@@se{"playCount":0,"ambient":false,"id":"kamae1","volume":0.5,"file":"SE_Weapon_0043.mp3"}
+@@wait{"force":false,"time":180}
+@@se{"playCount":0,"ambient":false,"id":"kamaee1","volume":0.5,"file":"SE_Weapon_0043.mp3"}
+
+@@soundfade{"time":500,"volume":0,"target":"kamaee1"}
+@@soundfade{"time":500,"volume":0,"target":"kamae1"}
+
+@@message{"faceFile":"","label":"ＮＹマフィア１","voiceFile":"","target":"message"}
+
+//;SE:マシンガン乱射　ショットガンコミ
+
+@@se{"playCount":0,"ambient":false,"id":"MachineGun1","volume":0.7,"file":"SE_Weapon_0005.mp3"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@se{"playCount":0,"ambient":false,"id":"Shotgun1","volume":1,"file":"SE_Weapon_0045.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"glass1","volume":1,"file":"SE_Action_0003.mp3"}
+@@wait{"force":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"hakai1","volume":0.65,"file":"SE_A1_08143.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"gucya1","volume":1,"file":"SE_ld1_00080.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"butubutu.png"}
+@@soundfade{"time":1500,"volume":0,"target":"glass1"}
+@@soundfade{"time":1500,"volume":0,"target":"hakai1"}
+@@soundfade{"time":1500,"volume":0,"target":"gucya1"}
+
+@@image{"file":"BG03_64_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.6,"y":-14,"flipX":false,"file":"BG00_03_red_and_black.png"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"MachineGun1"}
+@@soundfade{"time":500,"volume":0,"target":"Shotgun1"}
+//;SE:車に着弾、ズタボロに連打
+
+@@message{"target":"message"}
+
+//;シーン切り替え　フェードアウト
+// →[divan11_04freightdpt:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

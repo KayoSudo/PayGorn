@@ -1,0 +1,196 @@
+//シーンID[ prison06_01AM04_woodwork_ep04_pickingtool ]
+@@layervisible{"visible":false,"id":"message"}
+@@sound{"volume":1,"file":"BGM_03.mp3"}
+//前シーンの画面を問答無用でお空にする
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png"}
+	まいったな……。
+
+@@sestop{}
+@@message{"target":"message"}
+	ちょいと様子を見に行くつもりの木工作業場。
+	普段ならスイと潜り込めるが、今日の道中は妙に動き
+	づれえ。
+
+@@message{"target":"message"}
+	看守の視界、囚人の流れ、それから環境諸々。
+	いつもなら手に取るように読めるのに……俺の調子が
+	悪いのか、何か今までとは違う状況になってんのか――。
+
+@@message{"target":"message"}
+	ゆるんだ頭をシャキっとさせるために顔でも洗おうか
+	と、何気なく手洗場にたむろしていた囚人たちを見や
+	る。
+
+@@se{"playCount":0,"ambient":false,"id":"Pri01_Step1","volume":0.8,"file":"SE_Footstep_0033b.mp3"}
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+@@message{"faceFile":"","label":"囚人１","voiceFile":"","target":"message"}
+	「よお、ラッキードッグ。景気はどうだい？」
+
+@@soundfade{"time":500,"volume":0,"target":"Pri01_Step1"}
+@@message{"target":"message"}
+	こいつは――カタギの囚人だが、イタリア系のお仲間
+	ってヤツ。
+	マジソンでもけっこう古株の、いわゆるコネ持ちだ。
+
+@@message{"target":"message"}
+	今も、俺の雑用よりも楽な仕事、いわゆるノルマも
+	なにもない、ラクな掃除仕事におさまっている男が
+	ホウキにもたれかかりながら目を細めていた。
+
+@@message{"faceFile":"01_fa_gian_1_0_7_1_3_0_0.png","label":"ジャン","voiceFile":"gian_0551.mp3","target":"message"}
+	「んー。ボチボチ、まぁまぁ、ってトコかな」
+
+@@message{"target":"message"}
+	俺が肩をすくめると、その古株の囚人は黄色い歯を
+	ニッと見せて笑い、そして……。
+	独特の目で、視線を周囲に飛ばしていた。
+
+@@message{"target":"message"}
+	……おっと、こいつ……？
+	俺も、鼻をほじるフリをしながら周囲をサッと見渡す。
+	……俺たちを見ているヒマ人の気配は、無い。
+
+@@message{"target":"message"}
+	……もしかしたら、こいつ――
+
+@@message{"faceFile":"","label":"囚人１","voiceFile":"","target":"message"}
+	「ちっと火ぃ、売ってくれねえか。
+	　マッチ切らしちまってよお、そっちはあるだろう？」
+
+@@message{"target":"message"}
+	……間違いなかった。
+	いくら余裕のある古株とはいえ、煙草一服する火を、
+	安い種火からではなくマッチで買う――
+
+@@message{"target":"message"}
+	しかも、割り勘する仲間もいないのに一人で、買う。
+	――フツーはありえないこの商売が。
+
+@@se{"playCount":0,"ambient":false,"id":"toridasu1","volume":1,"file":"SE_Apparel_0006.mp3"}
+	それが何を意味するか気づいて、俺はマッチを取り出
+	しソイツに火をつけてやる。
+
+@@soundfade{"time":500,"volume":0,"target":"toridasu1"}
+@@message{"faceFile":"","label":"囚人１","voiceFile":"","target":"message"}
+	「……ほれ、代金だ。
+	　そっちも一服やってくれや」
+
+@@message{"target":"message"}
+	その男は、ポケットからムショ煙草をひと掴み、
+	取り出すとその１本を口に咥え――
+	残りの束を、俺に握ったまま差し出してきた。
+
+@@message{"target":"message"}
+	俺は、それを握りこむようにして受け取る。
+
+@@soundfade{"volume":0.5,"time":500}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":0}
+@@message{"target":"message"}
+	……！
+
+@@message{"target":"message"}
+	……っと、やばいやばい。顔が動きそう。
+	俺はその煙草をポケットに――
+
+@@image{"file":"BG01_12_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……ハタから見れば、ムショではよくある普通の取引。
+	ありふれた経済活動のヒトコマだ。
+	俺は、ポケットから自前の煙草を１本――
+
+@@layervisible{"visible":false,"id":"message"}
+//;SE:マッチを擦る
+@@se{"playCount":0,"ambient":false,"id":"hi","volume":1,"file":"SE_A5_09267.mp3"}
+@@colorflush{"color":3288334335,"time":100,"postTime":250,"preTime":50}
+@@soundfade{"time":1000,"volume":0,"target":"hi"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"","label":"囚人１","voiceFile":"","target":"message"}
+	「おっとっと。……フー、ふい～」
+
+@@message{"faceFile":"01_fa_gian_1_0_1_5_0_0_0.png","label":"ジャン","voiceFile":"gian_0552.mp3","target":"message"}
+	「じゃあ、ご馳走になるぜ。
+	　……ンフーーー。
+	　――美味い煙草だ、最高だぜ」
+
+//;ごっそうさん:ごちそうさんの意
+@@message{"faceFile":"","label":"囚人１","voiceFile":"","target":"message"}
+	「じゃあ、確かに。
+	　……こっちもうまかったぜ、ごっそうさん」
+
+@@se{"playCount":0,"ambient":false,"id":"Pri01_Step2","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"Pri01_Step2"}
+	その囚人は、煙草をふかしながら行ってしまう。
+	俺は……煙草をふかしながら、コンクリの壁に背中を
+	あずけてグタグタしながら――
+
+@@sestop{"id":"Pri01_Step2"}
+@@se{"playCount":0,"ambient":false,"id":"te1","volume":1,"file":"SE_RBSE_0262.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"dokidoki1","volume":0.4,"file":"SE_Medical_0003_b.mp3"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	背後からの視線を遮断し、周囲をケムリの奥の目で
+	しっかり見張りながら……。
+	さっきの煙草をしまった、ポケットに手をいれる。
+
+@@soundfade{"time":500,"volume":0,"target":"te1"}
+	……有り金全部張った、バクチのカードをめくるとき
+	よりも、心臓がバクバクいってた。
+	俺の指先は、しなびたムショ煙草と――
+
+@@colorflush{"color":3238002687,"time":100,"postTime":250,"preTime":50}
+@@soundfade{"time":500,"volume":0,"target":"dokidoki1"}
+@@soundfade{"volume":1,"time":1000}
+	ビンゴ――！！
+
+@@message{"target":"message"}
+	俺の指先は、その煙草を串刺しにして貫通している、
+	煙草の中に埋められ隠された、固く尖ったピンの先端
+	を感じて――その本数も確かめ、舌がメロリ、動く。
+
+@@message{"target":"message"}
+	……上出来。
+	この細さと硬さ、少し曲げた時に手に来るバネの感触。
+	そして本数。どれをとっても上出来だった。
+
+@@params{"randomFlg":false,"parameter":{"Memo_Prison_Flag_P_Tool_02_prison06_01AM04_woodwork_ep04_pickingtool":"‐${DayPrison}${ActionPrison}木工作業場：針金を入手"},"global":false}
+@@message{"target":"message"}
+	いまの俺だったら、邪魔さえ入らなければこのムショの
+	鉄格子と鍵をみんな開けて、大手を振って外に出られる。
+	――そんな馬鹿な気分になるほど、上出来のブツだ。
+
+@@message{"target":"message"}
+	……やるな、ジュリオ。
+	あそこから上手いこと持ちだすとは。
+
+@@message{"target":"message"}
+	直にやると怪しまれるからワンバウンドさせてくる
+	あたり、わかっていらっしゃる。
+
+@@message{"target":"message"}
+	それに立場の安定した古株の囚人ほど、危ない橋は
+	渡りたがらない。そいつを動かすには、それなりの
+	代償が要ったはずだ。
+
+@@message{"target":"message"}
+	ただの殺し屋、命令で動く殺人狂ではなく……。
+	ただのお坊ちゃまでもない、ということか。
+
+@@message{"target":"message"}
+	……あのナイフ使いに、でかい借りができた。
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+	さあて。
+	――俺はまだ眩しい太陽を見上げ……。
+	その角度と腹具合で、残りの時間を計算する。
+
+@@sestop{}
+// END

@@ -1,0 +1,17 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"divan22_03church02"},"global":false}
+// ▼▼[divan22_03church02]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__divan22_03church02"}
+// ▼条件分岐
+
+//ON
+@@if{"query":[{"value":1,"name":"Flag_P_EnsureRing_01","exp":"=="}],"type":"or"}
+@@call{"id":"__divan22_03church02_a_flashback_CTRL","clearAfter":true}
+//OFF
+@@else
+@@call{"id":"__divan22_04boathouse01_CTRL","clearAfter":true}
+@@endif
+// ▽分岐
+// selectlabel{"label":"＜P_EnsureRing_01 == ON＞","call":"__divan22_03church02_a_flashback_CTRL"}
+// selectlabel{"label":"＜P_EnsureRing_01 == OFF＞","call":"__divan22_04boathouse01_CTRL"}

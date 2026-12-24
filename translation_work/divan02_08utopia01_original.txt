@@ -1,0 +1,147 @@
+//シーンID[ divan02_08utopia01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;場面切り替え
+//;背景:デイバン/ロックフォート港/倉庫街（夜）
+//;SEトラックの走る音
+@@se{"playCount":0,"ambient":true,"id":"truck","volume":0,"file":"SE_B9_17280.mp3"}
+@@soundfade{"time":1000,"volume":0.55,"target":"truck"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0144.mp3","target":"message"}
+	「おじさん、その線路沿いに進んでください」
+
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0206.mp3","target":"message"}
+	「だ……！　誰がオジサンだあ！？」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_3_0_2_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0145.mp3","target":"message"}
+	「そこ右！」
+
+//;SE:急ブレーキ　ハンドル
+@@se{"playCount":0,"ambient":false,"id":"brake","volume":1,"file":"SE_Vehicle_0017.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@soundfade{"time":500,"volume":0,"target":"brake"}
+@@image{"file":"BG03_09_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0207.mp3","target":"message"}
+	「もっと早く言えよこの野郎！」
+
+@@message{"target":"message"}
+	俺たちを乗せたトラックは、マックスの運転、そして
+	ヴァルターの道案内で深夜のロックフォート港に――
+	人影と活気の失せた港の片隅に到着する。
+
+@@message{"target":"message"}
+	……この真面目君、テンパってるだけの坊主に見えて
+	いたが意外とクールというか、切れる野郎だ。
+
+@@message{"target":"message"}
+	コイツは遠回りをしつつも尾行をまくようにルートを
+	指示していた。
+	そのせいか、トラックをつけてきた車はいない。
+
+@@message{"target":"message"}
+	そこは……ロックフォート港の南側。
+	貨物船が荷揚げに使う埠頭と、古びた倉庫がずらりと
+	並んでいる区画だった。
+
+@@message{"target":"message"}
+	横倒しになった墓石のような、巨大で黒い倉庫の影。
+	そして、打ち捨てられたコンテナの群れ。
+	その、乱雑なコンテナヤードの一角で。
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_2_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0146.mp3","target":"message"}
+	「この辺で止めてください」
+
+@@soundfade{"time":1000,"volume":0,"target":"truck"}
+//;SE:トラック停止
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"brake2","volume":1,"file":"SE_Vehicle_0016.mp3"}
+@@wait{"force":false,"time":1500}
+@@soundfade{"time":500,"volume":0,"target":"brake2"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1160.mp3","target":"message"}
+	「おーう。フンイキある場所じゃねーか」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1669.mp3","target":"message"}
+	「ヴァルター。
+	　おまえの心当たりってのは――」
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"zuri","volume":1,"file":"SE_RBSE_0264.mp3"}
+@@wait{"force":false,"time":750}
+@@soundfade{"time":500,"volume":0,"target":"zuri"}
+@@se{"playCount":0,"ambient":false,"id":"oriru","volume":0.8,"file":"SE_S181-36.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"oriru"}
+@@message{"target":"message"}
+	俺の声に、ヴァルターはトラックの荷台から降り、暗
+	闇の中で夜空よりも暗い影をそびえ立たせている倉庫
+	の群れの方へ……目を向けていた。
+
+@@message{"faceFile":"07_fa_walther_bad1_0_3_0_2_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0147.mp3","target":"message"}
+	「……たしか――……あっ、はい！
+	　あれだ。
+	　こちらです、ジャンさん」
+
+@@se{"playCount":0,"ambient":false,"id":"oriru2","volume":1,"file":"SE_LF_0013.mp3"}
+	その声に、俺たちはぞろぞろとトラックの荷台を降り、
+	バクシーも助手席からのそりと這い出す。
+	そのバクシーが、俺に小さく。
+
+@@soundfade{"time":500,"volume":0,"target":"oriru2"}
+@@image{"file":"02_st_baxy_divan_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_1_4_3_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1161.mp3","target":"message"}
+	「大丈夫か。ホイホイついていっちまってよ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1670.mp3","target":"message"}
+	「……たぶんな。
+	　あいつに、俺たちをハメるような度胸はねえ、だろ
+	　うよ――」
+
+@@image{"file":"02_st_baxy_divan_002_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_2_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1162.mp3","target":"message"}
+	「ヒャヒャヒャ。わかんねーぞう。
+	　ひとは見かけによらねえからナァ」
+
+@@image{"file":"02_st_baxy_divan_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	なぜかバクシーは愉快そうに笑うと――
+	そのあとは、爬虫類のようにビタっと無言になって周
+	囲の闇の中に、静かな警戒の目を飛ばしていた。
+
+//;SE:海、風の中　男たちの足音
+
+@@se{"playCount":0,"ambient":true,"id":"walStep","volume":1,"file":"SE_S181-36.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep","volume":1,"file":"SE_Footstep_0058.mp3"}
+@@image{"file":"BG03_09_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	ヴァルターは倉庫の並びを、ビルの３階ほどの高さに
+	ある倉庫のナンバーを目で追いながら――
+	自信無さげな猟犬のように、俺達の前を進み、そして。
+
+@@soundfade{"time":500,"volume":0,"target":"walStep"}
+@@image{"file":"07_st_walther_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"FukusuStep"}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0148.mp3","target":"message"}
+	「……ここだ――」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1671.mp3","target":"message"}
+	「この倉庫が、おまえの言うねぐら向きの場所、って
+	　やつか？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_1_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1163.mp3","target":"message"}
+	「ちっと風通しが良すぎねえか」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0149.mp3","target":"message"}
+	「いえ、ここじゃないんです。この奥――」
+
+@@sestop{}
+// →[divan02_08utopia02:]
+
+
+// END

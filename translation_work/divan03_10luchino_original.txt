@@ -1,0 +1,320 @@
+//シーンID[ divan03_10luchino ]
+
+
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@wait{"time":1000,"force":false}
+//;■ＣＲ５の実権掌握のために陰謀を巡らず役員会。
+//;役員会は脱獄した幹部たちに命令違反の罪を着せ、捕え、幽閉する。
+//;監禁中のルキーノのシーン。
+//;SE:雑踏　車渋滞　そこに消防のサイレン複数
+//;（※　６のユートピア成立シーンと同じ始まり？　同一時間軸シーンです）
+//;背景:デイバン/デイバンホテル/外観（夜）
+// ▼BG：画像コマンド
+@@image{"y":-14,"file":"BG03_14_05.png","target":"back","flipX":false}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf03_slant02_rt.png","reverse":false}
+@@sound{"file":"BGM_22.mp3","volume":1}
+	デイバンホテル。
+	１９世紀から続く由緒正しいそのホテルは、デイバン
+	でも有数の高級ホテルであり……
+
+@@message{"target":"message"}
+	デイバンのマフィア、ＣＲ：５と深い関係があること
+	は半ば公然となっていた。
+	その一室。最上階に近いフロアのスペースに……
+
+//;背景:黒
+
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+	そのフロアの入り口に、ホテルマンではない黒服の
+	男が２４時間見張りに立っている場所があった。
+	その廊下に並ぶ部屋の一室――そこに。
+
+//;SE:遠くの銃声、パトカー、消防車
+//;背景:デイバン/デイバンホテル/客室（夜、照明）
+// ▼BG：画像コマンド
+@@image{"y":-14,"file":"BG03_17_01.png","target":"back","flipX":false}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+@@se{"ambient":true,"playCount":0,"volume":0,"file":"SE_siren_A.mp3","id":"siren"}
+@@soundfade{"volume":0.15,"target":"siren","time":1000}
+@@wait{"time":2000,"force":false}
+@@se{"ambient":false,"playCount":0,"volume":0.35,"file":"SE_Weapon_0032.mp3","id":"pis"}
+@@wait{"time":500,"force":false}
+@@se{"ambient":false,"playCount":0,"volume":0.35,"file":"SE_Weapon_0032.mp3","id":"pis2"}
+@@wait{"time":750,"force":false}
+@@soundfade{"target":"pis2","volume":0}
+@@soundfade{"target":"pis","volume":0}
+@@se{"ambient":false,"playCount":0,"volume":0.2,"file":"SE_Weapon_0040.mp3","id":"ran"}
+@@soundfade{"volume":0,"target":"siren","time":3500}
+@@wait{"time":500,"force":false}
+@@message{"faceFile":"04_fa_luchino_bad1_1_5_1_1_0_0_1.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0182.mp3"}
+	「……！　くそっ、またか……。
+	　カッツォ、クソッ、くそったれ……！」
+
+@@message{"target":"message"}
+	はるか階下からの音が、この一室の窓をすり抜けて部
+	屋の中に響いていた。
+	その部屋にいた宿泊客――
+
+@@message{"target":"message"}
+	……いや、この深夜だというのにコンプレートを着た
+	ままのその男。
+	部屋が小さく見えるような、その大柄の、赤毛の男。
+
+@@soundfade{"target":"ran","volume":0}
+@@soundfade{"volume":0,"target":"siren","time":1500}
+@@message{"faceFile":"04_fa_luchino_bad1_1_5_5_1_0_0_1.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0183.mp3"}
+	「……カーヴォロ、くそ……！
+	　これじゃあ檻の中のサルと変わらんぞ……」
+
+@@message{"target":"message"}
+	ここデイバンを陰から支配するマフィア、ＣＲ：５。
+	その幹部の一人、ルキーノ・グレゴレッティは――
+	階下の市街で起こっている騒乱に苛立ち、そして。
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_5_1_1_0_0_1.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0184.mp3"}
+	「……いつまでこんな――くっ……！
+	　ファンクーロ……！」
+
+@@message{"target":"message"}
+	檻の中の猛獣のように、部屋の中を行き来する。
+	その間も、とぎれとぎれに市街の騒乱の音は続き、高
+	層の窓ガラスを貫通して響いてくる。
+
+@@message{"target":"message"}
+	どれくらい、時間が経ったか――
+	焦燥したルキーノがベッドに腰を落として頭を抱え、
+	絶望と沈黙の中に沈んでいたころ。
+
+@@soundfade{"volume":0,"target":"siren","time":500}
+//;SE:ノックの音　２回
+
+@@layervisible{"id":"message","visible":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Facilities_0016.mp3","id":"knock"}
+@@wait{"time":500,"force":false}
+@@message{"target":"message"}
+	部屋の扉から、静かなノックの音が響き……
+	ルキーノの顔と目に、ボウっと炎のような怒りと焦燥
+	が燃え上がって――それが痛罵になった。
+
+@@soundfade{"volume":0,"target":"knock","time":500}
+@@message{"faceFile":"04_fa_luchino_bad1_1_2_2_1_0_0_0.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0185.mp3"}
+	「……ッ、ち……！　くそ」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_6_0_1_0_0_0.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0186.mp3"}
+	「……勝手に入れ、くそったれども！
+	　どうせドアはそっちからしか開かんのだろうが！」
+
+//;SE:ドアがひらく
+
+@@layervisible{"id":"message","visible":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Misc_0014.mp3","id":"lock"}
+@@wait{"time":750,"force":false}
+@@soundfade{"target":"lock","volume":0}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_A6_22582.mp3","id":"door"}
+@@wait{"time":500,"force":false}
+@@message{"target":"message"}
+	ロックが外される音が響き、それに続いて室内に入っ
+	てきたのは――食事を載せたサービスワゴンと、そし
+	て。
+
+@@soundfade{"target":"door","volume":0}
+@@message{"faceFile":"","target":"message","label":"黒服１","voiceFile":""}
+	「食事です――」
+
+@@message{"target":"message"}
+	ホテルマンでも、ボーイでもない。
+	料理を運んできたのは、どう贔屓目に見てもカタギに
+	は見えない黒服の男、そして……。
+
+@@message{"target":"message"}
+	手に持っている拳銃を隠そうともしていない二人の男。
+	スーツ姿の男たちも、自分たちはマフィアだと――
+	そのスーツと、そして顔立ちが無言で物語っていた。
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_2_0_1_0_0_0.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0187.mp3"}
+	「……ふん、毎度毎度、ご苦労なこった」
+
+@@message{"target":"message"}
+	無言の銃口で、後ろに下がらされたルキーノは両手を
+	小さく上げて降参のポーズをしながら。
+	だが、その目と口調は侮蔑を隠そうともしない。
+
+//;SE:テーブルに料理を並べる
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Kitchen_0018.mp3","id":"shoki"}
+@@message{"faceFile":"04_fa_luchino_bad1_1_1_0_1_0_0_0.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0188.mp3"}
+	「まったく、何度も言わせるな。
+	　酒はいらん。持って戻れよ、バンビーノ」
+
+@@message{"faceFile":"","target":"message","label":"黒服１","voiceFile":""}
+	「そのような指示は受けておりません」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_2_2_1_0_0_0.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0189.mp3"}
+	「指示？　そうかい、そいつは悪かったな。
+	　それで？
+	　このお使いをさせてるのは誰だ？　役員会か？」
+
+@@soundfade{"target":"shoki","volume":0}
+@@message{"faceFile":"","target":"message","label":"黒服１","voiceFile":""}
+	「お答えできません」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_3_0_4_0_0_0.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0190.mp3"}
+	「どうせ俺はここに閉じ込められてエサ食わされてる
+	　だけの可哀想なブタだぜ？
+	　お前の上役の名前くらい言ってもバチは当たらんぞ」
+
+@@message{"target":"message"}
+	黒服は、もうそれ以上口をきくこともなく。
+	テーブルの上に並べた料理と、ウィスキーとグラス、
+	氷のセットをサッと確認し――ドアの前に下がる。
+
+@@message{"target":"message"}
+	そこに、また……
+
+//;SE:階下からのパトカー、消防の音
+
+@@layervisible{"id":"message","visible":false}
+@@se{"ambient":false,"playCount":0,"volume":0.3,"file":"SE_B7_12274.mp3","id":"siren2"}
+@@wait{"time":1000,"force":false}
+@@message{"target":"message"}
+	階下からの騒乱が小さな音になって窓を震わせて、ル
+	キーノの顔に、怒ったライオンのそれのような険しい
+	怒りを浮かべさせる。
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_6_3_1_0_0_1.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0191.mp3"}
+	「カッツォ……！　くそ、おい！　おまえら！
+	　いったい――デイバンはどうなってるんだ！？
+	　騒ぎのない夜のほうがめずらしいじゃあないか！」
+
+@@message{"faceFile":"","target":"message","label":"黒服１","voiceFile":""}
+	「何もお答えできません」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_6_2_1_0_0_1.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0192.mp3"}
+	「だったらおまえの上役を連れてこい！
+	　どうせ役員会の差し金だろうが、これは！？
+	　このままじゃ……デイバンは、くそ！」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_5_0_1_0_0_1.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0193.mp3"}
+	「く……！　そこを……通せ！！
+	　俺が行って、騒ぎを鎮めてくる！
+	　……放っておけるか、くそ、ストロンツォ！」
+
+@@soundfade{"volume":0,"target":"siren2","time":1500}
+@@soundfade{"time":1000,"volume":0}
+	だが――
+	ルキーノの靴が半歩前にでた、ただそれだけで。
+
+@@soundfade{"volume":0,"target":"siren2","time":500}
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"global":false,"parameter":{"StandardPlay":"=1"}}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"id":"__divan03_10luchino_MemPart","clearAfter":false}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+
+@@image{"y":-14,"file":"BG03_17_01.png","target":"back","flipX":false}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@se{"ambient":false,"playCount":0,"volume":0.7,"file":"SE_Action_0012.mp3","id":"table"}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Kitchen_0002.mp3","id":"glass"}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Kitchen_0002.mp3","id":"glass2"}
+@@screeneffect{"y":16,"type":"shake2small","time":150,"x":16}
+@@wait{"time":250,"force":false}
+@@soundfade{"target":"table","volume":0}
+@@soundfade{"target":"glass","volume":0}
+@@soundfade{"target":"glass2","volume":0}
+	そのルキーノの手が、ルームサービスの置かれたテー
+	ブルを大きなハンマーのように、打った。
+
+//;SE:テーブルぶっ叩く　食器
+@@message{"faceFile":"04_fa_luchino_bad1_1_2_2_1_0_0_1.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0196.mp3"}
+	「――だったら……！！」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_1_0_1_0_0_1.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0197.mp3"}
+	「おまえらが今から行って、あの街の騒動を鎮めてき
+	　たらどうなんだ、ええ？
+	　おまえらのノミほどの心臓に男気があるならな！」
+
+@@message{"target":"message"}
+	だが、そのルキーノの怒声にも――
+	黒服と護衛たちは、何一つ反応しないままワゴンを押
+	してドアから外に向かう。
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_6_3_1_0_0_1.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0198.mp3"}
+	「おい待てよ小僧っ子ども……！
+	　いい加減、外に連絡を取らせろ！　他の連中に――
+	　ベルナルドたちはどこにいるんだ、おい！？」
+
+@@message{"faceFile":"","target":"message","label":"黒服１","voiceFile":""}
+	「また明朝、食事をお持ちします」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_5_0_1_0_0_1.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0199.mp3"}
+	「ぐ……！
+	　ま……待て、あいつらは――」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_1_0_1_0_0_1.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0200.mp3"}
+	「ベルナルドに、イヴァンは……
+	　ジュリオのやつは無事なのか？　どこにいる！？
+	　それに、あいつ……！　あの金髪小僧は――」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_6_3_1_0_0_1.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0201.mp3"}
+	「ジャンカルロは！？　あいつは無事なのか？
+	　ラッキードッグだ、お前も聞いたことくらい……
+	　なあ、たのむ！　何か知らないのか！？」
+
+@@message{"faceFile":"","target":"message","label":"黒服１","voiceFile":""}
+	「……。――閉めろ」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_1_3_1_0_0_1.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0202.mp3"}
+	「ま、まて……！　クソッ……」
+
+@@message{"target":"message"}
+	男たちに追いすがろうとしたルキーノを、弾丸を飲ん
+	だ銃口が無言で睨みつけ、部屋の中に押し戻す。
+	こちらからの取っ手が外されたドアが閉まる寸前、
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_1_0_1_0_0_1.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0203.mp3"}
+	「……おい、バンビーノ！」
+
+@@message{"faceFile":"","target":"message","label":"黒服１","voiceFile":""}
+	「まだ、何か？」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_2_0_1_0_0_0.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0204.mp3"}
+	「もし、お前らに……
+	　そのちっぽけな心臓と同じくらいのプライドっても
+	　んがあるんなら――」
+
+@@message{"faceFile":"04_fa_luchino_bad1_1_6_2_1_0_0_0.png","target":"message","label":"ルキーノ","voiceFile":"luchino_0205.mp3"}
+	「そのピストルで空っぽの頭をぶち抜いちまえ！
+	　コーサ・ノストラの男が街の騒ぎに見て見ぬふりす
+	　るなんぞ――死んだほうがマシだっ、カッツォ！」
+
+@@message{"target":"message"}
+	その痛罵は、半ば自分に向かっているようだった。
+	そのルキーノの前で……
+
+//;SE:閉まるドア　ロック
+
+@@layervisible{"id":"message","visible":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Facilities_0013.mp3","id":"door2"}
+@@wait{"time":1500,"force":false}
+@@soundfade{"target":"door2","volume":0}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Misc_0014.mp3","id":"lock2"}
+	扉は固く閉められ、ロックされる冷たい鉄の音が響い
+	た。
+
+@@soundfade{"target":"lock2","volume":0}
+// →[divan04_01utopia01:]
+@@image{"y":-14,"file":"BG03_17_01.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@wait{"time":1000,"force":false}
+@@soundfade{"time":1500,"volume":0}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":1500,"systemAreaVisible":false}
+@@sestop{}
+@@wait{"time":2000,"force":false}
+// END

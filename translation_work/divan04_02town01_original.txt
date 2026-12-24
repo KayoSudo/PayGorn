@@ -1,0 +1,215 @@
+//シーンID[ divan04_02town01 ]
+
+@@image{"y":-14,"flipX":false,"file":"BG00_01_black.png","target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;背景:デイバン/中心街（朝）
+// ▼BG：画像コマンド
+@@image{"y":-14,"flipX":false,"file":"BG03_19_01.png","target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+//;SE:雑踏　車渋滞
+
+@@sound{"file":"BGM_bad04.mp3","volume":1}
+@@wait{"time":500,"force":false}
+@@message{"target":"message"}
+	デイバン・シティ。
+	平日のその日、交通渋滞も街路を行き交う雑踏もいつ
+	もと同じように流れる、その日の――朝。
+
+@@message{"target":"message"}
+	普段と変わらないそんな中央市街。
+	デイバンの目抜き通りである銀行通りの雑踏の中を進
+	む、ひとりの男の姿が……あった。
+
+//;SE:雑踏　ざわめき　その中を進むジャンの足音
+
+@@se{"id":"GianStep","volume":1,"file":"SE_Footstep_0027.mp3","ambient":true,"playCount":0}
+	さぁて――
+
+@@message{"target":"message"}
+	……このへんは変わらねえな。
+	街でよそのヤクザどもが幅を利かせようが、ＣＲ：５
+	が便所のスミに隠れちまったような有様だろうが――
+
+@@message{"target":"message"}
+	この街でシノギやってる金持ち連中は変わらない。
+	さすがに、ここにちょっかいを掛けに来るヤクザはそ
+	うそういない。……これも昔と変わらないな。
+
+@@message{"target":"message"}
+	歩きながら、そんなことを考えていた俺は……
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep"}
+	お目当てのものを見つけて、足を止める。
+	――実に銀行通りらしい。
+	ガラス張りの、ピカピカした電話ボックス。
+
+//;SE:ドアを開いて入る
+
+@@se{"id":"phone","volume":1,"file":"SE_Facilities_0013.mp3","ambient":false,"playCount":0}
+@@message{"target":"message"}
+	……ヴァルターの野郎の話では、この電話ボックスに
+	もＣＲ：５の、ベルナルドの網が伸びているはずだった。
+	だが今は――
+
+@@soundfade{"target":"phone","volume":0}
+//;SE:受話器を上げる　コイン一個
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@se{"id":"toru","volume":1,"file":"SE_A6_14393.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@soundfade{"target":"toru","volume":0}
+@@se{"id":"coin","volume":1,"file":"SE_A6_19528.mp3","ambient":false,"playCount":0}
+@@wait{"time":1000,"force":false}
+@@soundfade{"target":"coin","volume":0}
+	まだ生きてンなら――
+	……さっさと俺を見つけろよ、ベルナルド。
+
+@@image{"y":-14,"flipX":false,"file":"BG00_01_black.png","target":"back"}
+@@alphamask{"systemAreaVisible":false,"pattern":"amf04_cylindrical01_vrt.png","duration":500,"reverse":true}
+@@image{"y":-14,"flipX":false,"file":"BG03_19_04.png","target":"back"}
+@@image{"y":-14,"flipX":false,"file":"03_st_bernardo_suit_001.png","target":"image1"}
+@@image{"y":-14,"flipX":false,"file":"vignette_01.png","target":"EFF1"}
+@@image{"y":-14,"flipX":false,"file":"BG00_01_black.png","target":"EFF2"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//▼wasのデフォルトの命令セットはアルファ値がないためunityだと不可視状態に処理される
+//SepiaとSepia_REVには同一のマトリクスを書くこと
+@@effect{"wait":true,"motionBlur":false,"blurAlpha":0.5,"id":"UC_Sepia","loop":false,"patterns":[{"time":50,"pattern":"colorMatrix","params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]}}],"target":"allImageLayer"}
+//
+@@message{"target":"message"}
+	俺は、おキレイで無機質な電話ボックスの中で小さく
+	吐き捨てて……
+	小さく、目を閉じる。
+
+@@image{"y":-14,"flipX":false,"file":"BG00_00_white.png","target":"EFF2"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	……古い記憶。……と言っても数年前――
+	このデイバンで、カヴァッリじいさんのところの若い
+	モンになって、スミを入れられて……
+
+@@image{"y":-14,"flipX":false,"file":"eraser.png","target":"EFF2"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	そのあと。どこが気に入ったのやら、俺を直属の部下
+	にしたベルナルドの下で……
+	俺は、この町でいろんなシノギをした。
+
+@@message{"target":"message"}
+	……ベルナルドとも、色んなところに行った。
+	……あいつの仕切っている会社――
+	……あいつが帳簿を任されている、組の会社――
+
+@@message{"target":"message"}
+	……そういう会社をまわって、仕事をして。
+	……親父やカヴァッリじいさんに報告して。
+	……いっしょにめしを食ったり、飲んで笑ったり。
+
+@@message{"target":"message"}
+	――あの頃は…………
+
+@@image{"y":-14,"flipX":false,"file":"BG00_01_black.png","target":"EFF2"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"motionBlur":false,"blurAlpha":0.5,"id":"UC_ResetColor","loop":false,"patterns":[{"time":30,"pattern":"colorMatrix","params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]}}],"target":"allImageLayer"}
+@@wait{"time":500,"force":false}
+//;演出　目を開く
+
+@@image{"y":-14,"flipX":false,"file":"BG03_19_01.png","target":"back"}
+@@alphamask{"systemAreaVisible":false,"pattern":"amf04_cylindrical01_vrt.png","duration":500,"reverse":false}
+	ファンクーロ……。くそ……
+
+@@message{"target":"message"}
+	……俺は。
+	ありがたいことに、まだ鈍ってはいない記憶力を頼り
+	にそのころ回った会社の電話番号を――
+
+//;SE:ダイヤル回す
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"id":"dial","volume":1,"file":"SE_ld1_00115.mp3","ambient":false,"playCount":0}
+@@wait{"time":2000,"force":false}
+@@message{"target":"message"}
+	指先で再生して、ダイヤルを回す。
+	……俺の記憶は、数字ひとつ欠けていなかった。
+	呼び出し数度で、
+
+@@soundfade{"target":"dial","volume":0}
+//;SE:電話繋がる
+//;電話先の事務員と会話:ここは昔ながらのジャンさんで明るくにこやかに
+@@message{"voiceFile":"gian_1993.mp3","label":"ジャン","target":"message","faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png"}
+	「あー。もしもし。
+	　ピオネール鉄道運輸さん？　ああ、はい。
+	　あー、ワタクシ、その」
+
+@@message{"voiceFile":"gian_1994.mp3","label":"ジャン","target":"message","faceFile":"01_fa_gian_bad1_0_1_1_4_0_0_0_0_0.png"}
+	「――オルトラーニさんに言われて仕事してるモンで。
+	　ちょっくら連絡したいことが。
+	　担当のパパゲーノさん、いたら代わって欲し……」
+
+//;SE:ガチャン　向こうで電話切られる
+@@se{"id":"oku","volume":0.2,"file":"SE_A6_14396.mp3","ambient":false,"playCount":0}
+	繋がった電話は――
+	俺の記憶の中にあった、符牒となっている名前を出し
+	た途端にぶっつりと、何の断りもなく切られた。
+
+@@soundfade{"target":"oku","volume":0}
+//;今回のジャンさんに戻ります
+@@message{"target":"message"}
+	ホイ、まっくろけ、と。
+
+@@message{"target":"message"}
+	俺は――
+	メモ帳の紙切れに、耳に挟んでいた赤鉛筆をとって
+	そこに“ピオネール鉄道運輸”と……
+
+@@message{"target":"message"}
+	その会社の電話番号と、住所のブロックをメモ。
+	そして、その横に崩れた十字型のバツを書く。
+	この会社は……
+
+@@message{"target":"message"}
+	昔の、ベルナルドがいた頃の符牒、組織の人間にしか
+	わからない合言葉を出したら、すぐに電話を切られた。
+	つまり今、この会社の中身の連中は……
+
+@@message{"target":"message"}
+	ベルナルドが仕切っていた会社に、居た連中。
+	そいつらが元いたトップを追い出して仕切っている可
+	能性がデカい。さもなきゃ即切りはない。
+
+@@message{"target":"message"}
+	――これで、この会社は……俺たちの、エサだ。
+
+//;SE:またコイン一個　ダイヤル回す
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@se{"id":"coin2","volume":1,"file":"SE_A6_19528.mp3","ambient":false,"playCount":0}
+@@wait{"time":1000,"force":false}
+@@soundfade{"target":"coin2","volume":0}
+@@se{"id":"dial2","volume":1,"file":"SE_ld1_00115.mp3","ambient":false,"playCount":0}
+@@wait{"time":2000,"force":false}
+@@soundfade{"target":"dial2","volume":0}
+@@wait{"time":2000,"force":false}
+@@message{"voiceFile":"gian_1995.mp3","label":"ジャン","target":"message","faceFile":"01_fa_gian_bad1_0_1_5_0_0_0_0_0_0.png"}
+	「……。えー、もしもし。
+	　ビル・アンド・ボブ不動産、ですか？
+	　いつもの銀行担当の方、いらっしゃいますかねえ」
+
+@@message{"voiceFile":"gian_1996.mp3","label":"ジャン","target":"message","faceFile":"01_fa_gian_bad1_0_1_1_4_0_0_0_0_0.png"}
+	「あー、ワタクシ、ブルボン、と申します。
+	　担当の方は、たしか……パパゲーノさん――」
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"id":"oku2","volume":0.2,"file":"SE_A6_14396.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@soundfade{"target":"oku2","volume":0}
+@@image{"y":-14,"flipX":false,"file":"BG00_01_black.png","target":"back"}
+@@alphamask{"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png","duration":750,"reverse":false}
+@@sestop{}
+@@wait{"time":500,"force":false}
+//;SE:受話器が向こうで降りる　ガチャン
+//;フェードアウト
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[divan04_03bernardo01:＜P_RagGian == ON＞]
+// →[divan04_02town02:＜P_RagGian == OFF＞]
+
+// END

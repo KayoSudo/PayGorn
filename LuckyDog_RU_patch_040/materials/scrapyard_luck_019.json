@@ -1,0 +1,73 @@
+{
+  "controller": "__prison03_02PM04_scrapyard_ep01_02_CTRL",
+  "commands": [
+    {
+      "command": "params",
+      "data": {
+        "randomFlg": false,
+        "parameter": {
+          "DebugIDView": "prison03_02PM04_scrapyard_ep01_02"
+        },
+        "global": false
+      }
+    },
+    {
+      "command": "params",
+      "data": {
+        "randomFlg": false,
+        "parameter": {
+          "Flag_P_Lynch_01": "=1"
+        },
+        "global": false
+      }
+    },
+    {
+      "command": "call",
+      "data": {
+        "clearAfter": false,
+        "id": "__prison03_02PM04_scrapyard_ep01_02"
+      }
+    },
+    {
+      "command": "params",
+      "data": {
+        "randomFlg": false,
+        "parameter": {
+          "LuckyPoint": "+10"
+        },
+        "global": false
+      }
+    },
+    {
+      "command": "call",
+      "data": {
+        "clearAfter": false,
+        "id": "__LuckyProcess"
+      }
+    },
+    {
+      "command": "call",
+      "data": {
+        "clearAfter": true,
+        "id": "__prison03_03Night01_CTRL"
+      }
+    }
+  ],
+  "body_journal_events": [
+    {
+      "after_source_block": 50,
+      "command": "params",
+      "data": {
+        "randomFlg": false,
+        "parameter": {
+          "Memo_Prison_Flag_P_Lynch_01_prison03_02PM04_scrapyard_ep01_02": "‐${DayPrison}${ActionPrison}スクラップ置場：構成員への通達"
+        },
+        "global": false
+      }
+    }
+  ],
+  "flag_before_body": true,
+  "luck_request_after_body": true,
+  "helper_unchanged": true,
+  "helper_execution_not_simulated": true
+}

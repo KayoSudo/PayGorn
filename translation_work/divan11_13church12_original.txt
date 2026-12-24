@@ -1,0 +1,129 @@
+//シーンID[ divan11_13church12 ]
+
+@@sound{"volume":1,"file":"BGM_bad06.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;シーン切り替え高速
+//;ジャンさんのいた場面シーンへ
+//;背景:デイバン/ダウンタウン/教会/外観（夜）
+//;SE:遠くの銃撃戦
+//;SE:カラスたちの喚き声　警戒
+
+@@image{"file":"BG03_46_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_03_red_and_black_filter.png","flipX":false,"target":"EFF1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	爆破されたセダンとトラックは、いまだに赤黒い炎と
+	夜闇の中でも黒く膨れ上がる煙を吹き上げながら燃え、
+	周囲を不吉な光芒で揺らしていた。
+
+@@se{"playCount":0,"ambient":false,"id":"hane1","volume":0.1,"file":"SE_A5_11346.mp3"}
+@@se{"playCount":3,"ambient":false,"id":"hane2","volume":0.5,"file":"SE_RBSE_0252.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"crow1","volume":0.5,"file":"SE_A5_11345.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"crow2","volume":0.3,"file":"SE_A5_11345.mp3"}
+@@soundfade{"time":3500,"volume":0,"target":"crow1"}
+@@soundfade{"time":3500,"volume":0,"target":"crow2"}
+@@message{"target":"message"}
+	そこに――
+	その煙よりも黒く見えるカラスたちが灰と混じって
+	飛び交い、わめきたて。その合間を、
+
+@@soundfade{"time":1000,"volume":0,"target":"hane1"}
+@@soundfade{"time":1000,"volume":0,"target":"hane2"}
+@@message{"faceFile":"","label":"ボンビエリ組19","voiceFile":"","target":"message"}
+	「ファック、くそ、くそぉ！
+	　バッドドッグの野郎、どこだ……！」
+
+@@message{"target":"message"}
+	怪物のように暴れるマックスに追い散らされ、教会の
+	墓地へ逃げ込んでいた男たちが戻り、追っていた相手
+	をさがして野良犬のように駆け回っていた。
+
+@@message{"faceFile":"","label":"ボンビエリ組20","voiceFile":"","target":"message"}
+	「死体でもいいんだ、探せ！
+	　まさか、逃しちまったか……！」
+
+@@message{"faceFile":"","label":"ボンビエリ組19","voiceFile":"","target":"message"}
+	「く、くそ！　このカラスども……！
+	　何だ、夜中だってのに……ちくしょう！」
+
+@@se{"playCount":0,"ambient":false,"id":"don1","volume":1,"file":"SE_Weapon_0032.mp3"}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@wait{"force":false,"time":200}
+@@se{"playCount":0,"ambient":false,"id":"don11","volume":1,"file":"SE_Weapon_0032.mp3"}
+	マフィアたちに、カラスたちが上空から襲いかかって
+	蹴り、クチバシで刺して――
+	男たちはそのカラスを撃って罵声を吐く。
+
+@@soundfade{"time":1000,"volume":0,"target":"don11"}
+@@soundfade{"time":1000,"volume":0,"target":"don1"}
+	――そこに。
+
+//;SE:ランドルフォ、フォードのＶ８
+//;SE:ブローニングの一斉射
+@@se{"playCount":0,"ambient":false,"id":"engine1","volume":0.6,"file":"SE_Vehicle_0028.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@se{"playCount":0,"ambient":false,"id":"engine2","volume":1,"file":"SE_Vehicle_0030.mp3"}
+@@message{"faceFile":"","label":"ボンビエリ組19","voiceFile":"","target":"message"}
+	「……！？　う、うわああ！」
+
+//;SE:ブローニングの一斉射　道路跳弾
+
+@@se{"playCount":0,"ambient":false,"id":"Browning1","volume":0.6,"file":"SE_Weapon_0007.mp3"}
+@@colorflush{"color":4143972351,"time":50,"postTime":150,"preTime":100}
+@@se{"playCount":0,"ambient":false,"id":"cyodan1","volume":1,"file":"SE_Weapon_0046.mp3"}
+@@message{"target":"message"}
+	マフィアたちをブローニングから放たれたライフル
+	弾が襲い、追い散らしてその背中と足を貫いてゆく。
+	撃ち返そうとした勇敢な男は、
+
+@@soundfade{"time":500,"volume":0,"target":"cyodan1"}
+@@soundfade{"volume":0,"target":"engine1"}
+@@soundfade{"volume":0,"target":"engine2"}
+@@soundfade{"time":1500,"volume":0,"target":"Browning1"}
+//;SE:フォード急ブレーキ　ひき逃げアタック
+
+@@se{"playCount":0,"ambient":false,"id":"brake1","volume":1,"file":"SE_Vehicle_0017.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@se{"playCount":0,"ambient":false,"id":"gucya1","volume":1,"file":"SE_ld1_00080.mp3"}
+@@image{"file":"damage_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":14,"type":"shake2small","time":250,"x":14}
+@@soundfade{"time":1500,"volume":0,"target":"brake1"}
+@@soundfade{"time":1000,"volume":0,"target":"gucya1"}
+@@image{"file":"BG03_46_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_03_red_and_black_filter.png","flipX":false,"target":"EFF1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	当てる寸前、念入りにブレーキしたフォードの車体に
+	容赦なく轢かれて吹き飛ばされ、地面に転がる。
+	ランドルフォのフォードは、獲物を探すように回り、
+
+@@se{"playCount":0,"ambient":false,"id":"engine3","volume":1,"file":"SE_Vehicle_0027.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"engine3"}
+@@message{"faceFile":"10_fa_randy_bad1_0_6_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0366.mp3","target":"message"}
+	「……くそ、く……！
+	　どこだ……！？　ジャンさぁああん……！」
+
+@@message{"target":"message"}
+	ランドルフォは、カラスたちが喚き飛ぶ中を――
+	燃えるトラックの投げる光芒の周囲にフォードを
+	走らせ、緊張と疲労、興奮で血走った目を見開く。
+
+@@message{"target":"message"}
+	もう、ヤクザどもの姿はここにはなかった。
+	だが、ランドルフォはもうそんなものを探していない。
+	彼は……
+
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"10_fa_randy_bad1_0_6_2_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0367.mp3","target":"message"}
+	「ジャン、さあん！
+	　うう、ジャンさん……ジャンさあああああああん！」
+
+// →[divan11_13church13:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

@@ -1,0 +1,249 @@
+//シーンID[ divan07_03sportingdist05 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+//;■ＤＧ団に襲撃を受けた花街へ向かうイヴァンと子分。
+//;イヴァン視点
+//;背景:デイバン/花街（にぎやか）
+
+@@se{"playCount":0,"ambient":false,"id":"mercedes1","volume":0,"file":"SE_Vehicle_0030.mp3"}
+@@soundfade{"time":1500,"volume":0.25,"target":"mercedes1"}
+@@sound{"volume":1,"file":"BGM_02.mp3"}
+@@image{"file":"BG03_30_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+	デイバンの歓楽街、ネオンや電灯の明かりが洪水のよ
+	うに流れて雑踏を照らすストリート。
+	その渋滞しかけた道路を――
+
+//;SE:渋滞クラクション　メルセデスのエンジン音
+
+@@message{"target":"message"}
+	クラクションなぞ鳴らさなくても他の車が避ける、威
+	圧感満点の純白の巨体が。
+	イヴァンのメルセデスがゆっくりと、進む。
+
+@@message{"faceFile":"48_fa_alvin_0_0_0_1_1_0.png","label":"アル","voiceFile":"alvin_0017.mp3","target":"message"}
+	「クッソ渋滞してますね。降りて走りますか」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_0_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0340.mp3","target":"message"}
+	「ファック、そのほうが早かった……かもな！」
+
+@@soundfade{"time":500,"volume":0,"target":"mercedes1"}
+@@se{"playCount":0,"ambient":false,"id":"mercedes2","volume":1,"file":"SE_Vehicle_0027.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@image{"file":"BG03_30_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+	忌々しそうに吼えたイヴァンは、ハンドルとアクセル
+	を急操作し――メルセデスの巨体を、ウィンカーの点
+	滅にあわせて左折させる。
+
+@@soundfade{"time":1500,"volume":0,"target":"mercedes2"}
+	あわくって減速し、停まった車道の空隙をメルセデス
+	は見事な操縦ですり抜け……
+	その美しい車体にはそぐわない裏道へと入り込む。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+//;背景:デイバン/ダウンタウン/裏通り（夜）
+@@image{"file":"BG03_50_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf06_uni02_center.png"}
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_0_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0341.mp3","target":"message"}
+	「ここまっすぐいけば、三番街のハシに――」
+
+@@message{"faceFile":"48_fa_alvin_0_2_1_1_1_0.png","label":"アル","voiceFile":"alvin_0018.mp3","target":"message"}
+	「やっぱ兄貴、運転うめえぇぇ！」
+
+@@message{"faceFile":"","label":"イヴァンの子分","voiceFile":"","target":"message"}
+	「マジスゲーっすよ兄貴！」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_0_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0342.mp3","target":"message"}
+	「はしゃいでんじゃねえ！　くそ、クソ……」
+
+@@se{"playCount":0,"ambient":false,"id":"mercedes3","volume":0.4,"file":"SE_Vehicle_0030.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"kibako1","volume":0.7,"file":"SE_392.mp3"}
+	メルセデスは、こする寸前で裏路地をくぐり抜け、ご
+	みや打ち捨てられていた木箱を踏み砕きながら――路
+	地を抜けてゆく。
+
+@@soundfade{"volume":0,"time":1500}
+@@message{"faceFile":"06_fa_ivan_bad1_1_7_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0343.mp3","target":"message"}
+	「……ッ！　ファック！」
+
+@@soundfade{"time":500,"volume":0,"target":"mercedes3"}
+@@soundfade{"time":500,"volume":0,"target":"kibako1"}
+//;SE:急ブレーキ　ズザザと滑って停車
+@@se{"playCount":0,"ambient":false,"id":"brake1","volume":1,"file":"SE_Vehicle_0017.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"brake1"}
+@@message{"faceFile":"48_fa_alvin_0_2_1_0_1_0.png","label":"アル","voiceFile":"alvin_0019.mp3","target":"message"}
+	「うわ、わ！？　兄貴、なんで――
+	　そこ抜ければブリュワー……」
+
+@@message{"target":"message"}
+	だがイヴァンはそれに答えず、停車させたメルセデス
+	のヘッドライトを即座に消して……
+	裏路地の闇の中に、その白い巨体を潜ませる。
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_2_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0344.mp3","target":"message"}
+	「くそ……！　出遅れちまった――」
+
+@@message{"target":"message"}
+	えっ？とアルが声を漏らし……
+	身を乗り出すようにして、運転席のイヴァンが見てる
+	光景を――花街通りの小径へと、目を細めた。
+
+@@message{"target":"message"}
+	そこには……
+
+@@message{"faceFile":"48_fa_alvin_0_2_1_1_1_0.png","label":"アル","voiceFile":"alvin_0020.mp3","target":"message"}
+	「……う、うわ。あっぶね！　ポリがいやが……る。
+	　……る……う、うわっ……！？
+	　あ、ありゃ……？　兄貴ぃ……」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0345.mp3","target":"message"}
+	「……！！　ファック……クソっ、っああ……！
+	　ジャン……！　てめえら、か――」
+
+@@message{"target":"message"}
+	闇に身を潜めたメルセデスの前方には……
+
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+//;背景:デイバン/花街（夜、暗めの街灯）
+//;さっきランドルフォが襲撃したところ
+
+@@image{"file":"BG03_30_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	一台だけ急行してきたパトカーが回転灯を輝かせ、警
+	官の制服と、刑事らしいコート姿が小径を動いている
+	のが、そして…………
+
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical03_blood.png"}
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	最初は、街灯にゴミ袋が並んで吊り下げられているよ
+	うに……見えた。
+	そのゴミのような黒い影は……手足のある人間だった。
+
+@@message{"faceFile":"48_fa_alvin_0_0_1_0_1_0.png","label":"アル","voiceFile":"alvin_0021.mp3","target":"message"}
+	「こりゃ……ひでえ」
+
+@@message{"target":"message"}
+	ブリュワー通りの街灯、薄暗い明かりを投げているそ
+	の鉄柱の上には――
+	ライトの部分から下げられた縄が揺れ……
+
+@@message{"target":"message"}
+	その先には、首から吊るされた男たちの身体が。
+	ある者は首の縄に手指を絡めてもがいたまま硬直し、
+	ある者は大便を垂れ流しながら弛緩し……
+
+@@message{"target":"message"}
+	ある者はスーツ姿で。他の男たちはほとんど裸で。
+	ズラッと並んだ、何かの果実のようにぶら下げられて
+	十数人の男たちが処刑されていた。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	そして、その死の沃野の只中で――
+
+@@image{"file":"BG03_30_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;SE:カメラのフラッシュ玉　連続シャッター　ポン！　ボン！
+
+@@se{"playCount":0,"ambient":false,"id":"flash1","volume":1,"file":"SE_A6_13379.mp3"}
+@@colorflush{"color":3103784959,"time":100,"postTime":150,"preTime":50}
+@@soundfade{"time":1000,"volume":0,"target":"flash1"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"flash2","volume":1,"file":"SE_A6_13379.mp3"}
+@@colorflush{"color":3103784959,"time":100,"postTime":150,"preTime":50}
+@@wait{"force":false,"time":250}
+@@soundfade{"time":1000,"volume":0,"target":"flash2"}
+	どこかの新聞記者が、子供のようにはしゃいで駆けな
+	がらその奇妙な果実にカメラを向けていた。
+	何度も、フラッシュ玉が燃えて閃光が走る。
+
+@@message{"faceFile":"24_fa_streiff_0_1_0_2_0_0.png","label":"ストレイフ","voiceFile":"streiff_0019.mp3","target":"message"}
+	「……おい、ブン屋！　いい加減にしろ！」
+
+@@message{"faceFile":"","label":"クラーク","voiceFile":"clark_0031.mp3","target":"message"}
+	「は、ハハ！　こいつは失礼、警部補どの！
+	　でも事件の取材は我々の権利、そして責務です。
+	　ああ、現場は指一本触れてませんよ！」
+
+//;SE:フラッシュ玉
+@@se{"playCount":0,"ambient":false,"id":"flash3","volume":1,"file":"SE_A6_13379.mp3"}
+@@colorflush{"color":3137339391,"time":100,"postTime":150,"preTime":50}
+@@soundfade{"time":1500,"volume":0,"target":"flash3"}
+@@message{"faceFile":"","label":"クラーク","voiceFile":"clark_0032.mp3","target":"message"}
+	「は、ハハァ！　ヤクザどもが、いい気味だ！」
+
+@@message{"faceFile":"","label":"クラーク","voiceFile":"clark_0033.mp3","target":"message"}
+	「――歓楽街に巣食うマフィアたちに地獄の制裁！！
+	　明日の朝刊も売り切れ、いただきだあ！」
+
+@@message{"faceFile":"24_fa_streiff_0_2_1_2_0_0.png","label":"ストレイフ","voiceFile":"streiff_0020.mp3","target":"message"}
+	「……このハゲタカ野郎が。
+	　くそったれ、地獄に落ちろ」
+
+@@message{"faceFile":"","label":"警官１","voiceFile":"","target":"message"}
+	「……警部、あいつを拘束しますか？
+	　あのブン屋いつも……ドッグ・グレイブが襲撃起こ
+	　すたびに我々より先に、現場を写していやがる」
+
+@@message{"faceFile":"","label":"警官１","voiceFile":"","target":"message"}
+	「きっと何か、あの野郎――」
+
+@@message{"faceFile":"24_fa_streiff_0_0_2_2_0_0.png","label":"ストレイフ","voiceFile":"streiff_0021.mp3","target":"message"}
+	「わかってる。
+	　……泳がせておけ。今は、まだだ……」
+
+//;イヴァン視点
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	新聞記者と、警官たち。
+	死体に群がるハエよりも早いその男たちを見……
+	メルセデスの中で、イヴァンがハンドルを殴る。
+
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"global":false,"parameter":{"StandardPlay":"=1"}}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__divan07_03sportingdist05_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"mercedes4","volume":0.5,"file":"SE_Vehicle_0020.mp3"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	イヴァンはヘッドライトを消したまま、メルセデスの
+	白い巨体を、ゆっくりと後退させてゆく。
+
+@@soundfade{"time":1500,"volume":0,"target":"mercedes4"}
+@@message{"faceFile":"06_fa_ivan_bad1_1_3_2_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0349.mp3","target":"message"}
+	「ジャン、てめえは――
+	　……ファック、逃さねえ……！
+	　きっちり俺が落とし前つけてやるぜ……！」
+
+//;SE:メルセデスのエンジン音　小さくなてゆく
+//;フェードアウト
+//;ランドルフォの襲撃シーン　ここまで
+//;シーン切り替え
+// →[divan07_04boi:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

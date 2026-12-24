@@ -1,0 +1,393 @@
+//シーンID[ divan11_13church11 ]
+
+
+@@sound{"volume":1,"file":"BGM_bad06.mp3"}
+@@image{"file":"BG03_46_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;SE:接近してくるフォードＶ８・ランドルフォ専用
+//;SE:急ブレーキから旋回、うなるエンジン
+
+@@se{"playCount":0,"ambient":false,"id":"brake1","volume":0.6,"file":"SE_Vehicle_0017.mp3"}
+@@wait{"force":false,"time":250}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@se{"playCount":0,"ambient":false,"id":"engine1","volume":0.6,"file":"SE_Vehicle_0027.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"brake1"}
+	だが、マフィアたちの目に、耳に。
+	――全く予想していなかった方向から。
+	燃える車の残骸の向こうから、
+
+@@soundfade{"time":1000,"volume":0,"target":"fire1"}
+//;SE:接近してくるフォードＶ８・ランドルフォ専用
+
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf05_circle02.png"}
+	大型車のヘッドライトの閃光、そして。
+	地響き、衝撃波のように吠えるエンジンの轟音が凄ま
+	じい速度で迫ってきていた。
+
+@@image{"file":"BG03_45_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@message{"faceFile":"","label":"ボンビエリ組12","voiceFile":"","target":"message"}
+	「……ッ！？　ポリ公か！？」
+
+//;サイレンが鳴ってないからパトカーじゃないと推測
+@@message{"faceFile":"","label":"ボンビエリ組13","voiceFile":"","target":"message"}
+	「い、いや、サイレンが――まさ……」
+
+@@soundfade{"time":1000,"volume":0,"target":"engine1"}
+//;演出SE　ヘッドライトの閃光の中、射撃の炎
+//;SE:ブローニング、ＢＡＲの機関銃一斉射（軍用ライフル）
+//;SE:着弾
+@@se{"playCount":0,"ambient":false,"id":"Browning1","volume":0.5,"file":"SE_Weapon_0007.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@se{"playCount":0,"ambient":false,"id":"bomb1","volume":1,"file":"SE_RBSE_0207.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"moonmask_inv.png"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"moonmask_inv.png"}
+@@soundfade{"time":1000,"volume":0,"target":"Browning1"}
+@@message{"faceFile":"","label":"ボンビエリ組12","voiceFile":"","target":"message"}
+	「ブッ、あ……！」
+
+@@soundfade{"time":1000,"volume":0,"target":"bomb1"}
+@@image{"file":"BG03_46_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	そのエンジンの轟音に、軍用マシンガンが吠える時の
+	甲高い銃声が重なって――
+	男たちの数人が、鎌で払われた草のように倒れる。
+
+@@message{"faceFile":"","label":"ボンビエリ組14","voiceFile":"","target":"message"}
+	「ひ、ひいッ！？」
+
+@@message{"faceFile":"","label":"ボンビエリ組15","voiceFile":"","target":"message"}
+	「ドッグ・グレイブだあああ……！！」
+
+@@message{"target":"message"}
+	恐慌におちいったマフィアたち、その男たちの群れを
+	突き割るようにして――
+	大型のフォードが減速もせずに突っ込んでくる。
+
+@@message{"target":"message"}
+	運転席から突き出されていた大型の軍用マシンガンが
+	ライフル弾を闇の中に撒き散らし、その恐ろしい威力
+	の弾丸は１発で、運の悪い男たち数人を貫いてゆく。
+
+//;SE:フォードＶ８エンジン、間近でうなる
+
+@@se{"playCount":0,"ambient":false,"id":"engine2","volume":0.85,"file":"SE_Vehicle_0028.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@se{"playCount":0,"ambient":false,"id":"gucya1","volume":1,"file":"SE_ld1_00080.mp3"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@soundfade{"time":1000,"volume":0,"target":"gucya1"}
+@@message{"target":"message"}
+	そのフォードは――
+	新型のＶ８エンジンを搭載したセダンは、マフィア
+	たちの死骸をひき潰しながら疾走、そして。
+
+//;ランドルフォ登場
+@@message{"faceFile":"10_fa_randy_bad1_0_6_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0364.mp3","target":"message"}
+	「……ジャン、さああああん！！」
+
+@@soundfade{"time":1000,"volume":0,"target":"engine2"}
+//;SE:バシュー！　発煙筒が燃える
+
+@@se{"playCount":0,"ambient":false,"id":"singodan1","volume":0.65,"file":"SE_Toy_0040.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"frame.png"}
+@@soundfade{"time":750,"volume":0,"target":"singodan1"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+	疾走してゆくそのフォードの後部座席、半開きの窓か
+	ら、閃光と真っ白な煙を吐いている筒が何本も投げ落
+	とされ――
+
+//;SE:フォードＶ８、エンジンブレーキ
+//;画面演出　発煙筒の煙がうっすら
+@@se{"playCount":0,"ambient":false,"id":"brake2","volume":1,"file":"SE_Vehicle_0017.mp3"}
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF2"}
+@@image{"file":"smoke.png","y":-14,"flipX":false,"target":"EFF3"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF4"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"","label":"ボンビエリ組15","voiceFile":"","target":"message"}
+	「ゲホ……！　ぐへっ！　何だこの煙……」
+
+@@soundfade{"time":1000,"volume":0,"target":"brake2"}
+@@message{"faceFile":"","label":"ボンビエリ組14","voiceFile":"","target":"message"}
+	「クソがァ！　撃て、撃て！！」
+
+@@message{"faceFile":"","label":"ボンビエリ組15","voiceFile":"","target":"message"}
+	「犬野郎の、ジャンカルロの仲間だ！
+	　ぶっ殺せ！！」
+
+@@se{"playCount":0,"ambient":false,"id":"engine3","volume":1,"file":"SE_Vehicle_0029.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"engine3"}
+	そこに、フォードのクラクションと、運転している男
+	の狂ったような哄笑、怒声が重なった。
+
+//;ランディ、オトリになる
+@@message{"faceFile":"10_fa_randy_bad1_0_1_1_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0365.mp3","target":"message"}
+	「ハ！！　ハハァ、ハアーアァ！
+	　――マヌケども！　どこ撃っていやがる！！
+	　……行けえ！　テシカガやっちまえ！」
+
+@@se{"playCount":0,"ambient":false,"id":"engine4","volume":0.6,"file":"SE_Vehicle_0030.mp3"}
+//;SE:銃声、多人数
+
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":0.7,"file":"SE_Weapon_0034.mp3"}
+@@colorflush{"color":3858759679,"time":50,"postTime":50,"preTime":50}
+@@message{"target":"message"}
+	数発の銃弾が、フォードの黒いボディに穴を穿った。
+	その車体の、後部座席のドアが――
+	何の前触れもなく開き、そして。
+
+@@soundfade{"time":1500,"volume":0,"target":"Pistol1"}
+//;SE:車のドア、開く　～開きっぱなし
+//;SE:飛び出す
+
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_Vehicle_0021.mp3"}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@se{"playCount":0,"ambient":false,"id":"tobidasu1","volume":1,"file":"SE_LF_0013.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":150,"pattern":"amf02_horizontal02_blow.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@soundfade{"time":1500,"volume":0,"target":"door1"}
+@@soundfade{"time":1500,"volume":0,"target":"engine4"}
+	その開いたドアから、何かが――
+	黒い、布の固まりのようなものが音もなく転がり、そ
+	れは地面のアスファルトに落ちて、跳ね。
+
+@@soundfade{"time":500,"volume":0,"target":"tobidasu1"}
+//;SE:ズザー
+
+@@se{"playCount":0,"ambient":false,"id":"zuza1","volume":1,"file":"SE_B3_13451.mp3"}
+@@image{"file":"BG03_45_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"smoke.png","y":-14,"flipX":false,"target":"EFF2"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+	暗闇の中に漂う白煙、その下に。
+	それは――黒いコートに身を包んだ、人間だった。
+	帽子と、コートで身体を包み隠した小柄な、男。
+
+@@soundfade{"time":500,"volume":0,"target":"zuza1"}
+@@se{"playCount":0,"ambient":false,"id":"engine5","volume":1,"file":"SE_Vehicle_0027.mp3"}
+	その男を落としたフォードは、そのまま再び加速して
+	……
+	ボンビエリ一家の車が蝟集している方へ突進する。
+
+@@soundfade{"time":1500,"volume":0,"target":"engine5"}
+@@message{"label":"ボンビエリ組14","target":"message"}
+	「く……クソッ、あいつを止めろ！」
+
+@@message{"faceFile":"","label":"ボンビエリ組15","voiceFile":"","target":"message"}
+	「ま、まて！　この野郎……」
+
+//;テシカガ登場
+//;↓呼吸整え、静かに吐く
+@@image{"file":"BG03_45_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"smoke.png","y":-14,"flipX":false,"target":"EFF2"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0279.mp3","target":"message"}
+	「――フ…………」
+
+@@message{"target":"message"}
+	目と喉を焼く、刺激臭混じりのその白煙の下。
+	何かの獣のように、身を低くし、アスファルトの上に
+	かがむその男の姿に――
+
+@@message{"faceFile":"","label":"ボンビエリ組14","voiceFile":"","target":"message"}
+	「な、な……なんだ、てめ……！？」
+
+@@message{"faceFile":"","label":"ボンビエリ組15","voiceFile":"","target":"message"}
+	「グークかこの野郎！　ふざけやがって！」
+
+@@se{"playCount":0,"ambient":false,"id":"kamae1","volume":0.5,"file":"SE_Weapon_0043.mp3"}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"kamaee1","volume":0.5,"file":"SE_Weapon_0043.mp3"}
+	マフィアたちの罵声と、銃口が向いた。
+	だが――その黒尽くめの男は。
+	丸い眼鏡の下の細い目を、スっと動かし。
+
+@@soundfade{"time":500,"volume":0,"target":"kamaee1"}
+@@soundfade{"time":500,"volume":0,"target":"kamae1"}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_2_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0280.mp3","target":"message"}
+	「……よん、ごぉ……ロク、たくさん。
+	　なるほど――
+	　たくさんいますねえ、クズのチンピラどもが」
+
+//;必殺仕事人ここから
+
+@@image{"file":"09_st_teshikaga_001.png","y":-14,"flipX":false,"target":"image2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	笑うように、その男は言って……ゆるり、身を起こす。
+
+@@se{"playCount":0,"ambient":false,"id":"te1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"te1"}
+	テシカガの手が、括られていた古びた電話帳と古雑誌
+	にゆっくりと、伸びた。そして……
+	その手指は、いつもの刃だけの包丁とは違う場所を。
+
+@@message{"target":"message"}
+	アメリカの男たちには読めない、絵のような文字、
+	真っ黒に大きく“改造”と印刷された雑誌――
+	その合間から下がっている鮮やかな色の紐に触れ、
+
+//;SE:シュルリ……　紙の間から刃、すべる
+
+@@se{"playCount":0,"ambient":false,"id":"syuru1","volume":1,"file":"SE_RBSE_0262.mp3"}
+	それを――雑誌の合間に、栞のように隠されていた
+	その刃を――１フィートほどの長さの刃を。
+	握りのない、刀身だけの短刀を抜き放っていた。
+
+@@soundfade{"time":500,"volume":0,"target":"syuru1"}
+//;画面演出？　刃、ぎらり
+@@se{"playCount":0,"ambient":false,"id":"ha1","volume":0.45,"file":"SE_Weapon_0020.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"cut.png"}
+@@image{"file":"BG03_45_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"smoke.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"09_st_teshikaga_001.png","y":-14,"flipX":false,"target":"image2"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"smoke.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@image{"file":"eraser.png","flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"","label":"ボンビエリ組14","voiceFile":"","target":"message"}
+	「あ……？　ナイフ？」
+
+@@soundfade{"time":500,"volume":0,"target":"ha1"}
+@@message{"target":"message"}
+	その片刃の短刀、握りの中心にあいた目釘孔から
+	鮮やかな色の紐を垂らした、その刃は……
+	アメリカのマフィアたちが見たことのない、ナイフ。
+
+@@message{"target":"message"}
+	皇國興廃在此一戰
+
+@@message{"target":"message"}
+	刀身に、漢字の刻まれたその短刀。
+	それは――遠く、大陸の反対側から太平洋で隔てられ
+	た彼方、日本のカタナだった。
+
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"","label":"ボンビエリ組15","voiceFile":"","target":"message"}
+	「ふざけやがって！！
+	　ナイフで俺らとやる気かよ！？　ケッ！」
+
+//;SE:銃を構える　複数
+
+@@se{"playCount":0,"ambient":false,"id":"kamae2","volume":0.5,"file":"SE_Weapon_0043.mp3"}
+@@wait{"force":false,"time":200}
+@@se{"playCount":0,"ambient":false,"id":"kamaee2","volume":0.5,"file":"SE_Weapon_0043.mp3"}
+	いくつもの銃口が、罵声とともにテシカガを捉えた。
+	だが、テシカガは微動だにせず――
+	抜き放った刃を、その中心を手のひらに握り。
+
+@@soundfade{"time":500,"volume":0,"target":"kamaee2"}
+@@soundfade{"time":500,"volume":0,"target":"kamae2"}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_2_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0281.mp3","target":"message"}
+	「――ねえ、知ってる？」
+
+@@message{"faceFile":"","label":"ボンビエリ組16","voiceFile":"","target":"message"}
+	「な……！？　この乞食野郎、なにを……」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0282.mp3","target":"message"}
+	「あの世も、地獄も、あるんだよ」
+
+@@message{"faceFile":"","label":"ボンビエリ組14","voiceFile":"","target":"message"}
+	「……ッ！　ワケの分からねえことを！
+	　死ねや！」
+
+@@message{"target":"message"}
+	マフィアたちが、テシカガに向け引き金を引いた。
+	手が届くほどの至近距離。
+	テシカガの身体に、無数の銃弾が――
+
+//;SE:テシカガのダッシュ
+//;SE:銃声、至近距離で撃ちまくり
+//;SE:跳弾たくさん　アスファルト
+
+@@se{"playCount":0,"ambient":false,"id":"dash1","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"Pistol2","volume":1,"file":"SE_Weapon_0034.mp3"}
+@@wait{"force":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"cyodan1","volume":1,"file":"SE_Weapon_0046.mp3"}
+@@wait{"force":false,"time":250}
+@@image{"file":"BG03_45_05.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"smoke.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"cyodan2","volume":1,"file":"SE_Weapon_0047.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"cyodanx1","volume":1,"file":"SE_Weapon_0046.mp3"}
+	――アスファルトを、銃弾の雨が削って飛び散った。
+	そこにいたはずの、黒い影は。
+	銃弾と、目を刺す銃火の下を飛んで――そして。
+
+@@soundfade{"time":500,"volume":0,"target":"dash1"}
+@@soundfade{"time":1500,"volume":0,"target":"Pistol2"}
+@@soundfade{"time":500,"volume":0,"target":"cyodanx1"}
+@@soundfade{"time":500,"volume":0,"target":"cyodan1"}
+@@soundfade{"time":500,"volume":0,"target":"cyodan2"}
+@@message{"faceFile":"","label":"ボンビエリ組14","voiceFile":"","target":"message"}
+	「……ぅ！？　な、な！？」
+
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__divan11_13church11_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	――ほんの、数秒。ふた呼吸ほどの間に……
+
+@@message{"target":"message"}
+	この場に駆けつけたマフィアたちの大半が、死体に、
+	もう絶対助からない致命傷の苦悶に呻くだけの有様
+	にされてしまって、いた。
+
+@@message{"target":"message"}
+	そして、その死のロードローラーのような男の姿は、
+	彼が撒き散らした目を刺す白煙と闇の中にまぎれ――
+	生き残ったマフィアたちは、見えない死に恐怖する。
+
+@@message{"faceFile":"","label":"ボンビエリ組17","voiceFile":"","target":"message"}
+	「た……たす、たすけ……えええ……！！」
+
+@@message{"target":"message"}
+	一人のヤクザ者が、恥も外聞もなく仲間たちのいる方
+	へ、車を停めてある方に転げるようにして走る。
+	闇の中に充満する、死と、煙幕のとばりの中……
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_1_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0283.mp3","target":"message"}
+	「……ニシパ、どこにいるんです、か……？」
+
+@@message{"target":"message"}
+	返り血で顔を汚したテシカガが、低くうめいていた。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+// →[divan11_13church12:]
+@@sestop{}
+// END

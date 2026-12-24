@@ -1,0 +1,178 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad08.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽bad_ev057
+@@se{"playCount":0,"ambient":false,"id":"pishi1","volume":1,"file":"SE_Weapon_0050_basin_only.mp3"}
+@@image{"file":"bad_ev057_divan05_05doppio02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;SE:傘でぶん殴る　ムチっぽい　ビシッ！
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"faceFile":"","label":"シカゴマフィア40","voiceFile":"","target":"message"}
+	「うっ、うわ！？　ああッ！！」
+
+@@soundfade{"time":500,"volume":0,"target":"pishi1"}
+	リッカルドがいつも持っている、頑丈な傘が、
+	折りたたまれたステッキのような傘が逆手に
+	持たれ――弧を描いて振られたそれは、
+
+@@message{"target":"message"}
+	傘の握りの湾曲が、そのヤクザの足首を襲っていた。
+	その男は、傘の柄で足を引っ掛けられ、体勢を崩され。
+	そのまま、尻もちつくように倒されて。
+
+@@message{"faceFile":"","label":"シカゴマフィア40","voiceFile":"","target":"message"}
+	「ゲッ、ぐが……！」
+
+//;SE:スコップ殴り
+
+@@se{"playCount":0,"ambient":false,"id":"gatsun2","volume":1,"file":"SE_Action_0007.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"goki2","volume":1,"file":"SE_ld1_00261.mp3"}
+@@colorflush{"color":3422552063,"time":100,"postTime":150,"preTime":50}
+@@message{"target":"message"}
+	その顔面を、スコップの刃先が深々とえぐった。
+	――リッカルドは、振るった軍用スコップを男の顔面
+	から引き抜いて……
+
+@@soundfade{"time":500,"volume":0,"target":"gatsun2"}
+@@soundfade{"time":500,"volume":0,"target":"goki2"}
+//08_fa_riccardo_bad1_0_2_2_1_0_0_0_0.png
+@@message{"label":"リッカルド","voiceFile":"riccardo_0212.mp3","target":"message"}
+	「……殺せ――」
+
+@@message{"target":"message"}
+	火炎に焦がされる恐怖、そして襲ってくる、死。
+	その中で完全に、不意を突かれて――凍りついたよう
+	にその巨体を見る、血走った目のマフィアたち。
+
+@@message{"faceFile":"","label":"シカゴマフィア39","voiceFile":"","target":"message"}
+	「ヒッ、ひ……！？」
+
+//;SE:走る男たち
+
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@soundfade{"time":2000,"volume":0,"target":"FukusuStep1"}
+	そこに、リッカルドに率いられて突入してきた影たち、
+	ピストルや銃剣で武装した元兵士たちが、爆風のよ
+	うに走り、広がって――マフィアたちに襲いかかった。
+
+//;SE:ピストル発射　混戦　怒声と悲鳴
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":1,"file":"SE_Weapon_0034.mp3"}
+@@colorflush{"color":3372220415,"time":100,"postTime":150,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"Pistol2","volume":1,"file":"SE_Weapon_0033.mp3"}
+@@message{"faceFile":"","label":"シカゴマフィア39","voiceFile":"","target":"message"}
+	「や、やろお……！　く……！！」
+
+@@message{"faceFile":"","label":"シカゴマフィア41","voiceFile":"","target":"message"}
+	「あ、うあ！　や、やめ……！！」
+
+@@soundfade{"time":1500,"volume":0,"target":"Pistol1"}
+@@se{"playCount":0,"ambient":false,"id":"Pistol3","volume":1,"file":"SE_Weapon_0034.mp3"}
+@@colorflush{"color":3422552063,"time":100,"postTime":150,"preTime":50}
+@@message{"target":"message"}
+	マフィアたちも撃ち返すが、煙が充満したこの混戦の
+	中ではどの影が敵で、どれが仲間なのかもわからなかった。
+	怒声と悲鳴、そして肉と骨が引き裂かれる音……
+
+@@soundfade{"volume":0,"target":"Pistol2"}
+@@message{"faceFile":"","label":"シカゴマフィア39","voiceFile":"","target":"message"}
+	「く、くそ！　こいつら――
+	　白いベルト……！　白いものを身体に縛ってる！
+	　撃て、う……！　ぎゃ！アアア！」
+
+@@soundfade{"time":1500,"volume":0,"target":"Pistol3"}
+	突入してきたリッカルドたちの部隊が、同士討ちを避
+	けるための目印をしているのにようやく気づいた男は、
+	それを叫んだのと同時に腹を銃剣で貫かれる。
+
+@@message{"target":"message"}
+	銃声と、罵声と、悲鳴がこの惨劇の中で響き……
+	銃剣から逃れて店の外に駆け出したマフィアたちは、
+	そこで待ち構えていた銃弾で引き裂かれてゆく。
+
+@@image{"file":"BG03_29_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"08_st_riccardo_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"faceFile":"","label":"シカゴマフィア42","voiceFile":"","target":"message"}
+	「クソがあ！　死にゃあがれ！！」
+
+//;SE:ナイフの風切り
+@@se{"playCount":0,"ambient":false,"id":"knife1","volume":1,"file":"SE_A1_07141.mp3"}
+@@colorflush{"color":3405774847,"time":100,"postTime":150,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"yokeru1","volume":1,"file":"SE_LF_0014.mp3"}
+@@image{"file":"BG03_29_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal03_blow.png"}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_2_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0213.mp3","target":"message"}
+	「……フ――」
+
+@@soundfade{"time":500,"volume":0,"target":"knife1"}
+@@soundfade{"time":500,"volume":0,"target":"yokeru1"}
+	マフィアの一人、ナイフ使いに覚えのある男が
+	腹を狙って、鋭い突きを作り出す。
+	リッカルドは、身を翻してそれを避け――
+
+//;SE:傘を振る
+@@se{"playCount":0,"ambient":false,"id":"furu1","volume":1,"file":"SE_A1_07140.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"knife_R_a.png"}
+@@image{"file":"BG03_29_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"","label":"シカゴマフィア42","voiceFile":"","target":"message"}
+	「う、うわ！？　……ギ！」
+
+@@soundfade{"time":500,"volume":0,"target":"furu1"}
+	その攻撃でガラ空きになっていたナイフ使いの足を、
+	足首を傘の柄で引っ掛けて――
+	そのまま、男の身体をぐるんと宙返りさせる。
+
+//;SE:頭から床に落下　グシャ！
+
+@@image{"file":"bad_ev057_divan05_05doppio02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"gatsun3","volume":1,"file":"SE_Action_0007.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"goki3","volume":1,"file":"SE_ld1_00261.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+	男は、後頭部から床に叩きつけられ……
+	殺虫剤をかけられた虫のようになって、痙攣する。
+	リッカルドはそいつの首を踏んでとどめを刺し、
+
+@@soundfade{"time":500,"volume":0,"target":"gatsun3"}
+@@soundfade{"time":500,"volume":0,"target":"goki3"}
+//;SE:傘を振る
+
+@@se{"playCount":0,"ambient":false,"id":"furu2","volume":1,"file":"SE_A1_07140.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"knife_L_a.png"}
+@@image{"file":"bad_ev057_divan05_05doppio02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	他のヤクザの喉をかききっていた元兵士、その背後に
+	銃を向けていたヤクザの首を傘で強打――
+	よろめいたその男の背骨をスコップで叩き割る。
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

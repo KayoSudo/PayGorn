@@ -1,0 +1,227 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@sound{"volume":1,"file":"BGM_bad22.mp3"}
+@@image{"file":"BG02_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad22.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽
+//;bad_ev029
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"bad_ev029_rockwell03_01intro02_01.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":2500,"pattern":"kaiten.png"}
+	……。ロックウェル…………
+
+@@message{"target":"message"}
+	地獄のサタンのケツの下よりも、最悪の場所の名前、
+	それを俺は思い出して――
+	再び、口の中に歯が焼けたような苦味、吐き気が。
+
+@@message{"label":"ジャン","voiceFile":"gian_0801.mp3","target":"message"}
+	「……ぅ、うぇええ……！　え、ぇ……！
+	　……くそ、カッツォ……！
+	　おれは……お……俺……ぁ、ああ……」
+
+@@se{"playCount":0,"ambient":false,"id":"gero","volume":1,"file":"SE_RBSE_1320.mp3"}
+@@image{"file":"bad_ev029_rockwell03_01intro02_02.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	あのまま、目が醒めなかったらどれほどよかったか……
+	あのまま、死んでいたほうがどれほど楽だったか……
+	あのまま、死体になって虫のエサになっていれば……！
+
+@@soundfade{"time":500,"volume":0,"target":"gero"}
+	く……カッツオ、ぐ……！　チクショウ……
+
+@@message{"target":"message"}
+	俺は、敵対するクソッタレギャングの、捕虜だ――
+
+@@message{"target":"message"}
+	しかも――
+	俺は、自分の組織、ＣＲ：５からの司令に失敗した、
+	味方全てから見捨てられ、裏切られた虫けらだ……。
+
+@@message{"target":"message"}
+	……誰も、俺を助けてはくれない。
+	……誰も、俺を必要とはしていない。
+	……それどころか、邪魔で消えて欲しがっているはず。
+
+@@message{"target":"message"}
+	そんな俺が、ここでどんな目に遭うか――
+
+@@message{"target":"message"}
+	指を１本ずつ切り落として脅迫の手紙につける、など
+	というお伽話めいた脅迫すら……
+	今の俺には、与えられないかもしれない……
+
+@@message{"target":"message"}
+	……俺は、どうなる………………。
+
+@@message{"target":"message"}
+	カーヴォロ、くそ……！
+
+@@message{"target":"message"}
+	――くそ……っ？
+
+@@message{"target":"message"}
+	……こんな有様でも、体力が回復して、いた。
+	身体の痛みが蘇ってくるのと同時に、俺はひどい傷が
+	ふたたび血をにじませて痛んでいるのに、気づき……。
+
+@@message{"target":"message"}
+	……なんだ……？
+	そして――違和感。
+	俺の、左の胸……鎖骨のあたりにある傷――
+
+@@message{"target":"message"}
+	そこには、薄汚れているが包帯と、消毒の石炭酸の臭
+	いがするガーゼ代わりのボロ布が当ててあった。
+	そこは……。――そう、だ…………！
+
+@@layervisible{"visible":false,"id":"message"}
+// 現在の背景を飛ばす
+@@effect{"wait":true,"patterns":[{"pattern":"colorMatrix","easeType":"easeOut","time":250,"params":{"matrix":[1,0,0,0,255,0,1,0,0,255,0,0,1,0,255,0,0,0,1,0]},"ease":"Circular"}],"id":"UC_1_WhiteOut","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+// 白で隠して背景を切り替え
+@@image{"file":"bad_ev025_rockwell01_02baksi04.png","y":-14,"flipX":false,"target":"image2"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+// 次の背景を飛ばす
+@@effect{"wait":true,"patterns":[{"pattern":"colorMatrix","easeType":"easeInOut","time":250,"params":{"matrix":[1,0,0,0,255,0,1,0,0,255,0,0,1,0,255,0,0,0,1,0]},"ease":"Circular"}],"id":"UC_2_WhiteOut","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image2"}
+// 白を除去
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+// 背景の色を戻す
+@@effect{"wait":true,"patterns":[{"pattern":"colorMatrix","easeType":"easeIn","time":750,"params":{"matrix":[1,0,0,0,255,0,1,0,0,255,0,0,1,0,255,0,0,0,1,0],"reverse":true},"ease":"Circular"}],"id":"UC_3_WhiteRevese","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image2"}
+@@effect{"wait":false,"patterns":[{"time":750,"params":{"matrix":[1.5,0,0,0,0,0,1.5,0,0,0,0,0,1.5,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"time":750,"params":{"matrix":[1.5,0,0,0,0,0,1.5,0,0,0,0,0,1.5,0,0,0,0,0,1,0],"reverse":true},"pattern":"colorMatrix"},{"time":750,"params":{"matrix":[0.75,0,0,0,0,0,0.75,0,0,0,0,0,0.75,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"time":750,"params":{"matrix":[0.75,0,0,0,0,0,0.75,0,0,0,0,0,0.75,0,0,0,0,0,1,0],"reverse":true},"pattern":"colorMatrix"}],"id":"UC_BrightnessUpDown","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"image2"}
+	――あのキチガイに食いちぎられた傷……！！
+
+@@layervisible{"visible":false,"id":"message"}
+@@effectcommand{"command":"commandStop","id":"UC_BrightnessUpDown"}
+// 現在の背景を飛ばす
+@@effect{"wait":true,"patterns":[{"pattern":"colorMatrix","easeType":"easeOut","time":500,"params":{"matrix":[1,0,0,0,255,0,1,0,0,255,0,0,1,0,255,0,0,0,1,0]},"ease":"Circular"}],"id":"UC_4_WhiteOut","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image3"}
+// 白で隠して背景を切り替え
+@@image{"file":"bad_ev029_rockwell03_01intro02_03.png","y":-14,"flipX":false,"target":"image3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+// 次の背景を飛ばす
+@@effect{"wait":true,"patterns":[{"pattern":"colorMatrix","easeType":"easeInOut","time":250,"params":{"matrix":[1,0,0,0,255,0,1,0,0,255,0,0,1,0,255,0,0,0,1,0]},"ease":"Circular"}],"id":"UC_5_WhiteOut","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image3"}
+// 白を除去
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+// 背景の色を戻す
+@@effect{"wait":true,"patterns":[{"pattern":"colorMatrix","easeType":"easeIn","time":750,"params":{"matrix":[1,0,0,0,255,0,1,0,0,255,0,0,1,0,255,0,0,0,1,0],"reverse":true},"ease":"Circular"}],"id":"UC_6_WhiteRevese","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image3"}
+	……なのに、なんで……手当てが、されている……？
+	同時に、さまざまの違和感に気づく。
+	俺の身体は、一度、血を拭かれて洗われている……？
+
+@@message{"target":"message"}
+	……あのときレイプされて、飛び散った血も――
+	……屈辱の中で漏らしたザーメンも――
+	……毒液のようにボタボタ滴っていた唾液も――
+
+@@message{"target":"message"}
+	……痕跡は、ない。……それはもう記憶の中だけ。
+
+@@image{"file":"bad_ev029_rockwell03_01intro02_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	……？　な、んで……だよ……
+
+@@message{"target":"message"}
+	絶望の恐怖と、違和感とがアタマの中でグルグルする。
+	――俺はあのキチガイに捕まって……
+	ギャングどもの捕虜になって、閉じ込められて……
+
+@@message{"target":"message"}
+	なのに、手当てをされている……？
+	――なんで……！？
+	なぜ、あのキチガイ野郎はこんなことを……！？
+
+@@message{"target":"message"}
+	そして……俺は、もう一つの違和感の正体に気付いた。
+
+@@image{"file":"bad_ev029_rockwell03_01intro02_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	……こいつは――
+
+@@message{"target":"message"}
+	俺の胸には、見慣れない革製のサスペンダーが――
+	……いや、見覚えは、あった。
+	……あのときの、バクシーが俺に括りつけた――
+
+@@message{"target":"message"}
+	……何かの革バッグが固定された、サスペンダー。
+
+@@message{"target":"message"}
+	……俺の脂汗を吸い込んだそれは、身体に食い込んで
+	痣を残していたが、それでも今まで気づかなかった。
+	……こいつは、どうやって――
+
+@@message{"target":"message"}
+	やたら頑丈な革バンドで作られたサスペンダーだった。
+	――ナイフでもないと、外せない。
+	しかも、バックルの金具は潰され、壊されている。
+
+@@message{"target":"message"}
+	……俺では、外すことが出来ない“もの”が――
+
+@@message{"target":"message"}
+	俺といっしょに、ここにあった。
+	……ギャングの捕虜になった俺と、いっしょに――
+	……こいつは、いったい…………
+
+@@message{"target":"message"}
+	……なんなんだ…………？？
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+@@image{"file":"bad_ev029_rockwell03_01intro02_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@wait{"force":false,"time":500}
+@@message{"label":"ジャン","voiceFile":"gian_0802.mp3","target":"message"}
+	「――帳簿……」
+
+@@message{"target":"message"}
+	蘇ってくる記憶の中で、千切れて飛んでいる言葉、単
+	語……そう……。
+	この言葉をはいた奴は、全員――死んだ……。
+
+@@message{"target":"message"}
+	……いや、ひとりだけ生きている――
+
+@@message{"target":"message"}
+	帳簿…………。
+	クソッタレどもが、どいつも自分の命よりも大事そう
+	に血眼になって探していた、しろもの。
+
+@@message{"target":"message"}
+	それが…………。
+	――なんで、俺といっしょにここにある？
+	……わからない、おれは…………。
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

@@ -1,0 +1,409 @@
+//シーンID[ divan03_06sportingdist ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;最初は黒画面から
+//;背景:デイバン/中心街（夜）
+//;※　最初は別カメラ演出　ランドルフォのカメラからです
+//;※　時間帯は、アジト到着の翌日の夜です
+//;SE:夜の歓楽街　賑やかだけど少し遠め
+//;SE:受話器を乱暴に置く
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_bad04.mp3"}
+@@message{"faceFile":"10_fa_randy_bad1_0_7_0_2_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0177.mp3","target":"message"}
+	「ファック、こいつも死んでやがる」
+
+@@se{"playCount":0,"ambient":false,"id":"juwaki","volume":1,"file":"SE_A6_14397.mp3"}
+	その男は一人で毒づくと――
+	壊れていた公衆電話の受話器を置き捨てた。
+	彼は、独りになったランドルフォは……
+
+@@soundfade{"time":500,"volume":0,"target":"juwaki"}
+	まだ生きている電話を探してもう２ブロック、歩いて
+	いた。見つけた公衆電話はそのほとんどが中の小銭と
+	銅線を盗まれて、ただの鉄屑に成り果てていた。
+
+@@message{"target":"message"}
+	少し前なら、こんなことはなかった。
+	公衆電話には地元の、ＣＲ：５の見張りがついていた
+	のだが――彼らが消えたら、この有様だった。
+
+//;背景:デイバン/ダウンタウン/裏通り（夜）
+@@image{"file":"BG03_50_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"10_st_randy_002_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"10_fa_randy_bad1_0_0_2_2_1_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0178.mp3","target":"message"}
+	「くそ。やっとかよ」
+
+@@message{"target":"message"}
+	そして別のブロックの入り口で、ようやくまだ生きて
+	いる公衆電話をランドルフォは見つける。
+	……見張りの人間がいないのを確かめ、彼は……
+
+//;SE:受話器上げ　コイン投入　ダイヤル数回
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"toru","volume":1,"file":"SE_A6_14393.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"volume":0,"target":"toru"}
+@@se{"playCount":0,"ambient":false,"id":"coin","volume":1,"file":"SE_A6_19528.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"volume":0,"target":"coin"}
+@@se{"playCount":0,"ambient":false,"id":"dial","volume":1,"file":"SE_ld1_00115.mp3"}
+@@wait{"force":false,"time":2000}
+@@message{"target":"message"}
+	指が覚えている市内の番号を、手早く回す。
+	呼び出しの音が続いて……
+	ランドルフォが苛立ちと不安のファックを漏らした頃、
+
+@@soundfade{"time":500,"volume":0,"target":"dial"}
+//;SE:電話がつながる
+
+@@message{"target":"message"}
+	ダウンタウンの一角、通称、波止場通り。
+	その歓楽街に軒を連ねるナイトカフェ――を表向きの
+	業態とした娼館、ブルーナイルに電話が繋がる。
+
+//;ランディ電話中
+@@message{"faceFile":"10_fa_randy_bad1_0_0_1_0_1_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0179.mp3","target":"message"}
+	「……おせえよ。
+	　いつからブルーナイルは市役所の窓口になったんだ
+	　よクソ。……まあいい」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_6_2_1_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0180.mp3","target":"message"}
+	「……あいつ、いま仕事中か？
+	　……！　だから、あいつ、クレオだよ！　ったく。
+	　ああ、今はお茶してるか。代わってくれ」
+
+@@message{"target":"message"}
+	彼の仕切りの娼館に電話をしたランドルフォは――
+	その店の女の一人を、事実上その店のオーナーでもあ
+	る娼婦の名を出して電話に出させる。
+
+//;クレオ:ランドルフォの恋人
+//;ランドルフォ:クレオのヒモ
+@@message{"faceFile":"10_fa_randy_bad1_0_2_1_2_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0181.mp3","target":"message"}
+	「……。ああ、俺だよ俺。俺だ。
+	　……ち、違げーよ。バカにすんな！
+	　カネ貸してほしいわけじゃあねえよ、ファック」
+
+@@image{"file":"10_st_randy_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"10_fa_randy_bad1_0_4_5_0_1_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0182.mp3","target":"message"}
+	「……へへ、その逆だよ、逆。
+	　クレオ、おまえにはいろいろ借りちまってる、だろ？
+	　たまには……ちょっと返してやろうと思ってよ」
+
+@@image{"file":"10_st_randy_003_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"10_fa_randy_bad1_0_5_6_2_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0183.mp3","target":"message"}
+	「……。だ、だから違えーよ！
+	　他から借りたカネとかじゃねえし！
+	　競馬で当たったわけでもねえよ、ばかにすんな！」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_0_0_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0184.mp3","target":"message"}
+	「そ、その……。ちゃんと、稼いだんだよ。俺が。
+	　それでな……ちょっとおまえにカネ、返して、さ。
+	　俺、ちょっと他の街に行こうかなって――」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_0_6_2_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0185.mp3","target":"message"}
+	「べ、べべ、べつに付いてきてほしくねーよ。
+	　……その、いま店にいるんだろ？
+	　だったら、これから――」
+
+@@message{"target":"message"}
+	ランドルフォが、自分の店のオンナに……
+	もっと簡潔に言えば、彼をヒモとして養ってくれてい
+	るベテランの娼婦に、そこまで話した。
+
+@@message{"target":"message"}
+	そのランドルフォの目に、
+
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"10_st_randy_004_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_2_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0186.mp3","target":"message"}
+	「……３０分くらいでそっち――
+	　……？　ッ、うわ！！　やっべ……！！」
+
+//;SE:イヴァンのメルセデス、エンジン音、ゆっくり進む
+
+@@se{"playCount":0,"ambient":false,"id":"mercedes","volume":0.8,"file":"SE_Vehicle_0020.mp3"}
+	薄暗い下町、舗装がところどころ剥がれた車道。
+	そこを進んでくる、純白の巨大なシルエットに――
+	ランドルフォは撃たれたようにギクッとし、
+
+@@soundfade{"time":1500,"volume":0,"target":"mercedes"}
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_2_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0187.mp3","target":"message"}
+	「ありゃあ、フィオーレ兄貴のメルセデス……！？
+	　……い、いや……いや！　間違いねえ！
+	　な、な……！　なんでこんなところに！？」
+
+@@message{"target":"message"}
+	……兄貴に見つかったら、殺される――
+	……あの、仁義にうるさいイヴァン・フィオーレが。
+	……ギャングから金をもらった部下を許すはずがない。
+
+@@soundfade{"time":500,"volume":0,"target":"mercedes"}
+@@se{"playCount":0,"ambient":false,"id":"idou","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal03_blow.png"}
+@@soundfade{"time":500,"volume":0,"target":"idou"}
+	彼は受話器をつかんだまま、公衆電話の裏側に隠れる。
+	そんな……裏通りのネズミのような彼を、完全に無視
+	してその純白の車は、輝く白の大型セダンは……
+
+@@message{"target":"message"}
+	永遠に乾くことがないような下町の路地、水たまりを
+	タイヤで踏み砕きながら進んで――
+	そして。
+
+//;SE:ブレーキ　メルセデスのドア、開く・閉じる
+
+@@message{"target":"message"}
+	その雪よりも白いメルセデス・ベンツは、優美な姿に
+	は似つかわしくない下町の一角に……
+	古いアパートと、倉庫が並ぶあたりにその巨体を停め、
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"open","volume":0.3,"file":"SE_Vehicle_0022.mp3"}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"open2","volume":0.3,"file":"SE_Vehicle_0021.mp3"}
+@@wait{"force":false,"time":2000}
+@@soundfade{"volume":0,"target":"open2"}
+@@soundfade{"volume":0,"target":"open"}
+@@se{"playCount":0,"ambient":false,"id":"closed","volume":0.3,"file":"SE_Vehicle_0024.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"closed2","volume":0.3,"file":"SE_Vehicle_0023.mp3"}
+@@wait{"force":false,"time":2000}
+@@soundfade{"volume":0,"target":"closed2"}
+@@soundfade{"volume":0,"target":"closed"}
+	その運転席と助手席から、男たちの影が路地に降りる。
+	……物陰に隠れたランドルフォは――
+	逃げ隠れるように物陰に潜みながら、それを見……
+
+@@message{"faceFile":"10_fa_randy_bad1_0_0_3_2_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0188.mp3","target":"message"}
+	「な、なんで兄貴、こんなトコロに……？
+	　……？　って……
+	　違う……。なん……だと……？」
+
+@@message{"target":"message"}
+	ランドルフォの汗塗れの顔、こわばった目が――
+	純白のメルセデスから降りてきた男たちの姿を見、そ
+	の目に……チカッと、疑惑と警戒の色を浮かべる。
+
+@@message{"target":"message"}
+	米国にも数台しか無いような、そのドイツ製高級車。
+	見間違えようのない、その純白のメルセデス。
+	そこから降りてきたのは……
+
+@@message{"target":"message"}
+	デイバンの花街の大半を、その手に仕切っている男。
+	若くしてＣＲ：５の幹部、顔役をつとめている男。
+	イヴァン・フィオーレ――
+
+@@message{"target":"message"}
+	では、なかった。
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_0_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0189.mp3","target":"message"}
+	「な……！？　誰だよ……あいつら……」
+
+@@message{"target":"message"}
+	ランドルフォの隠れている、その前で――
+	メルセデスを街路に停め、見張りの男を置いた連中は。
+	どう見てもカタギではないヤクザども。そして……
+
+@@message{"target":"message"}
+	ＣＲ：５のイタリア系マフィアにも見えない連中。
+	ランドルフォには全く見覚えのない、ギャングのよう
+	な風貌のその男たちは――
+
+//;SE:男たち歩く
+@@message{"faceFile":"10_fa_randy_bad1_0_0_3_2_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0190.mp3","target":"message"}
+	「……あいつら――どこ行くんだ……？
+	　……え。
+	　おい、おい……。まさか……」
+
+@@message{"target":"message"}
+	そのヤクザどもは。
+	よそ者であるというその風貌を、微塵も隠そうとして
+	いないその男たちは、倉庫街の方へ進み……
+
+@@message{"target":"message"}
+	そして、シャッターが降りたままの廃業した雑貨屋、
+	その勝手口の扉を開けて、その中に――消える。
+	あとには、白いメルセデスの見張りの男たちだけ。
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_2_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0191.mp3","target":"message"}
+	「な、なんであいつら……？　あのハコに――」
+
+@@message{"target":"message"}
+	ランドルフォは、嫌な汗でぬめった手で受話器を握り、
+	そしてまだそれが切れていないのに。
+	受話器から、小さな女の声が響いているのに気づく。
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_1_4_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0192.mp3","target":"message"}
+	「……す、すまねえ、クレオ。その……すまねえ。
+	　また……かけるわ、すまねえ」
+
+//;SE:受話器を置く
+
+@@se{"playCount":0,"ambient":false,"id":"juwaki2","volume":1,"file":"SE_A6_14397.mp3"}
+	公衆電話に隠れるようにして、受話器をおいた男は。
+	ランドルフォは……
+	目の前の信じられない光景を、もう一度……見る。
+
+@@soundfade{"time":500,"volume":0,"target":"juwaki2"}
+	……間違いない。
+	彼の兄貴分、デイバンのマフィアＣＲ：５の幹部であ
+	るイヴァン・フィオーレ。その彼の愛車、ヴァルキリー。
+
+@@message{"target":"message"}
+	それを……
+	みたこともない、よそ者ヤクザが乗り回している。
+	しかも、そいつらが入っていった廃屋は――
+
+@@message{"target":"message"}
+	フィオーレ幹部と、ごく一部の腹心の部下たちだけが
+	使っていた、隠し倉庫への入り口……だった。
+	ランドルフォも、中には入ったことはない。
+
+@@message{"target":"message"}
+	その隠し倉庫は、密造酒を保管したり――
+	また、ウワサでしかなかったが……フィオーレ幹部が、
+	万が一、に備えて武器を隠している、とも聞いていた。
+
+@@message{"target":"message"}
+	その場所に……みたこともない、ヤクザが……いる。
+
+@@message{"faceFile":"10_fa_randy_bad1_0_7_0_2_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0193.mp3","target":"message"}
+	「な、なんだよ、あいつら……？？
+	　なんで兄貴の車を――
+	　……なんで、隠し倉庫をしっていやが……る」
+
+@@message{"target":"message"}
+	ランドルフォは、公衆電話の影に隠れたまま……
+	グルグル回ってぶっ倒れてしまいそうな頭の中を整理
+	しようと、必死に……考える。
+
+@@message{"target":"message"}
+	……まさか。
+	フィオーレの兄貴は殺されちまったのか？
+	車も奪われて、アジトもよそ者に奪われた？？
+
+@@message{"target":"message"}
+	……それとも――
+
+@@message{"faceFile":"10_fa_randy_bad1_0_0_3_4_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0194.mp3","target":"message"}
+	「……！　まさか――」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_4_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0195.mp3","target":"message"}
+	「そんな……。まさか、兄貴が……」
+
+@@message{"target":"message"}
+	…それも、ウワサでは聞いていた。
+	フィオーレ幹部は、ただの幹部では終わる気はない、と。
+	もっと高みを、ボスの椅子さえ狙っている、と……
+
+@@message{"target":"message"}
+	まさか、フィオーレ兄貴がＣＲ：５を裏切った……？
+	……いや、違う……そんなワケねえ！
+
+@@message{"target":"message"}
+	それに、あの兄貴が車を他人に譲るとか貸すとかあり
+	えねえし！
+
+@@message{"target":"message"}
+	だとすると……兄貴は……フィオーレ兄貴は……？？
+
+@@message{"faceFile":"10_fa_randy_bad1_0_7_0_2_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0196.mp3","target":"message"}
+	「ちくしょう……！　聞いてねえぞ……」
+
+@@message{"target":"message"}
+	ランドルフォは、見張りの男たちに見つからないよう
+	ドブのネズミのようにコソコソと、その場を離れる。
+	爆発しそうな心臓を抑えたまま、歩き……
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@wait{"force":false,"time":500}
+//;背景:デイバン/花街（賑やか明るめ）
+@@image{"file":"BG03_30_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"10_st_randy_003_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"10_fa_randy_bad1_0_7_1_2_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0197.mp3","target":"message"}
+	「ちくしょう、ファック……！
+	　ついてねえ……」
+
+@@message{"target":"message"}
+	ランドルフォは彼の仕切りの店、ブルーナイルへの道
+	を足早に進んで、そして迷うように止まって……
+	今度は駅の方へ、そしてまた店の方へ……さまよう。
+
+@@message{"target":"message"}
+	一番いいのは、いちばんクールな選択は――
+	店にも戻らず、いまフトコロにあるカネをにぎったま
+	ま長距離バスに飛び乗って、デイバンを離れること。
+
+@@message{"target":"message"}
+	ＮＹ……いやもっと遠い方がいい。
+	ボストンあたりでしばらくおとなしく身を潜めて
+	新聞でデイバンのことを見て過ごし……
+
+@@message{"target":"message"}
+	ほとぼりが冷めてから、またデイバンに戻ってくる。
+	もしかしたら仕切りのシマも店も、ほかの連中に奪われ
+	てしまっているかもしれないが……死ぬよりはマシだ。
+
+@@message{"faceFile":"10_fa_randy_bad1_0_7_5_2_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0198.mp3","target":"message"}
+	「……くそ、クソ……！　何してんだ、俺……」
+
+@@message{"target":"message"}
+	――だが。
+	ランドルフォの足は、デイバン駅にも、北地区にある
+	長距離バスターミナルにも……向かっていなかった。
+
+@@message{"target":"message"}
+	まだ生きている公衆電話に、彼の目は釘付けになり……
+	そして、ブルブル首が振られる。
+	……あの場所には、電話はない。
+
+@@message{"target":"message"}
+	……どうする？　なんで、俺は逃げない！？
+
+@@message{"target":"message"}
+	ランドルフォは、スーツの隠しの中で……彼の手の汗
+	でじっとり重く汚れた札束を握り――そして。
+
+@@message{"faceFile":"10_fa_randy_bad1_0_7_2_2_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0199.mp3","target":"message"}
+	「クソッ……！　いっつもこうだ、チクショウ！
+	　いっつも……なにやってんだ、俺――」
+
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	ランドルフォは、車道を流れてゆく車のヘッドライト
+	の奔流、そのなかで瞬いている黄色いランプにめがけ、
+	手を振りながら足を踏み出した。
+
+@@se{"playCount":0,"ambient":false,"id":"ran_foot","volume":1,"file":"SE_Footstep_0026.mp3"}
+@@message{"faceFile":"10_fa_randy_bad1_0_5_0_2_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0200.mp3","target":"message"}
+	「タクシー……！！」
+
+@@image{"file":"BG03_30_02.png","y":-14,"flipX":false,"target":"back"}
+@@soundfade{"volume":0,"time":1500}
+@@soundfade{"time":500,"volume":0,"target":"ran_foot"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+// →[divan03_07utopia01:]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@wait{"force":false,"time":2000}
+@@sestop{}
+// END

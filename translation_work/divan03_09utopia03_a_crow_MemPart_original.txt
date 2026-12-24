@@ -1,0 +1,113 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@sound{"file":"BGM_bad16.mp3","volume":0}
+@@soundfade{"time":1000,"volume":1}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@endif
+//△△△△△
+
+//;EV▽▽▽bad_ev053
+//;SE:カラス　声　短め　いくつか（食事中）
+@@se{"playCount":0,"ambient":false,"id":"bird2","volume":0.7,"file":"SE_A5_11346.mp3"}
+@@image{"file":"bad_ev053_divan03_09utopia03_a_crow.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@message{"label":"テシカガ","voiceFile":"teshikaga_0185.mp3","target":"message"}
+	「ほら、ニシパからおまえたちにおすそわけだ。
+	　――ここの人間は、みんな仲間だからな。
+	　いいな？　ホッ、ホーゥ」
+
+@@soundfade{"time":1000,"volume":0,"target":"bird2"}
+	……何やってるんだ、こいつ？
+	テシカガは、カレーの汁を染み込ませたパン切れや野
+	菜くず、肉の切れっ端を次々と投げ……
+
+@@message{"target":"message"}
+	けっこうな数のカラスたちは、昼食にオムレツが出た
+	孤児院のガキみたいにワイワイさわぎながら、テシカ
+	ガの投げるえさを次々とクチバシでさらう。
+
+@@message{"label":"バクシー","voiceFile":"baxy_1309.mp3","target":"message"}
+	「……。ホーウ、餌付けしてんのか」
+
+@@message{"label":"テシカガ","voiceFile":"teshikaga_0186.mp3","target":"message"}
+	「ええ。さすが、わかりますか。
+	　……すみません、ニシパ。
+	　騒がしかったり、気味悪かったら――」
+
+@@message{"label":"ジャン","voiceFile":"gian_1925.mp3","target":"message"}
+	「かまわねえよ。
+	　よく見りゃかわいいじゃねえか、そいつら」
+
+@@message{"label":"テシカガ","voiceFile":"teshikaga_0187.mp3","target":"message"}
+	「……ありがとうございます。
+	　ここで――彼らに、番犬の代わりをしてもらいます。
+	　いま、こうやって……」
+
+@@message{"target":"message"}
+	テシカガは、缶に残っていたクズ肉をつまんで、飛ん
+	できた甘えん坊のカラスを腕にとまらせてその黒いビ
+	ロードみたいなやつに食わせながら、いう。
+
+@@message{"label":"テシカガ","voiceFile":"teshikaga_0188.mp3","target":"message"}
+	「いま、ここにいるみんなが食べているのと同じ色の、
+	　同じ味のものを彼らに食わせました」
+
+@@message{"label":"テシカガ","voiceFile":"teshikaga_0189.mp3","target":"message"}
+	「これで……こいつらは、ここの全員を――
+	　ニシパや自分たちを仲間と認識しました。
+	　ふだんは見つけても騒いだりしなくなります」
+
+@@message{"label":"テシカガ","voiceFile":"teshikaga_0190.mp3","target":"message"}
+	「もし、部外者がこの倉庫に……自分たちのねぐらに
+	　近づいたら――
+	　彼らは派手に騒ぎ立てて、攻撃してくれますよ」
+
+@@message{"target":"message"}
+	まじかよ。カラスって利口なんだな。
+
+@@message{"label":"バクシー","voiceFile":"baxy_1310.mp3","target":"message"}
+	「あいつらすげえぜ、ジャン。
+	　たぶんそこらの字も読めねえチンピラよりは
+	　アタマがいいはずだぜ。なあマックス」
+
+@@message{"label":"マックス","voiceFile":"max_0269.mp3","target":"message"}
+	「ハフ、ンむ……？　は？
+	　馬鹿にすんな！
+	　俺様はこう見えてもインテリだぞ！　字ぐらい……」
+
+@@message{"label":"ジャン","voiceFile":"gian_1926.mp3","target":"message"}
+	「まあ、字が読めなきゃ雑誌のパチもん広告見てお守り
+	　買ったり出来ねえわな。
+	　――テシカガ。そのカラスどももうちの団員だな」
+
+@@message{"label":"テシカガ","voiceFile":"teshikaga_0191.mp3","target":"message"}
+	「ありがとうございます。彼らは信用できますよ。
+	　……最初は犬も考えたのですけど。
+	　野良犬の餌付けには時間がかかりますし……」
+
+@@message{"label":"テシカガ","voiceFile":"teshikaga_0192.mp3","target":"message"}
+	「犬は、訓練が足りないと肉切れひとつであっさり
+	　任務を忘れたりしますので。
+	　その点、カラスたちなら大丈夫です」
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

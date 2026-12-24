@@ -1,0 +1,17 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"divan18_01bate"},"global":false}
+// ▼▼[divan18_01bate]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__divan18_01bate"}
+// ▼条件分岐
+
+//ON
+@@if{"query":[{"value":1,"name":"Flag_P_BernardoEnd","exp":"=="}],"type":"or"}
+@@call{"id":"__divan19_01bernardo01_CTRL","clearAfter":true}
+//OFF
+@@else
+@@call{"id":"__divan20_01bondone_CTRL","clearAfter":true}
+@@endif
+// ▽分岐
+// selectlabel{"label":"＜P_BernardoEnd == ON＞","call":"__divan19_01bernardo01_CTRL"}
+// selectlabel{"label":"＜P_BernardoEnd == OFF＞","call":"__divan20_01bondone_CTRL"}

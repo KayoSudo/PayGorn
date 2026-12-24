@@ -1,0 +1,188 @@
+//シーンID[ divan02_08utopia06 ]
+
+@@sound{"file":"BGM_bad04.mp3","volume":1}
+@@image{"y":-14,"file":"BG03_07_03.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":true}
+	……。ああ……
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_RBSE_0261.mp3","id":"sofa"}
+@@soundfade{"volume":0,"target":"sofa","time":1000}
+	俺は古ぼけたソファの上で、がっくり身体を沈める。
+	――なんだか、疲れた。
+	あの野郎どもが行ってしまうと、急に……
+
+@@sestop{}
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf04_cylindrical02_vrt.png","reverse":false}
+	身体が重くなった気がする。少しばかり、眠い。
+	……ハラも少し減った気もする。
+	俺の中の、緊張の糸がじわっと弛んだのがわかる。
+
+@@message{"target":"message","label":"バクシー","voiceFile":"baxy_1192.mp3"}
+	「なんだよ、眠みいのか。ジャン」
+
+@@image{"y":-14,"file":"BG03_07_03.png","target":"back","flipX":false}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf04_cylindrical01_vrt.png","reverse":false}
+@@wait{"time":500,"force":false}
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_0_0_0_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_1734.mp3"}
+	「……寝やしねえよ。ちっと疲れただけだ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_8_2_0_0_0_0_1.png","target":"message","label":"バクシー","voiceFile":"baxy_1193.mp3"}
+	「ア、ソウ。ヒャヒャヒャ。
+	　しっかしおめーもハラの据わった野郎だぜ。
+	　――いきなりここで寝るか、フツー」
+
+@@message{"target":"message"}
+	バクシーは愉快そうに笑って。
+	俺がそれにカッツォを吐いて手をふると、バクシーは
+	また笑いながら――この倉庫の出口を、じっと見る。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_1.png","target":"message","label":"バクシー","voiceFile":"baxy_1194.mp3"}
+	「それはそうと。
+	　ココ使うんなら……出入り口、っつーか逃げ道とか
+	　いくつか手配しとかねえとなァ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_0_0_0_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_1735.mp3"}
+	「……。ああ。表の倉庫の通路だけじゃなく――
+	　そうだな、埠頭にいつでも使える船を……
+	　ボートかなんかつけておいたほうがいいかもな」
+
+@@layervisible{"id":"message","visible":false}
+@@image{"y":-14,"file":"BG03_07_03_bokeh8px.png","target":"back","flipX":false}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	喋っているうちに……また身体が重くなってくる。
+	……寝てる場合じゃない、が。
+	……ロックウェルからの長旅が、意外とキツかったか？
+
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphamask{"duration":100,"systemAreaVisible":false,"pattern":"amf04_cylindrical02_vrt.png","reverse":false}
+@@image{"y":-14,"file":"BG03_07_03_bokeh8px.png","target":"back","flipX":false}
+@@alphamask{"duration":100,"systemAreaVisible":false,"pattern":"amf04_cylindrical01_vrt.png","reverse":false}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphamask{"duration":100,"systemAreaVisible":false,"pattern":"amf04_cylindrical02_vrt.png","reverse":false}
+@@image{"y":-14,"file":"BG03_07_03_bokeh8px.png","target":"back","flipX":false}
+@@alphamask{"duration":250,"systemAreaVisible":false,"pattern":"amf04_cylindrical01_vrt.png","reverse":false}
+@@image{"y":-14,"file":"BG03_07_03.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_1_0_0_0_0_1.png","target":"message","label":"バクシー","voiceFile":"baxy_1195.mp3"}
+	「さ……っ、てと。
+	　マックスのところまで行ってくる」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_1_0_0_0_0_1.png","target":"message","label":"バクシー","voiceFile":"baxy_1196.mp3"}
+	「食い物とか、ちょっと仕入れてくるわ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_3_4_0_0_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_1736.mp3"}
+	「……ああ。頼む――
+	　ここは水出ねえだろうから、ビールと水もな」
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Footstep_0027.mp3","id":"BakStep"}
+@@soundfade{"volume":0,"target":"BakStep","time":2500}
+	俺が言っているうちに、バクシーはコンクリを踏みな
+	がら……赤錆だらけの鉄扉のほうに行ってしまう。
+	少しして、鉄の扉がきしんで、閉じる音が響き……
+
+//;SE:鉄扉の開閉
+
+@@layervisible{"id":"message","visible":false}
+@@se{"ambient":false,"playCount":0,"volume":0.5,"file":"SE_A5_07206.mp3","id":"close"}
+@@wait{"time":1000,"force":false}
+@@image{"y":-14,"file":"BG03_07_03.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@effect{"wait":true,"target":"back","patterns":[{"ease":"Cubic","params":{"$x":0,"$y":14},"easeType":"easeOut","time":1000,"pattern":"move"}],"loop":false,"id":"UC_GianViewUp","motionBlur":false,"blurAlpha":0.5}
+	……。くそ、カッツォ
+
+@@soundfade{"target":"close","volume":0}
+@@message{"target":"message"}
+	俺は意味のない言葉を吐いて。
+	ホコリ臭いソファの上で首をもたげ……また沈む。
+	――いきなり、独りになると……
+
+@@message{"target":"message"}
+	この、来たばかりで見覚えのない場所。
+	だだっ広い、ガラクタと鉄さびばかりの倉庫。
+	聞こえてくるのは、ごうごうと鳴る海面の音だけ。
+
+@@effectcommand{"id":"UC_GianViewUp","command":"commandStop"}
+@@image{"y":-28,"file":"BG03_07_03_bokeh8px.png","target":"image1","flipX":false,"alpha":0.5}
+@@image{"y":-14,"file":"vignette_01.png","target":"EFF1","flipX":false,"alpha":0.5}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+	……俺は――何をやってる？
+	……デイバンに潜り込んで、カネと兵隊集めて？
+	……いまのところは――上手く行っているのか？
+
+@@message{"target":"message"}
+	……この場所は安全か？
+	……あいつらは信用できるのか？
+	……シカゴとＮＹはどれくらいヤバイ相手か？
+
+@@message{"target":"message"}
+	……俺はＣＲ：５のヤツらを見つけられるのか？
+	……その前に、ネズミみたいに踏み潰され――
+
+@@message{"target":"message"}
+	……クソッタレ、やってやる……
+
+@@image{"file":"eraser.png","target":"image1","flipX":false,"alpha":0.5}
+@@image{"file":"eraser.png","target":"EFF1","flipX":false,"alpha":0.5}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@effect{"wait":true,"target":"back","patterns":[{"ease":"Cubic","params":{"$x":0,"$y":-14},"easeType":"easeOut","time":1000,"pattern":"move"}],"loop":false,"id":"UC_GianViewReset","motionBlur":false,"blurAlpha":0.5}
+//;SE:ルガーを取り出す
+@@message{"target":"message"}
+	一人でボウッとしていると……ダメだ。
+	眠くなるし、ろくでもない考えがアタマの中でロデオ
+	をおっ始めて……手が、小刻みに震えてくる。
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_A6_21568.mp3","id":"oku"}
+	俺はルガーを机の上に置いて……
+	ソファの上のボロ布をちぎって、ウェスを作る。
+	分解して、掃除しておかないと――
+
+@@soundfade{"target":"oku","volume":0}
+	たしか、工具は要らなかったはずだ。
+	マックスの野郎がやってみせた工程を覚えている。
+	……掃除しておかないと硝煙で鋼が錆びて腐る。
+
+@@effectcommand{"id":"UC_GianViewReset","command":"commandStop"}
+@@image{"y":-14,"file":"BG03_07_03.png","target":"back","flipX":false}
+@@alphafade{"time":250,"systemAreaVisible":false}
+	……そうだ、タマ――
+
+@@message{"target":"message"}
+	バクシーが置いていった、デカイどんぐりみたいな
+	４５口径の弾丸、あれを空のマガジンに……
+	いや、その前に銃を分解して、掃除を……
+
+@@message{"target":"message"}
+	……掃除用の機械油が要る。
+	……バクシーの野郎に頼んでおけばよかった。
+	……いや、その前に――
+
+@@image{"y":-14,"file":"BG03_07_03.png","target":"back","flipX":false}
+@@image{"y":-7,"file":"BG03_07_03_bokeh8px.png","target":"image1","flipX":false,"alpha":0.55}
+@@image{"y":-14,"file":"vignette_01.png","target":"EFF1","flipX":false}
+@@alphafade{"time":750,"systemAreaVisible":false}
+//……。ぅ……く…………
+@@message{"target":"message"}
+	ガクッと、自分の首が揺れたのに……気づいた。
+	――やばい、寝ちまう。
+	そう思った次の呼吸は……
+
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphamask{"duration":1000,"systemAreaVisible":false,"pattern":"amf04_cylindrical02_vrt.png","reverse":false}
+	もう、寝息になっていた。
+	俺は、身体の重さを一瞬だけ感じ、そして、静かで何
+	もない真っ黒な穴の中に落ちていった。
+
+@@layervisible{"id":"message","visible":false}
+//;演出　眠りに落ちる　フェードアウト
+//;ウェイト
+@@wait{"time":2000,"force":false}
+@@sestop{}
+//;この後判定
+//;→自動進行
+//;→選択肢表示
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[divan02_08utopia06_a_flashback:＜P_DivanEnd_01 == ON＞]
+// →[divan02_08utopia06_b:＜P_DivanEnd_01 == OFF＞]
+// END

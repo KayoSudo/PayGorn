@@ -1,0 +1,73 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad05.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽bad_ev056
+
+@@image{"file":"bad_ev056_divan04_03bernardo02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+	そこで何が起こっているのか……
+	これから、何が起きようとしているのか……
+	――ベルナルドの胸の奥が焼け付きそうになる。
+
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0208.mp3","target":"message"}
+	「……ギャング団、ドッグ・グレイブ…………。
+	　犬の墓、……死んだ犬か、くそ。
+	　縁起でもない――……犬…………」
+
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0209.mp3","target":"message"}
+	「まさか…………」
+
+@@message{"target":"message"}
+	ベルナルドの目と、意識は――
+	夜景の窓に向けられ、凍りついたままになった。
+
+@@message{"target":"message"}
+	そして乾いた眼球の痛みと、忘れていた呼吸の苦しさ
+	がベルナルドをハッとさせ、現実に引き戻す。
+	……ありえない。ベルナルドは笑い飛ばそうとして。
+
+@@message{"target":"message"}
+	……だが――
+
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0210.mp3","target":"message"}
+	「……ジャン、おまえは…………」
+
+@@message{"target":"message"}
+	彼の唇を震わせたその名前は――
+	つい数分前まで知らなかったギャング団の名前と、な
+	ぜかベルナルドの胸の奥で絡み合って……いた。
+
+@@message{"target":"message"}
+	自分の舎弟、かわいがっていたジャンカルロが――
+	そのギャング団の名前に、不吉なそれに陵辱されてい
+	るような気分になって……
+
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0211.mp3","target":"message"}
+	「……ジャン…………」
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

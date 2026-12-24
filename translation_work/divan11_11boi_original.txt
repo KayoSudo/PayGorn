@@ -1,0 +1,239 @@
+//シーンID[ divan11_11boi ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:デイバン/ミドルタウン（夜）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_43_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;ジョシュア、ロイド登場　ふたりとも捜査局員バージョン
+
+@@message{"target":"message"}
+	デイバン市街、ミドルタウン。
+	その一角、古くからの雑貨店やアパートが立ち並ぶ
+	通りに、一軒のガレージ付き事務所があった。
+
+//;背景:デイバン/ミドルタウン/ＢＯＩ出張ガレージ（夜、照明）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_44_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//;ガレージの場合は停められているキャデラック数台
+
+@@message{"target":"message"}
+	しばらく空き家だったそこに、１週間ほど前から新し
+	い入居者が出入りしていた。
+	その事務所の、１階ガレージで――
+
+//;SE:ストーブ、シュンシュン湧いているポット
+@@message{"faceFile":"18_fa_josh_1_3_1_1_1_0.png","label":"ジョシュア","voiceFile":"josh_0102.mp3","target":"message"}
+	「なんてことだ……」
+
+@@sound{"volume":1,"file":"BGM_gt18.mp3"}
+	その青年――
+	連邦捜査局、ＢＯＩのハミルトン捜査官は持っていた
+	ゲラ刷りを相棒のロンブローゾ捜査官に戻し、
+
+//;↓クソッタレとか口にしないひと
+@@message{"faceFile":"18_fa_josh_1_2_1_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0103.mp3","target":"message"}
+	「……ノーマンのやつめ。
+	　デイバン潜入捜査の権限をどうやって取ったかと
+	　思ったら、まさかこんな事件で――」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0135.mp3","target":"message"}
+	「その事件を、このタイミングで新聞社に流したのも
+	　ノーマンの野郎だねえ」
+
+@@message{"faceFile":"18_fa_josh_1_0_1_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0104.mp3","target":"message"}
+	「捜査局の権限を逸脱している……！
+	　これじゃあ、新聞を使ったただの吊し上げだ……！」
+
+@@message{"target":"message"}
+	義憤、そして焦燥の声を漏らしたジョシュアに。
+	ストーブに当たったままのロイドが、彼の手に入れて
+	きた明日の朝刊の一面記事……
+
+@@message{"target":"message"}
+	その予定だったニュース記事のゲラ刷りをやる気のな
+	い目で見ながら。
+
+@@message{"faceFile":"19_fa_roid_1_2_3_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0136.mp3","target":"message"}
+	「あくまで、容疑者の内偵でしか無いけどねー。
+	　……ジャンのやつは、その件では指名手配されてな
+	　いし捜査の許可も出ていない――まあいわゆる」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0137.mp3","target":"message"}
+	「……飛ばし記事ってやつだねえ」
+
+@@message{"faceFile":"18_fa_josh_1_2_1_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0105.mp3","target":"message"}
+	「ひどい記事だ。こんなものが、東海岸じゅうに……
+	　大手新聞社の一面に載るだなんて」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0138.mp3","target":"message"}
+	「今のところそれはないよ」
+
+@@message{"faceFile":"19_fa_roid_1_1_3_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0139.mp3","target":"message"}
+	「デイバンと、バッドドッグ・ジャンカルロのことで
+	　目新しい記事が載るときは、事前に、俺のほうへま
+	　わさせるようにしといたかいがあったよ」
+
+@@message{"faceFile":"18_fa_josh_1_3_1_0_0_0.png","label":"ジョシュア","voiceFile":"josh_0106.mp3","target":"message"}
+	「それに関しては……感謝するよ、ありがとう」
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG04_01_01.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG03_44_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼wasのデフォルトの命令セットはアルファ値がないためunityだと不可視状態に処理される
+//SepiaとSepia_REVには同一のマトリクスを書くこと
+@@effect{"wait":true,"patterns":[{"pattern":"colorMatrix","time":50,"params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]}}],"id":"UC_Sepia","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+//
+@@message{"target":"message"}
+	ロイド・ロンブローゾ捜査官は――
+	彼がコネとか七光とか人脈とか贈賄とか、いろんなもの
+	を使って握りつぶした記事のゲラ刷りに目を向ける。
+
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//19_fa_roid_1_2_3_2_0_0_0.png
+@@message{"label":"ロイド","voiceFile":"roid_0140.mp3","target":"message"}
+	「えー、なになに。ペンシルヴァニア州、
+	　ライカミング郡ボウィック村で、
+	　９月に発生した農夫一家虐殺事件――」
+
+//19_fa_roid_1_2_3_2_0_0_0.png
+@@message{"label":"ロイド","voiceFile":"roid_0141.mp3","target":"message"}
+	「その最重要容疑者は、かの残虐ギャング団のボス、
+	　バッドドッグ・ジャンカルロ……！！　か。
+	　容疑者はデイバンに潜伏中。……だってよ」
+
+//18_fa_josh_1_0_1_2_1_0.png
+@@message{"label":"ジョシュア","voiceFile":"josh_0107.mp3","target":"message"}
+	「……ありえない！　ジャンが、そんな――」
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG03_44_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"pattern":"colorMatrix","time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]}}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"BG03_44_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+	ロイドは、めずらしく激昂寸前まで義憤を溜めこんで
+	いる親友をチラと見上げながら……
+	ため息をつく。
+
+@@message{"faceFile":"19_fa_roid_1_2_3_1_0_0_0.png","label":"ロイド","voiceFile":"roid_0142.mp3","target":"message"}
+	「でも、まずいねえ。
+	　ジャンと、あと……ギャングのバクシーだっけ。
+	　あのふたり、村でバッチリ目撃されてるし」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_1_0_0_0.png","label":"ロイド","voiceFile":"roid_0143.mp3","target":"message"}
+	「しかも、虐殺された農夫の家にしばらく泊まり込ん
+	　でいたっていう証言もあるし……しかも。
+	　その記事だと、犠牲者から取り出された弾丸――」
+
+//;施条痕＝しじょうこん
+@@message{"faceFile":"19_fa_roid_1_2_3_1_0_0_0.png","label":"ロイド","voiceFile":"roid_0144.mp3","target":"message"}
+	「そのタマの施条痕が、ジャンのぶっ放した４５口径
+	　と一致しちゃってるとか。
+	　うちの、捜査局の発表だからこれは確実かなあ」
+
+@@message{"faceFile":"18_fa_josh_1_0_1_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0108.mp3","target":"message"}
+	「でも……！
+	　ジャンが――そんなことをするはずがない。
+	　あいつが罪のない人たちを殺すなんて……」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_1_0_0_0.png","label":"ロイド","voiceFile":"roid_0145.mp3","target":"message"}
+	「俺だってそう思うよ。でもねえ……」
+
+@@message{"target":"message"}
+	ロイドは、寒さでテンションが下がった顔をストーブ
+	の窓に、燃え盛っている小さな炎に向けながら。
+	ため息をついて……
+
+@@message{"faceFile":"19_fa_roid_1_2_3_0_0_0_0.png","label":"ロイド","voiceFile":"roid_0146.mp3","target":"message"}
+	「この記事がノーマンの仕込みにしろなんにしろ。
+	　ボウィック村では事件が起こっちゃったわけだし……
+	　ジャンはこのデイバンで外道の限りを尽くしてる……」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_1_0_0_0.png","label":"ロイド","voiceFile":"roid_0147.mp3","target":"message"}
+	「もし、ジャンが俺たち公安に捕まったら――
+	　電気椅子でローストは確定なんだけど。
+	　そこに、こいつの罪状も乗っけられちゃうかもね」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_0_0_0_0.png","label":"ロイド","voiceFile":"roid_0148.mp3","target":"message"}
+	「この記事を出そうとしたやつは……
+	　ジャンに、クッソ汚い殺人犯の重しを一個追加して
+	　クッソ地獄に落とそうとしてるんだろうねえ……」
+
+@@message{"faceFile":"18_fa_josh_1_0_1_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0109.mp3","target":"message"}
+	「おまえはそれでもいいのか……！」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_0_0_0_0.png","label":"ロイド","voiceFile":"roid_0149.mp3","target":"message"}
+	「俺だって、最初この街に潜入したときは、さ。
+	　真っ先にジャンをこの手で捕まえて……
+	　なんとか脱獄の罪だけで起訴してさあ」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_2_0_0_0.png","label":"ロイド","voiceFile":"roid_0150.mp3","target":"message"}
+	「そうすりゃオツトメは２年もないじゃん？
+	　そしたらまた、ジャンが収監される刑務所の看守に
+	　逆戻りしよっかなー、って思ってたら」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_1_0_0_0.png","label":"ロイド","voiceFile":"roid_0151.mp3","target":"message"}
+	「……もう無理だよ。
+	　今、ジャンを捕まえたら――
+	　それこそ黄色いママの生け贄にするようなもんだし」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_1_0_0_0.png","label":"ロイド","voiceFile":"roid_0152.mp3","target":"message"}
+	「……せっかく、親父にも色目使ってさー。
+	　ホーマー課長もだまくらかして。
+	　このクッソ寒い街に来たのに……テンション下がる」
+
+@@message{"faceFile":"18_fa_josh_1_0_1_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0110.mp3","target":"message"}
+	「だけど……！　ジャンが凶悪犯……だとしてもだ」
+
+@@message{"faceFile":"18_fa_josh_1_2_1_2_0_0.png","label":"ジョシュア","voiceFile":"josh_0111.mp3","target":"message"}
+	「このボウィックの事件の犯人は、あいつじゃない。
+	　――俺は、そう信じている。
+	　ジャンは、そんなことをするやつじゃない」
+
+@@message{"faceFile":"18_fa_josh_1_2_1_2_0_0.png","label":"ジョシュア","voiceFile":"josh_0112.mp3","target":"message"}
+	「この世に見過ごせない罪は多いが、そのひとつが――
+	　冤罪だ……！
+	　無関係の人間が罪を負わせられるだけじゃない」
+
+@@message{"faceFile":"18_fa_josh_1_0_1_2_0_0.png","label":"ジョシュア","voiceFile":"josh_0113.mp3","target":"message"}
+	「冤罪によって、真犯人が裁かれることなくのうのう
+	　と逃げ延び、罪を重ねる……！
+	　そんなことがあってはならないんだ！」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_1_0_0_0.png","label":"ロイド","voiceFile":"roid_0153.mp3","target":"message"}
+	「でも、逮捕しちゃったら電気椅子だしー。
+	　そもそも、１００人単位の部下を抱えて隠れ潜むギャ
+	　ングのボスをどうやって逮捕するんだってゆー」
+
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"18_fa_josh_1_0_1_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0114.mp3","target":"message"}
+	「……でも、放ってはおけない！」
+
+@@message{"target":"message"}
+	そう言い放ったジョシュアは――
+	彼らが入局と同時に新調した捜査用の特殊車両、装甲
+	キャデラックに置いてあったコートをはおり、
+
+@@message{"faceFile":"18_fa_josh_1_3_1_2_1_0.png","label":"ジョシュア","voiceFile":"josh_0115.mp3","target":"message"}
+	「この事件を捜査したのはノーマンたちのはずだ。
+	　彼らが、何かを知っている……
+	　もしかしたら、最悪――彼らが……」
+
+@@image{"file":"BG03_44_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+// →[divan11_12utopia:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

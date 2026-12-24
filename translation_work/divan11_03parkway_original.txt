@@ -1,0 +1,135 @@
+//シーンID[ divan11_03parkway ]
+
+@@sound{"volume":1,"file":"BGM_bad08.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:デイバン/郊外/幹線道路（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_64_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"engine1","volume":0.3,"file":"SE_Vehicle_0034.mp3"}
+	デイバン市街を出て、ニュージャージー州への幹線道
+	路へと抜けるそのインターチェンジは、この時間には
+	日頃から慢性的に渋滞していた。
+
+@@message{"target":"message"}
+	その渋滞に飲み込まれた、数台の高級車。
+	フォードのリムジンと、それを守るように前後に並ん
+	だピアース・アローのセダン、２台。
+
+@@message{"target":"message"}
+	ＮＹナンバーのその高級車の周囲では、雰囲気を察して
+	か他の車はそれが腫れ物か、むき出しの刃でもあるかの
+	ように距離を開けていた。
+
+@@message{"faceFile":"","label":"ＮＹマフィア１","voiceFile":"","target":"message"}
+	「クソ、ファック！　まだ動かねえのか」
+
+@@message{"faceFile":"","label":"ＮＹマフィア２","voiceFile":"","target":"message"}
+	「この先の料金所でクソづまりになってやがる。
+	　カッペの貧乏人どもが小銭チャラチャラ数えて
+	　やがんだろ、ジーザスファック！　くそが」
+
+//;SE:クラクション
+
+@@se{"playCount":0,"ambient":false,"id":"klaxon1","volume":1,"file":"SE_Vehicle_0005.mp3"}
+	デイバンで地盤を固めつつあった、ＮＹマフィアたち。
+	だが、連日ギャングの襲撃を受け、根城と兵隊をすり
+	潰されかけていた彼らは――
+
+@@message{"target":"message"}
+	ここデイバンで手に入れた地盤を放棄して、古巣の大
+	都市に戻ろうとするものも、いた。
+	口実としては、味方を集めて連れてくるため……
+
+@@soundfade{"time":500,"volume":0,"target":"klaxon1"}
+@@soundfade{"time":1500,"volume":0,"target":"engine1"}
+	その彼らがデイバンから出ようとしていた残り１マイ
+	ル未満、そこに――
+
+//;SE:ゆっくり動く車　ブレーキ短く
+@@se{"playCount":0,"ambient":false,"id":"engine2","volume":1,"file":"SE_Vehicle_0020.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@message{"faceFile":"","label":"ＮＹマフィア２","voiceFile":"","target":"message"}
+	「ん……？　なんだ――」
+
+@@message{"target":"message"}
+	彼らの車列、その横の車線で……
+	渋滞が、動いて――
+	そして、彼らの少し前で停まった。
+
+@@soundfade{"time":500,"volume":0,"target":"engine2"}
+	一台のトラックが、ＮＹナンバーのセダンの少し前で
+	停まって――その後ろにいるフォードの新車は、まっ
+	たく動かず、車間を詰めてこない。
+
+//;SE:渋滞クラクション
+
+@@message{"target":"message"}
+	ＮＹナンバーの車列、右側の車線は空っぽに。
+	――アスファルトの路側帯と、荒れ地が見え……
+	不審に思ったマフィアの男たちが周囲を見る。
+
+@@message{"faceFile":"","label":"ＮＹマフィア１","voiceFile":"","target":"message"}
+	「なにやってんだ、あのフォードの野郎。
+	　寝ぼけて……
+	　……！！　げ、げええ！！」
+
+//;SE:銃を構える　複数
+
+@@se{"playCount":0,"ambient":false,"id":"kamae1","volume":0.5,"file":"SE_Weapon_0043.mp3"}
+@@wait{"force":false,"time":180}
+@@se{"playCount":0,"ambient":false,"id":"kamaee1","volume":0.5,"file":"SE_Weapon_0043.mp3"}
+	彼らの左側の車線、そこにいたＧＭの古ぼけたセダン、
+	そしてフォードのＡ型、どこにでもいるその車の窓
+	ガラスが、降りていた。そこから……
+
+@@soundfade{"time":500,"volume":0,"target":"kamaee1"}
+@@soundfade{"time":500,"volume":0,"target":"kamae1"}
+	複数の銃口、そして血ばしった目のギャングたちの狂
+	気で歪んだ顔が……マフィアたちを狙っていた。
+
+@@message{"faceFile":"","label":"ＮＹマフィア１","voiceFile":"","target":"message"}
+	「く、くそ……！　左だ！　ギャング――」
+
+//;SE:マシンガン乱射　ショットガンコミ
+
+@@se{"playCount":0,"ambient":false,"id":"MachineGun1","volume":0.7,"file":"SE_Weapon_0005.mp3"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@se{"playCount":0,"ambient":false,"id":"Shotgun1","volume":1,"file":"SE_Weapon_0045.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"glass1","volume":1,"file":"SE_Action_0003.mp3"}
+@@wait{"force":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"hakai1","volume":0.65,"file":"SE_A1_08143.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"gucya1","volume":1,"file":"SE_ld1_00080.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"butubutu.png"}
+@@soundfade{"time":1500,"volume":0,"target":"glass1"}
+@@soundfade{"time":1500,"volume":0,"target":"hakai1"}
+@@soundfade{"time":1500,"volume":0,"target":"gucya1"}
+	マフィアたちがスーツの下から銃を抜く間もなく。
+	至近距離からぶちまけられたマシンガンの弾丸、そし
+	てショットガンの鹿撃ち玉が……
+
+@@image{"file":"BG03_64_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.6,"y":-14,"flipX":false,"file":"BG00_03_red_and_black.png"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"MachineGun1"}
+@@soundfade{"time":500,"volume":0,"target":"Shotgun1"}
+//;SE:車に着弾、ズタボロに連打
+
+@@message{"target":"message"}
+	手の届くほどの距離からＮＹの車列に打ち込まれ、車
+	体は中に乗せた人間ごと、ウェハースのように砕かれ
+	て――残骸に、肉片になっていった。
+
+//;シーン切り替え　フェードアウト
+// →[divan11_04freightdpt:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

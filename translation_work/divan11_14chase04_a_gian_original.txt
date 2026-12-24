@@ -1,0 +1,70 @@
+//シーンID[ divan11_14chase04_a_gian ]
+
+@@image{"file":"BG03_30_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;ラグトリフフラグ:ジャンが名刺を受け取っている場合
+
+@@message{"target":"message"}
+	……そうだ――
+	……俺が、死体になるとしても――
+	……掃除が、いる。それなら――
+
+@@message{"target":"message"}
+	俺は、泣きわめきながらフォードを運転している
+	器用なランドルフォの方を向き……
+	……やばい、口が……重い……
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_0_0_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0422.mp3","target":"message"}
+	「な……なンすか、ジャンさん！？」
+
+@@se{"playCount":0,"ambient":false,"id":"te1","volume":1,"file":"SE_Apparel_0006.mp3"}
+	俺は、まだ動いてくれる右手で……
+	上着の隠しに手を突っ込み、そこから――
+	血と脂汗でへろった紙切れを。
+
+@@soundfade{"time":500,"volume":0,"target":"te1"}
+@@se{"playCount":0,"ambient":false,"id":"kami1","volume":0.75,"file":"SE_A6_17468.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"kami1"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	……あった。
+	やけにラヴリーな名刺をつまみ出して……
+	それをランドルフォに突き出した。
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_0_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0423.mp3","target":"message"}
+	「な……なんですか、これ？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_3_0_1_2_0_0.png","label":"ジャン","voiceFile":"gian_2316.mp3","target":"message"}
+	「そこに、電話してくれ……
+	　――俺はもう、無理だ……
+	　ラグトリフ、っていう掃除屋に、ハナシを――」
+
+//;SE:ドサッ　ジャンさんの身体が落ちる
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical02_vrt.png"}
+@@se{"playCount":0,"ambient":false,"id":"dosa1","volume":1,"file":"SE_Action_0008.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"dosa1"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0424.mp3","target":"message"}
+	「えっ、え！？　そんな……掃除屋って……？
+	　……え。
+	　あ、あ！？　ジャンさん、ジャンさ……」
+
+@@soundfade{"time":1000,"volume":0,"target":"dosa1"}
+//;フェードアウトへ
+//;演出背景　デイバンの市街　夜など
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"10_fa_randy_bad1_0_6_3_1_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0425.mp3","target":"message"}
+	「……ジャンさぁああん…………！！」
+
+// →[divan11_15utopia01:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

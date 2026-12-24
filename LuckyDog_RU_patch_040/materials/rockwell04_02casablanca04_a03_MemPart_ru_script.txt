@@ -1,0 +1,66 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+//;EV▽▽▽
+//;bad_035
+
+@@se{"playCount":0,"ambient":false,"id":"yoru","volume":1,"file":"SE_RBSE_0261.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf04_cylindrical03_hrz.png"}
+@@image{"file":"bad_ev035_rockwell04_02casablanca04_a03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf04_cylindrical06_slt_rt.png"}
+@@soundfade{"time":750,"volume":0,"target":"yoru"}
+	…………!
+
+@@message{"label":"Бакши","voiceFile":"baxy_0630.mp3","target":"message"}
+	«Я ведь а. Один раз изнасиловав использованным сделал дыру
+	повторно использовать хобби, нет ведь. Запомни»
+
+@@image{"file":"bad_ev035_rockwell04_02casablanca04_a03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"Джан","voiceFile":"gian_0951.mp3","target":"message"}
+	«……Ц! Чёрт……! Запомни, ты……»
+
+@@message{"label":"Бакши","voiceFile":"baxy_0631.mp3","target":"message"}
+	«О-о. Оуоу, о-у. Хорошая морда ведь а-ан. Хорошо-и ведь. Опять
+	член встанешь похоже. ……Тто, нельзя-нельзя»
+
+@@message{"target":"message"}
+	Сумасшедший парень весело будто
+	смеялся —— и меня раздражал, гордости
+	осколки в мелочь растоптав из ——
+
+//;EVここまで▲▲▲
+//;SE:バクシー足音
+@@se{"playCount":0,"ambient":false,"id":"step","volume":1,"file":"SE_Footstep_0057_a.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"BG02_07_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"02_st_baxy_rockwell.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"volume":0,"target":"step"}
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0632.mp3","target":"message"}
+	«Сондзя-на. Старика от что-то, поручение есть если опять приду
+	ведь»
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

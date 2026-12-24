@@ -1,0 +1,38 @@
+//シーンID[ divan22_04boathouse06 ]
+
+@@sound{"file":"BGM_bad20.mp3","volume":1}
+@@image{"y":-14,"file":"BG03_13_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0}
+@@image{"y":-14,"file":"vignette_01.png","flipX":false,"target":"EFF1"}
+@@image{"y":-14,"file":"vignette_01.png","flipX":false,"target":"EFF2"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+//;フェードアウト　黒画面へ　～ジングルベルの音を残す？
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[divan22_04boathouse06_a:＜P_EnsureRing_01 == ON＞]
+// →[divan22_05boi:＜P_EnsureRing_01 == OFF＞]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

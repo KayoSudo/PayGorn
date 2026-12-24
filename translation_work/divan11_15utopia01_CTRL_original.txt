@@ -1,0 +1,14 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"divan11_15utopia01"},"global":false}
+// ▼▼[divan11_15utopia01]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__divan11_15utopia01"}
+//▼条件分岐：複合条件
+@@if{"query":[{"value":"0","name":"Flag_P_RagGian","exp":"=="},{"value":"1","name":"Flag_P_RagMax","exp":"=="}],"type":"and"}
+@@call{"clearAfter":true,"id":"__divan11_15utopia01_b_max_CTRL"}
+@@else
+@@call{"clearAfter":true,"id":"__divan11_15utopia01_a_gian_CTRL"}
+@@endif
+// ▽分岐
+// selectlabel{"label":"＜P_RagGian == ON＞","call":"__divan11_15utopia01_a_gian_CTRL"}
+// selectlabel{"label":"＜P_RagMax == ON＞","call":"__divan11_15utopia01_b_max_CTRL"}

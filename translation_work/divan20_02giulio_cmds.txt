@@ -1,0 +1,94 @@
+//シーンID[ divan20_02giulio ]
+
+@@image{"file":"BG03_39_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;■屋敷に幽閉中のジュリオ。
+//;ボンドーネとガルデルリの会話を盗み聞き。
+//;遂にジャンの居場所を知る。
+//;場面切り替え
+//;背景:デイバン/高級住宅街/ボンドーネ邸/庭（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_41_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@message{"faceFile":"05_fa_giulio_bad1_0_0_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0212.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+//;↓うつろジュリオモードですが、胸の奥にポッと火が……
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0213.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+//;SE:ジュリオ足音　通常
+
+@@se{"playCount":0,"ambient":false,"id":"GiuStep1","volume":1,"file":"SE_Footstep_0047.mp3"}
+@@image{"file":"BG03_41_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+
+@@soundfade{"time":1000,"volume":0,"target":"GiuStep1"}
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_2_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0214.mp3","target":"message"}
+
+//;ちょっとかなりあぶない歓喜がどくどくと……
+@@message{"faceFile":"05_fa_giulio_bad1_0_4_3_2_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0215.mp3","target":"message"}
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_4_4_2_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0216.mp3","target":"message"}
+
+//;SE:ジュリオ歩くスタスタ　少し早く
+//;SE:ジュリオ加速ダッシュ　ダダッと走ってから飛ぶ　消える
+//;画面切り替え　ジュリオ高速移動
+
+@@se{"playCount":0,"ambient":true,"id":"GiuStep2","volume":1,"file":"SE_Footstep_0033.mp3"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@soundfade{"time":500,"volume":0,"target":"GiuStep2"}
+//;SE:ジュリオダッシュ　軽めの音
+
+@@se{"playCount":0,"ambient":false,"id":"dash1","volume":1,"file":"SE_RBSE_0252.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@image{"file":"BG03_41_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@soundfade{"time":500,"volume":0,"target":"dash1"}
+
+//;SE:ジュリオダッシュ　軽めの音
+//;SE:ジャンプ
+
+@@se{"playCount":0,"ambient":false,"id":"jump1","volume":1,"file":"SE_A1_07140.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"moonmask_inv.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"moonmask_inv.png"}
+@@soundfade{"time":500,"volume":0,"target":"jump1"}
+
+@@message{"target":"message"}
+
+//;SE:ジャンプ　乗り越え
+
+@@se{"playCount":0,"ambient":false,"id":"jump2","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@soundfade{"time":1000,"volume":0,"target":"jump2"}
+
+// →[divan20_03rockfort01:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

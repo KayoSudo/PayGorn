@@ -1,0 +1,170 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+
+//;EV▽▽▽範囲未定:bad_ev081
+@@image{"file":"bad_ev081_divan20_06rockfort04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@sound{"volume":1,"file":"BGM_bad06.mp3"}
+@@message{"label":"ジュリオ","voiceFile":"giulio_0302.mp3","target":"message"}
+	「――！！　ア……ぁ……！？」
+
+@@message{"label":"ジュリオ","voiceFile":"giulio_0303.mp3","target":"message"}
+	「……ジャ……ン、さ……？」
+
+@@message{"target":"message"}
+	その銃口は――
+
+@@message{"target":"message"}
+	目に見えない杭のようにジュリオの頭蓋を狙って、貫
+	いていた。
+	威嚇や警告などではない、その照準は――
+
+@@message{"target":"message"}
+	引き金にかけられた指が、コイン一枚動かすほどの力
+	を込めただけで撃針が弾丸の雷管を打ち、炸薬が破裂。
+	４５口径の鉛弾を亜音速で撃ち出し、そして――
+
+@@message{"target":"message"}
+	――その照準の先にいる相手を、殺す。
+
+@@message{"target":"message"}
+	……クソ、ストロンツォ！　いったい……
+	何が起こっていたのか、わからなかった――
+	やっと、身体が動いた……反応した。
+
+@@message{"target":"message"}
+	……バクシーの野郎が吼えて、ジュリオと殺りあった、
+	そこから――クソ、何秒たった？
+	速すぎて、動きすぎて……何がなんだかわからなかった。
+
+@@message{"target":"message"}
+	……ぎりぎり――ジュリオを、止められた――のか？
+
+@@message{"target":"message"}
+	……ちくしょう、カッツォ……くそ！
+	俺はルガーの銃口を――
+	ジュリオに、その頭に向けて引き金に指をかけていた。
+
+@@message{"target":"message"}
+	……ようやく――ジュリオが、止まった。
+	……いや、世界が――凍りついちまったみたいに。
+	……ジュリオも、バクシーも、俺も。
+
+@@message{"target":"message"}
+	その中で、俺の息をする音だけが響いて……いた。
+	……ファンクーロ、ちくしょう……！
+	俺は――なにをやってる…………？
+
+@@message{"label":"ジュリオ","voiceFile":"giulio_0304.mp3","target":"message"}
+	「……あ、あ……　ジャン、さ…………ん……」
+
+@@message{"target":"message"}
+	ジュリオの目が、眼球だけが動いてこちらを見ていた。
+	その目は、ホルマリンの中で浮かんでいる標本みたい
+	にただ、見開かれて、すべての感情が欠落して――
+
+@@message{"label":"ジュリオ","voiceFile":"giulio_0305.mp3","target":"message"}
+	「……ジャ……あ、あ……
+	　ジャンさん、が……
+	　――俺を、撃つ……ん、ですか…………」
+
+@@message{"target":"message"}
+	……ジュリオの目が、俺を見ていた。
+	恐怖も、憎悪も、懇願も、悲哀も、歓喜も、何も無い。
+	ただ……俺を見ているだけの、目だった。
+
+@@message{"label":"ジャン","voiceFile":"gian_2627.mp3","target":"message"}
+	「やめろ……
+	　ジュリオ、もう……やめて、くれ……」
+
+@@message{"label":"ジュリオ","voiceFile":"giulio_0306.mp3","target":"message"}
+	「ど、どうして……ですか、ジャンさん……
+	　俺は、あなたを――」
+
+@@message{"label":"ジャン","voiceFile":"gian_2628.mp3","target":"message"}
+	「やめろ……
+	　……おまえを、撃ちたく……ねえんだ！
+	　ジュリオ……！　そいつから、離れろ」
+
+@@message{"label":"ジュリオ","voiceFile":"giulio_0307.mp3","target":"message"}
+	「……な、なぜ……ですか……
+	　こいつらを、殺せば――
+	　ジャンさん、あなたはもとに戻れる……」
+
+@@message{"label":"ジュリオ","voiceFile":"giulio_0308.mp3","target":"message"}
+	「また、俺たちのところに――」
+
+//;SE:銃を構える　チャキ
+@@se{"playCount":0,"ambient":false,"id":"kamae1","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@soundfade{"time":1500,"volume":0,"target":"kamae1"}
+@@message{"label":"ジャン","voiceFile":"gian_2629.mp3","target":"message"}
+	「……戻れるわけ……ねえだろ……！
+	　もう、俺は――……すまねえ、ジュリオ」
+
+@@message{"target":"message"}
+	……ファンクーロ、くそったれ……！
+	……なんで、俺は引き金を引いてねえんだ……
+
+@@message{"target":"message"}
+	……どうして、こんなことになっちまったんだろう。
+	……最初は、スタートは同じ場所だったのに――
+	……もう、道も、ゴールも。バラバラになっちまった。
+
+@@message{"target":"message"}
+	……なのに――
+	なんで、俺はジュリオを撃ってねえんだ……？
+	……なんで……
+
+@@message{"label":"ジャン","voiceFile":"gian_2630.mp3","target":"message"}
+	「……俺はもう、戻れねえんだ。ジュリオ。
+	　俺は……ロックウェルのギャング――
+	　バッドドッグ・ジャンカルロなんだ、よ……」
+
+@@message{"target":"message"}
+	俺は口を震わせて、その言葉を吐き出す。
+	――ジュリオは。
+	俺の方を生気のない目で見たまま、だが。
+
+@@message{"target":"message"}
+	ジュリオの顔が、唇が……震え、そして。
+
+@@message{"label":"ジュリオ","voiceFile":"giulio_0309.mp3","target":"message"}
+	「……どうして……どうして、ですか……
+	　だ……だったら――
+	　お……お、俺も……ジャンさん、そっちに……」
+
+@@message{"label":"ジュリオ","voiceFile":"giulio_0310.mp3","target":"message"}
+	「俺も……ジャン、さんと――」
+
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

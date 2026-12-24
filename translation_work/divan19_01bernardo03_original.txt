@@ -1,0 +1,201 @@
+//シーンID[ divan19_01bernardo03 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad15.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@image{"file":"BG03_18_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	もう、受話器の向こうからはなんの声も、しない。
+	ただ、通話切れのノイズだけが流れ……
+
+//;SE:受話器をテーブルに落とす　ゴトリ
+
+@@message{"target":"message"}
+	ベルナルドの身体は、自分の重みに耐えかねたように
+	がくりと折れ、受話器を握った手がテーブルに落ちた。
+	彼の身体は、何かの影のようにそのまま……動かない。
+
+@@message{"target":"message"}
+	そこに……
+
+//;SE:控えめノック　ドアが開く
+
+@@se{"playCount":0,"ambient":false,"id":"knock1","volume":1,"file":"SE_Facilities_0018.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"knock1"}
+	部屋の中の様子をうかがうようなノックの音。
+	そしてそれに、ドアの開く音が続いて……
+	ザネリと、数人の部下が電気の玉座に戻ってきた。
+
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":0.65,"file":"SE_Facilities_0033.mp3"}
+@@image{"file":"BG03_18_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"door1"}
+@@wait{"force":false,"time":1000}
+@@message{"faceFile":"43_fa_zanni_0_0_0_1_1_0.png","label":"ザネリ","voiceFile":"zanni_0034.mp3","target":"message"}
+	「……コマンダンテ――今の、お電話……」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_2_0_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0349.mp3","target":"message"}
+	「……。すまない、おまえたち。
+	　俺は裏切りを働いたのと、同じだな……」
+
+@@message{"faceFile":"43_fa_zanni_0_0_1_1_1_0.png","label":"ザネリ","voiceFile":"zanni_0035.mp3","target":"message"}
+	「勝手をして……申し訳ありません。
+	　いまの通話ですが――
+	　隣の部屋で、回線を追跡……しました」
+
+@@message{"faceFile":"43_fa_zanni_0_0_0_1_1_0.png","label":"ザネリ","voiceFile":"zanni_0036.mp3","target":"message"}
+	「交換台のジョバンニから、報告がきました」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_0_0_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0350.mp3","target":"message"}
+	「……そうか。
+	　ジャンはどこに、いた」
+
+@@message{"faceFile":"43_fa_zanni_0_0_0_1_1_0.png","label":"ザネリ","voiceFile":"zanni_0037.mp3","target":"message"}
+	「それが……。
+	　真下に……歩道の公衆電話です」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_3_3_3_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0351.mp3","target":"message"}
+	「……な……！！」
+
+//;SE:ガタッ
+
+@@se{"playCount":0,"ambient":false,"id":"tatsu1","volume":1,"file":"SE_LF_0015.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"tatsu1"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@se{"playCount":0,"ambient":true,"id":"BeStep1","volume":1,"file":"SE_Footstep_0022.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@soundfade{"time":1500,"volume":0,"target":"BeStep1"}
+	感電でもしたように、ベルナルドが席を立った。
+	そして彼は……もう何も言わず、部下たちを押しのけ
+	るようにして部屋から走り出し、廊下を――
+
+@@se{"playCount":0,"ambient":true,"id":"BeStep2","volume":1,"file":"SE_Footstep_0026.mp3"}
+//;背景:デイバン/デイバンホテル/外観（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_14_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//;SE:猛ダッシュ　革靴ベルナルド
+@@soundfade{"time":1500,"volume":0,"target":"BeStep2"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"03_fa_bernardo_bad1_0_4_2_3_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0352.mp3","target":"message"}
+	「……ッ！　は、はあ、ハア……！
+	　ジャン…………！」
+
+@@message{"target":"message"}
+	ホテルから駆け出したベルナルドは、歩道にある公衆
+	電話の前で。
+
+@@message{"target":"message"}
+	無人のハーフボックスの前で――
+
+//;SE:走ってくる部下たち
+@@message{"faceFile":"03_fa_bernardo_bad1_0_2_2_2_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0353.mp3","target":"message"}
+	「……く……。やられた、よ……は、ハハ……」
+
+@@message{"faceFile":"43_fa_zanni_0_2_1_2_1_0.png","label":"ザネリ","voiceFile":"zanni_0038.mp3","target":"message"}
+	「コマンダンテ……
+	　まさか、ここにドッグ・グレイブのボスが来るとは
+	　――」
+
+@@message{"faceFile":"","label":"ベルナルドの部下","voiceFile":"","target":"message"}
+	「警戒は万全、でしたが……
+	　まさか……こんな形で来られるとは」
+
+@@message{"target":"message"}
+	部下たちの声に、ベルナルドは何も答えず……
+	無人の電話ボックスに、汗と涙が混じったような目を
+	向け、眼鏡を外しそれを拭い。
+
+@@message{"target":"message"}
+	その目が、ふと。
+
+@@soundfade{"volume":0,"time":1000}
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_3_3_0_0_1_1.png","label":"ベルナルド","voiceFile":"bernardo_0354.mp3","target":"message"}
+	「……。こいつは……」
+
+@@se{"playCount":0,"ambient":false,"id":"te1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"te1"}
+	ベルナルドは、公衆電話の受話器。
+	そのケーブルの中ほどに結ばれていた、何かの
+	黒い布切れに目を向け、手を伸ばす。
+
+@@message{"target":"message"}
+	部下たちも、少し遅れてその黒い布に気づく。
+
+@@message{"faceFile":"43_fa_zanni_0_0_2_2_1_0.png","label":"ザネリ","voiceFile":"zanni_0039.mp3","target":"message"}
+	「これ……まさか――」
+
+@@message{"target":"message"}
+	ベルナルドが手にしたその黒い布は――細手の、
+	ネクタイ。
+	そしてそれは……
+
+@@message{"target":"message"}
+	彼ら、ベルナルドの部下。オルトラーニ隊の一員
+	として認められたものが、その証として締めてい
+	る黒いネクタイ……だった。
+
+@@message{"faceFile":"43_fa_zanni_0_0_1_2_1_0.png","label":"ザネリ","voiceFile":"zanni_0040.mp3","target":"message"}
+	「なんで、これがこんなところに――
+	　コマンダンテ……これは」
+
+@@message{"target":"message"}
+	黒いシルクを、ベルナルドの手指と目が追い――
+	ネクタイの裏地に、その目が留まる。
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_2_3_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0355.mp3","target":"message"}
+	「……。やはり――あいつ、か…………」
+
+@@message{"faceFile":"43_fa_zanni_0_0_2_0_1_0.png","label":"ザネリ","voiceFile":"zanni_0041.mp3","target":"message"}
+	「えっ……」
+
+@@message{"target":"message"}
+	ザネリは、自分の締めているネクタイの裏地にも小さ
+	く、イニシャルが刺繍されているのを思い出して――
+	隊長の手の中を、見る。
+
+//;素でヴァルターを知らない。ザネリはエリート。
+@@message{"faceFile":"43_fa_zanni_0_0_1_2_1_0.png","label":"ザネリ","voiceFile":"zanni_0042.mp3","target":"message"}
+	「……？　……誰でしたっけ――」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_0_3_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0356.mp3","target":"message"}
+	「ノイラートだ。ヴァルター・ノイラート。
+	　……ドイツ系なんで正規の兵隊になれなかった男だ。
+	　まさか、あいつが――ここまでやるとは……」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_5_1_1_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0357.mp3","target":"message"}
+	「……くそっ……！
+	　なんてことだ、俺もルキーノも――
+	　木っ端扱いしていた相手に、ここまでやられたのか」
+
+@@message{"faceFile":"43_fa_zanni_0_2_0_3_1_0.png","label":"ザネリ","voiceFile":"zanni_0043.mp3","target":"message"}
+	「そいつが、組織を裏切ってギャングに……？
+	　――すぐに、身元を洗います。
+	　そいつの家族が何か知っているかも――」
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_3_5_1_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0358.mp3","target":"message"}
+	「よせ。もういい。俺たちの……負けだ。
+	　これ以上、俺に恥をかかせるな――」
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+	ベルナルドはそのネクタイを解き、手に握ると。
+	眼前に広がる道路を、そしてデイバンの街を――
+	彼らの敵が潜んでいたその街を、見……
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_0_3_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0359.mp3","target":"message"}
+	「……やられたよ。……ヴァルター……」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// →[divan20_01bondone:]
+// END

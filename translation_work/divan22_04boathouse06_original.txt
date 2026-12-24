@@ -1,0 +1,60 @@
+//シーンID[ divan22_04boathouse06 ]
+
+@@sound{"file":"BGM_bad20.mp3","volume":1}
+@@image{"y":-14,"file":"BG03_13_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0}
+@@image{"y":-14,"file":"vignette_01.png","flipX":false,"target":"EFF1"}
+@@image{"y":-14,"file":"vignette_01.png","flipX":false,"target":"EFF2"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+	……くそ。
+	ハラの奥が、真っ黒に冷えているのを感じる。
+	身体の熱さでは、たぶんそいつは溶かせない――
+
+@@message{"target":"message"}
+	バクシーは鼻で笑っていたが――
+	……明日、このデイバンのどこかで――
+	……煤だらけの雪を赤く染めて、俺は死ぬ――
+
+@@message{"target":"message"}
+	……トランプの山の中から１枚引いたら赤と黒の、四
+	つのスートのどれかが出るくらいの確率で。
+
+@@message{"target":"message"}
+	……そんな、勝ち目の見えねえバクチに――
+	……明日、俺たちは突っ込む。
+	……勝ち目は、５２枚の札以外の、１枚。
+
+@@message{"target":"message"}
+	ポーカーのデタラメ勝負をするときに混ぜる、１枚。
+	道化だか悪魔だかの、絵札たった１枚。
+	そいつをイッパツで引くくらいの確率……
+
+@@message{"target":"message"}
+	……いや、もっと低い――ほとんど目のねえバクチか。
+
+@@message{"target":"message"}
+	その勝負に、明日俺たちは突っ込む。
+	――バクシーは、鼻で笑っていたが。
+	ビビってるな、俺…………
+
+@@message{"target":"message"}
+	だが、もう――
+	俺はバクチのテーブルに、乗っかっちまってる。
+	ビビろうが、見ないフリをしようが……明日。
+
+@@message{"target":"message"}
+	――勝負だ………………！！
+
+//;フェードアウト　黒画面へ　～ジングルベルの音を残す？
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[divan22_04boathouse06_a:＜P_EnsureRing_01 == ON＞]
+// →[divan22_05boi:＜P_EnsureRing_01 == OFF＞]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

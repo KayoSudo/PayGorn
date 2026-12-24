@@ -1,0 +1,22 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"divan11_14chase04"},"global":false}
+// ▼▼[divan11_14chase04]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__divan11_14chase04"}
+//▼条件分岐：複合条件
+@@if{"query":[{"value":"0","name":"Flag_P_RagGian","exp":"=="},{"value":"0","name":"Flag_P_RagMax","exp":"=="}],"type":"and"}
+//○複数の条件の全てに適合したとき
+@@call{"clearAfter":true,"id":"__divan11_14chase04_c_badend_CTRL"}
+@@endif
+//----
+
+@@if{"query":[{"value":"0","name":"Flag_P_RagGian","exp":"=="},{"value":"1","name":"Flag_P_RagMax","exp":"=="}],"type":"and"}
+@@call{"clearAfter":true,"id":"__divan11_14chase04_b_max_CTRL"}
+@@else
+//×複数の条件のどれにも適合しないとき
+@@call{"clearAfter":true,"id":"__divan11_14chase04_a_gian_CTRL"}
+@@endif
+// ▽分岐
+// selectlabel{"label":"＜P_RagGian == ON＞","call":"__divan11_14chase04_a_gian_CTRL"}
+// selectlabel{"label":"＜P_RagGian == OFF and P_RagMax == ON＞","call":"__divan11_14chase04_b_max_CTRL"}
+// selectlabel{"label":"＜P_RagGian == OFF and P_RagMax == OFF＞","call":"__divan11_14chase04_c_badend_CTRL"}

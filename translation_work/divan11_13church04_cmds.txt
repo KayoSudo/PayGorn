@@ -1,0 +1,76 @@
+//シーンID[ divan11_13church04 ]
+@@sound{"volume":1,"file":"BGM_09.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;SE:ドア開け　出てゆく
+//;背景:デイバン/ダウンタウン/教会/外観（夜）
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":0.75,"file":"SE_S051-5602.mp3"}
+@@image{"file":"BG03_46_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":250}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0027.mp3"}
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@layervisible{"visible":false,"id":"message"}
+//;SE:カラス　はばたき　鳴き声
+
+@@se{"playCount":0,"ambient":false,"id":"hane1","volume":0.2,"file":"SE_A5_11346.mp3"}
+@@se{"playCount":2,"ambient":false,"id":"hane2","volume":0.5,"file":"SE_RBSE_0252.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"crow1","volume":0.3,"file":"SE_A5_11345.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":2500,"volume":0,"target":"crow1"}
+@@soundfade{"time":1500,"volume":0,"target":"hane1"}
+
+@@image{"file":"BG50_01_09.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+
+@@message{"target":"message"}
+
+@@se{"playCount":0,"ambient":false,"id":"hane3","volume":0.2,"file":"SE_A5_11346.mp3"}
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@soundfade{"time":1500,"volume":0,"target":"hane2"}
+@@soundfade{"time":1500,"volume":0,"target":"hane3"}
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2263.mp3","target":"message"}
+
+//;SE:カラスたちの鳴き声
+//;SE:その中で、１羽の鳴き声
+
+@@se{"playCount":0,"ambient":false,"id":"crow2","volume":0.3,"file":"SE_A5_11345.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"crow2"}
+@@message{"target":"message"}
+
+@@soundfade{"volume":0,"time":1500}
+
+@@se{"id":"hane5","ambient":false,"volume":0.8,"file":"SE_A5_11346.mp3"}
+@@colorflush{"color":-171127604,"time":150,"postTime":250,"preTime":150}
+@@soundfade{"time":750,"volume":0,"target":"hane5"}
+@@message{"target":"message"}
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2264.mp3","target":"message"}
+
+//;演出SE　悪い予感が直感に　ドックン
+
+@@se{"playCount":0,"ambient":false,"id":"dokun1","volume":1,"file":"SE_Medical_0003.mp3"}
+@@image{"file":"damage_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf05_circle01.png"}
+@@image{"file":"BG50_01_09.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf05_circle01.png"}
+
+@@soundfade{"time":500,"volume":0,"target":"dokun1"}
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep2","volume":1,"file":"SE_S181-43.mp3"}
+@@message{"target":"message"}
+
+@@soundfade{"time":1500,"volume":0,"target":"GianStep2"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant04_blow.png"}
+// 演出;SE:ジャンさんダッシュ　教会の方へ
+// →[divan11_13church05:]
+@@sestop{}
+// END

@@ -1,0 +1,57 @@
+//シーンID[ rockwell06_01casablanca08 ]
+@@image{"y":-14,"file":"BG02_07_03.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;場面転換　黒画面から
+//;演出　シャワーの音
+//;背景:ロックウェル/カサブランカ/モーテル/シャワールーム
+//;さびれて汚れてる
+
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphamask{"duration":1500,"systemAreaVisible":false,"pattern":"amf02_horizontal01.png","reverse":false}
+@@wait{"time":2500,"force":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Water_0005_b.mp3","id":"sawa_hineri"}
+@@sound{"file":"BGM_bad20.mp3","volume":0}
+@@soundfade{"time":1000,"volume":1}
+@@wait{"time":1000,"force":false}
+@@se{"ambient":true,"playCount":0,"volume":0,"file":"SE_A5_14438_b.mp3","id":"sawa"}
+@@soundfade{"volume":0.5,"target":"sawa","time":1000}
+@@image{"y":-14,"file":"BG02_08_01.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@soundfade{"target":"sawa_hineri","volume":0}
+@@wait{"time":1500,"force":false}
+@@message{"target":"message"}
+	…В том душе с самого начала только
+	воды вентиль и был прикреплён. Из того
+	душа переполняющаяся вода…
+
+@@message{"target":"message"}
+	Сила только есть — спасением было. И
+	вода тёплая тоже сейчас как раз
+	хорошо….
+
+@@message{"target":"message"}
+	…Тело смывать, сколько прошло времени,
+	интересно. В тюрьме, скотный сарай
+	будто общая душевая комната
+
+@@message{"target":"message"}
+	пользоваться заставляли с тех пор,
+	сколько…?
+
+@@message{"target":"message"}
+	…………. О той тюрьме тоже — о той
+	чёртовой Мэдисон тюрьме тоже — сильно,
+	давнее время будто чувствуется.
+
+@@message{"target":"message"}
+	…Я, сильный напор воды головой целиком
+	погрузившись. …Пыль и пот, и грязь
+	исчезают чувствовал. …Такая ванна, не
+
+@@message{"target":"message"}
+	плохо.
+
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[rockwell06_01casablanca08_sub:＜count_Baxy 8以上＞]
+// →[rockwell06_01casablanca09:＜条件外＞]
+// END

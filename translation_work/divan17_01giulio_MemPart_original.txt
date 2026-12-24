@@ -1,0 +1,103 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"Clock","volume":0,"file":"SE_clock_sec.mp3"}
+@@soundfade{"time":5000,"volume":0.15,"target":"Clock"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//EV058▽▽▽▽▽▽▽▽▽▽▽▽
+//;↓今日もジャンさんの情報が集まった……
+@@image{"file":"bad_ev058_divan17_01giulio.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+//05_fa_giulio_bad1_1_1_2_0_0_0_0.png
+@@message{"label":"ジュリオ","voiceFile":"giulio_0208.mp3","target":"message"}
+	「……フ、ふ…………」
+
+@@message{"target":"message"}
+	ジュリオ・ディ・ボンドーネは――
+	暗闇の中で、ラジオから流れてくるデイバン市の有様
+	に耳を傾け、そして飢えるように求めている、ある名を。
+
+@@message{"target":"message"}
+	――ジャンカルロ。――バッドドッグ。
+
+@@message{"target":"message"}
+	その名前がニュースで流れるたび、ギャングたちの
+	襲撃が行われるたび、その場所をデイバンの地図に
+	記録し、脳内に記憶のナイフで刻み込んで……
+
+@@message{"target":"message"}
+	直属の護衛がこっそりと持ち込んでくれる、新聞。
+	それらの、ドッグ・グレイブに関連する記事を、
+	切り抜き……
+
+@@message{"target":"message"}
+	そして――
+
+//;※画面演出　～イヴァンと対峙しているジャンさんイベント画像の一部？
+@@message{"target":"message"}
+	バッドドッグ・ジャンカルロの記事を……集め。
+	部屋中に、何かの壁紙のように貼り付け――
+	ジャンカルロの情報が充満する中、次期当主の青年は。
+
+//05_fa_giulio_bad1_1_3_0_1_0_0_0.png
+@@message{"label":"ジュリオ","voiceFile":"giulio_0209.mp3","target":"message"}
+	「……すぐに、俺が……助け、ます……
+	　ギャングなんかに――
+	　利用されて、しまって……ジャン、さん……」
+
+@@message{"target":"message"}
+	部屋の中には、どこで手に入れてきたのか警察が保管
+	しているジャンカルロの、過去の逮捕時の資料。
+	マグショットや調書なども貼られ、散らばっていた。
+
+//05_fa_giulio_bad1_1_3_4_2_0_0_0.png
+@@message{"label":"ジュリオ","voiceFile":"giulio_0210.mp3","target":"message"}
+	「……すぐに、見つけ出します……助け、ます……
+	　俺が――
+	　……こんな有様で、すみま、せん……」
+
+//05_fa_giulio_bad1_1_4_2_2_0_0_0.png
+@@message{"label":"ジュリオ","voiceFile":"giulio_0211.mp3","target":"message"}
+	「ジャンさん……まって、いてください…………」
+
+@@message{"target":"message"}
+	暗闇の中……
+	幽閉されているボンドーネ家の次期当主、ジュリオの。
+	ジュリオ・ディ・ボンドーネの端正な顔が――
+
+//通常時は時計をここからFO
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@soundfade{"time":5000,"volume":0,"target":"Clock"}
+@@endif
+//△△△△△
+
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"frame.png"}
+	小さく、暗い情念を燃やした笑みを浮かべて……いた。
+
+//EVここまで▲▲▲▲▲▲▲▲▲▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"time":1000,"volume":0,"target":"Clock"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

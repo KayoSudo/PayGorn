@@ -1,0 +1,172 @@
+//シーンID[ divan10_02dgattack03 ]
+
+@@sound{"volume":1,"file":"BGM_gt01.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;テシカガチーム
+//;背景:デイバン/デイバン港（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:男たちのざわめき　暴動手前　～シーンのあいだずっと続く？
+
+@@message{"target":"message"}
+	―デイバン港二番埠頭―
+
+//;↓デモのアジテーション
+@@message{"faceFile":"","label":"荷揚人夫","voiceFile":"","target":"message"}
+	「……荷物を陸揚げさせるなー！
+	　船主どもが給料を払う気になるまで……
+	　この埠頭は使わせるなー！！」
+
+@@message{"label":"シカゴマフィア46","target":"message"}
+	「クソッタレ、乞食どもが……！
+	　てめえら！　散れ、散れ！
+	　誰に断って、ここでクダまいてやがる！」
+
+@@message{"faceFile":"","label":"シカゴマフィア47","voiceFile":"","target":"message"}
+	「ここの仕切りは俺たちブラックジャック組だ！
+	　さっさとデモをやめねえと――
+	　てめえら、生き地獄見せられてえか、ああ？」
+
+@@image{"file":"09_st_teshikaga_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0244.mp3","target":"message"}
+	「わあ、こわい。
+	　じゃあ先に……死に地獄、みてこいよ」
+
+//;SE:テシカガ専用　ぶっ刺し
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"knife_L_a.png"}
+@@se{"playCount":0,"ambient":false,"id":"zasyu1","volume":1,"file":"SE_RBSE_1322.mp3"}
+@@image{"file":"BG03_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"09_st_teshikaga_001.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"blood_04.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG03_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"09_st_teshikaga_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"zasyu1"}
+@@message{"faceFile":"","label":"シカゴマフィア47","voiceFile":"","target":"message"}
+	「グブ！　……ぎ、ギギギ……！」
+
+//;SE:ぶっ倒れ
+@@se{"playCount":0,"ambient":false,"id":"dosa1","volume":1,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"dosa1"}
+@@message{"faceFile":"","label":"シカゴマフィア46","voiceFile":"","target":"message"}
+	「な……！？　お、おい、どうした――ッ！
+	　ぎゃあ！！」
+
+@@se{"playCount":0,"ambient":false,"id":"boki1","volume":0.75,"file":"SE_ld1_00258.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":100}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@soundfade{"time":1500,"volume":0,"target":"boki1"}
+@@message{"faceFile":"","label":"シカゴマフィア46","voiceFile":"","target":"message"}
+	「ひっ、ひい！！　だ……誰か、たすけ……
+	　グ、ッぶぅう！　うがああ……」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+//;SE:踏まれて　骨がボキ　ボキボキ　ゴリ
+//;シーン切り替え
+//;↓ヴァルターの通信シーン
+//;背景:デイバン/ダウンタウン/ラピュータ02ホットリップ
+//;SE:カチカチカチ　ヴァルターの通話装置
+@@image{"file":"BG03_54_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":3,"ambient":false,"id":"kachi1","volume":0.4,"file":"SE_Fantasy_0013.mp3"}
+@@wait{"force":false,"time":750}
+@@soundfade{"time":500,"volume":0,"target":"kachi1"}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0373.mp3","target":"message"}
+	「……。符合を言え。
+	　――よし、ソヴィエトの潜入チーム。確認した。
+	　そちらの状況は？　予定外の問題は――」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0374.mp3","target":"message"}
+	「……わかった。同志メフィストに伝えてくれ。
+	　１０時……３０分に、ラピュータに通信するよう。
+	　君たちの革命に栄光あらんことを……」
+
+//;SE:鳴り響く電話
+@@se{"playCount":0,"ambient":true,"id":"bell1","volume":1,"file":"SE_Electric_0013.mp3"}
+@@image{"file":"BG03_54_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_3_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0375.mp3","target":"message"}
+	「……。なんだ？」
+
+//;SE:受話器を上げる
+@@soundfade{"time":250,"volume":0,"target":"bell1"}
+@@se{"playCount":0,"ambient":false,"id":"juwaki1","volume":1,"file":"SE_A6_14393.mp3"}
+@@image{"file":"BG03_54_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0376.mp3","target":"message"}
+	「…………」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0377.mp3","target":"message"}
+	「……ああ、テシカガ、君か。どうしたんだ？
+	　３０分に電話をしろとさっき――ずいぶん早い……
+	　……なに？　警察に身柄を確保されたヤツがいる？」
+
+//;オーガナイザー:組織化担当者
+@@message{"faceFile":"07_fa_walther_bad1_0_6_1_2_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0378.mp3","target":"message"}
+	「そいつの、セルでの階級は？　……シャイセ。
+	　オーガナイザーか。少し、まずいな。
+	　テシカガ、すまない。ソヴィエト第三に急行――」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0379.mp3","target":"message"}
+	「アジトを焼却して、我々の痕跡を灰にしてくれ。
+	　……君の言うとおりだったよ。
+	　君たちにとって第三は縁起が悪いんだったっけ」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_2_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0380.mp3","target":"message"}
+	「第四の候補の場所は……くそ、急いで探すよ。
+	　とにかく、今は第三の焼却を急いでくれ――
+	　ああ、捕まったヤツらはどうだっていい」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_2_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0381.mp3","target":"message"}
+	「どうせ連中はどんなに締め上げられたって君の本名
+	　すら知らないんだから――
+	　警察がジャンさんにたどり着ける可能性は、ゼロだ」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//;演出　会話しながらフェードアウト　次のシーンへ
+//;※　新聞演出　デイバン港での殺戮
+
+@@se{"playCount":0,"ambient":false,"id":"sinbunsi1","volume":1,"file":"SE_A6_17469.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"BG03_02_01.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@effect{"wait":true,"patterns":[{"params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]},"time":50,"pattern":"colorMatrix"}],"id":"UC_Sepia","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@wait{"force":false,"time":250}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	『デイバン港　犯人も凶器もない大量殺人！？
+	第二埠頭で行われていたデモ隊が撤収した後に残されて
+	いたのは人の形を留めていない無残な死体、肉、肉！』
+
+@@soundfade{"time":500,"volume":0,"target":"sinbunsi1"}
+	『デモ隊に暴力で解散させようと試みた暴力団員たちは
+	怒りに満ちた市民たちの波に飲み込まれ、そのまま踏
+	み殺されたか！？　現場に残っていた死体は１０体！』
+
+@@message{"target":"message"}
+	『今回のデモは、ウラでドッグ・グレイブが扇動してい
+	たという情報もあるが、実行犯なきこの大量殺人に対し
+	てデイバン市警そしてマフィアは無力！　完全に無力！』
+
+//;演出　会話しながらフェードアウト　次のシーンへ
+// →[divan10_02dgattack04:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@effect{"wait":true,"patterns":[{"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"time":30,"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@wait{"force":false,"time":500}
+@@sestop{}
+// END

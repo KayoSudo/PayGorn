@@ -1,0 +1,113 @@
+//シーンID[ divan23_06assist ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;背景:空（降雪）
+// ▼BG：画像コマンド
+@@image{"y":-14,"file":"BG50_01_06.png","target":"back","flipX":false}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@sound{"file":"BGM_bad08.mp3","volume":1}
+
+@@message{"target":"message"}
+
+//;SE:クラクション　パトカーのサイレン、複数
+//;SE:散発的な銃声
+
+@@se{"ambient":true,"playCount":0,"volume":0,"file":"SE_siren_C.mp3","id":"siren1"}
+@@soundfade{"volume":0.7,"target":"siren1","time":1500}
+
+//;背景:デイバン/ダウンタウン（昼、降雪、積雪）
+//;SE:パトカーのサイレン　複数
+@@image{"y":-14,"file":"BG03_45_03.png","target":"back","flipX":false}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf01_vertical01.png","reverse":true}
+@@message{"faceFile":"","target":"message","label":"浮浪児１","voiceFile":""}
+
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf02_horizontal02_blow.png","reverse":false}
+@@soundfade{"volume":0.3,"target":"siren1","time":1500}
+@@wait{"time":500,"force":false}
+//;シーン切り替え演出　同じ場所
+//;SE:パトカーのサイレン　少し離れた
+//;背景:デイバン/ダウンタウン/路地裏（昼、降雪、積雪）
+@@image{"y":-14,"file":"BG03_45_03.png","target":"back","flipX":false}
+@@alphafade{"time":750,"systemAreaVisible":false}
+@@message{"faceFile":"","target":"message","label":"浮浪児１","voiceFile":""}
+
+@@message{"faceFile":"","target":"message","label":"浮浪児１","voiceFile":""}
+
+@@message{"target":"message"}
+
+@@se{"ambient":false,"playCount":0,"volume":0.8,"file":"SE_A4_06086.mp3","id":"mobStep1"}
+@@soundfade{"volume":0,"target":"mobStep1","time":2000}
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Misc_0029.mp3","id":"fue1"}
+@@soundfade{"volume":0,"target":"fue1","time":1000}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Weapon_0034.mp3","id":"Pistol1"}
+@@colorflush{"preTime":100,"time":100,"postTime":100,"color":-33554433}
+@@soundfade{"volume":0,"target":"Pistol1","time":1000}
+@@soundfade{"volume":0,"target":"siren1","time":1500}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+//;SE:警官隊のホイッスル　銃声何発か
+//;シーン切り替え
+//;背景:デイバン/デイバン港（昼、降雪、積雪）
+//;SE:波の音　ざわめきと罵声～小さめ
+
+@@image{"y":-14,"file":"BG03_02_07.png","target":"back","flipX":false}
+@@alphafade{"time":750,"systemAreaVisible":false}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+//;↓ジャンさんに心酔して、街から逃げなかった男
+@@message{"faceFile":"","target":"message","label":"ＤＧ残党","voiceFile":""}
+
+//;SE:少し遠く、パトカーのサイレン、銃撃戦
+
+@@se{"ambient":false,"playCount":0,"volume":0.3,"file":"SE_Weapon_0034.mp3","id":"Pistol2"}
+@@colorflush{"preTime":100,"time":100,"postTime":100,"color":-33554433}
+@@message{"target":"message"}
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Apparel_0006.mp3","id":"te1"}
+@@soundfade{"target":"te1","volume":0}
+
+@@soundfade{"volume":0,"target":"Pistol2","time":1000}
+
+//;SE:４５口径　２発
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Weapon_0001.mp3","id":"Luger1"}
+@@soundfade{"volume":0,"target":"Luger1","time":1500}
+@@colorflush{"preTime":50,"time":100,"postTime":150,"color":3724541951}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Weapon_0001.mp3","id":"Luger2"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"volume":0,"target":"Luger2","time":1500}
+@@message{"faceFile":"","target":"message","label":"ＮＹマフィア15","voiceFile":""}
+
+@@message{"faceFile":"","target":"message","label":"ＮＹマフィア16","voiceFile":""}
+
+@@image{"y":-14,"file":"BG50_01_06.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+
+@@message{"faceFile":"","target":"message","label":"ＤＧ残党","voiceFile":""}
+
+//;SE:銃声
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Weapon_0001.mp3","id":"Luger3"}
+@@colorflush{"preTime":50,"time":100,"postTime":150,"color":3724541951}
+@@soundfade{"volume":0,"target":"Luger3","time":1500}
+
+@@message{"faceFile":"","target":"message","label":"ＤＧ残党","voiceFile":""}
+
+//;SE:銃声２発　それに撃ち返すマフィアたち
+// →[divan23_07boi01:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"id":"message","visible":false}
+@@wait{"time":250,"force":false}
+// END

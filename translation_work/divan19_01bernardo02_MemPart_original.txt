@@ -1,0 +1,386 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+
+
+@@image{"file":"BG03_18_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+@@wait{"force":false,"time":500}
+//03_fa_bernardo_bad1_0_1_2_0_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0320.mp3","target":"message"}
+	「……。
+	　……俺だ――……ジャン……なのか……」
+
+//そのベルナルドの声に――
+
+@@message{"target":"message"}
+	数秒、だが……ベルナルドにとっては押し潰されそう
+	に思える長い沈黙のあと、受話器の向こうで。
+
+//;↓ここのジャンさん、電話の向こうのエフェクト
+//01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2581_phone.mp3","target":"message"}
+	「――……ああ。
+	　ひさしぶり、ベルナルド」
+
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@image{"file":"bad_ev078_divan19_01bernardo_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//03_fa_bernardo_bad1_0_6_3_2_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0321.mp3","target":"message"}
+	「……！！　あ、ああ……！
+	　ジャン、おまえか……ああ、よかった……」
+
+@@image{"file":"bad_ev078_divan19_01bernardo_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	ベルナルドは、自分でも意識していない言葉が自分の
+	口から漏れてしまっているのに気づく。
+
+//01_fa_gian_bad1_0_1_0_2_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2582_phone.mp3","target":"message"}
+	「――ハハ、情けない声出すなよ。ベルナルド。
+	　……声が元気ないな、また痩せたんじゃないか？
+	　もっと食わねえと、男前が台無しだぜ」
+
+//03_fa_bernardo_bad1_0_2_4_2_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0322.mp3","target":"message"}
+	「は……ハハ、ジャン……　こいつ。
+	　俺のことを心配、している場合じゃないだろう。
+	　……なあ、ジャン――」
+
+//03_fa_bernardo_bad1_0_3_1_2_0_0_1_0.png
+@@image{"file":"bad_ev078_divan19_01bernardo_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0323.mp3","target":"message"}
+	「今どこに……って、ハハ、言えるわけがないな。
+	　ハハハ……しかし、おまえ。
+	　どうやって、この番号を……？」
+
+//01_fa_gian_bad1_0_1_1_4_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2583_phone.mp3","target":"message"}
+	「こっちにも、あんたみたいなガリ勉タイプがいてさ。
+	　電話とかに詳しいヤツなんだ。
+	　そいつに色々、無理を聞いてもらって、な」
+
+@@image{"file":"bad_ev078_divan19_01bernardo_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//01_fa_gian_bad1_0_1_5_4_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2584_phone.mp3","target":"message"}
+	「ベルナルド、あんたがこの電話を取ってくれた時点で
+	　そいつは……アガリ、お役御免だ。
+	　今ごろ、あんたに勝札を叩きつけたって、喜んでるぜ」
+
+//03_fa_bernardo_bad1_0_3_5_0_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0324.mp3","target":"message"}
+	「……ああ、ああ。
+	　その野郎には何度も……してやられたよ、くそったれ。
+	　……ジャン――その、すまない……」
+
+@@image{"file":"bad_ev078_divan19_01bernardo_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//03_fa_bernardo_bad1_0_3_2_0_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0325.mp3","target":"message"}
+	「まさか、おまえから連絡をくれるとは……」
+
+//03_fa_bernardo_bad1_0_3_1_3_0_0_1_0.png
+@@image{"file":"bad_ev078_divan19_01bernardo_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0326.mp3","target":"message"}
+	「おまえに、話さなくちゃならないことが――
+	　ああ、くそ。
+	　どこから話せばいいのか、とにかく謝りたいんだ」
+
+//01_fa_gian_bad1_0_1_3_2_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2585_phone.mp3","target":"message"}
+	「――……あやまるのはこっちのほうさ。
+	　悪かったな、ＣＲ：５のシマで好き放題、
+	　やらかしちまってよ」
+
+@@image{"file":"bad_ev078_divan19_01bernardo_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//03_fa_bernardo_bad1_0_3_3_3_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0327.mp3","target":"message"}
+	「――そう、そうだ、ジャン……！
+	　なんでおまえ、ロックウェルのギャングなんかに……
+	　あのとき、マジソンで何があったんだ……！？」
+
+//01_fa_gian_bad1_0_3_1_3_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2586_phone.mp3","target":"message"}
+	「――悪いが、そいつを話してるヒマもその気もねえ。
+	　あのときは……あんたらに裏切られた、って思って、
+	　ずいぶんハラの中が真っ黒になったもんさ」
+
+//01_fa_gian_bad1_0_1_0_0_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2587_phone.mp3","target":"message"}
+	「――けど……いまはもう、スッキリしちまった。
+	　ベルナルド……」
+
+@@image{"file":"bad_ev078_divan19_01bernardo_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//03_fa_bernardo_bad1_0_1_0_0_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0328.mp3","target":"message"}
+	「ああ……　なんだ、い……？」
+
+//01_fa_gian_bad1_0_2_3_3_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2588_phone.mp3","target":"message"}
+	「――あんたたちは悪くねえ、よ。
+	　もう恨んでもいねえ。今度のことは……
+	　俺が馬鹿だったんだ、それだけさ」
+
+@@image{"file":"bad_ev078_divan19_01bernardo_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+//03_fa_bernardo_bad1_0_4_3_3_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0329.mp3","target":"message"}
+	「ジャン……！　だったら――だったら！
+	　俺が……なんとかする、してみせる……！
+	　戻って、くれ……もどって、みないか……？」
+
+@@image{"file":"bad_ev078_divan19_01bernardo_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//03_fa_bernardo_bad1_0_1_2_0_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0330.mp3","target":"message"}
+	「……いや、ちがう――もう無理なのはわかっている、
+	　だから……
+	　俺たちＣＲ：５と、ジャン、おまえで手打ちを」
+
+//03_fa_bernardo_bad1_0_3_1_0_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0331.mp3","target":"message"}
+	「……組織として、交渉を持てないか……？
+	　正直な話、いまのウチにはおまえの団とまともにや
+	　りあう戦力は……ない、難しい……」
+
+//03_fa_bernardo_bad1_0_3_0_3_0_0_1_0.png
+@@image{"file":"bad_ev078_divan19_01bernardo_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0332.mp3","target":"message"}
+	「だからこそ、話がしたい……！
+	　本来なら――血の盟約を裏切ったおまえは絶対に
+	　許されない、だが今のおまえなら……」
+
+//03_fa_bernardo_bad1_0_4_2_1_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0333.mp3","target":"message"}
+	「ドッグ・グレイブのボスのおまえとなら、ＣＲ：５
+	　は対等の相手としてテーブルに着くしか、ない……！
+	　今なら会談の席を持てるんだ、俺が作ってみせる！」
+
+@@image{"file":"bad_ev078_divan19_01bernardo_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	ふだんの彼なら、絶対にしないような……
+	心情を吐き出して、相手にすがるような言葉を
+	訴え続けベルナルドは……言った。
+
+@@image{"file":"bad_ev078_divan19_01bernardo_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	それに――数秒、相互の沈黙。
+	そして、
+
+//01_fa_gian_bad1_0_2_5_3_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2589_phone.mp3","target":"message"}
+	「――よしてくれよ、ベルナルド。
+	　もう、俺たちの道は……
+	　別れちまった、もう元には戻れねえよ……」
+
+@@image{"file":"bad_ev078_divan19_01bernardo_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//03_fa_bernardo_bad1_0_3_2_3_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0334.mp3","target":"message"}
+	「わかっている……！　だが……！
+	　俺は、おまえを……ジャン……
+	　助けてやりたいんだ、何か俺にできることを――」
+
+//01_fa_gian_bad1_0_3_0_3_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2590_phone.mp3","target":"message"}
+	「――ベルナルド、あんたがそのつもりでも……
+	　こっちはあんたらの代紋、握っちまってるんだぜ。
+	　そいつを取り戻すには……俺を殺すしかないだろ」
+
+//03_fa_bernardo_bad1_0_3_1_3_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0335.mp3","target":"message"}
+	「……たしかに、印章を奪われたのは問題だが――
+	　だがあれは、ボスの思惑、だと俺は信じている……！
+	　ジャン、おまえがＣＲ：５と交渉するための――」
+
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+//;息子のお前を～:いままで秘密にしてきたけど、切羽詰まってホントのことを。
+//;ベルナルドは“ジャンはボス・アレッサンドロの息子”であることを知っている。
+//03_fa_bernardo_bad1_0_4_3_3_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0336.mp3","target":"message"}
+	「ジャン、おまえを俺たちと対等にするための、
+	　ボス・アレッサンドロの手なんだよ、あれは……！
+	　あのひとも……息子のお前を死なせたくないんだ！」
+
+@@image{"file":"bad_ev078_divan19_01bernardo_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//03_fa_bernardo_bad1_0_3_2_3_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0337.mp3","target":"message"}
+	「俺はそう思う、だから……ジャン、たのむ……」
+
+@@image{"file":"bad_ev078_divan19_01bernardo_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	ベルナルドが、組織に裏切り者だと断罪されても仕方
+	のない、そんな言葉を電話機に訴え、そして……
+	その声に、ジャンは無言……だった。
+
+@@message{"target":"message"}
+	ベルナルドが不安になるほどの、沈黙――
+	そして。
+
+//01_fa_gian_bad1_0_2_0_4_0_0_0_0_0.png
+@@image{"file":"bad_ev078_divan19_01bernardo_12.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":1000}
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2591_phone.mp3","target":"message"}
+	「――……ベルナルド」
+
+@@image{"file":"bad_ev078_divan19_01bernardo_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//03_fa_bernardo_bad1_0_1_0_0_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0338.mp3","target":"message"}
+	「あ、ああ……」
+
+//01_fa_gian_bad1_0_1_3_0_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2592_phone.mp3","target":"message"}
+	「――ありがとう、な。ベルナルド」
+
+//03_fa_bernardo_bad1_0_3_3_3_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0339.mp3","target":"message"}
+	「……！　な……ジャン……？」
+
+//01_fa_gian_bad1_0_1_1_2_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2593_phone.mp3","target":"message"}
+	「――昔から……俺がハナタレのチンピラの頃から。
+	　あんたにはよくしてもらった、よな。
+	　世話になりっぱなしだった。ぜんぶ、覚えてるよ」
+
+@@image{"file":"bad_ev078_divan19_01bernardo_09.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//03_fa_bernardo_bad1_0_2_0_2_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0340.mp3","target":"message"}
+	「……ハハ、なんの。俺だって。
+	　俺だって、おまえがいてくれなかったら――」
+
+//01_fa_gian_bad1_0_1_5_2_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2594_phone.mp3","target":"message"}
+	「――最後まで心配かけて、世話になっちまった。
+	　ありがとう」
+
+@@image{"file":"bad_ev078_divan19_01bernardo_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//03_fa_bernardo_bad1_0_3_3_3_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0341.mp3","target":"message"}
+	「そんなことは……！
+	　だからジャン、たのむ、はなしを……」
+
+//01_fa_gian_bad1_0_1_3_4_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2595_phone.mp3","target":"message"}
+	「――最後に、あんたと話せてよかった。
+	　うちの電話屋は、そのホテルにダイナマイト仕掛ける
+	　気マンマンだったけど、やめさせてよかったよ……」
+
+//03_fa_bernardo_bad1_0_2_1_0_0_0_1_0.png
+@@image{"file":"bad_ev078_divan19_01bernardo_08.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0342.mp3","target":"message"}
+	「……。ハ、ハハ……
+	　情けをかけられたのか、俺たちは――
+	　ジャン、なぜ俺を、俺たちを殺さなかった……？」
+
+//03_fa_bernardo_bad1_0_1_2_0_0_0_1_0.png
+@@image{"file":"bad_ev078_divan19_01bernardo_09.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0343.mp3","target":"message"}
+	「おまえなら、出来たはずだ……」
+
+//01_fa_gian_bad1_0_3_3_3_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2596_phone.mp3","target":"message"}
+	「――イヴァンのときも、ルキーノのときも、
+	　あとでクソッタレた気分になったけど……
+	　殺さなくて……殺せなくてよかったぜ」
+
+//01_fa_gian_bad1_0_1_0_2_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2597_phone.mp3","target":"message"}
+	「――きっと、ジュリオのやつを見つけてもやっぱり
+	　撃てねえんだろうなあ、俺。
+	　……ヘタレたギャングのボスもいたもんだ」
+
+@@image{"file":"bad_ev078_divan19_01bernardo_10.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//03_fa_bernardo_bad1_0_3_2_3_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0344.mp3","target":"message"}
+	「……頼む、ジャン。
+	　俺も、おまえを撃ったりしたく……ないんだ！
+	　だから、そう――」
+
+//03_fa_bernardo_bad1_0_3_0_3_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0345.mp3","target":"message"}
+	「ドッグ・グレイブのボス、おまえとなら……
+	　ＣＲ：５は交渉できる、いや……
+	　するしかないんだ、これが最後のチャンスだ……！」
+
+//01_fa_gian_bad1_0_1_3_2_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2598_phone.mp3","target":"message"}
+	「――すまねえ、ベルナルド」
+
+@@image{"file":"bad_ev078_divan19_01bernardo_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//03_fa_bernardo_bad1_0_5_2_2_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0346.mp3","target":"message"}
+	「……だから、ジャン……！
+	　頼むから、俺の話を――
+	　頼む、この電話を切らないでくれ……」
+
+//01_fa_gian_bad1_0_2_3_3_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2599_phone.mp3","target":"message"}
+	「――悪ぃ。俺が話したくっても……
+	　もう５セント玉がきれちまう。
+	　……ベルナルド」
+
+//01_fa_gian_bad1_0_1_0_2_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2600_phone.mp3","target":"message"}
+	「――いままで……ありがとな。本当に。
+	　迷惑かけて、ごめん。
+	　それじゃあ……ハハハ。ダーリン……」
+
+@@screeneffect{"y":8,"type":"star","time":250,"x":8}
+@@image{"file":"bad_ev078_divan19_01bernardo_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//03_fa_bernardo_bad1_0_4_3_3_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0347.mp3","target":"message"}
+	「……！！
+	　ジャン、俺の……ハニー……！
+	　ま……まってくれ、そこの番号を――」
+
+//01_fa_gian_bad1_0_2_3_4_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2601_phone.mp3","target":"message"}
+	「――……さようなら、だ」
+
+@@layervisible{"visible":false,"id":"message"}
+//;演出SE　通話が切れる　～コイン切れ　受話器のおいた音は無し
+
+@@colorflush{"color":-124151399,"time":100,"postTime":150,"preTime":50}
+@@wait{"force":false,"time":1500}
+@@image{"file":"bad_ev078_divan19_01bernardo_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":2000}
+@@wait{"force":false,"time":1000}
+@@image{"file":"bad_ev078_divan19_01bernardo_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//03_fa_bernardo_bad1_0_5_2_3_0_0_1_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0348.mp3","target":"message"}
+	「……く……！！　あ、ああ…………」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}

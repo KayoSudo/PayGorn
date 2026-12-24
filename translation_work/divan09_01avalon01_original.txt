@@ -1,0 +1,332 @@
+//シーンID[ divan09_01avalon01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+//;背景:デイバン/ダウンタウン（夜、消灯）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_45_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:遠くの雑踏　パトカーの音
+
+@@se{"id":"siren1","ambient":false,"volume":0.35,"file":"SE_Ambient_0053.mp3"}
+@@soundfade{"time":1500,"volume":0.35,"target":"siren1"}
+	デイバン中央市街、その南側に広がる居住区。
+	１９世紀からの旧市街と、大戦後に新造された住宅街。
+	その合間には、古い工場や倉庫が立ち並ぶ地区がある。
+
+@@message{"target":"message"}
+	その工場の中には、大恐慌で廃業したまま廃墟になっ
+	ているものもあり――がらんどうの倉庫といっしょに、
+	まだそのまま残されていた。
+
+@@message{"target":"message"}
+	そんな廃倉庫のひとつに……
+
+@@soundfade{"time":1500,"volume":0,"target":"siren1"}
+//;SE:トラック停車　車が続いて停車
+//;SE:ひらく車のドア　降りる男たちの足音
+@@se{"playCount":0,"ambient":false,"id":"Car_Door_OPEN_1","volume":1,"file":"SE_Vehicle_0021.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+@@sound{"volume":1,"file":"BGM_bad04.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"Car_Door_OPEN_1"}
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0054.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"FukusuStep1"}
+@@image{"file":"BG03_50_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"08_st_riccardo_001.png","y":-14,"target":"image1","flipX":false,"x":270}
+@@image{"file":"07_st_walther_001.png","y":-14,"flipX":false,"target":"image2"}
+@@image{"file":"10_st_randy_002.png","y":-14,"target":"image3","flipX":false,"x":990}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"10_fa_randy_bad1_0_2_0_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0316.mp3","target":"message"}
+	「ここです、ジャンさん――」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0337.mp3","target":"message"}
+	「ランドルフォの拠点、アヴァロンのひとつです。
+	　ここは、明日には処分しますのでご安心を」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0226.mp3","target":"message"}
+	「周囲は俺のチームが監視しています。
+	　テシカガも、もう戻るかと――」
+
+@@message{"target":"message"}
+	それぞれの声に頷き……
+	湿って粘着くような裏路地を俺の靴が噛むと――
+
+@@message{"target":"message"}
+	トラックの荷台から降りた俺に、野郎どもが競うよう
+	にして声をかけ、報告してくる。
+	俺は指をピッと立てて、了解の合図をし……
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2041.mp3","target":"message"}
+	「マックス、お前はここでクルマを見張ってくれ。
+	　――すぐ戻る」
+
+@@message{"faceFile":"11_fa_max_bad1_0_0_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0278.mp3","target":"message"}
+	「やれやれ、運転の次は見張りかよ。
+	　相変わらずこき使ってくれるぜ、この野郎」
+
+@@message{"target":"message"}
+	俺はトラックの運転席にいたマックスに言って。
+	それから――
+	薄暗い路地に集まった部下たちを、ぐるり見、
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2042.mp3","target":"message"}
+	「――おまえら、今夜はよくやったな。
+	　いや、今夜も、か。上出来だ」
+
+//;ここから部下たち、ちょっと舞い上がった雰囲気で、俺が俺が～
+@@image{"file":"08_st_riccardo_002.png","y":-14,"target":"image1","flipX":false,"x":270}
+@@image{"file":"07_st_walther_002.png","y":-14,"flipX":false,"target":"image2"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"07_fa_walther_bad1_0_4_0_3_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0338.mp3","target":"message"}
+	「……ありがとうございます、光栄です。
+	　ただ、通信方法に少し問題が見つかって――
+	　あ、そっちはすぐに対処を……」
+
+@@image{"file":"10_st_randy_003.png","y":-14,"target":"image3","flipX":false,"x":990}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"10_fa_randy_bad1_0_2_0_1_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0317.mp3","target":"message"}
+	「すんません、ジャンさん。今夜はホント。
+	　俺っち、っていうか野郎どものわがままで……
+	　あっ、でもジャンさんが来てくれれば――」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0227.mp3","target":"message"}
+	「たった数日で、ジャンカルロさん。
+	　あなたの名前は、あの連中の伝説になっていますよ。
+	　……すばらしい、やはり――」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2043.mp3","target":"message"}
+	「あー、お前ら、いっぺんに喋るなこのアホ。
+	　ハハハ、わかってる」
+
+@@image{"file":"07_st_walther_004.png","y":-14,"flipX":false,"target":"image2"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_3_3_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0339.mp3","target":"message"}
+	「あ……す、すみません……」
+
+@@message{"target":"message"}
+	俺は、なぜか妙に舞い上がっている――
+	感謝祭の前日のガキみたいな有様の部下たちに
+	手を振って、どうどう、と制し。
+
+@@image{"file":"BG03_50_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2044.mp3","target":"message"}
+	「あの倉庫だったか」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_0_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0318.mp3","target":"message"}
+	「はい、もう野郎どもはあの中に。
+	　あと――バクシーの旦那も……」
+
+//;SE:鉄扉をバン！とひらく
+@@se{"playCount":0,"ambient":false,"id":"tobira1","volume":1,"file":"SE_A5_07205.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"ban1","volume":1,"file":"SE_Facilities_0014.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf04_cylindrical04_hrz.png"}
+@@image{"file":"BG03_50_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"02_st_baxy_divan_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1391.mp3","target":"message"}
+	「おーう。
+	　おまちかね、ヒーローの到着だあ。
+	　待ったぜまったぜ、まってたぜ、ジャン」
+
+@@soundfade{"time":500,"volume":0,"target":"ban1"}
+	バクシーが姿を現した鉄扉、その背後――
+	廃墟のはずのその倉庫の奥には、薄ぼんやりした電灯
+	と何かの灯火がほの暗い影を揺らしていた。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2045.mp3","target":"message"}
+	「誰がヒーローだこのアホ。
+	　……そン中には野郎どもが？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1392.mp3","target":"message"}
+	「ああ。
+	　おまえ見たさに集まったボウヤどもで満タンだ」
+
+@@message{"target":"message"}
+	ヒマな野郎ばっかり集まりゃがって。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1393.mp3","target":"message"}
+	「もー。前座の俺のジョークじゃあ間がもたなくって。
+	　もうちょっとでステージから引きずり降ろされると
+	　ころだったじぇ」
+
+@@message{"target":"message"}
+	バクシーは愉快そうに、なにか南洋の怪鳥が鳴くよう
+	な笑い声を炸裂させ――
+	ぐい、と倉庫の中へと親指を立てた。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1394.mp3","target":"message"}
+	「入れよ、お誕生日席だぜ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_5_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2046.mp3","target":"message"}
+	「ぬかせ。三角帽子でもかぶれってか」
+
+@@message{"target":"message"}
+	俺はバクシーのケツを蹴飛ばしたい気分で言って。
+	……ふと。
+	――誕生日……。
+
+@@message{"target":"message"}
+	そんな、今の俺には遠すぎるコトバに少しのあいだボ
+	ケっとしてしまう。
+	だがその俺に容赦なく、
+
+@@image{"file":"02_st_baxy_divan_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1395.mp3","target":"message"}
+	「そういえば。よー。ヨウ。
+	　ジャン、おめーの誕生日っていつだっけ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2047.mp3","target":"message"}
+	「なんだよ急に。しらねえよクソ……。
+	　……って。ああ、１０月か――」
+
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+	もう、とっくに１０日は過ぎていた。
+	……どうだっていいが――
+	……もし。……もしも――
+
+@@message{"target":"message"}
+	違う俺だったら――
+	今月の１０日には馬鹿騒ぎでもしていたんだろうか？
+	……もしかしたら、この連中ではなく。
+
+@@message{"target":"message"}
+	……あいつらと…………
+
+@@image{"file":"BG03_50_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"02_st_baxy_divan_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_1_5_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1396.mp3","target":"message"}
+	「いいじゃねーかよー。誕生日くらい教えろよー。
+	　つれねーなーブチさみしーなー。
+	　あっちなみに俺は１２月２４日」
+
+@@message{"target":"message"}
+	……なんだか、やけに上機嫌なバクシーの声で俺は現
+	実に引き戻された。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2048.mp3","target":"message"}
+	「なんだそりゃ。クリスマス・イブぅうう？
+	　またメンドくせぇ日に生まれやがって。
+	　イエス様がマリア様のことジト目で見てんぞオイ」
+
+//;SE:ケツビンタ　革パンの上から
+@@se{"playCount":0,"ambient":false,"id":"pan1","volume":1,"file":"SE_Action_0005.mp3"}
+@@screeneffect{"y":6,"type":"shake","time":250,"x":6}
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_0_5_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1397.mp3","target":"message"}
+	「オウフ」
+
+@@soundfade{"time":500,"volume":0,"target":"pan1"}
+	……ありがとうよ。……この、クソッタレ。
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	俺はバクシーのケツを盛大にひっぱたいて――
+	ほの明かりが漏れている倉庫の入り口へ進む。
+	その俺たちの背後で、
+
+@@soundfade{"volume":0,"target":"GianStep1"}
+@@image{"file":"08_st_riccardo_001.png","y":-14,"target":"image1","flipX":false,"x":270}
+@@image{"file":"07_st_walther_001.png","y":-14,"flipX":false,"target":"image2"}
+@@image{"file":"10_st_randy_002.png","y":-14,"target":"image3","flipX":false,"x":990}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0340.mp3","target":"message"}
+	「…………」
+
+//;SE:足音複数　砂利の上
+
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep2","volume":1,"file":"SE_Footstep_0054.mp3"}
+@@image{"file":"BG03_50_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep2"}
+	俺がバクシーに呼ばれ、倉庫の方に数歩進むと――
+	見えない紐か、磁力にでも引っ張られているかのよう
+	にヴァルターたちが俺の後に続く。
+
+@@soundfade{"time":500,"volume":0,"target":"FukusuStep2"}
+@@se{"playCount":0,"ambient":true,"id":"teStep1","volume":0.3,"file":"SE_Footstep_0032.mp3"}
+@@soundfade{"time":1000,"volume":1,"target":"teStep1"}
+	そして、暗がりの向こうから軽快な足音がやってきた。
+	その足音といっしょに……
+
+//;SE:小走りのテシカガ　＋　上空でカラスたち
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":5,"ambient":false,"id":"hane1","volume":0.8,"file":"SE_RBSE_0251.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":4,"ambient":false,"id":"hane2","volume":0.6,"file":"SE_RBSE_0252.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"teStep1"}
+@@image{"file":"09_st_teshikaga_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_5_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0233.mp3","target":"message"}
+	「やあ、すみませんジャンカルロ・ニシパ。
+	　見張りは置いてあったんですが――
+	　念のため、近くの公衆電話にも監視をおきました」
+
+@@soundfade{"time":500,"volume":0,"target":"hane1"}
+@@soundfade{"time":500,"volume":0,"target":"hane2"}
+//;SE:カラス鳴き声（かわいい）　１羽のみ羽音
+@@se{"playCount":2,"ambient":false,"id":"hane3","volume":1,"file":"SE_RBSE_0252.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@image{"file":"09_st_teshikaga_001_crow.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"hane3"}
+@@se{"playCount":0,"ambient":false,"id":"crow1","volume":0.65,"file":"SE_A5_11345.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"crow1"}
+@@wait{"force":false,"time":250}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_2_0_0_0_0_0_0_1.png","label":"テシカガ","voiceFile":"teshikaga_0234.mp3","target":"message"}
+	「よーし、いい子だ。
+	　おまえたち、上からも見張っていてくれよ。
+	　あとでごちそうがあるからな～」
+
+@@message{"target":"message"}
+	テシカガは、１羽だけ降りてきた甘えん坊のカラスに
+	ポケットから出した肉の切れっ端をやって――
+	そして、ホテルのボーイのように俺を倉庫にいざなう。
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_1.png","label":"テシカガ","voiceFile":"teshikaga_0235.mp3","target":"message"}
+	「どうぞ、アヴァロンなんでとっ散らかっていますが」
+
+@@soundfade{"volume":0,"time":2500}
+//;SE:鉄の扉がきしむ
+
+@@se{"playCount":0,"ambient":false,"id":"kisimu1","volume":1,"file":"SE_Facilities_0015.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical03_hrz.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"kisimu1"}
+@@se{"playCount":0,"ambient":true,"id":"GianStep2","volume":1,"file":"SE_Footstep_0027.mp3"}
+	俺は半開きだった鉄扉を肩で押し開いて、電灯と、そ
+	しておなじみドラム缶の中の火が燃えて野蛮な火の影
+	を揺らめかせている倉庫の中へ……入る。
+
+@@message{"target":"message"}
+	……ふん。
+
+@@message{"target":"message"}
+	……ああ、やっぱり。
+	倉庫の中には、集まった男たちの汗と汚れたシャツの
+	悪臭、そして――間違えようのない、別の悪臭。
+
+@@soundfade{"time":1500,"volume":0,"target":"GianStep2"}
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical03_blood.png"}
+	まだ新鮮な血と、それが乾いてこびりついた臭い――
+	間違えようのない死の臭いがただよって、それが。
+	煙の悪臭と恋人のようにひっそり抱き合っていた。
+
+// →[divan09_01avalon02:]
+@@sestop{}
+// END

@@ -1,0 +1,357 @@
+//シーンID[ divan03_08ivan15 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG03_64_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//;■倉庫のあと。
+//;ロザーリアを匿うため、伝手を頼るイヴァン。
+
+@@message{"target":"message"}
+	デイバン市街から郊外へ――
+	ニュージャージーからデラウェア州方面に抜ける州道
+	にある小さなスタンド。
+
+@@message{"target":"message"}
+	夜闇の中で、ぽつんと電灯をともしていたその店。
+	そこに、場違いなほどの高級車。純白のメルセデスが
+	その巨体を停めていた。
+
+@@message{"target":"message"}
+	店員は、そのカタギには見えない車の、さらにカタギ
+	に見えない傷だらけの運転手が放り出した１０ドル札
+	をひっつかんで、店の裏手に姿を消していた。
+
+@@message{"target":"message"}
+	その車の運転手、イヴァン・フィオーレは――
+	後部座席で横たわる小さな姿をチラ、と見てから。
+	スタンドの公衆電話に取り付いた。
+
+//;SE:公衆電話　受話器とコイン投入
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"toru","volume":1,"file":"SE_A6_14393.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"volume":0,"target":"toru"}
+@@se{"playCount":0,"ambient":false,"id":"coin","volume":1,"file":"SE_A6_19528.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"coin"}
+	ダイム硬貨を電話機に飲ませて、イヴァンは……。
+	忘れもしない番号を、回す。
+	その番号は……
+
+//;SE:電話のダイアル　連続
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"dial","volume":1,"file":"SE_ld1_00115.mp3"}
+@@wait{"force":false,"time":2000}
+@@message{"target":"message"}
+	ＣＲ：５が連絡に使っている番号のどれでもなく。
+	そして、彼の直属の上司であり、そして恩人――
+	ロザーリアの家であるカヴァッリ家のそれでも、ない。
+
+@@soundfade{"volume":0,"target":"dial"}
+	その番号を回し終わったイヴァンの顔が険しくなり、
+	そしてその目が祈るように閉じられた。
+
+//se{"playCount":0,"ambient":true,"id":"bell","volume":0.2,"file":"SE_Electric_0013.mp3"}
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_2_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0290.mp3","target":"message"}
+	「……たのむ、じじい……いてくれ、ファック……」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_1_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0291.mp3","target":"message"}
+	「……いねえのかよ、じじい……？
+	　今日は店、やってる日だろ……！
+	　ファック……！」
+
+//;SE:呼び出し音
+
+@@message{"target":"message"}
+	――電話は、繋がらなかった。
+	もう呼び出しのベルは、１０度目をこえた。
+	イヴァンの顔に、苦い失望と焦燥が浮かび……
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_2_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0292.mp3","target":"message"}
+	「クソ……じじい……！」
+
+//;SE:電話がつながる
+@@layervisible{"visible":false,"id":"message"}
+//soundfade{"time":250,"volume":0,"target":"bell"}
+@@wait{"force":false,"time":500}
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0001_phone.mp3","target":"message"}
+	「――……。誰だ」
+
+@@message{"target":"message"}
+	……電話の向こうで、石と石をこすり合わせたような
+	男の声が。
+	低く抑えた、冷たく警戒している声が響いた。
+
+@@sound{"volume":1,"file":"BGM_17.mp3"}
+@@message{"faceFile":"06_fa_ivan_bad1_1_3_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0293.mp3","target":"message"}
+	「……！　ああ、神サマ……！　クソッ、ファック！
+	　いねえのかとおもった……
+	　――俺だよ。じい……いえ、すみません、その」
+
+@@message{"target":"message"}
+	爆発したようにまくし立てたイヴァンが、ハッと。
+	相手が誰かを思い出して、声を低くした。
+	その声に――電話機の向こうが、遅れて爆発した。
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0002_phone.mp3","target":"message"}
+	「――イヴァン……！？　イヴァンなのか！
+	　おまえか！？　このろくでなしが！
+	　今そこはどこだ？　なぜ勝手に――……ッ」
+
+@@message{"target":"message"}
+	電話の向こうの男は――
+	その声は老人のそれだったが、だが声と、それを出す
+	身体の芯に図太い鋼鉄のバネが入っている……
+
+@@message{"target":"message"}
+	そんな声の老人。
+	ＣＲ：５役員会の重鎮、幹部会を補佐する顧問である
+	アンセルモ・ヴェスプッチは……
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0003_phone.mp3","target":"message"}
+	「――……。ン、ンッン……。
+	　――イヴァン、よく電話してきたな」
+
+@@message{"target":"message"}
+	直属の部下だったイヴァン・フィオーレからの電話に、
+	一瞬爆発してしまった自分の声を抑え――
+	小さな咳払いのあとに、ゆっくりと。
+
+@@message{"target":"message"}
+	イヴァンを安心させる、静かで重い声で話し出す。
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0004_phone.mp3","target":"message"}
+	「待たせたな。店の客に帰ってもらっててな。
+	　もう、何を話してもいいぞ」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_0_2_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0294.mp3","target":"message"}
+	「あ……。ありがとう、ございます。
+	　コンシリエーレ、ドン・ヴェスプッチ――」
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0005_phone.mp3","target":"message"}
+	「――さっき、くそじじい、って言っただろ。
+	　ぎりぎり聞こえたぞ、この野郎。
+	　……まあ、いい。いつもの調子で話せ、かまわん」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_2_2_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0295.mp3","target":"message"}
+	「わかりまし……。あ、ああ。わかった。
+	　――ありがとう、じいさん。
+	　今のデイバンには……もう――」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_1_3_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0296.mp3","target":"message"}
+	「じいさんくらいしか、味方が思いつかねぇ……
+	　それで、その――
+	　……クソっ、何から言えばいいのか」
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0006_phone.mp3","target":"message"}
+	「――落ち着け、馬鹿野郎。
+	　だったら、さきに俺から質問をさせろ。
+	　……イヴァン、おまえ。いま無事か？」
+
+//;ぬるいフクロ:威力に欠ける袋叩き
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_0_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0297.mp3","target":"message"}
+	「ああ。
+	　ぬるいフクロを食らったくらいだ。ピンピンしてる」
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0007_phone.mp3","target":"message"}
+	「――よし。次だ。
+	　おまえ……監禁場所から抜け出したのは、脱走した
+	　わけでは……ないんだな？」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_2_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0298.mp3","target":"message"}
+	「ああ、俺がおとなしくおすわりしてたらよ――
+	　……クソっ！　役員の、ボナビータの野郎が俺を
+	　連れ出して……！　そしたらそこに……！」
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0008_phone.mp3","target":"message"}
+	「――落ち着け。俺に聴き取れるように深呼吸、３回だ。
+	　……そうか、あの野郎――
+	　それで。ボナビータはどうした、よく逃げられたな」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_3_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0299.mp3","target":"message"}
+	「あのクソブタは死んだよ。
+	　……ああ、それで問題は――クソ、っ……」
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0009_phone.mp3","target":"message"}
+	「――落ち着け。
+	　つぎにだいじな質問だ。もしかしてそこに……」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_3_2_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0300.mp3","target":"message"}
+	「そうだ……！　――ロザーリアも、いる。
+	　お嬢は無事だぜ、カヴァッリの爺様が死にそうなく
+	　らい心配してるだろうなァ……」
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0010_phone.mp3","target":"message"}
+	「――……！　そうか、あの子は無事か……！！
+	　よくやった、イヴァン。
+	　しかし、だったらなんで先に……」
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0011_phone.mp3","target":"message"}
+	「――……。すまん。俺も耄碌したな。
+	　カヴァッリのせいではないが……
+	　今の役員会は、毒虫に食い荒らされた腐れりんごだ」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_1_2_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0301.mp3","target":"message"}
+	「……ああ、いまカヴァッリの爺様に頼ったら――
+	　こんどは爺様まで巻き込んじまう……」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_0_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0302.mp3","target":"message"}
+	「俺は、しばらく組には戻れねえ。
+	　――脱走したんじゃない、って信じてくれるのは爺
+	　様二人だけだろうし、それに……」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_2_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0303.mp3","target":"message"}
+	「……ファック！
+	　いま、ロザーリアを戻すのは危険すぎるだろ」
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0012_phone.mp3","target":"message"}
+	「――そう、だな……。そうだな、イヴァン。
+	　カヴァッリには俺から伝えておく。
+	　イヴァン、その子を一人で守れるか？　もし……」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_3_0_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0304.mp3","target":"message"}
+	「ああ。やるさ。……あのちびは、俺が――
+	　それでじいさん、頼みがある」
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0013_phone.mp3","target":"message"}
+	「――なんだ？　カネか、隠れ家か」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_3_2_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0305.mp3","target":"message"}
+	「……違う。今度の一件は東海岸じゅうのクソッタレ
+	　やくざどもが首を突っ込んでいやがる。
+	　お嬢をＮＹあたりに逃がしても……無駄だ」
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0014_phone.mp3","target":"message"}
+	「――……。ストロンツォ……すまん。
+	　俺たちの世代の責任、だな……」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_3_3_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0306.mp3","target":"message"}
+	「そういうハナシはあとにしようぜ。
+	　じいさん、頼む――
+	　イタリア系のル・オモのテッペンにハナシを……」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_3_2_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0307.mp3","target":"message"}
+	「ミスタ・ピロータに――知ってるだろ？
+	　あの大金持ちのじっちゃんに、ハナシを通せるか？
+	　あのじっちゃんと、ハナシがしてえんだ」
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0015_phone.mp3","target":"message"}
+	「――ピロータ、だと？
+	　またとんでもない大物の名前がスイと出たな。
+	　……できなくはないが。どうする気だ？」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_1_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0308.mp3","target":"message"}
+	「……。頼む。じっちゃんにハナシが――
+	　あんとき、車を競り合った若造から話がある、と」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_0_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0309.mp3","target":"message"}
+	「……あのメルセデスを代金にしたハナシが――
+	　頼みがあるって」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_2_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0310.mp3","target":"message"}
+	「……そう、伝えてほしい――」
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0016_phone.mp3","target":"message"}
+	「――そうか……わかった……。
+	　長老会にパイプがある、すぐに取り次いでやる」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_1_3_2_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0311.mp3","target":"message"}
+	「……ありがとう、じいさん」
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0017_phone.mp3","target":"message"}
+	「――馬鹿野郎、礼なんぞ言うな。
+	　……カッツォ。情けなくって泣けてくる。
+	　この歳になっても、な……」
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0018_phone.mp3","target":"message"}
+	「――イヴァン。
+	　お前に、こんなことしかしてやれんとは……」
+
+@@message{"target":"message"}
+	受話器の向こうの、ヴェスプッチの声が――
+	ふっと力を失って、本当の老人のそれのように消えて
+	いった……が、その声はすぐに。
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0019_phone.mp3","target":"message"}
+	「――わかってるな。
+	　おまえの命に代えてもロザーリアを守れ。
+	　だがイヴァン、お前も生き残れよ。絶対にだ」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_3_2_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0312.mp3","target":"message"}
+	「ハッ、言われんでも……ああ、それに――」
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0020_phone.mp3","target":"message"}
+	「――俺はこれからすぐに、ピロータ氏に電話する。
+	　お前は……１０分したら、今から言う番号に電話し
+	　ろ」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_0_0_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0313.mp3","target":"message"}
+	「わかった、頼む」
+
+@@message{"target":"message"}
+	電話の向こうで、ヴェスプッチが大物中の大物の極秘
+	の電話番号を、ゆっくり伝える。
+	イヴァンは、それを左手の甲にペンで書き――
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_1_2_0_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0314.mp3","target":"message"}
+	「それじゃあ……。
+	　ありがとう、コンシリエーレ」
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0021_phone.mp3","target":"message"}
+	「――何をする気かはしらんが。
+	　ロザーリアを、頼んだぞ。……その子にもしものこ
+	　とがあったら、俺でもカヴァッリを止められん」
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0022_phone.mp3","target":"message"}
+	「――それと……。
+	　おまえは、これからどうする気だ、イヴァン」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_2_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0315.mp3","target":"message"}
+	「まずは、お嬢の安全を確保する。
+	　――それができたら……
+	　ああ！　ファック、クソっ、あの野郎を……！！」
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0023_phone.mp3","target":"message"}
+	「――あの野郎？」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_3_2_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0316.mp3","target":"message"}
+	「……すまねえ。
+	　じいさまには言っておいたほうが、いいな。
+	　あいつが――」
+
+@@soundfade{"volume":0,"time":500}
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_0_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0317.mp3","target":"message"}
+	「ジャンが、ジャンカルロが生きているぜ。
+	　あの野郎、今……デイバンに、いるんだ――」
+
+@@message{"label":"ヴェスプッチ","voiceFile":"vesp_0024_phone.mp3","target":"message"}
+	「――！！　なんだと、ジャン……あいつが！？
+	　どういうことだ！
+	　あいつは、マジソンのムショで死んだんじゃ……」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_5_3_3_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0318.mp3","target":"message"}
+	「俺だってそう思ってたさ！　だが……
+	　間違いねえ、アイツだ。ジャン、だ――
+	　……なんたって、ハハッ、クソ……！」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_2_3_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0319.mp3","target":"message"}
+	「俺は……
+	　あの野郎に、また助けられちまった……！
+	　クソ、ファック……！　ちくしょう…………」
+
+//;ウェイト　フェードアウト
+//;イヴァン視点のシーン　ここまでです
+// →[divan03_09utopia01:]
+@@image{"file":"BG03_64_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":1000}
+@@soundfade{"volume":0,"time":1500}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":2000}
+@@sestop{}
+// END

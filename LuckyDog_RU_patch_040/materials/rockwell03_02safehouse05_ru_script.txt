@@ -1,0 +1,406 @@
+//シーンID[ rockwell03_02safehouse05 ]
+@@image{"file":"BG02_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;SE:ガタッ　床板がきしんで割れる
+@@se{"playCount":0,"ambient":false,"id":"misi","volume":0.55,"file":"SE_392_a.mp3"}
+@@wait{"force":false,"time":850}
+@@soundfade{"volume":0,"time":0}
+@@message{"faceFile":"01_fa_gian_bad1_1_3_2_1_0_0_1_0_0.png","label":"Джан","voiceFile":"gian_0808.mp3","target":"message"}
+	«……Ч-что……! Облажался……»
+
+@@soundfade{"time":250,"volume":0,"target":"misi"}
+@@message{"label":"Дейв","voiceFile":"dave_0045.mp3","target":"message"}
+	«── Что это!? Что это за звук, где он? ……Эй!? Там кто-то
+	есть!?»
+
+@@sound{"volume":1,"file":"BGM_23.mp3"}
+	Cavolo! ……Попался, плохо……тц!
+
+@@sestop{}
+//;クローゼットに誰かいると思ってあけたら
+@@message{"label":"Дейв","voiceFile":"dave_0046.mp3","target":"message"}
+	«Фун, в чулане…… крыса, что ли, прячется……»
+
+//;SE:クローゼットのドアが開く
+
+@@se{"playCount":0,"ambient":false,"id":"door","volume":1,"file":"SE_Facilities_0022.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":0.35,"file":"SE_Action_0012.mp3"}
+	Из-за стены ── БАМ!! ── будто дверь
+	вышибли, звук пронёсся. ……?? Что там
+	происходит……?
+
+//;誰もいない。なんでだ？
+@@soundfade{"volume":0,"target":"door2"}
+@@soundfade{"volume":0,"target":"door"}
+@@message{"label":"Дейв","voiceFile":"dave_0047.mp3","target":"message"}
+	«……М-м?»
+
+//;SE:歩いて近づく
+//;SE:クローゼットの奥の板を触る音
+//;クローゼットの奥の板がなんかへん
+@@message{"label":"Дейв","voiceFile":"dave_0048.mp3","target":"message"}
+	«Что? Неужели ──»
+
+//;SE:乱暴に板をガタガタと取り外す音
+//;SE:板が
+@@se{"playCount":0,"ambient":false,"id":"gata","volume":1,"file":"SE_Facilities_0021.mp3"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"gata2","volume":1,"file":"SE_Facilities_0021.mp3"}
+@@wait{"force":false,"time":250}
+@@message{"label":"Дейв","voiceFile":"dave_0049.mp3","target":"message"}
+	«! Двойная дверь……!?»
+
+@@soundfade{"volume":0,"target":"gata2"}
+@@soundfade{"volume":0,"target":"gata"}
+@@se{"playCount":0,"ambient":false,"id":"door3","volume":1,"file":"SE_Facilities_0014.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	Вместе с голосом ── БАМ! ── дверь
+	грубо распахнули.
+
+@@message{"target":"message"}
+	У меня не было ни выхода для побега,
+	ни места, где спрятаться ── ни
+	времени, ни средств отбиться. Ничего.
+
+@@soundfade{"volume":0,"target":"door3"}
+@@message{"faceFile":"27_fa_dave_0_4_1_3_0_0.png","label":"Дейв","voiceFile":"dave_0050.mp3","target":"message"}
+	«Что это за место……! ……Тц, эта канализационная крыса……тц!»
+
+@@message{"faceFile":"27_fa_dave_0_4_1_3_0_0.png","label":"Дейв","voiceFile":"dave_0051.mp3","target":"message"}
+	«Ты кто такой, ты ── почему ты здесь!»
+
+@@message{"target":"message"}
+	Эта комната ── тайной комнатой была?
+	За дверью виднелась другая комната и
+	ещё дверь.
+
+@@message{"target":"message"}
+	Дверь без ручки открыл и вошёл…… тот
+	мужчина в костюме, что был виден из
+	смотровой дыры. Гангстер GD по имени
+
+@@message{"target":"message"}
+	Дейв, кадр.
+
+@@message{"target":"message"}
+	Я тоже ── какой же я дурак……! В тюрьме
+	облажался, и к тому же…… даже из такой
+	вонючей берлоги выбраться не могу, и
+
+@@message{"target":"message"}
+	──
+
+@@message{"target":"message"}
+	так просто попадусь……!!
+
+@@message{"faceFile":"27_fa_dave_0_4_1_3_0_0.png","label":"Дейв","voiceFile":"dave_0052.mp3","target":"message"}
+	«Чёрт, такая тайная комната……! ── Тот Бакши парень такую
+	ловушку…… чёрт!»
+
+@@message{"target":"message"}
+	Я не успел убежать……. Руку в
+	наручниках тот мужчина схватил,
+	потащил и с силой припечатал моё тело
+
+@@message{"target":"message"}
+	к стене.
+
+//;SE:ドカッ
+@@se{"playCount":0,"ambient":false,"id":"wall","volume":1,"file":"SE_Action_0040.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"01_fa_gian_bad1_1_4_4_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0809.mp3","target":"message"}
+	«Гуа……! Ты……»
+
+@@message{"faceFile":"27_fa_dave_0_4_1_3_0_0.png","label":"Дейв","voiceFile":"dave_0053.mp3","target":"message"}
+	«Кто это, этот мальчишка……! Мальчишка Бакши, или ──»
+
+@@soundfade{"volume":0,"target":"wall"}
+	Лицо этого гангстера Дейва ── злая,
+	жестокая морда ── было прямо перед
+	глазами. Так близко, что стоит плюнуть
+
+@@message{"target":"message"}
+	── точно попадёшь.
+
+@@se{"playCount":0,"ambient":false,"id":"step","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@message{"faceFile":"","label":"Подчинённый Дейва 1","voiceFile":"","target":"message"}
+	«……Оуэн-сан! Что случилось!?»
+
+@@message{"target":"message"}
+	……Хуже того ── его подчинённый тоже
+	вернулся сюда. Не то что бежать ──
+	уже…….
+
+@@soundfade{"volume":0,"target":"step"}
+	Тому мне гангстер по имени Дейв,
+
+@@message{"faceFile":"27_fa_dave_0_1_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0054.mp3","target":"message"}
+	«……Ун? Неужели, ты……»
+
+@@message{"target":"message"}
+	Я, лицо, челюсть схватив и вывернув ──
+	Дейв прищурился, будто лизнул, оглядел
+	моё лицо и.
+
+@@message{"faceFile":"27_fa_dave_0_6_1_2_0_0.png","label":"Дейв","voiceFile":"dave_0055.mp3","target":"message"}
+	«……А-а! Точно, без ошибки. Ты. Фуфу…… хахаха! Так вот что!»
+
+@@message{"faceFile":"27_fa_dave_0_6_1_2_0_0.png","label":"Дейв","voiceFile":"dave_0056.mp3","target":"message"}
+	«Аххаха! Отлично! Как раз вовремя!»
+
+@@message{"target":"message"}
+	Дейв внезапно радостно захохотал. В
+	его глазах ── в тех глазах, что сверху
+	смотрели на меня……. Совсем другая
+
+@@message{"target":"message"}
+	улыбка ── чистое зло ── всплыла на
+	лице.
+
+@@message{"faceFile":"","label":"Подчинённый Дейва 1","voiceFile":"","target":"message"}
+	«Что это, этот грязный пискля?»
+
+@@message{"faceFile":"27_fa_dave_0_6_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0057.mp3","target":"message"}
+	«Это ── прошу прощения, фуфу. Не заметил, что это знаменитость
+	Дайвана ведь, а-а. ……Беглец Джанкарло ── ты ведь, верно?»
+
+@@message{"target":"message"}
+	Этот……! Ч-чему…… это известно!
+
+@@message{"faceFile":"27_fa_dave_0_6_1_2_0_0.png","label":"Дейв","voiceFile":"dave_0058.mp3","target":"message"}
+	«Точно, пискля по прозвищу Лакки Дог, а-а, так!! Безошибочно.
+	Ха-хахаха! Точно ведь, точно!»
+
+@@message{"faceFile":"27_fa_dave_0_6_1_2_0_0.png","label":"Дейв","voiceFile":"dave_0059.mp3","target":"message"}
+	«Мне везёт ведь, спасибо тебе, Лакки Дог! Неожиданная игрушка
+	сама вкатилась! ── Утри нос, Бакши парень»
+
+@@message{"target":"message"}
+	……Уже ── ни отговорки, ни блеф не
+	сработают, такая атмосфера. ……Я тому
+	гангстеру ── ……так и пришлось только
+
+@@message{"target":"message"}
+	продолжать быть высмеиваемым…….
+
+@@message{"target":"message"}
+	Почему меня знают роквеллские
+	парни……
+
+@@message{"faceFile":"27_fa_dave_0_0_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0060.mp3","target":"message"}
+	«── По работе партнёров как следует обследую ведь, хаха-а!
+	Тебя такого же ── панёнка, только и умеющего кичиться, ──
+	тоже»
+
+@@message{"faceFile":"27_fa_dave_0_0_1_2_0_0.png","label":"Дейв","voiceFile":"dave_0061.mp3","target":"message"}
+	«Бакши парень ── не только заднюю бухгалтерию Чикаго, такой
+	сувенир сюда притащил вместе с собой, а-а! Совсем уж полезный
+	ведь парень»
+
+@@message{"target":"message"}
+	Что он говорит ── не ухватить, но с
+	людьми он как с сувенирами обращается
+	по своей воле……. Его манера говорить
+
+@@message{"target":"message"}
+	── каждая фраза по нервам бьёт.
+
+@@message{"target":"message"}
+	Конечно, это может быть его приём ──
+	раздражить меня и вытащить
+	информацию, но……
+
+@@message{"faceFile":"27_fa_dave_0_0_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0062.mp3","target":"message"}
+	«Эй, дайванский пискля. ── Ты, значит. Бакши посулил вкусное
+	дело, и ты завилял хвостом?»
+
+@@message{"faceFile":"27_fa_dave_0_0_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0063.mp3","target":"message"}
+	«Ушёл из мафии, тому таракану парню задницу лизнул бы ── и GD
+	даст тебе еды, ── такими словами тебя соблазнили?»
+
+@@se{"playCount":0,"ambient":false,"id":"lock","volume":1,"file":"SE_Misc_0025.mp3"}
+@@message{"faceFile":"01_fa_gian_bad1_1_4_3_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0810.mp3","target":"message"}
+	«……! Болтай, этот Fanculo……! Эти наручники не видишь, что
+	ли……»
+
+@@message{"target":"message"}
+	……Только что, когда с Бакши
+	разговаривал, он пытался выглядеть
+	джентльменом ── но это, его нынешний
+
+@@message{"target":"message"}
+	вид, ── вот каков этот Дейв на самом
+	деле, должно быть.
+
+@@message{"faceFile":"","label":"Подчинённый Дейва 1","voiceFile":"","target":"message"}
+	«Плохо ведь, Оуэн-сан. Только что
+	разговор ── если этот его услышал……»
+
+@@soundfade{"volume":0,"target":"lock"}
+@@message{"faceFile":"27_fa_dave_0_3_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0064.mp3","target":"message"}
+	«Это я и так понимаю. ── Ты останься здесь. Остальные ── в
+	штаб поторапливайся, иди!»
+
+@@message{"faceFile":"","label":"Подчинённый Дейва 1","voiceFile":"","target":"message"}
+	«Х-хай! ……Эй, поторапливайся»
+
+//;SE:走って立ち去るギャングたち
+@@se{"playCount":0,"ambient":false,"id":"step2","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"step2"}
+@@message{"faceFile":"27_fa_dave_0_3_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0065.mp3","target":"message"}
+	«А, дайванский макаронный парень. ── Ты только что разговор
+	подслушивал ведь? То…… приказ того таракана парня?»
+
+@@message{"faceFile":"01_fa_gian_bad1_1_8_0_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0811.mp3","target":"message"}
+	«Хах……! Знаю я, кайо, того парня ── Я только сюда был впихнут.
+	Кто станет приказы такого парня исполнять……!»
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"Дейв","voiceFile":"dave_0066.mp3","target":"message"}
+	«Хах……! Знаю я, того парня ── я только сюда был впихнут. Кто
+	станет приказы такого парня исполнять……!»
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"Дейв","voiceFile":"dave_0067.mp3","target":"message"}
+	«Дайван, тот город сейчас как стал. Твои знакомые ничтожные
+	томатные парни ── сейчас в каком состоянии, всё же узнать
+	хотел ведь?»
+
+@@message{"faceFile":"01_fa_gian_bad1_1_4_1_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_0812.mp3","target":"message"}
+	«……Знаю я, мне уже всё равно……»
+
+@@soundfade{"time":500,"volume":0,"target":"step2"}
+	Так…… сейчас уже Дайвану ── CR:5
+	стоять горой ── что из этого
+	выйдет-то…….
+
+@@message{"target":"message"}
+	Уже те парни и я ── мы же вообще ни
+	при чём друг с другом, а ──
+
+@@message{"faceFile":"27_fa_dave_0_0_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0068.mp3","target":"message"}
+	«Хах, бравады у тебя хватает энергию говорить. ── Но на лице
+	написано, щенок»
+
+@@message{"faceFile":"27_fa_dave_0_0_0_0_0_0.png","label":"Дейв","voiceFile":"dave_0069.mp3","target":"message"}
+	«Расскажу я тебе, Лакки Дог. Я добрый мужчина ведь ── верно?»
+
+@@message{"faceFile":"","label":"Подчинённый Дейва 1","voiceFile":"","target":"message"}
+	«Верно ведь, Оуэн-сан»
+
+@@message{"target":"message"}
+	Каждая фраза этого тона и слов по
+	нервам скребёт…… я не только убежать
+	── хоть одно сопротивление оказать не
+
+@@message{"target":"message"}
+	могу.
+
+@@message{"faceFile":"27_fa_dave_0_0_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0070.mp3","target":"message"}
+	«── Тот Хонас, что только что здесь говорил, ── он один из
+	моих людей, засланных в Дайван»
+
+@@message{"target":"message"}
+	──……
+
+@@message{"target":"message"}
+	Что ещё за «твой человек». Тот Хонас
+	── старший кадр, в лучшем случае
+	равный ему, наверное…….
+
+@@message{"target":"message"}
+	В якудза иерархия ── в каждом
+	маленьком жесте видно. Хонас с Дейвом
+	равного положения ── Хонас без спроса
+
+@@message{"target":"message"}
+	на стул сел, это с первого взгляда
+	очевидно.
+
+@@message{"target":"message"}
+	Этот парень, стоит увидеть, что
+	противник слабый ── до бесконечности
+	наглеет и показывает жалкую слабость,
+
+@@message{"target":"message"}
+	может быть, но…… сейчас то, что он мне
+	яйца сжал, ── это то же самое…
+
+@@message{"faceFile":"27_fa_dave_0_0_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0071.mp3","target":"message"}
+	«То есть. Информация Дайвана ── течёт насквозь полностью. Что
+	кадры CR:5 сбежали и вернулись ── уже до моих ушей дошло ведь
+	──»
+
+@@message{"target":"message"}
+	……Те парни, все, сбежали………… ……Все,
+	благополучно вернулись в Дайван…………
+
+@@message{"target":"message"}
+	……Я ──
+
+@@message{"target":"message"}
+	……Моё ── внутри живота, будто песок
+	набит, тяжело.
+
+@@message{"faceFile":"27_fa_dave_0_0_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0072.mp3","target":"message"}
+	«Так, все вместе в Дайван вернулись, говорят. По плану всё
+	удачно пошло ── отличное дело, а, э-э?»
+
+@@message{"faceFile":"27_fa_dave_0_6_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0073.mp3","target":"message"}
+	«Надул кичащегося панёнка, заставил сотрудничать в побеге,
+	вышел из-за стены ── и там же его бросил, вот это да! Умные
+	кадры думают иначе, а!?»
+
+@@message{"faceFile":"27_fa_dave_0_6_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0074.mp3","target":"message"}
+	«Тому панёнку ни денег, ни награды давать не надо ведь. Ха,
+	ха, хах! Я восхищён, вы, вонючие макаронники парни!»
+
+@@message{"target":"message"}
+	Очевидные вещи болтает……
+
+@@message{"faceFile":"27_fa_dave_0_0_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0075.mp3","target":"message"}
+	«……Не смотри на меня такими глазами, н? Я ведь, к
+	выброшенному жалкому щенку сочувствую ведь, о～йотийоти,
+	ахаха!»
+
+@@message{"target":"message"}
+	От одного его голоса тошнит.
+
+@@message{"target":"message"}
+	Впиться в эту противную глотку перед
+	глазами, вырвать эти голосовые связки
+	──
+
+@@message{"faceFile":"27_fa_dave_0_6_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0076.mp3","target":"message"}
+	«Ха-аххаха, обидно? Обидно ведь. В конце ты ── только сильно
+	использован был, для тех парней с самого начала отработанный
+	материал!»
+
+@@message{"target":"message"}
+	Будто видя моё сердце насквозь, Дейв
+	продолжил провокацию.
+
+@@message{"faceFile":"27_fa_dave_0_0_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0077.mp3","target":"message"}
+	«Хех, CR:5, Cosa Nostra было ведь? Кичиться ── самое большее
+	тот уровень деревенской мафии, кровный закон был ведь? Не
+	смеши меня, эй?»
+
+@@message{"target":"message"}
+	──……
+
+@@message{"target":"message"}
+	Уже, мне всё равно ── ……я хотел так
+	выплюнуть. ……Только обрадую этого
+	парня, я слова проглотил.
+
+@@message{"faceFile":"27_fa_dave_0_1_0_2_0_0.png","label":"Дейв","voiceFile":"dave_0078.mp3","target":"message"}
+	«……Фун, Иисус, Фак. Такая группировка, где кадром годится тот
+	чёртов очкарик, ── дерьмом воняет хуже задницы, точно ведь»
+
+@@sestop{}
+//;選択肢
+//;知ったことじゃねぇ
+//;眼鏡野郎？
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[rockwell03_02safehouse05_a:＜知ったことじゃねぇ＞]
+// →[rockwell03_02safehouse05_b:＜眼鏡野郎？＞]
+
+// END

@@ -1,0 +1,160 @@
+//シーンID[ divan10_02dgattack02 ]
+
+@@sound{"volume":1,"file":"BGM_gt01.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;リッカルドチーム
+//;背景:デイバン/郊外/幹線道路
+
+@@image{"file":"BG03_64_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+
+@@se{"playCount":0,"ambient":false,"id":"engine1","volume":1,"file":"SE_Vehicle_0027.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG03_64_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+//;SE:クラクションいくつか　車のエンジン高速
+//;演出SE　スピードを出して走る大型トラック
+//;SE:マシンガン１、ピストル数丁で乱射
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"マフィア７","voiceFile":"","target":"message"}
+
+@@soundfade{"time":500,"volume":0,"target":"engine1"}
+//;SE:マシンガン１、ピストル数丁で乱射
+@@se{"playCount":0,"ambient":false,"id":"MachineGun1","volume":1,"file":"SE_Weapon_0002.mp3"}
+@@colorflush{"color":3305111551,"time":100,"postTime":150,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":1,"file":"SE_45luger.mp3"}
+@@colorflush{"color":3305111551,"time":100,"postTime":150,"preTime":50}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"","label":"マフィア８","voiceFile":"","target":"message"}
+
+@@soundfade{"time":1000,"volume":0,"target":"MachineGun1"}
+@@soundfade{"time":1000,"volume":0,"target":"Pistol1"}
+//;SE:ブウン！　宙を飛ぶ
+//;SE:硬い布が切り裂かれる　ズシャアア
+//;画面　暗がり、そこにリッカルドの立ち絵
+//;SE:ドスン！　トラックの上に着地
+@@se{"playCount":0,"ambient":false,"id":"tobu1","volume":0.5,"file":"SE_A5_10315.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":500,"volume":0,"target":"tobu1"}
+@@wait{"force":false,"time":250}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"ban1","volume":1,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"faceFile":"","label":"マフィア７","voiceFile":"","target":"message"}
+
+@@soundfade{"time":500,"volume":0,"target":"ban1"}
+@@message{"faceFile":"","label":"マフィア８","voiceFile":"","target":"message"}
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0233.mp3","target":"message"}
+
+//;SE:スコップ振り回す　肉体切断　何回か
+@@se{"playCount":0,"ambient":false,"id":"furu1","volume":1,"file":"SE_Action_0030.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"knife_L_a.png"}
+@@soundfade{"time":1000,"volume":0,"target":"furu1"}
+@@se{"playCount":0,"ambient":false,"id":"gan1","volume":1,"file":"SE_Action_0012.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"gusya1","volume":1,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"blood_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"gan1"}
+@@soundfade{"time":500,"volume":0,"target":"gusya1"}
+@@se{"playCount":0,"ambient":false,"id":"furu2","volume":1,"file":"SE_Action_0030.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"knife_R_a.png"}
+@@soundfade{"time":1000,"volume":0,"target":"furu2"}
+@@se{"playCount":0,"ambient":false,"id":"gan2","volume":1,"file":"SE_Action_0012.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"gusya2","volume":1,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":100}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1000,"volume":0,"target":"gan2"}
+@@soundfade{"time":1000,"volume":0,"target":"gusya2"}
+@@message{"faceFile":"","label":"マフィア７","voiceFile":"","target":"message"}
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+//;演出SE　スコップで虐殺　何人も
+//;シーン切り替え
+//;↓ヴァルターの通信シーン
+//;背景:デイバン/ダウンタウン/ラピュータ02ホットリップ
+//;演出SE　鳴り響く電話　受話器を取る
+@@se{"playCount":0,"ambient":false,"id":"bell1","volume":1,"file":"SE_Electric_0013.mp3"}
+@@image{"file":"BG03_54_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":250,"volume":0,"target":"bell1"}
+@@se{"playCount":0,"ambient":false,"id":"juwaki1","volume":1,"file":"SE_A6_14393.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"juwaki1"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0368.mp3","target":"message"}
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0369.mp3","target":"message"}
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0370.mp3","target":"message"}
+
+@@se{"playCount":0,"ambient":false,"id":"juwaki2","volume":1,"file":"SE_A6_14396.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"juwaki2"}
+@@image{"file":"BG03_54_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:受話器を置く
+//;SE:カチカチカチ　ヴァルターの通話装置
+@@se{"playCount":3,"ambient":false,"id":"kachi1","volume":0.4,"file":"SE_Fantasy_0013.mp3"}
+@@wait{"force":false,"time":750}
+@@soundfade{"time":500,"volume":0,"target":"kachi1"}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0371.mp3","target":"message"}
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0372.mp3","target":"message"}
+
+@@se{"playCount":0,"ambient":false,"id":"nuku1","volume":1,"file":"SE_Action_0014.mp3"}
+@@screeneffect{"y":3,"type":"star","time":150,"x":3}
+@@soundfade{"time":1500,"volume":0,"target":"nuku1"}
+@@image{"file":"BG03_54_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":3,"ambient":false,"id":"kachi2","volume":0.4,"file":"SE_Fantasy_0013.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"kachi2"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;SE:ブチ　ケーブルを引っこぬく
+//;SE:カチカチカチ　ヴァルターの通話装置
+//;フェードアウト　次のシーンへ
+//;※　新聞演出　幹線道路の襲撃
+
+@@se{"playCount":0,"ambient":false,"id":"sinbunsi1","volume":1,"file":"SE_A6_17469.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@image{"file":"BG03_64_01.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant01_lt.png"}
+@@effect{"wait":true,"patterns":[{"params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]},"time":50,"pattern":"colorMatrix"}],"id":"UC_Sepia","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@wait{"force":false,"time":250}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+
+@@soundfade{"time":500,"volume":0,"target":"sinbunsi1"}
+
+@@message{"target":"message"}
+
+// →[divan10_02dgattack03:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@effect{"wait":true,"patterns":[{"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"time":30,"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@wait{"force":false,"time":500}
+@@sestop{}
+// END

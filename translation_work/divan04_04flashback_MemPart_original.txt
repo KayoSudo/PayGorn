@@ -1,0 +1,67 @@
+//回想パート
+
+//;■このシーンのようす。
+//;ジェルソミーナの自宅。真冬の寒い、貧しい部屋の中。
+//;ジャンは起きていて、母親の後ろに隠れてイーサンを見ている。
+//;うっかりホレてしまった女に手を出しながらも格好つけて答えを出せない男イーサン。
+//;そのダメ男についていきたい女ジェルソミーナ。
+//;ジェルソミーナ、アレッサンドロのときとは違い、惚れた男（ダメ男）に向ける視線。
+//;EV▽▽▽範囲未定:bad_ev093
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+@@sound{"volume":0,"file":"BGM_bad15.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"bad_ev093_divan04_04flashback.png","flipX":false,"target":"image1","y":-14}
+@@image{"file":"vignette_02_flashback.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+// 初期値に対する操作→操作後の色でreverseで初期値に戻す→で繰り返し
+@@effect{"wait":false,"patterns":[{"ease":"Cubic","easeType":"easeOut","time":2000,"params":{"matrix":[2,0,0,0,0,0,2,0,0,0,0,0,2,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"ease":"Cubic","easeType":"easeIn","time":2000,"params":{"reverse":true,"matrix":[2,0,0,0,0,0,2,0,0,0,0,0,2,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"ease":"Cubic","easeType":"easeOut","time":2000,"params":{"matrix":[0.5,0,0,0,0,0,0.5,0,0,0,0,0,0.5,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"ease":"Cubic","easeType":"easeIn","time":2000,"params":{"reverse":true,"matrix":[0.5,0,0,0,0,0,0.5,0,0,0,0,0,0.5,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BrightUpDown_flashback","motionBlur":false,"loop":true,"target":"image1"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant02_rt.png"}
+@@wait{"force":false,"time":500}
+@@message{"label":"イーサン","voiceFile":"ethan_0207.mp3","target":"message"}
+	「俺の金は……受け取れないというのか……。
+	　裏切り者の、俺の……汚いカネは？」
+
+//;アレックス:アレッサンドロの愛称
+@@message{"faceFile":"","label":"ジェルソミーナ","voiceFile":"gelsomina_0003.mp3","target":"message"}
+	「……違うわ、待ってイーサン……
+	　それに、そんなお金が私の手元にあったりしたら、
+	　あなたがここに来ているって、アレックスに――」
+
+@@message{"label":"イーサン","voiceFile":"ethan_0208.mp3","target":"message"}
+	「だったら……！　なぜ、あいつのところにいかない？
+	　こんな汚いところに住み続けて……
+	　俺へのあてつけのつもりか……！？」
+
+@@message{"faceFile":"","label":"ジェルソミーナ","voiceFile":"gelsomina_0004.mp3","target":"message"}
+	「……違う、ちがうわ……私は……」
+
+@@message{"label":"イーサン","voiceFile":"ethan_0209.mp3","target":"message"}
+	「……。俺が来ると迷惑なら――安心しろ。
+	　もう来ることはないだろう。
+	　カネだけは郵便で送ってやる、だから……」
+
+@@message{"label":"ジェルソミーナ","voiceFile":"gelsomina_0005.mp3","target":"message"}
+	「……ちがう、の……！　……イーサン……！
+	　どうして、どうして……
+	　私たちを……連れて行ってくれないの……！？」
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@effectcommand{"command":"commandStop","id":"UC_BrightUpDown_flashback"}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+//
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"volume":0,"time":0}
+@@wait{"force":false,"time":2000}
+//;EVここまで▲▲▲

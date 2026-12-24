@@ -1,0 +1,34 @@
+//シーンID[ divan04_02town02 ]
+
+@@sound{"file":"BGM_bad04.mp3","volume":1}
+@@image{"y":-14,"flipX":false,"file":"BG00_01_black.png","target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;時間経過
+
+@@image{"y":-14,"flipX":false,"file":"BG03_19_01.png","target":"back"}
+@@alphamask{"systemAreaVisible":false,"pattern":"amf08_rotate01_clock.png","duration":750,"reverse":false}
+
+//;SE:電話をおろす音
+
+@@se{"id":"oku","volume":1,"file":"SE_A6_14396.mp3","ambient":false,"playCount":0}
+
+@@soundfade{"target":"oku","volume":0}
+
+@@soundfade{"time":250,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":500,"force":false}
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@sestop{}
+//;選択肢
+//;……ベルナルド……？
+//;殺し屋か
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[divan04_02town02_a_nostalgia:＜ベルナルド？＞]
+// →[divan04_02town02_b_rag:＜殺し屋か＞]
+
+// END

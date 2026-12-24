@@ -1,0 +1,251 @@
+//シーンID[ divan23_05downtown02 ]
+
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;SE:ダッシュ
+//;背景:デイバン/ダウンタウン/アパート裏口（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_58_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……真っ暗な、穴蔵。
+	足元、靴が噛んだのは今までの泥と雪じゃなくて、乾
+	いたコンクリか、レンガの感覚だった。
+
+//;SE:走るジャンとバクシー　、足元コンクリ
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG03_58_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@message{"faceFile":"02_fa_baxy_bad2_4_5_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1870.mp3","target":"message"}
+	「おう、ジャン。こいつは、どこ行きだ？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_1_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2779.mp3","target":"message"}
+	「わからねえ。
+	　俺の知らない裏道……」
+
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@soundfade{"time":1000,"volume":0,"target":"FukusuStep1"}
+@@message{"faceFile":"","label":"浮浪児１","voiceFile":"","target":"message"}
+	「ストップ！　止まって！　止まれって！
+	　今度は右手で壁触りながら、走れ！」
+
+@@message{"target":"message"}
+	暗闇の中でさっきのガキの声が弾けた。
+	俺とバクシーは暗闇の中で、一瞬だけツラを見合わせ
+	てから……
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2780.mp3","target":"message"}
+	「……行くぞ！」
+
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep2","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG03_58_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+	俺とバクシーは、ガキの言う通り手を伸ばし、古びて
+	湿ったレンガを触りながら……
+	また、走った。
+
+@@soundfade{"time":1000,"volume":0,"target":"FukusuStep2"}
+	その足元の感覚が、再び湿った泥を踏んで――
+
+//;SE:足音が泥道に
+
+@@soundfade{"volume":0,"time":1500}
+	少し走って……ようやく、周囲が見えてきた。
+
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf05_circle01.png"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Step1","volume":0.7,"file":"SE_A5_01007.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Step1"}
+//;背景:デイバン/スラム（昼、積雪、降雪）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_60_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"02_fa_baxy_bad2_4_5_5_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1871.mp3","target":"message"}
+	「おおぅ。
+	　おぎゃー。ぼく赤ちゃん、って感じだぜ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_1_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2781.mp3","target":"message"}
+	「ハ、ハァ……！　はあ……？
+	　ここは……さっきの商店街の裏通りか」
+
+@@message{"faceFile":"","label":"浮浪児１","voiceFile":"","target":"message"}
+	「ライミー・ジョンの店、の裏。
+	　サツに踏み込まれたとき用の抜け穴を使ったのさ！」
+
+//;SE:パトカーのサイレン、ちいさく
+
+@@message{"target":"message"}
+	やけに流暢なそのガキは、俺たちを商店街の裏通りに
+	連れ出すと……そこで今度は、
+
+//;SE:指笛　ピィーイ！
+
+@@se{"playCount":0,"ambient":false,"id":"yubibue1","volume":0.5,"file":"SE_ld1_00302.mp3"}
+@@image{"file":"BG03_60_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@soundfade{"time":1500,"volume":0,"target":"yubibue1"}
+	こいつも、見事な指笛を鳴らした。
+	俺がその音にハッとすると……
+	パトカーのサイレンはひどく遠くになっていた。
+
+@@message{"faceFile":"02_fa_baxy_bad2_4_5_3_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1872.mp3","target":"message"}
+	「ホ？　ぼうず、こりゃどういう手品だ。
+	　さっきのヤクザどもが追っかけてこねえぞ」
+
+@@message{"faceFile":"","label":"浮浪児１","voiceFile":"","target":"message"}
+	「へへ。さっきの道は、なぁ。
+	　あそこで曲がらず真っ直ぐ行くと――」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep3","volume":0.7,"file":"SE_Footstep_0005.mp3"}
+//;画面切り替え　フェードアウト
+//;追っかけマフィア視点
+//;SE:コンクリの上を走る男たち
+@@image{"file":"BG03_58_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"","label":"ＮＹマフィア10","voiceFile":"","target":"message"}
+	「くそっ、真っ暗でなんにも見えねえ！」
+
+@@message{"faceFile":"","label":"ＮＹマフィア９","voiceFile":"","target":"message"}
+	「バッドドッグの野郎はこの穴に逃げたんだ、間違い
+	　ねえ！　今度こそ――」
+
+@@message{"target":"message"}
+	暗闇の中を、足から伝わってくる固いコンクリートの
+	感触だけを頼りに走っていたマフィアたちは――
+	目の前の、四角い光に……出口らしき、そこに。
+
+@@message{"faceFile":"","label":"ＮＹマフィア９","voiceFile":"","target":"message"}
+	「あそこだ！　逃がさんぞ……！」
+
+@@message{"target":"message"}
+	走り、殺到したマフィアたちは……
+
+@@soundfade{"time":1500,"volume":0,"target":"FukusuStep3"}
+@@message{"faceFile":"","label":"ＮＹマフィア９","voiceFile":"","target":"message"}
+	「……う！？　わ、わ！　まて……」
+
+@@se{"playCount":0,"ambient":false,"id":"tomaru1","volume":1,"file":"SE_LF_0013.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":1500,"volume":0,"target":"tomaru1"}
+@@message{"faceFile":"","label":"ＮＹマフィア10","voiceFile":"","target":"message"}
+	「おい、急に止まん……なっ！？」
+
+@@message{"faceFile":"","label":"ＮＹマフィア11","voiceFile":"","target":"message"}
+	「おわっ！！」
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+//;ジャンさん視点戻る
+//;背景:デイバン/スラム（昼、積雪、降雪）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_60_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"","label":"浮浪児１","voiceFile":"","target":"message"}
+	「あっちのドブに」
+
+//;SE:どぼーん　複数
+@@se{"playCount":0,"ambient":false,"id":"dobon1","volume":0.7,"file":"SE_Action_0002.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@image{"file":"BG03_60_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"dobon1"}
+@@message{"faceFile":"","label":"浮浪児１","voiceFile":"","target":"message"}
+	「ってなもんさ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2782.mp3","target":"message"}
+	「……ひとまずは――ぼうず、助かったぜ。
+	　でも、おまえ。
+	　なんでこんなことをする。俺たちが誰か……」
+
+@@message{"faceFile":"","label":"浮浪児１","voiceFile":"","target":"message"}
+	「バッドドッグだろ。さっき言ったじゃねえか。
+	　――俺らはあんたらに、恩がある。
+	　いや、あった。……こいつで、チャラだからな」
+
+@@message{"target":"message"}
+	……なるほど。いい取り引きだ。
+
+@@message{"target":"message"}
+	俺は、周囲の建物をぐるり見回す。
+	……ここは――
+	よし。俺のアタマの中、記憶と地形が一致した。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2783.mp3","target":"message"}
+	「ここから、なら……
+	　このまま裏通り抜けてミドルタウンの出口まで
+	　いけるかもしれねえな」
+
+@@message{"faceFile":"02_fa_baxy_bad2_4_0_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1873.mp3","target":"message"}
+	「そいつはステキだ。
+	　でもよう、その土地カンってやつは――
+	　ここのポリたちも同じモンもってる、だろ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2784.mp3","target":"message"}
+	「当然だな。……行くぜ」
+
+@@se{"playCount":0,"ambient":false,"id":"idou1","volume":1,"file":"SE_LF_0013.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"idou1"}
+	身体を、足を動かした俺たちに。
+	背後からさっきのガキが、自信たっぷりの声を飛ばす。
+
+@@message{"faceFile":"","label":"浮浪児１","voiceFile":"","target":"message"}
+	「よおよお、バッドドッグ。
+	　借りを返したのは、まだ俺だけだぜ？
+	　――その道を２ブロック、まっすぐ行ってくれ」
+
+@@message{"target":"message"}
+	……ン？
+	今度は、なんだ？
+
+@@se{"playCount":0,"ambient":false,"id":"pan1","volume":1,"file":"SE_Action_0005.mp3"}
+@@colorflush{"color":-50331649,"time":100,"postTime":100,"preTime":100}
+@@soundfade{"time":1500,"volume":0,"target":"pan1"}
+@@se{"playCount":0,"ambient":true,"id":"BakStep1","volume":0.85,"file":"SE_A4_06086.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0046.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG50_01_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	行けばわかる、とでも言うようにそのガキは肩をすく
+	め俺たちのほうに舌を出してみせる。
+	俺は、バクシーのケツを叩いて走らせ……
+
+//;SE:湿った道　走る
+@@message{"faceFile":"02_fa_baxy_bad2_4_5_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1874.mp3","target":"message"}
+	「ジャンよう、おめー。
+	　俺の知らないあいだにどんな慈善事業したんだ？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_2_0_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2785.mp3","target":"message"}
+	「えっ。おまえがなんかやったんじゃ、ねえのかよ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_4_5_3_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1875.mp3","target":"message"}
+	「可哀想な孤児を小銭でこき使った覚えはあるがなー。
+	　感謝されるような記憶はねーなー」
+
+@@message{"target":"message"}
+	いわゆる、降ってわいた幸運。
+	いや、まだ幸運かどうかはわからない。
+
+@@message{"target":"message"}
+	……だが――さっきの大通りを走るよりは、よっぽど
+	勝ち目のある賭けのテーブル、薄汚れた下町の道。
+	雪の重みで崩れそうな古い建物のあいだを……
+
+@@soundfade{"time":2500,"volume":0,"target":"BakStep1"}
+@@soundfade{"time":2500,"volume":0,"target":"GianStep1"}
+// ここ走ってる間にサンタ服ぬいだことにしよう
+@@message{"target":"message"}
+	俺たちは走って、そして――
+	さっきのガキの言っていた２ブロック目まで、
+	さっきの撃ち合いがウソのようにあっさり抜け出る。
+
+@@sestop{}
+// →[divan23_05downtown03:]
+// END

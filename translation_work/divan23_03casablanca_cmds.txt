@@ -1,0 +1,65 @@
+//シーンID[ divan23_03casablanca ]
+
+@@sound{"file":"BGM_bad15.mp3","volume":1}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;背景:ロックウェル/市街（昼、雪）
+//;背景:ロックウェル/カサブランカ/カフェ（昼、襲撃後）
+// ▼BG：画像コマンド
+@@image{"y":-14,"file":"02_06_02.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+//;↓今回、さりげなくアレッサンドロに完全勝利したイーサン
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","target":"message","label":"イーサン","voiceFile":"ethan_0223.mp3"}
+
+//;↓イーサン相手だとふつうにしゃべる世話焼きばあさん
+@@message{"faceFile":"64_50_fa_lily_0_1_0_0.png","target":"message","label":"リリー","voiceFile":"lily_0007.mp3"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","target":"message","label":"イーサン","voiceFile":"ethan_0224.mp3"}
+
+@@message{"faceFile":"64_50_fa_lily_0_1_0_0.png","target":"message","label":"リリー","voiceFile":"lily_0008.mp3"}
+
+@@message{"faceFile":"64_50_fa_lily_0_1_0_0.png","target":"message","label":"リリー","voiceFile":"lily_0009.mp3"}
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","target":"message","label":"イーサン","voiceFile":"ethan_0225.mp3"}
+
+@@message{"faceFile":"64_50_fa_lily_0_1_0_0.png","target":"message","label":"リリー","voiceFile":"lily_0010.mp3"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+//;SE:鉛筆でカリカリ　カリカリ……
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Action_0047.mp3","id":"kaku"}
+@@soundfade{"volume":0,"target":"kaku","time":500}
+@@wait{"time":500,"force":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Action_0047.mp3","id":"kaku2"}
+@@soundfade{"volume":0,"target":"kaku2","time":1000}
+
+@@message{"faceFile":"12_fa_ethan_0_0_0_0.png","target":"message","label":"イーサン","voiceFile":"ethan_0226.mp3"}
+
+@@message{"faceFile":"12_fa_ethan_0_0_0_0.png","target":"message","label":"イーサン","voiceFile":"ethan_0227.mp3"}
+
+@@message{"faceFile":"64_50_fa_lily_0_1_0_0.png","target":"message","label":"リリー","voiceFile":"lily_0011.mp3"}
+
+@@message{"target":"message"}
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","target":"message","label":"イーサン","voiceFile":"ethan_0228.mp3"}
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","target":"message","label":"イーサン","voiceFile":"ethan_0229.mp3"}
+
+//;シーン切り替え　フェードアウト
+//;ＢＧＭ残しながらフェードで
+// →[divan23_04street01:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"id":"message","visible":false}
+@@wait{"time":250,"force":false}
+// END

@@ -1,0 +1,99 @@
+//シーンID[ divan05_01walther ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;背景:デイバン/ダウンタウン/ラピュータ01雑貨屋（夜、消灯）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_53_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//;SE:手荷物をいくつか置く
+
+@@message{"target":"message"}
+	その雑貨屋は……
+	街区の十字路から外れたアヴェニューのただ中にある、
+	ごくありふれた日用品と事務用品の個人商店だった。
+
+@@message{"target":"message"}
+	だが今は、夜もまだ明けていない薄暗い中――
+	店内には、商品は半分ほどしか残っていなかった。
+	そしてガラス窓に鎧戸も降ろさないまま。
+
+@@message{"target":"message"}
+	あたかも、商売を捨てて夜逃げしたような有様の
+	その店内で――
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0276.mp3","target":"message"}
+	「……。さて、と」
+
+@@message{"target":"message"}
+	ヴァルターは彼が目をつけていたいくつもの店の一軒。
+	不渡りを出して首が回らなくなっていたミンコフスキ
+	の店の中で――仕事を開始する。
+
+@@message{"target":"message"}
+	あの店主はカネと車を手に入れて、ここデイバンから
+	たった今逃げ出した。
+
+@@message{"target":"message"}
+	話では、故郷に残してきた妻子のところに行くそうだ
+	が――そのあたりは、どうでもよかった。
+
+//;SE:電話を持ち上げる　チン　ケーブルズルズル
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"bell","volume":1,"file":"SE_Electric_0015.mp3"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	ヴァルターは、店のカウンターにあった電話機を取り、
+	その回線が生きているのを確認すると――
+	電話機から伸びていたケーブルを引き抜く。
+
+@@soundfade{"volume":0,"target":"bell"}
+@@message{"faceFile":"07_fa_walther_bad1_0_2_1_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0277.mp3","target":"message"}
+	「……うん。ちゃんとした電話用の導線だ。
+	　被覆もまだ新しい。いいニオイ――」
+
+@@message{"target":"message"}
+	絶縁用のゴム手袋をしたヴァルターの手が、その電話
+	ケーブルの先端をほぐし、そこにカバンから出した分
+	岐器をセットする。
+
+@@message{"target":"message"}
+	その分岐器から伸びた５本のケーブルのひとつを店の
+	電話に差し込み、また受話器を持ち上げて接続を確認。
+	残った４本のケーブルには……
+
+@@message{"target":"message"}
+	これもカバンから出した、石鹸箱ほどの何かの木箱を
+	それぞれ接続した。
+
+@@message{"target":"message"}
+	その木箱は――モールス電信のような指押しキーと、
+	そして５セント硬貨ほどの小さな部品、そして電極が
+	飛び出しているだけの、奇妙な小箱だった。
+
+@@message{"target":"message"}
+	それをすべてセットし終えるまでに、３分かからない。
+	それを終えたヴァルターは――
+	暗がりの中にある店の時計を見、そして。
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_2_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0278.mp3","target":"message"}
+	「……。勝負だ、隊長――
+	　あんたは、俺がジャンさんの前に連れてゆく……」
+
+@@message{"target":"message"}
+	ヴァルターが暗がりの中で、自分の手の中に小さく、
+	そして吐き出すように言って、目を細めた。
+
+// →[divan05_02gamba:]
+@@image{"file":"BG03_53_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":1000}
+@@soundfade{"volume":0,"time":1500}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@sestop{}
+@@wait{"force":false,"time":2000}
+// END

@@ -1,0 +1,210 @@
+//シーンID[ divan22_05boi ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:デイバン/中心街（夜、積雪、照明）
+// ▼BG：画像コマンド
+@@sound{"volume":1,"file":"BGM_bad22.mp3"}
+@@image{"file":"BG03_19_10.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	ハーヴェイと、彼の上司のノーマン捜査官は窮地に追
+	い込まれていた。
+
+@@message{"target":"message"}
+	半年前は、連邦捜査局ＢＯＩの中でも有数のエリート
+	だったはずのノーマンも……マジソン刑務所での司法
+	取引に失敗してからというもの――
+
+@@message{"target":"message"}
+	ギャング団の本拠地だったロックウェルでもボスの逮
+	捕と裏帳簿の入手に失敗。
+	その挽回、というか――
+
+@@message{"target":"message"}
+	彼らを翻弄し続けてきたバッドドッグ・ジャンカルロ
+	に復讐するためにやってきたこのデイバンでも……
+	気づけば彼らは最悪の状況に陥ってしまって、いた。
+
+@@message{"faceFile":"23_fa_harvey_0_2_0_1_1.png","label":"ハーヴェイ","voiceFile":"harvey_0073.mp3","target":"message"}
+	「くそ……
+	　このままじゃマフィアどもにバラされちまう。
+	　一人で地獄にいきゃあがれ、あのクソめ……！」
+
+@@se{"playCount":0,"ambient":true,"id":"harStep1","volume":0.3,"file":"SE_A5_01007.mp3"}
+@@soundfade{"time":2000,"volume":0,"target":"harStep1"}
+	ハーヴェイ捜査官は――
+	タクシー乗り場に一台、停まって客待ちのランプを
+	灯したタクシーを見つけ、そちらに駆け寄る。
+
+//;SE:雪の中、進む
+
+@@message{"target":"message"}
+	……助かった。
+	とにかく、このクソッタレたデイバンから出て。
+	仲間の捜査官に見つかるのも、まずい。
+
+@@message{"target":"message"}
+	まずは駅かバスターミナルまで行って、このデイバン
+	を出て別の州へ……とにかく、この災厄――マヌケな
+	彼の上司だった男、ノーマンから離れることが先決だった。
+
+//;SE:窓ガラス、ノック
+@@se{"playCount":0,"ambient":false,"id":"knock1","volume":0.75,"file":"SE_Facilities_0017.mp3"}
+@@image{"file":"BG03_19_10.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"knock1"}
+@@message{"faceFile":"23_fa_harvey_0_3_1_1_1.png","label":"ハーヴェイ","voiceFile":"harvey_0074.mp3","target":"message"}
+	「おい、客だぞ。開けろ！　寝てんのかクソが」
+
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_Vehicle_0021.mp3"}
+@@image{"file":"BG03_19_10.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"door1"}
+	ハーヴェイは、運転手の乗っているタクシーの窓を叩
+	き後部座席のドアの方に回る。
+	ロックが外されたそのドアを開き、乗り込んで――
+
+//;SE:ドア開く　乗り込んで閉める
+
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":1,"file":"SE_Vehicle_0024.mp3"}
+@@image{"file":"BG03_19_10.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"door2"}
+	……乗り込んでから――
+	そのタクシー、に見えた車が……大型のセダン、キャ
+	デラックの高級モデルであることに――
+
+@@message{"target":"message"}
+	そして、外からは見えなかった……
+	後部座席に、黒いコートを着た別の男がひとり、座っ
+	ているのにハーヴェイは気づく。
+
+@@message{"faceFile":"23_fa_harvey_0_1_1_1_1.png","label":"ハーヴェイ","voiceFile":"harvey_0075.mp3","target":"message"}
+	「な……なんだぁ、てめえ？
+	　――おい、こいつはタクシー……じゃねえのか？
+	　おい、なんとか言え……」
+
+//;SE:ドアロックが閉じられる
+@@se{"playCount":0,"ambient":false,"id":"lock1","volume":1,"file":"SE_Misc_0008.mp3"}
+@@image{"file":"BG03_19_10.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"lock1"}
+@@soundfade{"volume":0,"time":500}
+@@message{"faceFile":"23_fa_harvey_0_1_2_1_1.png","label":"ハーヴェイ","voiceFile":"harvey_0076.mp3","target":"message"}
+	「なっ……！？　お……お……？」
+
+//;SE:リボルバーの撃鉄　ガチャリ
+@@se{"playCount":0,"ambient":false,"id":"kamae1","volume":0.7,"file":"SE_Weapon_0043.mp3"}
+@@image{"file":"BG03_19_10.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"kamae1"}
+@@sound{"volume":1,"file":"BGM_07.mp3"}
+@@message{"faceFile":"19_fa_roid_1_1_3_2_0_0_1.png","label":"ロイド","voiceFile":"roid_0154.mp3","target":"message"}
+	「犯罪捜査課、ホーマー課長のチーム。
+	　ロイド・ロンブローゾＡ１級捜査官だ――
+	　ああ、今夜は無礼講でいいよ。ハーヴェイ君」
+
+@@message{"target":"message"}
+	高級車の香りが漂う車内に、リボルバー拳銃の撃鉄が
+	起こされる冷たい音が響き渡った。
+
+//;SE:パサリ　パスケースが開く
+
+@@se{"playCount":0,"ambient":false,"id":"pasa1","volume":1,"file":"SE_Apparel_0006.mp3"}
+	運転席の男が、黒い革の財布のようなものを――
+	パスケースを開いて、見せた。
+	そこには金色の、連邦捜査局のバッジ、身分証。
+
+@@soundfade{"time":500,"volume":0,"target":"pasa1"}
+@@message{"faceFile":"23_fa_harvey_0_2_2_1_1.png","label":"ハーヴェイ","voiceFile":"harvey_0077.mp3","target":"message"}
+	「て、てめ……いったい、なんのつもりだ……？」
+
+@@message{"target":"message"}
+	声を震わせたハーヴェイに、隣に座りリボルバーを
+	握っていた青年がため息をつき――
+	ジョシュア・ハミルトンＡ１級捜査官が言った。
+
+@@message{"faceFile":"18_fa_josh_1_2_1_2_0_1.png","label":"ジョシュア","voiceFile":"josh_0116.mp3","target":"message"}
+	「ハーヴェイ捜査官。およびエインズワース捜査官。
+	　君たち二人には、捜査局の権限を逸脱した違法捜査、
+	　及び犯罪組織との癒着。その容疑がかけられている」
+
+@@message{"faceFile":"18_fa_josh_1_3_1_2_0_1.png","label":"ジョシュア","voiceFile":"josh_0117.mp3","target":"message"}
+	「ノーマン・エインズワース捜査官は……
+	　おそらく本部に召喚、そののち審問を受けることと
+	　なるだろう」
+
+@@message{"faceFile":"18_fa_josh_1_2_1_2_0_1.png","label":"ジョシュア","voiceFile":"josh_0118.mp3","target":"message"}
+	「――人事部から発行された礼状もある。
+	　君たちの捜査チームは解体された、もう終わりだ」
+
+@@message{"faceFile":"23_fa_harvey_0_1_2_1_1.png","label":"ハーヴェイ","voiceFile":"harvey_0078.mp3","target":"message"}
+	「な、な……？」
+
+//;↓最後、“なあ、おっさん”は静かに凄みを効かせたかんじ
+@@message{"faceFile":"19_fa_roid_1_2_3_2_0_0_1.png","label":"ロイド","voiceFile":"roid_0155.mp3","target":"message"}
+	「もっと早く人事部が動いてくれたら、ねえ。
+	　――こっちもすっかり出遅れちゃったよ。
+	　というわけで。なあ、おっさん」
+
+@@message{"faceFile":"19_fa_roid_1_1_3_2_0_0_1.png","label":"ロイド","voiceFile":"roid_0156.mp3","target":"message"}
+	「手短に行こうか。
+	　――あんた、俺たちと取り引きしないか？
+	　あんたのボスが大好きだったやり口で、ね」
+
+@@message{"faceFile":"19_fa_roid_1_1_3_0_0_0_1.png","label":"ロイド","voiceFile":"roid_0157.mp3","target":"message"}
+	「ノーマンの野郎がなにをしたのか。
+	　きっちり俺たちに話して――同じことを本部で
+	　もう一度、証言してくれればいい」
+
+@@message{"faceFile":"23_fa_harvey_0_1_0_1_1.png","label":"ハーヴェイ","voiceFile":"harvey_0079.mp3","target":"message"}
+	「ケッ、小僧が聞いたような口を。
+	　だったら……あのクソッタレに聞いてこいよ。
+	　へっ、どこに行ったかは知らねえが、な」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_2_0_0_1.png","label":"ロイド","voiceFile":"roid_0158.mp3","target":"message"}
+	「……おっさん、予想以上にオツムが弱いな。
+	　こっちはねえ、あんたに――
+	　ドツボの地獄から助けられる糸を垂らしてるんだぜ」
+
+@@message{"faceFile":"23_fa_harvey_0_1_2_1_1.png","label":"ハーヴェイ","voiceFile":"harvey_0080.mp3","target":"message"}
+	「なん……だと？」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_2_0_0_1.png","label":"ロイド","voiceFile":"roid_0159.mp3","target":"message"}
+	「ノーマンの野郎が裁判所送りになったら、あんたも
+	　間違いなく同罪だ。だから今逃げてたんだろ？
+	　官憲の犯罪には、陪審員たちは手厳しいぜ？」
+
+@@message{"faceFile":"19_fa_roid_1_1_3_2_0_0_1.png","label":"ロイド","voiceFile":"roid_0160.mp3","target":"message"}
+	「それに……オマワリがムショにぶち込まれたら、ほ
+	　かの囚人の皆さんにどんなふうに可愛がられるか。
+	　――あんたも知らないわけじゃあるまい」
+
+@@message{"faceFile":"23_fa_harvey_0_2_2_2_1.png","label":"ハーヴェイ","voiceFile":"harvey_0081.mp3","target":"message"}
+	「……！　ひ……ま、まてよ……」
+
+@@message{"faceFile":"19_fa_roid_1_1_4_2_0_0_1.png","label":"ロイド","voiceFile":"roid_0161.mp3","target":"message"}
+	「しってる？
+	　あんたみたいなデブはけっこうモテるんだよ？
+	　じゃあ、檻の中でもお幸せに」
+
+@@message{"faceFile":"23_fa_harvey_0_3_2_2_1.png","label":"ハーヴェイ","voiceFile":"harvey_0082.mp3","target":"message"}
+	「ま、まて……まってくれ――」
+
+@@message{"target":"message"}
+	刑務所の話をされただけで、ハーヴェイの顔からは血
+	の気というものが完全に失せて……その顔は、ドブに
+	落ちて上がってきたような汗にまみれていた。
+
+@@message{"faceFile":"18_fa_josh_1_2_1_2_0_1.png","label":"ジョシュア","voiceFile":"josh_0119.mp3","target":"message"}
+	「――腹を割って話そうか、ハーヴェイ捜査官」
+
+// →[divan22_06bondone:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

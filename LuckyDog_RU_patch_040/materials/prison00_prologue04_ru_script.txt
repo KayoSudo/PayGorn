@@ -1,0 +1,241 @@
+//シーンID[ prison00_prologue04 ]
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:刑務所/中央通路（朝）
+//;演出　ＢＧＭ切り替え
+//;背景:刑務所/食堂（朝）
+@@image{"file":"BG01_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@wait{"force":false,"time":250}
+//;SE:男たちのざわめき　にぎやか（この時点では楽しそう
+@@message{"target":"message"}
+	Пристраиваюсь к очереди,
+	которая уже сбилась в кучу,
+	и получаю на раздаче завтрак.
+
+@@message{"target":"message"}
+	Всё неизменно, как утреннее солнце.
+	На мятом подносе — белая миска,
+	до половины налитая горячей водой.
+
+@@message{"target":"message"}
+	Похожей на суп.
+	И два куска хлеба.
+
+@@message{"target":"message"}
+	Раньше этим и обходились.
+	А теперь раз в неделю дают фрукты!
+	Ottimo! (Отлично!)
+
+@@message{"target":"message"}
+	На подносе валяется
+	четвертинка яблока.
+
+@@message{"target":"message"}
+	Кожуру не сняли, мякоть уже потемнела,
+	но всё равно — красота.
+
+@@message{"target":"message"}
+	Среди бетона, железа и тюремных роб
+	яблочная краснота прямо режет глаз.
+
+@@message{"target":"message"}
+	Можно слопать прямо здесь.
+	Только жалко немножко.
+
+@@message{"target":"message"}
+	Я потихоньку прячу яблоко в карман.
+	Поймают с едой на выходе — накажут.
+	Зато товар здесь первосортный.
+
+@@message{"target":"message"}
+	Яблоки, конечно, и так едят…
+	Но есть тут умельцы: собирают их
+	и где-нибудь в тюрьме гонят спиртное.
+
+@@message{"target":"message"}
+	Копят в стыренном ведре
+	или ещё в какой посудине.
+
+@@message{"target":"message"}
+	У них за такое яблочко
+	можно выручить пять сигарет
+	или сменщика на день работы.
+
+@@message{"target":"message"}
+	К тому же оно портится.
+	Скоропортящийся товар —
+	простор для спекуляций, так сказать.
+
+//;SE:椅子に座る
+
+@@message{"target":"message"}
+	Ставлю поднос и усаживаюсь
+	на краешке стола со знакомыми.
+
+@@message{"target":"message"}
+	Здесь те, кто сидит больше года,
+	и наши ребята-итальянцы.
+
+@@message{"faceFile":"","label":"Заключённый 1","voiceFile":"","target":"message"}
+	«Здорово, Счастливый пёс.
+	Как жизнь?»
+
+@@message{"faceFile":"01_fa_gian_1_0_7_1_3_0_0.png","label":"Джан","voiceFile":"gian_0009.mp3","target":"message"}
+	«Да так, помаленьку. Тоска зелёная».
+
+@@message{"target":"message"}
+	Обмениваемся привычными любезностями,
+	такими же пресными, как мой суп.
+
+@@message{"target":"message"}
+	А я лениво прикидываю:
+	хлеб так жевать
+	или сперва в супе размочить?
+
+@@message{"target":"message"}
+	Даже в тюрьме и то
+	есть хоть какая-то свобода выбора.
+
+@@message{"target":"message"}
+	Viva! Да здравствуют свобода
+	и права человека!
+	Америка — страна возможностей.
+
+@@message{"target":"message"}
+	В итоге начинаю с супа.
+	Один вкус соли и дыма,
+	больше ничего.
+
+@@se{"playCount":0,"ambient":false,"id":"SimonTray","volume":0.7,"file":"SE_Kitchen_0017.mp3"}
+@@message{"target":"message"}
+	Рядом со мной, гремя посудой,
+	усаживается маленький
+	древний старикашка.
+
+@@se{"playCount":0,"ambient":false,"id":"SimonSTDWN","volume":0.65,"file":"SE_Action_0008.mp3"}
+@@message{"faceFile":"58_fa_simon_0_1_0_0_0.png","label":"Саймон","voiceFile":"simon_0001.mp3","target":"message"}
+	«Фух… ох-хо-хо. В мои годы даже стоять в очереди утомительно.
+	Ну что, Джанкарло, есть что-нибудь интересное?»
+
+@@soundfade{"time":250,"volume":0,"target":"SimonTray"}
+@@soundfade{"time":250,"volume":0,"target":"SimonSTDWN"}
+@@message{"target":"message"}
+	Я вяло мотаю головой.
+	Старик бормочет: «Скука-то какая…»
+
+@@message{"target":"message"}
+	Топит тонкий ломоть хлеба в супе
+	и тычет в него ложкой.
+
+@@message{"target":"message"}
+	Этот дед — местный посредник.
+	Тюремный торгаш, проще говоря.
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0002.mp3","target":"message"}
+	«Кстати, Джан, куда ты сегодняшнее яблоко дел?
+	Может, мне доверишь? В накладе не останешься, а?»
+
+@@message{"faceFile":"01_fa_gian_1_0_1_5_0_0_0.png","label":"Джан","voiceFile":"gian_0010.mp3","target":"message"}
+	«Не повезло тебе. Я уже съел».
+
+@@message{"target":"message"}
+	Нехорошо врать старику,
+	который и хлеба не разжуёт,
+	если не размочит. Но что поделать.
+
+@@message{"target":"message"}
+	На воле такие, как он…
+
+@@message{"target":"message"}
+	…торгуют акциями по листовкам:
+	«Инвестиционный фонд!
+	Прибыль гарантирована! Звоните!»
+
+@@message{"target":"message"}
+	Поверишь всему на слово —
+	сам же и останешься в дураках.
+
+@@message{"faceFile":"58_fa_simon_0_1_1_0_0.png","label":"Саймон","voiceFile":"simon_0003.mp3","target":"message"}
+	«Эх, тоска-то какая. Знал бы — не возвращался в эту тюрьму.
+	Лучше бы на воле деньги зашибал да пиво в пабе пил».
+
+@@message{"target":"message"}
+	Сам же сюда и напросился:
+	на воле не заработал,
+	а здесь кормят даром…
+
+@@message{"target":"message"}
+	Ну и дед.
+	Но вслух я этого, конечно, не говорю.
+
+@@message{"target":"message"}
+	Не он первый старик,
+	который разбил витрину,
+	чтобы спастись от голода и холода.
+
+@@message{"target":"message"}
+	Да и я сам немногим лучше.
+
+@@message{"faceFile":"58_fa_simon_0_1_0_0_0.png","label":"Саймон","voiceFile":"simon_0004.mp3","target":"message"}
+	«В последнее время и покупателей у меня поубавилось.
+	Теперь даже на любимых сигаретах приходится экономить».
+
+@@message{"faceFile":"01_fa_gian_2_0_12_0_4_0_0.png","label":"Джан","voiceFile":"gian_0011.mp3","target":"message"}
+	«Тут уж ты сам виноват, дед.
+	К тебе не идут, потому что ты дерёшь втридорога».
+
+@@message{"target":"message"}
+	В семье в его годы
+	уже были бы советником
+	или заседали среди старейшин.
+
+@@message{"target":"message"}
+	А я отчитываю старика
+	и незаметно достаю яблоко.
+	Раскрываю ладонь под столом.
+
+@@message{"target":"message"}
+	Стариковская рука выхватывает его
+	быстрее ядовитой змеи.
+
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0005.mp3","target":"message"}
+	«Ах ты ж… Ну и плут.
+	Ладно, в долгу не останусь, положись на меня».
+
+@@message{"target":"message"}
+	Дед хихикает и подносит ложку ко рту.
+	Но тут вдруг…
+
+//;SE:ガタン
+@@message{"faceFile":"58_fa_simon_0_2_0_0_0.png","label":"Саймон","voiceFile":"simon_0006.mp3","target":"message"}
+	«Ох, вот незадача…
+	К тебе свои пожаловали».
+
+@@se{"playCount":0,"ambient":false,"id":"SimonSTNDUP","volume":0.65,"file":"SE_A6_06172.mp3"}
+@@message{"faceFile":"01_fa_gian_1_0_6_1_3_0_0.png","label":"Джан","voiceFile":"gian_0012.mp3","target":"message"}
+	«М-м? А… Ну, бывай, дед».
+
+@@soundfade{"time":250,"volume":0,"target":"SimonSTNDUP"}
+	Я-то уткнулся носом в миску
+	и знай себе хлебаю.
+
+@@message{"target":"message"}
+	А дед Саймон и остальные
+	уже что-то заметили
+	и засобирались.
+
+@@message{"target":"message"}
+	Когда опускаю миску,
+	оказывается, что за столом
+	сижу один-одинёшенек.
+
+@@message{"target":"message"}
+	Во всей переполненной столовой
+	только здесь образовалась
+	какая-то странная пустота.
+
+// →[prison00_prologue05:]
+@@sestop{}
+// END

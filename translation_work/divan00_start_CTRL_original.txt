@@ -1,0 +1,13 @@
+//// ---------------------------------------------------------------------------- ////
+//★★★ プレイ中のパート ★★★
+@@params{"randomFlg":false,"parameter":{"PlayPart":"Daivan"},"global":false}
+// セーブ時にタイトルに保存される名称
+@@params{"randomFlg":false,"parameter":{"RouteName":"デイバン編"},"global":false}
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"divan00_start"},"global":false}
+// ▼デイバン編ラッキー値初期値＝５０
+@@params{"randomFlg":false,"parameter":{"LuckyPoint":"=50"},"global":false}
+// ▼▼[divan00_start]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__divan00_start"}
+// ▽次のシーン
+@@call{"clearAfter":true,"id":"__divan01_01cantare01_CTRL"}

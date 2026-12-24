@@ -1,0 +1,197 @@
+//シーンID[ divan10_05luchino05 ]
+
+@@sound{"volume":1,"file":"BGM_13.mp3"}
+@@image{"file":"BG03_02_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"smoke.png","alpha":0.3,"flipX":false,"target":"EFF1","y":-14}
+@@alphafade{"systemAreaVisible":true,"time":0}
+	……そこに。
+
+//;SE:コンクリ階段を駆け上がる男たち
+@@se{"playCount":0,"ambient":false,"id":"kaidan1","volume":0.7,"file":"SE_Footstep_0049.mp3"}
+@@message{"faceFile":"","label":"ルキーノの部下４","voiceFile":"","target":"message"}
+	「急げ！　早く上がれ、はやく！」
+
+@@message{"target":"message"}
+	眼下には――埠頭に張り付くようにして備え付け
+	られているコンクリの階段。
+	一隻のボートが、そこに横付けしていた。
+
+@@soundfade{"time":1500,"volume":0,"target":"kaidan1"}
+	そのボートから階段を駆け上るのは。
+	どいつもこいつも上等のスーツと粋な髪型を波濤で
+	ぐっしょり濡らしたマフィア共、だった。
+
+@@message{"faceFile":"","label":"ルキーノの部下５","voiceFile":"","target":"message"}
+	「あのチンピラども、煙幕とは舐めたマネを！
+	　叩き潰して――て、や……？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2175.mp3","target":"message"}
+	「いよう」
+
+@@message{"target":"message"}
+	先頭を駆け上ってきていた伊達男と、目が合う。
+	俺は手をひょいと上げて挨拶してから――
+	その男の顔面に容赦のない靴底キックをぶち込んだ。
+
+//;SE:ヤクザキック
+@@se{"playCount":0,"ambient":false,"id":"kick1","volume":1,"file":"SE_Weapon_0013.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@soundfade{"time":1500,"volume":0,"target":"kick1"}
+@@message{"faceFile":"","label":"ルキーノの部下５","voiceFile":"","target":"message"}
+	「ぶへあ！」
+
+@@message{"faceFile":"","label":"ルキーノの部下４","voiceFile":"","target":"message"}
+	「な、な！？　う、うわ、危な……！」
+
+@@se{"playCount":0,"ambient":false,"id":"ochiru1","volume":1,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@se{"playCount":0,"ambient":false,"id":"dosa1","volume":1,"file":"SE_A5_10317.mp3"}
+	俺に蹴落とされた男は、階段に押し寄せていた仲間
+	たちの上に転げ落ちて――
+	狭い、すぐ横が海の階段の上は男団子になっていた。
+
+@@soundfade{"time":1500,"volume":0,"target":"ochiru1"}
+@@soundfade{"time":1000,"volume":0,"target":"dosa1"}
+@@se{"playCount":0,"ambient":false,"id":"ochiru2","volume":1,"file":"SE_LF_0015.mp3"}
+	俺は、手の中でクルッと回したルガーをかまえ。
+	……一瞬だけ、考え迷ってから。
+	階段の横で揺れていたカッターのど真ん中を撃つ。
+
+@@soundfade{"time":500,"volume":0,"target":"ochiru2"}
+//;SE:ルガー発射１発　あと２発
+@@se{"playCount":0,"ambient":false,"id":"Luger1","volume":1,"file":"SE_45luger.mp3"}
+@@colorflush{"color":3070230527,"time":100,"postTime":150,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"ugoku1","volume":1,"file":"SE_LF_0013.mp3"}
+@@message{"faceFile":"","label":"ルキーノの部下４","voiceFile":"","target":"message"}
+	「わ、わ、うわ！？　撃たれ――」
+
+@@soundfade{"time":500,"volume":0,"target":"Luger1"}
+@@soundfade{"time":500,"volume":0,"target":"ugoku1"}
+@@se{"playCount":0,"ambient":false,"id":"ugoku2","volume":1,"file":"SE_LF_0014.mp3"}
+@@message{"faceFile":"","label":"ルキーノの部下５","voiceFile":"","target":"message"}
+	「ぶ、ぐ……うわ、やめ、押すな……あああ！」
+
+@@soundfade{"time":500,"volume":0,"target":"ugoku2"}
+@@se{"playCount":0,"ambient":false,"id":"ugoku3","volume":1,"file":"SE_LF_0013.mp3"}
+	銃声でパニックに陥った上陸部隊は。
+	一人が階段から滑って海に転げ、その手が仲間を道連
+	れに、そして別の男が押され、全員が海に。
+
+@@soundfade{"time":1000,"volume":0,"target":"ugoku2"}
+//;SE:連続海ボチャンドボン　４人
+
+@@se{"playCount":0,"ambient":false,"id":"dobon1","volume":1,"file":"SE_A5_10323.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical03_blood.png"}
+@@image{"file":"BG03_08_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	仲良きことは美しきかな。
+
+@@soundfade{"time":1000,"volume":0,"target":"dobon1"}
+@@message{"faceFile":"46_fa_piaggi_0_1_1_2_1.png","label":"ピアッジ","voiceFile":"piaggi_0005.mp3","target":"message"}
+	「……な、なにい！？
+	　おい、二号艇！　二号！　なにがあった！？」
+
+@@message{"faceFile":"","label":"ルキーノの部下４","voiceFile":"","target":"message"}
+	「あぷ、ぶ……！　あ、アッ、沈むッ、溺れる……！」
+
+@@message{"faceFile":"46_fa_piaggi_0_1_1_2_1.png","label":"ピアッジ","voiceFile":"piaggi_0006.mp3","target":"message"}
+	「ああ、もう！　二号艇、なにやってんの……！
+	　く……埠頭に寄せろ、落水者の救助だ！」
+
+@@se{"playCount":0,"ambient":false,"id":"engine1","volume":0.5,"file":"SE_B9_17287.mp3"}
+@@message{"faceFile":"","label":"ルキーノの部下６","voiceFile":"","target":"message"}
+	「はい……！　あ……アッ、いた！！」
+
+@@soundfade{"time":1500,"volume":0,"target":"engine1"}
+	……やべえ、寄ってくるカッターを撃ってやろうかと
+	待ち構えていたが――先に見つかった。
+	向こうの投光器とマシンガンに捕まる前に……
+
+//;SE:ジャンさんダッシュ
+//;SE:少し遅れて散発的な射撃
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_S181-18.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"MachineGun1","volume":0.5,"file":"SE_Weapon_0002.mp3"}
+	俺は海風の中を吹っ飛んで、再び生臭い煙の奔流へ逃
+	げ込んだ。
+	マシンガンの銃声が俺を追ってきたが――無駄弾だ。
+
+@@soundfade{"time":1500,"volume":0,"target":"GianStep1"}
+@@soundfade{"time":1500,"volume":0,"target":"MachineGun1"}
+//;演出　再び煙幕の中へ
+
+@@image{"file":"BG03_02_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……クソ、この煙はありがたいが――
+	いつまで燃えてるんだ、こいつは？
+	これじゃあ、味方がどこかも……
+
+@@message{"target":"message"}
+	下手こくと同士討ちするな、これは……
+	俺はトカゲかネコのように身を伏せ、低くして。
+	……手探りするようにして、走る。
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_5_1_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0290.mp3","target":"message"}
+	「……く……！　ジャン、どこだ……！
+	　逃げるな……！
+	　逃げたって、どうにもならんぞ！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_1_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2176.mp3","target":"message"}
+	「……そうだな――」
+
+@@message{"target":"message"}
+	俺は誰も見ていない中で、犬歯をむき出して笑い、
+	そしてその声のした方へ……
+	その俺の耳に、
+
+//;SE:中距離　３台ほどのエンジン音、ブレーキ
+
+@@se{"playCount":0,"ambient":false,"id":"kasoku1","volume":1,"file":"SE_Vehicle_0029.mp3"}
+@@image{"file":"BG03_02_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni01_center.png"}
+@@soundfade{"time":250,"volume":0,"target":"kasoku1"}
+@@se{"playCount":0,"ambient":false,"id":"brake1","volume":1,"file":"SE_Vehicle_0016.mp3"}
+	……！　クソ、あの野郎。
+	もう車、回してきやがった。
+
+@@soundfade{"time":500,"volume":0,"target":"brake1"}
+@@image{"file":"BG03_02_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……なかなか、楽は――勝ち逃げはさせてくれねえな。
+	……ルガーの弾はあと２？　１発？
+	俺は、まだ開いてないルガーの遊底を撫でながら。
+
+@@se{"playCount":0,"ambient":false,"id":"kasoku2","volume":0.5,"file":"SE_Vehicle_0027.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"GianStep2","volume":1,"file":"SE_S181-18.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG03_02_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+	俺たちを包囲しようとする車のヘッドライトに捕まら
+	ないよう、ネコのマネをして――走った。
+	……その俺の向こう側で、エンジン音は唸り……
+
+@@soundfade{"time":1000,"volume":0,"target":"kasoku2"}
+@@soundfade{"time":1500,"volume":0,"target":"GianStep2"}
+	……クソ、これじゃウサギ狩りだ。
+	車のヤツら、慣れていやがる。
+	獲物を逃がさない距離で連携しながら、進んでくる。
+
+// →[divan10_05luchino06:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

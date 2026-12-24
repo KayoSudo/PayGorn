@@ -1,0 +1,270 @@
+//シーンID[ prison00_prologue01 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+@@sound{"volume":0,"file":"BGM_bad15.mp3"}
+@@soundfade{"volume":1,"time":3000}
+//;◆プロローグ
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	1932 год.
+	Соединённые Штаты Америки.
+@@message{"target":"message"}
+	Великая война осталась позади.
+	Началась пора мира, достатка
+	и безудержного веселья.
+
+@@message{"target":"message"}
+	Эпоха первопроходцев ушла в прошлое.
+	Города росли без конца,
+	поглощая людей и деньги.
+
+@@image{"file":"BG03_03_01.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	Восточное побережье США.
+	Штат Нью-Джерси. Залив Раритан.
+
+@@message{"target":"message"}
+	На его берегу — старый Дайван-Сити.
+	Добрая старая столица порока
+	с колониальной родословной.
+@@message{"target":"message"}
+	Вовсю бушевала Великая депрессия,
+	но Дайван всё ещё жил полной жизнью.
+
+@@message{"target":"message"}
+	Среди небоскрёбов и в порту
+	не утихала деловая суета.
+	В город стекались люди и деньги.
+
+@@image{"file":"eraser.png","flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG03_45_01.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	И была преступная организация,
+	которая правила Дайваном из тени.
+@@message{"target":"message"}
+	Мафия.
+	Итальянская преступная организация,
+	называвшая себя Коза ностра.
+@@message{"target":"message"}
+	CR:5.
+	Так называлась мафия,
+	державшая Дайван в своих руках.
+
+@@message{"target":"message"}
+	Старая организация, некогда известная
+	как семья Тосканини. Со временем она
+	сменила имя и обрела огромную мощь.
+@@message{"target":"message"}
+	Её истинные масштабы и даже
+	происхождение названия — всё тонуло
+	во мраке насилия и тайн.
+
+@@image{"file":"eraser.png","flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@image{"file":"BG03_30_02.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	Как и другие преступные организации,
+	CR:5 наживалась на подпольном спиртном,
+	заказных убийствах и проституции.
+
+@@message{"target":"message"}
+	Контрабанда, вмешательство
+	в трудовые конфликты,
+	контроль над поставками.
+
+@@message{"target":"message"}
+	А торговля наркотиками
+	приносила баснословные доходы.
+@@message{"target":"message"}
+	Истинное устройство организации
+	скрывалось во тьме. Её тайны
+	хранил нерушимый кровавый закон.
+
+@@message{"target":"message"}
+	Омерта.
+	Так назывался этот закон.
+@@message{"target":"message"}
+	Каждый, кто вступал в организацию,
+	приносил клятву омерты
+	и получал татуировку CR:5.
+
+@@message{"target":"message"}
+	Мужчины, отмеченные этим клеймом,
+	жили как мафиози.
+	И умирали — тоже.
+@@message{"target":"message"}
+	Во главе CR:5 стоял дон Дель Сальто.
+	Его опорой были молодые руководители
+	и ещё несколько сотен членов организации.
+
+@@message{"target":"message"}
+	Закон был непреложен.
+	Непокорных и предателей
+	ждала кара страшнее смерти.
+
+@@message{"target":"message"}
+	Под сенью омерты CR:5
+	держала Дайван в железной хватке
+	и богатела на своих преступлениях.
+
+@@soundfade{"volume":0,"time":1500}
+	Но…
+
+@@image{"file":"eraser.png","flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//;演出切り替え、逮捕の流れ
+//;逮捕の新聞どーん？
+@@message{"target":"message"}
+	В начале лета того года
+	Восточное побережье потрясла новость.
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@image{"file":"badegg_intro_newspaper.png","y":0,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"circle.png"}
+@@message{"target":"message"}
+	«Экстренный выпуск!
+	Мафия CR:5 разгромлена?!»
+
+@@message{"target":"message"}
+	«Все руководители CR:5 арестованы!
+	Начато расследование
+	против преступного синдиката!»
+
+@@message{"target":"message"}
+	«Правосудие наносит удар
+	по преступному миру Дайвана!»
+
+@@layervisible{"visible":false,"id":"message"}
+//;本編の演出よりスピーディに？
+//;ベルナルド以下、幹部４人逮捕の演出で
+// ▼▼▼▼次の人
+@@image{"target":"image1","alpha":0,"y":-14,"flipX":false,"file":"03_st_bernardo_suit_002.png"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@effect{"wait":true,"patterns":[{"pattern":"move","easeType":"easeOut","time":1000,"ease":"Cubic","params":{"$y":0,"alpha":1,"$x":320}}],"id":"UC_InBernardo","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@message{"target":"message"}
+	«Арестован один из руководителей CR:5 —
+	Бернардо Ортолани».
+
+@@message{"target":"message"}
+	«Обвинения:
+	ряд экономических преступлений.
+	Приговор: четыре года и три месяца».
+
+@@layervisible{"visible":false,"id":"message"}
+@@effect{"wait":true,"patterns":[{"pattern":"move","easeType":"easeIn","time":1000,"ease":"Cubic","params":{"$y":0,"alpha":0,"$x":320}}],"id":"UC_OutBernardo","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+// ▼▼▼▼次の人
+@@image{"target":"image1","alpha":0,"y":-14,"flipX":false,"file":"eraser.png"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"target":"image1","alpha":0,"y":-14,"flipX":false,"file":"04_st_luchino_suit_002.png"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@effect{"wait":true,"patterns":[{"pattern":"move","easeType":"easeOut","time":1000,"ease":"Cubic","params":{"$y":0,"alpha":1,"$x":320}}],"id":"UC_InLuchino","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@message{"target":"message"}
+	«Арестован один из руководителей CR:5 —
+	Лукино Грегоретти».
+
+@@message{"target":"message"}
+	«Пособничество нелегальной иммиграции
+	и торговля наркотиками.
+	Приговор: одиннадцать лет заключения».
+
+@@layervisible{"visible":false,"id":"message"}
+@@effect{"wait":true,"patterns":[{"pattern":"move","easeType":"easeIn","time":1000,"ease":"Cubic","params":{"$y":0,"alpha":0,"$x":320}}],"id":"UC_OutLuchino","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+// ▼▼▼▼次の人
+@@image{"target":"image1","alpha":0,"y":-14,"flipX":false,"file":"eraser.png"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"target":"image1","alpha":0,"y":-14,"flipX":false,"file":"05_st_giulio_suit_001.png"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@effect{"wait":true,"patterns":[{"pattern":"move","easeType":"easeOut","time":1000,"ease":"Cubic","params":{"$y":0,"alpha":1,"$x":320}}],"id":"UC_InGiulio","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@message{"target":"message"}
+	«Арестован один из руководителей CR:5 —
+	Джулио ди Бондоне».
+
+@@message{"target":"message"}
+	«Обвинение: телесные повреждения,
+	повлёкшие смерть.
+	Приговор: восемь лет и восемь месяцев».
+
+@@message{"target":"message"}
+	«Следствие продолжается.
+	Его подозревают во множестве
+	других преступлений…»
+
+@@layervisible{"visible":false,"id":"message"}
+@@effect{"wait":true,"patterns":[{"pattern":"move","easeType":"easeIn","time":1000,"ease":"Cubic","params":{"$y":0,"alpha":0,"$x":320}}],"id":"UC_OutGiulio","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+// ▼▼▼▼次の人
+@@image{"target":"image1","alpha":0,"y":-14,"flipX":false,"file":"eraser.png"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"target":"image1","alpha":0,"y":-14,"flipX":false,"file":"06_st_ivan_suit_001.png"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+@@effect{"wait":true,"patterns":[{"pattern":"move","easeType":"easeOut","time":1000,"ease":"Cubic","params":{"$y":0,"alpha":1,"$x":320}}],"id":"UC_InIvan","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@message{"target":"message"}
+	«Арестован один из руководителей CR:5 —
+	Иван Фиоре».
+
+@@message{"target":"message"}
+	«Нанесение телесных повреждений
+	и принуждение к проституции.
+	Приговор: восемь месяцев заключения».
+
+@@layervisible{"visible":false,"id":"message"}
+@@effect{"wait":true,"patterns":[{"pattern":"move","easeType":"easeIn","time":1000,"ease":"Cubic","params":{"$y":0,"alpha":0,"$x":320}}],"id":"UC_OutIvan","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+// ▼▼▼▼レイヤ掃除
+@@image{"file":"badegg_intro_newspaper.png","y":0,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"target":"message"}
+	Четверо молодых руководителей,
+	на которых держалась CR:5,
+	почти разом оказались за решёткой.
+
+@@message{"target":"message"}
+	Новость об этом обсуждали
+	не только в Дайване,
+	но и на всём Восточном побережье.
+
+@@message{"target":"message"}
+	Поговаривали, что полиция
+	и прокуратура Дайвана
+	намерены воспользоваться случаем:
+
+@@message{"target":"message"}
+	раскопать все преступления арестованных
+	и, возможно, добраться
+	до самого босса — Дель Сальто.
+@@message{"target":"message"}
+	Тогда портовый Дайван,
+	что неподалёку от Нью-Йорка,
+	избавится от власти мафии.
+
+@@message{"target":"message"}
+	И тут же станет ничейной землёй —
+	лакомым куском для других
+	мафиозных семей и банд.
+
+@@message{"target":"message"}
+	Аресты обрастали грязными слухами:
+	беззаконие полиции, сговор присяжных
+	с прокуратурой…
+
+@@message{"target":"message"}
+	Но сейчас всё Восточное побережье
+	следило за этой громкой историей…
+
+@@soundfade{"volume":0,"time":1500}
+@@sestop{}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1500}
+// →[prison00_prologue02:]
+// END

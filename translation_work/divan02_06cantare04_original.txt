@@ -1,0 +1,488 @@
+//シーンID[ divan02_06cantare04 ]
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"10_st_randy_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@se{"playCount":0,"ambient":false,"id":"GianStep1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@message{"target":"message"}
+	俺は、ダッシュでそこにカチ込めるように這い、距離
+	を詰める。
+	バクシーも、暗闇の何処かで同じようにしている。
+
+@@message{"target":"message"}
+	――はず。
+
+@@message{"target":"message"}
+	……早く入り口を開け、ゴマの魔法でよ――
+
+@@message{"target":"message"}
+	ここからだと、その鉄の扉というのは見えない。
+	……俺は、車一台分、距離をつめ――
+
+@@message{"target":"message"}
+	――だが。
+	ちょうどそのタイミングで。
+
+//;SE:車が１台、接近　タイヤとエンジン音
+@@se{"playCount":0,"ambient":false,"id":"car","volume":0,"file":"SE_Vehicle_0037.mp3"}
+@@soundfade{"time":500,"volume":0.5,"target":"car"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf05_circle01.png"}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_3_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0107.mp3","target":"message"}
+	「あ……！　ジャン、さん……！？」
+
+@@message{"target":"message"}
+	クソ、客か――……！？
+
+@@message{"target":"message"}
+	俺たちの背後から、一台のセダンが砂利道にタイヤを
+	きしませながら、ゆっくり進んできていた。
+	そいつのヘッドライトが、車の影を揺らして走る。
+
+@@soundfade{"time":2500,"volume":0,"target":"car"}
+@@image{"file":"gradation_01_rev.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	俺がその影に、地面にへばりついていると――
+	その俺の背後で、バッグの山を守るようにしてヴァル
+	ターも突っ伏して、緊張に硬直している。
+
+@@soundfade{"time":500,"volume":0,"target":"car"}
+@@se{"playCount":0,"ambient":false,"id":"brake","volume":0.65,"file":"SE_Vehicle_0016.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"brake"}
+@@message{"target":"message"}
+	その車は、建物の入り口へとつづく砂利道の前で停車
+	……違法駐車を一台分ひどくして停まったフォードの
+	運転席と後部座席が開いた。
+
+@@se{"playCount":0,"ambient":false,"id":"door","volume":1,"file":"SE_Vehicle_0021.mp3"}
+	そこから、いかにもヤクザというスーツの着こなしを
+	した痩せ男と、だらしなく太ったこちらもヤクザの風
+	貌をした男が降り、砂利道を革靴で踏んでいた。
+
+@@soundfade{"time":500,"volume":0,"target":"door"}
+@@message{"faceFile":"","label":"細ギャング","voiceFile":"","target":"message"}
+	「……ファック、この街の連中生かしちゃおかねえ。
+	　皆殺しにしてやりてえよ――」
+
+@@message{"faceFile":"","label":"太ギャング","voiceFile":"","target":"message"}
+	「そいつは俺も同じよ。
+	　アルベルト兄貴のカタキを討たねえとな。
+	　やったのはデイバンの奴らだろうが――」
+
+@@message{"faceFile":"","label":"太ギャング","voiceFile":"","target":"message"}
+	「そいつらが見つかるのは時間の問題よ。
+	　まあ、いいさ！　今夜は飲もうぜ。
+	　兄貴の弔い酒だ、俺のおごりだからな！」
+
+@@message{"target":"message"}
+	最近、聞くとムネが清々しくなるシカゴ訛り。
+	……よそ者のヤクザだ。
+	そいつらが、店の入り口に――
+
+@@message{"target":"message"}
+	必死なランドルフォが張り付いている入り口と、見張
+	りどもの方へ砂利をザクザク鳴らしながら歩く。
+	……やばい、いったん、ランドルフォを退かせるか？
+
+@@message{"target":"message"}
+	だが、その指示を出す方法は……クソっ。
+	このまま仕掛けるにしても――下手に銃でも１発、
+	撃たれたら、かなり面倒なことになる。
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_3_4_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0108.mp3","target":"message"}
+	「ど、どうしましょう……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1578.mp3","target":"message"}
+	「――俺があの帽子屋とタマゴ野郎を黙らせる。
+	　おまえはここに……」
+
+@@message{"target":"message"}
+	俺は、ベルトに差していたタイヤレバーを引き抜いて
+	背後のヴァルターに、低く言った。
+	……だが――ほぼ一瞬で２人、黙らせられるか……？
+
+@@message{"target":"message"}
+	やったとしても入り口の見張りに間違いなく、見られる。
+	そのタイミングで入り口は……？
+	――クソッ、だが……
+
+@@message{"target":"message"}
+	ここで尻尾巻いて逃げないんなら。
+	やるなら、今だ――
+	俺は小さく、靴の下で砂利を踏んで……。で……？
+
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":6,"type":"shake","time":150,"x":6}
+	っ……！？
+
+@@message{"target":"message"}
+	俺の身体が、動きが――眼球の指示で、止まる。
+	俺の目に……
+	その痩せとデブのヤクザ、その二人の向こう側に。
+
+//;演出　テシカガの立ち絵など？
+@@image{"file":"09_st_teshikaga_002_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	地面の汚穢が揺れて動いたような……
+	悪霊がそこに現れたような、黒い影が動いたのを……
+	俺は見、半ばギクッとして動きを止める――
+
+@@message{"target":"message"}
+	その黒い影は、全く気づいていない二人のヤクザの
+	背後へと音もなく動いて、そして……
+	スウっと、そいつの姿が暗闇の中に現れる。
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_5_0_0_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0073.mp3","target":"message"}
+	「――あの、すみません……お二人、さん……？」
+
+@@message{"faceFile":"","label":"細ギャング","voiceFile":"","target":"message"}
+	「う、うわ？　な……なんだあ、おめえ」
+
+@@message{"faceFile":"","label":"太ギャング","voiceFile":"","target":"message"}
+	「なんだなんだあ、乞食かテメエ」
+
+@@message{"target":"message"}
+	……。あの野郎、いったい……
+
+@@message{"target":"message"}
+	テシカガは――
+	その二人のほうにお辞儀して、ひょこひょこと無害な
+	生き物のように数歩、進む。
+
+@@message{"target":"message"}
+	そして……その手には。
+	ここから見てもわかる、暗がりの中でもヌルリ光って
+	いる、分厚い革の長財布が差し出されていた。
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_5_0_0_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0074.mp3","target":"message"}
+	「あの……落し物ですよ？」
+
+@@message{"faceFile":"","label":"細ギャング","voiceFile":"","target":"message"}
+	「あ？　落し物だと？」
+
+@@image{"file":"09_st_teshikaga_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":true,"time":250}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0075.mp3","target":"message"}
+	「あなたのすぐ後ろに落ちていましたよ」
+
+@@message{"faceFile":"","label":"太ギャング","voiceFile":"","target":"message"}
+	「財布、か……？
+	　おい、ちょっとそれ見せろ乞食野郎」
+
+@@message{"target":"message"}
+	太った男が、強欲そうな手を伸ばしてテシカガの方に
+	詰め寄った――
+	テシカガは、財布を差し出したまま。だが……
+
+//ぼそり、低い声で……
+//地の底から何かがにじみだしたような声で、言った。
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0076.mp3","target":"message"}
+	「……落し物は――これじゃないですよ」
+
+@@message{"faceFile":"","label":"太ギャング","voiceFile":"","target":"message"}
+	「はあ？　じゃあ俺が何、落としたってんだ」
+
+@@message{"target":"message"}
+	デブがいぶかしそうに、苛立った声で。
+	テシカガの手から財布をもぎ取ろうとする――が。
+	寸前、その財布がボトッと闇の中で、落ちた。
+
+@@se{"playCount":0,"ambient":false,"id":"XifDown","volume":1,"file":"SE_Action_0014.mp3"}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"09_st_teshikaga_002_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_3_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0077.mp3","target":"message"}
+	「――命、だよ」
+
+@@soundfade{"time":250,"volume":0,"target":"XifDown"}
+//;演出SE　テシカガ専用刺殺音　生々しい必殺系
+//;↓横隔膜をやられて肺の空気が漏れる
+@@se{"playCount":0,"ambient":false,"id":"hun","volume":1,"file":"SE_LF_0014.mp3"}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":100,"pattern":"amf05_circle02.png"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni01_center.png"}
+@@se{"playCount":0,"ambient":false,"id":"knife","volume":1,"file":"SE_A5_13411.mp3"}
+@@image{"file":"blood_04.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@message{"faceFile":"","label":"太ギャング","voiceFile":"","target":"message"}
+	「……ブ！　フへあ……ァ……」
+
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical03_blood.png"}
+@@message{"faceFile":"","label":"細ギャング","voiceFile":"","target":"message"}
+	「な、な……！？」
+
+@@message{"target":"message"}
+	……！！
+
+@@message{"target":"message"}
+	――まさに、一瞬……だった。
+	長財布の中に隠し持たれていた刃物、古びた包丁の
+	刃が、テシカガの身体ごとそのデブにぶつかって。
+
+@@soundfade{"volume":0,"target":"knife"}
+@@soundfade{"volume":0,"target":"hun"}
+//;SE:肉をえぐる　抜く
+
+@@se{"playCount":0,"ambient":false,"id":"blood","volume":1,"file":"SE_RBSE_1320.mp3"}
+@@message{"target":"message"}
+	包丁で腹を、肺の方までぶち抜かれたその男はろくに
+	悲鳴も吐けないまま……
+	ずるっと、自重に負けた肥満体から包丁が抜ける。
+
+@@soundfade{"time":500,"volume":0,"target":"blood"}
+	それと同時に、テシカガの手から血まみれの包丁が
+	落ち――
+
+@@message{"faceFile":"","label":"細ギャング","voiceFile":"","target":"message"}
+	「あ、兄ぃ……！！　てめえええ――」
+
+//;SE:風を切る　テシカガ専用斬殺　鋭利
+@@se{"playCount":0,"ambient":false,"id":"hun2","volume":1,"file":"SE_Action_0020.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"knife2","volume":1,"file":"SE_A5_13401.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":100,"pattern":"knife_L_rev.png"}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"knife_L_rev.png"}
+@@se{"playCount":0,"ambient":false,"id":"blood2","volume":1,"file":"SE_A5_13403.mp3"}
+@@image{"file":"blood_03.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+@@message{"faceFile":"","label":"細ギャング","voiceFile":"","target":"message"}
+	「……ギ……！　ッ、カ……」
+
+@@message{"target":"message"}
+	落ちた血まみれの包丁が砂利道に刺さるより速く――
+	テシカガの手が、彼の肩に担われている電話帳の方に
+	奔り、そこから……真横に、薙ぎ払われていた。
+
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf01_vertical03_blood.png"}
+@@image{"file":"09_st_teshikaga_002_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_3_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0078.mp3","target":"message"}
+	「おまえも――落ちろ」
+
+@@soundfade{"volume":0,"target":"knife2"}
+@@soundfade{"volume":0,"target":"hun2"}
+@@soundfade{"time":500,"volume":0,"target":"blood2"}
+	テシカガの手には、別の鉄片が――血で、濡れていた。
+	握り拳で挟むように持たれた、それは……
+	鉄片に見えたそれは、柄を外した包丁の刃だった。
+
+@@message{"target":"message"}
+	その薄汚れた刃が薙いでいったあとには……
+
+@@message{"faceFile":"","label":"細ギャング","voiceFile":"","target":"message"}
+	「……ヒ……ヒュ、うう……」
+
+//;SE:倒れる
+@@se{"playCount":0,"ambient":false,"id":"down","volume":1,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"down"}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_5_0_3_0_0_0_0_1_0.png","label":"テシカガ","voiceFile":"teshikaga_0079.mp3","target":"message"}
+	「落ちたな」
+
+@@message{"target":"message"}
+	一直線に喉を切り裂かれた男が、その傷口から声に
+	ならない風を、下手な笛の音のようなものを漏らし
+	ながら……その喉をかきむしって、ぶっ倒れる。
+
+@@message{"target":"message"}
+	…………。！！　やべえ……！！
+	――俺まであっけにとられていてどうする！
+	俺は、死んだヤクザから入り口のほうに、目を。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal05_nlp.png"}
+@@sound{"volume":1,"file":"BGM_bad07.mp3"}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"10_st_randy_004_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal05_nlp.png"}
+@@message{"faceFile":"","label":"見張り１","voiceFile":"","target":"message"}
+	「げっ！？　な、なんだあいつはァ！」
+
+@@message{"faceFile":"","label":"見張り２","voiceFile":"","target":"message"}
+	「殴りこみ……クソッ！！」
+
+//;SE:ジャン、スタートダッシュ
+
+@@se{"playCount":0,"ambient":false,"id":"dash","volume":1,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":1500,"volume":0,"target":"dash"}
+@@se{"playCount":0,"ambient":true,"id":"GianStep2","volume":1,"file":"SE_S181-18.mp3"}
+	ヤバイ、見張りどもが動く――
+	俺はもう、隠れるのをやめて影の下から跳んだ。
+	見張りどもとの距離は……１０ヤード、か？
+
+@@message{"faceFile":"","label":"見張り１","voiceFile":"","target":"message"}
+	「どけ！　じゃまだバッタ屋！」
+
+@@se{"playCount":0,"ambient":false,"id":"don","volume":1,"file":"SE_Action_0011.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"dash"}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":500,"volume":0,"target":"don"}
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_0_1_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0128.mp3","target":"message"}
+	「わ……！　ちょ！？」
+
+//;SE:鉄扉が開く　見張り１が開けた
+
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":1,"file":"SE_Facilities_0002.mp3"}
+	ランドルフォが見張りのヤクザに突き飛ばされる。
+	そいつはまだテシカガを見ている――
+	間に合うか？　俺はレバーを握って走り……
+
+@@soundfade{"time":500,"volume":0,"target":"door2"}
+//;SE:ジャン、ダッシュ
+@@message{"faceFile":"10_fa_randy_bad1_1_7_7_2_1_0_0_1_1.png","label":"ランドルフォ","voiceFile":"randy_0129.mp3","target":"message"}
+	「ッ、く……！　ジャン！　さ……！」
+
+@@message{"target":"message"}
+	突き飛ばされたランドルフォが、眼鏡を手でむしる
+	ようにして外し――低く、叫んでいた。
+	――ここからは見えないが、扉が開いた、か？
+
+@@soundfade{"time":1500,"volume":0,"target":"GianStep2"}
+	そこに、
+
+//;SE:ショットガン　ポンプ
+@@soundfade{"time":500,"volume":0,"target":"GianStep2"}
+@@se{"playCount":0,"ambient":false,"id":"jaki","volume":1,"file":"SE_Weapon_0041.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"見張り２","voiceFile":"","target":"message"}
+	「クソが！！　どこのモンだぁあ！？」
+
+@@soundfade{"time":500,"volume":0,"target":"jaki"}
+	もう一人の見張りが――
+	手にしたショットガンのポンプを操作し、血の凍る
+	その装弾の音を響かせ、飛び出してきた。
+
+@@message{"faceFile":"","label":"見張り２","voiceFile":"","target":"message"}
+	「な……！　てめ――」
+
+@@message{"target":"message"}
+	クソッ……！
+
+@@message{"target":"message"}
+	――やばい。クソでっかいショットガンの銃口が、
+	真っ黒な穴が俺にガンを飛ばした。
+	距離は５ヤード……間に合…………
+
+//;SE:前触れなし　バクシー走る音　近づく
+@@se{"playCount":0,"ambient":false,"id":"dash2","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@soundfade{"time":500,"volume":0,"target":"dash2"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_5_1_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1116.mp3","target":"message"}
+	「ハ！　ハァ！！」
+
+//;SE:ダンッ、ダダダ！　地面を蹴って壁バシリ
+
+@@se{"playCount":0,"ambient":false,"id":"dan","volume":0.6,"file":"SE_Action_0040.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"dan"}
+	俺の耳の後ろで、バクシーの哄笑が短く吠えた。
+	その瞬間――
+	砂利を蹴った音、そしてコンクリを疾走する音。
+
+@@message{"target":"message"}
+	俺の真横を――
+	重力に絡めとられるより速く、壁を蹴って走ってゆく
+	バクシーの影が俺の目をかすめた。
+
+@@message{"faceFile":"","label":"見張り２","voiceFile":"","target":"message"}
+	「！？　な――」
+
+@@se{"playCount":0,"ambient":false,"id":"bun","volume":1,"file":"SE_Action_0030.mp3"}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@soundfade{"time":500,"volume":0,"target":"bun"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_4_2_1_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1117.mp3","target":"message"}
+	「……ッ、ふん！」
+
+@@message{"target":"message"}
+	壁を駆け、翔んだバクシーの影、手が――
+	ショットガンを俺に向けていたヤクザの首へと
+	触手のように疾って、そのまま。
+
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__divan02_06cantare04_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"10_st_randy_004_paint.png","y":-14,"target":"image2","flipX":false,"x":370}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"02_st_baxy_divan_002_paint.png","y":-14,"target":"image1","flipX":false,"x":880}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_0_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1118.mp3","target":"message"}
+	「おまたせ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_2_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1579.mp3","target":"message"}
+	「――でかした！！」
+
+//;SE:ジャン走る
+@@se{"playCount":0,"ambient":true,"id":"GianStep3","volume":1,"file":"SE_S181-18.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@message{"faceFile":"","label":"見張り１","voiceFile":"","target":"message"}
+	「な、な……！　てめ――」
+
+@@message{"target":"message"}
+	残っていた見張りは、今ごろになって上着の下に
+	手を突っ込んで銃を抜こうとするが……
+	完全に、手遅れ。俺は走りながら、そいつの首に。
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep3"}
+//;SE:バールのようなもの　肉と骨粉砕
+
+@@se{"playCount":0,"ambient":false,"id":"hun3","volume":1,"file":"SE_Weapon_0025.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":150,"pattern":"knife_R_a.png"}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":150,"pattern":"knife_R_a.png"}
+@@se{"playCount":0,"ambient":false,"id":"hit","volume":1,"file":"SE_Action_0007.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"hit2","volume":1,"file":"SE_A5_04118.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"meat","volume":1,"file":"SE_ld1_00080.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"bone2","volume":1,"file":"SE_ld1_00259.mp3"}
+	そいつは上着に手を突っ込んだまま――
+	俺がブン回したレバーで首を枯れ草みたいに折られて
+	悲鳴も上げずに、壁まで吹っ飛んで。
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"wall","volume":1,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@wait{"force":false,"time":1500}
+@@se{"playCount":0,"ambient":false,"id":"down3","volume":1,"file":"SE_A5_10317.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"volume":0,"target":"hun3"}
+@@soundfade{"volume":0,"target":"hit"}
+@@soundfade{"volume":0,"target":"hit2"}
+@@soundfade{"volume":0,"target":"meat"}
+@@soundfade{"volume":0,"target":"bone2"}
+@@soundfade{"volume":0,"target":"wall"}
+@@soundfade{"volume":0,"target":"down3"}
+//;SE:壁にぶち当たって、倒れる
+//SE停止コマンドは次シーン冒頭
+// →[divan02_06cantare05:]
+// END

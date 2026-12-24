@@ -1,0 +1,317 @@
+//シーンID[ divan23_10snowyfield05_b_cr5 ]
+
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:デイバン/町外れ（昼、降雪、積雪）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":true,"id":"Wind","volume":0,"file":"SE_wind_2.mp3"}
+@@soundfade{"time":1000,"volume":0.2,"target":"Wind"}
+@@image{"file":"BG50_01_06.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow01.png","flipX":false,"target":"EFF1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;雪原銃撃戦と指輪棄てたところの位置関係注意
+//;演出SE　ヘッドライト、セダン２台　エンジン音、チェーンタイヤ
+
+@@message{"target":"message"}
+	――バッドドッグ・ジャンカルロが突破した幹線道路。
+
+@@message{"target":"message"}
+	真冬のような吹雪と、次第に粘度を増してきた重い
+	雪がすべてを覆い隠し始めた、郊外の道。
+
+@@message{"target":"message"}
+	車の残骸も、死体も、全てが白く埋まってゆくそれを
+	見下ろす坂の上――
+
+//;演出SE　ヘッドライト、セダン２台　エンジン音、チェーンタイヤ
+
+@@se{"playCount":0,"ambient":true,"id":"engine1","volume":0,"file":"SE_B7_04075_loop.mp3"}
+@@soundfade{"time":1000,"volume":0.5,"target":"engine1"}
+	タイヤにチェーンを装備した二台のセダンが、進む。
+	ヘッドライトを付けたその車は、道から外れて雪溜ま
+	りに突っ込みそうになりながらも……進んでゆく。
+
+@@soundfade{"time":1000,"volume":0,"target":"Wind"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf03_slant02_rt.png"}
+@@sound{"volume":1,"file":"BGM_bad07.mp3"}
+@@image{"file":"BG03_64_03_blur.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_00_white_filter.png","flipX":false,"target":"EFF1","y":-14}
+@@image{"file":"snow01.png","flipX":false,"target":"EFF2","y":-14}
+@@image{"file":"snow02.png","flipX":false,"target":"EFF3","y":-14}
+@@image{"file":"vignette_white01.png","flipX":false,"target":"EFF4","y":-14}
+@@image{"file":"vignette_02.png","flipX":false,"target":"EFF5","y":-14}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@soundfade{"time":2000,"volume":0.15,"target":"engine1"}
+@@message{"faceFile":"45_fa_campanella_0_1_2_2_0_1_0.png","label":"カンパネッラ","voiceFile":"campanella_0031.mp3","target":"message"}
+	「くっそー、このポンコツめ！
+	　アクセル踏んでも……スピードでないし！
+	　もうちっと、気合入れろ、この！」
+
+@@message{"faceFile":"44_fa_giovanni_0_1_0_2_1_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0020.mp3","target":"message"}
+	「ま、待てよ、おい！　カンパネッラ……！
+	　無茶すんな、１ヤード前も見えないんだぞ」
+
+@@message{"faceFile":"45_fa_campanella_0_1_0_2_0_1_0.png","label":"カンパネッラ","voiceFile":"campanella_0032.mp3","target":"message"}
+	「だいじょーぶ！　俺には見える！
+	　つーか、急がねえと……！
+	　バッドドッグが、デイバンから出ちまうぞ」
+
+@@message{"faceFile":"44_fa_giovanni_0_0_1_0_1_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0021.mp3","target":"message"}
+	「その時は、コマンダンテに報告すればいい。
+	　そのための無線車両なんだから。
+	　わ！　電柱っ！前っ！……危なっ！」
+
+@@message{"faceFile":"45_fa_campanella_0_3_0_2_0_1_0.png","label":"カンパネッラ","voiceFile":"campanella_0033.mp3","target":"message"}
+	「ダイジョーブ！　電柱が避けた。
+	　……うしろ、ピアッジたちはついてきてるか？」
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_1_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0022.mp3","target":"message"}
+	「あ、ああ。ヘッドライトが見えてる。
+	　……コマンダンテたちは――
+	　大丈夫、だろうか……」
+
+//;↓名前忘れた
+@@message{"faceFile":"45_fa_campanella_0_3_2_2_0_1_0.png","label":"カンパネッラ","voiceFile":"campanella_0034.mp3","target":"message"}
+	「あっちはオレたちよりいい車に乗ってるから！
+	　しかも、ハンドル握ってんのは……」
+
+@@message{"faceFile":"48_fa_alvin_0_0_0_1_0_0.png","label":"アル","voiceFile":"alvin_0028.mp3","target":"message"}
+	「……フィオーレ兄貴だ。
+	　ヘマしたり、逃したりするわけがねえよ」
+
+@@message{"faceFile":"44_fa_giovanni_0_0_1_0_1_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0023.mp3","target":"message"}
+	「わ。……なんだ、起きてたのか」
+
+//;↓さっきの銃撃戦の火薬臭に気づく。やればできる子。
+@@message{"faceFile":"48_fa_alvin_0_0_2_1_0_0.png","label":"アル","voiceFile":"alvin_0029.mp3","target":"message"}
+	「目を閉じてただけだ、寝てねえよ。
+	　……おい。
+	　空気がきな臭え、気をつけろ……」
+
+@@message{"faceFile":"45_fa_campanella_0_0_0_0_0_0_0.png","label":"カンパネッラ","voiceFile":"campanella_0035.mp3","target":"message"}
+	「え？　なんだって？」
+
+@@message{"target":"message"}
+	――運転席のカンパネッラが、後部座席の相手に顔を
+	向けて、そして……
+	その顔を、雪まみれのフロントガラスに戻した時。
+
+@@image{"file":"BG00_00_white_filter.png","flipX":false,"target":"image9","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"eraser.png","flipX":false,"target":"image9"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"45_fa_campanella_0_4_1_0_0_0_0.png","label":"カンパネッラ","voiceFile":"campanella_0036.mp3","target":"message"}
+	「ん……？」
+
+@@soundfade{"time":500,"volume":0,"target":"engine1"}
+//;SE:急ブレーキ音　キキー　からチェーンきしみ、ズルズル滑る
+
+@@se{"playCount":0,"ambient":false,"id":"brake1","volume":1,"file":"SE_B7_04077.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"brake1B","volume":1,"file":"SE_snow_brake.mp3"}
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_00_white_filter.png","flipX":false,"target":"EFF1","y":-14}
+@@image{"file":"snow01.png","flipX":false,"target":"EFF2","y":-14}
+@@image{"file":"snow02.png","flipX":false,"target":"EFF3","y":-14}
+@@image{"file":"vignette_white01.png","flipX":false,"target":"EFF4","y":-14}
+@@image{"file":"vignette_02.png","flipX":false,"target":"EFF5","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//▼move繰り返しのほうが繋ぎ目の目立たない揺れができる
+@@effect{"wait":false,"patterns":[{"params":{"$y":8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":-8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":-8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":-8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":-8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":-8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":-8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":-8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":-8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":-8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":-8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":-8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":-8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":-8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":-8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":8,"$x":0},"time":50,"pattern":"move"},{"params":{"$y":-8,"$x":0},"time":50,"pattern":"move"}],"id":"UC_MoveY_Loop","motionBlur":false,"loop":false,"target":"allImageLayer"}
+//
+@@message{"target":"message"}
+	不意に、カンパネッラが急ブレーキを踏み――
+	大型のセダンは、タイヤチェーンを軋ませながら雪道
+	に車輪を埋め……数十ヤード滑って、停まる。
+
+@@effectcommand{"command":"commandStop","id":"UC_MoveY_Loop"}
+@@se{"playCount":0,"ambient":true,"id":"Wind2","volume":0,"file":"SE_wind_2.mp3"}
+@@soundfade{"time":1000,"volume":0.05,"target":"Wind2"}
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow01.png","flipX":false,"target":"EFF2","y":-14}
+@@image{"file":"vignette_white01.png","flipX":false,"target":"EFF4","y":-14}
+@@image{"file":"vignette_02.png","flipX":false,"target":"EFF5","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":250,"volume":0,"target":"brake1"}
+@@soundfade{"time":250,"volume":0,"target":"brake1B"}
+@@message{"faceFile":"44_fa_giovanni_0_0_1_0_1_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0024.mp3","target":"message"}
+	「わ、わ……？　な、なんだよ。
+	　なんで停めたんだよ、おい……」
+
+//;↓野生の視力
+@@message{"faceFile":"45_fa_campanella_0_0_0_2_0_0_0.png","label":"カンパネッラ","voiceFile":"campanella_0037.mp3","target":"message"}
+	「なんか……見えた。
+	　……あそこの電柱だ、なんか――光ってる」
+
+//;SE:車のドア、開く
+
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_Vehicle_0021.mp3"}
+@@soundfade{"time":500,"volume":0.2,"target":"Wind2"}
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow01.png","flipX":false,"target":"EFF2","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	ＣＲ：５幹部、グレゴレッティの部下である兵士。
+	幹部候補のカンパネッラは、そう言いながらドアを開
+	けビョウビョウと吹雪く風と、積雪の中に飛び降りる。
+
+@@soundfade{"time":500,"volume":0,"target":"door1"}
+@@message{"faceFile":"44_fa_giovanni_0_0_1_0_1_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0025.mp3","target":"message"}
+	「お、おい？　どうしたんだよ……！？
+	　光ったって……なにが？」
+
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":1,"file":"SE_Vehicle_0021.mp3"}
+	ジョバンニは不審そうに言いながらも……
+	自分もドアを開け、雪の中に粋なスーツと靴を降ろし
+	仲間の後を追う。
+
+@@soundfade{"time":500,"volume":0,"target":"door2"}
+//;SE:後ろの方でもブレーキ音
+@@se{"playCount":0,"ambient":false,"id":"brake3","volume":0.3,"file":"SE_snow_brake.mp3"}
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow01.png","flipX":false,"target":"EFF2","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":250,"volume":0,"target":"brake3"}
+@@message{"faceFile":"46_fa_piaggi_0_0_0_3_0.png","label":"ピアッジ","voiceFile":"piaggi_0015.mp3","target":"message"}
+	「……おい、どうした？
+	　なんでこんなところで停まるんだ？」
+
+@@message{"faceFile":"44_fa_giovanni_0_1_0_2_1_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0026.mp3","target":"message"}
+	「知らないよ……！　カンパネッラに聞いてくれ！」
+
+@@se{"playCount":0,"ambient":true,"id":"camStep1","volume":0.4,"file":"SE_A5_01007.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"giovaStep1","volume":1,"file":"SE_A4_06085.mp3"}
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow01.png","flipX":false,"target":"EFF2","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":2000,"volume":0,"target":"camStep1"}
+@@soundfade{"time":2000,"volume":0,"target":"giovaStep1"}
+	膝まで埋まりそうな雪をかき分け、進んでゆく男たち。
+	その先頭、ラッセル車のように進むカンパネッラの大
+	きな身体と、たくましい足が――ふと、止まった。
+
+@@message{"faceFile":"45_fa_campanella_0_4_2_1_0_0_0.png","label":"カンパネッラ","voiceFile":"campanella_0038.mp3","target":"message"}
+	「……。なんだ……これ？」
+
+@@message{"faceFile":"44_fa_giovanni_0_1_0_2_1_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0027.mp3","target":"message"}
+	「え？　なあ、いったい何が見えたって――
+	　……え？　えっ……これ……！？」
+
+@@message{"target":"message"}
+	カンパネッラが見ていたものと、同じものを見て……
+	雪がこびりついた眼鏡の下で、ジョバンニの目もぎく
+	りと見開かれ、身体とともに動かなくなる。
+
+@@message{"target":"message"}
+	そこに、イヴァン・フィオーレ幹部の弟分のアルと、
+	後続車両の幹部候補たちも雪をかき分け、進んできた。
+	その、彼らの前に……
+
+@@soundfade{"volume":0,"time":1500}
+@@se{"playCount":0,"ambient":false,"id":"kin1","volume":0.6,"file":"SE_DSSE0065.mp3"}
+//;※演出画像　風の中で揺れている　紋章の指輪
+//;↓上官から伝えられていた、伝説の紋章が目の前に
+@@message{"faceFile":"44_fa_giovanni_0_0_1_0_1_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0028.mp3","target":"message"}
+	「……トスカニーニの、印章……だ――」
+
+@@soundfade{"time":1000,"volume":0,"target":"kin1"}
+//;↓わかってない
+@@message{"faceFile":"45_fa_campanella_0_4_0_1_0_0_0.png","label":"カンパネッラ","voiceFile":"campanella_0039.mp3","target":"message"}
+	「えっ？　……これ、指輪……か？」
+
+@@message{"target":"message"}
+	そこには――
+
+@@message{"target":"message"}
+	吹雪と降り積もった雪の中、墓標のように立ち並ぶ
+	黒い電信柱。
+	その足場ボルトに、紐でくくられ吊り下げられた……
+
+@@message{"target":"message"}
+	風に吹かれるたびに、壊れた振り子のように揺れて。
+	ときおり、濡れた金色の輝きを放って、揺れる。
+	……ひどく小さく見える、印章の指輪が――
+
+@@message{"target":"message"}
+	彼らのＣＲ：５の紋章。それがそこに……あった。
+
+@@message{"faceFile":"46_fa_piaggi_0_1_2_2_1.png","label":"ピアッジ","voiceFile":"piaggi_0016.mp3","target":"message"}
+	「……な！？　こ、こいつは……なぜ、こんな！？」
+
+@@message{"faceFile":"43_fa_zanni_0_0_1_2_0_0.png","label":"ザネリ","voiceFile":"zanni_0047.mp3","target":"message"}
+	「……間違いない、組の紋章だ。
+	　コマンダンテが言っていた……あれ、だな」
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_1_1_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0029.mp3","target":"message"}
+	「バッドドッグ・ジャンカルロが持ち去った……
+	　んじゃあ、なかったのか？
+	　なんで……こんなところにあるんだ……？」
+
+@@message{"target":"message"}
+	彼ら、組織の中堅、まだ若い兵士たちにとっては。
+	その現物は、儀式のときにカポの指にはめられている
+	のを遠目に見たことしか無い……伝説の、宝物。
+
+@@message{"target":"message"}
+	裏切り者に奪われたはずの、その宝物が――
+	なぜか、郊外の電柱に……
+	誰かが見つけた、どうでもいい落とし物のように……
+
+@@message{"target":"message"}
+	電信柱に、紐でくくられて……風に揺れていた。
+
+@@message{"faceFile":"48_fa_alvin_0_0_2_1_1_0.png","label":"アル","voiceFile":"alvin_0030.mp3","target":"message"}
+	「……。どういうこった、こりゃあ」
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_2_1_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0030.mp3","target":"message"}
+	「な、なんでジャンカルロ、は……
+	　これを、こんなところにおいていったんだ……」
+
+@@message{"faceFile":"46_fa_piaggi_0_0_0_2_1.png","label":"ピアッジ","voiceFile":"piaggi_0017.mp3","target":"message"}
+	「……なんだか――
+	　俺たちに見つけてくれ、って。
+	　言わんばかりじゃないか、これ……」
+
+@@message{"faceFile":"45_fa_campanella_0_1_1_2_0_1_0.png","label":"カンパネッラ","voiceFile":"campanella_0040.mp3","target":"message"}
+	「……。あ。あー、ああ！　これ！
+	　ボスが指にはめてた、あれじゃないか！
+	　……。う、うわあああああ！？」
+
+//;↓やっと意味に気づいた
+@@message{"faceFile":"45_fa_campanella_0_1_1_4_0_1_0.png","label":"カンパネッラ","voiceFile":"campanella_0041.mp3","target":"message"}
+	「ど、どどど、どうしよう……！？
+	　な、なんで、こんなところに……？？」
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_2_1_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0031.mp3","target":"message"}
+	「わからない、よ……
+	　ただ、ジャンカルロは――
+	　こいつを、置いていったんだ……デイバンに」
+
+@@message{"faceFile":"46_fa_piaggi_0_0_0_0_1.png","label":"ピアッジ","voiceFile":"piaggi_0018.mp3","target":"message"}
+	「……どういうことだろうな。
+	　少なくとも……
+	　俺たちはなにもしないで、大手柄だぞ。これ」
+
+@@message{"faceFile":"43_fa_zanni_0_0_0_2_0_0.png","label":"ザネリ","voiceFile":"zanni_0048.mp3","target":"message"}
+	「……ジョバンニ、無線機を使うぞ。
+	　真空管に火は入れてあるか」
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_0_1_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0032.mp3","target":"message"}
+	「……。あ、ああ。そうだな、連絡を――
+	　大丈夫、無線機はずっとあたためておいた」
+
+@@message{"faceFile":"44_fa_giovanni_0_0_0_1_1_0_0_0.png","label":"ジョバンニ","voiceFile":"giovanni_0033.mp3","target":"message"}
+	「急いで、コマンダンテに連絡しよう……」
+
+//;演出SE　風に揺れる指輪　ビョウビョウと風の音
+//;フェードアウト
+//;※　このルート、ここまで　～ラストシーンへ
+// →[divan23_10snowyfield06:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

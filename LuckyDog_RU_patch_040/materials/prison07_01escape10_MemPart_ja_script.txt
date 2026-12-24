@@ -1,0 +1,245 @@
+//回想パート
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@layervisible{"visible":false,"id":"message"}
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常
+@@else
+//回想
+@@endif
+//△△△△△
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"GuardGun01","volume":0.25,"file":"SE_Weapon_0034.mp3"}
+@@wait{"force":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_bad19.mp3"}
+//;画面切り替え
+//;背景:刑務所/１階通路（夜、消灯）
+// ▼BG：画像コマンド
+@@image{"file":"BG01_09_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":250,"volume":0,"target":"GuardGun01"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"02_fa_baxy_bad2_0_10_5_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0127.mp3","target":"message"}
+	「ヒャア！　ハハァハァーーーッ！！」
+
+@@message{"target":"message"}
+	怪鳥の泣き叫びのような咆哮が通路の空気をつんざき、
+	ビリビリ震わせて響いた。
+	そのバクシーの狂笑と同時に、
+
+//;SE:ドカッ　死体蹴り
+@@se{"playCount":0,"ambient":false,"id":"KickBobBody","volume":1,"file":"SE_A4_11169.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"FlightBobBody","volume":0.25,"file":"SE_RBSE_0244.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf03_slant02_rt.png"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"","label":"看守12","voiceFile":"","target":"message"}
+	「う！？　あああ！！」
+
+@@soundfade{"time":250,"volume":0,"target":"KickBobBody"}
+@@soundfade{"time":250,"volume":0,"target":"FlightBobBody"}
+@@se{"playCount":0,"ambient":false,"id":"TouchDownBobBody","volume":1,"file":"SE_ld1_00083.mp3"}
+@@message{"target":"message"}
+	顔面を削ぎ落とされ、弾よけにされて引き裂かれた
+	ボブの死体。
+
+@@message{"target":"message"}
+	バクシーが弾よけに使った“それ”は――そのまま、
+	足蹴にされてすっ飛び、看守たちに襲いかかる。
+
+@@soundfade{"time":500,"volume":0,"target":"TouchDownBobBody"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"","label":"看守６","voiceFile":"","target":"message"}
+	「ヒッ、ひいいい！？」
+
+@@se{"playCount":0,"ambient":false,"id":"BaxyDash01","volume":1,"file":"SE_S181-18.mp3"}
+@@message{"target":"message"}
+	その死体に伸し掛かられ、片側の角に固まっていた
+	看守たちは体勢を崩し、よろめき……。
+	もう片方にいた看守たちの、恐怖と驚愕の目に、
+
+@@message{"faceFile":"02_fa_baxy_bad2_0_10_5_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0128.mp3","target":"message"}
+	「ちょっと通るぜぇエエエ！！」
+
+@@soundfade{"time":250,"volume":0,"target":"BaxyDash01"}
+@@se{"playCount":0,"ambient":false,"id":"BaxyJump01","volume":1,"file":"SE_B2_09211_low.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"BaxyJump_plus","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical03_blood.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical03_blood.png"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+	ブワッと、巨大なカラスのごとき黒い影が映る。
+	――バクシーの咆哮に、看守たちはギクッと固まり、
+	そして死体の下でもがき、別の者は銃口を……。
+
+@@soundfade{"volume":0,"target":"BaxyJump01"}
+@@soundfade{"time":250,"volume":0,"target":"BaxyJump_plus"}
+//;※　バクシーカットイン演出など
+//;EV▽▽▽
+//;bad_ev021
+@@se{"playCount":0,"ambient":false,"id":"Shotgun1","volume":1,"file":"SE_Weapon_0045.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni06_rt.png"}
+@@image{"file":"bad_ev021_prison07_01escape10_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni06_rt.png"}
+@@message{"label":"バクシー","voiceFile":"baxy_0129.mp3","target":"message"}
+	「ハハァア！！」
+
+//;SE:カチン　～鉄パイプ銃引き金
+//;SE:ショットガン　～大きめ、ぶちまけ演出
+@@message{"target":"message"}
+	だが、看守たちの銃口が至近距離の狂人を捉えるより
+	も速く――バクシーの手の、鉄パイプ銃身のショット
+	ガンが錆色の爆炎と鉛粒を吐き散らす。
+
+@@soundfade{"time":250,"volume":0,"target":"Shotgun1"}
+	短い、簡素な銃身が吐き出した鹿撃ちの鉛弾は――
+	子供がいくつも握って投げたドングリの実のように散
+	らばって、だが凶悪な運動エネルギーで弾ける。
+
+@@sestop{}
+//;↓即死　
+@@se{"playCount":0,"ambient":false,"id":"bisya1","volume":1,"file":"SE_ld1_00083.mp3"}
+@@image{"file":"bad_ev021_prison07_01escape10_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"看守６","voiceFile":"","target":"message"}
+	「……ブ！」
+
+@@soundfade{"time":250,"volume":0,"target":"bisya1"}
+	２人の看守の顔面が、熱いスプーンで抉ったバターの
+	ように抉られ、頭蓋が吹き飛んで即死する。
+	生き残った１人が、衝撃でよろめきながらも銃を……。
+
+//;EVここまで▲▲▲
+//;SE:風切　棍棒　＋　肉を切り潰す
+@@se{"playCount":0,"ambient":false,"id":"MakanaSwing01","volume":1,"file":"SE_ld1_00084.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal06_nlp.png"}
+@@se{"playCount":0,"ambient":false,"id":"MakanaHit01","volume":0.7,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal06_nlp.png"}
+@@soundfade{"time":500,"volume":0,"target":"MakanaSwing01"}
+@@soundfade{"time":500,"volume":0,"target":"MakanaHit01"}
+@@message{"faceFile":"","label":"看守12","voiceFile":"","target":"message"}
+	「ひギッ、ガ……！！」
+
+@@message{"target":"message"}
+	……構えるよりも速く、バクシーのもう片方の手が残
+	像を残して、走る。空気のうなりと同時に、その看守
+	の喉とあごが引き裂かれ、叩き潰される。
+
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"BaxyTouchDown","volume":1,"file":"SE_B3_03118.mp3"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf01_vertical02_blow.png"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@image{"file":"02_st_baxy_prison2_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_10_5_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0130.mp3","target":"message"}
+	「ホウホウ！　ホホォーウ！」
+
+@@soundfade{"time":250,"volume":0,"target":"BaxyTouchDown"}
+	人を喰う化物、それが久しぶりの血と肉に狂い笑う。
+	――そんな声にしか聞こえなかった。
+
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"gradation_01_rev.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	そんなバクシーの哄笑、そして目の前で、ほんの数秒
+	で叩き潰され殺された男たちの無残に……。
+	生き残っていた、ボブの死体に絡まれていた看守たちは、
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"看守８","voiceFile":"","target":"message"}
+	「ひっ、ひああああ……！！」
+
+@@se{"playCount":0,"ambient":false,"id":"Guard8_Away","volume":0.7,"file":"SE_LF_0013.mp3"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal04_blow.png"}
+	悲鳴を上げ、もう銃すらも手から投げ出し這いずって
+	逃げようとする。その男たちの目に――
+
+@@soundfade{"time":250,"volume":0,"target":"Guard8_Away"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"02_st_baxy_prison2_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+//;↓先生、ねがいまーす、は囚人の挙手の時のアレ
+//;それを、笑いながらイヤミたっぷりでお願いいたします
+@@message{"faceFile":"02_fa_baxy_bad2_0_9_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0131.mp3","target":"message"}
+	「フフン。
+	　……ハァアイ、センセー。願いまァース」
+
+@@message{"target":"message"}
+	バクシーが振り返ったのが、映ってしまう。
+	その手の、鉄パイプ銃が留め金をはずされてバタリと
+	折れ、血まみれの刃を植えられた棍棒が――
+
+@@image{"file":"02_st_baxy_prison2_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"02_fa_baxy_bad2_0_1_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_0132.mp3","target":"message"}
+	「死ねや」
+
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"看守８","voiceFile":"","target":"message"}
+	「うああああ！！」
+
+@@message{"faceFile":"","label":"看守15","voiceFile":"","target":"message"}
+	「た、たすけ……！」
+
+//;SE:風切　棍棒　＋　肉を切り潰す
+
+@@se{"playCount":0,"ambient":false,"id":"MakanaSwing02","volume":1,"file":"SE_ld1_00084.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal05_nlp.png"}
+@@se{"playCount":0,"ambient":false,"id":"MakanaHit02","volume":0.7,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal05_nlp.png"}
+@@soundfade{"time":500,"volume":0,"target":"MakanaSwing02"}
+@@soundfade{"time":500,"volume":0,"target":"MakanaHit02"}
+	バクシーの手がハエでも払うように薙ぎ払われ、這い
+	ずって逃げようとしていた看守の首が、うなじがバッ
+	クリ割れて、そのままつんのめって鮮血を撒く。
+
+@@message{"faceFile":"","label":"看守８","voiceFile":"","target":"message"}
+	「あ、あ……！　だ、誰……だれか――」
+
+//;SE:引き裂く　骨折つき
+
+@@se{"playCount":0,"ambient":false,"id":"Guard8_Down","volume":0.7,"file":"SE_A5_10317.mp3"}
+	残っていた看守は、叫ぼうとした口ごと頭蓋を横に薙
+	ぎ払われて、血泡を吹きながらガクガク身体を揺らし
+	て仲間の死体に折り重なった。
+
+@@soundfade{"time":1500,"volume":0,"target":"Guard8_Down"}
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常
+@@else
+//回想
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+

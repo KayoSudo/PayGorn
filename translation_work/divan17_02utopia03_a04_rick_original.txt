@@ -1,0 +1,482 @@
+//シーンID[ divan17_02utopia03_a04_rick ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;リッカルドの人生再スタート失敗
+//;背景:耕作地（昼）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":true,"id":"AMB_LICK","volume":0,"file":"SE_S311-66.mp3"}
+@@soundfade{"time":1500,"volume":0.25,"target":"AMB_LICK"}
+@@image{"file":"BG04_03_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	デイバン郊外、市街の北側――州境あたりには、古く
+	からの農園がまだ残り、牧歌的な風景を広げている。
+
+@@message{"target":"message"}
+	それらの大規模な農園と市街のあいだには、農家と、
+	デイバン市民、その両方になりそこねたような……
+	小規模な農園が、有り体に言えば貧しい農家が、多い。
+
+//;背景:農村（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG04_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//;SE:車が疾走ってきて停まる　ドアの音
+
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_Vehicle_0023.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"door1"}
+	デイバンから来たそのフォードは、エンジンを止めて
+	駐車すると――その車内から大柄な男を、降ろす。
+	車を運転してきた男、リッカルドは……
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_2_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0359.mp3","target":"message"}
+	「……ああ――」
+
+@@message{"target":"message"}
+	街と比べると、新鮮な空気。
+	だが不作が続いた畑の土埃、鋤を引く馬の堆肥の臭い。
+	そして生乾きの洗濯物のような臭い……
+
+//;SE:野道を歩き、進んでいくリッカルド
+
+@@se{"playCount":0,"ambient":true,"id":"RicStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":2500,"volume":0,"target":"RicStep1"}
+	……ずいぶん、待たせてしまった。
+	しばらく、連絡を取ることもできなかった。
+	いつか、金だけでも送ろうと思っていた――
+
+@@message{"target":"message"}
+	……それが、いま。こんな突然、実現した。
+	……もう、ジャンさんと、仲間たちと会うこともない。
+	……もう、自分はひとりだけなのだと――
+
+@@message{"target":"message"}
+	……いや、自分には家族がいる。
+	……そして――もう貧乏とはおさらば、だった。
+	……今の自分には、目のくらむような大金が、ある。
+
+@@message{"target":"message"}
+	リッカルドは、カネのつまったズック袋を２つ、
+	左手に下げたまま歩き……見知った姿を探す。
+	妻の両親は、耕作には出ていないようだった。
+
+@@message{"target":"message"}
+	そして進むリッカルドの目に――
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0360.mp3","target":"message"}
+	「……。……ん？　なんだ――」
+
+@@message{"target":"message"}
+	見慣れぬものが、奇妙な違和感が……映った。
+	古ぼけ、傾きかけたような農家――その離れの小屋。
+	彼の妻子が暮らしている、その離れの前に……
+
+@@message{"target":"message"}
+	堆肥にたかる甲虫のような緑色をしたビュイックが、
+	ピカピカのセダンが一台、停まっていた。
+	田舎の、貧農の家には不似合いすぎるその車――
+
+@@se{"playCount":0,"ambient":false,"id":"te1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"te1"}
+	緩みかけていたリッカルドの目が、じわっと険しくな
+	り、その歩幅が……慎重な、運びになる、彼の手が、
+	上着の下のホルスターに滑った、そのとき。
+
+//;SE:缶蹴り　カン、コロン、カン　～なるべくさびしく
+@@se{"playCount":0,"ambient":false,"id":"kan1","volume":0.6,"file":"SE_A1_15257.mp3"}
+@@image{"file":"BG04_02_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_3_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0361.mp3","target":"message"}
+	「あ…………」
+
+@@soundfade{"time":500,"volume":0,"target":"kan1"}
+	トウモロコシガラを積んだまま置き捨ててあった馬車、
+	その物陰で音がして――空き缶が転がる音といっしょ
+	に小さな人影が、子供の姿が現れて……
+
+@@soundfade{"time":1500,"volume":0,"target":"AMB_LICK"}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+//;ビー:ベアトリクスの愛称
+@@sound{"volume":1,"file":"BGM_09.mp3"}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_3_2_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0362.mp3","target":"message"}
+	「ビー！　ああ！　ビー！」
+
+@@se{"playCount":0,"ambient":false,"id":"RicStep2","volume":1,"file":"SE_Footstep_0032.mp3"}
+@@message{"target":"message"}
+	リッカルドは、元の仲間が見たら目を疑うような
+	歓喜の顔、そして声で。
+	その幼子のもとに駆け寄る。
+
+@@soundfade{"time":1000,"volume":0,"target":"RicStep2"}
+	最初は、ビクッとして後ずさったその幼子は……
+	丈をつめた、人形の服のようなエプロンドレスを着た
+	その女の子の顔に、ぱあっと笑顔の花が咲いた。
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0001.mp3","target":"message"}
+	「……あっ、パパ……！　パパだあ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_2_2_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0363.mp3","target":"message"}
+	「ビー！　ああ……！」
+
+@@se{"playCount":0,"ambient":false,"id":"dakiage1","volume":1,"file":"SE_LF_0013.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":1500,"volume":0,"target":"dakiage1"}
+	娘に駆け寄ったリッカルドは――
+	ころころ笑う幼子を軽々と抱き上げ、太陽の光に捧げ
+	るようにして高く、高く。そして抱きしめた。
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0002.mp3","target":"message"}
+	「パパ、パパぁ……おかえりなさい！」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_5_2_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0364.mp3","target":"message"}
+	「うん、うん……！　ビー、ただいま。
+	　俺のかわいいミツバチちゃん……。
+	　ああ……神様――」
+
+@@se{"playCount":0,"ambient":false,"id":"orosu1","volume":1,"file":"SE_LF_0009.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"orosu1"}
+@@message{"target":"message"}
+	リッカルドは、娘の小さな体を地面に降ろし。
+	そして、つぎあてだらけのウェスのようなドレスに
+	苦しげな目を閉じ、そして……また娘を抱きしめる。
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_2_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0365.mp3","target":"message"}
+	「もう……大丈夫だからな。もう――
+	　……ベアトリクス。
+	　ママは……いるかい？　あの離れ、かい」
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0003.mp3","target":"message"}
+	「……。うん……でも、だめなの……」
+
+@@message{"target":"message"}
+	幼子は、急にその表情を曇らせると……
+	さっきリッカルドの目を険しくさせた緑色のセダンに
+	悲しそうな目を向け、その目のまま父を見上げた。
+
+//;↓浮気とかわかってないけど、つらそう
+@@soundfade{"volume":0,"time":1500}
+@@se{"playCount":0,"ambient":true,"id":"AMB_LICK2","volume":0,"file":"SE_S311-66.mp3"}
+@@soundfade{"time":3500,"volume":0.15,"target":"AMB_LICK2"}
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0004.mp3","target":"message"}
+	「……あのおじちゃんがきてるとき、はね。
+	　おうちに、入っちゃ駄目だって。
+	　ママに、言われてるの。ぶたれるの……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_3_0_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0366.mp3","target":"message"}
+	「な――」
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0005.mp3","target":"message"}
+	「あのミドリのおじちゃんが来たら、ね。
+	　……あたし、外であそんでろって。
+	　おじちゃん帰るまで、そうしてろって――」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_1_3_0_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0367.mp3","target":"message"}
+	「…………」
+
+//;SE:地面に落ちるズック袋
+
+@@se{"playCount":0,"ambient":false,"id":"otiru1","volume":1,"file":"SE_A5_10317.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"otiru1"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+	リッカルドの手から、カネを入れた袋が、落ちた。
+	彼の娘は、つまらなさそうに唇を尖らせ、おもちゃの
+	代わりにしていた空き缶をまた手に、取る。
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0006.mp3","target":"message"}
+	「だから、いまいったら……しかられちゃう」
+
+//;↓心の中、大崩落
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_3_0_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0368.mp3","target":"message"}
+	「……ベアトリクス。
+	　そのおじちゃんて、誰だい……」
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0007.mp3","target":"message"}
+	「……わかんない。でも、街からきてるの。
+	　ちゅうこしゃ、の、セールスマン、だって。
+	　よく、来るの。だから……つまんないの」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_3_0_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0369.mp3","target":"message"}
+	「……いつ、から――」
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0008.mp3","target":"message"}
+	「……トウモロコシのかりいれ、したとき、かな。
+	　毎週、くるよ……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_3_0_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0370.mp3","target":"message"}
+	「――…………」
+
+@@message{"target":"message"}
+	トラクターも買えない、不作に痛めつけられている貧
+	農の家に……車のセールスマンが、毎週来る。
+	そしてその男はいつも――
+
+@@message{"target":"message"}
+	……彼の妻と、あの離れで………………
+
+//;SE:ホルスターから抜く　シュルリ　スライド引く
+
+@@se{"playCount":0,"ambient":false,"id":"te2","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"te2"}
+	――いつの間にか。
+	リッカルドが全く意識しないうちに、カネの袋を落と
+	した彼の手は拳銃を抜いて、いた。
+
+@@se{"playCount":0,"ambient":false,"id":"slide1","volume":0.7,"file":"SE_Weapon_0041.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"slide1"}
+	そのスライドを引いて、４５口径を装填していた。
+	……リッカルドが、何も考えられないでいるうちに。
+	そして――次は、その足が動いた。
+
+@@se{"playCount":0,"ambient":true,"id":"RicStep3","volume":1,"file":"SE_Footstep_0033.mp3"}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_1_0_1_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0371.mp3","target":"message"}
+	「…………」
+
+@@message{"target":"message"}
+	リッカルドの足が、数歩――
+	木っ端を積み上げたような、離れの小屋に向かう。
+	その彼の目は…………
+
+@@soundfade{"time":1500,"volume":0,"target":"RicStep3"}
+	暗闇の中で、ランタンの灯りを、錆色の銃火を。
+	飛び散る鮮血と肉片を映していた――
+	リトル・ジョージのときの、そんな目だった。
+
+@@soundfade{"volume":0,"time":1500}
+@@se{"playCount":0,"ambient":false,"id":"tsukamu1","volume":1,"file":"SE_LF_0009.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"tsukamu1"}
+	その足が、数歩進んだとき。
+	彼の上着の袖を、小さな手がつかんで――
+	そのちっぽけな力で、リッカルドの身体を止めていた。
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0009.mp3","target":"message"}
+	「……パパ、どうしたの……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_2_2_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0372.mp3","target":"message"}
+	「……。ごめん――なんでも、ないんだ。
+	　……ママは――その男は。
+	　おまえを、ぶったりするのかい」
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0010.mp3","target":"message"}
+	「うう、ん……
+	　あたしが、言うこと聞かないときだけ。
+	　……あのおじちゃん、きらい」
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0011.mp3","target":"message"}
+	「……パパのほうが、すき」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_4_2_0_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0373.mp3","target":"message"}
+	「……！　……ぐ、ぅ…………」
+
+@@se{"playCount":0,"ambient":false,"id":"hiza1","volume":1,"file":"SE_LF_0013.mp3"}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@soundfade{"time":1000,"volume":0,"target":"hiza1"}
+	リッカルドの大きな身体が――
+	撃たれたかのように、がくりと膝をついた。
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0012.mp3","target":"message"}
+	「……どうしたの、パパ。
+	　どこか、いたいの……？　どうしよう……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_2_2_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0374.mp3","target":"message"}
+	「……いや…………大丈夫、だ……よ」
+
+@@message{"target":"message"}
+	リッカルドは、腹に穴でも空いたような声を漏らし。
+	そして……力が抜け落ちた顔を、もう一度。
+	あの緑のセダンと、離れの小屋の方に向け――
+
+@@se{"playCount":0,"ambient":false,"id":"modosu1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"modosu1"}
+	そして、拳銃に安全装置をかけホルスターに戻す。
+	もう、彼の目は離れの小屋ではなく……
+	彼を心配そうに見上げる娘しか、見ていなかった。
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_2_2_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0375.mp3","target":"message"}
+	「……ごめん、ビー……。
+	　ベアトリクス、パパは。もう……
+	　行かなくっちゃいけないんだ、お別れ、だ……」
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0013.mp3","target":"message"}
+	「え……。そんなの、やだぁ」
+
+@@se{"playCount":0,"ambient":false,"id":"dakisimeru1","volume":1,"file":"SE_LF_0009.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"dakisimeru1"}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_4_4_2_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0376.mp3","target":"message"}
+	「ごめんよ……愛している、ベアトリクス――」
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0014.mp3","target":"message"}
+	「……うん……今度は、いつきてくれるの……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_4_4_1_0_0_0_1.png","label":"リッカルド","voiceFile":"riccardo_0377.mp3","target":"message"}
+	「……。すまない、すま……ない…………」
+
+@@message{"target":"message"}
+	リッカルドは、跪いたまま幼子を抱きしめ……
+	そして――
+	立ち上がって、カネの袋を拾い上げた。
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_2_2_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0378.mp3","target":"message"}
+	「……ベアトリクス、おまえは――
+	　たしか、かくれんぼとか、もの探しごっことか、
+	　とくい……だったよな」
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0015.mp3","target":"message"}
+	「うん……でも、ひとりだとどっちもできないの。
+	　つまんない……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_2_2_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0379.mp3","target":"message"}
+	「じゃあ……。パパと、遊ぼう……か……！」
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0016.mp3","target":"message"}
+	「ほんとう！？」
+
+@@message{"target":"message"}
+	ぱあっと、花が咲いたような娘の笑顔に――
+	リッカルドは、マルヌの塹壕でも、ドッグ・グレイブ
+	の抗争でも決して見せたことのない顔で……
+
+@@se{"playCount":0,"ambient":false,"id":"watasu1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"watasu1"}
+	娘に、ズックの袋をひとつ。もうひとつ、手渡す。
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_0_2_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0380.mp3","target":"message"}
+	「おまえは賢いから……
+	　誰も見つけられないところに、ものを隠すのが
+	　とくいだっただろう？　できるかい」
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0017.mp3","target":"message"}
+	「うん……この袋を隠すの？」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_2_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0381.mp3","target":"message"}
+	「いいかい、よくお聞き……
+	　片方の袋は……あの車の男が帰ったら――
+	　ママに、渡すんだ。片方だけだよ？」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_2_2_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0382.mp3","target":"message"}
+	「……パパからだと言って……片方を渡すんだ。
+	　わかったかい、できるかい」
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0018.mp3","target":"message"}
+	「……うん。もう片方は……？」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_0_2_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0383.mp3","target":"message"}
+	「もう片方は……ビー、おまえのものだからね。
+	　それを――何処かに、隠すんだ。
+	　誰にも見つからない……決して忘れない場所に」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_2_2_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0384.mp3","target":"message"}
+	「濡れたり、燃えたりしないところに――
+	　じいちゃんたちにも、ママにも秘密の場所に。
+	　それを、ずっと隠しておくんだ。できるかい」
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0019.mp3","target":"message"}
+	「……。うん、わかった。そういう場所……ある。
+	　でも……隠してどうする、の？
+	　パパが、探すの……？」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_2_2_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0385.mp3","target":"message"}
+	「いや……。それはおまえが大きくなったら――
+	　大きな学校に行くようになったら――
+	　そのとき、隠し場所から出して、中を見るんだ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_5_2_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0386.mp3","target":"message"}
+	「そうすれば……
+	　もの探しごっこは、おまえの勝ちだから……！」
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0020.mp3","target":"message"}
+	「……。うん、わかった。ちゃんと隠すね。
+	　ねえ、パパ。
+	　それ隠したら、もうパパ行っちゃう……？」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_2_2_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0387.mp3","target":"message"}
+	「……。いや――
+	　じゃあ……パパと、かくれんぼ、しようか。
+	　ビーは強いからな。最初に、ビーがオニでいいかな」
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0021.mp3","target":"message"}
+	「うん。じゃあ、あたしがオニで、パパを探すね。
+	　……いくつかぞえれば、いいの」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_2_2_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0388.mp3","target":"message"}
+	「……じゃあ、１００までだ。
+	　ビー、１００、ちゃんと数えられるかい」
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0022.mp3","target":"message"}
+	「できるもん。……じゃあ、数えるね」
+
+@@message{"target":"message"}
+	幼子は、少し頬を膨らませてそう言うと――
+	トウモロコシガラの山を積んだ荷車に顔を向けて、
+	そして目を閉じて……数えだした。
+
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0023.mp3","target":"message"}
+	「……いち、にー、さん……よん……」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_4_2_2_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0389.mp3","target":"message"}
+	「……。……ごめんな…………」
+
+@@message{"target":"message"}
+	血を吐くように、小さくうめいて――
+	その幼子の後姿に、もう数秒だけ目を向けてから。
+	リッカルドは足音を殺し、背後に下がった。
+
+@@se{"playCount":0,"ambient":true,"id":"RicStep4","volume":0.5,"file":"SE_Footstep_0033.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":2000,"volume":0,"target":"RicStep4"}
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0024.mp3","target":"message"}
+	「……じゅーいち、じゅーに……」
+
+//;SE:車のドア、開く　エンジンかかる
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":1,"file":"SE_Vehicle_0023.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"door2"}
+@@se{"playCount":0,"ambient":false,"id":"engine1","volume":1,"file":"SE_Vehicle_0002.mp3"}
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0025.mp3","target":"message"}
+	「……さんじゅーご、さんじゅーろく……」
+
+@@soundfade{"time":1000,"volume":0,"target":"engine1"}
+//;SE:走り出す車　行ってしまう
+@@se{"playCount":0,"ambient":false,"id":"engine2","volume":0.65,"file":"SE_Vehicle_0037.mp3"}
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0026.mp3","target":"message"}
+	「……きゅじゅー、ご、きゅーじゅーろく……」
+
+@@soundfade{"time":1500,"volume":0,"target":"engine2"}
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0027.mp3","target":"message"}
+	「……きゅじゅー、きゅ。……ひゃく！！
+	　パパ、かぞえたよー！」
+
+@@message{"target":"message"}
+	幼子は、得意げな笑顔で振り返って――
+	そして、誰もいなくなった乾いた農園をくるくると
+	見回して、そして。
+
+@@se{"playCount":0,"ambient":false,"id":"kakusu1","volume":1,"file":"SE_LF_0010.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"kakusu1"}
+@@message{"target":"message"}
+	はっと何かに気づいて、手に持っていた大きな袋を
+	二つ、苦労しながらトウモロコシガラの中に隠す。
+	そして……声を張り上げ、楽しそうに言った。
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"","label":"ベアトリクス","voiceFile":"beatrix_0028.mp3","target":"message"}
+	「じゃあ、パパー！　さがすからねー…………！」
+
+//;SE:子供が駆け出す音　砂利の上　遠くなる
+//;フェードアウト　シーン切り替え
+// →[divan18_01bate:]
+@@soundfade{"time":1000,"volume":0,"target":"AMB_LICK2"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

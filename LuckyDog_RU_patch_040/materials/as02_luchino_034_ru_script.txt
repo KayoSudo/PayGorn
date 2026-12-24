@@ -1,0 +1,290 @@
+//シーンID[ as02_luchino_034 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@image{"y":-14,"file":"BG50_01_04.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+@@image{"y":-14,"file":"BG50_01_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":750,"systemAreaVisible":false}
+	В конце концов, с тех пор с Иваном до
+	самого рассвета в его комнате с
+	бухгалтерией боролись.
+
+@@message{"target":"message"}
+	Очень, на одну ночь объёма нет ведь.
+
+@@message{"target":"message"}
+	Поэтому на удобном месте бросив, с
+	Иваном, борющимся, расставшись,
+	незаметно на диване уснул.
+
+//;目が覚める示唆、時間経過のエフェクトなど
+@@image{"y":-14,"file":"BG10_45_01.png","flipX":false,"target":"back"}
+@@alphamask{"duration":1000,"systemAreaVisible":false,"pattern":"amf01_vertical01.png","reverse":true}
+@@se{"id":"Okiru1","volume":1,"file":"SE_Apparel_0006.mp3","ambient":false,"playCount":0}
+@@wait{"time":500,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Okiru1"}
+@@message{"faceFile":"01_fa_gian_1_2_3_2_1_1_0.png","label":"Джан","voiceFile":"gian_3600.mp3","target":"message"}
+	«…… Ох? А…… так, в комнате Ивана…… Уже восемь часов ведь……»
+
+@@message{"target":"message"}
+	Мохраясь, поднявшись, с другой стороны
+	стула Иван храпит.
+
+@@message{"faceFile":"06_fa_ivan_4_1_1_5_5_0_0.png","label":"Иван","voiceFile":"ivan_0599.mp3","target":"message"}
+	«…… Ку-ка-а, ка-а,…… н-ка-а»
+
+@@message{"faceFile":"01_fa_gian_4_1_1_0_3_0_0_0.png","label":"Джан","voiceFile":"gian_3601.mp3","target":"message"}
+	«Эй, Иван, простудишься…… но дураки не простужаются, что ли»
+
+@@se{"id":"Kakeru1","volume":1,"file":"SE_RBSE_0261.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":750,"volume":0,"target":"Kakeru1"}
+	Попавшийся поблизости пиджак на Ивана
+	накидываю.
+
+@@message{"target":"message"}
+	Я, стараясь как можно меньше шуметь,
+	вышел из комнаты.
+
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@se{"id":"Door_Close1","volume":1,"file":"SE_Facilities_0028.mp3","ambient":false,"playCount":0}
+@@wait{"time":1000,"force":false}
+@@soundfade{"time":500,"volume":0,"target":"Door_Close1"}
+@@image{"y":-14,"file":"BG10_12_01.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+//;場所移動
+//;ＳＥ　ノックする
+
+@@se{"id":"Knock1","volume":1,"file":"SE_Facilities_0016.mp3","ambient":false,"playCount":0}
+@@wait{"time":750,"force":false}
+@@soundfade{"time":1500,"volume":0,"target":"Knock1"}
+	…… В свою комнату войти, стучать или
+	нервничать, как это?
+
+//;ＳＥ　ドア開ける
+
+@@message{"target":"message"}
+	Внутри будто звук был, ручку тяну. Ключ
+	не был заперт.
+
+@@se{"id":"Door_Open1","volume":1,"file":"SE_A6_22582.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG00_00_white.png","flipX":false,"target":"back"}
+@@alphamask{"duration":750,"systemAreaVisible":false,"pattern":"amf02_horizontal01.png","reverse":false}
+@@soundfade{"time":500,"volume":0,"target":"Door_Open1"}
+@@image{"y":-14,"file":"BG10_03_05.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0}
+@@message{"faceFile":"01_fa_gian_3_1_4_0_1_0_0.png","label":"Джан","voiceFile":"gian_3602.mp3","target":"message"}
+	«── Лукино?»
+
+@@message{"target":"message"}
+	Лукино, комнату воздух поменял ли, окно
+	закрывает как раз.
+
+@@message{"target":"message"}
+	Похоже принял душ, освежённо выглядит.
+	Только рубашку, смену, что держал в моей
+	комнате, переодел, видно.
+
+@@sound{"file":"BGM_bad17.mp3","volume":1}
+@@message{"faceFile":"04_fa_luchino_2_1_4_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0668.mp3","target":"message"}
+	«Джан. …… Утро доброе»
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_6_0_0.png","label":"Джан","voiceFile":"gian_3603.mp3","target":"message"}
+	«Доброе……. Слушай, другого тебе сказать нечего, Лукино-сан»
+
+@@message{"target":"message"}
+	Говоря так, к Лукино подхожу.
+
+@@image{"y":-14,"file":"04_st_luchino_after_001.png","flipX":false,"target":"image1"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"04_fa_luchino_2_1_2_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0669.mp3","target":"message"}
+	«Джан……»
+
+@@message{"target":"message"}
+	Улыбка, полная хладнокровия, очень
+	похожа на него. ── Уже дьявол исчез,
+	подумал я.
+
+@@message{"faceFile":"04_fa_luchino_5_1_3_2_5_0_0_0.png","label":"Лукино","voiceFile":"luchino_0670.mp3","target":"message"}
+	«Прости. …… Глупость сделал»
+
+@@se{"id":"te1","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+@@soundfade{"time":1500,"volume":0,"target":"te1"}
+	Совсем рядом приблизившись, вдруг рука
+	Лукино тянется.
+
+@@message{"target":"message"}
+	Лёгкое касание плеча большой рукой, и от
+	ощущения как-то―― расслабляешься до
+	бессилия, спокойно.
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_5_0_0_0.png","label":"Джан","voiceFile":"gian_3604.mp3","target":"message"}
+	«Правда ведь. Дурак. Прекращай уже, наконец, ты……»
+
+@@message{"faceFile":"04_fa_luchino_2_1_2_0_4_0_0_0.png","label":"Лукино","voiceFile":"luchino_0671.mp3","target":"message"}
+	«Прости── напарник»
+
+@@message{"target":"message"}
+	Ах, уже всё хорошо…….
+
+@@message{"faceFile":"01_fa_gian_1_1_4_1_0_0_0.png","label":"Джан","voiceFile":"gian_3605.mp3","target":"message"}
+	«Не извиняйся. Но раскайся»
+
+@@message{"faceFile":"04_fa_luchino_5_1_4_2_4_0_0_0.png","label":"Лукино","voiceFile":"luchino_0672.mp3","target":"message"}
+	«Ах……»
+
+@@message{"faceFile":"01_fa_gian_2_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3606.mp3","target":"message"}
+	«── На уныние времени конец, да?»
+
+@@message{"faceFile":"04_fa_luchino_4_1_1_0_0_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0673.mp3","target":"message"}
+	«Ах──»
+
+@@se{"id":"Pan1","volume":1,"file":"SE_Action_0039.mp3","ambient":false,"playCount":0}
+@@colorflush{"time":50,"postTime":250,"preTime":100,"color":-16777217}
+@@soundfade{"time":1500,"volume":0,"target":"Pan1"}
+	Мы, хлоп, в воздухе ладонями ударили друг
+	в друга. Сухой звук и приятная боль,
+	естественно лицо улыбает.
+
+@@se{"id":"Tsukamu1","volume":1,"file":"SE_LF_0009.mp3","ambient":false,"playCount":0}
+@@image{"y":-14,"file":"BG10_03_05.png","flipX":false,"target":"back"}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@soundfade{"time":1500,"volume":0,"target":"Tsukamu1"}
+	И──. Ударившая рука Лукино, всё ещё
+	поднятое моё запястье хватает.
+
+@@message{"faceFile":"01_fa_gian_2_1_3_2_5_0_0.png","label":"Джан","voiceFile":"gian_3607.mp3","target":"message"}
+	«Э,──……т?!»
+
+@@message{"target":"message"}
+	Сильно притянутый──.
+
+@@message{"target":"message"}
+	Незаметно губы наложились.
+
+@@message{"target":"message"}
+	Обернутая на затылок и спину рука Лукино,
+	мою свободу отнимает.
+
+@@message{"target":"message"}
+	Горячие губы открываются, мои губы
+	вместе открываются, без стеснения язык
+	входит.
+
+@@message{"faceFile":"01_fa_gian_2_1_10_3_4_1_1.png","label":"Джан","voiceFile":"gian_3608.mp3","target":"message"}
+	«…… Фу, Луки…… я,…… н-фу-у-т»
+
+@@message{"faceFile":"04_fa_luchino_2_1_4_2_2_0_1_0.png","label":"Лукино","voiceFile":"luchino_0674.mp3","target":"message"}
+	«Н-т, фуку…… чмок…… Джан,……»
+
+@@message{"target":"message"}
+	Оттолкнуть не могу.
+
+@@message{"target":"message"}
+	Разница с Лукино в силе рук очевидна
+	была. К тому же давно не было контакта,
+	силы тела уходят.
+
+@@message{"target":"message"}
+	── Плохо! Оставшиеся силы мобилизовав,
+	грудь собеседника толкаю.
+
+@@se{"id":"Osu1","volume":1,"file":"SE_LF_0013.mp3","ambient":false,"playCount":0}
+@@screeneffect{"type":"star","y":8,"time":150,"x":8}
+@@soundfade{"time":500,"volume":0,"target":"Osu1"}
+@@message{"faceFile":"01_fa_gian_3_1_5_5_1_1_1.png","label":"Джан","voiceFile":"gian_3609.mp3","target":"message"}
+	«Т……, ха-а,…… я уже такое, с тобой──!»
+
+//;最後、強引に口付ける
+@@message{"faceFile":"04_fa_luchino_4_1_1_0_2_0_0_1_0.png","label":"Лукино","voiceFile":"luchino_0675.mp3","target":"message"}
+	«Со мной―― что? Это продолжение того, что прошлой ночью ты со
+	мной сделал. ……»
+
+//;最後、強引に口付けられる
+@@message{"faceFile":"01_fa_gian_3_1_4_2_4_1_1.png","label":"Джан","voiceFile":"gian_3610.mp3","target":"message"}
+	«То, было,……»
+
+@@message{"target":"message"}
+	Снова, губы атакуют.
+
+@@message{"faceFile":"01_fa_gian_2_1_9_3_4_1_1.png","label":"Джан","voiceFile":"gian_3611.mp3","target":"message"}
+	«Н-н,…… му-т»
+
+@@message{"faceFile":"04_fa_luchino_5_1_3_2_3_0_1_0.png","label":"Лукино","voiceFile":"luchino_0676.mp3","target":"message"}
+	«Нку……т……»
+
+@@message{"target":"message"}
+	Время от времени вырывающееся дыхание
+	Лукино, на щеку ложится и жаркое было.
+
+@@message{"target":"message"}
+	Пока я не прекращу сопротивление, Лукино
+	не пытался умерить страстность поцелуя.
+
+@@message{"faceFile":"01_fa_gian_3_1_4_2_7_1_1.png","label":"Джан","voiceFile":"gian_3612.mp3","target":"message"}
+	«Т,…………»
+
+@@message{"target":"message"}
+	Тупо ставшего меня, наконец отстранив
+	лицо, Лукино смотрит сверху вниз.
+
+@@message{"target":"message"}
+	Большим пальцем губы мои вытерев,
+	любяще улыбнулся.
+
+@@message{"faceFile":"04_fa_luchino_4_1_1_0_1_0_0_0_0.png","label":"Лукино","voiceFile":"luchino_0677.mp3","target":"message"}
+	«Такое с тобой всегда делать…… решил было. Я дурак»
+
+@@message{"faceFile":"01_fa_gian_4_1_4_0_3_1_1_0.png","label":"Джан","voiceFile":"gian_3613.mp3","target":"message"}
+	«Такое,…… с каких пор…… Игнорируя волю человека,
+	самовольно…… не решай……»
+
+@@message{"faceFile":"04_fa_luchino_2_1_2_0_2_0_0_0.png","label":"Лукино","voiceFile":"luchino_0678.mp3","target":"message"}
+	«Самовольно решаешь и ты, разве не так»
+
+@@message{"faceFile":"01_fa_gian_1_1_7_5_1_0_0.png","label":"Джан","voiceFile":"gian_3614.mp3","target":"message"}
+	«…… Я и ты, потому что дураки, разве не так?»
+
+@@message{"faceFile":"04_fa_luchino_5_1_4_0_4_0_0_0.png","label":"Лукино","voiceFile":"luchino_0679.mp3","target":"message"}
+	«…… Прошлой ночью я был больше дураком, да»
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_7_0_0.png","label":"Джан","voiceFile":"gian_3615.mp3","target":"message"}
+	«Только прошлой ночью что ли?…… т……»
+
+@@message{"target":"message"}
+	Ах, уже, предел.
+
+@@message{"target":"message"}
+	Я, не могу подняться столько всего на
+	полку подняв──.
+
+@@message{"faceFile":"01_fa_gian_2_1_12_2_4_0_0.png","label":"Джан","voiceFile":"gian_3616.mp3","target":"message"}
+	«Лукино……!……»
+
+@@se{"id":"Dakitsuku1","volume":1,"file":"SE_LF_0013.mp3","ambient":false,"playCount":0}
+	Будто старшему брату или отцу большое
+	тело обняв, прижался, и сам поцеловал.
+
+@@soundfade{"time":250,"volume":0,"target":"Dakitsuku1"}
+	── Наверное я больше дурак, Лукино. ──
+	Прости.
+
+@@message{"target":"message"}
+	── Я ведь тебе будущее дать не могу. ──
+	Прости…….
+
+@@message{"target":"message"}
+	── Но, я……. ── Я, ты…….
+
+// →[as02_luchino_035:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","flipX":false,"target":"back"}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"time":250,"force":false}
+// END

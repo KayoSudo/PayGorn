@@ -1,0 +1,290 @@
+//シーンID[ divan03_09utopia01 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@wait{"time":1000,"force":false}
+//;背景:デイバン/ロックフォート港/アジト・ユートピア/内部（初期状態、夜、照明）
+@@se{"ambient":false,"playCount":0,"volume":0.7,"file":"SE_A5_07205.mp3","id":"door"}
+@@image{"y":-14,"file":"BG03_07_03.png","target":"back","flipX":false}
+@@alphamask{"systemAreaVisible":false,"pattern":"amf04_cylindrical03_hrz.png","reverse":false}
+@@sound{"file":"BGM_bad04.mp3","volume":1}
+@@soundfade{"target":"door","volume":0}
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_1_0_0_0_0_1.png","target":"message","label":"バクシー","voiceFile":"baxy_1287.mp3"}
+	「うおーい、帰ったど～～」
+
+//;SE:鉄扉ひらく　でかい重量
+@@image{"y":-14,"file":"09_st_teshikaga_001_paint.png","target":"image2","flipX":false,"x":320}
+@@image{"y":-14,"file":"07_st_walther_001_paint.png","target":"image1","flipX":false,"x":920}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"07_fa_walther_bad1_0_2_3_1_0_0_0.png","target":"message","label":"ヴァルター","voiceFile":"walther_0233.mp3"}
+	「ああ、ジャンカルロさん！　バクシーさん！
+	　……ご無事で――」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_1_0.png","target":"message","label":"テシカガ","voiceFile":"teshikaga_0162.mp3"}
+	「おかえりなさいませ、ジャンカルロ・ニシパ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_1880.mp3"}
+	「ああ、ヴァルター、テシカガ……
+	　留守番サンキュ――」
+
+//;SE:カラスたち鳴き声　羽ばたき　警戒
+//;～　アメリカのカラスなんでサイズと声が少し小さめ
+@@se{"ambient":false,"playCount":0,"volume":0.35,"file":"SE_A5_11346.mp3","id":"bird"}
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_4_0_0_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_1881.mp3"}
+	「……お？　鳥が入り込んでるぞ」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_1_0.png","target":"message","label":"テシカガ","voiceFile":"teshikaga_0163.mp3"}
+	「……ああ、そのトリ。
+	　カラスたちはすいません、悪さはしませんので」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_3_0_0_0_0_1.png","target":"message","label":"バクシー","voiceFile":"baxy_1288.mp3"}
+	「なんだ、おまえのトリかー。
+	　いいなー、こっちはねこ一匹みかけねえってのに」
+
+@@soundfade{"volume":0,"target":"bird","time":1000}
+	倉庫の中には、あのボンクラどもが――
+	四人の男たちが、ごちゃっと増えた荷物、見覚えのな
+	い道具に囲まれて、そこにいた。
+
+@@message{"target":"message"}
+	全員がこちらを見て。
+	そして……ホッとした顔を向ける。
+
+@@image{"y":-14,"file":"BG03_07_03.png","target":"back","flipX":false}
+@@alphafade{"time":250,"systemAreaVisible":false}
+@@image{"y":-14,"file":"08_st_riccardo_001_paint.png","target":"image1","flipX":false}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf02_horizontal03_blow.png","reverse":false}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_2_1_0_0_0.png","target":"message","label":"リッカルド","voiceFile":"riccardo_0167.mp3"}
+	「……すみません、ジャンさん。
+	　兵隊の手配と、あとここで使う道具の仕入れをして
+	　いたら遅くなってしまって――」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_2_0_0_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_1882.mp3"}
+	「いや、いい。大丈夫。……ふ、ぅ……。
+	　ハハッ、いまさら足がガクガクしやがる」
+
+@@message{"target":"message"}
+	問題の設計ミス倉庫の中、俺たちの、出来たばかりの
+	アジトに――
+	俺達は戻った。
+
+@@message{"target":"message"}
+	倉庫の中には、薄暗い電灯の明かりがいくつものほの
+	暗い輪を広げて――
+	そこに。海の臭いとは別の鉄錆、廃油の臭いが漂う場所。
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_1_0_0_0.png","target":"message","label":"リッカルド","voiceFile":"riccardo_0168.mp3"}
+	「その、どこかに襲撃を？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_1_4_0_0_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_1883.mp3"}
+	「そっちはもう終わったよ。
+	　……ああ、おっさん。リッカルド。
+	　マックスと一緒に荷降ろし手伝ってやってくれないか」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_1_0_0_0.png","target":"message","label":"リッカルド","voiceFile":"riccardo_0169.mp3"}
+	「了解です。
+	　マックス、荷物は外のトラックか？」
+
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_0_0_0.png","target":"message","label":"マックス","voiceFile":"max_0255.mp3"}
+	「おう、結構いっぱいある……」
+
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_0_0_0.png","target":"message","label":"マックス","voiceFile":"max_0256.mp3"}
+	「って！おまえら！　オイオイオイ！
+	　俺様のほうがここじゃあ先輩なんだからな？
+	　タメ口利いてんじゃねええええ。敬語使え敬語！」
+
+@@image{"y":-14,"file":"BG03_07_03.png","target":"back","flipX":false}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf02_horizontal03_blow.png","reverse":false}
+	なにやら荒れているマックスと、無言のリッカルドが
+	行ってしまうと――
+
+//;大量の玉ねぎ炒め
+@@se{"ambient":false,"playCount":0,"volume":0.5,"file":"SE_462.mp3","id":"nabe"}
+@@soundfade{"volume":0.3,"target":"nabe","time":1000}
+@@image{"y":-14,"file":"10_st_randy_003_paint.png","target":"image1","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"10_fa_randy_bad1_0_5_2_4_1_0_0_1_0.png","target":"message","label":"ランドルフォ","voiceFile":"randy_0237.mp3"}
+	「……ゲホ、おふ！　あ、あ。あ、その……！
+	　……ジャン、さん……
+	　えっと、あの……。ご無事、で……その」
+
+@@message{"target":"message"}
+	ランドルフォが、あのヤサ男のいいスーツも台無しの
+	ありさまで、でかい鍋につっこんだオールのような木
+	のさじで中身をかき混ぜていた。
+
+@@soundfade{"volume":0,"target":"nabe","time":1000}
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_1884.mp3"}
+	「おう、ランドルフォ。おつかれ。
+	　……って、何泣きそうになってんだよおまえ」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_1_0_1_0_0_1_0.png","target":"message","label":"ランドルフォ","voiceFile":"randy_0238.mp3"}
+	「あ、いえっ……！　俺はなんとも――
+	　その……。
+	　あの倉庫は、その……兄貴は……」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","target":"message","label":"ヴァルター","voiceFile":"walther_0234.mp3"}
+	「ああ、すみませんジャンカルロさん。
+	　さっき僕たちで……まんがいち、さっきの情報が
+	　ワナだったら、って――」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_1_0_0_0.png","target":"message","label":"ヴァルター","voiceFile":"walther_0235.mp3"}
+	「ランディのことを少し脅してしまって。
+	　だから、あなたたちが無事で戻ってきたのを見て
+	　泣きそうなくらいホッとしてたんですよ、彼」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_0_1_0_0_0_0.png","target":"message","label":"ランドルフォ","voiceFile":"randy_0239.mp3"}
+	「う、うっせえぞ！　誰もビビってなんかねえ！
+	　ただ……その――
+	　ジャン、さん……その、あんた俺のこと……」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_0_4_1_0_0_1_0.png","target":"message","label":"ランドルフォ","voiceFile":"randy_0240.mp3"}
+	「うたがっちゃ、いなかったんですか？
+	　……あの倉庫に、まじで――」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_4_0_0_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_1885.mp3"}
+	「疑う？　何言ってんだおまえは。
+	　――疑うどころか。あそこには……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_1886.mp3"}
+	「――イヴァンが生きてたぜ。逃しちまったけどな。
+	　ともあれ。おまえの情報のおかげだ。
+	　ありがとうよ。大金星だぜ。この色男」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_0_1_0_0_0_0.png","target":"message","label":"ランドルフォ","voiceFile":"randy_0241.mp3"}
+	「……な！　……じゃ、じゃあ――」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_5_3_0_0_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_1887.mp3"}
+	「しかも、その倉庫は武器の隠し集積場だァ。
+	　たっぷりガメてきてやったぜ。
+	　ハハッ、今ごろイヴァンの野郎――笑える」
+
+@@message{"target":"message"}
+	――イヴァンの野郎、あいつは何のために……
+	可能性のいくつかは、まったく笑えない……が。笑う。
+	そして俺は、涙目のランドルフォに。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_0_3_0_0_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_1888.mp3"}
+	「ランドルフォ、今度もしイヴァンに会ったら。
+	　“おめーの命の恩人はこの俺だ”って。
+	　“ヘマ踏んでごくろーさん”って笑ってやれ」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_0_1_0_0_0_0.png","target":"message","label":"ランドルフォ","voiceFile":"randy_0242.mp3"}
+	「え……！？　そ、そんな……！
+	　……え、え？　恩人って――
+	　むこうで、ジャンさん殺りあったんじゃあ……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_5_0_0_0_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_1889.mp3"}
+	「ああ、殺りあったさ。
+	　やりそこねちまった、けどな」
+
+@@image{"y":-14,"file":"BG03_07_03.png","target":"back","flipX":false}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf02_horizontal03_blow.png","reverse":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Action_0008.mp3","id":"sofa"}
+	俺は手をひらひらさせて、ハナシは終わりと告げて
+	から――例の、俺様の玉座。
+	奥にある、古びたソファの方に向かって……座る。
+
+//;SE:ソファに座る　どっかり
+
+@@soundfade{"volume":0,"target":"sofa","time":500}
+	ソファの中の空気とスプリングがオカエリナサイの音
+	を鳴らすと。
+	……ああ、クソ。……なんか急に疲れが。どっときた。
+
+@@soundfade{"time":1500,"volume":0}
+	ん……――
+
+@@message{"target":"message"}
+	――カッツォ、なんか痛えとおもったら……
+
+@@message{"target":"message"}
+	……今ごろ気づいた。……手から血が出てた。
+	たぶん、さっきの倉庫で――最初にターザンごっこ
+	したときに、鎖で左手のひらをやっちまったか。
+
+@@message{"target":"message"}
+	手のひらが、半分乾いた血と裂けた皮でひでえことに
+	なっていた。……傷に気づくと、痛みがじわっとくる。
+	その俺の手をバクシーがのぞき込む。
+
+@@image{"y":-14,"file":"02_st_baxy_divan_001_paint.png","target":"image1","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_2_0_0_0_0_1.png","target":"message","label":"バクシー","voiceFile":"baxy_1289.mp3"}
+	「あー。やっちまったな。
+	　だからー、おめーはよう。
+	　派手にやるのはいいけどよー」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_0_0_0_0_0_1.png","target":"message","label":"バクシー","voiceFile":"baxy_1290.mp3"}
+	「もうちっと、自分のカラダってやつを気ぃつけて
+	　つかわねえと、そのうち――
+	　まあ、いいや。手当てすッペ」
+
+@@image{"y":-14,"file":"BG03_07_03.png","target":"back","flipX":false}
+@@alphamask{"duration":500,"systemAreaVisible":false,"pattern":"amf02_horizontal03_blow.png","reverse":false}
+	バクシーが、何やらカチャカチャ道具を持ってくる。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_0_3_0_0_1_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_1890.mp3"}
+	「……。たいしたことねえよ、くそ……」
+
+@@message{"target":"message"}
+	条件反射で思わずそう言った。
+	が……。左手は、明るいところで見るとけっこう……
+
+//;SE:水がバシャバシャ
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_A3_04028.mp3","id":"water"}
+@@soundfade{"volume":0,"target":"water","time":1500}
+	バクシーは俺の左手に、売り物の瓶詰めの水をかけて
+	洗うと。裂けていた皮と傷をはりつけていた、乾いた
+	血を落として、そこに鉤爪みたいなハサミをあてる。
+
+@@soundfade{"volume":0,"target":"water","time":500}
+@@screeneffect{"y":8,"type":"star","time":250,"x":8}
+@@message{"faceFile":"01_fa_gian_bad1_0_4_3_3_0_0_1_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_1891.mp3"}
+	「……ッ、いて……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_2_0_0_0_0_1.png","target":"message","label":"バクシー","voiceFile":"baxy_1291.mp3"}
+	「そりゃ痛えわ、こんなん。
+	　おめー、今度からは出入りのときに革の手袋でも
+	　したほうがいいかもなァ」
+
+@@layervisible{"id":"message","visible":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Action_0049.mp3","id":"hasami"}
+@@wait{"time":1500,"force":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Action_0049.mp3","id":"hasami2"}
+	バクシーは世間話をするように言いながら。
+	水で洗った傷を、裂けていた手の皮を鋭利なハサミで
+	パチ、パチといい音を立てて切ってゆく。
+
+@@soundfade{"volume":0,"target":"hasami","time":500}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_A3_04028.mp3","id":"water2"}
+@@soundfade{"volume":0,"target":"water2","time":1500}
+	傷がきれいにされると、もう一度そこを瓶の水で洗わ
+	れ……仕上げは、例のワセリンと包帯を巻いておわり
+	だった。……やべえ、痛みがぶり返す。
+
+@@soundfade{"volume":0,"target":"water2","time":500}
+@@sound{"file":"BGM_bad16.mp3","volume":0}
+@@soundfade{"time":1000,"volume":1}
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_2_0_0_0_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_1892.mp3"}
+	「ありがとうよ。目がさめたぜ、カッツォ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_1.png","target":"message","label":"バクシー","voiceFile":"baxy_1292.mp3"}
+	「こっちもだよ、ハハぁ」
+
+//;↓こそっと耳元にささやく風味で
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_2_0_0_0_0_1.png","target":"message","label":"バクシー","voiceFile":"baxy_1293.mp3"}
+	「……なんか勃起しちまったよ、どーすんだこれ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_2_1_1_0_1_0_0.png","target":"message","label":"ジャン","voiceFile":"gian_1893.mp3"}
+	「……アホかっ」
+
+@@message{"target":"message"}
+	……このアホ、馬鹿ちんこ野郎……！
+	ほかのボンクラどもに聞かれたらどうすんだ、などと
+	俺は焦りながら――
+
+@@sestop{}
+// →[divan03_09utopia02:]
+// END

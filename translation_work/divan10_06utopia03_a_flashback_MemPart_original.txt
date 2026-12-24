@@ -1,0 +1,99 @@
+//回想パート
+
+//;■このシーンのようす。
+//;アレックスの親友、カルロ。
+//;カルロもまた、サンドロと同じくトスカニーニ一家のやくざ者。
+//;シングルマザーになった妹ジェルソミーナと彼女の息子のジャンが心配。
+//;妹親子の身を案じて、安全な所に逃がそうと話しています。
+//;EV▽▽▽範囲未定:bad_ev094
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+@@sound{"volume":0,"file":"BGM_bad15.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"bad_ev094_divan10_06utopia03_a_flashback.png","flipX":false,"target":"image1","y":-14}
+@@image{"file":"vignette_02_flashback.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+// 初期値に対する操作→操作後の色でreverseで初期値に戻す→で繰り返し
+@@effect{"wait":false,"patterns":[{"ease":"Cubic","easeType":"easeOut","time":2000,"params":{"matrix":[2,0,0,0,0,0,2,0,0,0,0,0,2,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"ease":"Cubic","easeType":"easeIn","time":2000,"params":{"reverse":true,"matrix":[2,0,0,0,0,0,2,0,0,0,0,0,2,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"ease":"Cubic","easeType":"easeOut","time":2000,"params":{"matrix":[0.5,0,0,0,0,0,0.5,0,0,0,0,0,0.5,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"ease":"Cubic","easeType":"easeIn","time":2000,"params":{"reverse":true,"matrix":[0.5,0,0,0,0,0,0.5,0,0,0,0,0,0.5,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BrightUpDown_flashback","motionBlur":false,"loop":true,"target":"image1"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"","label":"ジェルソミーナ","voiceFile":"gelsomina_0006.mp3","target":"message"}
+	「……ありがとう、兄さん。
+	　たくさん買い物ができて助かったわ。
+	　ふふ、この子もぐっすり眠ったまま」
+
+@@message{"faceFile":"","label":"カルロ","voiceFile":"carlo_0001.mp3","target":"message"}
+	「ハハハ、今度はアレックスに荷物持ちさせろよ。
+	　……あいつ、おまえのことをずいぶん気にかけてる。
+	　あんまり、その……邪険にしてやるな」
+
+@@message{"faceFile":"","label":"ジェルソミーナ","voiceFile":"gelsomina_0007.mp3","target":"message"}
+	「……そんなんじゃ、ないわ。私、アレックスに……
+	　どうすればいいのかわからない……。
+	　合わせる顔がないわ……」
+
+@@message{"faceFile":"","label":"カルロ","voiceFile":"carlo_0002.mp3","target":"message"}
+	「そんなことないさ。あいつは、度量の広い男だ。
+	　おまえのことを責めたりなんて、絶対にしない――」
+
+@@message{"faceFile":"","label":"カルロ","voiceFile":"carlo_0003.mp3","target":"message"}
+	「……それより、おまえ。
+	　しばらくこの街を離れていろ。
+	　デイバンがきな臭くなってきた――」
+
+@@message{"faceFile":"","label":"ジェルソミーナ","voiceFile":"gelsomina_0008.mp3","target":"message"}
+	「……まさか、アレックスたちが……」
+
+@@message{"faceFile":"","label":"カルロ","voiceFile":"carlo_0004.mp3","target":"message"}
+	「ああ……俺もアレックスも、敵が多い。
+	　しかも――味方のはずの、組の中にな。
+	　トスカニーニ親父の手下どもが、だいぶ苛立ってる」
+
+@@message{"label":"ジェルソミーナ","voiceFile":"gelsomina_0009.mp3","target":"message"}
+	「そんな……どうして？
+	　アレックスも兄さんも、トスカニーニ一家の幹部
+	　なのに、どうして同じ組の人から、そんな」
+
+@@message{"faceFile":"","label":"カルロ","voiceFile":"carlo_0005.mp3","target":"message"}
+	「……アレックスは急ぎすぎ、というか強引だからな。
+	　古い組織を、この街ごと新しくしようとして――
+	　ボスにすら睨まれちまっている」
+
+//;叔父貴＝おじき
+@@message{"faceFile":"","label":"カルロ","voiceFile":"carlo_0006.mp3","target":"message"}
+	「カヴァッリの叔父貴は味方してくれるが……
+	　ボスを怒らせちまっているのはまずい。
+	　なんとか、俺がとりなしてはいるが――」
+
+@@message{"faceFile":"","label":"カルロ","voiceFile":"carlo_0007.mp3","target":"message"}
+	「万が一、おまえの方に火の粉が飛ばないとも限らん。
+	　仕事先には、俺から言っておく。
+	　なるべく早く……そのちびを連れて――」
+
+@@message{"faceFile":"","label":"カルロ","voiceFile":"carlo_0008.mp3","target":"message"}
+	「そうだな――ブルックリンのおばさんのところなら、
+	　長旅もせずに済む。明日にでも発った方がいい。
+	　切符は用意しておくから、荷物をまとめておけ」
+
+@@message{"faceFile":"","label":"ジェルソミーナ","voiceFile":"gelsomina_0010.mp3","target":"message"}
+	「……で、でも。そんな急に――」
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@effectcommand{"command":"commandStop","id":"UC_BrightUpDown_flashback"}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+//
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"volume":0,"time":0}
+@@wait{"force":false,"time":2000}
+//;EVここまで▲▲▲

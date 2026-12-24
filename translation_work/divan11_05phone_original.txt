@@ -1,0 +1,240 @@
+//シーンID[ divan11_05phone ]
+
+@@sound{"volume":1,"file":"BGM_bad08.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:デイバン/ダウンタウン（昼）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_45_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;SE:走っている革靴の男
+@@se{"playCount":0,"ambient":true,"id":"mobStep1","volume":1,"file":"SE_Footstep_0026.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@message{"faceFile":"","label":"ベルナルドの部下２","voiceFile":"","target":"message"}
+	「はっ、ハア、ハ……！　ハア……！」
+
+@@message{"target":"message"}
+	その黒服の男は――
+	この地区にあって、そして安全な回線の公衆電話へと
+	走って……そして、周囲を警戒しながら、走る。
+
+@@soundfade{"time":1500,"volume":0,"target":"mobStep1"}
+	突然の襲撃、響く爆音と銃声に、市街と街路にいた
+	人々はみな逃げ散って、家の中に隠れてしまってい
+	た。その無人の路地を走って、その男は……
+
+@@message{"target":"message"}
+	ベルナルド配下の、ＣＲ：５のソルダート。
+	通信と偵察担当のその黒服の男は、目当ての公衆電話
+	にたどり着き、もう一度周囲を警戒してから。
+
+//;SE:受話器を上げてコイン投入　ダイヤル回し
+
+@@se{"playCount":0,"ambient":false,"id":"juwaki1","volume":1,"file":"SE_A6_14394.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"juwaki1"}
+	彼らの本部へと、電話をつなぐ。
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+//;SE:通話がつながる
+//;この場面のザネリは電話の向こう
+//43_fa_zanni_0_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0001_phone.mp3","target":"message"}
+	「――……本部だ。応答しろ」
+
+@@message{"faceFile":"","label":"ベルナルドの部下２","voiceFile":"","target":"message"}
+	「……エコー、エコー。
+	　こちらはスタッフ停車場、５番ブロックの電話！
+	　報告……！　ドッグ・グレイブの襲撃、発生！」
+
+//43_fa_zanni_0_0_2_2_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0002_phone.mp3","target":"message"}
+	「――なに？　スタッフ停車場、だって？」
+
+@@message{"faceFile":"","label":"ベルナルドの部下２","voiceFile":"","target":"message"}
+	「コーサ・ノストラの……ボンビエリ一家の物資が、
+	　トラックに積み替えていた酒がやられてる。
+	　……強奪じゃない、トラックごと燃やしちまってる」
+
+//43_fa_zanni_0_2_1_3_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0003_phone.mp3","target":"message"}
+	「カッツォ！
+	　こっちは連中の通話を傍受していない。
+	　まさか連中、ブリーフィング無しで始めたのか」
+
+@@message{"faceFile":"","label":"ベルナルドの部下２","voiceFile":"","target":"message"}
+	「それと、現場には……！　やつが――
+	　ショットガン・バクシーがいた！
+	　ドッグ・グレイブの幹部、本隊がいるかもしれん」
+
+//43_fa_zanni_0_2_0_3_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0004_phone.mp3","target":"message"}
+	「――わかった、すぐ隊長に報告する。
+	　おまえは、現場にとどまって偵察を続行。
+	　なにかあったら、すぐに報告を」
+
+//43_fa_zanni_0_1_1_3_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0005_phone.mp3","target":"message"}
+	「連中は襲撃のあと、連絡のために公衆電話を使う。
+	　今度こそ奴らの根城を押さえてやる」
+
+@@message{"faceFile":"","label":"ベルナルドの部下２","voiceFile":"","target":"message"}
+	「ただ、気になることが……」
+
+//43_fa_zanni_0_0_0_2_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0006_phone.mp3","target":"message"}
+	「――なんだ？」
+
+@@message{"faceFile":"","label":"ベルナルドの部下２","voiceFile":"","target":"message"}
+	「ショットガン・バクシーがいたのなら、現場には奴
+	　らのボス、ジャンカルロがいる可能性が大きい……
+	　はずなんだが……そっちは姿が見えない」
+
+@@message{"faceFile":"","label":"ベルナルドの部下２","voiceFile":"","target":"message"}
+	「やつは、別の襲撃を率いているのかもしれない。
+	　隊長に警戒を厳にするよう……」
+
+@@message{"target":"message"}
+	黒服の男がそこまで言ったとき――
+
+//;SE:ジャキ　鋼鉄の棒、こすれる　ジャンさんのタイヤレンチ
+@@se{"playCount":0,"ambient":false,"id":"kosureru1","volume":0.6,"file":"SE_Weapon_0022.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"","label":"ベルナルドの部下２","voiceFile":"","target":"message"}
+	「……っ！？　な……！」
+
+@@soundfade{"time":500,"volume":0,"target":"kosureru1"}
+	電話に向かっていた男の背後から――
+	ぬうっと、彼の視線を遮るようにして何かの棒が。
+	邪悪な錆び方と汚れ方をした、タイヤレバーが。
+
+@@message{"target":"message"}
+	その先端を毒蛇のように伸ばして、男の視線を塞ぐ。
+	ギクッとして、ベルナルドの部下が振り返った、そこ
+	には……
+
+//;ジャンさん登場
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2230.mp3","target":"message"}
+	「あとがつっかえてんだ、長電話はマナー違反だぜ」
+
+@@message{"faceFile":"","label":"ベルナルドの部下２","voiceFile":"","target":"message"}
+	「……！　き、きさ――」
+
+//;SE:殴り　けっこう痛い　ぶっ倒れる
+//;SE:受話器が転がってガシャン
+
+@@se{"playCount":0,"ambient":false,"id":"gon1","volume":1,"file":"SE_Weapon_0051.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+	俺は――
+	おそらく、ベルナルドのところに電話をかけて、こち
+	らの動きを報告していた野郎を、ぶん殴る。
+
+@@soundfade{"time":500,"volume":0,"target":"gon1"}
+@@se{"playCount":0,"ambient":false,"id":"taoreru1","volume":1,"file":"SE_Action_0021.mp3"}
+	タイヤレバーの握りでこめかみをぶん殴られて、その
+	男は黒メガネをふっ飛ばされ……
+	街路にぶっ倒れ、上等のスーツを台無しにする。
+
+@@soundfade{"time":500,"volume":0,"target":"taoreru1"}
+//;↓少し遠目の通話
+//43_fa_zanni_0_2_2_3_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0007_phone.mp3","target":"message"}
+	「――！？　おい、おい！？　どうした、おい！」
+
+@@message{"target":"message"}
+	……フン
+
+@@message{"target":"message"}
+	だらんとぶら下がった受話器から、報告を受けていた
+	男の声が響いてきていた。
+	――その声は……
+
+@@message{"target":"message"}
+	……ベルナルドの、それではなかった。
+	……俺は、ホッとしたような。
+	……ファックを吐きたいような、そんな気分で。
+
+@@message{"target":"message"}
+	受話器をひっつかんで、耳に当てた。
+
+//43_fa_zanni_0_2_1_3_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0008_phone.mp3","target":"message"}
+	「――なにがあった、おい？　アンジェロ！？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2231.mp3","target":"message"}
+	「よう。――どっかで聞いた声だなあ。
+	　……ああ、思い出した。
+	　ベルナルドのカバン持ちの、ザネリだなおまえ」
+
+//43_fa_zanni_0_2_2_3_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0009_phone.mp3","target":"message"}
+	「――な……！？　だ、誰だきさま……！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_5_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2232.mp3","target":"message"}
+	「ンだよ、おめーは俺の声覚えてねえのか。
+	　ガックシだよ。
+	　いっぺんタダで時計のベルト交換してやったのに」
+
+//43_fa_zanni_0_2_2_3_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0010_phone.mp3","target":"message"}
+	「――なん……だと……？
+	　……ッ！？　ま、まさか！　おまえ、ジャン……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2233.mp3","target":"message"}
+	「その様子だと、そこにはベルナルドはいねえな。
+	　――じゃあかわりに俺が教育してやる。
+	　おぼえとけ、ナード野郎」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2234.mp3","target":"message"}
+	「ベルナルドが言っていたっけ、ナァ。
+	　――真っ黒い穴を覗き込んでいるヤツは、な。
+	　その穴からも。じっと見られているもんだ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2235.mp3","target":"message"}
+	「このデイバンに安全な場所なんて、ねえからな」
+
+//43_fa_zanni_0_2_2_2_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0011_phone.mp3","target":"message"}
+	「――な……！　ま、ま……まて、まってくれ！
+	　本当にジャンカルロなのか？
+	　本当に……？　あ、あ！　その、隊長が！？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2236.mp3","target":"message"}
+	「……。ベルナルドに言っておけ。
+	　近いうちに――
+	　サシで、ハナシをさせてもらう、ってな」
+
+//43_fa_zanni_0_2_2_2_1_0.png
+@@message{"faceFile":"","label":"ザネリ","voiceFile":"zanni_0012_phone.mp3","target":"message"}
+	「――待ってくれ……！　あの！
+	　ジャンカルロ！　隊長はおまえに……」
+
+//;SE:受話器を置く
+
+@@se{"playCount":0,"ambient":false,"id":"juwaki2","volume":1,"file":"SE_A6_14396.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	俺は受話器を公衆電話に戻し――
+	気を失っている黒服、ベルナルドの部下が痛そうなう
+	めき声を上げているのを見てから。
+
+@@soundfade{"time":500,"volume":0,"target":"juwaki2"}
+	――さぁて。
+	ヴァルターに電話してやらねえとな。
+
+@@message{"target":"message"}
+	誰も見ているものがいない街路で、俺はニッと歯を
+	剥いて笑い――
+	そして、アパートが立ち並ぶ街路へと……走った。
+
+// →[divan11_06bernardo:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

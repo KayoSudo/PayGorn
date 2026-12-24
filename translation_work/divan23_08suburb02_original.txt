@@ -1,0 +1,163 @@
+//シーンID[ divan23_08suburb02 ]
+
+@@sound{"volume":1,"file":"BGM_bad17.mp3"}
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;演出SE　風の音、次第に小さく
+
+@@se{"playCount":0,"ambient":false,"id":"kaze1","volume":1,"file":"SE_A3_01003.mp3"}
+	……トラックが行ってしまうと。
+	びょうびょうと吹いていた吹雪が、何かの気まぐれを
+	起こしたように勢いを弱め……雪が、小粒になる。
+
+//;SE:雪の中歩くジャンさん
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_A4_06085.mp3"}
+	俺は、下手すると膝の下まで埋まる降ったばかりの雪
+	の中を――靴底からじわり伝わるアスファルト道路の
+	感触を頼りに……進む。
+
+@@message{"target":"message"}
+	その俺のあとを、ズボズボと大きな足音を立てながら
+	バクシーも雪を踏みしめ、進んで……
+	勢いを弱め、透明度を増した風、空気の中……
+
+@@message{"target":"message"}
+	ふと、俺は――
+
+@@soundfade{"time":1500,"volume":0,"target":"kaze1"}
+//;演出　足を止めるジャンさん
+
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+	雪の中で足を止め……
+	まばらな雪でかすむ道路の先を見、そして――
+	……ふと。
+
+//;SE:足踏み　振り返る
+
+@@se{"playCount":0,"ambient":false,"id":"GianStep2","volume":0.5,"file":"SE_A5_01007.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"GianStep2"}
+	何気なく、俺は振り返って。
+	……背中に置き去りにしてきた方向を、見る。
+	雪と寒波で、白くぼんやりとした……風景。
+
+@@message{"target":"message"}
+	すっかり凍りつき、スモッグと雪で灰色の山のように
+	見えている街を……デイバンを、見る。
+	いま、出てきたばかりなのに――
+
+//;背景:空（降雪）
+// ▼BG：画像コマンド
+@@image{"file":"BG50_01_06.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG03_28_01.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG50_01_06.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_Sepia","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+	……ひどく遠くに、見える街。デイバン。
+	……なんだろう。
+	……その、どうってことのない街を、俺は見……
+
+//;演出:デイバンの景色をいろいろと思い出風に
+//SepiaとSepia_REVには同一のマトリクスを書くこと
+//
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG03_03_01.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_Sepia","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG03_50_01.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_Sepia","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG50_01_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	……なんだろう。
+	……何か、忘れ物でもしてきたような。
+	……何か、言い忘れたことのあるような――
+
+//;背景:デイバン/町外れ（昼、降雪、積雪）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1891.mp3","target":"message"}
+	「どうしたよ。やっぱ、忘れもんでもしたのけ」
+
+@@message{"target":"message"}
+	……。
+	バクシーの野郎が、俺の腹の中を透かして見たような
+	タイミングで、言った。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2801.mp3","target":"message"}
+	「……そンなもん、ねえよ。……無え、よ。
+	　……ン――」
+
+//;演出SE　金属的な　キラーン
+
+@@se{"playCount":0,"ambient":false,"id":"kin1","volume":0.3,"file":"SE_DSSE0065.mp3"}
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"kin1"}
+	俺は、ふと。
+	ポケットの中にある、固くて小さな違和感に――
+	今さらのように気づいて、そこに手を突っ込む。
+
+@@se{"playCount":0,"ambient":false,"id":"goso1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"goso1"}
+	つかみ出した、それは。
+
+//;画像？　ＣＲ：５の印章
+@@message{"target":"message"}
+	……。ふん、こんなもん。
+	もってたなあ、そういやあ。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1892.mp3","target":"message"}
+	「うん？　ああ、あのオッサンの形見分けか。
+	　どうすんだ、それ。
+	　ロックウェルで初めてのお留守番してる……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1893.mp3","target":"message"}
+	「おやじのおみやげにでも、すんのけ？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2802.mp3","target":"message"}
+	「……くっだらねえ。
+	　マフィアだか、オメルタだか知らねえが。
+	　こんなチンケなもんに血道を上げやがって……」
+
+@@message{"target":"message"}
+	……手の中の、小さいくせにずっしりした、指輪。
+	そのきらめきを見ているうちに、俺は――
+	あの男の、ボス・アレッサンドロの有様を思い出し、
+
+@@message{"target":"message"}
+	……カッツォ。
+	あの野郎、面倒なシロモノを押し付けやがって。
+
+@@message{"target":"message"}
+	もう少しで、それを雪の野原に投げ捨てそうになる。
+	……だが。
+	その金と、黒い鋳鉄のちっぽけな指輪は。
+
+@@message{"target":"message"}
+	俺の手のひらの上で、何かの重しのように乗ったまま、
+	微動だにしていなかった。
+
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[divan23_08suburb03:＜(P_EnsureRing_01 == ON and P_EnsureRing_02 == OFF) or (P_EnsureRing_01 == OFF and P_EnsureRing_02 == ON)＞]
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[divan23_08suburb03_a:＜P_EnsureRing_01 == ON and P_EnsureRing_02 == ON＞]
+// →[divan23_08suburb03_b:＜P_EnsureRing_01 == OFF and P_EnsureRing_02 == OFF＞]
+@@sestop{}
+// END

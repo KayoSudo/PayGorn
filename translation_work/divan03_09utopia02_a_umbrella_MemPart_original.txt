@@ -1,0 +1,53 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽bad_ev052
+//;SE:ブウン　人間が投げられる
+@@se{"playCount":0,"ambient":false,"id":"hun4","volume":1,"file":"SE_Weapon_0025_low.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":100,"pattern":"knife_L_rev.png"}
+@@image{"file":"bad_ev052_divan03_09utopia02_a_umbrella.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":100,"pattern":"knife_L_rev.png"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@soundfade{"volume":0,"target":"hun4"}
+@@message{"target":"message"}
+	傘の柄が、ランドルフォの足首を引っ掛け、そして
+	襲いかかったときと同じ速さで、引かれ――
+
+@@message{"label":"ランドルフォ","voiceFile":"randy_0251.mp3","target":"message"}
+	「わ！？　わわ、なっ！」
+
+@@message{"target":"message"}
+	ランドルフォの身体は、ボウリングのピンのようにく
+	るんと回され……ヘソのあたりを軸にして、後ろに。
+	コンクリの床に、全体重の加速を乗せられた頭が……
+
+@@message{"target":"message"}
+	無防備な後頭部が、コンクリに叩きつけられる。
+	――その瞬間。
+
+//;SE:ボスッ　人間を抱きとめる
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

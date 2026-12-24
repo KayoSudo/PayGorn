@@ -1,0 +1,339 @@
+//シーンID[ rockwell05_04canal01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;ロックウェルにて　ジャンとイーサンの殴り合い
+//;前のシーンからの続きになります
+//;最初は黒画面から
+//;画面演出　暗転から水の演出
+//;SE:ゴボゴボ　バシャ（浮かび上がる）
+//;演出　水面、明るく
+@@se{"playCount":0,"ambient":false,"id":"suichu","volume":0,"file":"SE_A5_10324.mp3"}
+@@soundfade{"time":2000,"volume":0.7,"target":"suichu"}
+@@image{"file":"water_surface.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1000}
+//message{"label":"ジャン","voiceFile":"gian_1099.mp3","target":"message"}
+//「……！　ぶっ、ゲホ……！！」
+
+@@message{"target":"message"}
+	…Чёрт, больно…!! Всё тело болит —
+	горло, нос, лёгкие… Голова болит…
+
+@@message{"target":"message"}
+	В горле, желудке, лёгких — везде
+	забилась вода. …Дышать нельзя. Каждый
+	раз, когда двигаю рот, туда вода
+
+@@message{"target":"message"}
+	вталкивается —
+
+//;SE:ゴボゴボ　水の音
+
+@@message{"target":"message"}
+	…Я тону в воде… …Почему я в такой
+	воде… …Так и потону —
+
+@@soundfade{"volume":0,"target":"suichu"}
+@@se{"playCount":0,"ambient":false,"id":"waterout","volume":1,"file":"SE_A5_10322.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni01_center.png"}
+//;SE:ザバー　水から持ち上げられる
+@@message{"label":"Итан","voiceFile":"ethan_0146.mp3","target":"message"}
+	«…! Ку… ну-у… тц!!»
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"AMB_Canal01","volume":0,"file":"SE_Ambient_0059.mp3"}
+@@soundfade{"time":1500,"volume":0.1,"target":"AMB_Canal01"}
+@@message{"target":"message"}
+	…Чёрт! Больно…!! Тело во что-то
+	бетонное ударилось, что…? Кто меня
+	тянет…?
+
+@@message{"label":"Джан","voiceFile":"gian_1100.mp3","target":"message"}
+	«Гуха…! Гехо, ге-э-э…!!»
+
+@@message{"target":"message"}
+	Я, с ге-э-э выплёвывая воду, — …В
+	горло, в лёгкие входит жгущий будто
+	воздух. Меня текущими кислородом и
+
+@@message{"target":"message"}
+	кровотоком по голове ударило.
+
+//;背景:ロックウェル/運河付近（昼、GD本部火災）
+
+@@soundfade{"volume":0,"target":"waterout"}
+@@image{"file":"BG02_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf04_cylindrical01_vrt.png"}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	…Меня вытащили на бетон у канала, где
+	течёт тёплая вода… и там я
+	расслабился.
+
+@@message{"target":"message"}
+	Нос и горло и грудь болит… Каждый раз,
+	как дышу, кашляю. Каждый раз
+	выплёвываю воду. И так… едва вспомнил
+
+@@message{"target":"message"}
+	—
+
+@@message{"target":"message"}
+	…Так что ли, в канале… …Бакши, а —
+
+@@message{"target":"message"}
+	…Ещё тело хорошо не движется. …Я как
+	на эту береговую стену поднялся?
+	…Двинул шею — в тот мой взор.
+
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__rockwell05_04canal01_A_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG02_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"01_fa_gian_bad1_1_8_4_3_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1101.mp3","target":"message"}
+	«Гехо, га…! Гахах…! …Ты тоже… гехо! …Жив был. Здание GD то и
+	мол —»
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"Итан","voiceFile":"ethan_0148.mp3","target":"message"}
+	«…………»
+
+//;SE:離れた場所の火災
+
+@@se{"playCount":0,"ambient":false,"id":"fire","volume":0.2,"file":"SE_Ambient_0026.mp3"}
+	…Вдали пламя, гудя, закручивалось
+	вспять, и был слышен звук, будто бетон
+	и арматура и оставшееся горючее
+
+@@message{"target":"message"}
+	скрипят и пригорают.
+
+@@message{"target":"message"}
+	Когда смотрю в ту сторону — …Видно,
+	далеко унесло течением. …Тот пожар
+	выглядит ужасно далёким…
+
+@@message{"target":"message"}
+	Тот четырёхэтажный халтурный дом —
+	огонь до крыши дошёл. Признака прихода
+	пожарных даже нет… Пламя разбило все
+
+@@message{"target":"message"}
+	окна, бетон лизало.
+
+@@message{"target":"message"}
+	Временами внутри здания что-то
+	взрывалось… Вокруг, в зданиях, где ещё
+	остались жильцы, люди из канала
+
+@@message{"target":"message"}
+	насосом поднимали воду и сыпали.
+
+@@soundfade{"time":1000,"volume":0,"target":"fire"}
+@@message{"faceFile":"01_fa_gian_bad1_1_3_3_3_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1102.mp3","target":"message"}
+	«… Хах, GD уничтожено, что ли — …! Так, Бакши, а…!?»
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","label":"Итан","voiceFile":"ethan_0149.mp3","target":"message"}
+	«Он если, сразу вернётся. — А-а»
+
+@@screeneffect{"y":5,"type":"shake2small","time":250,"x":5}
+	Голосу Итана к, я, на несколько
+	дыханий позже… Силы покидают меня
+	так, что тело дёрнулось. …Почему я
+
+@@message{"target":"message"}
+	такое облегчение чувствую?
+
+@@message{"target":"message"}
+	Там — водой ботинки габугабу гремя
+	Бакши со стороны пожара пешком
+	пришёл.
+
+//;SE:バクシー　水っぽい足音
+@@se{"playCount":0,"ambient":false,"id":"step","volume":1,"file":"SE_Footstep_0056.mp3"}
+@@image{"file":"02_st_baxy_rockwell.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_3_5_6_4_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0724.mp3","target":"message"}
+	«А-а. Воды напился-а — полгода стоит напился-а»
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_8_1_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0725.mp3","target":"message"}
+	«— О-о-у. Дыхание вернулось что ли, всё же крепкий а-а. Так,
+	Майти☆Джан имя давай назовём»
+
+@@message{"target":"message"}
+	…Глупость.
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_5_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0726.mp3","target":"message"}
+	«Н-мо-о. Игнорить холодно ты а-а, эй. Я зря лягушку изображал
+	йо. Уроненное тобой это поднял пришёл, а-а»
+
+@@soundfade{"volume":0,"target":"step"}
+//;SE:コンクリの上に置く　ルガー、タイヤレバー
+
+@@se{"playCount":0,"ambient":false,"id":"oku","volume":1,"file":"SE_Misc_0021.mp3"}
+@@wait{"force":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"oku2","volume":1,"file":"SE_Misc_0017.mp3"}
+@@soundfade{"volume":0,"target":"oku"}
+@@soundfade{"volume":0,"target":"oku2"}
+	…? А…
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0727.mp3","target":"message"}
+	«Ты, когда в канале упал, это оба уронил ведь йо. Подумав
+	жалко, поднял тебе дал ведь»
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_1_3_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1103.mp3","target":"message"}
+	«…Лишняя забота, ведь… Cazzo, чёрт»
+
+@@message{"target":"message"}
+	Чёрт… Упавший в канал и вытащенный
+	бродячий пёс — тот самый вид мой перед
+	собой.
+
+@@message{"target":"message"}
+	Бакши парень, смеясь тем рептилии
+	будто ртом, тонтон прыгая, пока воды
+	из уха не вытряхивая. …Приятно будто
+
+@@message{"target":"message"}
+	говорит.
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_0_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0728.mp3","target":"message"}
+	«Тот ствол, старика самая любимая вещь ведь. Тот раритет вдруг
+	потеряешь если, а… Старик на том свете плачет ведь»
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_11_1_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0729.mp3","target":"message"}
+	«А жив есть»
+
+@@message{"faceFile":"01_fa_gian_bad1_1_2_5_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1104.mp3","target":"message"}
+	«Придурок…»
+
+@@image{"file":"BG02_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Я, вместе с капающей с тела водой,
+	босо-ри выплюнул. И так… ни тело
+	двинуть, ни лицо поднять не могу.
+
+@@message{"target":"message"}
+	…Я жив, оказывается — …Опять выжил,
+	столько беспредела натворив — …Я
+	умирать собирался, что ли —
+
+@@message{"target":"message"}
+	…Я — что здесь делаю…………
+
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_1_1_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0730.mp3","target":"message"}
+	«Тот ствол потом разберём — маслом смазать надо а-а. —
+	Шиккаси, ну. Твоя удача настоящий будто а-а, а?»
+
+//;マックスは忘れられ
+@@message{"faceFile":"02_fa_baxy_bad2_3_9_7_1_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0731.mp3","target":"message"}
+	«Удача, Джанкарло, эй? В конце концов, здесь никто не умер
+	ведь? Потрясающе»
+
+@@message{"faceFile":"01_fa_gian_bad1_1_3_0_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1105.mp3","target":"message"}
+	«Что удача, чёрт… Fanculo! В таком дерьмовом месте, в таком
+	виде йо. …Выжив, чем стану… тц!?»
+
+//▽通しプレイ中のフラグ
+@@params{"randomFlg":false,"parameter":{"StandardPlay":"=1"},"global":false}
+//△
+
+////▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼▼
+@@call{"clearAfter":false,"id":"__rockwell05_04canal01_B_MemPart"}
+////▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
+
+//------------------
+@@image{"file":"BG02_11_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"hu","volume":1,"file":"SE_LF_0014.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	…Внезапно. Из державшей меня большой
+	руки сила фух вышла. Моё тело на
+	грязный бетон роняется.
+
+@@soundfade{"volume":0,"target":"hu"}
+@@message{"faceFile":"01_fa_gian_bad1_1_4_3_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1110.mp3","target":"message"}
+	«Гехо, гаха…! Ты, этот дед…»
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_2.png","label":"Итан","voiceFile":"ethan_0154.mp3","target":"message"}
+	«Неужели ты… собирался умереть что ли!»
+
+@@message{"faceFile":"01_fa_gian_bad1_1_6_0_3_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1111.mp3","target":"message"}
+	«Хах, ха-ха…! Тогда что с того йо? — Всё равно у меня… уже
+	места, куда вернуться, и места, куда идти, и товарищей нет!»
+
+@@message{"faceFile":"01_fa_gian_bad1_1_6_2_3_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1112.mp3","target":"message"}
+	«Такой я — если умру, что с того? Бродячий пёс один умер даже…
+	Всё равно никто! И внимания не обратит ведь…!»
+
+@@message{"faceFile":"12_fa_ethan_0_2_0_2.png","label":"Итан","voiceFile":"ethan_0155.mp3","target":"message"}
+	«…………! Ты…»
+
+@@message{"target":"message"}
+	…Чёрт, чёрт побери…! …Что я говорю…?
+	…Этим от обиженного ребёнка не
+	отличаюсь…
+
+@@message{"target":"message"}
+	Но такие позорные слова не
+	останавливались. Не останавливал их.
+	…Перед этим молчаливым мужчиной —
+
+@@message{"target":"message"}
+	То, что сам молчу, я не выдерживал.
+
+@@message{"faceFile":"01_fa_gian_bad1_1_4_0_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_1113.mp3","target":"message"}
+	«Что йо, Stronzo, этот чёртов дед? Что-то сказать хотел даже
+	есть —»
+
+@@message{"target":"message"}
+	Когда я там до выплюнул, было. —
+	Внезапно.
+
+//;SE:殴られる　ビンタ系　重い
+//;流用:殴られる声
+//;SE:倒れる　コンクリの上
+@@se{"playCount":0,"ambient":false,"id":"binta2","volume":1,"file":"SE_Action_0010.mp3"}
+@@colorflush{"color":4110417919,"time":15,"postTime":15,"preTime":15}
+@@image{"file":"BG02_11_01 _bokeh8px.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"down","volume":1,"file":"SE_Action_0021.mp3"}
+@@message{"faceFile":"01_fa_gian_bad1_1_8_4_1_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_dmg_0007.mp3","target":"message"}
+	«Гуа…»
+
+@@soundfade{"volume":0,"target":"binta2"}
+@@soundfade{"volume":0,"target":"down"}
+@@message{"target":"message"}
+	— Сначала я не понял, что произошло.
+	Внезапно я свалился на бетон… голова
+	кружится… и.
+
+@@message{"target":"message"}
+	Запоздало боль пришла. …Я — был побит
+	Итаном, пощёчину получил…
+
+@@sestop{"id":"suichu"}
+@@sestop{"id":"waterout"}
+@@sestop{"id":"fire"}
+@@sestop{"id":"step"}
+@@sestop{"id":"oku"}
+@@sestop{"id":"oku2"}
+@@sestop{"id":"hu"}
+@@sestop{"id":"binta2"}
+@@sestop{"id":"down"}
+// →[rockwell05_04canal02:]
+// END

@@ -1,0 +1,73 @@
+//シーンID[ divan11_13church01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_09.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;背景:デイバン/ダウンタウン/教会/外観（夜）
+//;演出SE　カラスたちの群れ　少し気味悪く
+
+@@se{"playCount":0,"ambient":false,"id":"crow1","volume":0.3,"file":"SE_A5_11345.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"AMB_crow","volume":0,"file":"SE_S202-24.mp3"}
+@@soundfade{"time":1000,"volume":0.25,"target":"AMB_crow"}
+@@image{"file":"BG03_46_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+@@message{"target":"message"}
+	ダウンタウンの一角にある教会。
+	孤児院を併設した聖リタ修道院は、水の底のような
+	夜闇の中で静かにたたずみ……
+
+@@se{"playCount":3,"ambient":false,"id":"hane1","volume":0.5,"file":"SE_RBSE_0252.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"crow1"}
+@@message{"target":"message"}
+	……だが。その教会の尖塔、黒々とした木立の上空
+	では夜闇の中に溶け込んだカラスの群れが飛び交い、
+	鳴き続けていた。
+
+@@message{"faceFile":"11_fa_max_bad1_0_0_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0292.mp3","target":"message"}
+	「……ンだ、ありゃあ。
+	　夜中だっていうのに、ぎゃあぎゃあとよう。
+	　トリは夜飛べねんじゃなかったのかよ」
+
+@@soundfade{"time":1000,"volume":0,"target":"hane1"}
+	教会から少し離れた場所、道路の路肩に停まっていた
+	トラック、その運転席でマックスが忌々しそうに吐き
+	捨て、腕時計を見る。
+
+@@message{"target":"message"}
+	……まだ夜の９時前。
+	マックスは、ここまで乗せてきたジャンカルロが
+	戻って来るのを運転席で待ちながら――
+
+@@message{"target":"message"}
+	それでも、教会の周囲に警戒の目を走らせる。
+	いまのところ……異常は、ない。
+	たまに行き交う車、人々の姿以外は動くものもない。
+
+@@message{"target":"message"}
+	彼がジャンを乗せてきたときから、ずっと路肩に
+	停められている数台のフォード以外は、路上には
+	影を落とすものもない。
+
+@@message{"target":"message"}
+	いつもどおりの送迎、だった。
+	……いつもなら５分もたたずにジャンは戻る。
+	……何かの詰まった袋を持って、ジャンは戻るはず。
+
+@@message{"target":"message"}
+	……だが、この夜は――
+	ジャンが教会に入っていってから、もう１０分以上が
+	経っていた。
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+//ラグ名刺チャンスON
+@@if{"query":[{"value":1,"name":"Flag_P_RagGian","exp":"=="}],"type":"or"}
+@@soundfade{"time":1000,"volume":0,"target":"AMB_crow"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+// シーン移動や選択肢は別途フロー管理ファイルに記述します。
+// →[divan11_13church03:＜P_RagGian == ON＞]
+// →[divan11_13church02:＜P_RagGian == OFF＞]
+// END

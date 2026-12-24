@@ -1,0 +1,217 @@
+//シーンID[ as01_bernardo_017 ]
+@@layervisible{"visible":false,"id":"message"}
+@@sound{"volume":1,"file":"BGM_gt18.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":750}
+//;連絡室
+//;ＳＥ　扉バタンと開く
+//;ＳＥ　電話のベルの錯綜
+@@se{"playCount":0,"ambient":false,"id":"Phone_Bell1","volume":0,"file":"SE_Electric_0013.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"Phone_Bell1"}
+@@image{"file":"BG10_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"Door_Close1","volume":1,"file":"SE_ld1_00354.mp3"}
+	Войдя в комнату связи —
+
+@@se{"playCount":0,"ambient":false,"id":"Phone_Bell2","volume":0.5,"file":"SE_Electric_0014.mp3"}
+@@soundfade{"time":250,"volume":0,"target":"Door_Close1"}
+@@message{"target":"message"}
+	За секунды понял: звонков больше, чем в
+	пиковый вечер.
+
+@@message{"target":"message"}
+	Солдаты метались, спрашивая указаний у
+	Бернардо.
+
+@@soundfade{"time":1500,"volume":0,"target":"Phone_Bell1"}
+@@soundfade{"time":1000,"volume":0,"target":"Phone_Bell2"}
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_0_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0528.mp3","target":"message"}
+	«Что это…? Отложите это — следующее.»
+
+@@message{"faceFile":"03_fa_bernardo_3_1_1_0_6_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0529.mp3","target":"message"}
+	«…Что, не слышу? Свяжитесь. …Держите их в ожидании.»
+
+@@message{"target":"message"}
+	Обычно Бернардо так не говорит. По этим
+	не свойственным ему словам я понял: дела
+	идут плохо.
+
+//;途中でジャンに気付く
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_6_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0530.mp3","target":"message"}
+	«…Все спешите: всю информацию до приезда Эрнесто. …Джан?»
+
+@@soundfade{"volume":0,"time":1000}
+	Бернардо замер, увидев меня. На усталых
+	щеках мелькнул цвет.
+
+@@message{"faceFile":"01_fa_gian_1_1_10_5_3_0_0.png","label":"Джан","voiceFile":"gian_2998.mp3","target":"message"}
+	«— Узнал от Ивана: Эрнесто едет сюда из Чикаго. …Давай спокойно,
+	дорогой.»
+
+//;↓後半、部下への指示
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_0_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0531.mp3","target":"message"}
+	«…Прости, вздохну. Спасибо, что пришёл. — А, это — третьим!»
+
+@@message{"target":"message"}
+	Солдаты тоже, похоже, растеряны от
+	чрезвычайной ситуации.
+
+@@message{"faceFile":"01_fa_gian_2_1_12_0_6_0_0.png","label":"Джан","voiceFile":"gian_2999.mp3","target":"message"}
+	«Ну, я ничем не помогу — но новое что-то?»
+
+@@sound{"volume":0,"file":"BGM_03.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@message{"faceFile":"03_fa_bernardo_4_1_1_2_3_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0532.mp3","target":"message"}
+	«Фу… Эрнесто занял вагон экспресса и везёт гору солдат.»
+
+@@message{"faceFile":"03_fa_bernardo_4_1_3_4_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0533.mp3","target":"message"}
+	«Прибудет до полудня. А советник Алессандро, с которым не удаётся
+	связаться, всё ещё неизвестно где… В отель, где остановился, не
+	вернулся.»
+
+@@message{"faceFile":"01_fa_gian_3_1_4_0_1_0_0.png","label":"Джан","voiceFile":"gian_3000.mp3","target":"message"}
+	«Может, старика уложили? Нет — того гориллу не убить…»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_2_0_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0534.mp3","target":"message"}
+	«Но даже если он предаётся гуляниям… человек он не тот, чтобы
+	пропускать регулярную связь. Что-то случилось — это точно —»
+
+@@message{"target":"message"}
+	Пока мы говорили, подчинённые
+	подсовывали листки, Бернардо быстро
+	помечал и возвращал.
+
+@@message{"target":"message"}
+	Иногда он кратко сообщал новое.
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_1_1_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0535.mp3","target":"message"}
+	«От полиции: „Вмешиваться не будем, но если продолжится…“»
+
+@@message{"faceFile":"01_fa_gian_2_1_10_0_2_0_0.png","label":"Джан","voiceFile":"gian_3001.mp3","target":"message"}
+	«Если продолжится — что они?»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_2_2_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0536.mp3","target":"message"}
+	«…Обычное запугивание пополам с вымогательством. Перед
+	полуднем навещу их с визитом.»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_0_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0537.mp3","target":"message"}
+	«Спасибо, с тобой рядом я успокаиваюсь. …Из города — горы
+	докладов: чикагцы, мол, творят что хотят.»
+
+@@message{"faceFile":"01_fa_gian_4_1_0_0_2_0_0_0.png","label":"Джан","voiceFile":"gian_3002.mp3","target":"message"}
+	«Ивану уже велел выведать все логова чикагцев.»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_1_1_7_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0538.mp3","target":"message"}
+	«Принято, спасибо. И от мирных торговцев…»
+
+@@message{"target":"message"}
+	Бернардо вздохнул.
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_2_2_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0539.mp3","target":"message"}
+	«Несколько обращений — правда ли слух, что CR:5 уходит под зонтик
+	Чикаго?»
+
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_3_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0540.mp3","target":"message"}
+	«Думаю, этот грязный слух распустили чикагские мелкотня. Но если
+	он идёт от членов правления — повесить бы их за это.»
+
+@@message{"faceFile":"01_fa_gian_2_1_10_0_2_0_0.png","label":"Джан","voiceFile":"gian_3003.mp3","target":"message"}
+	«…Плохо дело.»
+
+@@message{"target":"message"}
+	Вырвалось у меня — и я глубже,
+	по-настоящему осознал это.
+
+@@message{"faceFile":"01_fa_gian_1_1_4_2_4_1_0.png","label":"Джан","voiceFile":"gian_3004.mp3","target":"message"}
+	«…Плохо дело. В отличие от случая с GD, то, что нельзя атаковать, —
+	вот как это муторно…»
+
+@@message{"target":"message"}
+	За окном всё светлее — солнце встаёт.
+
+@@message{"target":"message"}
+	Поезд с толстой лягушкой на борту с
+	каждой минутой приближался к Дайвану.
+
+@@message{"faceFile":"03_fa_bernardo_2_1_2_2_2_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0541.mp3","target":"message"}
+	«Фха-ха — взорвать бы поезд с этим толстым — полегчало бы, верно
+	—»
+
+@@message{"target":"message"}
+	На мгновение я всерьёз подумал — и в
+	последний момент вспомнил: полная война
+	с остальным Чикаго.
+
+@@message{"faceFile":"03_fa_bernardo_3_1_3_0_5_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0542.mp3","target":"message"}
+	«Ну — взорвать не можем, значит, готовим приём.»
+
+@@message{"faceFile":"01_fa_gian_4_1_2_0_0_0_0_0.png","label":"Джан","voiceFile":"gian_3005.mp3","target":"message"}
+	«Какие планы?»
+
+@@message{"faceFile":"03_fa_bernardo_3_1_7_0_3_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0543.mp3","target":"message"}
+	«Сразу выходить тебе, Джан, не дело. Попрошу советника Кавалли и
+	Лукино встретить его. А дальше — поведу их в отель, чтобы
+	выслушать.»
+
+@@message{"faceFile":"03_fa_bernardo_3_1_1_0_3_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0544.mp3","target":"message"}
+	«— Сейчас к полиции: оберут. Потом — совет, членов правления
+	созовут.»
+
+@@message{"faceFile":"03_fa_bernardo_3_1_3_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0545.mp3","target":"message"}
+	«Джан, жди в штабе. С Эрнесто увидишься на вечерней вечеринке.»
+
+@@message{"faceFile":"01_fa_gian_2_1_12_0_6_0_0.png","label":"Джан","voiceFile":"gian_3006.mp3","target":"message"}
+	«Понял. Штаб — на мне. Сводку — ты меня учил, так что.»
+
+@@message{"target":"message"}
+	Бернардо спешно отдал приказы и
+	готовился к выходу. Двое охраны подошли
+	за спину.
+
+@@message{"faceFile":"03_fa_bernardo_1_1_1_0_0.png","label":"Бернардо","voiceFile":"bernardo_0546.mp3","target":"message"}
+	«— Вы внизу приготовьте машину. Мы сразу едем.»
+
+@@se{"playCount":0,"ambient":true,"id":"BeStep1","volume":0.7,"file":"SE_Footstep_0023.mp3"}
+@@message{"target":"message"}
+	Сказав так солдатам, Бернардо улыбнулся
+	мне… и медленно зашагал к лифтовому
+	холлу.
+
+@@soundfade{"volume":0,"time":1500}
+@@message{"faceFile":"03_fa_bernardo_3_1_1_0_0_0_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0547.mp3","target":"message"}
+	………………
+
+@@soundfade{"time":1500,"volume":0,"target":"BeStep1"}
+@@message{"target":"message"}
+	Мельком брошенный взгляд Бернардо, его
+	атмосфера — тревога? Нет, скорее это
+	Бернардо капризничает… Я заметил что-то,
+
+@@message{"target":"message"}
+	направленное на меня.
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":0.8,"file":"SE_A4_04054.mp3"}
+	Я пошёл за Бернардо —
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG10_12_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@message{"faceFile":"01_fa_gian_2_1_3_4_6_0_0.png","label":"Джан","voiceFile":"gian_3007.mp3","target":"message"}
+	«— Что такое?»
+
+@@sestop{"id":"BeStep1"}
+@@sestop{"id":"GianStep1"}
+@@message{"faceFile":"03_fa_bernardo_2_1_0_0_1_0_0_0.png","label":"Бернардо","voiceFile":"bernardo_0548.mp3","target":"message"}
+	«…М-м, …»
+
+@@message{"target":"message"}
+	Мы вдвоём вошли в лифт.
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical03_hrz.png"}
+// →[as01_bernardo_018:]
+@@sestop{}
+// END

@@ -1,0 +1,179 @@
+//シーンID[ divan20_05utopia06 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+//;背景:デイバン/ロックフォート港/倉庫街（夕、暗）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//;SE:泥道を歩くゆっくりジュリオ
+
+@@se{"playCount":0,"ambient":true,"id":"GiuStep1","volume":1,"file":"SE_S181-36.mp3"}
+@@message{"target":"message"}
+	ジュリオが、仕留め損ねた男たちを追って――
+	倉庫と倉庫の隙間の、細い泥道を踏んで、進む。
+
+@@soundfade{"time":1500,"volume":0,"target":"GiuStep1"}
+	ジュリオの目に映る泥の揺らぎは、さっきここを何人
+	もの男たちが通ったと……見て取っていた。
+	それを追い、進むジュリオの前方で……
+
+//;SE:トラックのエンジンかかる　ヘッドライト
+@@se{"playCount":0,"ambient":false,"id":"engine1","volume":0.6,"file":"SE_Vehicle_0002.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf05_circle01.png"}
+@@message{"faceFile":"05_fa_giulio_bad1_0_0_0_1_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0254.mp3","target":"message"}
+	「……ン…………」
+
+@@image{"file":"BG03_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	突然、車のエンジンが唸りを上げた。
+	暗闇を裂くビームのようなヘッドライトの閃光がジュ
+	リオの目を刺し――その足に、力を込めさせる。
+
+@@soundfade{"time":1500,"volume":0,"target":"engine1"}
+	そのトラックは――
+	ジュリオの進むその泥道、倉庫の隙間の幅に無理やり
+	入り込んで、道を車体で塞いでいた。
+
+@@se{"playCount":0,"ambient":false,"id":"oriru1","volume":1,"file":"SE_LF_0013.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"oriru1"}
+	そのトラックの運転席、半開きのドアからマックスの
+	身体が器用に滑り落ち――
+
+@@se{"playCount":0,"ambient":false,"id":"kasoku1","volume":0.4,"file":"SE_Vehicle_0028.mp3"}
+@@colorflush{"color":-204682036,"time":50,"postTime":250,"preTime":100}
+@@message{"target":"message"}
+	無人となったはずのトラックが、けたたましい排気音
+	を吠え上げる。
+
+@@sound{"volume":1,"file":"BGM_bad18.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"kasoku1"}
+@@message{"faceFile":"11_fa_max_bad1_0_6_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0371.mp3","target":"message"}
+	「かかったな！　アホが！」
+
+@@message{"target":"message"}
+	トラックのアクセルには、重しのレンガが載せられ――
+	２速に入れられていたトラックは、吹け上がるエンジ
+	ンの勢いを乗せて、加速……
+
+@@se{"playCount":0,"ambient":false,"id":"engine2","volume":1,"file":"SE_Vehicle_0029.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG03_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+	泥道を塞ぎながら、ジュリオをヘッドライトで捉え、
+	突進してゆく。
+	逃げ場のないジュリオは、その突進の前で――
+
+@@image{"file":"BG03_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical01.png"}
+	……スウッと、身を低くした。
+
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@soundfade{"time":1000,"volume":0,"target":"engine2"}
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0372.mp3","target":"message"}
+	「こいつで……終わりだあああ！」
+
+//;SE:マシンガン一斉射
+
+@@se{"playCount":0,"ambient":false,"id":"MachineGun1","volume":0.35,"file":"SE_Weapon_0002.mp3"}
+@@colorflush{"color":-150994945,"time":50,"postTime":100,"preTime":100}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+	マックスは突進するトラックの荷台、ガソリン缶を
+	満載し、点火された発煙筒の渦巻く尾にめがけて、
+	マシンガンを全弾、ぶちまける。
+
+@@message{"target":"message"}
+	放たれた弾丸はトラックの車体と、積み込まれていた
+	ガソリン缶に殺到し――
+
+@@soundfade{"time":500,"volume":0,"target":"MachineGun1"}
+//;SE:ガソリン爆発　火に包まれるトラック
+
+@@se{"playCount":0,"ambient":false,"id":"bomb1","volume":1,"file":"SE_RBSE_0207.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"beamcanon.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@se{"playCount":0,"ambient":false,"id":"fire1","volume":0.6,"file":"SE_Ambient_0026.mp3"}
+@@image{"file":"BG03_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@soundfade{"time":1500,"volume":0,"target":"bomb1"}
+	ガソリンの爆炎が、トラックとその裏道を飲み込んだ。
+	赤黒く膨れあがった爆煙を乗せ、まき散らしながらト
+	ラックは突進し……そのまま、路地の向こう、
+
+@@message{"target":"message"}
+	別の倉庫の壁にぶち当たって、自らの燃料にも引火し
+	爆炎を高く、吹き上げ……停まった。
+	炎と黒煙が、闇の中を焦がして暴れ狂う中――
+
+@@soundfade{"time":1500,"volume":0,"target":"fire1"}
+@@message{"faceFile":"11_fa_max_bad1_0_6_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0373.mp3","target":"message"}
+	「……やったか？」
+
+@@message{"target":"message"}
+	マックスが、その炎に目をしかめた――そこに。
+
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0374.mp3","target":"message"}
+	「……ん？」
+
+@@message{"target":"message"}
+	……さっきは、無かったものが。
+	倉庫の壁に……一閃して切り抜いたような、穴が。
+	炎が荒れ狂うそこに、あいていた穴から……
+
+//;SE:空中での風切り
+
+@@se{"playCount":0,"ambient":false,"id":"hyu1","volume":1,"file":"SE_A1_07140.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"moonmask_inv.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"moonmask_inv.png"}
+@@soundfade{"time":500,"volume":0,"target":"hyu1"}
+@@image{"file":"BG50_01_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+	その闇よりも黒い影が、現れ、飛んだ。
+	それは人間の形をして――
+	驚愕に見開かれたマックスの目に、飛び込み……。
+
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_2_0_0.png","label":"マックス","voiceFile":"max_0375.mp3","target":"message"}
+	「な……なにぃいいい！？」
+
+@@message{"target":"message"}
+	爆炎を飛び越えたジュリオは――
+	その足で、
+
+//;SE:キック　というか踏んづけ　鼻と首がゴキッ
+@@se{"playCount":0,"ambient":false,"id":"kick1","volume":0.65,"file":"SE_Action_0007.mp3"}
+@@colorflush{"color":-117440513,"time":50,"postTime":150,"preTime":100}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@soundfade{"time":1000,"volume":0,"target":"kick1"}
+@@soundfade{"volume":0,"time":250}
+@@message{"faceFile":"11_fa_max_bad1_0_5_0_0_0_2_0_0.png","label":"マックス","voiceFile":"max_0376.mp3","target":"message"}
+	「ぶギャ！」
+
+@@image{"file":"BG03_09_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"taoreru1","volume":1,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@soundfade{"time":1000,"volume":0,"target":"taoreru1"}
+	マックスを、恐怖と驚愕に見開かれていたその顔を足
+	場にして、踏んづけ――泥の中に倒し。
+	そのまま、次の１０ヤードを飛び、消え去った。
+
+//;SE:泥道に倒れるマックス
+// →[divan20_06rockfort01:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

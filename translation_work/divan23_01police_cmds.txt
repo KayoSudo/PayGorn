@@ -1,0 +1,63 @@
+//シーンID[ divan23_01police ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;最初は黒画面から
+//;SEと音楽から　～クリスマスのジングルベル
+//;曲は可能なら、クラシックベースのパレード曲など
+//;演出　黒画面に降っている雪から
+//;背景:デイバン/中心街（朝、降雪、積雪）
+
+@@image{"y":-14,"file":"BG03_19_03.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+@@sound{"file":"BGM_bad14.mp3","volume":1}
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+//;SE:渋滞クラクション　警官のホイッスル
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Vehicle_0005.mp3","id":"Klaxon"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@soundfade{"volume":0,"target":"Klaxon","time":500}
+@@message{"faceFile":"","target":"message","label":"警官１","voiceFile":""}
+
+@@message{"faceFile":"","target":"message","label":"警官２","voiceFile":""}
+
+@@message{"faceFile":"24_fa_streiff_0_2_1_1_0_0.png","target":"message","label":"ストレイフ","voiceFile":"streiff_0022.mp3"}
+
+@@message{"target":"message","label":"警官２"}
+
+@@message{"faceFile":"24_fa_streiff_0_1_0_1_0_0.png","target":"message","label":"ストレイフ","voiceFile":"streiff_0023.mp3"}
+
+@@message{"faceFile":"","target":"message","label":"警官１","voiceFile":""}
+
+@@message{"faceFile":"24_fa_streiff_0_0_2_1_0_0.png","target":"message","label":"ストレイフ","voiceFile":"streiff_0024.mp3"}
+
+@@message{"faceFile":"24_fa_streiff_0_0_1_1_0_0.png","target":"message","label":"ストレイフ","voiceFile":"streiff_0025.mp3"}
+
+@@message{"faceFile":"","target":"message","label":"警官１","voiceFile":""}
+
+@@message{"faceFile":"","target":"message","label":"警官２","voiceFile":""}
+
+//;↓裏ではＣＲ：５と連絡とり合ってる人
+@@message{"faceFile":"24_fa_streiff_0_0_2_1_0_0.png","target":"message","label":"ストレイフ","voiceFile":"streiff_0026.mp3"}
+
+@@message{"faceFile":"24_fa_streiff_0_2_1_1_0_0.png","target":"message","label":"ストレイフ","voiceFile":"streiff_0027.mp3"}
+
+//;SE:渋滞のクラクション　ウェイト少し
+// →[divan23_02divanhotel:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"id":"message","visible":false}
+@@wait{"time":250,"force":false}
+// END

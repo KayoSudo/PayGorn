@@ -1,0 +1,333 @@
+//シーンID[ divan15_02golf02 ]
+
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;シーン切り替え　フェードアウト
+//;背景:森林（夜）
+// ▼BG：画像コマンド
+@@image{"file":"BG04_04_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//;SE:ガキン！　鉄の柵、無理やりこじ開ける
+
+@@message{"target":"message"}
+	俺たちは、ゴルフ場の手前でトラックを停め――
+
+@@message{"target":"message"}
+	離れた場所の木立にマックスとトラックを隠すと、俺
+	とバクシーはゴルフ場に忍び込む。
+	正門を避け、鉄柵と茂みが交じるあたりから……
+
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0054.mp3"}
+	タイヤレバーで鉄柵をこじ開け、そこから敷地へと踏
+	み込んで……進む。
+	雲があるせいで、月明かりは期待できない、暗がり。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"FukusuStep1"}
+//;背景:デイバン/郊外/ゴルフ場/外観（夜、ところどころ窓に照明）
+
+@@image{"file":"BG03_65_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	俺たちの前には、いきなり開けた砂漠のような地面。
+	それを踏む靴の感触で、そこがゴルフ場の芝生だとわ
+	かる。ところどころ見える池は、バンカーか。
+
+@@message{"target":"message"}
+	……ゴルフ場の建物、クラブハウスが見えてきた。
+	……窓には――ポツポツと、明かりがある。
+	無人の廃墟、改装中のがらんどうじゃ無いわけだ。
+
+@@se{"playCount":0,"ambient":false,"id":"te1","volume":1,"file":"SE_LF_0013.mp3"}
+@@image{"file":"02_st_baxy_divan_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"te1"}
+	いきなり、バクシーが俺の目の前に手を突き出す。
+	俺が足を止めると――
+
+@@se{"playCount":0,"ambient":true,"id":"BakStep1","volume":0.75,"file":"SE_Footstep_0033.mp3"}
+@@image{"file":"BG03_65_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	ゴルフ場の照明から丸見えになるように、すっくりと
+	立ち上がり……
+	ずかずかと、数歩、建物の方に踏み出していた。
+
+//;SE:バクシー足音
+
+@@se{"playCount":0,"ambient":true,"id":"GianStep1","volume":1,"file":"SE_Footstep_0033.mp3"}
+	俺は、撃たれた時は援護が出来るように……
+	バクシーの少し後ろを、ルガーを構えて進む。
+	……２歩、３歩……。建物のほうに、反応はない。
+
+//;SE:足音
+
+@@message{"target":"message"}
+	ここまで来ると、夜闇の中に浮かぶクラブハウスの外
+	観がはっきりと見え……その周囲に、数台の車、そし
+	てトラックが停まっているのが見える。
+
+//;SE:足を止める
+
+@@soundfade{"time":500,"volume":0,"target":"BakStep1"}
+@@soundfade{"time":500,"volume":0,"target":"GianStep1"}
+@@image{"file":"BG03_65_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	そして――
+	バクシーが足を止め。口元に手をやって。
+//;SE:指笛　ピューゥウウ！　なるべく派手に
+@@se{"playCount":0,"ambient":false,"id":"peu","volume":0.85,"file":"SE_ld1_00302.mp3"}
+@@message{"target":"message"}
+	いきなり、耳が痛いくらいの音量で指笛を鳴らした。
+
+@@soundfade{"time":500,"volume":0,"target":"peu"}
+@@image{"file":"02_st_baxy_divan_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1629.mp3","target":"message"}
+	「ヘェーイ、へいへいへーい！
+	　ひっさしぶりだなあ、ロックウェルのアナホリども！
+	　こっちでも元気にしこしこしてたか、ヘェーイ！」
+
+@@message{"target":"message"}
+	……な……？
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1630.mp3","target":"message"}
+	「俺だよ！　俺俺、俺だよ！バクシーだよ！
+	　ショットガン・バクシーだヨぉう！
+	　ウソじゃねえぞ、証拠見せろってンなら――」
+
+@@image{"file":"02_st_baxy_divan_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1631.mp3","target":"message"}
+	「ちんぽにオデコくっつける俺の特技見せてやらあ。
+	　えっ？　誰が自慢しろって言ったって？
+	　そりゃあワリい悪い。――みんなはできるかな？」
+
+@@message{"target":"message"}
+	……この、アホ……
+	たしかに、こんなアホはロックウェルどころか全米でも
+	コイツしかいないだろうが……果たしてＧＤの連中……
+
+@@message{"target":"message"}
+	俺が、アタマの上にマンガのモシャモシャを出してい
+	る、そこに――
+	その俺の耳に、
+
+@@image{"file":"BG03_65_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;SE:パーン　ピストル　遠めで１発
+
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":0.5,"file":"SE_Weapon_0032.mp3"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@soundfade{"time":1000,"volume":0,"target":"Pistol1"}
+	クラブハウスの方で、ピストルの銃声が響いた。
+	明らかに空に向けて撃った、その音。
+	殺意も鉛弾も飛んでこない、その代わりに――
+
+//;↓ＧＤ残党の皆さん、恐れつつ心の片隅で“味方！？助かった？”
+@@message{"faceFile":"","label":"ＧＤ残党１","voiceFile":"","target":"message"}
+	「……とまれ！！　動くな、そこで動くなァッ！」
+
+@@message{"faceFile":"","label":"ＧＤ残党２","voiceFile":"","target":"message"}
+	「武器を置け！　ゆっくりこっちに来いや！」
+
+@@message{"target":"message"}
+	クラブハウスの方から、だみ声というか緊張で割れた
+	英語が数人分、すっ飛んできていた。
+	さっきの銃声は、ただの威嚇と言うか、合図だ。
+
+//;SE:歩きだす
+
+@@se{"playCount":0,"ambient":true,"id":"FukusuStep2","volume":1,"file":"SE_Footstep_0054.mp3"}
+	俺が数歩、進むと――
+	バクシーも少し遅れて、足を動かす。
+	歩幅の関係で、数歩でバクシーが俺の前に出て、
+
+@@soundfade{"time":1000,"volume":0.5,"target":"FukusuStep2"}
+@@message{"faceFile":"","label":"ＧＤ残党１","voiceFile":"","target":"message"}
+	「お……おいっ、おいッ！？
+	　おまえ……本当に、あの――
+	　ショットガン・バクシーなんだろうな、おい！？」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1632.mp3","target":"message"}
+	「そっちの明るいトコいってやるからよ。
+	　そしたら、俺のハンサムっぷりでわかるべや」
+
+@@message{"faceFile":"","label":"ＧＤ残党２","voiceFile":"","target":"message"}
+	「……く、くそ、手を上げて、ゆっくりだ……！」
+
+@@message{"target":"message"}
+	俺もバクシーも、手を上げず。
+	けだるい足取りで、芝草を踏んで――クラブハウスの
+	照明が投げる、橙色の光の輪の中に……進んだ。
+
+@@image{"file":"BG03_65_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"FukusuStep2"}
+@@image{"file":"02_st_baxy_divan_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1633.mp3","target":"message"}
+	「いょう。
+	　――チャカしまえや。今のうちにな」
+
+@@message{"faceFile":"","label":"ＧＤ残党１","voiceFile":"","target":"message"}
+	「……ぅ！！　ま……間違いねえ。
+	　やつだ、ショットガン・バクシーだ……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1634.mp3","target":"message"}
+	「だから言ってんじゃねえかよ。
+	　ん？　ああ、おめーは見たことあるツラだな。
+	　おう、そうそう」
+
+@@image{"file":"02_st_baxy_divan_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1635.mp3","target":"message"}
+	「今日は、客を連れてきてっからなあ。
+	　コイツに失礼のネエようにな。
+	　――死ぬぜ」
+
+@@message{"target":"message"}
+	その野郎どもは、クラブハウスの入り口、そして停め
+	てあったセダンの陰に、数人、隠れていた。
+	どいつもこいつも、薄汚いギャングそのものスタイル。
+
+@@message{"target":"message"}
+	ここから、３人見えたが……
+	全員、あきらかに憔悴してアルコールがそれに追い打
+	ちかけてる、浮浪者みたいな有様のツラだった。
+
+@@message{"faceFile":"","label":"ＧＤ残党２","voiceFile":"","target":"message"}
+	「客？
+	　――そっちの細っこいやつのことか？
+	　誰だよソイツ！？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_4_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_2463.mp3","target":"message"}
+	「……しあわせうさぎだよ」
+
+@@image{"file":"02_st_baxy_divan_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;疾犬＝ヤマイヌ
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1636.mp3","target":"message"}
+	「ドッグ・グレイブ――
+	　デイバンの半分をマフィアどもの血で塗っちまった
+	　バッドドッグ、疾犬のジャンカルロ」
+
+@@image{"file":"02_st_baxy_divan_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_2_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1637.mp3","target":"message"}
+	「新聞読んでたら、名前ぐらいは知ってるべ。
+	　――そのバッドドッグが客だからなァ。
+	　いい子にしてねえと、顔の皮剥がされるぜ？」
+
+@@message{"target":"message"}
+	……そりゃ、いつもおまえがやってんだろ。
+	と、俺はハラの中でカッツォを吐く、が。
+	……なるほど、このわざとらしいバクシーの物言い。
+
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@message{"faceFile":"","label":"ＧＤ残党２","voiceFile":"","target":"message"}
+	「……！！　バッドドッグ……！？
+	　こ、こいつ……い、いや。
+	　あんたが、あのジャンカルロ……」
+
+@@message{"faceFile":"","label":"ＧＤ残党１","voiceFile":"","target":"message"}
+	「な、なんでドッグ・グレイブのボスがここに……」
+
+@@message{"target":"message"}
+	俺をダシに、こいつらをビビらせてるわけか。
+	いいじゃん、乗ってやる。
+
+@@message{"faceFile":"","label":"ＧＤ残党１","voiceFile":"","target":"message"}
+	「お…おい、なあ、なあ……！
+	　バクシー、あんた――
+	　それに、ドッグ・グレイブのボスがなんで……」
+
+@@message{"faceFile":"","label":"ＧＤ残党１","voiceFile":"","target":"message"}
+	「あんたらなんで、ここに……？
+	　ここにはなんも――」
+
+@@message{"target":"message"}
+	ギャングの一人が、ビビりながらも何かを探るように
+	まくし立てている。
+	俺は――
+
+//;SE:ルガーかまえる　チャキ
+@@se{"playCount":0,"ambient":false,"id":"kamae1","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@image{"file":"BG03_65_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"kamae1"}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@message{"faceFile":"","label":"ＧＤ残党１","voiceFile":"","target":"message"}
+	「……ッ、ひ！？　な、な……」
+
+@@message{"target":"message"}
+	そいつのツラのど真ん中に、銃口を向ける。
+	その４５口径の銃口を前に、そいつは真っ暗な穴に
+	落っこちるような恐怖を、その目に浮かべた。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_1_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_2464.mp3","target":"message"}
+	「ここに、ＣＲ：５のボスがいるんだろ……！？
+	　――言え。そいつは……
+	　まだ生きてんのか、それとも……死体か？」
+
+@@message{"faceFile":"","label":"ＧＤ残党３","voiceFile":"","target":"message"}
+	「え、あ、あ……、あの男……」
+
+@@message{"target":"message"}
+	俺は、銃口をずらして男の目を覗き込みながら、
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_6_1_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_2465.mp3","target":"message"}
+	「いまさら隠しても……
+	　死に方が楽しくなるだけだぜ？」
+
+@@message{"faceFile":"","label":"ＧＤ残党１","voiceFile":"","target":"message"}
+	「う……！　わわ……わかった、待て……」
+
+@@message{"target":"message"}
+	その俺の声に――
+	銃口にガンを飛ばされているギャングではなく、この
+	空気に耐えられなくなった男が、わめいた。
+
+@@message{"faceFile":"","label":"ＧＤ残党３","voiceFile":"","target":"message"}
+	「こ、この中だ！
+	　クラブハウスの中に……
+	　ずっと閉じ込めてんだ、まだ生きてる！」
+
+@@message{"target":"message"}
+	ほう。
+
+//;SE:銃を降ろす
+
+@@message{"target":"message"}
+	……カッツォ！　ファンクーロ！！
+	……生きていやがる、のか。
+	……そうか、あのクソ親父……ここに――
+
+@@message{"target":"message"}
+	銃を降ろした俺は、脂汗まみれのツラで硬直して居る
+	ギャングの肩を叩き。
+	そして、歯を見せてそいつに笑ってやる。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_2466.mp3","target":"message"}
+	「案内を頼むぜ。兄さん」
+
+@@message{"label":"ＧＤ残党１","target":"message"}
+	「わ、わかった……わかった、から……
+	　あ、案内するっ……なっ？　なあ、頼む……っい、
+	　言う事……聞いたら――」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_3_3_0_1_0_0_0.png","label":"ジャン","voiceFile":"gian_2467.mp3","target":"message"}
+	「本当にあの男が居るんなら――
+	　おまえらはボーナスつけて逃してやるよ。
+	　……案内しろ」
+
+//;SE:男たち、進んでゆく
+//;シーン切り替え　フェードアウト
+// →[divan15_02golf03:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

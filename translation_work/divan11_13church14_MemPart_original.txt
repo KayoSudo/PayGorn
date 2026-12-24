@@ -1,0 +1,77 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad06.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽範囲未定:bad_ev068
+@@image{"file":"bad_ev068_divan11_13church14.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"pattern":"amf01_vertical01.png"}
+	暗闇の中、どれほど汚れても金色の輝きを放っている
+	ような髪が、カラスの羽ばたきに揺れ……
+	そこに、一人の男が横たわって、いた。
+
+//;↓ジャンさん、意識もうろうで
+@@screeneffect{"y":15,"type":"shake","time":250,"x":15}
+@@message{"label":"ランドルフォ","voiceFile":"randy_0371.mp3","target":"message"}
+	「……あ……ぁあ！？　う、うそぉおお……！」
+
+@@message{"target":"message"}
+	その金色の髪の男の姿に――
+	彼らのボス。ドッグ・グレイブのバッドドッグ、
+	ジャンカルロの姿に、ランドルフォはガクッと、
+
+@@message{"target":"message"}
+	前に出ようとしたが、足の力が抜け……
+	道路にひざまずくようにして、へたり込んでしまう。
+	……彼らのボスが、ジャンカルロがそこにいて、
+
+@@soundfade{"volume":0,"time":1500}
+@@message{"label":"ジャン","voiceFile":"gian_2296.mp3","target":"message"}
+	「……ぅ、く…………」
+
+@@message{"target":"message"}
+	カラスたちが群がっていたそれは、死体ではなかった。
+	カラスたちは、これを自分たちの体と翼で、その黒さ
+	で闇の中に隠していた――
+
+@@message{"target":"message"}
+	そして――倒れているが、まだ生きていた……！！
+
+//10_fa_randy_bad1_0_5_5_1_0_0_0_1_0.png
+@@message{"label":"ランドルフォ","voiceFile":"randy_0372.mp3","target":"message"}
+	「あ、ああ……！　神さまカミさま神様！！」
+
+//;Oh Dio（おお神よ） Santo cielo（天の神様、天使様）
+//10_fa_randy_bad1_0_7_4_1_0_0_0_1_0.png
+@@message{"label":"ランドルフォ","voiceFile":"randy_0373.mp3","target":"message"}
+	「オー、ディオ……サントチェーロ……！
+	　もう俺ァジーザスファックとか言わねえ……！」
+
+@@message{"target":"message"}
+	ランドルフォは熱病にやられたようにぶつぶつ呻き。
+	そして、ハッとした、そこに――――
+
+//▲▲▲EVここまで
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

@@ -1,0 +1,270 @@
+//シーンID[ divan08_03laputa ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+//;背景:デイバン/ダウンタウン（夜）
+@@image{"file":"BG03_45_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"kusuma","volume":0.6,"file":"SE_Ambient_0052.mp3"}
+	デイバンのダウンタウン、人々の住むアパート群と個
+	人商店、賃貸ビルなどが立ち並ぶその街区。
+
+@@message{"target":"message"}
+	飲食店街から離れたその場所は、この夜半になると人
+	通りもほとんど無くなり、まばらな街灯の下をときお
+	り車のヘッドライトが行き交うだけになる。
+
+@@message{"target":"message"}
+	そんなささやかで、ひっそり静まり返ったダウンタウ
+	ンにまで、遠くの火災や騒乱の音は響いてきていた。
+	だが……人々は住まいや店の外に出ること無く、
+
+@@message{"target":"message"}
+	……ただじっと、その災厄が遠くの、無関係なもので
+	あることだけを願いながら眠りの中に落ちていた。
+	そんな街区の、一角――
+
+@@soundfade{"time":500,"volume":0,"target":"kusuma"}
+@@se{"playCount":0,"ambient":true,"id":"siren1","volume":0,"file":"SE_siren_A.mp3"}
+@@soundfade{"time":1000,"volume":0.5,"target":"siren1"}
+//;最初黒画面から
+//;演出SE　パトカーのサイレン＋消防車サイレンに警鐘、火災
+//;背景:デイバン/ダウンタウン/ラピュータ01雑貨屋（夜、消灯）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_53_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":3000,"volume":0,"target":"siren1"}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0323.mp3","target":"message"}
+	「……ああ、やっぱりいたんだね。
+	　これから、チンピラやゴロツキどものコマが増える。
+	　そいつらへの教育係をしてもらう」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0324.mp3","target":"message"}
+	「テシカガ、あと５分したらまた連絡を――」
+
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_1","volume":1,"file":"SE_A6_14396.mp3"}
+	ヴァルターはそれだけ言って、テシカガとの通話を
+	終える。
+	……少し話しすぎたか？
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_1"}
+	そう思ったが、すぐに頭を切り替え、素早く、手にし
+	ていた木箱、そこに植え付けられた電信キーを改造し
+	たスイッチを……手早く、指で押す。
+
+@@soundfade{"time":500,"volume":0,"target":"siren1"}
+//;SE:カチカチカチ　カチ　カチチチチ　カチチ…………
+//;1910年代後半から電話番号は2桁-5桁。1940年代後期あたりから3桁-4桁。らしい。
+
+@@se{"playCount":2,"ambient":false,"id":"kachi1","volume":0.4,"file":"SE_Fantasy_0013.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":5,"ambient":false,"id":"kachi2","volume":0.4,"file":"SE_Fantasy_0013.mp3"}
+	最初に２つ、次に５つ――
+	――ダイヤル式の電話機は、回したダイヤルの数字を
+	その数の信号で送信する機能がある。
+
+@@message{"target":"message"}
+	ヴァルターの装置は、ダイヤルを簡略化し、キーを打
+	鍵することで電話番号の最初の２桁を、次の５桁を送信
+	して――接続することだけに特化した、小型電話機だった。
+
+@@soundfade{"time":500,"volume":0,"target":"kachi1"}
+@@soundfade{"time":500,"volume":0,"target":"kachi2"}
+@@se{"playCount":0,"ambient":false,"id":"switch1","volume":0.5,"file":"SE_Facilities_0011.mp3"}
+	ヴァルターの指が打鍵を終えると――
+	しばらくして、その木箱の中でカチと小さな音がした。
+	その電話に出たのは……
+
+@@soundfade{"time":500,"volume":0,"target":"switch1"}
+@@message{"label":"クラーク","voiceFile":"clark_0034_phone.mp3","target":"message"}
+	「――はい。こちらデイバン・サンライズ……」
+
+@@message{"target":"message"}
+	コーヒーとタバコ、そして不眠で不機嫌にかすれた声
+	が、ヴァルターのヘッドホンの中で転がった。
+
+@@message{"faceFile":"07_fa_walther_bad1_0_0_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0325.mp3","target":"message"}
+	「僕だよ、クラーク。
+	　君がまだ編集部にいてくれてよかったよ」
+
+@@message{"label":"クラーク","voiceFile":"clark_0035_phone.mp3","target":"message"}
+	「――な、なんだ……おま――キミ、か……。
+	　ハハハ、もう１週間、部屋に戻ってないさ。
+	　君が、こんな真夜中の電話ってことは……」
+
+@@message{"faceFile":"","label":"クラーク","voiceFile":"clark_0036_phone.mp3","target":"message"}
+	「また何か、特ダネかい？
+	　というか――今夜もそこらじゅうでサイレンが野良
+	　猫みたいに響いてる、あれは……？」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_6_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0326.mp3","target":"message"}
+	「その話は、また今度にしよう。
+	　急ぎで、キミに頼みがあるんだ。
+	　今すぐ銀行通りのほう……」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0327.mp3","target":"message"}
+	「今から言うブロックに行ってほしいんだ。
+	　そこに、ポリスが出張ってきている。
+	　そいつらに取材を敢行してほしい、熱烈なやつを」
+
+@@message{"faceFile":"","label":"クラーク","voiceFile":"clark_0037_phone.mp3","target":"message"}
+	「――……。つまりは。
+	　そこにいるポリ共の邪魔を、足止めをしろと？」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_1_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0328.mp3","target":"message"}
+	「それは君の想像力に任せるよ。
+	　どうだろう、頼めるかい？
+	　もちろん、ただじゃないさ――」
+
+@@message{"faceFile":"","label":"クラーク","voiceFile":"clark_0038_phone.mp3","target":"message"}
+	「――……。わかった、１５分で現場に行く」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0329.mp3","target":"message"}
+	「そのオフィスからなら、５分で行けないか？」
+
+@@message{"faceFile":"","label":"クラーク","voiceFile":"clark_0039_phone.mp3","target":"message"}
+	「――ファック、この俺に髭も剃らずに外に出ろ、
+	　っていうのかよ？　１週間帰ってないんだぞ？
+	　……高く付くからな！　また電話してくれ」
+
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_oku1","volume":1,"file":"SE_A6_14397.mp3"}
+	それだけ言って、クラークは直ぐに電話を切った。
+	話の解っている協力者の態度に安堵しつつ――
+	ヴァルターは小箱を置いて、
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_oku1"}
+//;SE:電話のベル
+@@se{"playCount":0,"ambient":true,"id":"bell1","volume":0.6,"file":"SE_Electric_0013.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"07_fa_walther_bad1_0_2_2_3_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0330.mp3","target":"message"}
+	「……ハハハ、コーヒーのひまもないな。
+	　この電話は――」
+
+@@soundfade{"time":250,"volume":0,"target":"bell1"}
+//;SE:受話器を上げる
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_2","volume":1,"file":"SE_A6_14393.mp3"}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0331.mp3","target":"message"}
+	「――こちら、ラピュータ。
+	　……ああ、ジャンさんでしたか」
+
+@@soundfade{"time":500,"volume":0,"target":"Juwaki_2"}
+//01_fa_gian_bad1_0_1_1_2_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2036_phone.mp3","target":"message"}
+	「番号間違えたんじゃないかと思ってヒヤヒヤしたぜ。
+	　――こっちは終わった。
+	　ペンギンは始末したが、本星はボウズだ。カッツォ」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_0_0_3_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0332.mp3","target":"message"}
+	「――おつかれさまです。ご無事で何よりです。
+	　何か問題は……」
+
+//01_fa_gian_bad1_0_2_1_4_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2037_phone.mp3","target":"message"}
+	「俺の方はなんにもねえが……」
+
+//01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2038_phone.mp3","target":"message"}
+	「ヴァルター、おまえの方は大丈夫か？
+	　街の公衆電話からかけちまってるが――
+	　おまえはそこから動けないんだろう？」
+
+//01_fa_gian_bad1_0_2_3_3_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2039_phone.mp3","target":"message"}
+	「足がついたらヤバイぜ、気をつけろ」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0333.mp3","target":"message"}
+	「……ああ、僕ですか。問題ありません。
+	　これが今回のしかけであり、僕の仕事――
+	　絶対に、足はつきません……」
+
+//01_fa_gian_bad1_0_3_0_0_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ジャン","voiceFile":"gian_2040_phone.mp3","target":"message"}
+	「おいおい、大した自信だな？
+	　ベルナルド相手でもそう言えるか？」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_0_1_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0334.mp3","target":"message"}
+	「ふふ、もちろんです……」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0335.mp3","target":"message"}
+	「なんてったって……
+	　ここはラピュータ、宙に浮く天の城ですから――ね」
+
+@@se{"playCount":0,"ambient":false,"id":"an","volume":0.6,"file":"SE_A5_15469.mp3"}
+@@message{"faceFile":"07_fa_walther_bad1_0_0_2_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0336.mp3","target":"message"}
+	「地上からいくら手を伸ばしても……ふふ――空には
+	　届かない」
+
+@@message{"target":"message"}
+	ヴァルターの移動式拠点、ラピュータ――
+
+@@image{"file":"BG03_28_01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black.png","flipX":false,"target":"EFF1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"time":50,"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"file":"vignette_01.png","flipX":false,"target":"EFF1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	それは……不渡りを出して夜逃げした雑貨店。
+	仕入れもできなくて店じまい寸前の肉屋。
+	店主が賭博にはまって首が回らなくなった洋服店。
+
+@@message{"target":"message"}
+	ほかにも――ヴァルターがＣＲ：５で下働きをしてい
+	た頃から目をつけていた、電話のある店舗。
+	しかも商売がうまくいっていない店を、いくつも。
+
+@@message{"target":"message"}
+	２００ドルも渡せばその日のうちに夜逃げして店と電
+	話回線を自由に使えるようになる、店舗。
+
+@@message{"target":"message"}
+	ヴァルターのリストにある、その全てが――
+	ヴァルターの拠点、そしてドッグ・グレイブ団の襲撃
+	を統率する司令部だった。
+
+@@message{"target":"message"}
+	ヴァルターがジャンカルロと、そして仲間たちに渡し
+	た電話番号はこの店のものだ。
+	そして店は、当日の夜の襲撃にしか使わない。
+
+@@image{"file":"BG00_01_black.png","flipX":false,"target":"EFF1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"03_st_bernardo_suit_002.png","y":-14,"flipX":false,"target":"image2"}
+@@image{"file":"BG00_01_black.png","flipX":false,"target":"EFF1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//▼モノクロ処理
+@@effect{"wait":true,"patterns":[{"params":{"matrix":[0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0.29,0.58,0.11,0,0,0,0,0,1,0]},"time":50,"pattern":"colorMatrix"}],"id":"UC_BaW","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@image{"file":"vignette_01.png","flipX":false,"target":"EFF1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	この街、デイバンを支配しているＣＲ：５。
+	電話の通信網すらも監視下においているその組織の
+	幹部、ベルナルド・オルトラーニ。
+
+@@message{"target":"message"}
+	ヴァルターの元上司であり、今は敵の男。
+	そのオルトラーニの網をくぐり、そしてデイバンの通
+	信網を駆使する――ヴァルターの作戦、その一手。
+
+@@image{"file":"BG00_01_black.png","flipX":false,"target":"EFF1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//▼とりあえずレイヤの色調操作状態をリセットするためだけのもの
+@@effect{"wait":true,"patterns":[{"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"time":30,"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+	それがこの――移動式の拠点、ラピュータだった。
+
+// →[divan09_01avalon01:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@soundfade{"time":1500,"volume":0,"target":"an"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

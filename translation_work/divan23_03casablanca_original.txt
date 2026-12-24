@@ -1,0 +1,105 @@
+//シーンID[ divan23_03casablanca ]
+
+@@sound{"file":"BGM_bad15.mp3","volume":1}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+//;背景:ロックウェル/市街（昼、雪）
+//;背景:ロックウェル/カサブランカ/カフェ（昼、襲撃後）
+// ▼BG：画像コマンド
+@@image{"y":-14,"file":"02_06_02.png","target":"back","flipX":false}
+@@alphafade{"time":500,"systemAreaVisible":false}
+//;↓今回、さりげなくアレッサンドロに完全勝利したイーサン
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","target":"message","label":"イーサン","voiceFile":"ethan_0223.mp3"}
+	「……デイバンは、雪か……」
+
+//;↓イーサン相手だとふつうにしゃべる世話焼きばあさん
+@@message{"faceFile":"64_50_fa_lily_0_1_0_0.png","target":"message","label":"リリー","voiceFile":"lily_0007.mp3"}
+	「……さっさと食ってくんな。
+	　片付かないったらありゃしないよ」
+
+@@message{"target":"message"}
+	その片付かない店、カフェ・カサブランカ……
+	あの騒動からほとんどそのまま、各種銃弾で引き裂け
+	た破孔もそのまま――
+
+@@message{"target":"message"}
+	寒風と粉雪が吹き込むその店、テーブルの上にはほと
+	んど手をつけてない朝食のプレートと、完全に冷めて
+	しまったコーヒーのカップが並んでいた。
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","target":"message","label":"イーサン","voiceFile":"ethan_0224.mp3"}
+	「……あいつらからは、電話も何もなかったか」
+
+@@message{"faceFile":"64_50_fa_lily_0_1_0_0.png","target":"message","label":"リリー","voiceFile":"lily_0008.mp3"}
+	「無いね。かかってきた電話なんて――
+	　イリノイのほうから、エルネストっていう猫なで声
+	　の野郎が何回か……」
+
+@@message{"faceFile":"64_50_fa_lily_0_1_0_0.png","target":"message","label":"リリー","voiceFile":"lily_0009.mp3"}
+	「あと、ニッティの部下だっていう野郎から１回。
+	　それだけさ。あんたもう。
+	　シカゴでしのいだほうがいいんじゃないかい」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","target":"message","label":"イーサン","voiceFile":"ethan_0225.mp3"}
+	「……そうかもな。
+	　だが、あいつらがここに戻ってくるからな――」
+
+@@message{"faceFile":"64_50_fa_lily_0_1_0_0.png","target":"message","label":"リリー","voiceFile":"lily_0010.mp3"}
+	「どうだかねえ」
+
+@@message{"target":"message"}
+	店の主、ハリケーン・リリーがまだ熱いコーヒーが入っ
+	たポットを持ってイーサンのテーブルに回る。
+	そのときには、イーサンの大きな手指は……
+
+@@message{"target":"message"}
+	冷めたコーヒーカップではなく、まだカラも割ってい
+	ない朝食のゆで卵をちんまりと持って、その白いおも
+	てに、ちびた鉛筆で……何かを。
+
+//;SE:鉛筆でカリカリ　カリカリ……
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Action_0047.mp3","id":"kaku"}
+@@soundfade{"volume":0,"target":"kaku","time":500}
+@@wait{"time":500,"force":false}
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Action_0047.mp3","id":"kaku2"}
+@@soundfade{"volume":0,"target":"kaku2","time":1000}
+	イーサンの手は――
+	白い卵の表面に何かの模様を描いて、いた。
+	それは……ぎこちなく描かれた、目、口。
+
+@@message{"faceFile":"12_fa_ethan_0_0_0_0.png","target":"message","label":"イーサン","voiceFile":"ethan_0226.mp3"}
+	「……フフ、なつかしい……な。　――かわいいだろう？」
+
+@@message{"faceFile":"12_fa_ethan_0_0_0_0.png","target":"message","label":"イーサン","voiceFile":"ethan_0227.mp3"}
+	「あいつら……
+	　まだ、これを覚えているだろうか」
+
+@@message{"faceFile":"64_50_fa_lily_0_1_0_0.png","target":"message","label":"リリー","voiceFile":"lily_0011.mp3"}
+	「なんだいそりゃあ。
+	　感謝祭もクリスマスもこれからだっていうのにイー
+	　スターの卵かい？　あきれた男だね」
+
+@@message{"target":"message"}
+	イーサンは、奇妙な顔の書かれたその卵をスタンドに
+	戻すと……またその顔と、目を窓ガラスの外に向け。
+	そして。
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","target":"message","label":"イーサン","voiceFile":"ethan_0228.mp3"}
+	「……イースターの頃には」
+
+@@message{"faceFile":"12_fa_ethan_0_1_0_0.png","target":"message","label":"イーサン","voiceFile":"ethan_0229.mp3"}
+	「春には、あいつら戻るだろうか――
+	　……ジャン…………バクシー…………」
+
+//;シーン切り替え　フェードアウト
+//;ＢＧＭ残しながらフェードで
+// →[divan23_04street01:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"id":"message","visible":false}
+@@wait{"time":250,"force":false}
+// END

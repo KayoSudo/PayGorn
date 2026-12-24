@@ -1,0 +1,12 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"divan20_04laputa_a"},"global":false}
+// ☆フラグ操作
+@@params{"randomFlg":false,"parameter":{"Flag_P_BestEnd_02":"=1"},"global":false}
+// ▼ラッキー値変動
+@@params{"randomFlg":false,"parameter":{"LuckyPoint":"+10"},"global":false}
+@@call{"clearAfter":false,"id":"__LuckyProcess"}
+// ▼▼[divan20_04laputa_a]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__divan20_04laputa_a"}
+// ▽次のシーン
+@@call{"clearAfter":true,"id":"__divan20_05utopia01_CTRL"}

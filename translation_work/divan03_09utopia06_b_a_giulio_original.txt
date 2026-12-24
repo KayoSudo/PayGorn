@@ -1,0 +1,76 @@
+//シーンID[ divan03_09utopia06_b_a_giulio ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;ジャンの夢:予知夢的な感じです
+//;ボイスはdivan20_06rockfort04_aから持ってくる。夢加工。とぎれとぎれに。
+※※※加工したボイスNo.を後で変更する※※※
+@@se{"playCount":0,"ambient":true,"id":"Dream_DokiDoki","volume":0,"file":"SE_Medical_0003_b_slow_2.mp3"}
+@@soundfade{"time":1500,"volume":0.5,"target":"Dream_DokiDoki"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"giuliodream.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"vignette_white01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_white01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+// 初期値に対する操作→操作後の色でreverseで初期値に戻す→で繰り返し
+@@effect{"wait":false,"patterns":[{"time":2500,"params":{"matrix":[1.5,0,0,0,0,0,1.5,0,0,0,0,0,1.5,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"time":2500,"params":{"reverse":true,"matrix":[1.5,0,0,0,0,0,1.5,0,0,0,0,0,1.5,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"time":2500,"params":{"matrix":[0.75,0,0,0,0,0,0.75,0,0,0,0,0,0.75,0,0,0,0,0,1,0]},"pattern":"colorMatrix"},{"time":2500,"params":{"reverse":true,"matrix":[0.75,0,0,0,0,0,0.75,0,0,0,0,0,0.75,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_BrightUpDown","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"image1"}
+//
+@@image{"file":"eraser.png","flipX":false,"target":"EFF3"}
+@@alphafade{"systemAreaVisible":false,"time":2500}
+	ジュリオの目が、眼球だけが動いてこちらを見ていた。
+
+@@message{"target":"message"}
+	その目は、ホルマリンの中で浮かんでいる標本みたいに
+	ただ、見開かれて、すべての感情が欠落して――
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@message{"label":"ジュリオ","voiceFile":"giulio_0305_dream.mp3","target":"message"}
+	「……ジャ……あ、あ……
+	　ジャンさん、が……
+	　――俺を、撃つ……ん、ですか…………」
+
+@@message{"label":"ジャン","voiceFile":"gian_2627_dream.mp3","target":"message"}
+	「やめろ……
+	　ジュリオ、もう……やめて、くれ……」
+
+@@message{"label":"ジュリオ","voiceFile":"giulio_0306_dream.mp3","target":"message"}
+	「ど、どうして……ですか、ジャンさん……
+	　俺は、あなたを――」
+
+@@message{"label":"ジャン","voiceFile":"gian_2630_dream.mp3","target":"message"}
+	「……俺はもう――………ジュリオ……
+	　俺は……ロックウェルの――………」
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	俺は口を震わせて、その言葉を吐き出す。
+	――ジュリオは。
+	俺の方を生気のない目で見たまま、だが。
+
+@@message{"target":"message"}
+	ジュリオの顔が、唇が……震え、そして。
+
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@message{"label":"ジュリオ","voiceFile":"giulio_0309_dream.mp3","target":"message"}
+	「……どうして……どうして、ですか……
+	　だ……だったら――
+	　お……お、俺も……ジャンさん、そっちに……」
+
+@@message{"label":"ジュリオ","voiceFile":"giulio_0310_dream.mp3","target":"message"}
+	「俺も……ジャン、さんと――」
+
+//;ジュリオ
+//;俺……――も……ジャン、さんと――
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":1500,"volume":0,"target":"Dream_DokiDoki"}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@effectcommand{"command":"commandStop","id":"UC_BrightUpDown"}
+@@effect{"wait":true,"patterns":[{"time":10,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_DefaultColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"allImageLayer"}
+@@wait{"force":false,"time":1000}

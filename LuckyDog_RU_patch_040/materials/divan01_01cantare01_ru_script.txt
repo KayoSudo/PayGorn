@@ -1,0 +1,335 @@
+//シーンID[ divan01_01cantare01 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1500}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant02_rt.png"}
+@@wait{"force":false,"time":1000}
+//;背景:デイバン/中心街（夜）
+//;背景:デイバン/中心街/ラ・カンターレ/店内（照明）
+//;本編のルキーノの店と同じ場所。店名が変わった。
+//;SE演出　店の喧騒　嬌声など多め　下品
+@@se{"playCount":0,"ambient":false,"id":"zawa2","volume":0,"file":"SE_Ambient_0005.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"zawa","volume":0,"file":"SE_Ambient_0007.mp3"}
+@@soundfade{"time":1000,"volume":0.6,"target":"zawa2"}
+@@soundfade{"time":1000,"volume":0.35,"target":"zawa"}
+@@image{"file":"BG03_23_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical03_hrz.png"}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	Это был ночной клуб, устроенный внутри
+	закрывшегося боулинг-зала.
+
+@@message{"target":"message"}
+	А в дальнем углу зала, поодаль от сцены,
+	там, где были места для важных гостей,
+	освещение было приглушённым,
+
+@@message{"target":"message"}
+	кондиционер работал вовсю……
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":3000,"volume":0,"target":"zawa2"}
+@@soundfade{"time":3000,"volume":0,"target":"zawa"}
+@@wait{"force":false,"time":1500}
+//;SE演出　静かな雰囲気に
+
+@@message{"target":"message"}
+	Боксы, украшенные и отгороженные рядом
+	кадок с южными растениями, окутывала
+	тяжёлая атмосфера. Там сидели люди — не
+
+@@message{"target":"message"}
+	простые богачи и не простые бандиты.
+
+@@se{"playCount":0,"ambient":false,"id":"chair","volume":1,"file":"SE_A6_06173.mp3"}
+	В одном из боксов, не взяв с собой ни
+	танцовщиц, ни персонала, опустился на
+	сиденье один мужчина — крупный,
+
+@@message{"target":"message"}
+	нездорово растолстевший.
+
+@@soundfade{"time":500,"volume":0,"target":"chair"}
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"fire","volume":1,"file":"SE_Misc_0005.mp3"}
+	Сидевший один в пустом боксе толстяк в
+	костюме вытер пот рукой, отмахнулся…… и,
+	сунув в рот сигару со стола, закурил.
+
+@@soundfade{"time":1000,"volume":0,"target":"zawa2"}
+@@soundfade{"time":1000,"volume":0,"target":"zawa"}
+@@sound{"volume":1,"file":"BGM_20.mp3"}
+@@message{"faceFile":"28_fa_honus_0_1_0_2_0_0.png","label":"Хонас","voiceFile":"honus_0018.mp3","target":"message"}
+	«……Фух. — Чёрт. Скучное заведение. В «Коттон-клабе» тоже было
+	тоскливо…… а здесь ещё и выпендрёжники какие-то, противно».
+
+@@soundfade{"time":500,"volume":0,"target":"fire"}
+	Вместе с дымом сигары грубые слова
+	выплюнул гангстер из роквеллской банды
+	GD — её капо, Хонас О’Салливан.
+
+@@message{"target":"message"}
+	Хонас, не взяв с собой подчинённых, не
+	заказав ни выпивки, ни женщин, сидел в
+	своём боксе с недовольным видом, пыхтел
+
+@@message{"target":"message"}
+	сигарой, и——
+
+@@message{"faceFile":"28_fa_honus_0_1_0_2_0_0.png","label":"Хонас","voiceFile":"honus_0019.mp3","target":"message"}
+	«Здесь можно говорить свободно, да?»
+
+@@message{"target":"message"}
+	Хонас раздавил почти не куренную сигару
+	и, обернувшись к месту за своей спиной,
+	за отделёнными растениями боксами, грубо
+
+@@message{"target":"message"}
+	бросил голос.
+
+@@message{"target":"message"}
+	На зов Хонаса.
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0001.mp3","target":"message"}
+	«……Не помешает. Места очищены».
+
+@@message{"faceFile":"","label":"Бароне","voiceFile":"barone_0001.mp3","target":"message"}
+	«……Дон Бондоне. Вам позволительно лично говорить с таким
+	типом――»
+
+//;ミスタ・オサリバン:ホーナスのこと
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0002.mp3","target":"message"}
+	«Молчи. — Мистер О’Салливан. О Роквелле ты, разумеется,
+	наслышан……»
+
+@@message{"target":"message"}
+	Из места позади послышались голоса
+	нескольких мужчин. Там сидели — в
+	хороших вечерних костюмах — итальянцы.
+
+@@message{"target":"message"}
+	Старик почтенного сложения, но с суровым
+	лицом, и сопровождавшие его такие же
+	итальянцы. И они, видно, не были
+
+@@message{"target":"message"}
+	обычными горожанами, богачами.
+
+@@message{"target":"message"}
+	Итальянцев, шумевших было, один его
+	голос заставил замолчать и начать
+	разговор —
+
+@@message{"target":"message"}
+	глава дома Бондоне, одного из самых
+	знатных на Восточном побережье и
+	богатейших семейств, член правления CR:5.
+
+@@message{"target":"message"}
+	Козимо Бондоне.
+
+@@message{"target":"message"}
+	Дон Козимо…… продолжил разговор с капо
+	банды GD — заклятого врага его CR:5.
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"Бондоне","voiceFile":"bondone_0003.mp3","target":"message"}
+	«В роквеллской войне банда GD доведена почти до уничтожения. Их
+	босс Итан, говорят, ещё жив…… Это не помешает твоему плану?»
+
+@@message{"faceFile":"28_fa_honus_0_1_0_2_0_0.png","label":"Хонас","voiceFile":"honus_0020.mp3","target":"message"}
+	«Ха, и стоило ради этого звать. У меня здесь в Дайване все мои
+	боевики целиком со мной, что там с Роквеллом мне плевать».
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0004.mp3","target":"message"}
+	«Говорят, человек, связанный с Чикаго, мёртв. В той войне и
+	крупная шишка Аутландера полегла».
+
+@@message{"faceFile":"28_fa_honus_0_0_0_2_0_0.png","label":"Хонас","voiceFile":"honus_0021.mp3","target":"message"}
+	«Дейв просто облажался, вот и всё. — И хорошо, что он сдох! Жаль,
+	Итана с собой не прихватил».
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0005.mp3","target":"message"}
+	«Значит…… Роквелл в этом деле нам мешать не станет. Силы для
+	этого у него уже нет, верно?»
+
+@@message{"faceFile":"28_fa_honus_0_3_0_2_0_0.png","label":"Хонас","voiceFile":"honus_0022.mp3","target":"message"}
+	«Ага. А из оставшихся у Итана боевиков — только тот чёртов псих,
+	фанатик-разрушитель. Одной такой твари ничего не сделать».
+
+@@message{"faceFile":"28_fa_honus_0_0_0_2_0_0.png","label":"Хонас","voiceFile":"honus_0023.mp3","target":"message"}
+	«Когда закончим с этим делом, я сам прикончу Итана и сравняю тот
+	чёртов город с землёй, ха-ха».
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0006.mp3","target":"message"}
+	«Ваша организация меня не интересует. — Не втягивайте нас в свои
+	проблемы, ясно? Ты должен исполнить лишь то, что обещал по
+	договору».
+
+@@message{"faceFile":"28_fa_honus_0_1_0_1_0_0.png","label":"Хонас","voiceFile":"honus_0024.mp3","target":"message"}
+	«……Хех. Договор, значит. Ага, знаю. Вы отдаёте этот город нам».
+
+@@message{"faceFile":"28_fa_honus_0_0_0_1_0_0.png","label":"Хонас","voiceFile":"honus_0025.mp3","target":"message"}
+	«Мы втайне убираем вашего врага, обидчика на ваших глазах, так
+	чтобы свои не узнали. И оба выходим сухими из воды — так было
+	задумано».
+
+@@message{"faceFile":"28_fa_honus_0_0_0_2_0_0.png","label":"Хонас","voiceFile":"honus_0026.mp3","target":"message"}
+	«Ну и ну…… До такого додуматься надо».
+
+@@message{"target":"message"}
+	Когда Хонас, ухмыляясь, это сказал…… за
+	его спиной едва слышным шёпотом
+	по-итальянски шёл тайный разговор.
+
+@@message{"faceFile":"","label":"Бароне","voiceFile":"barone_0002.mp3","target":"message"}
+	«……Дон, дальше нам лучше действовать самим――»
+
+@@message{"faceFile":"","label":"Бонавита","voiceFile":"buonavita_0001.mp3","target":"message"}
+	«Дон, решайтесь…… Сейчас, назвав это войной с гангстерами, мы
+	можем уложить их всех трупами……?»
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0007.mp3","target":"message"}
+	«……Рано. В этом городе ещё остались симпатизанты Алессандро и
+	его щенков».
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0008.mp3","target":"message"}
+	«Пока не перемелем их в прах и не перекроем им воздух…… мы
+	лишь втянемся в ненужную усобицу. Да и печать……»
+
+@@message{"faceFile":"28_fa_honus_0_1_0_2_0_0.png","label":"Хонас","voiceFile":"honus_0027.mp3","target":"message"}
+	«……Чёрт бы их побрал».
+
+@@message{"target":"message"}
+	Озлившийся Хонас потянулся за новой
+	сигарой, как вдруг сзади——
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0009.mp3","target":"message"}
+	«……Тот человек —— Алессандро ещё у вас, да? Не убит?»
+
+@@message{"faceFile":"28_fa_honus_0_1_0_1_0_0.png","label":"Хонас","voiceFile":"honus_0028.mp3","target":"message"}
+	«Хм? А, за это не волнуйтесь. В месте заключения жив-здоров, эта
+	горилла. — Раны даже сам себе зашивает».
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0010.mp3","target":"message"}
+	«……Где печать Тосканини, он ещё не выдал?»
+
+@@message{"faceFile":"28_fa_honus_0_0_0_1_0_0.png","label":"Хонас","voiceFile":"honus_0029.mp3","target":"message"}
+	«Если скажете, что можно его пытать, я её из него выбью сегодня к
+	ночи. Хотя мне, в общем, всё равно».
+
+@@message{"faceFile":"","label":"Бонавита","voiceFile":"buonavita_0002.mp3","target":"message"}
+	«……Он тоже знает, что печать Тосканини — его последний щит,
+	защищающий его. Будешь с ним мягок — никогда не расколется».
+
+@@message{"faceFile":"","label":"Бароне","voiceFile":"barone_0003.mp3","target":"message"}
+	«……Дон, не лучше ли уже――»
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0011.mp3","target":"message"}
+	«Рано, нельзя. ……Придёт время — я сам это сделаю».
+
+@@message{"faceFile":"28_fa_honus_0_1_0_1_0_0.png","label":"Хонас","voiceFile":"honus_0030.mp3","target":"message"}
+	«Ха, ха-ха. Ладно, прибережём удовольствие напоследок».
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0012.mp3","target":"message"}
+	«Его надо заставить поклясться перед Коза Нострой…… Что
+	организация снова станет правильной — какой была в прошлом».
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0013.mp3","target":"message"}
+	«До тех пор пусть живёт в наших руках. ……И печать: если её никто
+	больше не уведёт, этого достаточно».
+
+@@message{"faceFile":"28_fa_honus_0_0_0_1_0_0.png","label":"Хонас","voiceFile":"honus_0031.mp3","target":"message"}
+	«Иташки, ха. Ой, извините. Ваша Коза Ностра и её честь — дело
+	серьёзное. ……Кстати——»
+
+@@message{"faceFile":"28_fa_honus_0_0_0_1_0_0.png","label":"Хонас","voiceFile":"honus_0032.mp3","target":"message"}
+	«В Дайван натащили кучу чужих бандитов. Как бы, пустив их в сад,
+	не лишиться и дома, а?»
+
+@@message{"faceFile":"28_fa_honus_0_0_0_1_0_0.png","label":"Хонас","voiceFile":"honus_0033.mp3","target":"message"}
+	«……Если и это оставите нам, то……»
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0014.mp3","target":"message"}
+	«Вы — не Коза Ностра. — Кто будет править в дайванской канаве,
+	если не подчинённые Алессандро, нам всё равно».
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0015.mp3","target":"message"}
+	«Районы окраин и улиц — делайте что хотите. Мы говорим о делах
+	высшего мира».
+
+//;↓独り言、ぼそっと
+@@message{"faceFile":"28_fa_honus_0_1_0_2_0_0.png","label":"Хонас","voiceFile":"honus_0034.mp3","target":"message"}
+	«……Хе. Канава, значит».
+
+@@message{"faceFile":"28_fa_honus_0_1_0_1_0_0.png","label":"Хонас","voiceFile":"honus_0035.mp3","target":"message"}
+	«Понятно, да. Тогда и мы будем делать, что хотим. — И вы,
+	пожалуйста, соблюдайте договор».
+
+@@message{"faceFile":"28_fa_honus_0_1_0_1_0_0.png","label":"Хонас","voiceFile":"honus_0036.mp3","target":"message"}
+	«Те чёртовы щенки. Капо CR:5 у вас действительно под контролем?»
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0016.mp3","target":"message"}
+	«Они сами сбежали из тюрьмы и разыскиваются правосудием. —
+	Сбежали без приказа. Преступление тяжкое. Все четверо задержаны
+	до суда».
+
+@@message{"faceFile":"28_fa_honus_0_0_0_1_0_0.png","label":"Хонас","voiceFile":"honus_0037.mp3","target":"message"}
+	«Понятно. Тогда нам проще. — Сейчас в CR:5 уже некому
+	пошевелиться, так?»
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"Бондоне","voiceFile":"bondone_0017.mp3","target":"message"}
+	«……Ага, с капо всё в порядке. ……Правда, один — человек, чьё
+	местонахождение неизвестно. Ну, да ладно».
+
+@@message{"faceFile":"","label":"Бароне","voiceFile":"barone_0004.mp3","target":"message"}
+	«Дон, кто же это?»
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_1_0.png","label":"Бондоне","voiceFile":"bondone_0018.mp3","target":"message"}
+	«……Один из людей Алессандро и Кавалли. Он…… хлопотный
+	человек…… Лучше бы умер в тюрьме».
+
+@@message{"faceFile":"","label":"Бонавита","voiceFile":"buonavita_0003.mp3","target":"message"}
+	«Ах, был такой. — Мастер побегов, Лакки Дог, кажется?»
+
+@@message{"faceFile":"28_fa_honus_0_1_0_1_0_0.png","label":"Хонас","voiceFile":"honus_0038.mp3","target":"message"}
+	«А, этот-то ——»
+
+@@message{"faceFile":"28_fa_honus_0_1_0_1_0_0.png","label":"Хонас","voiceFile":"honus_0039.mp3","target":"message"}
+	«Едва вышел из тюрьмы, как его пришили чикагские, я слышал. С
+	тех пор ни слуху ни духу, вот так».
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0019.mp3","target":"message"}
+	«……Тогда хорошо. Разговор окончен. Роквелл, О’Салливан. Если что
+	— звони на обычный номер——»
+
+@@message{"faceFile":"28_fa_honus_0_0_0_1_0_0.png","label":"Хонас","voiceFile":"honus_0040.mp3","target":"message"}
+	«Знаю-знаю. Ха-ха. Между прочим, нам платят, так что я не буду
+	придираться к мелочам, а?»
+
+@@message{"faceFile":"28_fa_honus_0_3_0_2_0_0.png","label":"Хонас","voiceFile":"honus_0041.mp3","target":"message"}
+	«Только…… договор не забудьте, ладно? — Старый больной
+	параличом, дохлый удав! Убить Кавалли должен…… я!»
+
+@@message{"faceFile":"28_fa_honus_0_0_0_2_0_0.png","label":"Хонас","voiceFile":"honus_0042.mp3","target":"message"}
+	«Вместе с самой дорогой для него вещью……!»
+
+@@message{"faceFile":"36_fa_bondone_0_0_0_0_0.png","label":"Бондоне","voiceFile":"bondone_0020.mp3","target":"message"}
+	«……Понял, я всё понял. Ещё немного подожди. Когда придёт время,
+	мы сами тебе сообщим».
+
+@@se{"playCount":0,"ambient":false,"id":"chair2","volume":1,"file":"SE_A6_06173.mp3"}
+	Бондоне, сказав только это―― поднялся с
+	места за спиной Хонаса, увёл своих людей
+	в шум зала и исчез.
+
+@@soundfade{"time":500,"volume":0,"target":"chair2"}
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"bonStep","volume":1,"file":"SE_Footstep_0027.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"bonStep"}
+@@wait{"force":false,"time":3000}
+@@sestop{}
+// →[divan01_01cantare02:]
+// END

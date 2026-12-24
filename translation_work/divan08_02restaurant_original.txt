@@ -1,0 +1,498 @@
+//シーンID[ divan08_02restaurant ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_bad16.mp3"}
+//;※　ジャンとバクシーによる襲撃シーン
+//;背景/デイバン/中心街（昼）
+
+@@image{"file":"BG03_19_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant01_lt.png"}
+	デイバン中央市街――
+	ダウンタウンの喧騒、そして連日のように起こるギャ
+	ング団の襲撃からは隔離された、デイバンの中心。
+
+//;背景/デイバン/中心街（夕方）
+//;背景/デイバン/中心街（夜）
+
+@@image{"file":"BG03_19_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@wait{"force":false,"time":250}
+@@image{"file":"BG03_19_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	大手銀行や証券取引所などが立ち並ぶことから、銀行
+	通りとも呼ばれているそのストリート。
+	無数の電灯に照らされたきらびやかな夜景――
+
+@@message{"target":"message"}
+	そのストリートの出口あたりには銀行通りを使う投資
+	家や富裕層が使う高級レストランやクラブが軒を連ね
+	ている一角が、あった。
+
+//;背景:デイバン/中心街/レストラン前（夜、照明）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_25_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//;演出？　店の前に高級車が何台か駐車
+//;SE:高級車のドア　いくつか閉まる
+
+@@se{"playCount":0,"ambient":false,"id":"Car_Door_CLOSE_1","volume":0.7,"file":"SE_Vehicle_0024.mp3"}
+	夜会服やコンプレート姿の男たちが店の前で握手し、
+	それぞれの運転手と護衛が待つ高級車の前へと進む。
+
+@@soundfade{"time":500,"volume":0,"target":"Car_Door_CLOSE_1"}
+//;↓役員はどっちもヤクザというより金持ちのおっさん
+@@message{"faceFile":"","label":"ＣＲ：５役員５","voiceFile":"","target":"message"}
+	「――さっきのお話ですと、昨日の計画はもう進み始
+	　めているようで」
+
+@@message{"faceFile":"","label":"ＣＲ：５役員６","voiceFile":"","target":"message"}
+	「ええ、ドン・ボンドーネが迅速な対応を……」
+
+@@message{"faceFile":"","label":"ＣＲ：５役員６","voiceFile":"","target":"message"}
+	「これで少しは安心できますかな。
+	　ここ数日うちの資産まで燃やされないか不安で不安
+	　で……」
+
+//;↓最後、しゃべりながら銃弾で頭がパーン
+@@message{"faceFile":"","label":"ＣＲ：５役員５","voiceFile":"","target":"message"}
+	「いやはや、本当に……。
+	　極上の食事も不安ごとがあると美味しさも半減――」
+
+@@soundfade{"volume":0,"time":500}
+	――突然。その男の頭蓋がブルッと揺れて形が崩れた。
+
+//;SE:頭蓋グシャ　ルガーの銃声がかぶさる
+//;SE:ぶっ倒れ
+
+@@se{"playCount":0,"ambient":false,"id":"Luger1","volume":0.5,"file":"SE_45luger.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"BLOOD_1","volume":1,"file":"SE_ld1_00080.mp3"}
+@@colorflush{"color":4244570112,"time":50,"postTime":50,"preTime":50}
+@@soundfade{"time":1500,"volume":0,"target":"Luger1"}
+@@soundfade{"time":1500,"volume":0,"target":"BLOOD_1"}
+@@se{"playCount":0,"ambient":false,"id":"BLOOD_2","volume":1,"file":"SE_ld1_00083.mp3"}
+@@screeneffect{"y":8,"type":"star","time":250,"x":8}
+	夜会服姿の資産家、ＣＲ：５役員の男が……
+	銃弾で頭蓋を砕かれ、鮮血を撒き散らしながら街路に
+	崩れ落ちる。
+
+@@soundfade{"time":500,"volume":0,"target":"BLOOD_1"}
+@@soundfade{"time":500,"volume":0,"target":"BLOOD_2"}
+@@message{"faceFile":"","label":"ＣＲ：５役員６","voiceFile":"","target":"message"}
+	「ひっ！？　ひ……ひええええ！
+	　な……なんだあああ！？」
+
+@@message{"faceFile":"","label":"護衛１","voiceFile":"","target":"message"}
+	「ファック！　クソ、こんな街中で――」
+
+@@message{"faceFile":"","label":"護衛２","voiceFile":"","target":"message"}
+	「ど、どこだ！？　どこから撃って……グガ！」
+
+//;SE:ルガー銃声
+@@se{"playCount":0,"ambient":false,"id":"Luger1_plus","volume":1,"file":"SE_45luger.mp3"}
+@@colorflush{"color":4093640703,"time":50,"postTime":50,"preTime":50}
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2029.mp3","target":"message"}
+	「――ここだよ。マヌケ」
+
+@@soundfade{"time":500,"volume":0,"target":"Luger1_plus"}
+@@sound{"volume":1,"file":"BGM_bad08.mp3"}
+//;SE:ルガー銃声　２連発　※ここからジャンさんの視点
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"Luger2","volume":1,"file":"SE_45luger.mp3"}
+@@colorflush{"color":4093640703,"time":50,"postTime":50,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"Luger3","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":8,"type":"star","time":250,"x":8}
+	栄養不良のペンギンにしか見えない、マヌケな黒服の
+	護衛どもは、やっと俺に気づいた。
+	――通りの街路につっ立っている、すぐ近くの俺に。
+
+@@soundfade{"time":500,"volume":0,"target":"Luger2"}
+@@soundfade{"time":500,"volume":0,"target":"Luger3"}
+	――だが、もう遅い。
+
+//;SE:ルガー銃声　２連発　弾切れスライドオープン
+@@se{"playCount":0,"ambient":false,"id":"Luger4","volume":1,"file":"SE_45luger.mp3"}
+@@colorflush{"color":4076863487,"time":50,"postTime":50,"preTime":50}
+@@wait{"force":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"Luger5","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":8,"type":"star","time":250,"x":8}
+@@message{"faceFile":"","label":"護衛１","voiceFile":"","target":"message"}
+	「ク、クソが！　てめえ、いったい……　ギャ！」
+
+@@soundfade{"time":500,"volume":0,"target":"Luger4"}
+@@soundfade{"time":500,"volume":0,"target":"Luger5"}
+@@message{"faceFile":"","label":"ＣＲ：５役員６","voiceFile":"","target":"message"}
+	「ひ、ひいいい！
+	　ぎゃ、ギャングがこんなところに！？」
+
+//;SE:ルガー　マガジンチェンジ　スライドアクション
+
+@@message{"target":"message"}
+	俺はルガーに新しい弾倉を食わせて――
+	あわくって逃げ惑い、そしてようやく拳銃を抜いてこっ
+	ちに銃口を向ける連中を、
+
+//;SE:ルガー１発　狙って２発
+//;SE:護衛の反撃　ピストル数発
+@@se{"playCount":0,"ambient":false,"id":"Luger6","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":8,"type":"star","time":250,"x":8}
+@@message{"faceFile":"","label":"護衛３","voiceFile":"","target":"message"}
+	「撃て、撃て……ブッ、ぐあ……！」
+
+@@soundfade{"time":500,"volume":0,"target":"Luger6"}
+@@se{"playCount":0,"ambient":false,"id":"Luger7","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":8,"type":"star","time":250,"x":8}
+@@message{"faceFile":"","label":"護衛４","voiceFile":"","target":"message"}
+	「車を、早く車を出せ……！　ウガ！」
+
+@@soundfade{"time":500,"volume":0,"target":"Luger7"}
+@@message{"target":"message"}
+	コニーアイランドの射的のほうがよっぽど難しい。
+	俺はマヌケな護衛ども、そして逃げ遅れたペンギンの
+	ような金持ちのデブを４５口径でぶち抜き――
+
+//;SE:護衛の反撃　ジャンさん近くで跳弾
+
+@@se{"playCount":0,"ambient":false,"id":"cyodan1","volume":1,"file":"SE_Weapon_0046.mp3"}
+@@screeneffect{"y":8,"type":"star","time":150,"x":8}
+	……ふん――
+
+@@soundfade{"time":500,"volume":0,"target":"cyodan1"}
+@@message{"target":"message"}
+	俺の周囲で、数発の弾丸が弾けて空気を切り裂く。
+	……当たる気がしねえ。
+	街路に護衛と、デブの死体が転がってゆく。
+
+//;SE:車のエンジンがかかる
+@@se{"playCount":0,"ambient":false,"id":"engine1","volume":0.5,"file":"SE_Vehicle_0002.mp3"}
+@@message{"faceFile":"","label":"ＣＲ：５役員６","voiceFile":"","target":"message"}
+	「はやく……！　早く車を出せええ！」
+
+@@message{"target":"message"}
+	車の中に逃げ込んだ連中が、やっとのことでエンジン
+	をかけて停まっていたキャデラックやロールスロイス
+	を動かしはじめる――だが。
+
+@@message{"target":"message"}
+	――もう遅い。
+
+@@soundfade{"time":1500,"volume":0,"target":"engine1"}
+//;バクシー立ち絵など
+@@image{"file":"02_st_baxy_divan_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1382.mp3","target":"message"}
+	「ン！ンンンン！　ショウターーーイム！」
+
+@@soundfade{"time":500,"volume":0,"target":"engine1"}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;SE:バクシーショットガン１発
+//;演出SE　車に着弾　スクラップ
+
+@@layervisible{"visible":false,"id":"message"}
+@@colorflush{"color":4009754623,"time":10,"postTime":50,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"Shotgun1","volume":1,"file":"SE_elephantgun.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":150,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"bombx1","volume":0.6,"file":"SE_RBSE_0207.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"bombx1"}
+	轟音と、爆炎。
+	先頭にいたキャデラックが、水たまりに落っことした
+	メレンゲみたいに一瞬でグズグズになった。
+
+@@soundfade{"time":500,"volume":0,"target":"Shotgun1"}
+@@soundfade{"time":500,"volume":0,"target":"bombx1"}
+@@message{"faceFile":"","label":"護衛５","voiceFile":"","target":"message"}
+	「な、なんだぁああ！？」
+
+@@soundfade{"time":500,"volume":0,"target":"bombx1"}
+//;SE:バクシーショットガン１発
+//;演出SE　人体がバラバラ
+
+@@se{"playCount":0,"ambient":false,"id":"Shotgun2","volume":1,"file":"SE_elephantgun.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@se{"playCount":0,"ambient":false,"id":"BLOOD_3","volume":1,"file":"SE_ld1_00083.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	俺に気を取られていた連中は、逃げ道を塞いでいたバ
+	クシーに全く気づかないまま――
+	２発目の散弾で、護衛が数人まとめて血しぶきになる。
+
+@@soundfade{"time":500,"volume":0,"target":"Shotgun2"}
+@@soundfade{"time":500,"volume":0,"target":"BLOOD_3"}
+@@image{"file":"02_st_baxy_divan_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_bad1_0_6_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2030.mp3","target":"message"}
+	「やっちまえ、バクシー！」
+
+//;ヒャッハー
+@@image{"file":"02_st_baxy_divan_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_0_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1383.mp3","target":"message"}
+	「もちろんですとも！」
+
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;SE:バクシーショットガン１発
+//;演出SE　車に着弾　スクラップ
+
+@@layervisible{"visible":false,"id":"message"}
+@@colorflush{"color":4009754623,"time":10,"postTime":50,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"Shotgun3","volume":1,"file":"SE_elephantgun.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":150,"x":16}
+@@se{"playCount":0,"ambient":false,"id":"bombx2","volume":0.6,"file":"SE_RBSE_0207.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@soundfade{"time":1500,"volume":0,"target":"bombx2"}
+	再び、大砲のような爆音と冗談のような爆炎。
+	吐き出された鉛弾の嵐が、今度は最後尾にいたフォード
+	に直撃して、一発で横転させスクラップにする。
+
+@@soundfade{"time":500,"volume":0,"target":"Shotgun3"}
+@@soundfade{"time":500,"volume":0,"target":"bombx2"}
+//;SE:ガソリン引火　車の炎上
+@@se{"playCount":0,"ambient":false,"id":"bombx3","volume":1,"file":"SE_Weapon_0012.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"moonmask_inv.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"FIRE_1","volume":0.55,"file":"SE_Ambient_0026.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@image{"file":"BG03_25_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@soundfade{"time":1500,"volume":0,"target":"bombx3"}
+@@soundfade{"time":1500,"volume":0,"target":"FIRE_1"}
+@@message{"faceFile":"","label":"護衛５","voiceFile":"","target":"message"}
+	「う、うわあああ！？
+	　くそ、くそ……兵隊ども、何をしている！？」
+
+//;SE:護衛の反撃　銃声幾つか
+//;SE:ルガー　２発
+
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":1,"file":"SE_Weapon_0034.mp3"}
+@@screeneffect{"y":15,"type":"star","time":150,"x":15}
+@@wait{"force":false,"time":250}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@soundfade{"time":250,"volume":0,"target":"Pistol1"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"Luger8","volume":1,"file":"SE_45luger.mp3"}
+@@colorflush{"color":3070230527,"time":100,"postTime":150,"preTime":50}
+@@soundfade{"time":500,"volume":0,"target":"Luger8"}
+@@wait{"force":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Luger9","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":8,"type":"star","time":250,"x":8}
+@@soundfade{"time":500,"volume":0,"target":"Luger9"}
+	逃げ惑い、そして反撃してくる黒服どもをボウリング
+	のピンみたいに撃ち倒しながら――
+	俺は硝煙と血の臭い、爆音の中で……吠えた。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_2_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2031.mp3","target":"message"}
+	「出てこいよ……！　シーアール……ファイブ！
+	　俺は……ここだ！
+	　さっさと……」
+
+//;SE:ルガー２発　弾切れスライドオープン
+@@se{"playCount":0,"ambient":false,"id":"Luger10","volume":1,"file":"SE_45luger.mp3"}
+@@colorflush{"color":3137339391,"time":100,"postTime":150,"preTime":50}
+@@soundfade{"time":500,"volume":0,"target":"Luger10"}
+@@wait{"force":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"Luger11","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":8,"type":"star","time":250,"x":8}
+@@soundfade{"time":500,"volume":0,"target":"Luger11"}
+@@message{"faceFile":"01_fa_gian_bad1_0_5_2_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2032.mp3","target":"message"}
+	「俺を見つけて、殺しに来い……！！」
+
+//;SE:ルガーマガジンチェンジ　スライド
+
+@@message{"target":"message"}
+	俺は、この暗闇の何処かにいるはずの男たちに。
+	……あいつらに向かって吠え。
+	そして、動き出したロールスロイスに引き金を引く。
+
+//;SE:ルガー　２発　もう１発
+//;SE:金属に当たって跳弾　２発ほど
+
+@@se{"playCount":0,"ambient":false,"id":"Luger12","volume":1,"file":"SE_45luger.mp3"}
+@@colorflush{"color":3187671039,"time":100,"postTime":150,"preTime":50}
+@@soundfade{"time":500,"volume":0,"target":"Luger12"}
+@@wait{"force":false,"time":150}
+@@se{"playCount":0,"ambient":false,"id":"Luger13","volume":1,"file":"SE_45luger.mp3"}
+@@screeneffect{"y":8,"type":"star","time":250,"x":8}
+@@soundfade{"time":500,"volume":0,"target":"Luger13"}
+	――だが、そのロールスロイスは４５口径を食らって
+	もびくともせず、窓ガラスには小さな弾痕がついただ
+	けでその巨体をゆっくり、進ませていた。
+
+@@message{"target":"message"}
+	カッツォ、あいつがそうか――
+
+@@message{"target":"message"}
+	……ウワサには聞いていた。
+	ボスや顧問クラスが使う、特注の防弾車両だ。
+	そいつが今は――
+
+@@message{"faceFile":"","label":"ＣＲ：５役員６","voiceFile":"","target":"message"}
+	「は……早く出せええ！！」
+
+@@message{"target":"message"}
+	クソみたいなペンギン野郎が乗り回していやがる。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_5_1_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2033.mp3","target":"message"}
+	「……バクシー！！
+	　あの車！　防弾だ！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_1_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1384.mp3","target":"message"}
+	「がってん！」
+
+//;SE:バクシーショットガン１発
+//;SE:固い物に着弾　すごい音だけど壊れてない
+@@se{"playCount":0,"ambient":false,"id":"Shotgun4","volume":1,"file":"SE_elephantgun.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@se{"playCount":0,"ambient":false,"id":"bombx4","volume":1,"file":"SE_Weapon_0012.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"FIRE_2","volume":0.6,"file":"SE_Ambient_0026.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@image{"file":"BG03_25_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@soundfade{"time":500,"volume":0,"target":"Shotgun4"}
+	轟音と、爆炎。
+	先頭にいたキャデラックが、水たまりに落っことした
+	メレンゲみたいに一瞬でグズグズになった。
+
+@@soundfade{"time":1500,"volume":0,"target":"bombx4"}
+@@soundfade{"time":1500,"volume":0,"target":"fire4"}
+@@image{"file":"02_st_baxy_divan_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1385.mp3","target":"message"}
+	「うほっ。いい車」
+
+@@soundfade{"time":500,"volume":0,"target":"bombx4"}
+@@soundfade{"time":500,"volume":0,"target":"fire4"}
+	バクシーの大砲が吠えたが――
+	ロールスロイスは板金が歪み、がくんと揺れただけで
+	そのまま進み続ける。
+
+@@message{"target":"message"}
+	散弾でちぎられたはずのタイヤの奥には、ゴムで装輪
+	された鉄のホイールが回っていた。
+	――なるほど。そりゃあ、お高い車なワケだ。
+
+@@image{"file":"02_st_baxy_divan_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_5_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1386.mp3","target":"message"}
+	「でも。ザザザ、ざーんねーん！
+	　こっちも特注……だぜ！」
+
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;SE:バクシーショットガン、折って、また戻す
+
+@@message{"target":"message"}
+	腰のベルトから、図太い散弾の実包を抜いたバクシー
+	がそいつを水平二連に食わせ――
+	大砲じみた銃口を逃げてゆくロールスロイスに向けた。
+
+@@message{"target":"message"}
+	そこに装填されたショットシェル、その中身は――
+	ただの鹿撃ち弾の散弾ではなく、鋼鉄のベアリングを
+	溶けたワックスを流し込んで固めたシロモノだ。
+
+//;SE:バクシーショットガン１発
+//;SE:着弾　装甲貫通　エンスト
+
+@@se{"playCount":0,"ambient":false,"id":"Shotgun5","volume":1,"file":"SE_elephantgun.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@se{"playCount":0,"ambient":false,"id":"kantsu1","volume":1,"file":"SE_A1_08143.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"kantsu1"}
+@@se{"playCount":0,"ambient":false,"id":"brake1","volume":1,"file":"SE_Vehicle_0016.mp3"}
+	バクシーの大砲が吼えると――
+	ロールスロイスの装甲されていた窓に、ボカッと拳が
+	入るぐらいの大穴が空いて。車はがくんと、停まった。
+
+@@soundfade{"time":500,"volume":0,"target":"Shotgun5"}
+@@soundfade{"time":500,"volume":0,"target":"brake1"}
+//;SE:燃えている車の音
+
+@@se{"playCount":0,"ambient":true,"id":"FIRE_3","volume":0.7,"file":"SE_Ambient_0025.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"frame.png"}
+	……一瞬で――水底のような沈黙が押し寄せる。
+	車の燃えている音だけが響く中。
+
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+	装甲の内側で、無数のベアリングが炸裂した車内。
+	ロールスロイスの車体、その隙間から真っ黒い血が街
+	路に滴り始めていた。
+
+@@soundfade{"time":1500,"volume":0,"target":"fire5"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG03_25_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2034.mp3","target":"message"}
+	「……終わりだ。ずらかるぞ、バクシー」
+
+@@image{"file":"02_st_baxy_divan_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1387.mp3","target":"message"}
+	「なんか。なーんか、聞いてたのと違うんですけど。
+	　ＣＲ：５の重鎮どもがそろってるところにカチコミ
+	　かけるって聞いてたんで――」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_4_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1388.mp3","target":"message"}
+	「もっと派手にヒャッハー出来るかと思ったら。
+	　なにこれ。
+	　なんか罪悪感感じるレベルでしょぼいんですけど」
+
+@@message{"target":"message"}
+	……幹部のヤツらが出るかと思ってたんだが。
+
+@@message{"target":"message"}
+	ッ、ファンクーロ！　くそ……
+	あいつら、まだこそこそ隠れていやがるのか……
+
+//;SE:近づいてくるトラック
+@@se{"playCount":0,"ambient":false,"id":"brakex1","volume":0.7,"file":"SE_Vehicle_0016.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"brakex1"}
+@@wait{"force":false,"time":500}
+@@screeneffect{"y":10,"type":"shake","time":250,"x":10}
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0277.mp3","target":"message"}
+	「……ジャン！　おい、ジャン！
+	　そんなトコ突っ立ってねえで、はやく乗れ！
+	　ずらからねえと……マフィアどもが来ちまう！」
+
+@@message{"target":"message"}
+	……来てくれたら、どれだけよかったか。
+	俺はハラの中で吐き捨てながら、マックスに合図をし
+	トラックを停めさせ、バクシーとその荷台に……
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1389.mp3","target":"message"}
+	「ン。どした？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_1_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2035.mp3","target":"message"}
+	「ポリが来るまで５分はかかる。
+	　――ここから電話しておく」
+
+@@soundfade{"volume":0,"time":0}
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_5_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1390.mp3","target":"message"}
+	「え？　ココから？　マジで？」
+
+// →[divan08_03laputa:]
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

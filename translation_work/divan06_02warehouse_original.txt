@@ -1,0 +1,86 @@
+//シーンID[ divan06_02warehouse ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":true,"id":"siren1","volume":0,"file":"SE_siren_C.mp3"}
+@@soundfade{"time":1000,"volume":0.6,"target":"siren1"}
+//;SE:パトカーのサイレン＋消防車サイレンに警鐘、火災
+//;背景:デイバン/中心街（夜、火災）
+
+@@image{"file":"BG03_19_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+	その夜――
+
+@@message{"target":"message"}
+	デイバン市は、かつてない災厄と騒乱のただ中にあっ
+	た。
+
+@@message{"target":"message"}
+	夜半頃から、市街の各所でほぼ同時に火災が発生。
+	工場地帯の倉庫、集荷場、貨物を満載したままの貨車、
+	そして丘陵の中ほどにある山の手の屋敷。
+
+@@message{"target":"message"}
+	火の手が上がらなかったのはダウンタウンの片隅、貧
+	民街くらいだった。
+	その火災は明らかに放火――何者かの犯行だった。
+
+@@message{"target":"message"}
+	デイバン市警のパトカー、そして消防署の車両は全て
+	が出動していたが……
+	燃え上がった炎は、消し止められないまま――
+
+@@message{"target":"message"}
+	その手慣れた放火は、ほとんど類焼することもなく
+	“目標”の建造物を――
+	デイバンの資産を確実に灰と消し炭にしていった。
+
+@@soundfade{"time":1000,"volume":0,"target":"siren1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":true,"id":"fire1","volume":1,"file":"SE_Ambient_0025.mp3"}
+//;背景:デイバン/デイバン港（夜、倉庫火災）
+//;演出SE　火災　勢い強め　何かが弾ける音連続
+//;少し遅れて消防車SE
+//;↓この活動家１、２、３はガチの共産革命かぶれ。革命ごっこで高揚。
+@@image{"file":"BG03_02_05.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"","label":"活動家１","voiceFile":"","target":"message"}
+	「ははは、アル中の火事場泥棒どもが。
+	　今ごろ来ても消せるもんか」
+
+@@message{"faceFile":"","label":"活動家２","voiceFile":"","target":"message"}
+	「この倉庫の中身は――
+	　セルロイドと油脂類、ざっと５トンほど。
+	　さすがによく燃えるぜ」
+
+@@message{"faceFile":"","label":"活動家１","voiceFile":"","target":"message"}
+	「ざまあみろ、肥え太った資本家どもが。
+	　これは人民による赤き鉄槌だ。
+	　貴様らを粉砕するまで振り下ろし続けてやるぜ」
+
+@@message{"faceFile":"","label":"活動家３","voiceFile":"","target":"message"}
+	「よし、撤退だ。
+	　メフィストだったか、この襲撃の仕切りは。
+	　頂くものを頂きにいくとするか」
+
+@@message{"target":"message"}
+	闇の中に潜んでいた男たち――
+	指示されていた資産家の倉庫を全焼させた活動家の男
+	たちは報酬の金額にほくそ笑みながら……
+
+@@soundfade{"time":2500,"volume":0,"target":"fire1"}
+//;SE:走り去る男たち
+
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"FukusuStep1"}
+	布切れで顔を隠し、暗い色の服を着た男たちは。
+	大きなネズミのように、暗がりをぬってその場から走
+	り去った。
+
+// →[divan06_03freightdpt:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@sestop{}
+// END

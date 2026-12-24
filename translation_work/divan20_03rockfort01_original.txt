@@ -1,0 +1,111 @@
+//シーンID[ divan20_03rockfort01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;背景:デイバン/ロックフォート港（昼）
+// ▼BG：画像コマンド
+@@sound{"volume":0,"file":"BGM_bad16.mp3"}
+@@soundfade{"volume":1,"time":1500}
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;※　～四人が初登場したのと同じ場所
+//;演出SE　男たちのざわめき　がやがや　少し活気
+
+@@message{"target":"message"}
+	ロックフォート港に続く、軽便鉄道の線路。
+	赤錆だらけの、地面に走るしみのようなその線路と道
+	路のわきには、掘っ立て小屋のような家が並び……
+
+@@message{"target":"message"}
+	その周囲では、衣食住、全てにあぶれてこのスラムに
+	はみ出したような失業者の男たちが、埃ゴミのように
+	服を着込んだ背を丸め、さまよい、吹き溜まっていた。
+
+@@message{"target":"message"}
+	あちこちで、ドラム缶の中で廃材が燃やされる中――
+	少し前までは、ギャングたちの抗争に怯えて姿を消し
+	ていた彼らも、ここ数日、静かなデイバンに安心して。
+
+//;↓テンション上がる
+@@message{"faceFile":"","label":"失業者３","voiceFile":"","target":"message"}
+	「……そういやあ、よう。
+	　あのウワサ、きいたか？
+	　気の早えサンタクロースがきたって、いう、アレ」
+
+//;↓会話がバグってますが、そういう人々です……
+@@message{"faceFile":"","label":"失業者２","voiceFile":"","target":"message"}
+	「おう、聞いたきいた。
+	　ありゃあ、うわさじゃねえぞ。マジだってうわさだ。
+	　おれの連れのダチも、プレゼントもらったってよ」
+
+@@message{"faceFile":"","label":"失業者２","voiceFile":"","target":"message"}
+	「なんでも、朝起きたらポストに５０ドル入ってたっ
+	　ていうぜ！　別の家には１００ドルだってよ！」
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"失業者３","voiceFile":"","target":"message"}
+	「１００ゥ！！？　すげえ、天国だって買えるぜ！
+	　ああ、ちくしょう！
+	　なんでうちの家にはそのサンタ、来ねえんだ」
+
+@@message{"faceFile":"","label":"失業者１","voiceFile":"","target":"message"}
+	「ばーか。宿無し相手にはサンタもお手上げだってよ。
+	　しっかし……やっぱり、まじか、あの話。
+	　いったい、どこのどいつがそんな――」
+
+@@image{"file":"BG03_60_04.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@effect{"wait":true,"patterns":[{"time":50,"params":{"matrix":[0.3,0.6,0.2,0,0,0.3,0.55,0.18,0,0,0.25,0.45,0.14,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_Sepia","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+@@message{"faceFile":"","label":"失業者２","voiceFile":"","target":"message"}
+	「……それがな。おい、よそでいうなよ」
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"失業者２","voiceFile":"","target":"message"}
+	「その夜中によ、たまたまポストにかねを入れて回っ
+	　ているやつを見た、っていうガキがいてよ。
+	　そのガキ、サンタの野郎と鉢合わせしたらしいや」
+
+@@message{"faceFile":"","label":"失業者１","voiceFile":"","target":"message"}
+	「まさか、本気で赤い服に白い髭のじじいか」
+
+@@message{"faceFile":"","label":"失業者２","voiceFile":"","target":"message"}
+	「いや、それがな……
+	　かねを配ってたのは若い男で……そいつ、ガキにも
+	　かねを手渡して、言ったらしいや」
+
+@@message{"faceFile":"","label":"失業者２","voiceFile":"","target":"message"}
+	「……バッドドッグ・ジャンカルロからのプレゼント
+	　だ、ってよ――たしかに、言ったってよ。
+	　そのガキ、座りションベンしたらしいや」
+
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"EFF4"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@effect{"wait":true,"patterns":[{"time":30,"params":{"matrix":[1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0]},"pattern":"colorMatrix"}],"id":"UC_ResetColor","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"image1"}
+//;疾犬＝やまいぬ
+@@message{"faceFile":"","label":"失業者１","voiceFile":"","target":"message"}
+	「ひえっ……！　ドッグ・グレイブの……
+	　疾犬のジャンカルロの、カネだって……？
+	　それ……やべぇんじゃねえのか」
+
+@@message{"faceFile":"","label":"失業者２","voiceFile":"","target":"message"}
+	「……汚れてたって、かねはカネだあ。そのかねで、
+	　だいぶ助かった家も多いって話だぜ。
+	　ドッグ・グレイブさまさまよ」
+
+@@message{"faceFile":"","label":"失業者３","voiceFile":"","target":"message"}
+	「感謝祭のまえに、この不景気だからなあ。
+	　一家で首吊りとか、夜逃げとか、娘売らねえですん
+	　だ家も多いってよ」
+
+@@message{"faceFile":"","label":"失業者１","voiceFile":"","target":"message"}
+	「いいなあ。
+	　俺らにもちびっと、おすそわけほしいもんだぜ」
+
+@@image{"file":"BG03_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+// →[divan20_03rockfort02:]
+@@sestop{}
+// END

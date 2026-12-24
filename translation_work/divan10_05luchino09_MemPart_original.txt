@@ -1,0 +1,145 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@sound{"volume":1,"file":"BGM_bad08.mp3"}
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad08.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽bad_ev065
+//;リッカルドとルキーノの対決
+//;※↓　リッカルドとルキーノ、対決　イベント画像？
+@@image{"file":"bad_ev065_divan10_05luchino09.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal03_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"tsukamiai12","volume":1,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":12,"type":"shake","time":150,"x":12}
+//08_fa_riccardo_bad1_0_4_2_1_0_0_0_2.png
+@@message{"label":"リッカルド","voiceFile":"riccardo_0260.mp3","target":"message"}
+	「ぐ……！！　くっ、く……そッ……」
+
+@@soundfade{"time":1000,"volume":0,"target":"tsukamiai12"}
+//04_fa_luchino_bad1_0_4_0_1_0_0_2.png
+@@message{"label":"ルキーノ","voiceFile":"luchino_0309.mp3","target":"message"}
+	「……ッ！　どうした……？　もう限界か……！」
+
+@@message{"target":"message"}
+	二人の男は――
+	同じくらいに長躯で、同じくらいの筋力を鍛え上げた
+	二人の偉丈夫は……
+
+@@message{"target":"message"}
+	お互いの手を、手指と腕の剛力を絡め合い――
+	恋人のように手を掴み合った、手四つの形でお互いを
+	捕らえて……向かい合い、潰し合っていた。
+
+//04_fa_luchino_bad1_0_5_2_1_0_0_2.png
+@@message{"label":"ルキーノ","voiceFile":"luchino_0310.mp3","target":"message"}
+	「……ヒザを……ついちまえ、このゴリラ野郎……！
+	　これ以上粘ると――
+	　腕が、折れるぞ……！」
+
+@@message{"target":"message"}
+	その力の対決は――
+	わずかに体格と筋力が勝っているルキーノが優勢だった。
+	リッカルドは、ジリジリと押され……
+
+@@se{"playCount":0,"ambient":false,"id":"misi1","volume":1,"file":"SE_A1_07139_c.mp3"}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@soundfade{"time":500,"volume":0,"target":"misi1"}
+	だが、人間離れした握力がルキーノの手の骨と筋を砕
+	く勢いで軋ませ、抵抗していた――
+	そして……スタミナは、リッカルドが優勢だった。
+
+//08_fa_riccardo_bad1_0_5_0_1_0_0_0_2.png
+@@message{"label":"リッカルド","voiceFile":"riccardo_0261.mp3","target":"message"}
+	「……悪いが――
+	　こっちは現場で身体をいじめてた、もんでね……
+	　そう簡単には……折られんよ！」
+
+//04_fa_luchino_bad1_0_5_0_1_0_0_2.png
+@@message{"label":"ルキーノ","voiceFile":"luchino_0311.mp3","target":"message"}
+	「ぬかせ……！　くたばれ、ロートル……！」
+
+//;ジャンとバクシー到着
+//;SE:走るジャン、ギクッと止まる
+
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"FukusuStep1","volume":1,"file":"SE_Footstep_0005.mp3"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"FukusuStep1"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+	……！？　いた……ルキーノ……！？
+
+@@message{"target":"message"}
+	……見つけた、リッカルドのおっさんと――
+	そして。
+	リッカルドと組み合っている、ルキーノの巨体。
+
+@@message{"target":"message"}
+	流れて吹きすさぶ煙の中、埠頭の端ギリギリで戦って
+	いるその二人に俺は気づき……
+	そして、言葉が、ノドが張り付いて動かない。
+
+//04_fa_luchino_bad1_0_1_3_1_0_0_2.png
+@@message{"label":"ルキーノ","voiceFile":"luchino_0312.mp3","target":"message"}
+	「……く！？　……ッ、ジャン……」
+
+@@message{"target":"message"}
+	その俺に、最初にルキーノが。
+	そしてその気配を察して、リッカルドも俺に気づく。
+	二人は組み合ったまま――
+
+@@se{"playCount":0,"ambient":false,"id":"tsukamiai1","volume":1,"file":"SE_LF_0013.mp3"}
+//08_fa_riccardo_bad1_0_7_0_1_0_0_0_2.png
+@@message{"label":"リッカルド","voiceFile":"riccardo_0262.mp3","target":"message"}
+	「く……！　悪い、な――
+	　こっちの……勝ち、だぜ……
+	　グレゴレッティの、旦那……！」
+
+@@soundfade{"time":500,"volume":0,"target":"tsukamiai1"}
+//04_fa_luchino_bad1_0_5_2_1_0_0_2.png
+@@message{"label":"ルキーノ","voiceFile":"luchino_0313.mp3","target":"message"}
+	「く……カッツォ……！」
+
+@@message{"target":"message"}
+	そして、俺は――
+	弾の残っているルガーをルキーノに向ければ、それで
+	終わる……
+
+@@message{"target":"message"}
+	全てが、じゃないが。
+	このステージでのハナシは、全部終わる――
+	それがわかっていて……動けなかった。
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	……ルキーノを捕虜に――それとも、殺すか？
+
+@@message{"target":"message"}
+	……それが、いちばんクレバーだとはわかっている。
+
+@@message{"target":"message"}
+	……だが――
+
+//;EVここまで▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

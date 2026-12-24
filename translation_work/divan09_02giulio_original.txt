@@ -1,0 +1,72 @@
+//シーンID[ divan09_02giulio ]
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+//;■屋敷に幽閉中のジュリオ。
+//;ジャンの生存とジャンがギャング団ＤＧを組織したことを知ったジュリオは、ジャンの情報を収集し続ける。
+//;精神的にアレ。
+//;黒画面から
+//;演出SE　ラジオのノイズ　～最初は英語のかすれたラジオの音
+@@se{"playCount":0,"ambient":false,"id":"radio1","volume":0,"file":"SE_Electric_0001.mp3"}
+@@soundfade{"time":1000,"volume":0.5,"target":"radio1"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"giulio_room01.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"faceFile":"","label":"ラジオ","voiceFile":"radio_0001.mp3","target":"message"}
+	「……本日も、デイバン市の各所でギャングの
+	　抗争と思われる銃撃戦が、発生しました――
+	　死傷者が多数、出ている模様です……」
+
+@@message{"faceFile":"","label":"ラジオ","voiceFile":"radio_0002.mp3","target":"message"}
+	「デイバン市警はすべての現場を把握できていないと
+	　いう失態を見せており、まだ火災の続いている現場、
+	　死傷者が置き去りの場所もあるという情報が……」
+
+@@soundfade{"time":1000,"volume":0,"target":"radio1"}
+@@message{"faceFile":"","label":"ラジオ","voiceFile":"radio_0003.mp3","target":"message"}
+	「先日から多発している発砲と殺人、抗争事件……
+	　突然デイバンに現れたギャング団、彼らはちまたで――
+	　ドッグ・グレイブ、犬の墓団と呼ばれ恐れられ……」
+
+@@message{"faceFile":"","label":"ラジオ","voiceFile":"radio_0004.mp3","target":"message"}
+	「また、そのギャングのリーダーは、人々の間で……
+	　バッドドッグ、ヤマイヌのジャンカルロと――
+	　そう、呼ばれていますが、その正体は不明で……」
+
+@@message{"faceFile":"","label":"ラジオ","voiceFile":"radio_0005.mp3","target":"message"}
+	「デイバン市警は、ギャング団一味とそのボスの情報
+	　提供を市民に呼びかけています。
+	　バッドドッグ・ジャンカルロ、ご存じの方は……」
+
+//;SE:ラジオのチューニュングを変える　ノイズ
+
+@@se{"playCount":0,"ambient":false,"id":"radio2","volume":0.75,"file":"SE_Electric_0001.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"radio2"}
+	闇の中から、白い蛇のように伸びた手がラジオのダイ
+	ヤルを回し、別のラジオ局ニュースの電波を探す。
+	静寂の中、虫がもがくようなノイズの音だけが響く……
+
+//;もくもくとジャンさん関連の新聞記事をスクラップ。
+@@se{"playCount":0,"ambient":false,"id":"cut1","volume":0.6,"file":"SE_Action_0048.mp3"}
+//05_fa_giulio_bad1_1_3_2_0_0_0_0.png
+@@message{"faceFile":"05_fa_giulio_bad1_1_1_2_3_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0199.mp3","target":"message"}
+	「……フ…………」
+
+@@se{"playCount":0,"ambient":false,"id":"radio3","volume":0.6,"file":"SE_Electric_0001.mp3"}
+@@message{"target":"message"}
+	部屋の中、空気の漏れたような吐息が……暗がりに
+	流れそして、紙を切る鈍い音とノイズの音が暗闇を
+	支配する。
+
+@@soundfade{"time":1500,"volume":0,"target":"radio3"}
+@@soundfade{"time":1000,"volume":0,"target":"cut1"}
+	しばらくすると、鈍い刃物の音は消え――
+	ノイズだけが無機質の水音のように響き続ける……。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@sestop{}
+// →[divan10_01bluenile01:]
+// END

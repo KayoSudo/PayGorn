@@ -1,0 +1,16 @@
+//// ---------------------------------------------------------------------------- ////
+// デバッグ時に表示するシーンID
+@@params{"randomFlg":false,"parameter":{"DebugIDView":"divan20_06rockfort04"},"global":false}
+// ▼▼[divan20_06rockfort04]のシーン呼び出し
+@@call{"clearAfter":false,"id":"__divan20_06rockfort04"}
+//▼条件分岐：複合条件
+@@if{"query":[{"value":"1","name":"Flag_P_VegasEnd_01","exp":"=="},{"value":"1","name":"Flag_P_VegasEnd_02","exp":"=="},{"value":"1","name":"Flag_P_VegasEnd_03","exp":"=="},{"value":"1","name":"Flag_P_VegasEnd_04","exp":"=="}],"type":"and"}
+//○複数の条件の全てに適合したとき
+@@call{"clearAfter":true,"id":"__divan20_06rockfort04_b01_CTRL"}
+@@else
+//×複数の条件のどれにも適合しないとき
+@@call{"clearAfter":true,"id":"__divan20_06rockfort04_a_CTRL"}
+@@endif
+// ▽分岐
+// selectlabel{"label":"＜P_VegasEnd_01 == OFF or P_VegasEnd_02 == OFF or P_VegasEnd_03 == OFF or P_VegasEnd_04 == OFF＞","call":"__divan20_06rockfort04_a_CTRL"}
+// selectlabel{"label":"＜P_VegasEnd_01 == ON and P_VegasEnd_02 == ON and P_VegasEnd_03 == ON and P_VegasEnd_04 == ON＞","call":"__divan20_06rockfort04_b01_CTRL"}

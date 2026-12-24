@@ -1,0 +1,364 @@
+//シーンID[ divan13_01mercury06 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":500}
+//;シーン切り替え　ふつう速度
+//;黒画面から
+//;演出SE　ジッポライターを点火　赤黒い火が　ぽっ
+//;背景:デイバン/中心街/ホテル・マーキュリー/ラウンジ（夜、停電、ライターの灯り）
+
+@@se{"playCount":0,"ambient":false,"id":"lighter1","volume":1,"file":"SE_Misc_0005.mp3"}
+@@wait{"force":false,"time":250}
+@@colorflush{"color":2919235583,"time":100,"postTime":150,"preTime":50}
+@@image{"file":"BG03_27_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"lighter1"}
+	――信号筒の閃光は、もう消えてしまっていた。
+
+@@message{"target":"message"}
+	ライターの火が、暗闇の中に揺らめいて踊る中。
+	缶の中に入れてあったパラフィン漬けの紙束にその火
+	を移したランドルフォは、赤黒い炎の光芒の中、
+
+//;↓最初は、自分たちもぼう然
+@@message{"faceFile":"10_fa_randy_bad1_0_5_0_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0447.mp3","target":"message"}
+	「……。は、ぁ……やった、なあ。ヴァルター」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_3_0_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0521.mp3","target":"message"}
+	「……君も、無事かい。
+	　ヤツらは全員――やった、かな」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_4_1_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0448.mp3","target":"message"}
+	「まだ息してるやつもいるが、まあ。
+	　……ハハッ、は……！
+	　なんてことは、ねえ。な～にが……」
+
+//;↓興奮と緊張、そして怒りが再燃
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"10_fa_randy_bad1_0_6_2_2_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0449.mp3","target":"message"}
+	「なにが……！　コーサ・ノストラだ！
+	　何がマフィアだ、掟だ、ヤクザだ……くそが！
+	　ジャンさんをコケにしやがって……！」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_6_3_2_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0450.mp3","target":"message"}
+	「俺っちはなあ！
+	　あのフィオーレの兄貴にも競り勝ったんだ！
+	　てめえらなんざゴミだ！　ちーとも怖くねえ！」
+
+@@message{"faceFile":"","label":"ボンビエリ組Ｅ","voiceFile":"","target":"message"}
+	「う、う……ぐぁ……
+	　た……たのむ、医者……たすけ……」
+
+//;SE:４５口径１発　グシャビチャア
+
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":1,"file":"SE_Weapon_0040.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"bisya1","volume":1,"file":"SE_ld1_00083.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@wait{"force":false,"time":100}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@soundfade{"time":1500,"volume":0,"target":"Pistol1"}
+@@soundfade{"time":1500,"volume":0,"target":"bisya1"}
+	ランドルフォは、足元で呻いていたヤクザの声がして
+	いたあたりに１発、撃ち込む。
+	飛び散った血と歯がランドルフォの靴を汚した。
+
+@@se{"playCount":0,"ambient":true,"id":"RicStep1","volume":0,"file":"SE_Footstep_0023.mp3"}
+@@soundfade{"time":1500,"volume":1,"target":"RicStep1"}
+	その銃声に、ヴァルターがいまさらビクッとし……
+	そして、そこに。
+	パラフィンの火の外柄から、足音と、光が。
+
+//;SE:歩いてくるリッカルド
+
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+	懐中電灯の灯りが、ゆっくりと歩いてきて――
+	二人に声を投げかけた。
+
+@@image{"file":"BG03_27_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"10_st_randy_002.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@image{"file":"07_st_walther_001.png","y":-14,"target":"image2","flipX":false,"x":800}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@soundfade{"time":500,"volume":0,"target":"RicStep1"}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0305.mp3","target":"message"}
+	「大丈夫か、二人とも。
+	　こっちは……片付いたようだな」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0522.mp3","target":"message"}
+	「ああ。たいしたことは……なかったよ。
+	　表の連中は？」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_1_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0306.mp3","target":"message"}
+	「あらかた、耕してやったさ。
+	　数人、逃したが――」
+
+@@image{"file":"10_st_randy_001.png","y":-14,"target":"image1","flipX":false,"x":400}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"10_fa_randy_bad1_0_4_0_2_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0451.mp3","target":"message"}
+	「ハハッ、ＮＹまで歩いて逃げたか。
+	　もう、このクソどもには……
+	　増援に来てくれる兵隊も残っちゃいねえ」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_0_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0523.mp3","target":"message"}
+	「この雨だからね、市警が来るとしても時間がかかる。
+	　さて、トロフィーを頂いてズラかろう……」
+
+@@image{"file":"BG03_27_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;SE:小型犬、キャンキャンうるさく
+
+@@se{"playCount":0,"ambient":false,"id":"dog1","volume":0.6,"file":"SE_S311-23.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+	そこに――
+	ギャングたち三人が、仕事を、血の復讐を終わらせて
+	仕上げをしようとしている、そこに……
+
+@@message{"target":"message"}
+	リッカルドの姿と灯りに怯えたのか――
+	ドン・ダニーロの飼い犬が、ギャンギャンと耳障りな
+	鳴き声を上げて、駆け回っていた。
+
+@@soundfade{"time":1000,"volume":0,"target":"dog1"}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_2_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0524.mp3","target":"message"}
+	「……ふん。犬の躾も出来ない能無しめ」
+
+@@message{"target":"message"}
+	だが、その犬の駆け回っている方へ足を向けていた
+	ランドルフォが――
+
+//;↓ここの口笛、口で言う感じでもかまいません
+@@message{"faceFile":"10_fa_randy_bad1_0_4_0_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0452.mp3","target":"message"}
+	「ヒュー。はは、こいつはいいや。
+	　――来てみろよ、ヴァルター。おっさんも」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0525.mp3","target":"message"}
+	「うん？　生きているやつがいたかい」
+
+@@se{"playCount":0,"ambient":false,"id":"ugoku1","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":1000,"volume":0,"target":"ugoku1"}
+	ヴァルターと、リッカルドが明かりを持ってテーブル
+	の方へ回る、と……
+
+@@image{"file":"BG03_27_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	ランドルフォは、倒れた肥満体の男の横でケツを落と
+	し、いわゆるンコ座りで。
+	赤黒い灯りの中で、顔を歪め……笑っていた。
+
+@@message{"faceFile":"10_fa_randy_bad1_0_4_1_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0453.mp3","target":"message"}
+	「これ、撃ったのヴァルターだろ。
+	　いい狙いだぜ」
+
+//;腹部銃創。重要器官に当たらず非致命傷。
+@@message{"faceFile":"","label":"ダニーロ","voiceFile":"danilo_0031.mp3","target":"message"}
+	「う、うぐ……ぅ、ぁ、あ…………」
+
+@@message{"target":"message"}
+	そこには、つい数分前までこの場所の支配者として、
+	ヴァルターたちを罵倒し、暴力を振るい、そして。
+	生殺与奪を握っていた男が――
+
+@@message{"target":"message"}
+	コーサ・ノストラ、ボンビエリ一家のカポが。
+	ドン・ダニーロが、シャツを赤く染めて倒れ、太鼓腹
+	を波打たせながら苦悶に喘いで、いた。
+
+//;SE:犬がキャンキャン
+
+@@message{"target":"message"}
+	その男の、飼い主の周囲で、小型犬が狂ったように吠
+	えまわる。
+	男たちは、チラとお互いの顔を見合わせ、
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_2_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0307.mp3","target":"message"}
+	「誇りと、掟と――
+	　腹の脂じゃ、弾は止められなかったな」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_1_2_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0454.mp3","target":"message"}
+	「ハハッ、いい気味だぜ。
+	　ゆっくり楽しめよォ、あんたすぐには死なねえぜ。
+	　その傷じゃあよ」
+
+@@message{"faceFile":"","label":"ダニーロ","voiceFile":"danilo_0032.mp3","target":"message"}
+	「ぐ、く……きさ、まら……！
+	　汚え、ぞ、くされ、糞ギャングどもがぁ……
+	　ワシに、こんなことをしてタダで……　ブアッ！」
+
+//;SE:蹴飛ばす　湿った音
+
+@@se{"playCount":0,"ambient":false,"id":"kick1","volume":0.65,"file":"SE_Weapon_0013.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"gusya1","volume":1,"file":"SE_ld1_00080.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":50}
+@@wait{"force":false,"time":100}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":150}
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+	その男のハラを、血で赤く染まったシャツを無言のヴァ
+	ルターが蹴飛ばしていた。
+	男たちは、哀れな肥満体の老人を見おろし、
+
+@@soundfade{"time":500,"volume":0,"target":"kick1"}
+@@soundfade{"time":500,"volume":0,"target":"gusya1"}
+@@image{"file":"08_st_riccardo_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0308.mp3","target":"message"}
+	「首を切り落として、ずらかるか」
+
+@@se{"playCount":0,"ambient":false,"id":"knife1","volume":0.5,"file":"SE_Weapon_0022.mp3"}
+@@colorflush{"color":-100663297,"time":100,"postTime":250,"preTime":100}
+@@message{"target":"message"}
+	リッカルドが、腰のベルトから大きなナイフを抜く。
+	その刃のきらめきに……
+	苦悶していたダニーロが悲鳴のような息を漏らす。
+
+@@soundfade{"time":500,"volume":0,"target":"knife1"}
+@@message{"faceFile":"","label":"ダニーロ","voiceFile":"danilo_0033.mp3","target":"message"}
+	「ひっ……！　ま、まて……！
+	　きさま、ら……
+	　ワシをころしたり、したら――」
+
+@@message{"faceFile":"","label":"ダニーロ","voiceFile":"danilo_0034.mp3","target":"message"}
+	「ＮＹを……コーサ・ノストラ全部を
+	　敵に……まわすぞ！？
+	　そうしたら、きさまらなぞ……」
+
+@@se{"playCount":0,"ambient":false,"id":"hirou1","volume":1,"file":"SE_LF_0009.mp3"}
+@@image{"file":"BG03_27_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"hirou1"}
+	老人が、脅しにもなっていない恨み言を吐く中。
+	フン、と鼻を鳴らしたランドルフォが――
+	何かを拾い上げて、戻ってきた。
+
+@@image{"file":"10_st_randy_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"10_fa_randy_bad1_0_2_0_2_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0455.mp3","target":"message"}
+	「おう。このハゲ。
+	　チワワの嫁にジャストフィットのビッグ・ボスよぅ」
+
+@@message{"faceFile":"","label":"ダニーロ","voiceFile":"danilo_0035.mp3","target":"message"}
+	「……ぐ、う……きさま……！」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_1_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0456.mp3","target":"message"}
+	「そういや、おまえンとこのアホ息子。
+	　ジャンさんにヤキ入れられたらションベン漏らして、
+	　ベッドの上でシーツ被って震えてた、あいつ」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_0_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0457.mp3","target":"message"}
+	「あのタマナシ野郎。
+	　ここに来るんじゃなかったのか？」
+
+@@message{"faceFile":"","label":"ダニーロ","voiceFile":"danilo_0036.mp3","target":"message"}
+	「ぅ、う……ゆる、さんぞ、きさまあ……！
+	　このカタキは、せがれが……きさまらを……！」
+
+@@image{"file":"10_st_randy_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"10_fa_randy_bad1_0_1_2_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0458.mp3","target":"message"}
+	「そうかい。ハハァ。
+	　――実はな。
+	　あの坊ちゃん、もうここに来てるんだわ」
+
+//;↓フ、と陰惨に笑った感じで
+@@message{"faceFile":"07_fa_walther_bad1_0_0_2_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0526.mp3","target":"message"}
+	「…………」
+
+@@message{"faceFile":"","label":"ダニーロ","voiceFile":"danilo_0037.mp3","target":"message"}
+	「な、なに……？　ガブリエーレ、が……まさか――」
+
+@@message{"target":"message"}
+	その老人の前で――
+	ランドルフォは、さっき拾い上げた雑巾の固まりの
+	ようなものを……
+
+@@message{"target":"message"}
+	薄汚れた金髪が血でこびりついた、首……
+	否、中身の頭蓋と筋を抜かれた、若い男の首の皮を。
+	破れた袋のようなそれを――
+
+//sound{"volume":1,"file":"BGM_bad05.mp3"}
+//;SE:ベチャ　肉の音
+
+@@se{"playCount":0,"ambient":false,"id":"becya1","volume":1,"file":"SE_A5_13413.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical03_blood.png"}
+@@image{"file":"BG03_27_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_03_red_and_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical03_blood.png"}
+@@soundfade{"time":1500,"volume":0,"target":"becya1"}
+@@message{"target":"message"}
+	ランドルフォは、その生乾きのデスマスクを広げて
+	見せる――
+
+@@message{"faceFile":"","label":"ダニーロ","voiceFile":"danilo_0038.mp3","target":"message"}
+	「ひっ……ひ、ひ！？　ひああああ……！！
+	　が、ガブ……！
+	　うわ、うあああ……！　あああ……！」
+
+@@message{"target":"message"}
+	ダニーロは、ようやく――
+	その生肉のデスマスクが、誰のものか悟り、そして。
+	さっき、ギャングたちが持ってきた、首。
+
+@@message{"target":"message"}
+	中に武器を隠していた、あの首が……
+	最愛の一人息子のそれだったと、気づいてしまい――
+	悲鳴と罵声が、言葉にならない絶叫になっていた。
+
+@@image{"file":"BG03_27_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"","label":"ダニーロ","voiceFile":"danilo_0039.mp3","target":"message"}
+	「くあ、あああ……！　くそぁああ……！
+	　きさ、きさ、まあらあ……！
+	　ああ！　ぅああ……！」
+
+@@image{"file":"07_st_walther_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"07_fa_walther_bad1_0_2_2_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0527.mp3","target":"message"}
+	「……僕らを舐め過ぎだよ、あんた。
+	　教会でやり損ねたあのとき――
+	　全員でゴッサムに逃げていれば助かったかもね」
+
+@@message{"target":"message"}
+	これ以上はない、というくらい冷たい声でヴァルター
+	が言い捨てる。
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0309.mp3","target":"message"}
+	「それで――どうする」
+
+@@message{"target":"message"}
+	時計の針を見、そして。
+	その唇が、静かに……笑い、歪んでいた。
+
+@@message{"faceFile":"07_fa_walther_bad1_0_2_1_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0528.mp3","target":"message"}
+	「ごめん、リッカルド。
+	　――厨房の方から、小さいソースパンと、あと。
+	　包丁と。お皿を１枚、持ってきてくれないかな」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0310.mp3","target":"message"}
+	「ん？　そんなもの、どうするんだ」
+
+@@image{"file":"07_st_walther_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"07_fa_walther_bad1_0_0_2_0_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0529.mp3","target":"message"}
+	「……ふふ、すぐにわかるよ」
+
+// →[divan13_02newspaper:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

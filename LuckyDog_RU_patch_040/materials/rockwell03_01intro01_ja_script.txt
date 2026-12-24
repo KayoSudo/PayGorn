@@ -1,0 +1,346 @@
+//シーンID[ rockwell03_01intro01 ]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":3000}
+@@se{"playCount":0,"ambient":true,"id":"bug2","volume":0,"file":"SE_A5_11356.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"bug","volume":0.05,"file":"SE_A5_15469.mp3"}
+@@soundfade{"time":1500,"volume":0.2,"target":"bug2"}
+//;演出　SE　じんわり入ってくる
+//;SE:プチプチわじゃわじゃ　ウジ虫の群れ
+@@wait{"force":false,"time":3000}
+@@message{"target":"message"}
+	……音が　する
+
+@@message{"target":"message"}
+	……音が　している　ずっとしていた
+
+//;演出　画面ブレ？　ちょっと意識が戻る
+@@se{"playCount":0,"ambient":true,"id":"bug3","volume":0.2,"file":"SE_A5_11356.mp3"}
+	……何も無いそこで、音だけがしていた。
+
+@@message{"target":"message"}
+	…………いまいましい音だ。
+
+@@message{"target":"message"}
+	……消えない、いつまでも続いている音。
+
+@@message{"target":"message"}
+	……俺がもう消えて何も無いのに、音だけがしている。
+
+@@message{"target":"message"}
+	……いまいましい、苛立つ音。
+	……何の音だ――
+	……何で、音なんかが聞こえている？　何の音だ？
+
+//;SE:プチプチ　ジリジリ　大きめに
+//;画面　ノイズインなど？
+//;演出　少しウェイト
+@@message{"target":"message"}
+	ああ、わかった。
+	虫の音だ、これ。
+	――地面を埋め尽くした、泥の海みたいな虫ども。
+
+@@message{"target":"message"}
+	うじ虫、死肉食いの甲虫。羽根のないハエども。
+	それらが群れて、混ざり合って、からみ合って。
+	――俺の身体をかじって、すすって、食らう音だ。
+
+//;SE:プチプチ　ジリジリ　大きめに
+@@soundfade{"time":1500,"volume":0,"target":"bug3"}
+@@soundfade{"time":1500,"volume":0,"target":"bug2"}
+@@soundfade{"time":1500,"volume":0,"target":"bug"}
+	ああ、そうだった。
+
+@@message{"target":"message"}
+	俺は死んだんだった
+
+@@soundfade{"time":500,"volume":0,"target":"bug3"}
+@@soundfade{"time":500,"volume":0,"target":"bug2"}
+@@soundfade{"time":500,"volume":0,"target":"bug"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false,"time":3000}
+//;フェードアウト　
+//;演出SE　上の虫の音に、電球の音、ラジオの音など
+//;ウェイト長め？
+//;背景:ロックウェル/GDアジト/監禁部屋（夜、照明）
+// ▼BG：画像コマンド
+@@image{"file":"BG02_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"bed","volume":1,"file":"SE_bed.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"01_fa_gian_bad1_1_8_4_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_0796.mp3","target":"message"}
+	「……ァ！！　……ッぁあああ！！　……！」
+
+//;SE:ギシギシベッドで跳ね起きる
+@@message{"target":"message"}
+	――なんだ？
+
+@@message{"target":"message"}
+	………………なんだ？　何だったっけ？
+	…………何がわからない？
+	……最初は、それすら解らなかった。
+
+@@soundfade{"volume":0,"target":"bed"}
+@@message{"faceFile":"01_fa_gian_bad1_1_8_3_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_0797.mp3","target":"message"}
+	「……カっ……。――ハァ、は、はあ、はあ……」
+
+@@message{"target":"message"}
+	……最初は、自分が何なのかすらわからなかった。
+	……呼吸をするのすら忘れていた。
+	……本能が、苦しさでもがいて肺を動かし、息をして。
+
+@@message{"target":"message"}
+	そうして――
+	乾ききったボロクズに火が回るように、最初は自分の
+	名前が、そしてそれを火種にして……。
+
+@@message{"target":"message"}
+	……俺は、ジャンカルロ、だ。
+	……ムショぐらし、チンピラ。
+	……ここは――ムショ、じゃない？？　どこだ？？
+
+@@message{"target":"message"}
+	……それに――何で、身体中がこんなに痛む？？
+	……なんで――俺は、手錠なんかしている？
+	……どうして、俺はこんなところにいる？？
+
+@@message{"target":"message"}
+	一瞬で、世界中のすべてが？？で覆われる。
+	ここは――
+
+@@message{"target":"message"}
+	俺は、身じろぎするだけでギシギシ鳴くおんぼろのベッ
+	ドの上で、同じくらいきしむ首と身体を動かす。
+	ここは……
+
+@@message{"target":"message"}
+	最初は、箱の中にいる、と感じた。
+	小さなベッドと小さな真っ暗な窓。そして扉。
+	独房よりも狭く感じる、細長い部屋だった。
+
+//;演出？　古い裸電球　漏電ジリジリ
+@@message{"target":"message"}
+	この部屋の中に、頼りない灯りをばらまく裸電球。
+	接触が悪いのか、漏電の音がジリジリ鳴り続けていた。
+
+@@message{"target":"message"}
+	……ああ――
+
+@@message{"target":"message"}
+	さっきから、耳の奥で響いていた音は、こいつだ。
+	……ウジ虫の歯ぎしりの正体だ。
+	俺は、ぼんやりその電球を見……。
+
+//;SE:チャリ　手錠が鳴る
+@@se{"playCount":0,"ambient":false,"id":"lock","volume":1,"file":"SE_Misc_0025.mp3"}
+	……クソッ、なんだあこりゃあ……
+
+@@message{"target":"message"}
+	俺は、自分の有様を見る。
+	身体中が痛むわけだった、俺の身体は、目につく所が
+	ほとんど、擦り傷かアザがあって、そして。
+
+@@message{"target":"message"}
+	……両手は、はっきりわかる古びた血で汚れた手錠が
+	はめられて、いた。
+	そんな俺は、身に覚えのないシャツとズボンを着……
+
+@@message{"target":"message"}
+	さっきまで掛けられていた、薄黄色の古びたシーツは
+	くしゃくしゃになって、ホコリだらけの床に落ちてし
+	まっていた。
+
+@@message{"target":"message"}
+	そんな部屋の中には――
+	俺が横になっていたベッド以外は、何も無い。
+	本当に、何も無い。
+
+@@soundfade{"volume":0,"target":"lock"}
+	窓はあるが……。
+
+@@message{"target":"message"}
+	もういちどそれを見た途端に、ゾワッと来た。
+	その窓は、後付けの鉄枠で補強され、顔も出せない小
+	窓にされている。
+
+@@message{"target":"message"}
+	あのドアは……。
+
+@@message{"target":"message"}
+	その周囲だけ不自然に突き出て――。
+	おんぼろビルの格安賃貸オフィス、という感じの古び
+	た内装の中で、不釣り合いに頑丈そうなドア――
+
+@@message{"target":"message"}
+	……しかも、そいつにはノブがついてない。
+	……俺はそれを見……気分が次第に悪く――
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"target":"image1","alpha":0.5,"y":-14,"flipX":false,"file":"BG02_03_02bokeh.png"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"damage_01.png"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"01_fa_gian_bad1_1_5_4_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_0798.mp3","target":"message"}
+	「……ぐ、ぷ……！　ゥエ、えええ……」
+
+@@message{"target":"message"}
+	俺は、ベッドの上で身体を折って苦悶にのたうった。
+	――猛烈な吐き気が俺を襲った。
+	なんだ……？　なんで…………。
+
+@@message{"target":"message"}
+	……胃液すら吐けない、最悪の吐き気、苦悶。
+	……胃袋が空っぽ、喉は焼けたように乾ききっていた。
+	……呼吸するたびに、鼻の奥、喉が乾きに痛む。
+
+@@message{"target":"message"}
+	その激痛が導火線になって――
+
+@@sound{"volume":0,"file":"BGM_bad22.mp3"}
+@@soundfade{"volume":1,"time":500}
+	長い眠り、いや、死んだようだった気絶の中から記憶
+	が、憎悪が炎になって湧き上がって来ていた。
+	……あの野郎……！！
+
+@@message{"faceFile":"01_fa_gian_bad1_1_5_6_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0799.mp3","target":"message"}
+	「……！！　バク……シィ……！！
+	　あの、クソ野郎……がぁああ…………」
+
+@@message{"target":"message"}
+	俺は憎悪と屈辱と絶望に歯をむいて――
+	あの最低のキチガイ野郎の名前を、うめいた。
+	――この、無人の。ホコリ臭い、何も無い部屋の中で。
+
+@@message{"faceFile":"01_fa_gian_bad1_1_4_6_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_0800.mp3","target":"message"}
+	「あの野郎……！　ぶっ殺す…………」
+
+@@message{"target":"message"}
+	一瞬で、記憶が嘔吐のように溢れ出してきた。
+	……そうだ、俺は――
+	あの刑務所で、失敗して…………
+
+//;回想？　刑務所の暴動
+
+@@message{"target":"message"}
+	あのキチガイ野郎に捕まって、そうして…………
+	仲間も、組織も、命令も全て失った――
+	俺は、すべてを失ってあのギャングに捕まって…………
+
+//;回想？　捨てられている４人分の囚人服
+
+@@message{"target":"message"}
+	そうして――……そう、だ…………。
+
+//;回想？　銃撃、不意打ちバクシー一味
+
+@@message{"target":"message"}
+	そうして……俺は、あのキチガイに――――
+
+//;回想？　バクシーにレイプされるジャン
+
+@@message{"target":"message"}
+	……そうだった、俺はあいつに――――
+
+@@message{"target":"message"}
+	……く、グ……！！　くそ、クッソォ……！！
+
+//;SE:手錠が鳴る
+
+@@image{"file":"BG02_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@se{"playCount":0,"ambient":false,"id":"lock2","volume":1,"file":"SE_Misc_0025.mp3"}
+@@message{"target":"message"}
+	そう、だった……！！　この手錠も、身体中の傷も！！
+	……あの野郎……！！
+	俺は、居ないのがわかっているあのキチガイを探し、
+
+@@effect{"wait":false,"patterns":[{"ease":"Cubic","easeType":"easeInOut","time":1500,"params":{"$y":14,"$x":25},"pattern":"move"},{"ease":"Cubic","easeType":"easeInOut","time":2500,"params":{"$y":0,"$x":-50},"pattern":"move"},{"ease":"Cubic","easeType":"easeInOut","time":1500,"params":{"$y":-14,"$x":25},"pattern":"move"}],"id":"UC_Search","motionBlur":false,"loop":false,"blurAlpha":0.5,"target":"back"}
+	無人の、無機質にホコリだらけの部屋の中を見……。
+	そして……。
+	やりきれない、無力なうめき声と息を漏らした。
+
+@@soundfade{"volume":0,"target":"lock2"}
+	くそ、くそ……！　ファック、ヴァッファンクーロ！
+
+@@message{"target":"message"}
+	……どこ、だよここは――
+
+@@message{"target":"message"}
+	……あの野郎、いったい…………
+
+@@message{"target":"message"}
+	何もかも、分からなかった。
+	どうして、俺はまだ生きている？
+	ここはいったい、どこなんだ…………？？
+
+@@message{"target":"message"}
+	俺は、ガチガチ鳴る手錠の手で顔を覆い――
+	……無残で、死よりも深い絶望にまみれた現実から逃
+	避したがっている記憶を、アタマからひきずりだす。
+
+@@message{"target":"message"}
+	そうだ…………。
+	俺は、あのキチガイにオモチャにされて……。
+
+@@effectcommand{"command":"commandStop","id":"UC_Search"}
+//;回想？　森の中のフォード
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG04_04_02.png","y":-14,"flipX":false,"target":"image1"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"pattern":"amf04_cylindrical01_vrt.png"}
+@@wait{"force":false,"time":1000}
+//
+@@image{"target":"EFF1","alpha":0.4,"y":-14,"flipX":false,"file":"BG00_01_black.png"}
+@@mosaic{"cross":true,"time":1500}
+@@message{"target":"message"}
+	捕まって、連れて行かれた、んだった…………。
+	そう、だ……。
+	あいつも、死にぞこないだった。腹を撃たれていて……
+
+@@message{"target":"message"}
+	それでも、俺は車に押し込まれたまま――
+
+//;回想？　森の中の道
+//;回想？　郊外の道路　連続？
+
+@@image{"file":"BG04_03_01.png","y":-14,"flipX":false,"target":"image1"}
+@@mosaic{"cross":true,"time":1500}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	車が走っている間、時おり俺は意識を取り戻し……
+	その車が、ひどいデコボコ道を走り……
+	それから、幹線道路に入って夜通し走り――
+
+@@image{"file":"BG03_64_04.png","y":-14,"flipX":false,"target":"image1"}
+@@mosaic{"cross":true,"time":1500}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	途中で車を捨てた……
+	キチガイは火をつけてそいつを燃やしていた……
+	そして、別の車にのりかえて……
+
+//;回想？　ロックウェルの街　郊外の遠景
+
+@@image{"file":"BG02_01_01.png","y":-14,"flipX":false,"target":"image1"}
+@@mosaic{"cross":true,"time":1500}
+@@wait{"force":false,"time":500}
+@@message{"target":"message"}
+	途中で、あのときのヤクをまた流し込まれて……
+	――そうだ……それで、気付いたら、見知らぬ街に入っ
+	ていて……
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG02_03_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"pattern":"amf04_cylindrical01_vrt.png"}
+	――いま……ここ、だった……
+
+@@message{"target":"message"}
+	――ということは…………。
+
+@@sestop{}
+// →[rockwell03_01intro02:]
+// END

@@ -1,0 +1,89 @@
+//シーンID[ divan10_01bluenile02 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_1","volume":1,"file":"SE_A6_14393.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki_1"}
+@@sound{"volume":1,"file":"BGM_bad04.mp3"}
+//;背景:デイバン/花街（朝）
+// ▼BG：画像コマンド
+@@image{"file":"BG03_30_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+//;SE:公衆電話　受話器を上げる　コイン１個
+//;ダイアル　市内局番
+//;ここのヴァルター、電話の向こうです
+//07_fa_walther_bad1_0_1_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ヴァルター","voiceFile":"walther_0359_phone.mp3","target":"message"}
+	「――ランディ、きみかい」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_0_6_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0337.mp3","target":"message"}
+	「……おう。
+	　こっちは終わったぜ、ヴァルター。
+	　ああ、どうってこたあねえよ」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_4_0_0_0_0_0_0_0.png","label":"ランドルフォ","voiceFile":"randy_0338.mp3","target":"message"}
+	「ユダヤのじじいと、俺のオンナのオジキに、な。
+	　ちょろっとハナシ通して、それで終わりサ。
+	　――契約は取り付けた。連中は……中立だ」
+
+//07_fa_walther_bad1_0_2_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ヴァルター","voiceFile":"walther_0360_phone.mp3","target":"message"}
+	「――よくやった、ランディ。
+	　これで、第三勢力からの介入はないものとして
+	　こちらは作戦行動が取れるね、上出来だよ」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_1_5_1_0_0_1_1_0.png","label":"ランドルフォ","voiceFile":"randy_0339.mp3","target":"message"}
+	「は……ハハッ、ちょろいもんだったぜ。
+	　ル・オモっても、まあただのジジイよ。
+	　俺の手のひらでコロコロさせておいたから――」
+
+//;↓ランドルフォの自慢を完全スルー
+//07_fa_walther_bad1_0_1_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ヴァルター","voiceFile":"walther_0361_phone.mp3","target":"message"}
+	「――では、予定通り始めようか。
+	　ドッグ・グレイブの、第二ステージ開幕だ」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_7_3_0_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0340.mp3","target":"message"}
+	「……おい、おま。俺のハナシ……」
+
+//07_fa_walther_bad1_0_1_1_0_0_0_0.png
+@@message{"faceFile":"","label":"ヴァルター","voiceFile":"walther_0362_phone.mp3","target":"message"}
+	「――これから襲撃を開始、その指揮に入る。
+	　ランディ。３０分後に、また連絡をくれないか。
+	　緊急の場合はそちらから……」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_1_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0341.mp3","target":"message"}
+	「ああ、クソッ！　――わかったよ。
+	　俺は予定通り……
+	　リッカのおっさんたちのケツ持ちに回るぞ」
+
+//07_fa_walther_bad1_0_0_0_0_0_0_0.png
+@@message{"faceFile":"","label":"ヴァルター","voiceFile":"walther_0363_phone.mp3","target":"message"}
+	「――ああ、頼むよ。
+	　それじゃあ……始めるとしようか」
+
+@@message{"target":"message"}
+	……電話の向こうで、ヴァルターが口だけで笑う。
+	それが見えるようだった。
+	そして――
+
+//;SE:電話が切れる　プツ　ツーツー
+
+@@se{"playCount":0,"ambient":false,"id":"Juwaki_Oku","volume":1,"file":"SE_A6_14397.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"Juwaki_Oku"}
+	――電話が切られた。
+	ゴクッとつばを飲み……
+	ランドルフォも自分の車へと走り出した。
+
+// →[divan10_02dgattack01:]
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

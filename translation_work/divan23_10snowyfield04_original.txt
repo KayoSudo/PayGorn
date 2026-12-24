@@ -1,0 +1,322 @@
+//シーンID[ divan23_10snowyfield04 ]
+
+//;SE:遠くからエンジン音　クラクションの長い音　プアーーーーン
+@@se{"playCount":0,"ambient":false,"id":"klaxon1","volume":0.5,"file":"SE_Vehicle_0007.mp3"}
+@@image{"file":"BG50_01_06.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+	……ん？
+	俺とバクシーが、汚れた雪の中から飛び出そうと呼吸
+	を合わせ、跳ねようとした……時だった。
+
+@@message{"target":"message"}
+	……ん？
+
+@@soundfade{"time":1500,"volume":0,"target":"klaxon1"}
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_3_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1926.mp3","target":"message"}
+	「……ん？」
+
+@@message{"faceFile":"","label":"シカゴマフィア58","voiceFile":"","target":"message"}
+	「クッソ！　死ね、死ねやあ野良犬……！
+	　……ん？　な……なんだ……」
+
+@@soundfade{"time":250,"volume":0,"target":"klaxon1"}
+@@se{"playCount":0,"ambient":false,"id":"klaxon2","volume":0.5,"file":"SE_Vehicle_0006.mp3"}
+//;SE:遠くからエンジン音　クラクションの長い音　プアーーーーン
+//;SE:連打するクラクション　パパッ、パーン！
+@@message{"faceFile":"","label":"警官４","voiceFile":"","target":"message"}
+	「な……ん、だ……？」
+
+@@soundfade{"time":1000,"volume":0,"target":"klaxon2"}
+@@se{"playCount":0,"ambient":false,"id":"engine1","volume":0.5,"file":"SE_B7_04075.mp3"}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG03_69_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+//;↓ここのマックスの叫び、SEとして出力？
+//;名前表示なし
+@@sound{"volume":1,"file":"BGM_bad25.mp3"}
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_2_0_0.png","label":"マックス","voiceFile":"max_0427.mp3","target":"message"}
+	「……ぅおああああああーーーっ……！！」
+
+@@message{"target":"message"}
+	吹雪の彼方から……何かの、ラッパのような怪音。
+	それに、爆発しそうなエンジンの轟音。
+	そして……牛か、デカイ犬か、なにかの吠える……
+
+@@message{"target":"message"}
+	火星人の戦車か……？　気の早い黙示録の天使……か？
+
+@@message{"target":"message"}
+	……ぎょっとするような、音。
+	それが、吹雪の何処かから――大きくなってきていた。
+	あきらかに、こちらに突進してきていた。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_5_0_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1927.mp3","target":"message"}
+	「こりゃあ……。――あ！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_2_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2827.mp3","target":"message"}
+	「……後ろか！？　――あ」
+
+@@soundfade{"time":250,"volume":0,"target":"klaxon2"}
+	俺たちは、後方……
+
+@@message{"target":"message"}
+	その怪音がデイバン市街の方向から響いてくるのに、
+	そして――
+	その音を撒き散らす、吹雪の向こうの影に気づく。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_7_1_1_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1928.mp3","target":"message"}
+	「……！　こっちだ！！」
+
+//;SE:雪の中、ズボッとジャンプ
+
+@@se{"playCount":0,"ambient":false,"id":"tsukamu1","volume":1,"file":"SE_LF_0015.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"jump1","volume":1,"file":"SE_B3_13453.mp3"}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+	おう、と俺が応えるより早く。
+	バクシーの手が俺のシャツの襟首をひっつかみ、その
+	まま――俺の視界がブレるほどの、加速。
+
+@@soundfade{"time":500,"volume":0,"target":"tsukamu1"}
+@@soundfade{"time":500,"volume":0,"target":"jump1"}
+	俺を掴んで跳んだバクシーが、数ヤード横の雪だまり
+	の中に落ちて転がった。
+
+@@message{"target":"message"}
+	その、俺たちが数秒前までいた道路の雪の上を。
+
+@@soundfade{"time":500,"volume":1,"target":"engine1"}
+//;至近距離　突っ込んでくるマックスのトラック
+//;SE:エンジン全開　クラクション
+@@se{"playCount":0,"ambient":false,"id":"klaxon2_plus","volume":1,"file":"SE_Vehicle_0007.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG03_69_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_2_0_0.png","label":"マックス","voiceFile":"max_0428.mp3","target":"message"}
+	「ぅおおおおおおーーーッ……！！」
+
+@@soundfade{"time":1500,"volume":0,"target":"klaxon2_plus"}
+	あ……あの、バカ……！！
+
+@@message{"target":"message"}
+	突っ込んできたのは、一台のトラック。だった。
+	その運転席には――
+	顔中を口にして吠えている男の、顔。
+
+@@message{"target":"message"}
+	――マックス！？　あのアホ、なんで…………！？
+
+@@message{"target":"message"}
+	あまりに、突然過ぎて――
+	俺が一瞬、固まってしまった、そこに。
+
+@@message{"faceFile":"","label":"シカゴマフィア58","voiceFile":"","target":"message"}
+	「な、な……なんだあのやろ……！　うわ！！」
+
+@@soundfade{"time":250,"volume":0,"target":"klaxon2_plus"}
+//;SE:車で撥ねる、ドガッ！！
+@@se{"playCount":0,"ambient":false,"id":"MaxCarAttack","volume":1,"file":"SE_Action_0040.mp3"}
+@@colorflush{"color":3271557119,"time":100,"postTime":150,"preTime":50}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"faceFile":"","label":"シカゴマフィア59","voiceFile":"","target":"message"}
+	「ファーック！！　撃て、撃てえ！！
+	　バッドドッグの仲間かもしれん……殺せ！！」
+
+@@soundfade{"time":250,"volume":0,"target":"MaxCarAttack"}
+//;演出SE　撃ちまくるマフィアたち
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":0.7,"file":"SE_Weapon_0034.mp3"}
+@@colorflush{"color":3271557119,"time":100,"postTime":150,"preTime":50}
+@@message{"faceFile":"","label":"警官４","voiceFile":"","target":"message"}
+	「な、なんだあのトラック……！？
+	　まずい、突っ込んでくる！！
+	　……ええい、発砲！！　あいつを停めろぉお！」
+
+@@soundfade{"time":1500,"volume":0,"target":"engine1"}
+//;演出SE　警官隊も全力射撃
+
+@@se{"playCount":0,"ambient":false,"id":"Pistol2","volume":0.7,"file":"SE_Weapon_0038.mp3"}
+@@colorflush{"color":3254779903,"time":100,"postTime":150,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"MachineGun1","volume":0.7,"file":"SE_Weapon_0006.mp3"}
+	この場にあった銃口が――
+	気が狂ったように撃ちまくり、錆色の炎と弾を吐く。
+	撃っていないのは、俺とバクシーの銃だけだった。
+
+@@message{"target":"message"}
+	マフィアたちと、検問の警官隊の銃。
+	無数の拳銃と、マシンガン、そしてショットガンが――
+	雪道を、坂の勢いをつけて突っ込んでくるトラックに。
+
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG03_69_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+//;SE:トラック、撃ちまくり　トラックに着弾　ガラス、車体ズタボロ
+@@soundfade{"time":1000,"volume":0.3,"target":"Pistol1"}
+@@soundfade{"time":1000,"volume":0.3,"target":"Pistol2"}
+@@soundfade{"time":1000,"volume":0.3,"target":"MachineGun1"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@se{"playCount":0,"ambient":false,"id":"MachineGun1_plus","volume":0.7,"file":"SE_Weapon_0003.mp3"}
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_2_0_0.png","label":"マックス","voiceFile":"max_0429.mp3","target":"message"}
+	「ぅあああああ……！！　じゃ……ジャァアアアン！！
+	　乗れぇええええええ…………！！」
+
+@@soundfade{"time":1000,"volume":0.5,"target":"Pistol1"}
+@@soundfade{"time":1000,"volume":0.5,"target":"Pistol2"}
+@@soundfade{"time":1000,"volume":0.5,"target":"MachineGun1"}
+@@soundfade{"time":1000,"volume":0.5,"target":"MachineGun1_plus"}
+	何かを、マックスが叫んでいた。
+	だがその絶叫は、無数の銃声と着弾の音に引き裂かれ
+	て意味をなさず――トラックは突進を続ける。
+
+//;SE:そこにかぶせて撃ちまくり　着弾しまくり
+@@se{"playCount":0,"ambient":false,"id":"MachineGun2","volume":0.7,"file":"SE_Weapon_0004.mp3"}
+@@message{"faceFile":"01_fa_gian_bad1_0_8_2_4_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2828.mp3","target":"message"}
+	「……！　マックス……！！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_6_5_1_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1929.mp3","target":"message"}
+	「……あの、アホ。死にに来やがった……！」
+
+@@message{"target":"message"}
+	俺の存在を忘れてしまったような、マフィアどもと警
+	官隊の銃口、その銃撃がトラックを撃ちまくる。
+	ガラスは一瞬で粉みじん、車体に無数の穴があき……
+
+//;SE:撃ちまくり、撃たれまくり
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"faceFile":"","label":"シカゴマフィア59","voiceFile":"","target":"message"}
+	「クソッ、ファック！！　なんだあのトラック……！？」
+
+@@message{"faceFile":"","label":"警官４","voiceFile":"","target":"message"}
+	「ま、まずい、停まらない……ぞ！！
+	　退避、退避ーッ！！」
+
+@@message{"faceFile":"11_fa_max_bad1_0_8_0_0_0_2_0_0.png","label":"マックス","voiceFile":"max_0430.mp3","target":"message"}
+	「……！！　ジャン、バクシー……！！
+	　乗れぇえええ！！」
+
+//;SE:急ブレーキ　だが　ズルズルズル雪を滑る
+@@se{"playCount":0,"ambient":false,"id":"brake1","volume":1,"file":"SE_Vehicle_0017.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"brake2","volume":1,"file":"SE_B7_04077.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG03_69_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@soundfade{"time":500,"volume":0,"target":"MachineGun2"}
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_2_0_0.png","label":"マックス","voiceFile":"max_0431.mp3","target":"message"}
+	「……あっ。あっあっ、ア……？　あ……！！」
+
+@@message{"target":"message"}
+	トラックの車輪から、ブレーキが燃えるほどの轟音が
+	響いて火花が散った……が。
+	どうやら、ブレーキを全力で踏んだらしかったが。
+
+@@soundfade{"time":1000,"volume":0.1,"target":"Pistol1"}
+@@soundfade{"time":1000,"volume":0.1,"target":"Pistol2"}
+@@soundfade{"time":1000,"volume":0.1,"target":"MachineGun1"}
+//;SE:ズルズルズルー　そこから、車衝突　ゴイン！
+
+@@soundfade{"time":500,"volume":0,"target":"brake1"}
+@@soundfade{"time":500,"volume":0,"target":"brake2"}
+@@se{"playCount":0,"ambient":false,"id":"doka1","volume":1,"file":"SE_Vehicle_0025.mp3"}
+@@colorflush{"color":3372220415,"time":100,"postTime":150,"preTime":50}
+@@message{"target":"message"}
+	ズタボロになったマックスのトラックは、坂になった
+	雪道をそのまま……雪を蹴立てながら、滑ってゆく。
+	その進路にあった、道路封鎖のパトカーにぶつけ、
+
+@@soundfade{"time":500,"volume":0,"target":"doka1"}
+//;SE:車をこすりながら　ガリガリガリ　ズルズルー
+//;SE:それを追いかける発砲
+
+@@se{"playCount":0,"ambient":false,"id":"brake3","volume":0.6,"file":"SE_B7_04077.mp3"}
+	ひっかけたパトカーを横転させたトラックは、そのま
+	ま。
+
+@@message{"faceFile":"","label":"シカゴマフィア59","voiceFile":"","target":"message"}
+	「クッソ！　ふざけやがって、撃て、うてえ！」
+
+@@message{"faceFile":"","label":"警官３","voiceFile":"","target":"message"}
+	「まずい！！　突破される！」
+
+@@se{"playCount":0,"ambient":false,"id":"MachineGun3","volume":0.7,"file":"SE_Weapon_0005.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"doka3"}
+@@soundfade{"time":1500,"volume":0,"target":"brake3"}
+//;SE:再び撃たれまくる
+
+@@soundfade{"time":1000,"volume":0.5,"target":"Pistol1"}
+@@colorflush{"color":3405774847,"time":100,"postTime":150,"preTime":50}
+@@soundfade{"time":1000,"volume":0.5,"target":"Pistol2"}
+@@soundfade{"time":1000,"volume":0.55,"target":"MachineGun1"}
+	トラックは、ブレーキが何の意味もないままに――
+	その車体に乗った運動エネルギーを武器に、雪道を疾
+	走し、滑り……バリケードに突き進んでゆく。
+
+@@soundfade{"time":1000,"volume":0,"target":"Pistol1"}
+@@soundfade{"time":1000,"volume":0,"target":"Pistol2"}
+@@soundfade{"time":1000,"volume":0,"target":"MachineGun3"}
+@@soundfade{"time":1000,"volume":0,"target":"MachineGun1"}
+@@image{"file":"BG03_69_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"01_fa_gian_bad1_0_5_2_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2829.mp3","target":"message"}
+	「……マックス！！　あの、バカ……！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_2_1_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1930.mp3","target":"message"}
+	「……！！　っしゃあ。　――伏せろ、ジャン！」
+
+@@se{"playCount":0,"ambient":false,"id":"fuseru1","volume":1,"file":"SE_B3_03119.mp3"}
+@@image{"file":"BG50_01_06.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"snow01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+	バクシーは低く、そう叫ぶなり――
+	俺の身体をひっつかんで、もろともに雪の中に伏せ。
+
+@@soundfade{"time":500,"volume":0,"target":"fuseru1"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_5_1_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1931.mp3","target":"message"}
+	「ヒャッハアアア！　助けが来たぜええ！
+	　ジャァアン！　あのトラックに飛び乗れえええ！」
+
+@@message{"target":"message"}
+	雪の中に伏せ、口だけを吹雪の風の中に開いて――
+	バクシーは、周囲の空気をビリビリ震わせる大声で吠
+	え、そしてまた、俺の身体をかばうように雪の中へ。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_3_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2830.mp3","target":"message"}
+	「……お、おい……？　……カッツォ、くそっ」
+
+@@message{"target":"message"}
+	……バクシーのハラが、分かった。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_2_1_0_1_0_0.png","label":"バクシー","voiceFile":"baxy_1932.mp3","target":"message"}
+	「……無茶しやがって。マックス、あばよ――」
+
+@@se{"playCount":0,"ambient":false,"id":"truck1","volume":0.6,"file":"SE_B7_04075.mp3"}
+	俺と、バクシーが雪の中に伏せる……その前で、
+
+//;SE:トラック、バリケードを踏み潰し突進　木が砕けるバキバキイ！
+//;SE:撃ちまくり　トラックを追う
+
+@@se{"playCount":0,"ambient":false,"id":"baki1","volume":1,"file":"SE_392.mp3"}
+@@colorflush{"color":3355443199,"time":100,"postTime":150,"preTime":50}
+@@message{"target":"message"}
+	マックスのトラックは、銃弾でズタボロにされながら。
+	凍りついた雪の坂道を転げ落ちるようにして突進――
+	そのまま、バリケードを踏み越え粉砕し、
+
+@@soundfade{"time":1000,"volume":0,"target":"truck1"}
+@@soundfade{"time":500,"volume":0,"target":"baki1"}
+	――吹雪の向こうへ、消えていってしまった。
+
+// →[divan23_10snowyfield05:]
+@@sestop{}
+// END

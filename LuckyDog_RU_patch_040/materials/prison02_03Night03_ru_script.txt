@@ -1,0 +1,781 @@
+//シーンID[ prison02_03Night03 ]
+// 雨のSEは前シーンからひきつづき
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;■夜間の囚人移送
+//;刑務所内のゴンザレスを始末するために、囚人を装って潜入を試みるバクシー一味。
+//;ついでに買収した看守を使ってＣＲ５の連絡員を騙し、指令書を奪う。
+//;背景:森の道路（夜、雨）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":false,"id":"Night03TruckIN01","volume":1,"file":"SE_Vehicle_0037.mp3"}
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	Сквозь темноту, дождь
+	и туман выхлопных газов
+	к Мэдисонской тюрьме
+
+@@message{"target":"message"}
+	медленно двигалась
+	колонна с заключёнными,
+	то и дело останавливаясь.
+
+@@message{"target":"message"}
+	У дороги, вдоль цепочки фар,
+	осталось несколько грузовиков:
+	у одних отказал мотор,
+
+@@message{"target":"message"}
+	другие завязли
+	или съехали с обочины
+	в кусты.
+
+@@se{"playCount":3,"ambient":false,"id":"Whistle_x3","volume":1,"file":"SE_B3_17586.mp3"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@message{"faceFile":"","label":"Надзиратель 6","voiceFile":"","target":"message"}
+	«Сюда! Первая машина, стой!
+	Хорошо!
+	Теперь за синим фонарём!»
+
+@@message{"faceFile":"","label":"Гвардеец 1","voiceFile":"","target":"message"}
+	«Потом пришлите
+	несколько пустых грузовиков!
+	Пусть вытянут эти развалины,
+
+@@message{"faceFile":"","label":"Гвардеец 1","voiceFile":"","target":"message"}
+	нашим машинам
+	не справиться!»
+
+//;大事＝おおごと
+@@message{"faceFile":"","label":"Надзиратель 6","voiceFile":"","target":"message"}
+	«Знаю! Главное,
+	брошенные машины стерегите!
+	Удерёт хоть кто-нибудь —
+
+@@message{"faceFile":"","label":"Надзиратель 6","voiceFile":"","target":"message"}
+	беды не оберёмся!»
+
+@@soundfade{"time":500,"volume":0,"target":"Whistle_x3"}
+	Качались слабые огни
+	фонарей надзирателей
+	и гвардейцев.
+
+@@message{"target":"message"}
+	За ними двигались машины,
+	ещё способные ехать.
+
+@@message{"target":"message"}
+	Сломавшиеся и съехавшие
+	с дороги грузовики
+	бросили на обочине.
+
+@@message{"target":"message"}
+	В отдалении маячили
+	редкие фигуры гвардейцев.
+	Вроде как охраняли.
+
+@@message{"target":"message"}
+	Гвардейцев было мало,
+	рвения — ещё меньше.
+	Не заключённые их занимали,
+
+@@message{"target":"message"}
+	а проклятый дождь,
+	затекавший под пончо.
+
+@@message{"target":"message"}
+	Под наглухо запертыми тентами
+	брошенных грузовиков,
+	в холодной сырости и темноте,
+
+@@message{"target":"message"}
+	жутко кашляли
+	и тихо стонали заключённые.
+
+@@message{"target":"message"}
+	Один такой грузовик
+	занесло на грязной дороге.
+	Он пересёк обочину
+
+@@message{"target":"message"}
+	и увяз
+	среди лесных кустов.
+
+@@message{"target":"message"}
+	Водитель уехал
+	на другой машине.
+	Остались лишь гвардейцы поодаль
+
+@@message{"target":"message"}
+	и надзиратель из Мэдисона.
+	К грузовику…
+
+@@soundfade{"time":1000,"volume":0,"target":"Night03TruckIN01"}
+//;SE:雨　泥道を進む男たち
+
+@@se{"playCount":0,"ambient":false,"id":"CR5SPY_Step01","volume":1,"file":"SE_Footstep_0048.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal03_blow.png"}
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"target":"message"}
+	Из леса приближались
+	приглушённые шаги.
+	Съёжившийся в тени грузовика
+
+@@message{"target":"message"}
+	надзиратель, похожий
+	на перепуганного зверька…
+
+@@se{"playCount":0,"ambient":false,"id":"Guard7_GunSet","volume":0.75,"file":"SE_Weapon_0042.mp3"}
+@@soundfade{"time":250,"volume":0,"target":"CR5SPY_Step01"}
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«К… кто там?..»
+
+@@soundfade{"time":250,"volume":0,"target":"Guard7_GunSet"}
+	Он вздрогнул,
+	направил пистолет в темноту.
+	Голос дрожал.
+
+@@message{"target":"message"}
+	Но тревоги свистком
+	надзиратель не поднял.
+	Ему ответили…
+
+@@message{"faceFile":"","label":"Связной 1","voiceFile":"","target":"message"}
+	«Это ты?.. Мы — “Первый ход”».
+
+@@message{"target":"message"}
+	Из темноты донёсся
+	сдержанный мужской голос.
+	Надзиратель замешкался
+
+@@message{"target":"message"}
+	и наконец
+	выдавил ответ…
+
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«А!.. П-понятно.
+	Я… “Второй ход”».
+
+@@message{"target":"message"}
+	Услышав отзыв,
+	мужчины на миг замерли,
+	затем двинулись вперёд.
+
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+//;↓ＣＲ：５の連絡員。警戒しているものの、はめられているとは思わず、少し余裕。
+@@message{"faceFile":"","label":"Связной 1","voiceFile":"","target":"message"}
+	«Значит, ты.
+	Прости, что задержались.
+	Ты тут один?»
+
+//;↓マフィアを裏切ってるんで内心ビクビク
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«Д-да… да, один.
+	Гвардейцы в машину залезли,
+	от дождя прячутся.
+
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	Всё в порядке…
+	Мне говорили…»
+
+@@message{"faceFile":"","label":"Связной 2","voiceFile":"","target":"message"}
+	«Давайте побыстрее.
+	Скоро и этот грузовик повезут?
+	Открой сзади, там наши».
+
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«П-понял. Погоди…»
+
+//;SE:足音　鎖と鍵がガチャガチャ
+@@se{"playCount":0,"ambient":false,"id":"Guard7_Chain01","volume":1,"file":"SE_Misc_0018.mp3"}
+@@message{"target":"message"}
+	Промокший надзиратель
+	возился у заднего борта,
+	под струями воды с тента.
+
+@@message{"target":"message"}
+	Наконец попал ключом в замок,
+	открыл его
+	и освободил цепь…
+
+@@soundfade{"time":250,"volume":0,"target":"Guard7_Chain01"}
+@@se{"playCount":0,"ambient":false,"id":"Guard7_Unlock01","volume":1,"file":"SE_Misc_0021.mp3"}
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«О-открыл…»
+
+@@soundfade{"time":250,"volume":0,"target":"Guard7_Unlock01"}
+@@se{"playCount":0,"ambient":false,"id":"Truck_DoorOpen","volume":1,"file":"SE_Facilities_0015.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf04_cylindrical03_hrz.png"}
+@@soundfade{"time":1500,"volume":0,"target":"Truck_DoorOpen"}
+@@soundfade{"time":1000,"volume":0.5,"target":"Rain01"}
+@@soundfade{"time":1000,"volume":0.5,"target":"Rain02"}
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.4,"y":-14,"flipX":false,"file":"gradation_01_rev.png"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"","label":"Связной 1","voiceFile":"","target":"message"}
+	«Хорошо, потом ещё поможешь.
+	Эй… Спокойно, брат,
+	это мы».
+
+@@message{"target":"message"}
+	Вышедшие из леса мужчины
+	в плащах негромко обратились
+	под открытый тент.
+
+@@message{"target":"message"}
+	Говорили по-итальянски,
+	будто подчёркивая:
+	свои.
+
+@@message{"target":"message"}
+	В ответ…
+
+//;↓ＣＲ：５連絡員を騙すため、緊張した感じで
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«Ага, ждали вас…»
+
+@@message{"target":"message"}
+	Из-под обвисшего тента,
+	из черноты, похожей на трещину,
+	донёсся напряжённый голос.
+
+@@message{"target":"message"}
+	Тоже по-итальянски.
+	Мужчины снаружи
+	переглянулись и кивнули.
+
+@@message{"faceFile":"","label":"Связной 1","voiceFile":"","target":"message"}
+	«Хорошо…»
+
+//;連絡員２:……。合言葉を頭のなかで再確認。
+@@message{"faceFile":"","label":"Связной 2","voiceFile":"","target":"message"}
+	«Как поживает
+	великий герцог Феррары?»
+
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«Certo, прекрасно.
+	Но озабочен вопросом
+	наследника».
+
+@@message{"faceFile":"","label":"Связной 1","voiceFile":"","target":"message"}
+	«Хорошо…»
+
+@@se{"playCount":0,"ambient":false,"id":"SPY1_BagOpen","volume":1,"file":"SE_Action_0014.mp3"}
+@@message{"target":"message"}
+	Проверив пароль,
+	мужчины в плащах
+	кивнули друг другу.
+
+@@message{"target":"message"}
+	Один открыл кожаную сумку
+	и достал свёрток
+	в тонкой резиновой оболочке…
+
+@@soundfade{"time":250,"volume":0,"target":"SPY1_BagOpen"}
+@@se{"playCount":0,"ambient":false,"id":"SPY1_Handover","volume":1,"file":"SE_Apparel_0002.mp3"}
+@@message{"faceFile":"","label":"Связной 1","voiceFile":"","target":"message"}
+	«Вот он. Передай, ладно?
+	Внутри всё устроено.
+	Перед обыском тебя будет ждать
+
+@@message{"faceFile":"","label":"Связной 1","voiceFile":"","target":"message"}
+	парикмахер.
+	Он это…»
+
+@@soundfade{"time":250,"volume":0,"target":"SPY1_Handover"}
+@@message{"faceFile":"","label":"Связной 2","voiceFile":"","target":"message"}
+	«Обязательно передай.
+	Нужно срочно доставить приказ
+	командиру Ортолани.
+
+@@message{"faceFile":"","label":"Связной 2","voiceFile":"","target":"message"}
+	Сами мы уже
+	не справляемся…»
+
+@@message{"target":"message"}
+	Двое мужчин в плащах.
+	Члены коза ностры,
+	посланные CR:5.
+
+@@message{"target":"message"}
+	Обращаясь к товарищу в кузове,
+	они продолжали говорить.
+	Словно от облегчения,
+
+@@message{"target":"message"}
+	что дело сделано,
+	стали чуть разговорчивее.
+
+@@message{"target":"message"}
+	Они вручили свёрток
+	товарищу, который
+	отправлялся в тюрьму,
+
+@@message{"target":"message"}
+	успокоились
+	и совершенно не заметили…
+
+//;SE:雨の音　ジャブと足音
+@@soundfade{"time":1000,"volume":0.7,"target":"Rain01"}
+@@soundfade{"time":1000,"volume":0.7,"target":"Rain02"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"BG00_01_black_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+@@se{"playCount":0,"ambient":false,"id":"Baxy_Step01","volume":0.4,"file":"SE_A5_01006.mp3"}
+@@wait{"force":false,"time":250}
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«У… у-у…»
+
+@@soundfade{"time":500,"volume":0,"target":"Baxy_Step01"}
+@@message{"target":"message"}
+	За их спинами,
+	под дождём, надзиратель
+	незаметно выключил фонарь.
+
+@@message{"target":"message"}
+	Маленький огонёк погас.
+
+//;トラックの中の囚人に向かって
+@@message{"faceFile":"","label":"Связной 1","voiceFile":"","target":"message"}
+	«Ладно. Дальше на тебя надеемся».
+
+@@message{"faceFile":"","label":"Связной 2","voiceFile":"","target":"message"}
+	«Идём, пока гвардейцы
+	и легавые не верну…
+	Гх… э!..»
+
+//;SE:水がはね散る　首の閉まる音
+
+@@se{"playCount":0,"ambient":false,"id":"SPY2_Spalash01","volume":1,"file":"SE_A5_13404.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"SPY2_Hangup","volume":1,"file":"SE_RBSE_0244.mp3"}
+@@message{"target":"message"}
+	Внезапно силуэт одного
+	из мужчин в плащах
+	взмыл в дождливую тьму.
+
+@@message{"target":"message"}
+	Руки и ноги забились.
+	Но тут же…
+
+@@soundfade{"time":1000,"volume":0,"target":"SPY2_Spalash01"}
+@@soundfade{"time":500,"volume":0,"target":"SPY2_Hangup"}
+//;SE:首の骨折れる
+@@se{"playCount":0,"ambient":false,"id":"SPY2_BoneCrush","volume":1,"file":"SE_ld1_00258.mp3"}
+@@image{"file":"damage_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":500,"volume":0,"target":"SPY2_BoneCrush"}
+@@message{"faceFile":"","label":"Связной 2","voiceFile":"","target":"message"}
+	«Гх… кх…»
+
+@@message{"target":"message"}
+	Во тьме раздался
+	отвратительный звук.
+	Подвешенное тело обмякло.
+
+@@message{"target":"message"}
+	Второй мужчина
+	увидел товарища…
+
+@@message{"faceFile":"","label":"Связной 1","voiceFile":"","target":"message"}
+	«Что?.. Ч-что за?!»
+
+@@se{"playCount":0,"ambient":false,"id":"SPY1_Step03","volume":1,"file":"SE_A5_01006.mp3"}
+@@message{"target":"message"}
+	Тот в мгновение ока
+	стал трупом,
+	висящим в воздухе.
+
+@@message{"target":"message"}
+	Оставшийся мужчина
+	растерянно отшатнулся…
+
+@@soundfade{"time":500,"volume":0,"target":"SPY1_Step03"}
+@@message{"target":"message"}
+	И увидел чудовище,
+	одной рукой державшее труп
+	за сломанную шею.
+
+@@message{"target":"message"}
+	Чудовище
+	высотой с дерево…
+
+//;このシーンのバクシーはゲーム中では？？？と表記
+//;キャラクターを隠すため、セリフは息などメインで
+//;静かに腕とか腹に力を込めて、ふんッ
+//; バクシーの名前開示まで？？？等
+
+//baxy_0001.mp3：音がアレなのでカット
+//message{"label":"？？？","voiceFile":"","target":"message"}
+//「――……」
+
+@@message{"faceFile":"","label":"Связной 1","voiceFile":"","target":"message"}
+	«Гх?! Ты… Ах ты!.. Кх!..»
+
+@@se{"playCount":0,"ambient":false,"id":"SPY1_Hangup","volume":1,"file":"SE_LF_0015.mp3"}
+	Раньше, чем мафиози
+	успел выхватить пистолет,
+	невероятно высокий человек,
+
+@@message{"target":"message"}
+	похожий на вставшую
+	на хвост змею,
+	схватил и поднял его.
+
+@@soundfade{"time":250,"volume":0,"target":"SPY1_Hangup"}
+//;SE:ガッシと首を捕まれ　ぼきりん
+
+@@se{"playCount":0,"ambient":false,"id":"BoneCrush","volume":1,"file":"SE_ld1_00259.mp3"}
+@@image{"file":"damage_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	Одной лишь силой рук
+	этот человек-чудовище
+	повесил двух крепких мужчин.
+
+@@message{"target":"message"}
+	Теперь он скучающе
+	швырнул оба трупа
+	в кусты.
+
+@@soundfade{"time":250,"volume":0,"target":"BoneCrush"}
+@@se{"playCount":0,"ambient":false,"id":"SPY1_Down","volume":1,"file":"SE_Action_0008.mp3"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«И-и… А-а-а!..»
+
+@@soundfade{"time":1000,"volume":0,"target":"SPY1_Down"}
+	Чудовище словно
+	не замечало надзирателя,
+	скорчившегося в грязи.
+
+@@message{"target":"message"}
+	Только сплюнуло
+	попавшую в рот
+	дождевую воду.
+
+@@se{"playCount":0,"ambient":false,"id":"GDMamber_TouchDown","volume":1,"file":"SE_Footstep_0033b.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"GDMamber_TouchDown_Splash","volume":1,"file":"SE_A5_13404.mp3"}
+	Раздвинув тент,
+	из кузова перед ним
+	спрыгнули заключённые.
+
+@@message{"target":"message"}
+	Мощные тела,
+	жестокие лица…
+
+@@soundfade{"time":1000,"volume":0,"target":"GDMamber_TouchDown"}
+@@soundfade{"time":1000,"volume":0,"target":"GDMamber_TouchDown_Splash"}
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_01_black_filter.png"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«Ха! Сразу клюнули.
+	Тупые итальяшки!»
+
+@@message{"faceFile":"","label":"Заключённый C","voiceFile":"","target":"message"}
+	«Ха-ха! Старший,
+	заждались мы вас!»
+
+@@message{"target":"message"}
+	Они склонились перед
+	высоченным здоровяком,
+	жестоко ухмыляясь.
+
+@@message{"target":"message"}
+	Один из них…
+
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«П… пощадите…»
+
+@@message{"faceFile":"","label":"Заключённый C","voiceFile":"","target":"message"}
+	«Не убьём.
+	Если и дальше всё сделаешь
+	как договорились».
+
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«У… у-у…
+	Я… знаю…»
+
+@@message{"target":"message"}
+	Надзиратель —
+	купленный за гроши
+	и запуганный сообщник банды —
+
+@@message{"target":"message"}
+	бессильно опустил голову.
+
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«Моё почтение,
+	старший!..»
+
+@@message{"faceFile":"","label":"Заключённый C","voiceFile":"","target":"message"}
+	«Ждали вас, старший…»
+
+@@message{"target":"message"}
+	Из-под приоткрытого тента
+	в кусты спрыгнули
+	ещё несколько заключённых.
+
+@@message{"target":"message"}
+	Свёрток, оставшийся
+	от убитых мафиози…
+
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«Старший, вот тот самый…»
+
+@@message{"target":"message"}
+	Страшные люди
+	в тюремных робах.
+	Бандиты GD — Grave Digger.
+
+@@message{"target":"message"}
+	Они передали высокому чудовищу
+	свёрток, отнятый у CR:5.
+
+//message{"label":"？？？","voiceFile":"baxy_0002.mp3","target":"message"}
+//「……ン？」
+
+@@se{"playCount":0,"ambient":false,"id":"Tear_Mail1","volume":0.6,"file":"SE_Apparel_0011.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"Tear_Mail1"}
+	Два глаза уставились
+	на прорезиненный свёрток,
+	словно в темноте открылись
+
+@@message{"target":"message"}
+	ещё две дыры.
+	Большие руки
+	с лёгкостью разорвали оболочку.
+
+@@message{"target":"message"}
+	Внутри оказался бархат,
+	а под ним — стопка бумаг
+	такого яркого алого цвета,
+
+@@message{"target":"message"}
+	что они будто
+	светились во тьме.
+
+@@message{"target":"message"}
+	Одну из них
+	подхватили зубы чудовища.
+
+//;SE:紙がバリバリ
+@@se{"playCount":0,"ambient":false,"id":"Tear_Mail2","volume":0.7,"file":"SE_B9_07097.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"Tear_Mail2"}
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«А… это…
+	Те самые приказы мафии,
+	о которых нам донесли.
+
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	Их нужно срочно…
+	А…»
+
+@@message{"target":"message"}
+	Бандит заговорил
+	было тревожно,
+	но чудовище не слушало.
+
+@@message{"target":"message"}
+	Разодрало зубами
+	одну из пачек и раскрыло её
+	под потоками дождя.
+
+//;↓なんだ？　をかすれた声の雰囲気で
+@@message{"label":"???","voiceFile":"baxy_0003.mp3","target":"message"}
+	«Чё это… такое?»
+
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«Это… старший…
+	Велели к папаше
+	как есть доставить.
+
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	Может, не стоит
+	заглядывать внутрь?..»
+
+@@message{"faceFile":"","label":"Заключённый C","voiceFile":"","target":"message"}
+	«А… старший…
+	Вы итальянский знаете?»
+
+//;↓バクシーのここのセリフは、低くうなってる雰囲気で
+//;このシーンではキャラクターを？？のままぼかします
+@@message{"label":"???","voiceFile":"baxy_0004.mp3","target":"message"}
+	«По… бег… Босс, значит?..»
+
+@@message{"faceFile":"","label":"Заключённый C","voiceFile":"","target":"message"}
+	«А… что там…
+	написано-то?..»
+
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«Д-дурак!
+	Лучше не знать!..»
+
+@@message{"target":"message"}
+	Бандиты спохватились
+	и опустили головы:
+	лучше больше не вмешиваться.
+
+@@message{"target":"message"}
+	Чудовище перед ними
+	склонило голову набок.
+
+//;↓バクシーのここのセリフは、低くうなってる雰囲気で
+//;このシーンではキャラクターを？？のままぼかします
+@@message{"label":"???","voiceFile":"baxy_0005.mp3","target":"message"}
+	«Босс?.. Уступить?..
+	Ха! Вот оно что!..»
+
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«Что… старший?..»
+
+@@message{"target":"message"}
+	Великан словно
+	один что-то понял.
+	Вернул бандитам
+
+@@message{"target":"message"}
+	промокшее красное письмо,
+	будто ненужную бумажку:
+	интерес к нему пропал.
+
+@@message{"label":"???","voiceFile":"baxy_0006.mp3","target":"message"}
+	«Иди».
+
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«Д-да!.. Эй, давай!»
+
+@@se{"playCount":0,"ambient":false,"id":"Baxy_Ware","volume":1,"file":"SE_LF_0013.mp3"}
+	Стоявший у грузовика солдат,
+	крупнее прочих, но ниже
+	возвышавшегося над ним чудовища,
+
+@@message{"target":"message"}
+	резко поклонился.
+	Снял тюремную куртку
+	и протянул её великану.
+
+@@soundfade{"time":250,"volume":0,"target":"Baxy_Ware"}
+@@se{"playCount":0,"ambient":false,"id":"GDGang_Step1","volume":0.6,"file":"SE_S182-51.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"GDGang_Step1"}
+	Вместо куртки
+	он получил разорванный свёрток
+	и, не оглядываясь,
+
+@@message{"target":"message"}
+	умчался в дождливую
+	ночную тьму.
+
+@@sestop{"id":"GDGang_Step1"}
+@@message{"label":"???","voiceFile":"baxy_0007.mp3","target":"message"}
+	«Эй».
+
+@@message{"faceFile":"","label":"Заключённый B","voiceFile":"","target":"message"}
+	«Да, да! Старший!..»
+
+@@se{"playCount":0,"ambient":false,"id":"Baxy_Jump","volume":1,"file":"SE_LF_0015.mp3"}
+	Надев робу подручного,
+	чудовище повернулось
+	с неожиданной лёгкостью.
+
+@@message{"target":"message"}
+	Промокшее огромное тело
+	мгновенно взлетело в кузов
+	и исчезло под тентом.
+
+@@soundfade{"time":250,"volume":0,"target":"Baxy_Jump"}
+//;わかってんな？:確認ではなく脅しの意味合い
+@@message{"faceFile":"","label":"Заключённый C","voiceFile":"","target":"message"}
+	«Так… Эй, ты.
+	Дальше по плану.
+	Усёк?»
+
+@@message{"label":"Надзиратель 7","target":"message"}
+	«Д… да, я знаю.
+	Но… с деньгами
+	точно всё в порядке будет?
+
+@@message{"label":"Надзиратель 7","target":"message"}
+	С долгами…
+	Вы правда…»
+
+@@message{"label":"Заключённый C","target":"message"}
+	«Если всё сделаешь
+	как велено. Твою бабу
+	с детишками хоть продай —
+
+@@message{"label":"Заключённый C","target":"message"}
+	и то на сопливый платок
+	не хватит. Так что старайся».
+
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«У-у…
+	Я… знаю…»
+
+@@se{"playCount":0,"ambient":false,"id":"Truck_DoorClose","volume":1,"file":"SE_Facilities_0044.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf04_cylindrical04_hrz.png"}
+@@soundfade{"time":1000,"volume":0,"target":"Truck_DoorClose"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":750,"volume":0.9,"target":"Rain01"}
+@@soundfade{"time":750,"volume":0.9,"target":"Rain02"}
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.5,"y":-14,"flipX":false,"file":"BG00_01_black_filter.png"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@message{"target":"message"}
+	Продажный надзиратель
+	убедился, что в кузове
+	ровно «положенное» число людей.
+
+@@message{"target":"message"}
+	Задёрнул тент.
+	Дрожащими руками
+	запер цепь на замок.
+
+@@soundfade{"time":1000,"volume":0,"target":"Truck_DoorClose"}
+@@se{"playCount":0,"ambient":false,"id":"Night03TruckIN_Last","volume":1,"file":"SE_Vehicle_0037.mp3"}
+@@image{"file":"BG00_02_yellow_filter.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+@@image{"file":"BG04_05_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+	Вспышки фар грузовика,
+	приехавшего на буксировку,
+	падали на застрявшую машину.
+
+@@message{"target":"message"}
+	Её силуэт проступал
+	среди чёрного леса.
+
+@@message{"faceFile":"","label":"Надзиратель 7","voiceFile":"","target":"message"}
+	«У… у-у!..
+	Эй, сюда!»
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":1500,"volume":0,"target":"Night03TruckIN_Last"}
+// →[prison03_01AM01:]
+@@soundfade{"time":1500,"volume":0,"target":"Rain01"}
+@@soundfade{"time":1500,"volume":0,"target":"Rain02"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@sestop{}
+@@wait{"force":false,"time":1500}
+// END
+//■□■□■□■□■□■□■□■□■
+//　ここまで体験版
+//■□■□■□■□■□■□■□■□■

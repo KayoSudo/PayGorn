@@ -1,0 +1,453 @@
+//シーンID[ divan03_08ivan13 ]
+
+@@sound{"volume":1,"file":"BGM_bad05.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG03_35_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.25,"y":-14,"flipX":false,"file":"smoke.png"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"volume":0,"time":1500}
+	その瞬間、
+
+//;SE:カメラのシャッターとフラッシュ、旧式の玉がぽーん
+//;同時再生処理
+
+@@se{"playCount":0,"ambient":false,"id":"camera","volume":1,"file":"SE_camera_and_flash_over.mp3"}
+@@colorflush{"color":3657433087,"time":10,"postTime":50,"preTime":50}
+@@wait{"force":false,"time":1000}
+@@message{"target":"message"}
+	……！？
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_4_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0263.mp3","target":"message"}
+	「まぶしっ……！」
+
+@@soundfade{"volume":0,"target":"camera"}
+	……なんだ！？
+	突然の閃光に、俺は、そしてイヴァンも――
+	目を潰され、その場で固まってしまっていた。
+
+@@message{"target":"message"}
+	その俺に、
+
+@@sound{"volume":1,"file":"BGM_bad11.mp3"}
+@@image{"file":"02_st_baxy_divan_002_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;……チ、熱っつ:フラッシュ交換しようとして触ったら熱い
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_2_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1268.mp3","target":"message"}
+	「ンー。いいカオだぜえ。二人ともよう。
+	　もう１枚イッとくけ？
+	　……チ、熱っつ」
+
+@@message{"target":"message"}
+	……バクシーの野郎だった。
+	表の見張りを始末して、そして――
+	こいつがシャッターをぶち破って……
+
+@@message{"target":"message"}
+	……今まで、存在を忘れていた。
+	そのバクシーが、転がっていた大きなカメラを抱え、
+	そのフラッシュを交換しながら――
+
+@@message{"target":"message"}
+	ギイイッと、大きな口を三日月のように笑わせながら
+	俺と、イヴァンの方を見ていた。
+	……俺は、まだあっけにとられ。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_2_4_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1851.mp3","target":"message"}
+	「な……。なにやってんだ、おま……」
+
+@@message{"target":"message"}
+	だが、バクシーはそれに応えず。
+	慣れた手つきで、カメラの尻から抜き出した乾板を新
+	しいものに差し替え、そして。
+
+//;演出SE:カメラのシャッターとフラッシュ、旧式の玉がぽーん
+@@se{"playCount":0,"ambient":false,"id":"camera2","volume":1,"file":"SE_camera_and_flash_over.mp3"}
+@@colorflush{"color":3892314111,"time":10,"postTime":50,"preTime":50}
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_2_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0264.mp3","target":"message"}
+	「う、うわ！　てめえ、クソ……」
+
+@@soundfade{"volume":0,"target":"camera2"}
+	やっと、イヴァンが動いて手で目の前を覆う。
+	バクシーは俺とイヴァンの２枚めを写すと――
+	やはり慣れた手つきで、電球と乾板を交換する。
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_3_0_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0265.mp3","target":"message"}
+	「なんだあ、てめえは！？
+	　まさか、ジャン、こいつてめえの……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_5_0_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1852.mp3","target":"message"}
+	「……うるせえ！　つーか、おいバクシー！？」
+
+@@message{"target":"message"}
+	だが、バクシーはやはり応えないまま……
+	カメラを抱え、今度は別の被写体を。
+
+//;演出SE、カメラのシャッターとフラッシュ、旧式の玉がぽーん
+//;～さっきより軽めで
+@@se{"playCount":0,"ambient":false,"id":"camera3","volume":1,"file":"SE_camera_and_flash_over.mp3"}
+@@colorflush{"color":3875536895,"time":10,"postTime":50,"preTime":50}
+@@message{"label":"ロザーリア","voiceFile":"rosalia_0008.mp3","target":"message"}
+	「……。……ぅ……」
+
+@@soundfade{"volume":0,"target":"camera3"}
+@@message{"faceFile":"06_fa_ivan_bad1_1_5_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0266.mp3","target":"message"}
+	「あ、てめ！　何してんだゴラァ！？
+	　……！　あ、あ！　お嬢……！！」
+
+@@message{"target":"message"}
+	バクシーは、鼻歌など歌いながら。
+	電球と乾板を交換、そして今度は俺に撃ち抜かれた足
+	を血まみれにして転がっている肥満体を……
+
+//;SE:蹴り
+@@se{"playCount":0,"ambient":false,"id":"kick","volume":1,"file":"SE_A1_07132.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@message{"faceFile":"","label":"ボナビータ","voiceFile":"buonavita_0024.mp3","target":"message"}
+	「……グ、ブ！　ギ……ひ、ぃいい！」
+
+@@message{"target":"message"}
+	ボナビータとかいう野郎の身体を蹴飛ばして仰向けに
+	させると、豚のような悲鳴を上げるそのデブ野郎にカ
+	メラを向け――
+
+@@soundfade{"volume":0,"target":"kick"}
+//;演出SE、カメラのシャッターとフラッシュ、旧式の玉がぽーん
+//;～さっきより軽めで
+@@se{"playCount":0,"ambient":false,"id":"camera4","volume":1,"file":"SE_camera_and_flash_over.mp3"}
+@@colorflush{"color":3892314111,"time":10,"postTime":50,"preTime":50}
+@@wait{"force":false,"time":750}
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_2_0_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1269.mp3","target":"message"}
+	「おっしゃ。これでいいべな」
+
+//;SE:乾板を抜く　ズシャ
+
+@@soundfade{"volume":0,"target":"camera4"}
+	バクシーは、写した乾板の束を抱えてニヤニヤ笑う。
+	その目が俺を見……
+	……なんだ？　笑ってるが。この野郎、笑ってねえ。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_4_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1853.mp3","target":"message"}
+	「……外の仕掛けは、おまえか。
+	　助かったぜ。
+	　……って。いうかよ、おまえ……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1854.mp3","target":"message"}
+	「さっきからポンポンと。いったいなにを――」
+
+//;まだバクシーに気づいていません
+@@message{"faceFile":"06_fa_ivan_bad1_1_5_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0267.mp3","target":"message"}
+	「おい、ジャン！　なんだよそのキモい野郎は！？」
+
+@@message{"target":"message"}
+	噛み付いた俺とイヴァンに。
+	バクシーは、とつぜんマジ顔になって――
+	上着の隠しから、１枚の写真を取り出し、見せる。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1270.mp3","target":"message"}
+	「そんなことより、おい。
+	　見てくれよッ、このサスカッチのベストショット！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_10_7_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1271.mp3","target":"message"}
+	「いやあー、こいつのために新型のライカ買ったかい
+	　があったよ」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_5_3_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0268.mp3","target":"message"}
+	「……は、ぁ……？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_8_0_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1855.mp3","target":"message"}
+	「こッ……この野郎！
+	　いつ写したんだそんなモン……！
+	　つか、なにやって……やがんだよ、この……！？」
+
+@@message{"target":"message"}
+	バクシーの野郎は、スリムなゴリラ……？のようなブ
+	ツが映っている写真をひらひらさせてまたしまうと。
+	……急に。
+
+@@se{"playCount":0,"ambient":false,"id":"yose","volume":1,"file":"SE_RBSE_0261.mp3"}
+	俺を抱きかかえるように身を寄せる。
+
+@@soundfade{"volume":0,"target":"yose"}
+@@image{"file":"02_st_baxy_divan_001_paint.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_2_1_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1272.mp3","target":"message"}
+	「なに、って。ナァ。
+	　――ハニーが昔のオトコと痴話喧嘩してたんだ。
+	　おふざけでもしておかねえと……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_3_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1273.mp3","target":"message"}
+	「そいつぶっ殺しちまいそうで。
+	　――そ～いつは、まずいんだろ。ジャンよう」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1856.mp3","target":"message"}
+	「……ッ。ああ、わるかったよ……！
+	　――助かった、バクシー」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_5_3_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0269.mp3","target":"message"}
+	「な、な……。な……？
+	　てめ、何言ってやがんだそのキチガイ野郎……！
+	　頭おかし……。　……な……」
+
+//;該当シーン通過していなくても、刑務所のどこかで遭遇している
+@@soundfade{"volume":0,"time":500}
+@@message{"faceFile":"06_fa_ivan_bad1_1_3_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0270.mp3","target":"message"}
+	「……ば……バク、シー……？　だと……！
+	　まさか……。あの、ゴキブリ野郎……
+	　あ、あ……！！　く、ファック！　まさか！？」
+
+@@message{"target":"message"}
+	ようやく。
+	イヴァンの中で、目の前にいるこの恐竜野郎と、ムショ
+	でへろっていた野郎の姿が重なったようだった。
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_5_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0271.mp3","target":"message"}
+	「て、てんめええ！　このギャング野郎……！！
+	　なんでこんなトコロに――
+	　……ッ！　まさかホーナスの……！」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_1_1_0_0_0_1.png","label":"バクシー","voiceFile":"baxy_1274.mp3","target":"message"}
+	「あー。うるせえカボチャ野郎だぜぇ」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_5_2_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0272.mp3","target":"message"}
+	「だ……！　誰がカボチャだこのボケがあああ！」
+
+@@image{"file":"BG03_35_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.25,"y":-14,"flipX":false,"file":"smoke.png"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1857.mp3","target":"message"}
+	「……。イヴァン」
+
+//;SE:ルガーを構える
+@@se{"playCount":0,"ambient":false,"id":"jaki","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0273.mp3","target":"message"}
+	「……！！　ジャン、おまえ……まさか――」
+
+@@soundfade{"time":500,"volume":0,"target":"jaki"}
+	今度は、ガンを飛ばしているのは俺の銃口だけだった。
+	それに見据えられ――
+	イヴァンは、コルトを握ったまま。低く、うめく。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1858.mp3","target":"message"}
+	「――おまえは。このデブに売られたんだな？
+	　そんで、買った相手はＧＤのほうのデブか」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_2_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0274.mp3","target":"message"}
+	「……ああ。
+	　クソっ、俺も落ちるとこまで落ちたぜ……」
+
+@@message{"target":"message"}
+	……カッツォ。俺はルガーをベルトに差し戻す。
+	まだ熱いその銃身が俺の下腹の辺りを痛めつけ、その
+	痛みで――俺は少しだけ、冷静になる。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1859.mp3","target":"message"}
+	「どいてろ、イヴァン」
+
+@@se{"playCount":0,"ambient":false,"id":"step","volume":1,"file":"SE_S181-36.mp3"}
+@@soundfade{"time":2500,"volume":0,"target":"step"}
+	俺はイヴァンの前に出ると――
+	高そうなスーツを血と、ゲロまみれにしてもがいてい
+	るボナビータの腹のあたりを踏みつけた。
+
+@@soundfade{"time":500,"volume":0,"target":"step"}
+@@se{"playCount":0,"ambient":false,"id":"fumu","volume":0.9,"file":"SE_A1_07139_c.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@message{"faceFile":"","label":"ボナビータ","voiceFile":"buonavita_0025.mp3","target":"message"}
+	「ぐぶぅ……！　げ、げ……やめてえ……」
+
+@@soundfade{"time":750,"volume":0,"target":"fumu"}
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1860.mp3","target":"message"}
+	「……イヴァン。
+	　俺は――おまえも、おまえたちのことも。
+	　ビタイチ、信用してねえ。おぼえとけ」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0275.mp3","target":"message"}
+	「……？　な……ジャン、おまえ……！」
+
+@@se{"playCount":0,"ambient":false,"id":"nuno","volume":1,"file":"SE_RBSE_0263.mp3"}
+	俺は、シャツの襟元に指を突っ込んで。
+	……バクシーに食いちぎられた痕を。
+	ＣＲ：５の刺青があった場所の傷跡を、みせる。
+
+@@soundfade{"time":500,"volume":0,"target":"nuno"}
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_5_3_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0276.mp3","target":"message"}
+	「な、な……！　おまえ、おい……！
+	　……！！　な……なぁあ……！？」
+
+@@message{"target":"message"}
+	俺はその手を滑らせて――
+	シャツの裾を手で払って。ルガーの遊底の先にある、
+	黒々とした　ＧＤ　の刺青を空気に晒した。
+
+@@sound{"volume":1,"file":"BGM_bad14.mp3"}
+@@message{"faceFile":"06_fa_ivan_bad1_1_5_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0277.mp3","target":"message"}
+	「……！！　お、おまえ……。
+	　ど、どういうつもりだ、よ……！？
+	　……殺されるじゃ済まねえぞ、そんな――」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_3_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1861.mp3","target":"message"}
+	「殺される？　俺が？　組にか？　お前たちにか？
+	　……ハッ！　やってみろよ。
+	　そのために――」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_5_2_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1862.mp3","target":"message"}
+	「そのために、俺はデイバンに戻ったんだ！」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_2_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0278.mp3","target":"message"}
+	「……！！　ジャン…………」
+
+//;SE:蹴り
+@@se{"playCount":0,"ambient":false,"id":"kick2","volume":1,"file":"SE_Action_0009.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"kick3","volume":1,"file":"SE_ld1_00258.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@message{"faceFile":"","label":"ボナビータ","voiceFile":"buonavita_0026.mp3","target":"message"}
+	「ブッ、ぐへええ……！！」
+
+@@message{"target":"message"}
+	俺に胃袋を蹴られ、ゲロと血まみれのツラ、口を引き
+	歪めて泣いていた惨めなデブに――
+	役員様のボナビータに、俺は言った。
+
+@@soundfade{"volume":0,"target":"kick2"}
+@@soundfade{"volume":0,"target":"kick3"}
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1863.mp3","target":"message"}
+	「おう、おっさん。
+	　ちょっと俺とお喋りしねえか。
+	　――あんまり時間がねえんだ、わかるな？」
+
+@@message{"faceFile":"","label":"ボナビータ","voiceFile":"buonavita_0027.mp3","target":"message"}
+	「……ぐ、ぶ……！　た、たのむ……助け、え……
+	　医者、医者をぉお……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1864.mp3","target":"message"}
+	「お喋りしたら楽にしてやるぜ。
+	　――ＣＲ：５は、いったいどうしちまったんだ？
+	　なんで、ボスも幹部どもも出てこねえ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_3_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1865.mp3","target":"message"}
+	「なんで、ホーナスの野郎やシカゴ、ＮＹのクソどもが
+	　大手を振ってデイバン歩いていやがる？
+	　言えよ、色男」
+
+@@message{"faceFile":"","label":"ボナビータ","voiceFile":"buonavita_0028.mp3","target":"message"}
+	「わ、わしは……しら、知らん……！　本当だぁ！」
+
+//;SE:蹴り
+@@se{"playCount":0,"ambient":false,"id":"kick4","volume":1,"file":"SE_Weapon_0028.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@message{"faceFile":"","label":"ボナビータ","voiceFile":"buonavita_0029.mp3","target":"message"}
+	「ぐべえ！　た、たすけ、ほんとう……だ……！
+	　か、幹部会は……そこの、イヴァンは……！
+	　命令に背いて、勝手に刑務所を脱獄した罪で――」
+
+@@soundfade{"volume":0,"target":"kick4"}
+@@message{"faceFile":"","label":"ボナビータ","voiceFile":"buonavita_0030.mp3","target":"message"}
+	「ほ、本来は死刑のところを、なんでか監禁なんてな
+	　まっちょろい事……！」
+
+@@message{"faceFile":"","label":"ボナビータ","voiceFile":"buonavita_0031.mp3","target":"message"}
+	「ボンドーネの野郎がいつまでたっても殺さねえ、か
+	　ら……だったら――
+	　ＧＤのホーナスに引き渡せばすぐ首を取ると……」
+
+@@message{"faceFile":"","label":"ボナビータ","voiceFile":"buonavita_0032.mp3","target":"message"}
+	「なのに、なのにぃ……！
+	　ホーナスの野郎、あの犬っころを仲間にとか！
+	　わしは……裏切られた、騙されただけなんだぁ……」
+
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_2_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0279.mp3","target":"message"}
+	「……！　クソムシが……！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_2_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_1866.mp3","target":"message"}
+	「……あいつらが、命令……違反だと？
+	　待てよ――
+	　俺たちはボスの命令で……」
+
+@@message{"target":"message"}
+	どういうこった……？　まさか、ボスが……
+
+@@message{"faceFile":"","label":"ボナビータ","voiceFile":"buonavita_0033.mp3","target":"message"}
+	「ぜ、ぜんぶ……！　幹部会のやらかしたことだ！
+	　たのむ、たすけてくれ……！
+	　か、カヴァッリに見つかったら……殺される！」
+
+@@message{"faceFile":"","label":"ボナビータ","voiceFile":"buonavita_0034.mp3","target":"message"}
+	「うぅ、う、その前に逃げ……
+	　そ、そうだ！　そこにいる、ちびを……
+	　カヴァッリの孫娘を……おまえたちに、やる……！」
+
+@@message{"faceFile":"","label":"ボナビータ","voiceFile":"buonavita_0035.mp3","target":"message"}
+	「そいつを人質にすればカヴァッリを脅せ――
+	　ブ！　ぐ、うぼあ……！」
+
+@@se{"playCount":0,"ambient":false,"id":"fumu2","volume":1,"file":"SE_A1_07139_c.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+	俺はデブの胃袋を踏み潰して――
+
+@@soundfade{"time":750,"volume":0,"target":"fumu2"}
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1867.mp3","target":"message"}
+	「……さっきは残念だったな、色男。
+	　まだ、あのチビすけの味見がしてみたいか、ええ？」
+
+@@message{"faceFile":"","label":"ボナビータ","voiceFile":"buonavita_0036.mp3","target":"message"}
+	「う、ぶぐ……。
+	　そ、それはおまえらにや……る、ブッ！？」
+
+//;SE:ガラス管が　チャリ
+
+@@message{"target":"message"}
+	俺は、胸ポケットに１本残っていたバクシー謹製の
+	ガラス管爆弾をつまみ出して――
+	わめいていたクソデブの口にくわえさせた。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_3_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1868.mp3","target":"message"}
+	「エンリョすんな。
+	　――こいつはガキのまんこなんぞよりよっぽどホッ
+	　トなプッシーだぜ。たっぷり味わえ」
+
+@@message{"target":"message"}
+	俺は吐き捨て――
+	そのデブのあごを、したたかに蹴り飛ばした。
+	デブの悲鳴と同時に、
+
+//;SE:キック
+//;SE:化学反応　濃硫酸と塩素酸カリ
+@@se{"playCount":0,"ambient":false,"id":"kick5","volume":1,"file":"SE_Weapon_0028.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@message{"faceFile":"","label":"ボナビータ","voiceFile":"buonavita_0037.mp3","target":"message"}
+	「ブギ……！　ギ……！！」
+
+@@soundfade{"volume":0,"target":"kick5"}
+//;↓口の中がナパーム火災＆濃硫酸がとろーり
+@@se{"playCount":0,"ambient":false,"id":"napamu","volume":1,"file":"SE_A5_09277.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"napamu2","volume":1,"file":"SE_Ambient_0036.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"juwa","volume":1,"file":"SE_A5_13398.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"frame.png"}
+@@image{"file":"BG03_35_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.25,"y":-14,"flipX":false,"file":"smoke.png"}
+@@image{"target":"EFF1","alpha":0.3,"y":-14,"flipX":false,"file":"BG00_03_red_and_black.png"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1000,"volume":0,"target":"napamu2"}
+@@message{"faceFile":"","label":"ボナビータ","voiceFile":"buonavita_0038.mp3","target":"message"}
+	「ギ……ごァあああカァー！！　ぶギィイイ……！」
+
+@@soundfade{"volume":0,"target":"napamu"}
+@@soundfade{"time":1500,"volume":0,"target":"juwa"}
+	デブ野郎の顔面、一瞬で焼けぼっくいのようになった
+	口と、鼻から真っ白い閃光のような炎が吹き出す。
+	その炎に、濃硫酸が身体を焼く悪臭が混じった。
+
+@@image{"file":"BG03_35_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"target":"EFF1","alpha":0.25,"y":-14,"flipX":false,"file":"smoke.png"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_bad1_1_6_2_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0280.mp3","target":"message"}
+	「……！　く…………」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_1_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_1869.mp3","target":"message"}
+	「……ハッ。なんだ、なにビビってんだ」
+
+@@sestop{}
+// →[divan03_08ivan14:]
+// END

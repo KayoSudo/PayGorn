@@ -1,0 +1,80 @@
+//シーンID[ divan20_08giulio ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@wait{"time":500,"force":false}
+//;フェードアウト　演出　～雨降りは続いたままで
+//;背景:デイバン/ロックフォート港/倉庫街（夜、暗）
+//;演出　～夜空、屋根のほうに画面を寄せるなど
+@@se{"ambient":true,"playCount":0,"volume":0,"file":"SE_Rain_Loop1.mp3","id":"ame1"}
+@@soundfade{"volume":0.3,"target":"ame1","time":1000}
+@@image{"y":-14,"file":"BG50_01_08.png","target":"back","flipX":false}
+@@image{"file":"vignette_01.png","target":"EFF2","flipX":false,"y":-14}
+@@image{"file":"gradation_01.png","target":"EFF1","flipX":false,"y":-14}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+//sound{"volume":1,"file":"BGM_bad21.mp3"}
+@@message{"target":"message"}
+	もう真冬のそれ、寒波が襲来したかのような冷たい雨。
+	暗闇の中に降り注ぐその氷雨の、下――
+	眼下に、市警の車両や警官たちがうごめくその場所。
+
+@@message{"target":"message"}
+	雨に洗われる倉庫の屋根に――
+	錆だらけの鉄板の上に、そこだけ白い花が落ちている
+	ような……人間の形が、横たわっていた。
+
+@@message{"target":"message"}
+	その人間の形は、ジュリオ・ディ・ボンドーネ……
+
+@@message{"target":"message"}
+	降り注ぐ雨の中、夜の闇より黒い空に何も見ていない
+	目を向け、仰向けに倒れたまま……
+	微動だにせず、ただそこで……雨に、洗われていた。
+
+//05_fa_giulio_bad1_0_3_2_2_0_0_0.png
+@@message{"target":"message","label":"ジュリオ","voiceFile":"giulio_0334.mp3"}
+	「……じゃ…………ジャン……さん――」
+
+//05_fa_giulio_bad1_0_2_2_2_0_0_0.png
+@@message{"target":"message","label":"ジュリオ","voiceFile":"giulio_0335.mp3"}
+	「どう……して――ですか…………」
+
+//05_fa_giulio_bad1_0_2_2_2_0_0_0.png
+@@message{"target":"message","label":"ジュリオ","voiceFile":"giulio_0336.mp3"}
+	「どうして、俺を…………
+	　――どうして、俺は……
+	　まだ、生きて……る、んですか…………」
+
+//05_fa_giulio_bad1_0_2_0_2_0_0_0.png
+@@message{"target":"message","label":"ジュリオ","voiceFile":"giulio_0337.mp3"}
+	「どうして……あのとき…………」
+
+//05_fa_giulio_bad1_0_8_3_2_0_0_0.png
+@@message{"target":"message","label":"ジュリオ","voiceFile":"giulio_0338.mp3"}
+	「どうして、撃って……くれなかった――
+	　ん、ですか……
+	　どうして……ぁ……あ、あ……ああ……」
+
+//05_fa_giulio_bad1_0_5_3_2_0_0_0.png
+@@message{"target":"message","label":"ジュリオ","voiceFile":"giulio_0339.mp3"}
+	「どうして………………！」
+
+//05_fa_giulio_bad1_0_2_2_2_0_0_0.png
+@@message{"target":"message","label":"ジュリオ","voiceFile":"giulio_0340.mp3"}
+	「まだ、俺は…………生きて、るんですか…………」
+
+//05_fa_giulio_bad1_0_2_4_2_0_0_0.png
+@@message{"target":"message","label":"ジュリオ","voiceFile":"giulio_0341.mp3"}
+	「なぜ……どうして…………ジャン……さん…………」
+
+@@soundfade{"volume":0,"target":"ame1","time":1000}
+//;ジュリオの襲撃。ここまで
+// →[divan21_01newspaper:]
+@@soundfade{"time":1000,"volume":0}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+@@sestop{}
+@@soundfade{"time":0,"volume":0}
+@@layervisible{"id":"message","visible":false}
+@@wait{"time":250,"force":false}
+// END

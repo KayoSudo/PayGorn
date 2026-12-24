@@ -1,0 +1,140 @@
+//シーンID[ divan13_01mercury01 ]
+
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":0,"systemAreaVisible":false}
+@@se{"ambient":true,"playCount":0,"volume":0,"file":"SE_Rain_Loop1.mp3","id":"ame1"}
+@@soundfade{"volume":0.5,"target":"ame1","time":1000}
+@@wait{"time":500,"force":false}
+//;最初は黒画面から
+//;演出SE　夜の冷たい雨が降っている
+//;背景:デイバン/中心街（夜、雨）
+// ▼BG：画像コマンド
+@@image{"y":-14,"file":"BG03_19_11.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+	ホテル・マーキュリー――
+
+@@message{"target":"message"}
+	建物前の街路には、このホテルを根城にしているマフィ
+	アたちの車が何台も列をなして停められていた。
+	その周囲には、コート姿の男たちの姿――
+
+@@message{"target":"message"}
+	彼ら、マフィアの見張りは……
+	今日、今夜このホテルで行われるデイバン・ギャング
+	のドッグ・グレイブとの会談のために集められていた。
+
+@@message{"faceFile":"","target":"message","label":"ボンビエリ組Ａ","voiceFile":""}
+	「……クソッ、ついてねえ！
+	　こんなクッソ寒い雨の中で見張りかよ！」
+
+@@message{"faceFile":"","target":"message","label":"ボンビエリ組Ｂ","voiceFile":""}
+	「まったくだ、ファック、クソが……！
+	　見張ってたポリ公だって、雨で引き上げちまった。
+	　それに、さっき来たギャングって言ったって……」
+
+@@message{"faceFile":"","target":"message","label":"ボンビエリ組Ｂ","voiceFile":""}
+	「細っこいガキみてえなやつが二人きりだったよな？
+	　あいつらが、まさか……
+	　あの、ドッグ・グレイブなのか？」
+
+@@message{"faceFile":"","target":"message","label":"ボンビエリ組Ａ","voiceFile":""}
+	「だろうよ。幹部かなんかじゃねえのか？
+	　ま、どっちにしろ。
+	　あいつらは、犬ころどもはもうおしめえだ」
+
+@@message{"faceFile":"","target":"message","label":"ボンビエリ組Ａ","voiceFile":""}
+	「ドン・ダニーロがヤツらを生かして帰すわけはねえ
+	　からな。
+	　……ああ、糞。まだ交代の時間じゃねえのかよ」
+
+@@message{"target":"message"}
+	やくざ者が、体の芯まで冷やすような雨の中で毒づき、
+	浅い川のようになっている街路にツバを吐いた。
+	殆どの見張りは、車の中か、ホテルのエントランスだ。
+
+@@message{"target":"message"}
+	外に出された不運な男数人は……
+	雨具代わりのコートと帽子に首筋を埋め、忌々しそう
+	に暗闇から際限なく降り注ぐ雨を睨みつけた。
+
+@@message{"target":"message"}
+	そこに――
+
+//;SE:雨の中の足音、重めゆっくり
+
+@@se{"ambient":true,"playCount":0,"volume":1,"file":"SE_Footstep_0056.mp3","id":"RicStep1"}
+	隣のブロックの方から、コートに帽子姿の大柄な男が
+	手をひらひらさせながらやくざ者たちの方に歩いてきた。
+	その男は、クチャクチャ噛みタバコの音をさせながら、
+
+@@soundfade{"volume":0,"target":"RicStep1","time":500}
+//;↓変装したリッカルド。少し野暮ったい感じでお願いいたします
+//;リックの名前、変装解除まで伏せ表示
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_1_0_0_0_0_0.png","target":"message","label":"リッカルド","voiceFile":"riccardo_0293.mp3"}
+	「――向こうに見張りのパトカーが１台だけ残ってた。
+	　だが、ありゃもう放っといていい」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_0_0_0_0_0_0.png","target":"message","label":"リッカルド","voiceFile":"riccardo_0294.mp3"}
+	「この雨じゃあ無線だって使えやしねえし。
+	　さっき、お疲れさんって言ってな――
+	　こいつを１本、差し入れてきたからナァ」
+
+//;SE:瓶の中で酒がチャプン
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_Apparel_0006.mp3","id":"RickShowBottle"}
+	その大柄な男は、トレンチコートの下から密造酒の、
+	だが夜の雨の中でも街灯の光を吸い込んでキラキラと
+	蜜色にゆれる、上物のウィスキーの瓶を取り出していた。
+
+@@soundfade{"volume":0,"target":"RickShowBottle","time":250}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_0_0_0_0_0_0.png","target":"message","label":"リッカルド","voiceFile":"riccardo_0295.mp3"}
+	「どうだい。
+	　この雨だ、飲まなきゃやってられねえぜ」
+
+@@message{"faceFile":"","target":"message","label":"ボンビエリ組Ａ","voiceFile":""}
+	「ハッ、そりゃそうだ。ありがてえ」
+
+@@message{"faceFile":"","target":"message","label":"ボンビエリ組Ｂ","voiceFile":""}
+	「こっちにも回せよ。クソ、タマまで冷えたぜ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_7_4_0_0_0_0_0.png","target":"message","label":"リッカルド","voiceFile":"riccardo_0296.mp3"}
+	「ドッグ・グレイブはもう素寒貧だってハナシだ。
+	　復讐の前祝いに、飲もうぜ兄弟」
+
+@@message{"target":"message"}
+	酒を持ってきた男は、見張りのやくざ者に瓶を渡すと
+	寒そうにコートの襟に首を埋めながら……
+	他の車が停まっている方に、のんびり歩いていった。
+
+@@se{"ambient":true,"playCount":0,"volume":1,"file":"SE_Footstep_0056.mp3","id":"RicStep2"}
+	男たちがウィスキーをラッパ飲みにしているのを背に、
+	その男は歩いて……
+	少しだけ腕を動かして、腕時計を見ていた。
+
+@@soundfade{"volume":0,"target":"RicStep2","time":1500}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_1_2_0_0_0_0_0.png","target":"message","label":"リッカルド","voiceFile":"riccardo_0297.mp3"}
+	「…………」
+
+@@message{"target":"message"}
+	――時刻は、夜の９時少し前。
+
+@@message{"target":"message"}
+	このホテルで、ボンビエリ一家とドッグ・グレイブの
+	会談が行われるのは９時から、だった。
+	男は、雨粒で窓ガラスがびっしり濡れた車の方へ……
+
+//;SE:雨の中の足音
+//;SE:鉄が触れ合う　チャキリ……　ピンを抜く　ピン……！
+@@message{"target":"message"}
+	……ポケットの中に入っていた、レモンほどの大きさ
+	の鉄の塊を、手榴弾をつかみだしたその男は、注意深く
+	そのレバーを握ったまま、ピンだけを引き抜いていた……
+
+@@se{"ambient":false,"playCount":0,"volume":1,"file":"SE_S043-2002.mp3","id":"pin1"}
+@@soundfade{"volume":0,"target":"pin1","time":1000}
+@@soundfade{"volume":0,"target":"ame1","time":1000}
+@@image{"y":-14,"file":"BG00_01_black.png","target":"back","flipX":false}
+@@alphafade{"time":1000,"systemAreaVisible":false}
+// →[divan13_01mercury02:]
+@@sestop{}
+// END

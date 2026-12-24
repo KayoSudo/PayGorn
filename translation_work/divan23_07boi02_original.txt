@@ -1,0 +1,438 @@
+//シーンID[ divan23_07boi02 ]
+
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+	タイヤに雪用チェーンを巻いたそのセダンは、凍りつ
+	いた雪上で鎖を軋ませ、停まる。
+	やけに重厚なそのドアが開かれ、そこから。
+
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_Vehicle_0021.mp3"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+@@soundfade{"time":1500,"volume":0,"target":"door1"}
+//;↓捜査員モードのジョシュアとロイド、登場
+@@sound{"volume":1,"file":"BGM_06.mp3"}
+@@message{"faceFile":"18_fa_josh_1_3_1_0_0_1.png","label":"ジョシュア","voiceFile":"josh_0120.mp3","target":"message"}
+	「――どうも。
+	　お疲れ様です、ストレイフ警部補、市警の皆さん」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_3_0_0_1_0.png","label":"ノーマン","voiceFile":"norman_0224.mp3","target":"message"}
+	「な、なんだ……貴様」
+
+@@message{"faceFile":"19_fa_roid_1_1_3_2_0_0_1.png","label":"ロイド","voiceFile":"roid_0162.mp3","target":"message"}
+	「ちぃーっす。
+	　おっ。エインズワース捜査官。じゃないですかー。
+	　これはこれは。奇遇ですねえ」
+
+@@message{"target":"message"}
+	キャデラックから降りてきた、二人の青年。
+	若者らしい清潔感のあるスーツ姿が雪で濡れるのも構
+	わず、二人はデイバン市警の面々に敬礼し。
+
+@@message{"target":"message"}
+	そして……
+	呆然としているノーマンの前に立ち、そして。
+	意味深な沈黙のあと、二人揃って敬礼する。
+
+@@image{"file":"22_st_norman_002.png","flipX":false,"target":"image1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_4_0_0_0.png","label":"ノーマン","voiceFile":"norman_0225.mp3","target":"message"}
+	「なんだ貴様らは？　刑事じゃあないな。
+	　まさか、どこかの弁護士事務所の小僧か――」
+
+@@message{"target":"message"}
+	青年二人は、スーツの内側に手を入れ。
+	一拍おいてからゆっくりと、銃ではない、というよう
+	に手を引き出す。その手には、
+
+//;SE:パサリ　パスケースを開く
+
+@@se{"playCount":0,"ambient":false,"id":"pass","volume":1,"file":"SE_LF_0010.mp3"}
+@@soundfade{"time":750,"volume":0,"target":"pass"}
+	革製のパスケース、その内側には写真付きの身分証。
+	そして……凍りつく吹雪の中でもピカピカに見える銀
+	色のバッジが、連邦捜査局のバッジが見えていた。
+
+@@image{"file":"22_st_norman_003.png","flipX":false,"target":"image1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_3_0_0_1_0.png","label":"ノーマン","voiceFile":"norman_0226.mp3","target":"message"}
+	「な、なに……？　貴様ら――」
+
+@@message{"faceFile":"18_fa_josh_1_3_1_0_0_1.png","label":"ジョシュア","voiceFile":"josh_0121.mp3","target":"message"}
+	「ハミルトン捜査官です。
+	　ホーマー課長のチームに所属しています」
+
+//;↓執行官補佐付　～しっこうかん　ほさつき
+@@message{"faceFile":"19_fa_roid_1_2_3_2_0_0_1.png","label":"ロイド","voiceFile":"roid_0163.mp3","target":"message"}
+	「おなじく。ホーマー課長の部下、執行官補佐付、ロ
+	　ンブローゾ捜査官」
+
+@@message{"target":"message"}
+	この二人は……いわゆるＡ１級捜査官。
+	ハーヴェイのような現場のドサ回りとは違う、管理職
+	として採用された高学歴のエリートたちだった。
+
+@@message{"target":"message"}
+	しかも――この若さで、Ａ１級、しかも片割れの方は
+	逮捕した容疑者を裁判所へ起訴する手続きを行う執行
+	官の補佐付……ノーマン以上のキャリア組だった。
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_0_1_0_1_0.png","label":"ノーマン","voiceFile":"norman_0227.mp3","target":"message"}
+	「まさか……なんで、お前らのような連中、が……」
+
+@@message{"target":"message"}
+	……ということは。この二人は――
+	家柄と学歴、資格がモノをいうフーヴァー体制の捜査
+	局でこの若さでこの階級ということは……
+
+@@message{"target":"message"}
+	まさか、こんな若造が……？？
+	ノーマンは自分の精神と矜持の土台に、足元から染み
+	る雪よりも冷たいヒビ割れが走るのを感じて、いた。
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf05_circle01.png"}
+	そして、ノーマンは……
+	――何処かで、この二人を見た記憶が……ある？
+	――確か……
+
+@@image{"file":"BG01_07_02.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	――……作業員……風情の――看守……刑務所？
+	マジソン刑務所にいた……？
+
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf05_circle01.png"}
+@@soundfade{"volume":0,"time":1500}
+	たっぷり、数秒間。
+	顔と眼鏡に氷雪がこびりつくままに呆然としていたノー
+	マンは、ハッとして――
+
+@@image{"file":"22_st_norman_003.png","flipX":false,"target":"image1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"22_fa_norman_bad1_0_2_3_1_0_1_0.png","label":"ノーマン","voiceFile":"norman_0228.mp3","target":"message"}
+	「若造、おまえたち……」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_5_3_1_0_1_0.png","label":"ノーマン","voiceFile":"norman_0229.mp3","target":"message"}
+	「なんでホーマーの部下が、ここに！？
+	　ジャンカルロの捜査本部は、俺のチームだぞ？
+	　他の部署に口を挟まれるいわれは……ない！」
+
+@@message{"target":"message"}
+	ノーマンは、自分の手の中にあるカードを切って二人
+	の若者に言い捨てる、だが……
+	どちらの青年も、表情ひとつ動かさなかった。
+
+@@message{"faceFile":"18_fa_josh_1_2_1_0_0_1.png","label":"ジョシュア","voiceFile":"josh_0122.mp3","target":"message"}
+	「――ストレートに行きましょう。
+	　ボウィック村の件。
+	　ハーヴェイ捜査官は全部、話しました」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_5_3_1_0_1_0.png","label":"ノーマン","voiceFile":"norman_0230.mp3","target":"message"}
+	「……な……ッ！！　あ、あの野郎……！！」
+
+@@message{"faceFile":"18_fa_josh_1_3_1_0_0_1.png","label":"ジョシュア","voiceFile":"josh_0123.mp3","target":"message"}
+	「ジャンと仲間は村の農家に１０日近く宿泊して刈入れ
+	　を手伝っている。これは複数の村人から聞いた。
+	　農夫たちを殺害するなら、なぜ初日にしなかったか」
+
+@@message{"faceFile":"18_fa_josh_1_2_1_0_0_1.png","label":"ジョシュア","voiceFile":"josh_0124.mp3","target":"message"}
+	「現場で殺害されたのは３人。
+	　その全員が至近距離から発砲、銃創を受けて即死。
+	　その被害者の遺体には、それぞれ２発の銃創――」
+
+//;施条痕＝しじょうこん
+@@message{"faceFile":"18_fa_josh_1_2_1_1_0_1.png","label":"ジョシュア","voiceFile":"josh_0125.mp3","target":"message"}
+	「現場から回収された銃弾は、全部で６発。
+	　どれも同じ４５口径、なのに……
+	　１発だけ、施条痕がほかの５発と違った――」
+
+@@message{"faceFile":"19_fa_roid_1_1_3_2_0_0_1.png","label":"ロイド","voiceFile":"roid_0164.mp3","target":"message"}
+	「施条痕、ライフルマークは銃の指紋みたいなもんで
+	　同じ口径の銃でも、一丁ずつバラバラなんだよね。
+	　てか、ご同業には説明するまでもなかったねー」
+
+@@image{"file":"22_st_norman_003.png","flipX":false,"target":"image1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@message{"faceFile":"18_fa_josh_1_2_1_1_0_1.png","label":"ジョシュア","voiceFile":"josh_0126.mp3","target":"message"}
+	「エインズワース捜査官は、その施条痕の違う１発の
+	　弾を証拠として、ジャンカルロをボウィック村事件
+	　の容疑者として起訴した……」
+
+@@message{"faceFile":"18_fa_josh_1_2_1_2_0_1.png","label":"ジョシュア","voiceFile":"josh_0127.mp3","target":"message"}
+	「これはどういうことなんだ？
+	　１発だけ施条痕の違うこの弾丸は、どこから出てき
+	　てなぜ、ボウィックの現場から発見されたんだ？」
+
+@@message{"faceFile":"18_fa_josh_1_3_1_2_0_1.png","label":"ジョシュア","voiceFile":"josh_0128.mp3","target":"message"}
+	「説明を願いたい――」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_2_3_3_0_2_0.png","label":"ノーマン","voiceFile":"norman_0231.mp3","target":"message"}
+	「……ぐ、ぅ……俺は――」
+
+@@message{"faceFile":"18_fa_josh_1_3_1_0_0_1.png","label":"ジョシュア","voiceFile":"josh_0129.mp3","target":"message"}
+	「全てを知っている……ハーヴェイ捜査官は、審問会
+	　でも裁判所でも、同じことを証言すると俺たちに宣
+	　誓しました」
+
+@@message{"faceFile":"18_fa_josh_1_2_1_0_0_1.png","label":"ジョシュア","voiceFile":"josh_0130.mp3","target":"message"}
+	「この意味はおわかりですね。
+	　エインズワース捜査官――」
+
+@@message{"faceFile":"19_fa_roid_1_1_3_2_0_0_1.png","label":"ロイド","voiceFile":"roid_0165.mp3","target":"message"}
+	「あんたの大好きな司法取引、ってやつさ。
+	　元捜査官がムショにぶち込まれたら、囚人どもにど
+	　んな熱烈歓迎を受けるか――」
+
+//;↓ここは独り言風に苦笑でおねがいいたします
+@@message{"faceFile":"19_fa_roid_1_2_3_2_1_0_1.png","label":"ロイド","voiceFile":"roid_0166.mp3","target":"message"}
+	「……あー。さすがの俺もちょっとヒクわ」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_4_2_1_0_2_0.png","label":"ノーマン","voiceFile":"norman_0232.mp3","target":"message"}
+	「ぐ、く……！　で、デタラメだ！！
+	　あの野郎……ハーヴェイめ……！」
+
+@@message{"faceFile":"19_fa_roid_1_1_4_2_0_0_1.png","label":"ロイド","voiceFile":"roid_0167.mp3","target":"message"}
+	「あ。でも安心していいよ。
+	　あんたはムショには行かない、エインズワース」
+
+//;↓悪い、イイ顔で
+@@message{"faceFile":"19_fa_roid_1_1_3_0_0_0_1.png","label":"ロイド","voiceFile":"roid_0168.mp3","target":"message"}
+	「そんときは、裁判所からそのまま電気椅子さ」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_4_3_1_0_2_0.png","label":"ノーマン","voiceFile":"norman_0233.mp3","target":"message"}
+	「ぐ、ぅうう……！！　き、きさ、ま……」
+
+@@se{"playCount":0,"ambient":false,"id":"noStep1","volume":1,"file":"SE_A4_06085.mp3"}
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG50_01_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":2000,"volume":0,"target":"noStep1"}
+	ノーマンが、よろよろと……
+	雪の中に崩れ落ちそうなのを必死にこらえて後ずさり、
+	そして……こわばった目で周囲を、見回す。
+
+@@message{"target":"message"}
+	……だが、ここには――
+	彼の武器、盾になりそうな人間も、法律も、密約も。
+	なにも……なかった。
+
+@@message{"faceFile":"18_fa_josh_1_2_1_2_0_1.png","label":"ジョシュア","voiceFile":"josh_0131.mp3","target":"message"}
+	「エインズワース捜査官、同行を願いたい。
+	　同じ捜査員のあなたに手錠などかけたくない。
+	　本部で、審問を受けてもらおう」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_4_2_1_0_2_0.png","label":"ノーマン","voiceFile":"norman_0234.mp3","target":"message"}
+	「ふざけるな……！　誰が、貴様らなんぞ、に……」
+
+@@message{"target":"message"}
+	ノーマンが、目の前の青年から後ずさって……
+	だが、彼の車はこの捜査員たちが乗ってきた大型車に
+	よって退路を塞がれてしまっていた。
+
+@@message{"target":"message"}
+	……目に見えない、完全な包囲。完全に閉じた、罠。
+	だが――
+	そこに、いままで黙っていたストレイフ警部補が、
+
+@@message{"faceFile":"24_fa_streiff_0_0_0_1_1_0.png","label":"ストレイフ","voiceFile":"streiff_0042.mp3","target":"message"}
+	「……。
+	　なあ、あんたらさっきから一体何の話を？
+	　ジャンカルロの追跡をしているんじゃ……」
+
+@@soundfade{"volume":0,"time":1500}
+	不審そうな顔と声で、言い……
+	ジョシュアとロイドの目、顔が、ちらと警部補の方に
+	向いた、その一瞬――
+
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"22_fa_norman_bad1_0_5_3_1_0_2_0.png","label":"ノーマン","voiceFile":"norman_0235.mp3","target":"message"}
+	「う……ぅおおお……！！　くそがあああ！！」
+
+@@sound{"volume":1,"file":"BGM_bad23.mp3"}
+//;SE:リボルバーを抜く　撃鉄起きる
+
+@@se{"playCount":0,"ambient":false,"id":"ugoku1","volume":1,"file":"SE_LF_0014.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@se{"playCount":0,"ambient":false,"id":"kamae1","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@image{"file":"22_st_norman_003.png","flipX":false,"target":"image1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"ugoku1"}
+@@soundfade{"time":1500,"volume":0,"target":"kamae1"}
+	ノーマンは、憎悪と恐怖で真っ黒に染まった絶叫を雪
+	の中にほとばしらせ――
+	その手に、銃身の短いリボルバーをつかんでいた。
+
+@@message{"target":"message"}
+	撃鉄が起きて、黒い銃口が……
+	目の前の二人の青年を、そして突然のことに驚愕し自
+	分たちも銃に手を伸ばしている刑事たちに、向く。
+
+@@image{"file":"22_st_norman_004.png","flipX":false,"target":"image1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"22_fa_norman_bad1_0_6_3_1_0_2_0.png","label":"ノーマン","voiceFile":"norman_0236.mp3","target":"message"}
+	「畜生どもが……！　うごくな……！！
+	　誰が、貴様らなんぞに……
+	　捕まってたまるかよ、糞ガキがああ！」
+
+@@message{"faceFile":"24_fa_streiff_0_2_3_2_1_0.png","label":"ストレイフ","voiceFile":"streiff_0043.mp3","target":"message"}
+	「な……！？　ファック、貴様何を――」
+
+@@message{"faceFile":"18_fa_josh_1_0_1_2_1_1.png","label":"ジョシュア","voiceFile":"josh_0132.mp3","target":"message"}
+	「エインズワース捜査官！　やめろ……！！」
+
+@@se{"playCount":0,"ambient":false,"id":"noStep2","volume":1,"file":"SE_A4_06085.mp3"}
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG50_01_06.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":2000,"volume":0,"target":"noStep2"}
+	銃口で、ジョシュアとロイド、そして警官たちを狙い
+	ながら……ノーマンはじりじり、背後に下がる。
+	その、追い詰められた男に――
+
+@@message{"faceFile":"19_fa_roid_1_2_3_2_0_0_1.png","label":"ロイド","voiceFile":"roid_0169.mp3","target":"message"}
+	「あーあ。自分で認めちゃったねえ。
+	　――バッカな男だ。
+	　審問会まで粘れば、まだ目があったのに」
+
+@@message{"faceFile":"19_fa_roid_1_2_3_0_0_0_1.png","label":"ロイド","voiceFile":"roid_0170.mp3","target":"message"}
+	「――おまえはもう終わりだよ。ワスプ野郎」
+
+@@message{"faceFile":"22_fa_norman_bad1_0_5_3_1_0_2_0.png","label":"ノーマン","voiceFile":"norman_0237.mp3","target":"message"}
+	「……ぐ、が！！　……死ねえ糞が！！」
+
+@@message{"faceFile":"18_fa_josh_1_0_1_2_1_1.png","label":"ジョシュア","voiceFile":"josh_0133.mp3","target":"message"}
+	「……！！　やめろ！！」
+
+//;SE:リボルバー１発　着弾　鈍い　ビスッ！（防弾チョッキ）
+
+@@se{"playCount":0,"ambient":false,"id":"Revolver1","volume":1,"file":"SE_Weapon_0001.mp3"}
+@@screeneffect{"y":15,"type":"star","time":150,"x":15}
+@@se{"playCount":0,"ambient":false,"id":"don1","volume":0.65,"file":"SE_A5_13401.mp3"}
+@@colorflush{"color":-117440513,"time":100,"postTime":100,"preTime":100}
+@@message{"target":"message"}
+	ジョシュアが叫んだ――
+	だが、その声をかき消すように乾いた銃声が響き、ジョ
+	シュアをかばうように立っていたロイドが。
+
+@@soundfade{"time":500,"volume":0,"target":"Revolver1"}
+@@soundfade{"time":500,"volume":0,"target":"don1"}
+@@se{"playCount":0,"ambient":false,"id":"dosa1","volume":1,"file":"SE_B3_13452.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf01_vertical02_blow.png"}
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@soundfade{"time":1500,"volume":0,"target":"dosa1"}
+//;SE:ドサッ　雪の上に倒れる
+//;↓意外と痛かった
+@@message{"faceFile":"19_fa_roid_1_3_4_0_1_0_1.png","label":"ロイド","voiceFile":"roid_0171.mp3","target":"message"}
+	「……ぐ――」
+
+@@message{"target":"message"}
+	胃袋のあたりを撃たれ……
+	ネクタイとシャツの生地が吹雪の中に千切れ飛び、ロ
+	イドの身体は後ろにゆっくりと崩れ――
+
+//;↓防弾チョッキ付けてるのは知ってるけど……効果は未知数
+@@message{"faceFile":"18_fa_josh_1_0_1_2_1_1.png","label":"ジョシュア","voiceFile":"josh_0134.mp3","target":"message"}
+	「ロイド……！！」
+
+@@se{"playCount":0,"ambient":false,"id":"Dakitome1","volume":1,"file":"SE_LF_0013.mp3"}
+	ジョシュアは崩れる親友の身体を抱きとめる。
+	突然の銃声、そして撃たれた人間の存在に――
+	市警の刑事と警官は一瞬で、動き出す。
+
+@@soundfade{"time":500,"volume":0,"target":"Dakitome1"}
+	デイバン市警の警官たち、そしてストレイフの銃口が
+	ノーマンの方に向けられた。
+	血走った目のノーマンは、その黒い銃口の数に――
+
+@@image{"file":"22_st_norman_003.png","flipX":false,"target":"image1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"22_fa_norman_bad1_0_5_3_1_0_2_0.png","label":"ノーマン","voiceFile":"norman_0238.mp3","target":"message"}
+	「ぃ、ギいいいい！！
+	　うるせえぇええ！！　糞がああ！！」
+
+@@se{"playCount":0,"ambient":false,"id":"kamae2","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"kamae2"}
+	金切り声のような叫びを上げ、ロイドを撃った拳銃を
+	警官たちに向ける、が……
+
+@@message{"faceFile":"24_fa_streiff_0_1_3_2_1_0.png","label":"ストレイフ","voiceFile":"streiff_0044.mp3","target":"message"}
+	「く……！　馬鹿野郎！！」
+
+//;演出SE　警官隊、一斉射撃　４丁の銃がそれぞれ４発ずつ
+
+@@se{"playCount":0,"ambient":false,"id":"Pistol1","volume":1,"file":"SE_Weapon_0040.mp3"}
+@@colorflush{"color":3506438143,"time":100,"postTime":150,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"Pistol2","volume":1,"file":"SE_Weapon_0033_silent.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@image{"file":"22_st_norman_005.png","flipX":false,"target":"image1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Pistol3","volume":1,"file":"SE_Weapon_0033_silent.mp3"}
+@@image{"file":"BG00_02_red_filter01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@wait{"force":false,"time":100}
+@@image{"file":"eraser.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":100}
+@@se{"playCount":0,"ambient":false,"id":"yabure1","volume":1,"file":"SE_Apparel_0011.mp3"}
+@@soundfade{"time":500,"volume":0,"target":"yabure1"}
+@@se{"playCount":0,"ambient":false,"id":"bicya1","volume":1,"file":"SE_A5_13413.mp3"}
+@@image{"file":"blood_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"Pistolx1","volume":1,"file":"SE_Weapon_0040.mp3"}
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"22_st_norman_005.png","flipX":false,"target":"image1","y":-14}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"bisya1","volume":1,"file":"SE_ld1_00083.mp3"}
+@@image{"file":"BG00_02_red.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"butubutu.png"}
+@@soundfade{"time":500,"volume":0,"target":"bisya1"}
+	ストレイフが、撃って――
+	刑事も、警官たちもノーマンに向けて引き金を引いた。
+	無数の弾丸が、ノーマンのコンプレートを引き裂き、
+
+@@soundfade{"time":500,"volume":0,"target":"bicya1"}
+@@soundfade{"time":500,"volume":0,"target":"Pistolx1"}
+@@soundfade{"time":500,"volume":0,"target":"Pistol1"}
+@@soundfade{"time":500,"volume":0,"target":"Pistol2"}
+@@soundfade{"time":500,"volume":0,"target":"Pistol3"}
+//;SE:あと４発ほど　着弾肉体
+@@se{"playCount":0,"ambient":false,"id":"Pistol4","volume":1,"file":"SE_Weapon_0033_silent.mp3"}
+@@colorflush{"color":3506438143,"time":100,"postTime":150,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"gucya1","volume":1,"file":"SE_ld1_00080.mp3"}
+@@colorflush{"color":3506438143,"time":100,"postTime":150,"preTime":50}
+@@se{"playCount":0,"ambient":false,"id":"bisya2","volume":1,"file":"SE_ld1_00083.mp3"}
+@@se{"playCount":0,"ambient":false,"id":"Pistolx4","volume":1,"file":"SE_Weapon_0033_silent.mp3"}
+@@image{"file":"BG00_03_red_and_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical03_blood.png"}
+@@soundfade{"time":500,"volume":0,"target":"Pistolx4"}
+@@soundfade{"time":500,"volume":0,"target":"Pistol4"}
+@@soundfade{"volume":0,"time":2500}
+@@message{"faceFile":"22_fa_norman_bad1_0_5_4_1_0_2_0.png","label":"ノーマン","voiceFile":"norman_0239.mp3","target":"message"}
+	「ッ！　っがあああああ……！！」
+
+@@soundfade{"time":500,"volume":0,"target":"gucya1"}
+@@soundfade{"time":1000,"volume":0,"target":"bisya2"}
+//;SE:雪の上にぶっ倒れる
+
+@@image{"file":"BG03_64_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@se{"playCount":0,"ambient":false,"id":"dosa2","volume":1,"file":"SE_Action_0021.mp3"}
+@@screeneffect{"y":20,"type":"star","time":250,"x":20}
+@@soundfade{"time":500,"volume":0,"target":"dosa2"}
+	ノーマンは、その身体から高級な生地、そして血肉の
+	破片を飛び散らせながら……
+	虚空を睨みつけたまま、雪を血で染めながら倒れた。
+
+// →[divan23_07boi03:]
+@@sestop{}
+// END

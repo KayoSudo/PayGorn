@@ -1,0 +1,78 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@sound{"volume":1,"file":"BGM_bad25.mp3"}
+@@endif
+//△△△△△
+
+//;EV▽▽▽範囲未定:bad_ev072
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"bad_ev072_divan13_04dgend03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//03_fa_bernardo_bad1_0_3_0_3_0_0_0_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0307.mp3","target":"message"}
+	「あいつと……ケリを付けねばならん。
+	　あの日、監獄の中から始まった――
+	　この狂った運命を……清算せねばならない」
+
+//04_fa_luchino_bad1_0_1_0_1_0_0_0.png
+@@message{"label":"ルキーノ","voiceFile":"luchino_0349.mp3","target":"message"}
+	「このデイバンで生き残るのは俺たちか、ジャンか。
+	　――ケジメをつけるときだ」
+
+//06_fa_ivan_bad1_0_4_0_1_0_0_0.png
+@@message{"label":"イヴァン","voiceFile":"ivan_0388.mp3","target":"message"}
+	「足場固めは任せとけ、ってボスが言ってたぜ。
+	　だったら俺たちは――
+	　派手にやってやろうじゃねえか、なあ！」
+
+//;あの気違い:バクシーのこと。刑務所できちがいのフリをしていたバクシーをまだ覚えています。
+//05_fa_giulio_bad1_0_8_0_1_0_0_0.png
+@@message{"label":"ジュリオ","voiceFile":"giulio_0205.mp3","target":"message"}
+	「今度こそ、あの気違いを……殺す。
+	　そうして……俺は――あのひとを……
+	　ジャンさんを……世界を取り戻す、んだ……」
+
+//03_fa_bernardo_bad1_0_3_0_3_0_0_0_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0308.mp3","target":"message"}
+	「さあ、俺たちの戦争を始めようか。
+	　ジャンカルロを見つけ出し――
+	　あいつを、俺たちの前に引きずり出せ……！」
+
+//03_fa_bernardo_bad1_0_3_2_1_0_0_0_0.png
+@@message{"label":"ベルナルド","voiceFile":"bernardo_0309.mp3","target":"message"}
+	「すべては――それからだ……！！」
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"bad_ev072_divan13_04dgend03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@wait{"force":false}
+@@soundfade{"volume":0,"time":1500}
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@sestop{}
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△
+
+
+
+
+//;EVここまで▲▲▲

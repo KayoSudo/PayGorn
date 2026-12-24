@@ -1,0 +1,122 @@
+//シーンID[ prison07_01escape08 ]
+@@sound{"volume":1,"file":"BGM_gt09.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;SE:走ってくる複数　革靴　看守たち
+//;↓最初は火災と暴動鎮圧任務、バクシーに気づいていません
+@@se{"playCount":0,"ambient":true,"id":"GuardTeam_Step1","volume":0,"file":"SE_Footstep_0005.mp3"}
+@@soundfade{"time":1000,"volume":1,"target":"GuardTeam_Step1"}
+@@image{"file":"BG01_08_03_blur_side.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal02_blow.png"}
+@@message{"target":"message"}
+	В этот момент в конце коридора
+	загрохотали тяжёлые ботинки, и в проёме
+	появились силуэты нескольких
+
+@@message{"target":"message"}
+	надзирателей с оружием.
+
+@@message{"faceFile":"","label":"Надзиратель 6","voiceFile":"","target":"message"}
+	«Чёрт, я не слышал ничего такого! Почему
+	ещё и пожар —»
+
+//;↓ガチ緊張
+@@message{"faceFile":"","label":"Надзиратель 8","voiceFile":"","target":"message"}
+	«Т-таки приказ открывать огонь! Слышали?!
+	Сопротивляются — стреляйте, не
+	раздумывая!»
+
+//;↓気づいた
+@@message{"faceFile":"","label":"Надзиратель 12","voiceFile":"","target":"message"}
+	«Эй, подождите! Нас же только трое…
+	…! Ох… а-а!?»
+
+@@se{"playCount":0,"ambient":false,"id":"Guard12_Stop","volume":0.5,"file":"SE_LF_0014.mp3"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@soundfade{"time":250,"volume":0,"target":"GuardTeam_Step1"}
+@@message{"faceFile":"","label":"Надзиратель 6","voiceFile":"","target":"message"}
+	«Ч-что, стоять, не двигаться… а-а!?»
+
+@@soundfade{"time":250,"volume":0,"target":"Guard12_Stop"}
+	Надзиратели, оказавшись посреди
+	коридора, видят: навстречу идёт толпа
+	заключённых в робе. Это банда Бакши.
+
+@@screeneffect{"y":12,"type":"star","time":250,"x":12}
+@@message{"faceFile":"","label":"Надзиратель 8","voiceFile":"","target":"message"}
+	«Ч-что?! Вы, мрази!..»
+
+@@message{"target":"message"}
+	Надзиратели замирают, и в этот миг все
+	они понимают, что замешкались.
+
+@@message{"faceFile":"","label":"Надзиратель 15","voiceFile":"","target":"message"}
+	«Б-побег… что ли?»
+
+@@message{"faceFile":"","label":"Надзиратель 6","voiceFile":"","target":"message"}
+	«Неужели это мразь Гонсалеса… Эй, вы!
+	Стоять! Почему вы здесь, эй?!»
+
+@@message{"target":"message"}
+	Они упустили несколько секунд —
+	единственный шанс получить
+	преимущество. Перед ними…
+
+@@image{"file":"BG01_09_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf02_horizontal01.png"}
+//;SE:ジャキ　銃構え
+@@image{"file":"02_st_baxy_prison2_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"02_fa_baxy_bad2_0_0_2_0_0_0_0_0.png","label":"Бакши","voiceFile":"baxy_0126.mp3","target":"message"}
+	«Хо-о. Хм»
+
+@@message{"target":"message"}
+	Самый высокий заключённый, Бакши, без
+	интереса поворачивает шею — хрустит — и
+	рука его лениво возится с…
+
+//;SE:鉄パイプ　弾丸装填
+@@se{"playCount":0,"ambient":false,"id":"PipeGun_Open","volume":0.6,"file":"SE_Misc_0021.mp3"}
+@@message{"target":"message"}
+	…с трубой из стальной проволоки, в
+	которую он вставляет красный патрон,
+	похожий на игрушку, — патрон картечи.
+
+@@soundfade{"time":500,"volume":0,"target":"PipeGun_Open"}
+@@se{"playCount":0,"ambient":false,"id":"PipeGun_Close","volume":0.6,"file":"SE_Misc_0020.mp3"}
+@@image{"file":"BG01_08_03.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"vignette_02.png","y":-14,"flipX":false,"target":"EFF2"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal04_blow.png"}
+@@screeneffect{"y":16,"type":"shake2small","time":250,"x":16}
+@@message{"faceFile":"","label":"Надзиратель 12","voiceFile":"","target":"message"}
+	«…Что?! Этот…»
+
+@@soundfade{"time":500,"volume":0,"target":"PipeGun_Close"}
+//;SE:ジャキン　鉄パイプ銃閉じる
+@@message{"target":"message"}
+	Надзиратели видят, как главарь, огромный
+	детина, заряжает в самодельный дробовик
+	знакомый патрон.
+
+@@message{"faceFile":"","label":"Надзиратель 6","voiceFile":"","target":"message"}
+	«А-а… Он! Стреляйте! Ш-шмаляйте! Он с
+	оружием!»
+
+@@message{"target":"message"}
+	Оскал Бакши расползается, челюсть
+	вскидывается вверх; тёмное дуло
+	самодельного ствола нацеливается на
+
+@@message{"target":"message"}
+	надзирателей.
+
+// →[prison07_01escape09:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+// END

@@ -1,0 +1,475 @@
+//回想パート
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;■拉致された後、モハヴェ砂漠にてラストシーン。
+//;砂漠でまちづくりが正夢に。
+//;EV▽▽▽範囲未定:bad_ev082
+//;背景:青空
+//;演出　砂漠の入射光　風が吹く
+@@se{"playCount":0,"ambient":true,"id":"Wind","volume":0,"file":"SE_wind_2.mp3"}
+@@soundfade{"time":1500,"volume":0.1,"target":"Wind"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+	……クソッ、なんて天気だ。なんて……空だ。
+
+@@message{"target":"message"}
+	見上げていると、重力をすっ飛ばされてそのまま
+	すぽーんと吸い込まれてしまいそうな……青空。
+	そこに、やけにやさしい風がフカフカと吹き渡る。
+
+//;SE:ライターカチッ　シュボ　タバコに火
+
+@@se{"playCount":0,"ambient":false,"id":"lighter1","volume":1,"file":"SE_Misc_0005.mp3"}
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@colorflush{"color":3523215359,"time":50,"postTime":500,"preTime":100}
+@@message{"target":"message"}
+	俺は、どれくらいぶりかのタバコに火をつけて……
+	一瞬で血管を走り回ったニコチンにくらくらしながら
+	青い空、清浄でやさしい風の中に煙を吐く。
+
+@@soundfade{"time":500,"volume":0,"target":"lighter1"}
+@@message{"target":"message"}
+	その煙は、ほぼ一瞬でこの青空に溶けて消え……
+
+//;画面演出　画面下方向へ
+//;背景:砂漠
+
+@@image{"file":"BG04_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf01_vertical01.png"}
+@@message{"target":"message"}
+	見渡す景色は火星の想像図みたいで、岩と砂粒以外
+	はマジで何にもない――
+
+@@message{"target":"message"}
+	タバコを吸うのが虚しく感じるほどの、何も無さ。
+	……。マジかよ……
+
+//;夢で見たような？
+@@se{"playCount":0,"ambient":true,"id":"machine1","volume":0,"file":"SE_S121-1603.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"engine1","volume":0,"file":"SE_bike_idle.mp3"}
+@@soundfade{"time":2500,"volume":0.2,"target":"machine1"}
+@@soundfade{"time":2500,"volume":0.15,"target":"engine1"}
+	……ん、あれ――？
+	ここ……
+
+//;※イベント画像、あるいは背景？
+//;～岩砂漠の真ん中に立つ本部ビル、道路。そこにトラックと資材の山
+//;SE:トラックの音、工事現場の音
+@@image{"file":"BG04_06_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	――って、そうじゃねえ……
+
+//soundfade{"time":1000,"volume":0,"target":"machine1"}
+//soundfade{"time":1500,"volume":0,"target":"truck1"}
+//
+@@soundfade{"time":1500,"volume":0.1,"target":"engine1"}
+@@soundfade{"time":1500,"volume":0.1,"target":"machine1"}
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_0_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2635.mp3","target":"message"}
+	「……なあ。すっげえ今さらだけど。
+	　まじで、俺を始末しねえのか？
+	　つか。マジで……ここに街いっこ、作るのかよ」
+
+//;↓ＣＲ：５幹部会の皆さん、憑き物が落ちてスッキリ　さあやるぞお！的な……
+//
+@@se{"playCount":0,"ambient":false,"id":"BR_StepIN","volume":0.6,"file":"SE_Footstep_0053_a.mp3"}
+@@image{"file":"03_st_bernardo_white_002.png","y":-14,"target":"image4","flipX":false,"x":440}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"03_fa_bernardo_bad1_0_2_0_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0370.mp3","target":"message"}
+	「ああ。マジも大マジ。本気だよ、ジャン。
+	　それに――
+	　お前を……殺すだなんて。ハハハ」
+
+@@soundfade{"time":500,"volume":0,"target":"BR_StepIN"}
+//
+@@message{"faceFile":"03_fa_bernardo_bad1_0_6_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0371.mp3","target":"message"}
+	「今の俺たちには、もうその気も――
+	　その権限も、理由も。もう何もないからね。
+	　……ああ、なんだか――清々しい気分だよ」
+
+//
+@@se{"playCount":0,"ambient":false,"id":"LC_StepIN","volume":0.75,"file":"SE_Footstep_0033b.mp3"}
+@@image{"file":"04_st_luchino_white_005.png","y":-14,"target":"image1","flipX":false,"x":820}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"04_fa_luchino_bad1_0_4_0_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0382.mp3","target":"message"}
+	「俺たちはもう、ＣＲ：５の幹部でもなんでもない。
+	　それに、ここはデイバンじゃあ、ない。
+	　つまり、ジャン――おまえは……」
+
+@@soundfade{"time":500,"volume":0,"target":"LC_StepIN"}
+//
+@@message{"faceFile":"03_fa_bernardo_bad1_0_2_0_2_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0372.mp3","target":"message"}
+	「裏切り者でも、公共の敵でも、なんでもないんだ。
+	　そんなしがらみは、あの古い港町に捨ててきた……。
+	　これで、どうだい？」
+
+@@message{"target":"message"}
+	……マジかよ……
+
+//
+@@se{"playCount":0,"ambient":false,"id":"GL_StepIN","volume":0.75,"file":"SE_Footstep_0053_a.mp3"}
+@@image{"file":"05_st_giulio_white_002.png","y":-14,"target":"image2","flipX":false,"x":1100}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"05_fa_giulio_bad1_0_4_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0323.mp3","target":"message"}
+	「ＣＲ：５のボスは、死神アレッサンドロのまま――。
+	　今はもう、新しい幹部たちが就任しているころ、
+	　かと思います……」
+
+@@soundfade{"time":500,"volume":0,"target":"GL_StepIN"}
+//;……:イイ車とかビッグになりたいとか、こだわり関連も捨ててきたけどナイショ。
+//
+@@se{"playCount":0,"ambient":false,"id":"IV_StepIN","volume":0.5,"file":"SE_Footstep_0033b.mp3"}
+@@image{"file":"06_st_ivan_white_002.png","y":-14,"target":"image3","flipX":false,"x":180}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"06_fa_ivan_bad1_0_1_3_3_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0397.mp3","target":"message"}
+	「ファック、ちいとばかしゴタついたが。
+	　シノギにシマに兵隊に……。ハハッ！
+	　みんなぶん投げちまってスッキリしたぜ！」
+
+@@soundfade{"time":500,"volume":0,"target":"IV_StepIN"}
+@@soundfade{"time":1500,"volume":0,"target":"Wind"}
+@@sound{"volume":0,"file":"BGM_06.mp3"}
+@@soundfade{"volume":1,"time":10000}
+@@soundfade{"time":5000,"volume":0,"target":"engine1"}
+@@soundfade{"time":5000,"volume":0,"target":"machine1"}
+	……俺もたいがい、頭の悪い馬鹿野郎だったが。
+	こいつらが、ここまで底抜けだとは思わなかった……
+	馬鹿というか、信じられないことをしやがった……
+
+//
+@@message{"faceFile":"03_fa_bernardo_bad1_0_3_5_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0373.mp3","target":"message"}
+	「どのみち、俺たちはコーサ・ノストラの中では傷物さ。
+	　どう取りつくろっても、一度貼られた裏切り者の
+	　レッテルは剥がせない……だったら――」
+
+//
+@@message{"faceFile":"04_fa_luchino_bad1_0_4_2_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0383.mp3","target":"message"}
+	「責任を取った形で、すべてを投げ捨てる……
+	　地位も財産も。オメルタも、なにもかも。
+	　トドメに西部の果てまで追放って体裁で、な」
+
+//
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"target":"image2","flipX":false,"x":1100}
+@@alphafade{"systemAreaVisible":true,"time":250}
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0324.mp3","target":"message"}
+	「……でも、ジャンさん――あなたがここにいること
+	　は、まだ誰も知りません。知っているのは俺たちと、
+	　ボス・アレッサンドロだけ……です」
+
+//
+@@image{"file":"06_st_ivan_white_003.png","y":-14,"target":"image3","flipX":false,"x":180}
+@@alphafade{"systemAreaVisible":true,"time":250}
+@@message{"faceFile":"06_fa_ivan_bad1_0_3_2_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0398.mp3","target":"message"}
+	「おめーは派手にやりすぎなんだよ、アホ。
+	　ＮＹとシカゴのヤクザども、いまでもお前に
+	　とんでもねー賞金かけて探し回ってやがらぁ」
+
+@@image{"file":"06_st_ivan_white_001.png","y":-14,"target":"image3","flipX":false,"x":180}
+@@image{"file":"05_st_giulio_white_002.png","y":-14,"target":"image2","flipX":false,"x":1100}
+@@alphafade{"systemAreaVisible":true,"time":250}
+@@message{"faceFile":"05_fa_giulio_bad1_0_4_2_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0325.mp3","target":"message"}
+	「……でも、安心してください。これから作る街と、
+	　俺たちの本部の中には、ジャンさんを狙うやつなど、
+	　決して入れさせません」
+
+//
+@@message{"faceFile":"06_fa_ivan_bad1_0_3_3_3_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0399.mp3","target":"message"}
+	「ファック、本部の建設が間に合っててよかったぜ。
+	　じゃなきゃあ、この砂漠のド真ん中でしばらく
+	　ボーイスカウトのマネするハメになってたからな」
+
+@@message{"target":"message"}
+	……本部って。
+	あの、悪の要塞みたいなヤツか？
+
+//
+@@message{"faceFile":"03_fa_bernardo_bad1_0_2_1_2_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0374.mp3","target":"message"}
+	「本部の設計は俺が手掛けたかったが……。
+	　このプランは、ボンドーネ財閥当主の
+	　ポケットマネー頼みだから、ね」
+
+//
+@@message{"faceFile":"03_fa_bernardo_bad1_0_2_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0375.mp3","target":"message"}
+	「俺は、新しく作る市街地の設計に、資材と工員の配置。
+	　あとは水道と電気なんかのインフラを担当している。
+	　……ハハハ、意外とやりがいがある仕事だよ」
+
+//
+@@image{"file":"06_st_ivan_white_002.png","y":-14,"target":"image3","flipX":false,"x":180}
+@@alphafade{"systemAreaVisible":true,"time":250}
+@@message{"faceFile":"04_fa_luchino_bad1_0_1_1_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0384.mp3","target":"message"}
+	「……さて、これから忙しくなるぞ。今、ここから
+	　東の――あっちのほう、コロラド川でな。自由の
+	　女神がクロールできるくらいのダムが建設中だ」
+
+//
+@@message{"faceFile":"04_fa_luchino_bad1_0_4_0_0_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0385.mp3","target":"message"}
+	「そこの工事夫たちの住居をここで提供するんだ。
+	　カタギ連中が西海岸の街から、
+	　家族を連れてこられるような住宅を、な」
+
+//
+@@message{"faceFile":"05_fa_giulio_bad1_0_4_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0326.mp3","target":"message"}
+	「土地の買収はもう済んでいます。
+	　最初に工事夫向けの住宅を１０ブロックほど――
+	　そのあと、観光用の施設とホテルに着手します」
+
+//
+@@message{"faceFile":"01_fa_gian_bad1_0_3_1_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2636.mp3","target":"message"}
+	「観光？　砂漠でか？」
+
+//
+@@message{"faceFile":"06_fa_ivan_bad1_0_1_0_3_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0400.mp3","target":"message"}
+	「ああ。ここの州はよ、産業無さすぎでカラっけつでよ。
+	　苦し紛れに賭博を合法にしやがったんだと。
+	　俺たちゃそこに目ェつけたってワケよ――」
+
+//
+@@message{"faceFile":"04_fa_luchino_bad1_0_4_0_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0386.mp3","target":"message"}
+	「アメリカの紳士淑女がカジノで遊ぼうと思ったら、
+	　火傷を覚悟でモグリの賭場にしけこむか。
+	　それか、キューバまで行って遊ぶしかないからな」
+
+@@message{"target":"message"}
+	砂漠のド真ん中で――カジノ、ねぇ……
+
+//
+@@message{"faceFile":"03_fa_bernardo_bad1_0_2_0_1_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0376.mp3","target":"message"}
+	「ああ、そうさジャン。
+	　見ていてくれ、１０年――いや、５年で。
+	　ここを、アメリカ最大の歓楽街にしてみせるさ」
+
+//
+@@message{"faceFile":"05_fa_giulio_bad1_0_4_2_2_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0327.mp3","target":"message"}
+	「ここなら……俺たちは――
+	　ジャンさん、あなたとの約束を果たすことが、
+	　やっと……できます」
+
+//
+@@message{"faceFile":"05_fa_giulio_bad1_0_4_2_3_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0328.mp3","target":"message"}
+	「この新しい街で、新しい産業、新しい組織を作り。
+	　あなたを……ジャンさん。
+	　俺たちの、カポになってもらいます――」
+
+//
+@@message{"faceFile":"06_fa_ivan_bad1_0_3_0_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0401.mp3","target":"message"}
+	「これでやっと！だ、ジャン。
+	　あのクソッタレた刑務所から、
+	　オメェが俺たちを連れ出してくれた――」
+
+//
+@@message{"faceFile":"06_fa_ivan_bad1_0_4_0_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0402.mp3","target":"message"}
+	「そんときの借り、ここでイロつけて返してやるぜ！」
+
+//
+@@message{"faceFile":"03_fa_bernardo_bad1_0_2_0_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0377.mp3","target":"message"}
+	「覚えてるだろ？　俺たち４人を自由にしてくれたら
+	　――ジャン、おまえはボスになる。
+	　その約束を、やっと果たす時が来たんだ……」
+
+//
+@@message{"faceFile":"04_fa_luchino_bad1_0_3_0_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0387.mp3","target":"message"}
+	「俺たちは、コーサ・ノストラの掟は捨てちまったが
+	　――男の約束までは捨てちゃあいない。
+	　カッツォ！　ようやく、これで振り出しだ」
+
+@@message{"target":"message"}
+	……まじ、かよ…………はは。
+
+//
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_0_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2637.mp3","target":"message"}
+	「ここに街作って、新しい組をぶち上げて……
+	　……俺が、ボス……？　って。
+	　明るい未来計画で舞い上がってるところ悪いが」
+
+//
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2638.mp3","target":"message"}
+	「……俺の相棒と、手下はまだ死んじゃいねえぜ？
+	　あいつらが――
+	　俺を取り戻すか、殺しに来たらどーすんだ」
+
+//
+@@image{"file":"05_st_giulio_white_001.png","y":-14,"target":"image2","flipX":false,"x":1100}
+@@alphafade{"systemAreaVisible":true,"time":250}
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_0_3_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0329.mp3","target":"message"}
+	「殺します」
+
+//
+@@message{"faceFile":"06_fa_ivan_bad1_0_1_1_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0403.mp3","target":"message"}
+	「ココは完全にこっちのホームだからな。
+	　ドッグ・グレイブだかなんだか知らねえが――
+	　今度こそアスファルトのシミにしてやるぜ」
+
+//
+@@message{"faceFile":"04_fa_luchino_bad1_0_4_0_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0388.mp3","target":"message"}
+	「デイバンでは不覚を取ったが……
+	　今は、相手とその手の内もわかっているんだ。
+	　悪いがジャン、次は……好き勝手にはさせん」
+
+//
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_5_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0378.mp3","target":"message"}
+	「……といっても、こちらには戦力が――
+	　部下として使える兵隊が、今のところゼロだ。
+	　そちらの充実も急がなくてはならないね」
+
+//
+@@message{"faceFile":"01_fa_gian_bad1_0_3_6_3_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2639.mp3","target":"message"}
+	「……。待て、まてまて、待て。落ち着けよ――」
+
+//
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_4_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2640.mp3","target":"message"}
+	「いま、ドッグ・グレイブとあんたらやりあったら。
+	　ヘタすりゃ、どっちも共倒れだ。
+	　俺を手放すっていう選択は…………」
+
+//;熱い視線
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":750}
+@@message{"target":"message"}
+	……無さそうだな。
+
+//
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_0_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0379.mp3","target":"message"}
+	「……もしここが――
+	　ジャンがいることがバレて、ドッグ・グレイブが
+	　ここに来たのなら……交渉する準備は、ある」
+
+//
+@@message{"faceFile":"06_fa_ivan_bad1_0_7_0_0_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0404.mp3","target":"message"}
+	「あンな狂犬ぞろいでも――
+	　ジャンの命令なら聞くんだろ？」
+
+//
+@@message{"faceFile":"01_fa_gian_bad1_0_2_5_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2641.mp3","target":"message"}
+	「そうだ……な。
+	　ま、殺し合いはゲップが出るほどやったし――」
+
+//
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2642.mp3","target":"message"}
+	「ここで共倒れとかギャグにもなんねえ。
+	　まず、俺がナシをつける。
+	　……それで、いいか？」
+
+//
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_0_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0330.mp3","target":"message"}
+	「ジャンさんが、そう仰るなら……」
+
+//
+@@message{"faceFile":"03_fa_bernardo_bad1_0_2_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0380.mp3","target":"message"}
+	「助かるよ、ジャン。
+	　正直、抗争で余計な力を使いたくないんだ。
+	　今はここに……全力で、俺たちの街を作る」
+
+//
+@@message{"faceFile":"01_fa_gian_bad1_0_2_1_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2643.mp3","target":"message"}
+	「……ゼロから作る、街か。
+	　この岩砂漠――ああ。
+	　……ラスベガス、だっけ？　ここ」
+
+@@image{"file":"04_st_luchino_white_003.png","y":-14,"target":"image1","flipX":false,"x":820}
+@@image{"file":"05_st_giulio_white_002.png","y":-14,"target":"image2","flipX":false,"x":1100}
+@@image{"file":"06_st_ivan_white_004.png","y":-14,"target":"image3","flipX":false,"x":180}
+@@image{"file":"03_st_bernardo_white_006.png","y":-14,"target":"image4","flipX":false,"x":440}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@screeneffect{"y":14,"type":"shake2small","time":250,"x":16}
+//
+@@message{"faceFile":"06_fa_ivan_bad1_0_5_5_1_0_0_1.png","label":"イヴァン","voiceFile":"ivan_0405.mp3","target":"message"}
+	「あ！？　あれ、え？　何で知ってんだよ、オイ？
+	　たしかおまえ、ここに来るまで――
+	　目隠しさせてから車乗せて……あれ？」
+
+//
+@@image{"file":"04_st_luchino_white_005.png","y":-14,"target":"image1","flipX":false,"x":820}
+@@image{"file":"06_st_ivan_white_001.png","y":-14,"target":"image3","flipX":false,"x":180}
+@@image{"file":"03_st_bernardo_white_002.png","y":-14,"target":"image4","flipX":false,"x":440}
+@@alphafade{"systemAreaVisible":true,"time":500}
+@@message{"faceFile":"04_fa_luchino_bad1_0_4_5_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0389.mp3","target":"message"}
+	「なんだ、ジャン。知ってたのかよ。
+	　そうだ。今は何もないが……」
+
+//
+@@message{"faceFile":"05_fa_giulio_bad1_0_4_1_0_0_0_0.png","label":"ジュリオ","voiceFile":"giulio_0331.mp3","target":"message"}
+	「広大な土地と豊富な水資源、大型の公共事業。
+	　これから拡張される高速道路と、鉄道。
+	　――発展する素材は、じゅうぶんです」
+
+//
+@@image{"file":"06_st_ivan_white_002.png","y":-14,"target":"image3","flipX":false,"x":180}
+@@alphafade{"systemAreaVisible":true,"time":250}
+@@message{"faceFile":"06_fa_ivan_bad1_0_4_0_1_0_0_0.png","label":"イヴァン","voiceFile":"ivan_0406.mp3","target":"message"}
+	「ゴールドラッシュはとっくに終わっちまったがよ。
+	　カジノが当たりゃあ、小川の砂拾いなんざメじゃねえ。
+	　しかも合法でな！」
+
+//
+@@message{"faceFile":"03_fa_bernardo_bad1_0_6_0_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0381.mp3","target":"message"}
+	「これから作る街の名前は、コイントスを当てた
+	　ラッキーな俺が決めさせてもらったよ。
+	　ジャン、おまえがカポになるこの街の名は……」
+
+//;半笑い
+//
+@@message{"faceFile":"01_fa_gian_bad1_0_1_5_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2644.mp3","target":"message"}
+	「パラダイス……だろ？」
+
+//
+@@message{"faceFile":"03_fa_bernardo_bad1_0_3_3_0_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0382.mp3","target":"message"}
+	「そう……！　――って、あれ？
+	　ジャン、なんで知ってるんだ。
+	　その……俺、どこかでお前に言ったか……？」
+
+//
+@@message{"faceFile":"01_fa_gian_bad1_0_1_1_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2645.mp3","target":"message"}
+	「ン？　まあ、気にすんナ、って。ハハッ……！」
+
+//
+@@message{"faceFile":"01_fa_gian_bad1_0_6_4_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2646.mp3","target":"message"}
+	「ユートピアのお次は、パラダイスと来たか。
+	　……。ハッ、ハハ！
+	　まあ、俺たち――そうか、ヤクザだもんな」
+
+//
+@@message{"faceFile":"01_fa_gian_bad1_0_6_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2647.mp3","target":"message"}
+	「罰当たりなぐらいが……ちょうどいい！」
+
+@@message{"target":"message"}
+	……。カッツォ。
+
+//
+@@message{"faceFile":"01_fa_gian_bad1_0_6_2_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2648.mp3","target":"message"}
+	「……わかったよ！　おまえらのユメみたいな話。
+	　乗った……！
+	　ここで、また――派手にぶち上げてやろうぜ……」
+
+//
+@@message{"faceFile":"01_fa_gian_bad1_0_6_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2649.mp3","target":"message"}
+	「俺と、おまえたちと――
+	　絶対に俺を見つけてやってくる、あの野良犬ども！
+	　まるっとまとめて、俺が預かってやる！！」
+
+@@layervisible{"visible":false,"id":"message"}
+//;エンディング　ここまで
+// →[GameEnd:]
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf06_uni04_lt.png"}
+@@wait{"force":false,"time":500}
+@@image{"file":"bad_ev082_divan20_06rockfort04_b04_vegasend.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1500,"pattern":"amf06_uni04_lt.png"}
+@@wait{"force":false}
+@@soundfade{"volume":0,"time":1500}
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@sestop{}
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@sestop{}
+@@endif
+//△△△△△
+//;EVここまで▲▲▲

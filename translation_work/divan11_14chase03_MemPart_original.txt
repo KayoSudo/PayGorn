@@ -1,0 +1,75 @@
+//回想パート
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@sound{"volume":0,"file":"BGM_bad07.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@endif
+//△△△△△
+
+//;EV▽▽▽▽▽▽▽
+//;マ！ドンナ！:イタリア語の“おかあちゃ～ん！”
+@@image{"file":"bad_ev069_divan11_14chase_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":500,"pattern":"amf06_uni02_center.png"}
+//10_fa_randy_bad1_0_6_1_2_0_0_0_2_0.png
+@@message{"label":"ランドルフォ","voiceFile":"randy_0415.mp3","target":"message"}
+	「うお、おおお！　マッ！ドンナアア……！」
+
+//;演出SE　一瞬フェードアウト　擦る　砕ける木箱など
+//;ヘッドライト　ダウンタウン路地裏へ
+
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"bad_ev069_divan11_14chase_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@se{"playCount":0,"ambient":false,"id":"hakai1","volume":0.75,"file":"SE_A1_08143.mp3"}
+//▼move繰り返しのほうが繋ぎ目の目立たない揺れができる
+@@effect{"wait":false,"patterns":[{"time":50,"params":{"$y":8,"$x":0},"pattern":"move"},{"time":50,"params":{"$y":-8,"$x":0},"pattern":"move"}],"id":"UC_MoveY_Loop","motionBlur":false,"loop":true,"blurAlpha":0.5,"target":"allImageLayer"}
+//
+@@message{"target":"message"}
+	フェンダーを煉瓦の壁でこすり、バックミラーをもぎ
+	取られながらも――
+	その泥まみれの裏道に突っ込み、まっすぐ走ってゆく。
+
+@@soundfade{"time":1000,"volume":0,"target":"hakai1"}
+	その俺たちの背後で、
+
+//06_fa_ivan_bad1_1_6_5_1_0_0_1.png
+@@message{"label":"イヴァン","voiceFile":"ivan_0384.mp3","target":"message"}
+	「……！！　ちぃいい！！」
+
+//;SE:急ブレーキ　スピンターンで停止
+
+@@se{"playCount":0,"ambient":false,"id":"brake2","volume":0.55,"file":"SE_Vehicle_0017.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"amf02_horizontal02_blow.png"}
+@@effectcommand{"command":"commandStop","id":"UC_MoveY_Loop"}
+@@se{"playCount":0,"ambient":false,"id":"hakai2","volume":0.75,"file":"SE_A1_08143.mp3"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":500,"pattern":"amf02_horizontal02_blow.png"}
+@@soundfade{"time":500,"volume":0,"target":"hakai2"}
+@@soundfade{"time":1000,"volume":0,"target":"brake2"}
+	イヴァンの車のヘッドライトが片目だけになり、そし
+	てタイヤの悲鳴が聞こえ……
+	あの白い巨体は、車体の腹を見せギリギリ停まった。
+
+// ▲▲▲▲EVここまで▲▲▲▲
+
+//▽▽▽▽▽通常／回想で動作を変更▽▽▽▽▽
+@@if{"query":[{"value":1,"name":"StandardPlay","exp":"=="}],"type":"and"}
+//通常プレイ時の動作
+@@else
+//アルバムモード時の動作
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@endif
+//△△△△△

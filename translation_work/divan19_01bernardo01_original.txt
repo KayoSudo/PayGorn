@@ -1,0 +1,160 @@
+//シーンID[ divan19_01bernardo01 ]
+
+@@layervisible{"visible":false,"id":"message"}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@wait{"force":false,"time":1000}
+//;■しばらくぶりのベルナルド。
+//;ここまでのあいだにジャンは行方不明だったアレッサンドロと邂逅
+//;裏切りの真相を知り、ＣＲ５ボスの証となる指輪を譲り受けます。
+//;ジャンはＤＧ団の解散を決意、最後にベルナルドに電話をかけます。
+//;EV▽▽▽範囲未定:bad_ev078:01-03のどこかに
+//;EVここまで▲▲▲
+//;背景:デイバン/中心街（昼）
+// ▼BG：画像コマンド
+@@se{"playCount":0,"ambient":true,"id":"AMB_DIVAN","volume":0,"file":"SE_Ambient_0041.mp3"}
+@@soundfade{"time":1500,"volume":0.25,"target":"AMB_DIVAN"}
+@@sound{"volume":0,"file":"BGM_03.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"BG03_19_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+//;演出SE　街のざわめき　にぎやかさ
+@@message{"target":"message"}
+	デイバン市街には、奇妙な平和が――
+	ドッグ・グレイブの襲撃が発生しない数日間を経て、
+	不安を残しつつも静寂と活気が、戻ってきていた。
+
+@@image{"file":"BG50_01_02.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":500}
+//;背景:デイバン/デイバンホテル/外観（昼）
+// ▼BG：画像コマンド
+@@soundfade{"time":750,"volume":0,"target":"AMB_DIVAN"}
+@@image{"file":"BG03_14_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":750,"pattern":"amf03_slant02_rt.png"}
+@@message{"target":"message"}
+	デイバン市でも有数の高級ホテル。デイバンホテル。
+	歴史あるそのホテルは、この街が生まれたときからそこに
+	巣食っていたイタリア系マフィアとともに歴史を歩み――
+
+@@message{"target":"message"}
+	繁栄し、デイバン中央市街の高台からこの街を見守り
+	続けていた。
+	そのホテルの最上階……
+
+//;背景:デイバン/デイバンホテル/ベルナルドの電話部屋
+//;SE:いくつもの電話のベル　タイプライターの音
+
+@@image{"file":"BG03_18_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+	スイートルームのひとつに、ＣＲ：５の幹部――
+	ベルナルド・オルトラーニの、通信回廊の拠点。
+	電話線と電線で築かれた、電気の玉座がそこにあった。
+
+@@message{"faceFile":"43_fa_zanni_0_0_0_2_0_0.png","label":"ザネリ","voiceFile":"zanni_0030.mp3","target":"message"}
+	「……コマンダンテ。
+	　明らかに、市街での通話量が低下しています。
+	　これは市街からの報告とも、一致しています」
+
+@@message{"faceFile":"43_fa_zanni_0_0_1_2_0_0.png","label":"ザネリ","voiceFile":"zanni_0031.mp3","target":"message"}
+	「ドッグ・グレイブのやつら――
+	　公衆電話を、ほとんど使っていません。
+	　しかも……」
+
+//;バクシーが討ち漏らしを片付けてたりしています。
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_1_3_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0315.mp3","target":"message"}
+	「昨日から、市街での襲撃がほとんど発生していない。
+	　奴ら、どこに隠れたんだ？
+	　いったい何を考えているんだ……ジャン」
+
+@@message{"target":"message"}
+	電気の玉座の王が、自分にしか聞こえない声でぼそり、
+	つぶやいたときだった。
+
+//;SE:電話のベル　少しお上品
+
+@@se{"playCount":0,"ambient":true,"id":"bell1","volume":1,"file":"SE_Electric_0014.mp3"}
+	ベルナルドのデスク、右手側にひっそりと置かれてい
+	た電話機がベルを鳴らしていた。
+	その音に部屋中の男たちの視線が、動いた。
+
+@@message{"target":"message"}
+	その電話機は――
+	この部屋の指揮官であるベルナルドに直通の回線。
+	この番号を知っているものは、ごくわずかだ。
+
+@@message{"target":"message"}
+	先日救助されたボス・アレッサンドロ。
+	そして幹部筆頭のカヴァッリ、あとは長老会の重鎮
+	しか知らない、極秘回線だった。
+
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_0_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0316.mp3","target":"message"}
+	「……ん？
+	　ボスとはさっき、話したばかりだが――」
+
+@@message{"faceFile":"43_fa_zanni_0_0_0_0_0_0.png","label":"ザネリ","voiceFile":"zanni_0032.mp3","target":"message"}
+	「コマンダンテ――」
+
+@@message{"target":"message"}
+	俺が出る、とベルナルドは手で合図をしてから受話器
+	を取った。
+
+//;SE:受話器を上げる
+//;↓この専用電話の相手はボスか偉い人だけなので
+@@soundfade{"time":250,"volume":0,"target":"bell1"}
+@@se{"playCount":0,"ambient":false,"id":"juwaki1","volume":1,"file":"SE_A6_14393.mp3"}
+@@message{"faceFile":"03_fa_bernardo_bad1_0_1_1_0_0_0_0_0.png","label":"ベルナルド","voiceFile":"bernardo_0317.mp3","target":"message"}
+	「……。俺です――」
+
+@@soundfade{"time":500,"volume":0,"target":"juwaki1"}
+	受話器に、低く、静かに言ったベルナルドの言葉に。
+
+@@message{"target":"message"}
+	……電線の向こうからは、沈黙だけが返ってくる。
+	いや――
+	かすかに聞こえる車の騒音、市街のざわめき。
+
+@@message{"target":"message"}
+	相手は、公衆電話……？
+
+//それを悟ったベルナルドの顔が、髪が、一瞬後。
+//ゾワッとこわばり、そして。
+
+@@soundfade{"volume":0,"time":500}
+//;↓ジャンからだ！
+@@message{"faceFile":"03_fa_bernardo_bad1_0_3_3_1_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0318.mp3","target":"message"}
+	「……！　まさか……！」
+
+@@message{"target":"message"}
+	次の２秒を悩んでしまってから。
+	ベルナルドは意を決して、受話器を手で塞ぎながら
+	部下たちに――命じる。
+
+@@screeneffect{"y":12,"type":"shake","time":250,"x":12}
+@@message{"faceFile":"03_fa_bernardo_bad1_0_4_0_1_0_0_1_0.png","label":"ベルナルド","voiceFile":"bernardo_0319.mp3","target":"message"}
+	「おまえたち……！　ザネリ、ここの全員だ！
+	　――今すぐ、この部屋を出ろ。
+	　俺の電話が済むまで、戻るな……！」
+
+@@message{"faceFile":"","label":"ベルナルドの部下","voiceFile":"","target":"message"}
+	「なっ……？　では……そのお電話の相手は」
+
+@@message{"faceFile":"43_fa_zanni_0_2_0_3_0_0.png","label":"ザネリ","voiceFile":"zanni_0033.mp3","target":"message"}
+	「……。わかりました、コマンダンテ。
+	　お前たち、部屋から出ろ！
+	　上官の命令だぞ、早くしろ……！」
+
+@@message{"target":"message"}
+	めずらしく声を険しくした幹部候補の指示。
+	その声に、男たちは自分の持ち場から……
+	足早にこの電気の玉座から離れ、部屋を出てゆく。
+
+@@image{"file":"BG03_18_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_ld1_00354.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"door1"}
+@@wait{"force":false,"time":1000}
+//;SE:男たち、退去　ドアが閉まる
+// →[divan19_01bernardo02:]
+@@sestop{}
+// END

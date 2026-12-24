@@ -1,0 +1,86 @@
+//シーンID[ divan11_07town ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":1000}
+//;↓ここからまた、ジャンさん視点
+//;背景:デイバン/ミドルタウン（昼）
+// ▼BG：画像コマンド
+//sound{"volume":1,"file":"BGM_bad04.mp3"}
+//;SE:遠めのパトカーサイレン　小さな爆発、火災
+
+@@se{"playCount":0,"ambient":true,"id":"fire1","volume":0,"file":"SE_wind_2.mp3"}
+@@soundfade{"time":1500,"volume":0.15,"target":"fire1"}
+@@se{"playCount":0,"ambient":true,"id":"siren1","volume":0,"file":"SE_siren_C.mp3"}
+@@soundfade{"time":1500,"volume":0.25,"target":"siren1"}
+@@image{"file":"BG03_43_01.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+//;SE:ノックの音　上品に２回
+
+@@se{"playCount":0,"ambient":false,"id":"knock1","volume":1,"file":"SE_Facilities_0018.mp3"}
+
+@@soundfade{"time":500,"volume":0,"target":"knock1"}
+@@soundfade{"time":1500,"volume":0.05,"target":"fire1"}
+@@soundfade{"time":1500,"volume":0.1,"target":"siren1"}
+//;SE:ノックの音　上品に２回
+//;↓天然ジゴロモード、下手に出る好青年
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2237.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+@@se{"playCount":0,"ambient":false,"id":"hiraku1","volume":1,"file":"SE_445.mp3"}
+@@soundfade{"time":750,"volume":0,"target":"hiraku1"}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":250,"volume":0,"target":"hiraku1"}
+
+@@message{"faceFile":"","label":"婦人","voiceFile":"","target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"faceFile":"","label":"婦人","voiceFile":"","target":"message"}
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_4_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2238.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+//;SE:ピラッ　お札を一枚
+
+@@se{"playCount":0,"ambient":false,"id":"pira1","volume":1,"file":"SE_Action_0015.mp3"}
+@@soundfade{"time":750,"volume":0,"target":"pira1"}
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_0_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2239.mp3","target":"message"}
+
+@@message{"faceFile":"","label":"婦人","voiceFile":"","target":"message"}
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"time":1500,"volume":0,"target":"fire1"}
+@@soundfade{"time":1500,"volume":0,"target":"siren1"}
+@@se{"playCount":0,"ambient":false,"id":"key1","volume":1,"file":"SE_Facilities_0034.mp3"}
+@@wait{"force":false,"time":500}
+@@soundfade{"time":500,"volume":0,"target":"key1"}
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":1,"file":"SE_Facilities_0047.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":1000,"pattern":"amf02_horizontal01.png"}
+@@soundfade{"time":1000,"volume":0,"target":"door1"}
+@@wait{"force":false,"time":500}
+//;SE:鍵開ける　開くドア
+//;シーン切り替え演出
+// →[divan11_08cr5leaders:]
+//soundfade{"volume":0,"time":1000}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@wait{"force":false,"time":1000}
+// END

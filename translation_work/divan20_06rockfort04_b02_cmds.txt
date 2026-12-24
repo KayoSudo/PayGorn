@@ -1,0 +1,99 @@
+//シーンID[ divan20_06rockfort04_b02 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;■ジュリオにさらわれルート
+//;SE:遠くから響いてくるパトカーサイレン　複数
+
+@@se{"playCount":0,"ambient":true,"id":"siren1","volume":0,"file":"SE_siren_A.mp3"}
+@@soundfade{"time":1000,"volume":0.2,"target":"siren1"}
+@@soundfade{"volume":0,"time":1000}
+@@image{"file":"BG50_01_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+
+//;SE:遠くから響いてくるパトカーサイレン　複数
+
+@@se{"playCount":0,"ambient":true,"id":"siren2","volume":0,"file":"SE_siren_B.mp3"}
+@@soundfade{"time":1000,"volume":0.2,"target":"siren2"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+@@message{"target":"message"}
+
+
+//;SE:マガジンチェンジ
+@@se{"playCount":0,"ambient":false,"id":"change1","volume":1,"file":"SE_Weapon_0041.mp3"}
+@@image{"file":"BG03_03_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"change1"}
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_3_0_0_0_2.png","label":"ジュリオ","voiceFile":"giulio_0311.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+@@image{"file":"05_st_giulio_white_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_bad1_0_4_0_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2631.mp3","target":"message"}
+
+@@message{"faceFile":"05_fa_giulio_bad1_0_8_3_2_0_0_2.png","label":"ジュリオ","voiceFile":"giulio_0312.mp3","target":"message"}
+
+@@message{"faceFile":"01_fa_gian_bad1_0_8_2_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2632.mp3","target":"message"}
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_3_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2633.mp3","target":"message"}
+
+
+//;SE:身体をつかむ　強め
+@@se{"playCount":0,"ambient":false,"id":"tsukamu1","volume":1,"file":"SE_LF_0015.mp3"}
+@@screeneffect{"y":12,"type":"star","time":150,"x":12}
+@@image{"file":"05_st_giulio_white_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_bad1_0_3_3_1_0_0_2.png","label":"ジュリオ","voiceFile":"giulio_0313.mp3","target":"message"}
+
+@@soundfade{"time":500,"volume":0,"target":"tsukamu1"}
+@@message{"target":"message"}
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_2_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2634.mp3","target":"message"}
+
+@@image{"file":"05_st_giulio_white_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"05_fa_giulio_bad1_0_8_0_1_0_0_2.png","label":"ジュリオ","voiceFile":"giulio_0314.mp3","target":"message"}
+
+@@message{"target":"message"}
+
+@@soundfade{"time":1000,"volume":0,"target":"siren1"}
+@@soundfade{"time":1000,"volume":0,"target":"siren2"}
+//;SE演出　ジャンプ、靴がコンクリを蹴る
+
+@@se{"playCount":0,"ambient":false,"id":"jump1","volume":1,"file":"SE_LF_0015.mp3"}
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":250,"pattern":"moonmask_inv.png"}
+
+@@soundfade{"time":1500,"volume":0,"target":"jump1"}
+//;演出　視点、高速で上空にジャンプ（ジャンさんを捕まえたジュリオ、飛ぶ）
+
+@@se{"playCount":0,"ambient":true,"id":"jump2","volume":0,"file":"SE_x_strongWind.mp3"}
+@@soundfade{"time":1000,"volume":0.45,"target":"jump2"}
+@@image{"file":"BG50_01_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf05_circle02.png"}
+
+//;SE:画面演出
+//;ユートピアの外から、倉庫へ、空へ　ジュリオの空中機動・高速
+//;次第に暗く、黒くなってゆく視界　ブラックアウト
+
+@@image{"file":"BG00_00_white.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+@@image{"file":"BG50_01_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":250,"pattern":"amf06_uni02_center.png"}
+
+@@message{"target":"message"}
+
+@@soundfade{"time":1000,"volume":0,"target":"jump2"}
+// →[divan20_06rockfort04_b03:]
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@sestop{}
+@@soundfade{"volume":0,"time":0}
+@@layervisible{"visible":false,"id":"message"}
+@@wait{"force":false,"time":250}
+// END

@@ -1,0 +1,386 @@
+//シーンID[ divan17_02utopia02 ]
+@@image{"file":"BG03_07_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":true,"time":0}
+@@se{"playCount":0,"ambient":false,"id":"door1","volume":0.5,"file":"SE_A5_07205.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"ame1","volume":0,"file":"SE_Rain_Loop1.mp3"}
+@@soundfade{"time":1000,"volume":0.5,"target":"ame1"}
+@@soundfade{"time":1500,"volume":0,"target":"door1"}
+	ランドルフォが反論しようとしたその時――
+	倉庫の片隅――鉄扉が開かれ、暗闇と雨の音が。
+
+@@message{"target":"message"}
+	それといっしょに、びしょ濡れの外套姿の黒い影が
+	倉庫の中に入り、進んできた。
+	そいつは、ゴム引きの外套を脱ぐと……
+
+@@soundfade{"time":1000,"volume":0,"target":"ame1"}
+@@se{"playCount":0,"ambient":false,"id":"door2","volume":0.5,"file":"SE_A5_07206.mp3"}
+@@se{"playCount":0,"ambient":true,"id":"AMB_RAIN02","volume":0,"file":"SE_Ambient_0035.mp3"}
+@@soundfade{"time":1500,"volume":0.2,"target":"AMB_RAIN02"}
+@@image{"file":"BG03_07_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"door2"}
+@@wait{"force":false,"time":500}
+//;テシカガ登場　～カラスなし
+//;テシカガも事前に解散の話を聞いている
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_1_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0298.mp3","target":"message"}
+	「こんばんは。
+	　すみません、少々手間取りました――」
+
+//;SE:湿った足音
+
+@@se{"playCount":0,"ambient":false,"id":"teStep1","volume":1,"file":"SE_Footstep_0056.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"teStep1"}
+	テシカガだった。
+	脱ぎ捨てた外套の下も黒く濡れていた彼は、アジトの
+	灯りに眩しそうに目を細めながら歩き、
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2529.mp3","target":"message"}
+	「おう、待ってたぜ。
+	　……なんだ、その手みやげは」
+
+@@se{"playCount":0,"ambient":false,"id":"bisya1","volume":0.65,"file":"SE_A5_13418.mp3"}
+@@soundfade{"time":1000,"volume":0,"target":"bisya1"}
+	テシカガは、左手にぶら下げていたボウリング玉くら
+	いあるびしょ濡れのモノを――
+	髪の毛をつかんでいた、人間の首をひょいとかかげる。
+
+@@image{"file":"09_st_teshikaga_002.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+//;尾行られた＝つけられた
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_2_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0299.mp3","target":"message"}
+	「ちょっとまずいお知らせです、ニシパ。
+	　――こいつに、倉庫の場所を見られちまいました。
+	　さっき車で戻ったとき、尾行られたみたいです」
+
+@@message{"target":"message"}
+	……嫌な追い風だぜ、ったく。
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_2_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0544.mp3","target":"message"}
+	「……テシカガ、始末する前になにか話させたか」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0300.mp3","target":"message"}
+	「もちろん。
+	　――こいつ、ドッグ・グレイブのセルの一人です」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_1_4_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0545.mp3","target":"message"}
+	「……長く、ここを使いすぎましたか。
+	　……気づいたのは、たぶんこいつらだけじゃない。
+	　失敗でした、本部も複数用意すべき、でした……」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0301.mp3","target":"message"}
+	「ええ、こいつ以外にも探ってた連中はいるみたいで。
+	　……自分が、こいつを殺しちゃったんで――
+	　こいつのお仲間がここに気づくのも、たぶん」
+
+@@image{"file":"BG03_07_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0502.mp3","target":"message"}
+	「……な、なんで。そいつは死人にくちなし――
+	　……あ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2530.mp3","target":"message"}
+	「ロックフォートを探ったやつが戻らないんだ。
+	　お仲間は、リーチどころかビンゴってもんさ。
+	　――潮時だな」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_2_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0343.mp3","target":"message"}
+	「兵隊の中にも、命令を聞かない連中……いえ。
+	　裏切り者が出始めた、ということですか」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1679.mp3","target":"message"}
+	「ワルイコ探しの学級会やってる場合じゃねえな。
+	　あんなチンピラだってラジオくらい聴くだろ。
+	　浮足立った連中は、ほかにもいるだろうナァ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2531.mp3","target":"message"}
+	「――テシカガ」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0302.mp3","target":"message"}
+	「はい……承知しております」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2532.mp3","target":"message"}
+	「……今が、最後の逃げるチャンスだ」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_5_0_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0303.mp3","target":"message"}
+	「ニシパの言うとおり……明日ではもう遅い――
+	　１分、１秒遅れるごとに難しくなっていくでしょう」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_1_6_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1680.mp3","target":"message"}
+	「そういうこった」
+
+@@se{"playCount":0,"ambient":false,"id":"tatsu1","volume":0.7,"file":"SE_LF_0013.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"tatsu1"}
+	バクシーも木箱から立ち上がり――
+	叱られたガキみたいになって立つ、びしょ濡れの男た
+	ちの前で、やる気のない野良猫のように歩き出す。
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_2_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1681.mp3","target":"message"}
+	「ジャンの野郎と、ゆんべから相談してた。
+	　このまま、デイバンでギャング続けてツッパリ通す
+	　こともできる、だろうがなァ」
+
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"10_fa_randy_bad1_0_6_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0503.mp3","target":"message"}
+	「だったら！
+	　なんで、それじゃあだめなんですか！？
+	　せっかくここまでやってきて……」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_6_2_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0504.mp3","target":"message"}
+	「ＣＲ：５の連中なんて、もう死に体です！
+	　シカゴやゴッサムの連中だってそうだ。
+	　街の連中も、俺らにショバ代出すって言ってます！」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_7_2_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0505.mp3","target":"message"}
+	「なのに、なんで……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_6_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2533.mp3","target":"message"}
+	「うるせえ。俺に口答えしやがって――
+	　ここでバラして壁にツラ貼りつけるぞ」
+
+//;びびってない
+@@message{"faceFile":"10_fa_randy_bad1_0_3_0_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0506.mp3","target":"message"}
+	「…………！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_3_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2534.mp3","target":"message"}
+	「……って、言えたら楽なんだがなあ。
+	　――すまねえ。
+	　ランドルフォ、リッカルド。ヴァルター」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_1_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0546.mp3","target":"message"}
+	「はい……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2535.mp3","target":"message"}
+	「テシカガ。――おまえら。みんな、すまねえ。
+	　全部、俺がヘマやらかしたせいだ。
+	　そのせいで、尻に帆かけて逃げなきゃならない」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_3_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0344.mp3","target":"message"}
+	「ヘマ……　ジャンさんが、ですか？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_1_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2536.mp3","target":"message"}
+	「……ああ。俺はこの街に――
+	　デイバンに戻ってから、ずっとヘマしっぱなしだ。
+	　その中でも、最悪なのが……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_5_2_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2537.mp3","target":"message"}
+	「ＣＲ：５の幹部と、ボスを……
+	　ボス・アレッサンドロを殺し損ねた。
+	　これで……うちの、ＤＧの勝ち目はなくなった」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_0_4_0_0_0.png","label":"ヴァルター","voiceFile":"walther_0547.mp3","target":"message"}
+	「ボス……死神サンドロ、ですか……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2538.mp3","target":"message"}
+	「そうだ。
+	　いまでこそＣＲ：５はへろへろだが――
+	　ボスが戻ったあの組織は、元の力を取り戻す」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2539.mp3","target":"message"}
+	「そうしたら、デイバンに地盤があるマフィアの――
+	　１００年前からここにいるＣＲ：５は……絶対だ。
+	　俺たちでは戦っても、勝てなくなる――」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0345.mp3","target":"message"}
+	「……戦力の問題ではないと？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2540.mp3","target":"message"}
+	「……ああ。
+	　むこうは、何度負けてもボスさえ死ななきゃいい。
+	　こっちは、一度でも負けたら……アウトだ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2541.mp3","target":"message"}
+	「カタギや他のヤクザが俺たちにビビっているのは
+	　ずっと勝ち続けているからだ。一度でも負けたら
+	　……その幻想は屁みたいに吹っ飛ぶ」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_5_0_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0304.mp3","target":"message"}
+	「項羽と劉邦ですねえ。
+	　――では、ジャンさん。
+	　それはもう決定事項ということで？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2542.mp3","target":"message"}
+	「そうだ。たしかに、おまえらから見れば今勝負の
+	　テーブルから降りるのは勝ち逃げにもならん馬鹿
+	　に見えるだろう」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2543.mp3","target":"message"}
+	「だが……このまま勝負を続けて――
+	　兵隊どもを、おまえらを死なせたく……ねえんだ」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_5_4_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0346.mp3","target":"message"}
+	「……俺たちは死ぬのが仕事です。
+	　死ぬために、カネももらっています」
+
+@@image{"file":"07_st_walther_004.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"07_fa_walther_bad1_0_3_2_2_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0548.mp3","target":"message"}
+	「ま……まってください……」
+
+@@message{"target":"message"}
+	それまで、腹痛でもこらえるようにうつむいていた
+	ヴァルターの顔、その目が――
+	俺がぎょっとするほどの眼力で、俺を見ていた。
+
+@@message{"faceFile":"07_fa_walther_bad1_0_3_2_4_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0549.mp3","target":"message"}
+	「もし、そうなら……仰ってください。
+	　僕が……僕たちが駄目だから、限界だから――
+	　使えないからもう捨てる、ということなのですか？」
+
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_0_1_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0347.mp3","target":"message"}
+	「……よせよ、ヴァルター」
+
+@@image{"file":"07_st_walther_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@screeneffect{"y":8,"type":"shake","time":250,"x":8}
+@@message{"faceFile":"07_fa_walther_bad1_0_5_3_1_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0550.mp3","target":"message"}
+	「僕たちが弱いから、命令通りできないから……
+	　駄目なんですか、僕たちでは……！？
+	　僕らはもう、あなたのお役にはたてないんですか！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2544.mp3","target":"message"}
+	「馬鹿野郎。
+	　お前らが役立たずだったら、こうして最後に集める
+	　わけねえだろ。黙って放り捨ててくわい」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_5_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2545.mp3","target":"message"}
+	「さっきも言ったが――
+	　俺は、この街に来てずっとスカ引きっぱなしだ。
+	　ただひとつ、アタリを引いたのが……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2546.mp3","target":"message"}
+	「それが、おまえらだ。
+	　――俺の運は、まだ枯れちゃいなかった」
+
+@@message{"faceFile":"07_fa_walther_bad1_0_1_3_1_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0551.mp3","target":"message"}
+	「……！　そん、な……」
+
+@@soundfade{"time":1500,"volume":0,"target":"AMB_RAIN02"}
+@@sound{"volume":0,"file":"BGM_bad17.mp3"}
+@@soundfade{"volume":1,"time":3000}
+@@image{"file":"BG03_07_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0305.mp3","target":"message"}
+	「……そのお言葉だけで、自分は充分です」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_0_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1682.mp3","target":"message"}
+	「まあ、使えるか使えねーかで言ったら、な。
+	　兵隊のおっさんはカタギにゃもったいねえし。
+	　ランドルフォ、てめーもだ」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_2_3_2_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0507.mp3","target":"message"}
+	「……どうせ、俺っちは――
+	　えっ。あの、あれ。バクシーさん。
+	　いま、名前……あれっ」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_9_1_3_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1683.mp3","target":"message"}
+	「ただのホーケー坊やかと思ったら。
+	　ムケてタッたらしゅごい、ってやつだなおまえ。
+	　ムダにヒモやってねえわけだ――」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_11_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1684.mp3","target":"message"}
+	「カネもって、どこかで達者にやれや。キザ野郎」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_5_3_4_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0508.mp3","target":"message"}
+	「あ、あのっ……！　バクシー、さ……ん」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2547.mp3","target":"message"}
+	「ハハッ……
+	　だから……お前らに、頼みがある」
+
+@@se{"playCount":0,"ambient":false,"id":"sinbun1","volume":1,"file":"SE_A6_17468.mp3"}
+@@soundfade{"time":750,"volume":0,"target":"sinbun1"}
+@@message{"target":"message"}
+	俺は四人の野郎どもに言って――
+	木箱の上の新聞を拾い、それを手の甲で叩きながら
+	男たちに最後の命令を、演説をかます。
+
+@@se{"playCount":0,"ambient":false,"id":"PaperHit","volume":0.75,"file":"SE_A6_17470_b.mp3"}
+@@message{"faceFile":"01_fa_gian_bad1_0_3_1_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2548.mp3","target":"message"}
+	「ケンカってのは、始めるより止めて逃げるときの
+	　ほうが百倍難しい。
+	　戦争だってそうだろう、なあ？」
+
+@@soundfade{"time":250,"volume":0,"target":"PaperHit"}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_2_2_0_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0348.mp3","target":"message"}
+	「……そう、ですね。実際、戦友がいちばん死んだのは
+	　撤退戦でした――たった１００ヤード下がる……
+	　それだけで、何千人も……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_3_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2549.mp3","target":"message"}
+	「やっぱガチの戦争はおっかねえな。
+	　――おまえらを、うちの兵隊をそんな風にしたくねえ。
+	　だから……最後の命令だ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2550.mp3","target":"message"}
+	「今夜中に、各アジトに集めた兵隊どもに団の解散を
+	　つたえて最後のボーナスを渡してくれ。
+	　今夜中に、ギャングからただのチンピラに戻すんだ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2551.mp3","target":"message"}
+	「さっきも言ったが、時間は味方しねえ。
+	　ポリとマフィアどもが本気出してこっちをすり潰し
+	　にくるまえに、ここから消えちまおう」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_0_0_0_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0306.mp3","target":"message"}
+	「……なるほど、正しい戦術です」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2552.mp3","target":"message"}
+	「――正直、最初はここまで上手く行くと思わなかった。
+	　みんな……
+	　おまえらのおかげだな。……よくやった」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2553.mp3","target":"message"}
+	「あとは……
+	　――死ぬなよ、おまえら。
+	　こいつが、ドッグ・グレイブのボスから……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_3_4_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2554.mp3","target":"message"}
+	「――俺からの、最後の命令だ」
+
+@@image{"file":"08_st_riccardo_001.png","y":-14,"target":"image1","flipX":false,"x":240}
+@@image{"file":"07_st_walther_004.png","y":-14,"target":"image4","flipX":false,"x":520}
+@@image{"file":"10_st_randy_003.png","y":-14,"target":"image3","flipX":false,"x":780}
+@@image{"file":"09_st_teshikaga_002.png","y":-14,"target":"image2","flipX":false,"x":1050}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"07_fa_walther_bad1_0_1_2_1_0_0_1.png","label":"ヴァルター","voiceFile":"walther_0552.mp3","target":"message"}
+	「……ジャン……さん…………」
+
+@@image{"file":"08_st_riccardo_002.png","y":-14,"target":"image1","flipX":false,"x":240}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"08_fa_riccardo_bad1_0_3_2_2_0_0_0_0.png","label":"リッカルド","voiceFile":"riccardo_0349.mp3","target":"message"}
+	「……ありがとう、ございます。
+	　本当は……死すとも、お傍を離れたくなかった。
+	　ですが……了解しました、命令どおりに」
+
+@@message{"faceFile":"10_fa_randy_bad1_0_7_2_4_0_0_0_1_0.png","label":"ランドルフォ","voiceFile":"randy_0509.mp3","target":"message"}
+	「……ちくしょう。……ああ、う、すんません！
+	　その……
+	　まじっすか、お別れって、こんな急に……」
+
+@@message{"faceFile":"09_fa_teshikaga_bad1_0_1_0_3_0_0_0_0_0_0.png","label":"テシカガ","voiceFile":"teshikaga_0307.mp3","target":"message"}
+	「……最初から、こんな予感はしていました。
+	　ですが――まさか。
+	　自分が生きて、ニシパと別れることになるとは……」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_5_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1685.mp3","target":"message"}
+	「つーか。俺もびっくりだわ。
+	　俺もギャングなげーけどよう。
+	　今まで、こんだけやらかして――」
+
+@@message{"faceFile":"02_fa_baxy_bad2_1_0_1_0_0_0_0_0.png","label":"バクシー","voiceFile":"baxy_1686.mp3","target":"message"}
+	「手下が一人も欠けねえ、裏切りが一人も出ねえ。
+	　で。お開きになるのは、はじめてだわー。
+	　おまえら、自慢してええぞ」
+
+@@se{"playCount":2,"ambient":false,"id":"pan1","volume":0.6,"file":"SE_Action_0005.mp3"}
+@@image{"file":"BG03_07_07.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"time":1500,"volume":0,"target":"pan1"}
+	バクシーは拍手するように、手をパンパン鳴らし男た
+	ちに言う、が――
+	その景気のいい音も、男たちの沈黙に沈んで消えた。
+
+// →[divan17_02utopia03:]
+@@sestop{}
+// END

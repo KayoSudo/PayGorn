@@ -1,0 +1,502 @@
+//シーンID[ divan10_05luchino01 ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+//;■ベルナルド隊によって通信を傍受、逆探知されたＤＧ団
+//;ジャンはそれを逆手に取り、ルキーノをおびき出す。
+//;深夜のデイバン港でジャンとルキーノ、再会
+//;背景:デイバン/デイバン港（深夜）
+@@image{"file":"BG03_02_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":750}
+@@se{"playCount":0,"ambient":true,"id":"nami1","volume":1,"file":"SE_A3_05045.mp3"}
+	デイバン港――
+	この街の名を冠する、デイバンの原点ともいえる港。
+
+@@se{"playCount":0,"ambient":true,"id":"kaze1","volume":1,"file":"SE_A3_01008.mp3"}
+	歴史の中で度重なる改修と拡張が繰り返され――
+	今なお、数多くの埠頭とクレーンを構える、東海岸で
+	も有数の大型港だった。
+
+@@message{"target":"message"}
+	その北側にある港湾施設。
+	河川の土砂が流れ込む関係上、小型の船舶が使用する
+	埠頭と波止場がまばらに並ぶ、その港の一角――
+
+//;演出SE　夜の荒れ目の海、波風がふきすさぶ
+@@message{"target":"message"}
+	もはや冬のそれのような、飛び散る波と、風。
+	霧すらも凍らせる風が吹きすさぶ中――
+	その向こう、南側の大型埠頭からは、
+
+//;SE:遠くの大型船　汽笛など
+
+@@se{"playCount":0,"ambient":false,"id":"kiteki1","volume":0.5,"file":"SE_Ambient_0073.mp3"}
+	夜間でも接岸し、クレーンを動かす大型船の音が、
+	深海の魔獣の鳴き声のような霧笛とサイレンが、
+	ここまで鳴り響いてきていた。
+
+@@soundfade{"time":1500,"volume":0,"target":"kiteki1"}
+	その無機質なまでに物寂しい音と、凍りつく風の中。
+
+//;ルキーノ登場
+@@soundfade{"time":1500,"volume":0.25,"target":"nami1"}
+@@soundfade{"time":1500,"volume":0.25,"target":"kaze1"}
+@@image{"file":"04_st_luchino_white_001.png","y":-14,"target":"image1","flipX":false,"x":680}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"04_fa_luchino_bad1_0_0_1_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0232.mp3","target":"message"}
+	「――…………」
+
+@@message{"target":"message"}
+	埠頭の一角に、銀色のマーキュリー・セダンを停め、
+	吹きすさぶ風の中に立っている大柄な男――
+	その赤い髪の毛が、炎のように風に揺れる。
+
+@@message{"target":"message"}
+	屈強な長躯を粋なコンプレートで包んだ、
+	その男――
+
+@@message{"target":"message"}
+	ＣＲ：５の幹部、ルキーノ・グレゴレッティは、
+	ただ一人で……
+
+//;SE:ライターカチッ　カチッ
+@@se{"playCount":0,"ambient":false,"id":"lighter1","volume":1,"file":"SE_Action_0027.mp3"}
+@@image{"file":"BG03_02_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"04_st_luchino_white_001.png","y":-14,"target":"image1","flipX":false,"x":680}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@soundfade{"time":1000,"volume":0,"target":"lighter1"}
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_1_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0233.mp3","target":"message"}
+	「……カッツォ」
+
+@@se{"playCount":0,"ambient":false,"id":"hi","volume":1,"file":"SE_Misc_0005_fire.mp3"}
+	貴金属のようなライターで苦戦しながら煙草に火を
+	つけたルキーノは、波風の中に凍った吐息か、煙草
+	のそれかわからない白い煙を吐き――
+
+@@soundfade{"time":500,"volume":0,"target":"hi"}
+@@message{"target":"message"}
+	……何かを、待っていた。
+	ただ一人――車の中にも、周囲にも他の人影はない。
+	ルキーノは、吹きすさぶ風の中、一人で……いた。
+
+@@message{"target":"message"}
+	男の咥えている煙草の火が、ポッとその横顔を赤く
+	照らし――
+
+@@image{"file":"04_st_luchino_white_001.png","y":-14,"target":"image1","flipX":false,"x":680}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_0_3_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0234.mp3","target":"message"}
+	「……こいつは――驚いたぜ」
+
+@@message{"target":"message"}
+	ルキーノは短くそう言って――
+	咥えていた煙草を埠頭の風の中に放り捨てた。
+	暗闇の中、コンクリの上で火の粉が舞って、消える。
+
+@@soundfade{"time":1500,"volume":0,"target":"nami1"}
+@@soundfade{"time":1500,"volume":0,"target":"kaze1"}
+@@sound{"volume":1,"file":"BGM_bad22.mp3"}
+//;銃を構えながらルキーノの視界に入る
+@@message{"faceFile":"01_fa_gian_bad1_0_2_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2135.mp3","target":"message"}
+	「……ルキーノ……。――てめえ……」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_0_2_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0235.mp3","target":"message"}
+	「……おまえか。……お前、だよな、ジャン」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_4_1_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0236.mp3","target":"message"}
+	「てっきり、ギャングを――
+	　お前がこの町でかき集めたチンピラどもをゾロっと
+	　引き連れてやってくるかと思ったら――」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_4_0_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0237.mp3","target":"message"}
+	「おまえ、ひとりだけでお出ましとはな。驚いた」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2136.mp3","target":"message"}
+	「そいつはこっちのセリフだぜ。
+	　なんで――
+	　てめえ、のこのこ一人でやってきやがったんだ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_6_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2137.mp3","target":"message"}
+	「部下は、どうしたよ？
+	　ＣＲ：５の幹部様……ルキーノ……！」
+
+@@image{"file":"04_st_luchino_white_001.png","y":-14,"target":"image1","flipX":false,"x":680}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_bad1_0_3_0_3_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0238.mp3","target":"message"}
+	「なんだ、そのシリアルのおまけみたいな銃は。
+	　……他になかったのかよ。
+	　ハハハ、俺のブローニングをやろうか？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_6_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2138.mp3","target":"message"}
+	「……！　余計なお世話だ、カーヴォロ」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_1_0_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0239.mp3","target":"message"}
+	「ジャン……俺はおまえと――」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_4_5_2_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0240.mp3","target":"message"}
+	「サシで話したい、と思った。思っていたんだ。
+	　……ハハハ。
+	　まさか、お前も一人できてくれるとは、な」
+
+@@message{"target":"message"}
+	ルキーノの声は、やはり昔ばなしでもするようで――
+	俺への憎悪も、勝ち誇った加虐の喜びも。
+	そして悲しみも、後悔の色、その臭いすらもなかった。
+
+@@message{"target":"message"}
+	ただ、ただ……その声は静かで――
+	ルキーノに銃口を向けている俺が、自分が恥ずかしく
+	なってくるくらいに、目の前の男は男らしく……
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2139.mp3","target":"message"}
+	「……カッツォ。……ハハッ。
+	　本当にひとり、かよ？　この野郎。
+	　こんなところでタイマンとは、な」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_2_3_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2140.mp3","target":"message"}
+	「とんだウェスタンショウだな、おい？」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_0_3_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0241.mp3","target":"message"}
+	「おまえこそ――ドッグ・グレイブ、だったか。
+	　手下のギャングどもはどうした」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2141.mp3","target":"message"}
+	「うちはホワイトな職場でな――
+	　残業代が出ねえ夜の仕事はさせねえんだ。
+	　……ルキーノ、てめえ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_2_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2142.mp3","target":"message"}
+	「……俺と、ハナシ……だと？　……クソァ！
+	　てめえ……！
+	　どの口で、てめえら……！　俺を……！！」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_0_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0242.mp3","target":"message"}
+	「……おまえと、話がしたかったんだ。
+	　あの時から――ずっと、だ……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_5_6_1_0_0_0_0_0.png","label":"ジャン","voiceFile":"gian_2143.mp3","target":"message"}
+	「ハナシ、だと？
+	　ハッ、ざまあねえな、おい！？　おまえら。
+	　――いままで、どこに隠れてやがったんだ？」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_1_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0243.mp3","target":"message"}
+	「……役員のペンギンどもの、ケツの下さ。
+	　ジャン。俺は、おまえに――
+	　あの時は……。……すまない…………」
+
+@@soundfade{"volume":0,"time":1500}
+	な…………
+
+@@se{"playCount":0,"ambient":false,"id":"te1","volume":1,"file":"SE_Apparel_0006.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"te1"}
+	ルキーノは低く、そう言って。
+	そして――その手が、ゆっくりと動いて彼の上着の
+	下に滑って。
+
+@@soundfade{"time":0,"volume":0,"target":"te1"}
+	ルキーノは、俺に見せつけるようにしてゆっくりと自
+	分の拳銃を抜いて――
+	だが、その銃口は地面を向いたまま、で。……話す。
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_0_2_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0244.mp3","target":"message"}
+	「……許してくれ、なんて言えるはずもないが――
+	　……ジャン、ジャンカルロ。
+	　……すまなかった。あのときは……すまなかった」
+
+@@se{"playCount":0,"ambient":false,"id":"dokun1","volume":1,"file":"SE_Medical_0003.mp3"}
+	……！？
+
+@@soundfade{"time":1000,"volume":0,"target":"dokun1"}
+	な――な……！？
+
+@@message{"target":"message"}
+	こいつは、ルキーノ、こいつは――
+	……何を言っていやがる？
+	……なんで――俺なんぞに、謝っていやがる？
+
+@@message{"target":"message"}
+	いまさら……！
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_0_2_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0245.mp3","target":"message"}
+	「……こうやってお前と、話して……謝りたかった。
+	　あの時、俺たちは――幹部の、俺たちは……
+	　お前を見捨てて、行っちまった」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_5_2_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0246.mp3","target":"message"}
+	「あのクソッタレたムショの檻から出してくれたのは
+	　おまえ――ラッキードッグ、ジャンカルロ。
+	　……お前だったのに――」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_0_2_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0247.mp3","target":"message"}
+	「俺は、俺たちはジャン、お前を……
+	　おまえを裏切って、見捨てちまったんだ。
+	　そいつは、お前がいちばんよく知ってるはずだ……」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_1_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0248.mp3","target":"message"}
+	「俺たちは、仲間のおまえを裏切っちまった」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_2_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2144.mp3","target":"message"}
+	「……ッ！　今になって、てめえ……この――
+	　……仲間、だと……！？
+	　ふざ……けやがって……！！」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_1_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0249.mp3","target":"message"}
+	「おまえを裏切ったのは――俺たちだ。
+	　……俺のオメルタは、誇りは……男は。
+	　もう泥まみれに、汚れちまった」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_5_1_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0250.mp3","target":"message"}
+	「……自分の泥靴でそいつを踏んづけて、な。
+	　あのときは、どうしようもなかったんだ……」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_3_0_2_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0251.mp3","target":"message"}
+	「そのあげく――ハッ、笑い話にもならん。
+	　このデイバンで、役員のペンギンどもの小間使いで、
+	　ジャン、おまえの首を狙うハメになったわけだ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_2_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2145.mp3","target":"message"}
+	「て、てめえ……！　フザけたことを。
+	　じゃ……じゃあ、あのとき――
+	　ムショから出た、あそこで……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_5_2_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2146.mp3","target":"message"}
+	「てめえら幹部連中は、組の出迎えの車で――
+	　デイバンに戻ってシャンパンかっくらってたんじゃ
+	　あなかったのかよ！？　どういう……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_2_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2147.mp3","target":"message"}
+	「マジで今まで、役員のクソジジイどものケツの下で
+	　ボケッとしてたっていうのかよ……！？
+	　じゃあ、あのときお前らを……迎えってのは――」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_5_4_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0252.mp3","target":"message"}
+	「……そういうことさ。ここに帰った俺たち幹部会は、
+	　処刑の秒読みだった。組の許可なく勝手に脱獄し
+	　たという罪状で、な……。そこに――」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_3_0_2_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0253.mp3","target":"message"}
+	「そこにやってきたのがおまえだ、ジャン。
+	　――俺たちは……デイバンを更地に戻しちまいそうな
+	　お前たちと戦うって条件で、仮釈放されたのさ」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_5_3_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2148.mp3","target":"message"}
+	「な……。なに、やってんだよ……！
+	　ムショにはオヤジからの……！
+	　ボス・アレッサンドロからの命令が――……」
+
+@@message{"target":"message"}
+	俺はそこまで言って……
+	自分の馬鹿さ加減に気づいて、吐き気じみた嘲笑が
+	ハラの底から沸き上がってきた。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_2_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2149.mp3","target":"message"}
+	「ハ、はは、クハッ！　そう、か……！
+	　命令書は届かなかった、もんなあ。
+	　――俺らが、勝手にヌケたってわけだ！？」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_5_0_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2150.mp3","target":"message"}
+	「そういうことかよ……！！
+	　――俺らは、俺も！　テメエらも全員！
+	　あのクソオヤジに、アレッサンドロに……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_3_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2151.mp3","target":"message"}
+	「ボスにハメられたってことか、よ……！！
+	　フ、ッ！　クハハ、ハ！　ざまあねえや……！
+	　――ああ……！」
+
+@@image{"file":"BG03_02_04.png","y":-14,"flipX":false,"target":"back"}
+@@image{"file":"04_st_luchino_white_003.png","y":-14,"target":"image1","flipX":false,"x":680}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_3_4_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0254.mp3","target":"message"}
+	「……く！？　ジャン、おい……！」
+
+//;SE:ジャキ　拳銃の音
+
+@@se{"playCount":0,"ambient":false,"id":"jaki1","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"jaki1"}
+	俺は――
+	自分の拳銃の銃口を、自分の髪の中に、こめかみに埋
+	めて……ああ……！　ヴァッファンクーロ！！
+
+@@message{"target":"message"}
+	このまま、引き金を引いたらどれだけ楽だろうか。
+	……ああ。
+	そうしたくて、仕方がなくなってきた。
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_3_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2152.mp3","target":"message"}
+	「ふ、ふ。……ボスの椅子、か……！　クソが！！
+	　そんなもん、ハナっから信じちゃいなかったさ。
+	　だが、だけど！　よう、まさか…………」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_0_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2153.mp3","target":"message"}
+	「親父、かよ。……サイコロ振る前から――
+	　俺らはドブの中にハメられてたってわけだ。
+	　……ハ、ハハハ！　笑えるな、おい」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_1_3_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0255.mp3","target":"message"}
+	「ま……待て、ジャン！！
+	　……ということは――」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_5_0_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0256.mp3","target":"message"}
+	「アレッサンドロ親父を殺ったのは――いや……
+	　捕虜にしているのは、お前たちドッグ・グレイブじゃ
+	　ないってのか……！？　カッツォ、いったい――」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_3_2_2_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2154.mp3","target":"message"}
+	「……ハァ？　俺らが、オヤジを……？
+	　何言ってんだ、おまえ――」
+
+@@message{"target":"message"}
+	気づくと、俺は銃を降ろしてしまっていた。
+	……ルキーノ、こいつは何を言っている？
+	親父がやられた？　捕虜？　じゃあ……？
+
+@@image{"file":"04_st_luchino_white_002.png","y":-14,"target":"image1","flipX":false,"x":680}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"04_fa_luchino_bad1_0_1_0_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0257.mp3","target":"message"}
+	「アレッサンドロ親父は、居場所がわからん！
+	　俺たちを拘束していた役員会も、親父の居場所はお
+	　そらくつかんでいない――」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_5_1_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0258.mp3","target":"message"}
+	「親父は行方不明なんだ！
+	　だから俺たちの無実を証明してくれる人間がいない！
+	　……俺は、てっきり――」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_1_0_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0259.mp3","target":"message"}
+	「ジャン、おまえたちギャングが――
+	　親父のことを、何か知っていると思っていた……
+	　だから、ここに――」
+
+@@image{"file":"BG03_02_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	ルキーノは、拳銃を持ったままの手で赤い炎のような
+	髪を抱え、ガクッとうなだれていた。
+	……ちくしょう、そいつはこっちの気分だクソ！！
+
+@@image{"file":"vignette_01.png","y":-14,"flipX":false,"target":"EFF1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	カッツォ、ちくしょう……！
+	これじゃあ……ガキが目隠しの鬼ごっこしてンのと変
+	わらねえじゃねえか！
+
+@@message{"target":"message"}
+	クソ……
+
+@@message{"target":"message"}
+	ボスが、いねえって――
+	くそ、あの親父……肝心なときに、くそが……！
+
+@@message{"target":"message"}
+	俺は、つい数分前まで――
+
+@@message{"target":"message"}
+	この港にノコノコやってきたＣＲ：５のマヌケを。
+	ベルナルドでも、ルキーノでも、ジュリオでもいい。
+	そいつを吹き飛ばすか、半殺しの捕虜にして――
+
+@@message{"target":"message"}
+	そいつをエサに他の幹部を、そしてボスをおびき出し
+	てこれまで全部のケリをつける気で、いた。
+	……それが――
+
+@@message{"target":"message"}
+	……それが、なんだ！？　この有様、このざまは！？
+
+@@message{"target":"message"}
+	ストロンツォ、クソ、くそ！
+	スタンドで待ち合わせした女学生じゃねえんだぞ、こ
+	んな……ベチャクチャ、くっちゃべって――
+
+@@message{"target":"message"}
+	……ファック！！
+
+//;SE:地面のコンクリ、一斗缶を蹴飛ばす
+
+@@se{"playCount":0,"ambient":false,"id":"kick1","volume":0.7,"file":"SE_Action_0012.mp3"}
+@@screeneffect{"y":15,"type":"star","time":150,"x":15}
+@@soundfade{"time":1500,"volume":0,"target":"kick1"}
+@@image{"file":"BG03_02_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	気づくと、俺は檻の中の獣のように歩きまわり、転がっ
+	ていたオイルの缶を手ひどく蹴飛ばしていた。
+	その音が、凍るような波風の中に響く。
+
+@@image{"file":"04_st_luchino_white_003.png","y":-14,"target":"image1","flipX":false,"x":680}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2155.mp3","target":"message"}
+	「……先に撃っていいぜ、ルキーノ？
+	　一人でノコノコ出てきてくれたマヌケ野郎に、ドッ
+	　グ・グレイブからの大サービスだァ」
+
+@@se{"playCount":0,"ambient":false,"id":"hiraku1","volume":1,"file":"SE_LF_0009.mp3"}
+	俺はルキーノをあざ笑うように、言い――
+	そして、シャツの襟元に指を突っ込んで、ひらく。
+	その下には、ＣＲ：５の刺青があった場所……
+
+@@soundfade{"time":500,"volume":0,"target":"hiraku1"}
+	キチガイに食いちぎられた傷跡が残る、鎖骨のあたり
+	を俺はルキーノに見せつけてやる。
+	その俺に――
+
+//;ディオ・ミーオ:神よ。イタリア語
+@@message{"faceFile":"04_fa_luchino_bad1_0_1_3_2_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0260.mp3","target":"message"}
+	「……な……！　ああ……ディオ・ミーオ……。
+	　ジャン、おまえ……なんてことを――」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_6_3_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2156.mp3","target":"message"}
+	「こっちには――ほれ。ギャングの刺青もあるぜ？
+	　どうだ、ハハ、ハ！　もう俺は……！
+	　どこに出しても恥ずかしい裏切り者だろうが？」
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_5_3_1_0_0_1.png","label":"ルキーノ","voiceFile":"luchino_0261.mp3","target":"message"}
+	「……馬鹿な、ことを――この、カーヴォロ……！」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_4_0_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2157.mp3","target":"message"}
+	「泥まみれになったのはテメエらだけじゃあ、ねえ。
+	　――俺も、ごらんの有様よ。
+	　どっちも汚え泥まみれさ。どっちも、どっちも！」
+
+@@screeneffect{"y":15,"type":"star","time":250,"x":15}
+@@message{"faceFile":"01_fa_gian_bad1_0_5_2_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2158.mp3","target":"message"}
+	「撃てよ、ルキーノ！
+	　てめえの誇り、オメルタとやらで俺をぶち殺せよ！
+	　この首を取っていけよ！　やれるもんなら、な！」
+
+//;SE:ジャキ　拳銃
+
+@@se{"playCount":0,"ambient":false,"id":"jaki2","volume":1,"file":"SE_Weapon_0043.mp3"}
+@@soundfade{"time":1500,"volume":0,"target":"jaki2"}
+@@image{"file":"04_st_luchino_white_001.png","y":-14,"target":"image1","flipX":false,"x":680}
+@@alphafade{"systemAreaVisible":false,"time":500}
+	俺は、ハラの中のどす黒い、冷たく腐った泥の渦を吐
+	き出すようにして、吼え――
+	ルガーの銃口をルキーノの顔、そのど真ん中に向けた。
+
+@@message{"target":"message"}
+	だが、ルキーノは……動かなかった。
+	拳銃を握ったその手は、動こうともしなかった。
+
+@@message{"faceFile":"04_fa_luchino_bad1_0_2_1_1_0_0_0.png","label":"ルキーノ","voiceFile":"luchino_0262.mp3","target":"message"}
+	「……俺は、自分で誇りを踏みにじっちまった。
+	　ジャン、おまえが組織を裏切ったところで――
+	　俺には、もうおまえを撃てないさ……」
+
+@@message{"faceFile":"01_fa_gian_bad1_0_1_0_1_0_0_1_0_0.png","label":"ジャン","voiceFile":"gian_2159.mp3","target":"message"}
+	「ハッ。誇りどころかタマまで踏み潰しちまったか？
+	　――だったら……サービスタイムは終わりだぜ。
+	　そのチャカを捨てな、ルキーノ」
+
+@@message{"target":"message"}
+	俺は……
+	ルキーノの顔面を狙っていたルガーの銃口を、じわり
+	動かして銃を持った右手、その肩を狙う。
+
+@@message{"target":"message"}
+	……カッツォ！　ここでぶっ殺せ！！
+	……俺のハラの底の渦が、そう吠え立てていた、が。
+	……くそ……！　クソッタレ！！
+
+// →[divan10_05luchino02:]
+@@sestop{}
+// END

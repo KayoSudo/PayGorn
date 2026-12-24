@@ -1,0 +1,190 @@
+//シーンID[ divan01_04church ]
+
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":0}
+@@image{"file":"BG50_01_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1000}
+@@wait{"force":false,"time":1500}
+//;-------------
+//;背景:デイバン/ダウンタウン/教会/外観（夜）
+
+@@image{"file":"BG03_46_04.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":true,"systemAreaVisible":false,"duration":1000,"pattern":"amf03_slant02_rt.png"}
+@@sound{"volume":1,"file":"BGM_16.mp3"}
+	――深夜。
+	デイバンのダウンタウンの一角。
+	聖リタ修道院の院長室にはまだ、灯りがともっていた。
+
+//;背景:デイバン/ダウンタウン/教会/礼拝堂（夜）
+
+@@image{"file":"BG03_49_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphamask{"reverse":false,"systemAreaVisible":false,"duration":750,"pattern":"amf04_cylindrical03_hrz.png"}
+	併設された孤児院、そこで眠りにつく子どもたち――
+
+//;SE:ぞんざいなノック　ドアを開ける
+
+@@soundfade{"volume":0,"time":1000}
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"knock","volume":1,"file":"SE_Facilities_0021.mp3"}
+@@wait{"force":false,"time":500}
+@@se{"playCount":0,"ambient":false,"id":"knock2","volume":1,"file":"SE_Facilities_0021.mp3"}
+	とつぜん。静寂の中ぞんざいにドアをノックする音が
+	響いた。
+	テレサがそちらに鋭い視線を投げる。
+
+@@layervisible{"visible":false,"id":"message"}
+@@soundfade{"volume":0,"target":"knock2"}
+@@soundfade{"volume":0,"target":"knock"}
+@@se{"playCount":0,"ambient":false,"id":"door","volume":1,"file":"SE_A5_01022.mp3"}
+@@screeneffect{"y":8,"type":"shake2small","time":250,"x":8}
+@@wait{"force":false,"time":500}
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0178.mp3","target":"message"}
+	「あー。その、すんませんねえ。
+	　ちょっといいすか、ダメすかねえ」
+
+@@soundfade{"volume":0,"target":"door"}
+	ドタドタと入ってきた、無作法なその男は……
+	大柄な身体に革のジャンパーを着た、ドイツ訛りの中
+	年男……カタギには見えない、荒くれ者だった。
+
+//;テレサ:修道院長。ジャンの育ての親。アレッサンドロ、イーサン、ジェルソミーナ（ジャンの実母。死亡）、カルロ（ジャンの叔父。死亡）とは旧知。
+@@layervisible{"visible":false,"id":"message"}
+@@se{"playCount":0,"ambient":false,"id":"step","volume":1,"file":"SE_Footstep_0019.mp3"}
+@@wait{"force":false,"time":1000}
+@@image{"file":"11_st_max_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@soundfade{"volume":0,"target":"step"}
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","label":"テレサ","voiceFile":"teresa_0001.mp3","target":"message"}
+	「……何ですか、あなたは。
+	　ここは女子修道院です――お下がり頂けますか」
+
+@@sound{"volume":0,"file":"BGM_bad11.mp3"}
+@@soundfade{"volume":1,"time":1000}
+@@image{"file":"11_st_max_003.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"11_fa_max_bad1_0_6_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0179.mp3","target":"message"}
+	「あー、ちょ、ちょ！　たのンますよう～。
+	　いやあ、いまさっきデイバンに来たトコなんですけどね。
+	　うっかりガス欠しちまって。その、トラックが――」
+
+//;ノンネ:修道女。ドイツ語
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0180.mp3","target":"message"}
+	「真っ暗なダウンタウンで停まっちまったから、もう。
+	　そしたらこちらの灯りが見えたんで。
+	　頼んますよ、ノンネ～」
+
+@@message{"faceFile":"11_fa_max_bad1_0_3_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0181.mp3","target":"message"}
+	「この近くに夜でもやってるスタンド、ないっすか？
+	　あと道も教えてもらえると……
+	　あっあと、あと。ハラ減っちゃって……」
+
+@@message{"faceFile":"14_fa_teresa_0_0_0_1_0.png","label":"テレサ","voiceFile":"teresa_0002.mp3","target":"message"}
+	「……。ガソリンなら、ここの備蓄を売ってあげます。
+	　お下がりなさい。
+	　さっきも言いましたが、ここは女子修道院――」
+
+@@image{"file":"11_st_max_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"11_fa_max_bad1_0_2_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0182.mp3","target":"message"}
+	「あー、失礼シツレイ。
+	　……ったく、俺様のツキもすり減っちまったぜ。
+	　ロックウェルを出てこっち、ろくなことがねえや」
+
+//;イーサン関連で心当たり
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","label":"テレサ","voiceFile":"teresa_0003.mp3","target":"message"}
+	「……ロックウェル？」
+
+@@message{"faceFile":"11_fa_max_bad1_0_7_0_0_0_1_0_0.png","label":"マックス","voiceFile":"max_0183.mp3","target":"message"}
+	「しっかも、ジャンの野郎とは行き違いになるし。
+	　……この広いデイバンであいつら探すとか、ああ！
+	　守護天使の御加護があってもきついぜ……」
+
+//;ジャン、デイバン、心当たり
+//soundfade{"volume":0,"time":1000}
+@@message{"faceFile":"14_fa_teresa_0_0_0_1_0.png","label":"テレサ","voiceFile":"teresa_0004.mp3","target":"message"}
+	「……！　ジャン……？」
+
+@@message{"target":"message"}
+	目の前の大男は、弱り切って頭をボリボリかき。
+	……目の前のシスターの狼狽と、驚愕にはまったく、
+	気づいてもいなかった。
+
+//;これは情報を得ねばなるまい
+//sound{"volume":1,"file":"BGM_bad14.mp3"}
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","label":"テレサ","voiceFile":"teresa_0005.mp3","target":"message"}
+	「――旅のお方。
+	　ガソリンと、食事を差し上げましょう。
+	　道を教えてあげます、こちらへ……」
+
+@@image{"file":"11_st_max_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"11_fa_max_bad1_0_6_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0184.mp3","target":"message"}
+	「おっ。ハナシがわかるじゃーん、ノンネ！
+	　へへ、やっぱり俺の守護天使は本物だなあ～」
+
+@@message{"target":"message"}
+	マックスを別室へいざなうテレサの顔、目が……
+	マックスの首元を飾っている、安っぽいペンダント
+	に一瞬、向けられ……そして。
+
+//;通販ペンダントはテレサの副業
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","label":"テレサ","voiceFile":"teresa_0006.mp3","target":"message"}
+	「ええ。あなたは運の良いお方のようです――」
+
+@@message{"target":"message"}
+	テレサの目には、小さく、だが哀れみとも嘲笑とも
+	とれる奇妙な笑みが浮かんで――消えた。
+	再び、冷たい泉水のようになったテレサの目が、
+
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","label":"テレサ","voiceFile":"teresa_0007.mp3","target":"message"}
+	「でも、お友達とはぐれてしまったようですね。
+	　よろしかったらお食事でもしながら――
+	　うちで、修道院で伝言を預かりましょうか？」
+
+@@image{"file":"11_st_max_005.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+@@message{"faceFile":"11_fa_max_bad1_0_4_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0185.mp3","target":"message"}
+	「おっ、そりゃあ助かるけど。でもなー。
+	　ジャンの野郎も、バクシーのクソッタレもなー。
+	　どっちも教会には縁がねえロクデナシだしなあ」
+
+//;イーサンのお気に入りのバクシー、というのも知っているので、つい口が。
+@@message{"faceFile":"14_fa_teresa_0_0_0_1_0.png","label":"テレサ","voiceFile":"teresa_0008.mp3","target":"message"}
+	「……！　……、どういう……」
+
+@@image{"file":"11_st_max_001.png","y":-14,"flipX":false,"target":"image1"}
+@@alphafade{"systemAreaVisible":false,"time":250}
+//;どういう、を教会に縁がないコトについてだと勘違い。
+@@message{"faceFile":"11_fa_max_bad1_0_3_0_0_0_0_0_0.png","label":"マックス","voiceFile":"max_0186.mp3","target":"message"}
+	「あっ！　俺様は違いますよ？
+	　クニではちゃんとママと一緒に礼拝いってましたよ。
+	　最近はご無沙汰ですが、ハハハ、は」
+
+@@message{"faceFile":"14_fa_teresa_0_0_0_0_0.png","label":"テレサ","voiceFile":"teresa_0009.mp3","target":"message"}
+	「それはそれは。お母様はお元気ですか――」
+
+@@soundfade{"volume":0,"time":1500}
+@@image{"file":"BG03_49_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@message{"target":"message"}
+	テレサは振り返り、マックスに背を向け進む。
+
+@@message{"target":"message"}
+	……その顔には。
+
+//;↓愛する息子（みたいな）が生きている。それが死地に飛び込んできたことを悲観。
+@@message{"faceFile":"14_fa_teresa_0_0_1_1_0.png","label":"テレサ","voiceFile":"teresa_0010.mp3","target":"message"}
+	「……ジャン……」
+
+@@message{"target":"message"}
+	険しい、そして何かの運命を覚悟したそんな色が浮か
+	んで、瞳と唇をかすかに震わせていた。
+
+@@image{"file":"BG03_49_03.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":500}
+@@image{"file":"BG00_01_black.png","y":-14,"flipX":false,"target":"back"}
+@@alphafade{"systemAreaVisible":false,"time":1500}
+@@wait{"force":false,"time":2000}
+@@sestop{}
+// →[divan02_01rockfort01:]
+// END
